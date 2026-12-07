@@ -1,0 +1,15 @@
+name: "Eyre AI"
+description: "Eyre is a meeting platform with end-to-end encrypted video calls hosted in Canada or the EU, plus live transcription, agendas and task tracking."
+source_url: "https://eyre.ai/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "team-collaboration"
+  - "transcription"
+tags:
+  - "privacy-focused"
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/eyre.ai.ico"
+markdown: "## Overview\n\nEyre is a meeting platform with end-to-end encrypted video calls hosted in Canada or the EU, plus live transcription, agendas and task tracking.\n\n## Links\n\n- Website: <https://eyre.ai/>\n\nListed under Meeting Assistants, Team Collaboration, Transcription.\n"
+updated_at: "2026-12-07 19:52"

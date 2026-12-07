@@ -1,0 +1,14 @@
+name: "Jiva"
+description: "Jiva is a command-line autonomous agent written in TypeScript that plans and runs tasks from your terminal, with MCP servers, skills and a coding mode."
+source_url: "https://github.com/KarmaloopAI/Jiva"
+featured: false
+category:
+  - "autonomous-agents"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nJiva is a command-line autonomous agent written in TypeScript that plans and runs tasks from your terminal, with MCP servers, skills and a coding mode.\n\n## Links\n\n- Repository: <https://github.com/KarmaloopAI/Jiva>\n\nLicense: MIT.\n\nListed under Autonomous Agents, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

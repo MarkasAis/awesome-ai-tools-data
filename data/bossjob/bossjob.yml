@@ -1,0 +1,13 @@
+name: "Bossjob"
+description: "Bossjob is a chat-first job portal across Southeast Asia where candidates talk directly to employers, with resume tools and job matching driven by AI."
+source_url: "https://bossjob.com/"
+featured: false
+category:
+  - "job-search"
+  - "recruiting-hr"
+  - "resumes-cover-letters"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/bossjob.com.ico"
+markdown: "## Overview\n\nBossjob is a chat-first job portal across Southeast Asia where candidates talk directly to employers, with resume tools and job matching driven by AI.\n\n## Links\n\n- Website: <https://bossjob.com/>\n\nListed under Job Search, Recruiting & HR, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

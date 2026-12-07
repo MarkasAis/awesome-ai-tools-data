@@ -1,0 +1,14 @@
+name: "Gitpod"
+description: "Automated developer environments that spin up cloud IDEs from repositories, supporting prebuilds and team collaboration. Offers self-hosted and managed deployment options."
+source_url: "https://gitpod.io/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "free-plan"
+  - "self-hosted"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/gitpod.io.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://gitpod.io/>\n"
+updated_at: "2026-12-07 19:52"

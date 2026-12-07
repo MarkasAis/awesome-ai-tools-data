@@ -1,0 +1,12 @@
+name: "gpu.nz"
+description: "gpu.nz is a paid GPU cloud with on-demand instances for AI and ML workloads. Its MCP server lets agents check GPU availability, estimate VRAM needs, and rent, monitor and stop servers, with free hosted access."
+source_url: "https://gpu.nz/"
+featured: false
+category:
+  - "gpu-cloud"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/gpu.nz.ico"
+markdown: "## Overview\r\n\r\ngpu.nz is a GPU cloud provider focused on AI and machine learning workloads, offering on-demand GPU rental through a web interface and programmatic access.\r\n\r\n## Key Features\r\n\r\n- On-demand GPU instances for AI training and inference\r\n- GPU availability lookup and VRAM estimation tools\r\n- MCP (Model Context Protocol) server enabling AI agents (Claude, Cursor, Codex) to find GPUs, rent, monitor, and stop GPU servers\r\n- Hosted MCP server, free to use, no API key required\r\n- Per-second or hourly metered billing for compute\r\n\r\n## Pricing Model\r\n\r\nPaid cloud GPU rental; compute is billed by usage. The hosted MCP server for AI agents is free and requires no API key.\r\n\r\n## Deployment\r\n\r\nCloud-hosted GPU instances; accessed via web console, CLI, or MCP integrations.\r\n\r\n## Integrations\r\n\r\n- Claude Code\r\n- Cursor\r\n- Codex CLI\r\n- MCP-compatible AI agents\n"
+updated_at: "2026-12-07 19:52"

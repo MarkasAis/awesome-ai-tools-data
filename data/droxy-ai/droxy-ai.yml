@@ -1,0 +1,14 @@
+name: "Droxy AI"
+description: "Droxy is a no-code platform for chatbots and agents that talk to customers over web, phone and messaging, suited to businesses of any size."
+source_url: "https://droxy.ai/"
+featured: false
+category:
+  - "chatbot-builders"
+  - "customer-support"
+  - "lead-generation"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/droxy.ai.ico"
+markdown: "## Overview\n\nDroxy is a no-code platform for chatbots and agents that talk to customers over web, phone and messaging, suited to businesses of any size.\n\n## Links\n\n- Website: <https://droxy.ai/>\n\nListed under Chatbot Builders, Customer Support, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

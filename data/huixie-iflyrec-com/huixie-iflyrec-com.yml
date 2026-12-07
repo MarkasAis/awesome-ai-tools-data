@@ -1,0 +1,13 @@
+name: "讯飞写作"
+description: "讯飞写作 is a writing assistant built on iFlytek's Spark model, producing meeting minutes, official documents, work summaries, press releases and paper abstracts, and polishing existing text."
+source_url: "https://huixie.iflyrec.com/"
+featured: false
+category:
+  - "writing-assistants"
+  - "content-generators"
+  - "rewriting-paraphrasing"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/huixie.iflyrec.com.ico"
+markdown: "## Overview\n\n讯飞写作 is a writing assistant built on iFlytek's Spark model, producing meeting minutes, official documents, work summaries, press releases and paper abstracts, and polishing existing text.\n\n## Links\n\n- Website: <https://huixie.iflyrec.com/>\n\nListed under Writing Assistants, Content Generators, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

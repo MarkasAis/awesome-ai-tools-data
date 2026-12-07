@@ -1,0 +1,11 @@
+name: "Turso"
+description: "Managed edge database using SQLite with sqlite-vec for per-tenant vector stores. Provides isolation via one database per tenant, suitable for edge deployments."
+source_url: "https://turso.tech/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/turso.tech.ico"
+markdown: "## Overview\r\n\r\nTurso offers managed SQLite databases with vector support via sqlite-vec.\r\n\r\n## Key Features\r\n\r\n- Per-tenant DB isolation\r\n- Edge deployment\r\n- $5/mo for 25M queries\r\n\r\n## Pricing\r\n\r\nFree tier | $5/mo (25M queries).\n"
+updated_at: "2026-12-07 19:52"

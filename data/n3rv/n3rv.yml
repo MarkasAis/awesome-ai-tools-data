@@ -1,0 +1,13 @@
+name: "n3rv"
+description: "n3rv equips OpenCode agent workspaces with persistent memory, skills, subagent dispatch, A2A delegation and MCP servers, plus generated configuration."
+source_url: "https://github.com/juanmanueldaza/n3rv"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "code-assistants"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nn3rv equips OpenCode agent workspaces with persistent memory, skills, subagent dispatch, A2A delegation and MCP servers, plus generated configuration.\n\n## Links\n\n- Repository: <https://github.com/juanmanueldaza/n3rv>\n\nLicense: Apache-2.0.\n\nListed under Agent Infrastructure, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

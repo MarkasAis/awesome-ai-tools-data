@@ -1,0 +1,14 @@
+name: "Jobbie"
+description: "Jobbie lets job seekers book interviews straight from openings posted by recruiters, and adds a free ATS resume checker, resume builder and templates."
+source_url: "https://jobbie.io/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+  - "interview-prep"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/jobbie.io.ico"
+markdown: "## Overview\n\nJobbie lets job seekers book interviews straight from openings posted by recruiters, and adds a free ATS resume checker, resume builder and templates.\n\n## Links\n\n- Website: <https://jobbie.io/>\n\nListed under Job Search, Resumes & Cover Letters, Interview Prep.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,16 @@
+name: "Neon AI"
+description: "Neon AI builds AI systems that stay private: they run on hardware the customer owns, use panels of experts trained on company data, and carry no per-token fees."
+source_url: "https://neon.ai/"
+featured: false
+category:
+  - "voice-assistants"
+  - "ai-chatbots"
+  - "local-ai"
+tags:
+  - "self-hosted"
+  - "privacy-focused"
+  - "open-source"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/neon.ai.ico"
+markdown: "## Overview\n\nNeon AI builds AI systems that stay private: they run on hardware the customer owns, use panels of experts trained on company data, and carry no per-token fees.\n\n## Links\n\n- Website: <https://neon.ai/>\n\nListed under Voice Assistants & Voice Agents, AI Chatbots, Local AI.\n"
+updated_at: "2026-12-07 19:52"

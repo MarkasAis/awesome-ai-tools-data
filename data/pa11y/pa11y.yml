@@ -1,0 +1,12 @@
+name: "Pa11y"
+description: "Open-source automated accessibility testing tool."
+source_url: "https://github.com/pa11y/pa11y"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Pa11y\r\n\r\n## Overview\r\n\r\nPa11y is an open-source automated accessibility testing tool.\r\n\r\n## Features\r\n\r\n- Automated accessibility testing\r\n- Open source\r\n- WCAG compliance\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

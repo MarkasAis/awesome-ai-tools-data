@@ -1,0 +1,13 @@
+name: "Esslo"
+description: "Esslo reviews college admissions essays, including Common App, UC and supplements, giving scores per category and comments on each line. The initial review is free."
+source_url: "https://esslo.org/"
+featured: false
+category:
+  - "essay-checkers"
+  - "academic-writing"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/esslo.org.ico"
+markdown: "## Overview\n\nEsslo reviews college admissions essays, including Common App, UC and supplements, giving scores per category and comments on each line. The initial review is free.\n\n## Links\n\n- Website: <https://esslo.org/>\n\nListed under Essay Graders & Feedback, Essay & Academic Writing.\n"
+updated_at: "2026-12-07 19:52"

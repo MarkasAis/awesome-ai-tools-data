@@ -1,0 +1,14 @@
+name: "MobiLlama"
+description: "MobiLlama is a small language model designed to run on edge devices with limited memory and compute, released as open research code."
+source_url: "https://github.com/mbzuai-oryx/MobiLlama"
+featured: false
+category:
+  - "open-source-models"
+  - "local-ai"
+tags:
+  - "open-source"
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMobiLlama is a small language model designed to run on edge devices with limited memory and compute, released as open research code.\n\n## Links\n\n- Repository: <https://github.com/mbzuai-oryx/MobiLlama>\n\nLicense: Apache-2.0.\n\nListed under Open-Source Models, Local AI.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "ModelScope Text-to-Video"
+description: "A Hugging Face Space demonstrating the ModelScope text-to-video synthesis model, which generates short videos from written prompts."
+source_url: "https://huggingface.co/spaces/damo-vilab/modelscope-text-to-video-synthesis"
+featured: false
+category:
+  - "text-to-video"
+  - "video-generators"
+tags:
+  - "open-source"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nA Hugging Face Space demonstrating the ModelScope text-to-video synthesis model, which generates short videos from written prompts.\n\n## Links\n\n- Website: <https://huggingface.co/spaces/damo-vilab/modelscope-text-to-video-synthesis>\n\nListed under Text to Video, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

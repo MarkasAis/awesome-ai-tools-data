@@ -1,0 +1,12 @@
+name: "EssayGenius"
+description: "A writing workspace for students who plan essays, gather verified sources, draft their text and revise it before handing it in."
+source_url: "https://essaygenius.ai/"
+featured: false
+category:
+  - "academic-writing"
+  - "essay-checkers"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/essaygenius.ai.ico"
+markdown: "## Overview\n\nA writing workspace for students who plan essays, gather verified sources, draft their text and revise it before handing it in.\n\n## Links\n\n- Website: <https://essaygenius.ai/>\n\nListed under Essay & Academic Writing, Essay Graders & Feedback.\n"
+updated_at: "2026-12-07 19:52"

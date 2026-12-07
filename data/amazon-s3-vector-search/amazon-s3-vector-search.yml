@@ -1,0 +1,11 @@
+name: "Amazon S3 Vector Search"
+description: "Leveraging Amazon S3 as a storage layer for vector databases, enabling 70-95% cost reduction for certain use cases. S3's low storage costs make it attractive for large-scale vector datasets with appropriate access patterns."
+source_url: "https://aws.amazon.com/s3"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Overview\r\n\r\nUsing Amazon S3 as the storage layer for vector databases can achieve 70-95% cost reduction compared to traditional database storage, particularly for large-scale datasets.\r\n\r\n## Cost Benefits\r\n\r\n**S3 Storage Pricing**:\r\n- Standard: $0.023/GB/month\r\n- Glacier: $0.004/GB/month (archive)\r\n- Intelligent-Tiering: Automatic cost optimization\r\n\r\n**vs. Traditional Storage**:\r\n- 10-20× cheaper than database storage\r\n- No provisioned capacity needed\r\n- Pay only for what you use\r\n\r\n## Architecture Patterns\r\n\r\n**Cold Storage**:\r\n- Source of truth in S3\r\n- Load to memory/SSD for queries\r\n- Rebuild indexes from S3 as needed\r\n\r\n**Tiered Storage**:\r\n- Hot: Frequently accessed vectors in database\r\n- Warm: Recent vectors in S3\r\n- Cold: Archive vectors in Glacier\r\n\r\n## Use Cases\r\n\r\n- Large datasets (billions of vectors)\r\n- Infrequent query patterns\r\n- Backup and disaster recovery\r\n- Cost-sensitive applications\r\n- Historical data archival\r\n\r\n## Trade-Offs\r\n\r\n**Pros**:\r\n- Dramatically lower storage costs\r\n- Unlimited scalability\r\n- High durability (99.999999999%)\r\n\r\n**Cons**:\r\n- Higher latency than in-memory/SSD\r\n- Egress costs for data transfer\r\n- Not suitable for real-time queries\r\n\r\n## Integration\r\n\r\nVector databases supporting S3:\r\n- LanceDB (native S3 support)\r\n- Milvus (S3 as object storage)\r\n- Custom implementations\r\n\r\n## Best Practices\r\n\r\n1. Use for source-of-truth storage\r\n2. Cache frequently accessed vectors\r\n3. Batch operations to minimize API calls\r\n4. Consider S3 Intelligent-Tiering\r\n5. Account for egress costs\r\n\r\n## Availability\r\n\r\nAmazon S3 in all AWS regions\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Sensay"
+description: "Sensay interviews departing employees inside Slack and Microsoft Teams, then turns what they said into an AI assistant the rest of the team can question."
+source_url: "https://sensay.io/"
+featured: false
+category:
+  - "knowledge-management"
+  - "team-collaboration"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/sensay.io.ico"
+markdown: "## Overview\n\nSensay interviews departing employees inside Slack and Microsoft Teams, then turns what they said into an AI assistant the rest of the team can question.\n\n## Links\n\n- Website: <https://sensay.io/>\n\nListed under Knowledge Bases, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

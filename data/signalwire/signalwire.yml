@@ -1,0 +1,13 @@
+name: "SignalWire"
+description: "SignalWire provides elastic SIP trunking, voice APIs, and a programmable communications platform built on FreeSWITCH. It supports self-hosted and cloud deployment. Usage-based pricing."
+source_url: "https://signalwire.com/"
+featured: false
+category:
+  - "voice-assistants"
+tags:
+  - "api"
+  - "self-hosted"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/signalwire.com.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://signalwire.com/>\n"
+updated_at: "2026-12-07 19:52"

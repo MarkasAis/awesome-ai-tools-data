@@ -1,0 +1,11 @@
+name: "SISAP Indexing Challenge"
+description: "An annual competition focused on similarity search and indexing algorithms, including approximate nearest neighbor methods and high-dimensional vector indexing, providing benchmarks and results relevant to vector database research."
+source_url: "https://sisap-challenges.github.io/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/sisap-challenges.github.io.ico"
+markdown: "# SISAP Indexing Challenge\r\n\r\nAn annual competition focused on similarity search and indexing algorithms, including approximate nearest neighbor methods and high-dimensional vector indexing, providing benchmarks and results relevant to vector database research.\r\n\r\n[https://sisap-challenges.github.io/#sisap_indexing_challenge](https://sisap-challenges.github.io/#sisap_indexing_challenge)\n"
+updated_at: "2026-12-07 19:52"

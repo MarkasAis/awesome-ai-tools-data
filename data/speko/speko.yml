@@ -1,0 +1,13 @@
+name: "Speko"
+description: "Speko lets companies create, test, deploy and watch over AI voice agents that take business phone calls, for uses like candidate screening, interviews and intake."
+source_url: "https://speko.com/"
+featured: false
+category:
+  - "voice-assistants"
+  - "agent-builders"
+  - "customer-support"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/speko.com.ico"
+markdown: "## Overview\n\nSpeko lets companies create, test, deploy and watch over AI voice agents that take business phone calls, for uses like candidate screening, interviews and intake.\n\n## Links\n\n- Website: <https://speko.com/>\n\nListed under Voice Assistants & Voice Agents, Agent Builders & Frameworks, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

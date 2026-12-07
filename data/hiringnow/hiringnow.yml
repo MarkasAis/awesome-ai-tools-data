@@ -1,0 +1,13 @@
+name: "HiringNow"
+description: "HiringNow acts as your job search agent: it looks through employer career pages, adapts your resume to each opening and submits applications once you approve, with a free start."
+source_url: "https://hiringnow.ai/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/hiringnow.ai.ico"
+markdown: "## Overview\n\nHiringNow acts as your job search agent: it looks through employer career pages, adapts your resume to each opening and submits applications once you approve, with a free start.\n\n## Links\n\n- Website: <https://hiringnow.ai/>\n\nListed under Job Search, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

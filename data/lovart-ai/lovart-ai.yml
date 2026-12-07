@@ -1,0 +1,13 @@
+name: "Lovart AI"
+description: "Lovart is a design agent that takes a brand description and produces logos, packaging, social content and video ads within a single conversation."
+source_url: "https://lovart.ai/"
+featured: false
+category:
+  - "graphic-design"
+  - "logo-icon-makers"
+  - "design-assistants"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/lovart.ai.ico"
+markdown: "## Overview\n\nLovart is a design agent that takes a brand description and produces logos, packaging, social content and video ads within a single conversation.\n\n## Links\n\n- Website: <https://lovart.ai/>\n\nListed under Graphic Design, Logo & Icon Makers, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

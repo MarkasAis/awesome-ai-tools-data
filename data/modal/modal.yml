@@ -1,0 +1,15 @@
+name: "Modal"
+description: "Serverless platform for running AI workloads on GPU infrastructure with automatic scaling. Targets developers deploying inference and training jobs without managing servers. Pricing is freemium with paid usage tiers."
+source_url: "https://modal.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "devops-cloud"
+  - "agent-infrastructure"
+tags:
+  - "free-plan"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/modal.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://modal.com/>\n"
+updated_at: "2026-12-07 19:52"

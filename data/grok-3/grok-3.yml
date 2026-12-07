@@ -1,0 +1,11 @@
+name: "Grok-3"
+description: "xAI's Grok-3 features Think and Big Brain reasoning modes, 1 million context tokens, real-time searching via DeepSearch, and multimodal understanding. Released February 2025, it scores 96% on AIME math tests 84% on science benchmarks and nearly 80% on coding tasks."
+source_url: "https://x.ai/grok"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/x.ai.ico"
+markdown: "## Overview\r\n\r\nGrok-3 was released by xAI (Elon Musk's AI company) on February 17, 2025. Designed to compete with the best proprietary models, it features advanced reasoning modes and real-time information retrieval.\r\n\r\n## Architecture\r\n\r\n- **Context window**: 1 million tokens for managing massive conversations or documents\r\n- **Multimodal understanding**: Visual content analysis (tested on MMMU) and video content (EgoSchema)\r\n\r\n## Reasoning Modes\r\n\r\n- **Think Mode**: Step-by-step problem-solving for math equations and project planning\r\n- **Big Brain Mode**: Extended reasoning for multi-step challenges requiring deep logic\r\n\r\n## Features\r\n\r\n- **DeepSearch**: Pulls live data from the internet and X (formerly Twitter), actively browsing, cross-checking sources, and delivering real-time information\r\n- **Fast responses**: Delivers thoughtful, accurate answers even without deep reasoning modes\r\n- **Multimodal**: Handles image and video content for complex analysis\r\n\r\n## Benchmark Performance\r\n\r\n- **AIME**: 96% on advanced math exams\r\n- **GPQA**: 84% on graduate-level science benchmarks\r\n- **Coding**: Nearly 80% success rate\r\n- **MMMU**: Image understanding\r\n- **EgoSchema**: Video content understanding\r\n\r\n## Use Cases\r\n\r\n- Market research (real-time data gathering)\r\n- News analysis\r\n- Fact-checking\r\n- Technical lookups\r\n- Multi-step reasoning tasks\r\n- Image and video analysis\r\n\r\n## Future Development\r\n\r\n- xAI is training even larger models using approximately 200,000 GPUs\r\n\r\n## Limitations\r\n\r\n- Proprietary model\r\n- Big Brain mode may be slower than standard operation\n"
+updated_at: "2026-12-07 19:52"

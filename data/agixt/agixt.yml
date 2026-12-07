@@ -1,0 +1,13 @@
+name: "AGiXT"
+description: "AGiXT is an agent automation platform that coordinates instructions and task execution across many AI providers, with adaptive memory and a plugin system."
+source_url: "https://github.com/Josh-XT/AGiXT"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAGiXT is an agent automation platform that coordinates instructions and task execution across many AI providers, with adaptive memory and a plugin system.\n\n## Links\n\n- Repository: <https://github.com/Josh-XT/AGiXT>\n\nLicense: MIT.\n\nListed under Agent Builders & Frameworks, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

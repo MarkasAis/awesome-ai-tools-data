@@ -1,0 +1,11 @@
+name: "AI Wellbeing"
+description: "An AI wellbeing evaluation tool by CAIS (Center for AI Safety)."
+source_url: "https://www.ai-wellbeing.org/"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ai-wellbeing.org.ico"
+markdown: "## Overview\r\n\r\nAI Wellbeing is an AI wellbeing evaluation tool by CAIS (Center for AI Safety). Part of the LLM Evaluations and Benchmarks section.\r\n\r\n## Category\r\n\r\nLLM Evaluations and Benchmarks\r\n\r\n## Website\r\n\r\nhttps://www.ai-wellbeing.org\n"
+updated_at: "2026-12-07 19:52"

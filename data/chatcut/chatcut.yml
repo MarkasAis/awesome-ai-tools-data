@@ -1,0 +1,13 @@
+name: "ChatCut"
+description: "ChatCut is a desktop and browser video editor where you tell the AI what you want, cut your own footage, produce new media and polish it on a layered timeline."
+source_url: "https://chatcut.io/"
+featured: false
+category:
+  - "video-editors"
+  - "video-generators"
+tags:
+  - "desktop-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/chatcut.io.ico"
+markdown: "## Overview\n\nChatCut is a desktop and browser video editor where you tell the AI what you want, cut your own footage, produce new media and polish it on a layered timeline.\n\n## Links\n\n- Website: <https://chatcut.io/>\n\nListed under AI Video Editors, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

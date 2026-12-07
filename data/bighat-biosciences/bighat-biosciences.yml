@@ -1,0 +1,11 @@
+name: "BigHat Biosciences"
+description: "BigHat Biosciences is a protein therapeutics company whose antibody design platform is guided by machine learning."
+source_url: "https://www.bighatbio.com/"
+featured: false
+category:
+  - "health-medicine"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/bighatbio.com.ico"
+markdown: "## Overview\n\nBigHat Biosciences is a protein therapeutics company whose antibody design platform is guided by machine learning.\n\n## Links\n\n- Website: <https://www.bighatbio.com/>\n\nListed under Health & Medicine.\n"
+updated_at: "2026-12-07 19:52"

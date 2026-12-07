@@ -1,0 +1,13 @@
+name: "Village"
+description: "Village maps the connections of a team's network so sales, fundraising and hiring staff can find a warm path to a target person and request an introduction, in the app or by API."
+source_url: "https://village.ai/"
+featured: false
+category:
+  - "sales-assistants"
+  - "lead-generation"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/village.ai.ico"
+markdown: "## Overview\n\nVillage maps the connections of a team's network so sales, fundraising and hiring staff can find a warm path to a target person and request an introduction, in the app or by API.\n\n## Links\n\n- Website: <https://village.ai/>\n\nListed under Sales Assistants, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

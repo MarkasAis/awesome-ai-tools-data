@@ -1,0 +1,13 @@
+name: "Botnoi AI"
+description: "Botnoi is a Thai platform for chatbots and voice AI that automates customer support and sales across multiple channels."
+source_url: "https://botnoi.ai/"
+featured: false
+category:
+  - "chatbot-builders"
+  - "customer-support"
+  - "text-to-speech"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/botnoi.ai.ico"
+markdown: "## Overview\n\nBotnoi is a Thai platform for chatbots and voice AI that automates customer support and sales across multiple channels.\n\n## Links\n\n- Website: <https://botnoi.ai/>\n\nListed under Chatbot Builders, Customer Support, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

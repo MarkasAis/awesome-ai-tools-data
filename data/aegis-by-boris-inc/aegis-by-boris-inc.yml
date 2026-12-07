@@ -1,0 +1,11 @@
+name: "Aegis by Boris Inc"
+description: "Trust registry and payment router for x402. Scores services on"
+source_url: "https://aegis.borisinc.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aegis.borisinc.com.ico"
+markdown: "## Overview\r\n\r\nAegis by Boris Inc is a trust registry and payment router for x402 that scores services on measured behaviour.\r\n\r\n## Features\r\n\r\n- Scores services on measured behaviour rather than self-report\r\n- Liveness checks\r\n- Well-formed 402 challenge validation\r\n- On-wire vs registered price honesty\r\n- Paid-delivery spot checks\r\n- Latency and longevity scoring\r\n- 2,463 indexed services\r\n- 1.47M recorded probes (as of 2026-07-27)\r\n- /route acts on verdicts: resells registry service with trust-ranked failover and auth-then-capture\r\n- Failed delivery is never charged\r\n- Ed25519-signed receipts\r\n- Daily tamper-evident hash-chain over the registry\r\n- Root anchored on-chain to Base\r\n- First /trust call free; /discover and /registry.json free\r\n\r\n## Pricing\r\n\r\nFirst /trust call free; /discover and /registry.json free.\r\n\r\n## Deployment\r\n\r\nWeb service at aegis.borisinc.com\r\n\r\n## Registry\r\n\r\nhttps://aegis.borisinc.com/registry.json\r\n\r\n## x402 Discovery\r\n\r\nhttps://aegis.borisinc.com/.well-known/x402\r\n\r\n## Agent Card\r\n\r\nhttps://aegis.borisinc.com/.well-known/agent-card.json\r\n\r\n## Pairing\r\n\r\nPairs with aegis-buy (spend-policy buyer client): https://github.com/Donk338/aegis-buy\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "Verify"
+description: "Verify checks the Content Credentials attached to files, a content authentication standard showing how an image or other media was made or edited, so people can see where it came from."
+source_url: "https://verify.contentauthenticity.org/"
+featured: false
+category:
+  - "ai-detectors"
+tags: []
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/verify.contentauthenticity.org.ico"
+markdown: "## Overview\n\nVerify checks the Content Credentials attached to files, a content authentication standard showing how an image or other media was made or edited, so people can see where it came from.\n\n## Links\n\n- Website: <https://verify.contentauthenticity.org/>\n\nListed under AI Content Detectors.\n"
+updated_at: "2026-12-07 19:52"

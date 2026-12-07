@@ -1,0 +1,14 @@
+name: "assistant-ui"
+description: "assistant-ui is a TypeScript toolkit of open React building blocks for AI chat screens, handling streamed replies, tool use and conversation storage."
+source_url: "https://assistant-ui.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "ai-chatbots"
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/assistant-ui.com.ico"
+markdown: "## Overview\n\nassistant-ui is a TypeScript toolkit of open React building blocks for AI chat screens, handling streamed replies, tool use and conversation storage.\n\n## Links\n\n- Website: <https://assistant-ui.com/>\n\nListed under Developer Tools, AI Chatbots, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

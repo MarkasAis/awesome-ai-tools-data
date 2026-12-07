@@ -1,0 +1,15 @@
+name: "OpenChamber"
+description: "OpenChamber is a workspace for directing coding agents from a desktop app, a browser, a phone or VS Code; you can follow what agents do, inspect diffs, fork sessions and see the full board."
+source_url: "https://openchamber.dev/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "plugin"
+  - "desktop-app"
+  - "mobile-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/openchamber.dev.ico"
+markdown: "## Overview\n\nOpenChamber is a workspace for directing coding agents from a desktop app, a browser, a phone or VS Code; you can follow what agents do, inspect diffs, fork sessions and see the full board.\n\n## Links\n\n- Website: <https://openchamber.dev/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

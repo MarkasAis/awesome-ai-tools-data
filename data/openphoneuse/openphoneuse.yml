@@ -1,0 +1,14 @@
+name: "OpenPhoneUse"
+description: "OpenPhoneUse is an Android app that lets an AI model operate your phone by looking at the display, tapping, typing and moving between apps, with several model providers supported."
+source_url: "https://github.com/joungminsung/OpenPhoneUse"
+featured: false
+category:
+  - "personal-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "mobile-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpenPhoneUse is an Android app that lets an AI model operate your phone by looking at the display, tapping, typing and moving between apps, with several model providers supported.\n\n## Links\n\n- Repository: <https://github.com/joungminsung/OpenPhoneUse>\n\nLicense: MIT.\n\nListed under Personal Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

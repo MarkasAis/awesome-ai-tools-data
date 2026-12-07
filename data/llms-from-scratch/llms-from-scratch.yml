@@ -1,0 +1,13 @@
+name: "LLMs-from-scratch"
+description: "A step-by-step code project for building a ChatGPT-style large language model from scratch in PyTorch, written for people who want to learn how LLMs work."
+source_url: "https://github.com/rasbt/LLMs-from-scratch"
+featured: false
+category:
+  - "courses-tutorials"
+  - "llms"
+tags:
+  - "open-source"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA step-by-step code project for building a ChatGPT-style large language model from scratch in PyTorch, written for people who want to learn how LLMs work.\n\n## Links\n\n- Repository: <https://github.com/rasbt/LLMs-from-scratch>\n\nListed under Courses & Tutorials, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

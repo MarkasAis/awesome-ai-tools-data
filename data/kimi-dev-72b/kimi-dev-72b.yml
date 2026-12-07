@@ -1,0 +1,12 @@
+name: "Kimi-Dev-72B"
+description: "Open-source coding model achieving 60.4% on SWE-bench Verified, setting a state-of-the-art result among open-source models. Optimized through large-scale reinforcement learning for autonomous codebase patching in Docker environments."
+source_url: "https://huggingface.co/moonshotai/Kimi-Dev-72B"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nKimi-Dev-72B is a 72B parameter open-source coding model developed by Moonshot AI. It achieves 60.4% on SWE-bench Verified, setting a state-of-the-art result among open-source models on this benchmark. The model is specifically designed for real-world software engineering tasks.\r\n\r\n## Architecture & Training\r\n\r\n- 72 billion parameters optimized through large-scale reinforcement learning\r\n- Autonomously patches real codebases in Docker environments\r\n- Reward mechanism triggered only when full test suites pass, ensuring correct and reliable solutions\r\n\r\n## Key Features\r\n\r\n- State-of-the-art 60.4% performance on SWE-bench Verified among open-source models\r\n- Real-world codebase patching capabilities in isolated Docker environments\r\n- Reinforcement learning optimization aligned with practical software engineering standards\r\n- Delivers correct, reliable, and deployable solutions\r\n\r\n## Strengths & Limitations\r\n\r\n**Strengths:**\r\n- Unmatched open-source performance on real-world coding benchmarks\r\n- Practical solutions that work in production-relevant scenarios\r\n- Reinforcement learning directly tied to test suite validation\r\n\r\n**Limitations:**\r\n- Specialized primarily for coding tasks, not a general-purpose model\r\n- Requires Docker environment for optimal evaluation and deployment\r\n\r\n## Pricing\r\n\r\nVia SiliconFlow API:\r\n- Input: $0.29/M tokens\r\n- Output: $1.15/M tokens\r\n\r\n## Use Cases\r\n\r\n- Automated bug fixing in production codebases\r\n- Software engineering tasks requiring full test suite validation\r\n- Developer tooling and coding assistants focused on practical code generation\n"
+updated_at: "2026-12-07 19:52"

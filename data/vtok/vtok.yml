@@ -1,0 +1,13 @@
+name: "VTok"
+description: "VTok is an API gateway with an admin dashboard that sends requests to OpenAI, DeepSeek, Claude, Gemini and other model providers via a shared endpoint."
+source_url: "https://vtok.ai/"
+featured: false
+category:
+  - "llm-gateways"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/vtok.ai.ico"
+markdown: "## Overview\n\nVTok is an API gateway with an admin dashboard that sends requests to OpenAI, DeepSeek, Claude, Gemini and other model providers via a shared endpoint.\n\n## Links\n\n- Website: <https://vtok.ai/>\n\nListed under LLM Gateways & Routers, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "ArcBlock"
+description: "MyVibe, from ArcBlock, deploys projects coded with AI through Claude Code. ArcBlock itself develops infrastructure for AI agents, data and software."
+source_url: "https://www.arcblock.io/"
+featured: false
+category:
+  - "app-builders"
+  - "agent-infrastructure"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/arcblock.io.ico"
+markdown: "## Overview\n\nMyVibe, from ArcBlock, deploys projects coded with AI through Claude Code. ArcBlock itself develops infrastructure for AI agents, data and software.\n\n## Links\n\n- Website: <https://www.arcblock.io/>\n\nListed under AI App Builders, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

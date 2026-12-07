@@ -1,0 +1,13 @@
+name: "Studygenie"
+description: "Studygenie converts lecture slides, notes and textbooks into practice quizzes, flashcards and more within seconds, and offers a free try."
+source_url: "https://studygenie.io/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+tags:
+  - "free-trial"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/studygenie.io.ico"
+markdown: "## Overview\n\nStudygenie converts lecture slides, notes and textbooks into practice quizzes, flashcards and more within seconds, and offers a free try.\n\n## Links\n\n- Website: <https://studygenie.io/>\n\nListed under Quizzes & Flashcards, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

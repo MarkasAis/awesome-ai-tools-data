@@ -1,0 +1,11 @@
+name: "MuleSoft Agent Fabric"
+description: "Salesforce MuleSoft product that applies one set of policies to agents, MCP servers, and models without rebuilding or instrumenting them. Proprietary commercial product."
+source_url: "https://www.mulesoft.com/platform/agent-governance"
+featured: false
+category:
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/mulesoft.com.ico"
+markdown: "## Overview\r\n\r\nMuleSoft Agent Fabric is a Salesforce MuleSoft product that applies one set of policies to agents, MCP servers, and models without rebuilding or instrumenting them.\r\n\r\n## Features\r\n\r\n- One set of policies for agents, MCP servers, and models\r\n- No rebuilding or instrumenting required\r\n- Salesforce MuleSoft product\r\n\r\n## Pricing Model\r\n\r\nCommercial/Enterprise pricing.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://www.mulesoft.com/platform/agent-governance\n"
+updated_at: "2026-12-07 19:52"

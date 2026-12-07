@@ -1,0 +1,13 @@
+name: "QR Diffusion"
+description: "QR Diffusion is a free generator that turns ordinary QR codes into artwork using Stable Diffusion and ControlNet, with a guide to making them yourself."
+source_url: "https://qrdiffusion.com/"
+featured: false
+category:
+  - "art-generators"
+  - "image-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/qrdiffusion.com.ico"
+markdown: "## Overview\n\nQR Diffusion is a free generator that turns ordinary QR codes into artwork using Stable Diffusion and ControlNet, with a guide to making them yourself.\n\n## Links\n\n- Website: <https://qrdiffusion.com/>\n\nListed under AI Art Generators, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

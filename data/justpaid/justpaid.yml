@@ -1,0 +1,11 @@
+name: "JustPaid"
+description: "JustPaid handles B2B billing for you, automating invoices, tracking of payments and accounts receivable so finance teams collect faster with less manual work."
+source_url: "https://justpaid.ai/"
+featured: false
+category:
+  - "accounting"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/justpaid.ai.ico"
+markdown: "## Overview\n\nJustPaid handles B2B billing for you, automating invoices, tracking of payments and accounts receivable so finance teams collect faster with less manual work.\n\n## Links\n\n- Website: <https://justpaid.ai/>\n\nListed under Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

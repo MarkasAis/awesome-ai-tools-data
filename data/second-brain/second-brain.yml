@@ -1,0 +1,15 @@
+name: "Second Brain"
+description: "One shared memory that Cursor, Claude, ChatGPT and other MCP tools can all use, stored in your own Cloudflare account. It is free and open source."
+source_url: "https://thesecondbrain.dev/"
+featured: false
+category:
+  - "knowledge-management"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/thesecondbrain.dev.ico"
+markdown: "## Overview\n\nOne shared memory that Cursor, Claude, ChatGPT and other MCP tools can all use, stored in your own Cloudflare account. It is free and open source.\n\n## Links\n\n- Website: <https://thesecondbrain.dev/>\n\nListed under Knowledge Bases, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

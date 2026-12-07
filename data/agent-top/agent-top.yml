@@ -1,0 +1,14 @@
+name: "agent-top"
+description: "agent-top shows all your local coding agent sessions, whether Codex, OpenCode, Gemini CLI or Claude Code, in one htop-like terminal dashboard with token counts, spend and MCP leak detection."
+source_url: "https://agenttop.dev/"
+featured: false
+category:
+  - "developer-tools"
+  - "llmops-observability"
+tags:
+  - "cli"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/agenttop.dev.ico"
+markdown: "## Overview\n\nagent-top shows all your local coding agent sessions, whether Codex, OpenCode, Gemini CLI or Claude Code, in one htop-like terminal dashboard with token counts, spend and MCP leak detection.\n\n## Links\n\n- Website: <https://agenttop.dev/>\n\nListed under Developer Tools, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

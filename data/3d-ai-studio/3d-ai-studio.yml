@@ -1,0 +1,12 @@
+name: "3D AI Studio"
+description: "3D AI Studio generates 3D assets from text or images and offers customization and export options."
+source_url: "https://3daistudio.com/"
+featured: false
+category:
+  - "3d-generators"
+  - "games-game-dev"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/3daistudio.com.ico"
+markdown: "## Overview\n\n3D AI Studio generates 3D assets from text or images and offers customization and export options.\n\n## Links\n\n- Website: <https://3daistudio.com/>\n\nListed under 3D Model Generators, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "AI Disclosure Kit"
+description: "AI Disclosure Kit generates Article 50 disclosure templates for AI transparency notices, helping organizations meet EU AI Act transparency obligations for AI-generated content."
+source_url: "https://disclosekit.com/"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/disclosekit.com.ico"
+markdown: "## Overview\r\n\r\nAI Disclosure Kit is a tool that generates Article 50 disclosure templates for AI transparency notices, supporting organizations in meeting EU AI Act transparency obligations.\r\n\r\n## Features\r\n\r\n- Article 50 disclosure template generation\r\n- AI transparency notices\r\n- Compliance documentation\r\n\r\n## Pricing\r\n\r\nPricing information is not publicly disclosed; visit disclosekit.com for details.\n"
+updated_at: "2026-12-07 19:52"

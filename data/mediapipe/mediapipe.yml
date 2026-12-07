@@ -1,0 +1,12 @@
+name: "MediaPipe"
+description: "MediaPipe is Google's machine learning framework for building live perception features, such as tracking and recognition on camera and video streams."
+source_url: "https://mediapipe.dev/"
+featured: false
+category:
+  - "image-recognition"
+  - "developer-tools"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/mediapipe.dev.ico"
+markdown: "## Overview\n\nMediaPipe is Google's machine learning framework for building live perception features, such as tracking and recognition on camera and video streams.\n\n## Links\n\n- Website: <https://mediapipe.dev/>\n\nListed under Image Recognition & Vision, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

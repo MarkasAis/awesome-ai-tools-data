@@ -1,0 +1,15 @@
+name: "LangChain"
+description: "LangChain is an open-source framework for developing applications powered by large language models. It provides tools for building agents, chains, and retrieval-augmented generation pipelines. It is available under the MIT license."
+source_url: "https://langchain.com/"
+featured: true
+category:
+  - "agent-builders"
+  - "customer-support"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/langchain.com.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://langchain.com/>\r\n- Repository: <https://github.com/langchain-ai/langchain>\r\n\r\nLicense: MIT.\n"
+updated_at: "2026-12-07 19:52"

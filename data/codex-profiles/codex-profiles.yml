@@ -1,0 +1,15 @@
+name: "codex-profiles"
+description: "codex-profiles launches OpenAI's Codex CLI along with ChatGPT Desktop under named, isolated CODEX_HOME profiles, letting you change accounts without copying any auth tokens."
+source_url: "https://github.com/Ducksss/codex-profiles"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "cli"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ncodex-profiles launches OpenAI's Codex CLI along with ChatGPT Desktop under named, isolated CODEX_HOME profiles, letting you change accounts without copying any auth tokens.\n\n## Links\n\n- Repository: <https://github.com/Ducksss/codex-profiles>\n\nLicense: MIT.\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Atis"
+description: "Atis is a support bot for Discord communities. You write a knowledge base, it replies to tickets on its own and only calls in your staff when a person is really required."
+source_url: "https://atisbot.com/"
+featured: false
+category:
+  - "customer-support"
+  - "knowledge-management"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/atisbot.com.ico"
+markdown: "## Overview\n\nAtis is a support bot for Discord communities. You write a knowledge base, it replies to tickets on its own and only calls in your staff when a person is really required.\n\n## Links\n\n- Website: <https://atisbot.com/>\n\nListed under Customer Support, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

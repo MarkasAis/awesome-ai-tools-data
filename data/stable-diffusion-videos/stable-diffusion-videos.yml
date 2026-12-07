@@ -1,0 +1,13 @@
+name: "stable-diffusion-videos"
+description: "This library creates videos by travelling through the latent space of Stable Diffusion, producing smooth transitions between different text prompts."
+source_url: "https://github.com/nateraw/stable-diffusion-videos"
+featured: false
+category:
+  - "text-to-video"
+  - "video-generators"
+tags:
+  - "open-source"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThis library creates videos by travelling through the latent space of Stable Diffusion, producing smooth transitions between different text prompts.\n\n## Links\n\n- Repository: <https://github.com/nateraw/stable-diffusion-videos>\n\nLicense: Apache-2.0.\n\nListed under Text to Video, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

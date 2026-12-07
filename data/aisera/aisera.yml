@@ -1,0 +1,13 @@
+name: "Aisera"
+description: "Aisera is an enterprise AI platform with autonomous agents and generative AI that settles customer and employee requests ahead of ticketing. Automation Anywhere now owns it."
+source_url: "https://www.automationanywhere.com/solutions/aisera"
+featured: false
+category:
+  - "customer-support"
+  - "agent-builders"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/automationanywhere.com.ico"
+markdown: "## Overview\n\nAisera is an enterprise AI platform with autonomous agents and generative AI that settles customer and employee requests ahead of ticketing. Automation Anywhere now owns it.\n\n## Links\n\n- Website: <https://www.automationanywhere.com/solutions/aisera>\n\nListed under Customer Support, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

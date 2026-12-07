@@ -1,0 +1,13 @@
+name: "Claude Cowork"
+description: "Cowork is a Claude app for desktop that acts as an agent through a visual window rather than a terminal, working with files and programs on your own machine."
+source_url: "https://claude.com/download"
+featured: false
+category:
+  - "autonomous-agents"
+  - "productivity-tools"
+tags:
+  - "desktop-app"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/claude.com.ico"
+markdown: "## Overview\n\nCowork is a Claude app for desktop that acts as an agent through a visual window rather than a terminal, working with files and programs on your own machine.\n\n## Links\n\n- Website: <https://claude.com/download>\n\nListed under Autonomous Agents, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

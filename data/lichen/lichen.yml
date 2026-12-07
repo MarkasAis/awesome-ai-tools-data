@@ -1,0 +1,14 @@
+name: "Lichen"
+description: "Lichen is a no-cost Windows app that manages Codex and Claude Code agents as a team, showing what each does and spends, with voice control and quick response even in very long conversations."
+source_url: "https://uselichen.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "autonomous-agents"
+tags:
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/uselichen.com.ico"
+markdown: "## Overview\n\nLichen is a no-cost Windows app that manages Codex and Claude Code agents as a team, showing what each does and spends, with voice control and quick response even in very long conversations.\n\n## Links\n\n- Website: <https://uselichen.com/>\n\nListed under Developer Tools, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

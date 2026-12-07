@@ -1,0 +1,11 @@
+name: "Launchable"
+description: "Launchable uses machine learning to predict which tests are likely to fail and selects a subset to run in CI. It helps development teams reduce test cycle times and focus on high-risk changes."
+source_url: "https://www.cloudbees.com/capabilities/cloudbees-smart-tests"
+featured: false
+category:
+  - "testing-qa"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/cloudbees.com.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://www.launchableinc.com/>\n"
+updated_at: "2026-12-07 19:52"

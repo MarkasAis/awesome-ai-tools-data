@@ -1,0 +1,13 @@
+name: "Aibrary"
+description: "Aibrary converts books and expert material into personalized podcasts and daily learning paths, and answers questions in your own cloned voice."
+source_url: "https://aibrary.ai/"
+featured: false
+category:
+  - "learning-assistants"
+  - "podcast-tools"
+  - "coaching"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/aibrary.ai.ico"
+markdown: "## Overview\n\nAibrary converts books and expert material into personalized podcasts and daily learning paths, and answers questions in your own cloned voice.\n\n## Links\n\n- Website: <https://aibrary.ai/>\n\nListed under Learning Assistants, Podcast Tools, Coaching.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "RLlib"
+description: "Scalable reinforcement learning library, providing distributed RL training and serving capabilities for production AI systems."
+source_url: "https://docs.ray.io/en/latest/rllib/index.html"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.ray.io.ico"
+markdown: "## Overview\r\n\r\nRLlib is a scalable reinforcement learning library, providing distributed RL training and serving capabilities for production AI systems.\r\n\r\n## Features\r\n\r\n- Scalable RL training\r\n- Distributed RL\r\n- Production serving capabilities\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

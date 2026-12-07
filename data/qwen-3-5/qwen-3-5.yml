@@ -1,0 +1,12 @@
+name: "Qwen 3.5"
+description: "Qwen 3.5 is a large open-weight model built as a native multimodal agent. It mixes sparse mixture-of-experts with linear attention and supports long-context reasoning, tool use and multilingual tasks."
+source_url: "https://github.com/QwenLM"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nQwen 3.5 is a large-scale open-weight model designed as a native multimodal agent, combining vision and language capabilities within a unified architecture. It uses a hybrid design that mixes sparse mixture-of-experts with linear attention mechanisms to improve efficiency while maintaining strong performance. The model is trained on large multimodal datasets and supports long-context reasoning, tool use, and multilingual tasks.\r\n\r\n## Features\r\n\r\n- Hybrid MoE architecture: Combines sparse mixture-of-experts with linear attention to balance performance and inference efficiency\r\n- Native multimodality: Integrates text and visual inputs through early fusion for cross-modal reasoning\r\n- Large context window: Supports up to 1M tokens for long documents, conversations, and video inputs\r\n- Agentic tool use: Includes built-in support for tool calling, search, and code execution within workflows\r\n- Expanded multilingual support: Covers over 200 languages and dialects for global use cases\r\n- Efficient inference design: Activates a small subset of parameters per request to reduce compute cost while maintaining capability\r\n\r\n## Pricing\r\n\r\nFree and open-source under the Apache 2.0 license (open variants).\n"
+updated_at: "2026-12-07 19:52"

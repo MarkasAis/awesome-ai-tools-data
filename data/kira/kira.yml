@@ -1,0 +1,13 @@
+name: "Kira"
+description: "Education platform for teachers to build courses, check mastery and give students targeted help, usable beside existing tools or as a full teaching setup."
+source_url: "https://kira-learning.com/"
+featured: false
+category:
+  - "learning-assistants"
+  - "courses-tutorials"
+  - "quizzes-flashcards"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/kira-learning.com.ico"
+markdown: "## Overview\n\nEducation platform for teachers to build courses, check mastery and give students targeted help, usable beside existing tools or as a full teaching setup.\n\n## Links\n\n- Website: <https://kira-learning.com/>\n\nListed under Learning Assistants, Courses & Tutorials, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

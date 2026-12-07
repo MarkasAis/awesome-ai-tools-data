@@ -1,0 +1,12 @@
+name: "EOSDA"
+description: "EOS Data Analytics turns raw satellite imagery into AI-driven analytics and visualization, including crop monitoring and geospatial insight for industries."
+source_url: "https://eos.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "image-recognition"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/eos.com.ico"
+markdown: "## Overview\n\nEOS Data Analytics turns raw satellite imagery into AI-driven analytics and visualization, including crop monitoring and geospatial insight for industries.\n\n## Links\n\n- Website: <https://eos.com/>\n\nListed under Data Analysis & BI, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Crab Code"
+description: "Crab Code is a Rust-built agentic coding CLI that plans and carries out tasks with whichever LLM provider you choose, while staying compatible with existing Claude Code workflows."
+source_url: "https://github.com/lingcoder/crab-code"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCrab Code is a Rust-built agentic coding CLI that plans and carries out tasks with whichever LLM provider you choose, while staying compatible with existing Claude Code workflows.\n\n## Links\n\n- Repository: <https://github.com/lingcoder/crab-code>\n\nLicense: MIT.\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

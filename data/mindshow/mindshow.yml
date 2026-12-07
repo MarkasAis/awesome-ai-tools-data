@@ -1,0 +1,11 @@
+name: "MindShow"
+description: "MindShow takes text and lays it out as professionally styled slides, sparing you most of the manual formatting in a presentation."
+source_url: "https://mindshow.fun/"
+featured: false
+category:
+  - "presentations"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/mindshow.fun.ico"
+markdown: "## Overview\n\nMindShow takes text and lays it out as professionally styled slides, sparing you most of the manual formatting in a presentation.\n\n## Links\n\n- Website: <https://mindshow.fun/>\n\nListed under Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

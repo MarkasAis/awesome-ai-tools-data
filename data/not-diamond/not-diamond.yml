@@ -1,0 +1,15 @@
+name: "Not Diamond"
+description: "Not Diamond is an AI model router that automatically selects the best LLM for each query using a meta-model trained on human preferences. It offers a unified API with intelligent routing, fallbacks, and cost optimization for developers seeking optimal model performance per task."
+source_url: "https://www.notdiamond.ai/"
+featured: false
+category:
+  - "llms"
+  - "developer-tools"
+  - "llm-gateways"
+tags:
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/notdiamond.ai.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://www.notdiamond.ai/>\n"
+updated_at: "2026-12-07 19:52"

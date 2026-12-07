@@ -1,0 +1,12 @@
+name: "Doclime"
+description: "Import files into Doclime, ask questions about them and get answers that cite the passages in your own documents."
+source_url: "https://doclime.com/"
+featured: false
+category:
+  - "pdf-tools"
+  - "document-extraction"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/doclime.com.ico"
+markdown: "## Overview\n\nImport files into Doclime, ask questions about them and get answers that cite the passages in your own documents.\n\n## Links\n\n- Website: <https://doclime.com/>\n\nListed under PDF Tools, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

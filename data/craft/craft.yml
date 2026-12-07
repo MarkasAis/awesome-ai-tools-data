@@ -1,0 +1,14 @@
+name: "Craft"
+description: "Craft is a notes, tasks and docs app that syncs across devices, with a free tier and premium features."
+source_url: "https://craft.do/"
+featured: false
+category:
+  - "note-taking"
+  - "document-assistants"
+  - "productivity-tools"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/craft.do.ico"
+markdown: "## Overview\n\nCraft is a notes, tasks and docs app that syncs across devices, with a free tier and premium features.\n\n## Links\n\n- Website: <https://craft.do/>\n\nListed under Notes, Document Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Evir"
+description: "Evir is a personal AI agent that works locally first and plugs into whichever model providers you pick."
+source_url: "https://github.com/z-Zihan/Evir"
+featured: false
+category:
+  - "personal-assistants"
+tags:
+  - "open-source"
+  - "local"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nEvir is a personal AI agent that works locally first and plugs into whichever model providers you pick.\n\n## Links\n\n- Repository: <https://github.com/z-Zihan/Evir>\n\nLicense: MIT.\n\nListed under Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

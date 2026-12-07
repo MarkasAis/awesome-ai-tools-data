@@ -1,0 +1,13 @@
+name: "JobWizard"
+description: "JobWizard is a Chrome extension that autofills applications with AI, drafts custom answers and cover letters, explains job descriptions and tracks each role."
+source_url: "https://jobwizard.ai/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+tags:
+  - "browser-extension"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/jobwizard.ai.ico"
+markdown: "## Overview\n\nJobWizard is a Chrome extension that autofills applications with AI, drafts custom answers and cover letters, explains job descriptions and tracks each role.\n\n## Links\n\n- Website: <https://jobwizard.ai/>\n\nListed under Job Search, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

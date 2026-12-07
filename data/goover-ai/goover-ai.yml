@@ -1,0 +1,12 @@
+name: "Goover AI"
+description: "Goover is a Korean-language platform that gathers the experience of using and building AI in one place."
+source_url: "https://goover.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "knowledge-management"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/goover.ai.ico"
+markdown: "## Overview\n\nGoover is a Korean-language platform that gathers the experience of using and building AI in one place.\n\n## Links\n\n- Website: <https://goover.ai/>\n\nListed under Research Tools, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

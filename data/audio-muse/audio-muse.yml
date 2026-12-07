@@ -1,0 +1,13 @@
+name: "Audio Muse"
+description: "AudioMuse is a browser-based audio toolkit for editing, mixing, mastering, noise reduction and vocal separation, plus music generation, for podcasts, music and video."
+source_url: "https://audiomuse.ai/"
+featured: false
+category:
+  - "audio-editing"
+  - "music-generators"
+  - "podcast-tools"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/audiomuse.ai.ico"
+markdown: "## Overview\n\nAudioMuse is a browser-based audio toolkit for editing, mixing, mastering, noise reduction and vocal separation, plus music generation, for podcasts, music and video.\n\n## Links\n\n- Website: <https://audiomuse.ai/>\n\nListed under Audio Editing & Enhancement, Music Generators, Podcast Tools.\n"
+updated_at: "2026-12-07 19:52"

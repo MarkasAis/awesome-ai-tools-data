@@ -1,0 +1,12 @@
+name: "BeatViz"
+description: "BeatViz helps musicians produce full tracks and matching music videos from simple prompts, with visuals synced to the beat and no studio gear required."
+source_url: "https://beatviz.ai/"
+featured: false
+category:
+  - "music-generators"
+  - "video-generators"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/beatviz.ai.ico"
+markdown: "## Overview\n\nBeatViz helps musicians produce full tracks and matching music videos from simple prompts, with visuals synced to the beat and no studio gear required.\n\n## Links\n\n- Website: <https://beatviz.ai/>\n\nListed under Music Generators, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

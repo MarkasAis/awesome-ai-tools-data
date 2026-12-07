@@ -1,0 +1,14 @@
+name: "camelAI"
+description: "camelAI runs camelRun, an open-source place to host AI agents, along with camelBot for building Discord bots and a free coding assistant."
+source_url: "https://camelai.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "chatbot-builders"
+  - "code-assistants"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/camelai.com.ico"
+markdown: "## Overview\n\ncamelAI runs camelRun, an open-source place to host AI agents, along with camelBot for building Discord bots and a free coding assistant.\n\n## Links\n\n- Website: <https://camelai.com/>\n\nListed under Agent Infrastructure, Chatbot Builders, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

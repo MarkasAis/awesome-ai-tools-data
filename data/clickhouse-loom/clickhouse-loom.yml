@@ -1,0 +1,15 @@
+name: "ClickHouse Loom"
+description: "ClickHouse Loom is a self-hosted MCP server that gives AI agents shared long-term memory, searchable documents and a code index showing definitions, callers and impact of changes, backed by ClickHouse."
+source_url: "https://github.com/ClickHouse/loom"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "plugin"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nClickHouse Loom is a self-hosted MCP server that gives AI agents shared long-term memory, searchable documents and a code index showing definitions, callers and impact of changes, backed by ClickHouse.\n\n## Links\n\n- Repository: <https://github.com/ClickHouse/loom>\n\nLicense: Apache-2.0.\n\nListed under Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

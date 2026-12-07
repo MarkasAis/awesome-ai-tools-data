@@ -1,0 +1,12 @@
+name: "Deep Reinforcement Learning Course"
+description: "A Hugging Face course that teaches deep reinforcement learning, from the first concepts onward."
+source_url: "https://huggingface.co/deep-rl-course/unit0/introduction?fw=pt"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nA Hugging Face course that teaches deep reinforcement learning, from the first concepts onward.\n\n## Links\n\n- Website: <https://huggingface.co/deep-rl-course/unit0/introduction?fw=pt>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

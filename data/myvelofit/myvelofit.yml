@@ -1,0 +1,13 @@
+name: "MyVeloFit"
+description: "MyVeloFit gives cyclists a personalized bike fit by analyzing video of them riding along with a mobility assessment, all done online."
+source_url: "https://myvelofit.com/"
+featured: false
+category:
+  - "sports-fitness"
+  - "image-recognition"
+  - "coaching"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/myvelofit.com.ico"
+markdown: "## Overview\n\nMyVeloFit gives cyclists a personalized bike fit by analyzing video of them riding along with a mobility assessment, all done online.\n\n## Links\n\n- Website: <https://myvelofit.com/>\n\nListed under Sports & Fitness, Image Recognition & Vision, Coaching.\n"
+updated_at: "2026-12-07 19:52"

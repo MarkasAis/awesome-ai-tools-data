@@ -1,0 +1,12 @@
+name: "JSONPlaceholder"
+description: "JSONPlaceholder provides free REST API endpoints that return fake JSON data, useful for prototyping and testing front-end applications. The source code is available for running the server locally."
+source_url: "https://jsonplaceholder.typicode.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/jsonplaceholder.typicode.com.ico"
+markdown: "## Overview\r\n\r\nJSONPlaceholder is a free online REST API service that returns fake JSON data. It is commonly used for prototyping, testing front-end applications, and learning REST API consumption without needing a real backend.\r\n\r\n## Features\r\n\r\n- Free REST API endpoints returning fake JSON data\r\n- Useful for prototyping and front-end testing\r\n- Source code available to run the server locally\r\n- No authentication required\r\n\r\n## Pricing\r\n\r\nFree to use.\n"
+updated_at: "2026-12-07 19:52"

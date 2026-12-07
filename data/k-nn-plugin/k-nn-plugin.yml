@@ -1,0 +1,12 @@
+name: "k-NN plugin"
+description: "An OpenSearch plugin that expands its capabilities with the custom `knn_vector` data type, enabling storage of embeddings and providing methods for k-NN similarity searches, including Approximate k-NN, Script Score k-NN, and Painless extensions."
+source_url: "https://github.com/opensearch-project/k-NN"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# k-NN plugin\r\n\r\nThe k-NN plugin enhances OpenSearch by introducing a custom `knn_vector` data type. This enables the storage of vector embeddings and provides reliable methods for performing k-nearest neighbors (k-NN) similarity searches.\r\n\r\n## Features\r\n\r\n*   **Custom Data Type**: Integrates the `knn_vector` data type into OpenSearch.\r\n*   **Embedding Storage**: Facilitates the storage of vector embeddings.\r\n*   **k-NN Similarity Searches**: Offers methods for conducting k-NN similarity searches.\r\n*   **Approximate k-NN**: Supports Approximate k-NN search capabilities.\r\n*   **Script Score k-NN**: Includes functionality for Script Score k-NN.\r\n*   **Painless Extensions**: Provides Painless extensions to enhance search operations.\r\n\r\n## Pricing\r\n\r\nPricing information is not available.\r\n\r\n## License\r\n\r\nLicense information is available, but specific details are not provided in the content. As an OpenSearch project plugin, it is typically open-source.\n"
+updated_at: "2026-12-07 19:52"

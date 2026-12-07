@@ -1,0 +1,14 @@
+name: "Task Master"
+description: "Task Master is an AI task management system that fits into editors like Cursor, Lovable, Windsurf and Roo, helping developers split a project into tasks the AI then works through."
+source_url: "https://github.com/eyaltoledano/claude-task-master"
+featured: false
+category:
+  - "project-management"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTask Master is an AI task management system that fits into editors like Cursor, Lovable, Windsurf and Roo, helping developers split a project into tasks the AI then works through.\n\n## Links\n\n- Repository: <https://github.com/eyaltoledano/claude-task-master>\n\nListed under Project Management, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

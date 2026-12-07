@@ -1,0 +1,12 @@
+name: "Notamify"
+description: "Notamify condenses complicated NOTAMs into clear briefings for pilots, with real-time updates to speed up preflight planning."
+source_url: "https://notamify.com/"
+featured: false
+category:
+  - "summarizers"
+  - "productivity-tools"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/notamify.com.ico"
+markdown: "## Overview\n\nNotamify condenses complicated NOTAMs into clear briefings for pilots, with real-time updates to speed up preflight planning.\n\n## Links\n\n- Website: <https://notamify.com/>\n\nListed under Summarizers, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

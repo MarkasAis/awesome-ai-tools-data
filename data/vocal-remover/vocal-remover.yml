@@ -1,0 +1,12 @@
+name: "Vocal Remover"
+description: "Vocal Remover strips the singing out of a song and leaves the backing music, which is useful for karaoke, instrumentals, acapellas and remixes."
+source_url: "https://vocalremover.com/"
+featured: false
+category:
+  - "audio-editing"
+  - "music-generators"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/vocalremover.com.ico"
+markdown: "## Overview\n\nVocal Remover strips the singing out of a song and leaves the backing music, which is useful for karaoke, instrumentals, acapellas and remixes.\n\n## Links\n\n- Website: <https://vocalremover.com/>\n\nListed under Audio Editing & Enhancement, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "美图云修"
+description: "美图云修 is a cloud retouching service for commercial photographers, able to process large batches of photos at once."
+source_url: "https://yunxiu.meitu.com/"
+featured: false
+category:
+  - "photo-editors"
+  - "image-enhancers"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/yunxiu.meitu.com.ico"
+markdown: "## Overview\n\n美图云修 is a cloud retouching service for commercial photographers, able to process large batches of photos at once.\n\n## Links\n\n- Website: <https://yunxiu.meitu.com/>\n\nListed under AI Photo Editors, Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

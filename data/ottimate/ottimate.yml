@@ -1,0 +1,13 @@
+name: "Ottimate"
+description: "Ottimate automates accounts payable for finance teams, handling invoices from capture through payment with ERP integrations to cut processing time and cost."
+source_url: "https://ottimate.com/"
+featured: false
+category:
+  - "accounting"
+  - "document-extraction"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/ottimate.com.ico"
+markdown: "## Overview\n\nOttimate automates accounts payable for finance teams, handling invoices from capture through payment with ERP integrations to cut processing time and cost.\n\n## Links\n\n- Website: <https://ottimate.com/>\n\nListed under Accounting & Bookkeeping, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

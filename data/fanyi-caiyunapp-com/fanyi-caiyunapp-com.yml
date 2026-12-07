@@ -1,0 +1,14 @@
+name: "彩云小译"
+description: "彩云小译 translates text, documents and web pages using AI, with a browser extension, side-by-side bilingual view and a custom terminology list."
+source_url: "https://fanyi.caiyunapp.com/"
+featured: false
+category:
+  - "translation"
+  - "image-translators"
+  - "voice-translation"
+tags:
+  - "browser-extension"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/fanyi.caiyunapp.com.ico"
+markdown: "## Overview\n\n彩云小译 translates text, documents and web pages using AI, with a browser extension, side-by-side bilingual view and a custom terminology list.\n\n## Links\n\n- Website: <https://fanyi.caiyunapp.com/>\n\nListed under Translation, Image Translators, Voice Translation.\n"
+updated_at: "2026-12-07 19:52"

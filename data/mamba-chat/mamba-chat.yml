@@ -1,0 +1,13 @@
+name: "Mamba-Chat"
+description: "Mamba-Chat is a chat language model built on the state-space architecture instead of a standard transformer, released with open code."
+source_url: "https://github.com/midrender/mamba-chat"
+featured: false
+category:
+  - "open-source-models"
+  - "llms"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMamba-Chat is a chat language model built on the state-space architecture instead of a standard transformer, released with open code.\n\n## Links\n\n- Repository: <https://github.com/midrender/mamba-chat>\n\nLicense: Apache-2.0.\n\nListed under Open-Source Models, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Forgeo"
+description: "Forgeo works like a scheduled software factory: keep a simple JSON backlog, and it runs your coding agent on every task, commits straight to main and refactors when idle, without branches or PRs."
+source_url: "https://github.com/lucaGazzola/forgeo"
+featured: false
+category:
+  - "autonomous-agents"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nForgeo works like a scheduled software factory: keep a simple JSON backlog, and it runs your coding agent on every task, commits straight to main and refactors when idle, without branches or PRs.\n\n## Links\n\n- Repository: <https://github.com/lucaGazzola/forgeo>\n\nLicense: MIT.\n\nListed under Autonomous Agents, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

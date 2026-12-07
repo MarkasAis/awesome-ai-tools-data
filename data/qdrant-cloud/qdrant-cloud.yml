@@ -1,0 +1,11 @@
+name: "Qdrant Cloud"
+description: "Cloud-hosted Rust-based vector search engine with filtered ANN"
+source_url: "https://qdrant.tech/cloud"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/qdrant.tech.ico"
+markdown: "## Overview\r\n\r\nManaged cloud vector database with free 1GB tier.\r\n\r\n## Features\r\n\r\n- Filtered ANN (HNSW)\r\n- Payload filtering\r\n- Multi-modal support\r\n- Disk-persistent\r\n- Serverless auto-scaling\r\n- High QPS\r\n\r\n## Use Cases\r\n\r\n- Real-time recommendations\r\n- Semantic search\r\n\r\n## Comparisons\r\n\r\n- Lighter, Rust perf vs Weaviate\r\n- Open-source alt vs Pinecone\r\n\r\n## Pricing\r\n\r\n- Free: 1GB forever\r\n- Paid: Pay-per-use from $0.014/hour\n"
+updated_at: "2026-12-07 19:52"

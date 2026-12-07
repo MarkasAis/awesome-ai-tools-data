@@ -1,0 +1,16 @@
+name: "Octoparse AI"
+description: "Octoparse AI is a no-code desktop tool for automating routine tasks and building scraping bots, free to begin and needing no programming."
+source_url: "https://octoparse.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "web-scraping"
+  - "no-code-low-code"
+tags:
+  - "free-plan"
+  - "no-code"
+  - "desktop-app"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/octoparse.ai.ico"
+markdown: "## Overview\n\nOctoparse AI is a no-code desktop tool for automating routine tasks and building scraping bots, free to begin and needing no programming.\n\n## Links\n\n- Website: <https://octoparse.ai/>\n\nListed under Workflow Automation, Web Scraping & Data Extraction, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

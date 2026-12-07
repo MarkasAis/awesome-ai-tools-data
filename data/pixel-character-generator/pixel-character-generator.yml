@@ -1,0 +1,13 @@
+name: "Pixel Character Generator"
+description: "This 2020 project trains GANs and autoencoders to produce 64 by 64 pixel retro game characters, and comes bundled with the TinyHero dataset."
+source_url: "https://github.com/AgaMiko/pixel_character_generator"
+featured: false
+category:
+  - "pixel-art"
+  - "games-game-dev"
+tags:
+  - "open-source"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThis 2020 project trains GANs and autoencoders to produce 64 by 64 pixel retro game characters, and comes bundled with the TinyHero dataset.\n\n## Links\n\n- Repository: <https://github.com/AgaMiko/pixel_character_generator>\n\nListed under Pixel Art, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

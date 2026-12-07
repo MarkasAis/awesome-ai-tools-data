@@ -1,0 +1,12 @@
+name: "Prompt Evaluator"
+description: "A web tool for checking the quality of prompts and workflows: evaluate, compare and audit the outputs that AI prompts produce."
+source_url: "https://prompt-evaluator.vercel.app/"
+featured: false
+category:
+  - "llmops-observability"
+  - "prompt-tools"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/prompt-evaluator.vercel.app.ico"
+markdown: "## Overview\n\nA web tool for checking the quality of prompts and workflows: evaluate, compare and audit the outputs that AI prompts produce.\n\n## Links\n\n- Website: <https://prompt-evaluator.vercel.app/>\n\nListed under LLM Ops & Evaluation, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

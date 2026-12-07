@@ -1,0 +1,14 @@
+name: "Imandra"
+description: "Imandra builds AI tools on formal verification and automated reasoning, aiming to make the algorithms you write safe, explainable and fair."
+source_url: "https://imandra.ai/"
+featured: false
+category:
+  - "testing-qa"
+  - "developer-tools"
+  - "ai-security"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/imandra.ai.ico"
+markdown: "## Overview\n\nImandra builds AI tools on formal verification and automated reasoning, aiming to make the algorithms you write safe, explainable and fair.\n\n## Links\n\n- Website: <https://imandra.ai/>\n\nListed under Testing & QA, Developer Tools, AI Security.\n"
+updated_at: "2026-12-07 19:52"

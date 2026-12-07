@@ -1,0 +1,11 @@
+name: "Bigjpg"
+description: "Bigjpg enlarges images with deep convolutional neural networks while keeping quality, aimed at anime artwork and also usable for regular photos."
+source_url: "https://bigjpg.com/"
+featured: false
+category:
+  - "image-enhancers"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/bigjpg.com.ico"
+markdown: "## Overview\n\nBigjpg enlarges images with deep convolutional neural networks while keeping quality, aimed at anime artwork and also usable for regular photos.\n\n## Links\n\n- Website: <https://bigjpg.com/>\n\nListed under Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

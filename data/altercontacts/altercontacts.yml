@@ -1,0 +1,13 @@
+name: "AlterContacts"
+description: "AlterContacts is an assistant for advisors whose business depends on clients: talk to it once a meeting ends and it files the conversation, flags clients needing contact and drafts a next step for approval."
+source_url: "https://altercontacts.ai/"
+featured: false
+category:
+  - "crm"
+  - "meeting-assistants"
+  - "note-taking"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/altercontacts.ai.ico"
+markdown: "## Overview\n\nAlterContacts is an assistant for advisors whose business depends on clients: talk to it once a meeting ends and it files the conversation, flags clients needing contact and drafts a next step for approval.\n\n## Links\n\n- Website: <https://altercontacts.ai/>\n\nListed under CRM, Meeting Assistants, Notes.\n"
+updated_at: "2026-12-07 19:52"

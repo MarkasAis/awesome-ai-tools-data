@@ -1,0 +1,13 @@
+name: "Motion"
+description: "Motion is a work app that applies AI to projects, tasks, calendar, meetings, docs, notes and reports, including automatic task scheduling."
+source_url: "https://usemotion.com/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "productivity-tools"
+  - "project-management"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/usemotion.com.ico"
+markdown: "## Overview\n\nMotion is a work app that applies AI to projects, tasks, calendar, meetings, docs, notes and reports, including automatic task scheduling.\n\n## Links\n\n- Website: <https://usemotion.com/>\n\nListed under Calendar & Scheduling, Productivity Tools, Project Management.\n"
+updated_at: "2026-12-07 19:52"

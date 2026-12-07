@@ -1,0 +1,12 @@
+name: "DiffRhythm"
+description: "DiffRhythm writes full songs with vocals and backing music from lyrics and a style prompt, using a latent diffusion model. Free to use."
+source_url: "https://diffrhythm.ai/"
+featured: false
+category:
+  - "music-generators"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/diffrhythm.ai.ico"
+markdown: "## Overview\n\nDiffRhythm writes full songs with vocals and backing music from lyrics and a style prompt, using a latent diffusion model. Free to use.\n\n## Links\n\n- Website: <https://diffrhythm.ai/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

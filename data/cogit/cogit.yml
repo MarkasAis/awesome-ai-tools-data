@@ -1,0 +1,15 @@
+name: "cogit"
+description: "cogit stores the decisions and dropped options behind each code change made with Claude Code, links them to the commits, and answers why a particular line exists. It is an open-source plugin and CLI."
+source_url: "https://github.com/erensrtky/cogit"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ncogit stores the decisions and dropped options behind each code change made with Claude Code, links them to the commits, and answers why a particular line exists. It is an open-source plugin and CLI.\n\n## Links\n\n- Repository: <https://github.com/erensrtky/cogit>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

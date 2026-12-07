@@ -1,0 +1,13 @@
+name: "Photify AI"
+description: "Photify AI generates varied looks from a single uploaded photo, such as new hairstyles, outfits and settings."
+source_url: "https://photify.ai/"
+featured: false
+category:
+  - "avatar-generators"
+  - "image-generators"
+  - "fashion-try-on"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/photify.ai.ico"
+markdown: "## Overview\n\nPhotify AI generates varied looks from a single uploaded photo, such as new hairstyles, outfits and settings.\n\n## Links\n\n- Website: <https://photify.ai/>\n\nListed under Avatars & Headshots, AI Image Generators, Fashion & Virtual Try-On.\n"
+updated_at: "2026-12-07 19:52"

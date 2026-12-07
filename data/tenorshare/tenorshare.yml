@@ -1,0 +1,13 @@
+name: "Tenorshare"
+description: "Tenorshare sells software for repairing iOS and Windows systems, recovering data, moving files between phones and unlocking devices, plus AI-assisted PDF editing."
+source_url: "https://tenorshare.com/"
+featured: false
+category:
+  - "pdf-tools"
+  - "document-assistants"
+tags:
+  - "desktop-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/tenorshare.com.ico"
+markdown: "## Overview\n\nTenorshare sells software for repairing iOS and Windows systems, recovering data, moving files between phones and unlocking devices, plus AI-assisted PDF editing.\n\n## Links\n\n- Website: <https://tenorshare.com/>\n\nListed under PDF Tools, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

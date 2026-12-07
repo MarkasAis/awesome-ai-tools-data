@@ -1,0 +1,16 @@
+name: "Ringside"
+description: "Ringside is a free open-source widget showing Codex and Claude Code limits and reset times at a glance, reading local usage logs instead of asking for a login."
+source_url: "https://github.com/KNIGHT-AI-AV/ringside"
+featured: false
+category:
+  - "llmops-observability"
+  - "productivity-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nRingside is a free open-source widget showing Codex and Claude Code limits and reset times at a glance, reading local usage logs instead of asking for a login.\n\n## Links\n\n- Repository: <https://github.com/KNIGHT-AI-AV/ringside>\n\nLicense: MIT.\n\nListed under LLM Ops & Evaluation, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

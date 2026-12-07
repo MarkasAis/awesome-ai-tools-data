@@ -1,0 +1,14 @@
+name: "Maestro Labs"
+description: "Maestro Labs makes Microsoft 365 tools that draft emails, take notes in meetings and manage calendars without switching tabs."
+source_url: "https://maestrolabs.com/"
+featured: false
+category:
+  - "email-assistants"
+  - "meeting-assistants"
+  - "productivity-tools"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/maestrolabs.com.ico"
+markdown: "## Overview\n\nMaestro Labs makes Microsoft 365 tools that draft emails, take notes in meetings and manage calendars without switching tabs.\n\n## Links\n\n- Website: <https://maestrolabs.com/>\n\nListed under Email Assistants, Meeting Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

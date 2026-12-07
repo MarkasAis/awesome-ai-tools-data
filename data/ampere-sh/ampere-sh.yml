@@ -1,0 +1,12 @@
+name: "Ampere.sh"
+description: "Managed hosting for OpenClaw agents that deploys a working AI assistant in about a minute, with no SSH, Docker or server setup."
+source_url: "https://ampere.sh/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "devops-cloud"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ampere.sh.ico"
+markdown: "## Overview\n\nManaged hosting for OpenClaw agents that deploys a working AI assistant in about a minute, with no SSH, Docker or server setup.\n\n## Links\n\n- Website: <https://ampere.sh/>\n\nListed under Agent Infrastructure, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

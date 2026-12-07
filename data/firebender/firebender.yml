@@ -1,0 +1,13 @@
+name: "Firebender"
+description: "Firebender was a coding agent delivered as an IDE plugin; the company ended the product on October 31, 2026, and its site now carries shutdown and support information."
+source_url: "https://firebender.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/firebender.com.ico"
+markdown: "## Overview\n\nFirebender was a coding agent delivered as an IDE plugin; the company ended the product on October 31, 2026, and its site now carries shutdown and support information.\n\n## Links\n\n- Website: <https://firebender.com/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Milvus"
+description: "Milvus is an open-source, distributed vector database for similarity search over very large datasets, with HNSW and IVF indexes and hybrid search. It suits RAG pipelines, recommendations and AI agents."
+source_url: "https://milvus.io/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "knowledge-management"
+  - "vector-databases"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/milvus.io.ico"
+markdown: "## Overview\r\n\r\nMilvus is an open-source vector database for massive-scale vector data.\r\n\r\n## Features\r\n\r\n- GPU acceleration\r\n- Distributed querying\r\n- Efficient indexing: IVF, HNSW, PQ\r\n- Scalability with efficient index storage and shard management\r\n- Native support for Python, Java, Go, etc.\r\n- Integration with Kafka\r\n- Real-time updates, hybrid search, rich metadata handling\r\n\r\n## Pricing\r\n\r\nCost-effective for on-premise use as open-source; large-scale deployments may require substantial resources.\n"
+updated_at: "2026-12-07 19:52"

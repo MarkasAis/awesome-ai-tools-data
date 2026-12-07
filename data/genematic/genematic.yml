@@ -1,0 +1,14 @@
+name: "Genematic"
+description: "Genematic converts a single image into a cinematic clip aimed at Reels, Shorts and TikTok, drawing on ready-made scenarios and several video models, so writing prompts is not required."
+source_url: "https://genematic.ai/"
+featured: false
+category:
+  - "image-to-video"
+  - "video-generators"
+  - "social-media"
+tags:
+  - "free-trial"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/genematic.ai.ico"
+markdown: "## Overview\n\nGenematic converts a single image into a cinematic clip aimed at Reels, Shorts and TikTok, drawing on ready-made scenarios and several video models, so writing prompts is not required.\n\n## Links\n\n- Website: <https://genematic.ai/>\n\nListed under Image to Video, AI Video Generators, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

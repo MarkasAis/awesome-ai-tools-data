@@ -1,0 +1,12 @@
+name: "ruvector-nervous-system"
+description: "ruvector-nervous-system is a Rust crate implementing spiking neural networks with BTSP learning and EWC plasticity for neuromorphic vector processing, meant for integration into vector databases and real-time AI systems."
+source_url: "https://crates.io/crates/ruvector-nervous-system"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nSpiking neural networks (SNNs) crate with Behavioral Time-Scale Synaptic Plasticity (BTSP) learning and Elastic Weight Consolidation (EWC) plasticity.\r\n\r\n## Features\r\n\r\n- Spiking Neural Networks (SNNs) for 10-50x energy efficiency over ANNs\r\n- BTSP for rapid adaptation\r\n- EWC for plasticity preservation\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

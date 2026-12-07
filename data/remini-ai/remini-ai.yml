@@ -1,0 +1,13 @@
+name: "Remini AI"
+description: "Remini is a web tool that sharpens and restores photos, and also handles video, bringing detail back to blurry or old images."
+source_url: "https://remini.ai/"
+featured: false
+category:
+  - "image-enhancers"
+  - "photo-restoration"
+  - "video-enhancers"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/remini.ai.ico"
+markdown: "## Overview\n\nRemini is a web tool that sharpens and restores photos, and also handles video, bringing detail back to blurry or old images.\n\n## Links\n\n- Website: <https://remini.ai/>\n\nListed under Image Upscalers & Enhancers, Photo Restoration, Video Enhancers.\n"
+updated_at: "2026-12-07 19:52"

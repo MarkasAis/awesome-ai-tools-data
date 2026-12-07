@@ -1,0 +1,13 @@
+name: "GitAgent"
+description: "GitAgent is an open, framework-neutral standard where AI agents are defined, versioned and run natively in git, working with Claude, OpenAI, CrewAI and Lyzr."
+source_url: "https://gitagent.sh/"
+featured: false
+category:
+  - "agent-builders"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/gitagent.sh.ico"
+markdown: "## Overview\n\nGitAgent is an open, framework-neutral standard where AI agents are defined, versioned and run natively in git, working with Claude, OpenAI, CrewAI and Lyzr.\n\n## Links\n\n- Website: <https://gitagent.sh/>\n\nListed under Agent Builders & Frameworks, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

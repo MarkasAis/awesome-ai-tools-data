@@ -1,0 +1,13 @@
+name: "Securiti AI Governance"
+description: "Securiti AI Governance helps organizations discover AI systems, assess risk, and comply with AI regulations. It operates within Securiti's data command center platform. Pricing is enterprise paid."
+source_url: "https://securiti.ai/solutions/ai-governance"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "enterprise"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/securiti.ai.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://securiti.ai/solutions/ai-governance>\n"
+updated_at: "2026-12-07 19:52"

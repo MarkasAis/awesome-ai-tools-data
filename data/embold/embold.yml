@@ -1,0 +1,11 @@
+name: "Embold"
+description: "Embold is a static analysis platform that helps development teams stop technical debt by catching vulnerabilities, anti-patterns and smelly code automatically before they ship."
+source_url: "https://embold.io/"
+featured: false
+category:
+  - "code-review"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/embold.io.ico"
+markdown: "## Overview\n\nEmbold is a static analysis platform that helps development teams stop technical debt by catching vulnerabilities, anti-patterns and smelly code automatically before they ship.\n\n## Links\n\n- Website: <https://embold.io/>\n\nListed under Code Review.\n"
+updated_at: "2026-12-07 19:52"

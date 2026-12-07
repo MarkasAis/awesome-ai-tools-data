@@ -1,0 +1,13 @@
+name: "Tenter"
+description: "Tenter is a free Mac app for Claude Code and Codex in which a single task can cover several repositories, each with its own worktree, branch and pull request, while tasks proceed side by side."
+source_url: "https://tenter.build/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/tenter.build.ico"
+markdown: "## Overview\n\nTenter is a free Mac app for Claude Code and Codex in which a single task can cover several repositories, each with its own worktree, branch and pull request, while tasks proceed side by side.\n\n## Links\n\n- Website: <https://tenter.build/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

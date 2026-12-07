@@ -1,0 +1,15 @@
+name: "ReadPartner"
+description: "ReadPartner monitors traditional news and social platforms for businesses, with trend analysis and AI summaries that help PR, marketing and executive teams decide faster."
+source_url: "https://readpartner.com/"
+featured: false
+category:
+  - "summarizers"
+  - "research-tools"
+  - "marketing-analytics"
+tags:
+  - "enterprise"
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/readpartner.com.ico"
+markdown: "## Overview\n\nReadPartner monitors traditional news and social platforms for businesses, with trend analysis and AI summaries that help PR, marketing and executive teams decide faster.\n\n## Links\n\n- Website: <https://readpartner.com/>\n\nListed under Summarizers, Research Tools, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

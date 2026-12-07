@@ -1,0 +1,14 @@
+name: "Devpod"
+description: "Open-source tool for creating reproducible development environments in any cloud or local infrastructure using dev containers. Provides CLI and UI for managing remote development backends."
+source_url: "https://devpod.sh/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/devpod.sh.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://devpod.sh/>\r\n- Repository: <https://github.com/loft-sh/devpod>\r\n\r\nLicense: Apache 2.0.\n"
+updated_at: "2026-12-07 19:52"

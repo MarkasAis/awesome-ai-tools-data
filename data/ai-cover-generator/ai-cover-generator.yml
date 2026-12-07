@@ -1,0 +1,13 @@
+name: "AI Cover Generator"
+description: "This site makes AI song covers by imitating artists' voices. It is free with no sign-up and aimed at creators and music fans."
+source_url: "https://aicover.fun/"
+featured: false
+category:
+  - "voice-cloning"
+  - "music-generators"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/aicover.fun.ico"
+markdown: "## Overview\n\nThis site makes AI song covers by imitating artists' voices. It is free with no sign-up and aimed at creators and music fans.\n\n## Links\n\n- Website: <https://aicover.fun/>\n\nListed under Voice Cloning, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

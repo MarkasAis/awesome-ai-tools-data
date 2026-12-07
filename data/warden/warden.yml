@@ -1,0 +1,11 @@
+name: "Warden"
+description: "Pre-execution security for agents on Base. Guards a token, transaction or address (honeypots, unlimited approvals, sanctions, rug liquidity) → block/review/clear before an agent signs. Free MCP available via `npx -y warden402-mcp`."
+source_url: "https://warden402.xyz/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/warden402.xyz.ico"
+markdown: "## Overview\r\n\r\nWarden provides pre-execution security for agents on Base.\r\n\r\n## Features\r\n\r\n- Guards tokens, transactions, and addresses\r\n- Honeypot detection\r\n- Unlimited approvals detection\r\n- Sanctions screening\r\n- Rug liquidity detection\r\n- Block/review/clear actions before agent signs\r\n\r\n## Integrations\r\n\r\n- Free MCP: `npx -y warden402-mcp`\r\n- GitHub: https://github.com/sukrutkrdg/warden402.xyz\r\n\r\n## Pricing\r\n\r\nFree MCP tool.\n"
+updated_at: "2026-12-07 19:52"

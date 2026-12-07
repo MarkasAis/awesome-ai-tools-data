@@ -1,0 +1,13 @@
+name: "ExtendMusic.AI"
+description: "ExtendMusic.AI makes an uploaded song longer, generating more music that matches its style, tempo and key and avoids repeating a loop; a few extensions are free."
+source_url: "https://extendmusic.ai/"
+featured: false
+category:
+  - "music-generators"
+  - "audio-editing"
+tags:
+  - "free-trial"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/extendmusic.ai.ico"
+markdown: "## Overview\n\nExtendMusic.AI makes an uploaded song longer, generating more music that matches its style, tempo and key and avoids repeating a loop; a few extensions are free.\n\n## Links\n\n- Website: <https://extendmusic.ai/>\n\nListed under Music Generators, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

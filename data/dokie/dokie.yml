@@ -1,0 +1,13 @@
+name: "Dokie"
+description: "Dokie creates brand-consistent slide decks from a prompt, a file or a template in minutes, with tidy layouts and editing you can do free."
+source_url: "https://dokie.ai/"
+featured: false
+category:
+  - "presentations"
+  - "content-generators"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/dokie.ai.ico"
+markdown: "## Overview\n\nDokie creates brand-consistent slide decks from a prompt, a file or a template in minutes, with tidy layouts and editing you can do free.\n\n## Links\n\n- Website: <https://dokie.ai/>\n\nListed under Presentation Makers, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

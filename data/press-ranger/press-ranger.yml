@@ -1,0 +1,13 @@
+name: "Press Ranger"
+description: "This PR toolkit uses AI for reaching journalists and sending out press releases, with a database of over 500,000 reporters or a team that runs campaigns for you."
+source_url: "https://pressranger.com/"
+featured: false
+category:
+  - "lead-generation"
+  - "email-assistants"
+  - "content-generators"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/pressranger.com.ico"
+markdown: "## Overview\n\nThis PR toolkit uses AI for reaching journalists and sending out press releases, with a database of over 500,000 reporters or a team that runs campaigns for you.\n\n## Links\n\n- Website: <https://pressranger.com/>\n\nListed under Lead Generation, Email Assistants, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

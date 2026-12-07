@@ -1,0 +1,14 @@
+name: "Nylas"
+description: "Nylas offers developers a single API for connecting apps to more than 250 services for email, calendars and meetings, plus agent accounts that give each AI agent its own identity."
+source_url: "https://nylas.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "api-docs"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/nylas.com.ico"
+markdown: "## Overview\n\nNylas offers developers a single API for connecting apps to more than 250 services for email, calendars and meetings, plus agent accounts that give each AI agent its own identity.\n\n## Links\n\n- Website: <https://nylas.com/>\n\nListed under Developer Tools, API Design & Documentation, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

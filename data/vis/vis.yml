@@ -1,0 +1,12 @@
+name: "Vis"
+description: "Vis is an open-source coding agent that you tailor to the tools you already use and then benchmark on your own work, so you can see which setup performs well."
+source_url: "https://github.com/Blockether/vis"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nVis is an open-source coding agent that you tailor to the tools you already use and then benchmark on your own work, so you can see which setup performs well.\n\n## Links\n\n- Repository: <https://github.com/Blockether/vis>\n\nLicense: Apache-2.0.\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

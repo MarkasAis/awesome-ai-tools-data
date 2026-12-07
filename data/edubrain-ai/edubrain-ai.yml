@@ -1,0 +1,13 @@
+name: "EduBrain AI"
+description: "EduBrain AI helps with homework at no cost and without registration: send a photo or PDF and get worked solutions across school subjects."
+source_url: "https://edubrain.ai/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/edubrain.ai.ico"
+markdown: "## Overview\n\nEduBrain AI helps with homework at no cost and without registration: send a photo or PDF and get worked solutions across school subjects.\n\n## Links\n\n- Website: <https://edubrain.ai/>\n\nListed under Homework Help, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Kagi FastGPT"
+description: "Kagi FastGPT is a private search API service launched in March 2023 that provides search capabilities without specifying models. It charges $15 USD per 1000 queries with search included in the pricing."
+source_url: "https://help.kagi.com/kagi/api/search.html"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/help.kagi.com.ico"
+markdown: "## Overview\r\n\r\nKagi FastGPT is a private search API service that provides web search capabilities with a focus on privacy.\r\n\r\n## Features\r\n\r\n- Private search\r\n- API access for search queries\r\n\r\n## Pricing\r\n\r\n- $15 USD per 1000 queries\r\n- Search Price: Included\r\n\r\n## Launch Date\r\n\r\nMarch 26, 2023\n"
+updated_at: "2026-12-07 19:52"

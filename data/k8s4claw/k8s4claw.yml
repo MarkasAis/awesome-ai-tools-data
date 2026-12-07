@@ -1,0 +1,13 @@
+name: "k8s4claw"
+description: "k8s4claw is a Kubernetes operator that deploys and manages AI agent runtimes, with self-healing driven by intent annotations and signed audit records."
+source_url: "https://github.com/Prismer-AI/k8s4claw"
+featured: false
+category:
+  - "devops-cloud"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nk8s4claw is a Kubernetes operator that deploys and manages AI agent runtimes, with self-healing driven by intent annotations and signed audit records.\n\n## Links\n\n- Repository: <https://github.com/Prismer-AI/k8s4claw>\n\nLicense: Apache-2.0.\n\nListed under DevOps & Cloud, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

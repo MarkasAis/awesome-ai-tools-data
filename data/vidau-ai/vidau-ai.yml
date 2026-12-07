@@ -1,0 +1,13 @@
+name: "VidAU AI"
+description: "VidAU creates video ads with AI starting from a product link, pictures or a text prompt, and offers models such as Kling, Sora and Veo together in one place."
+source_url: "https://vidau.ai/"
+featured: false
+category:
+  - "ugc-ad-videos"
+  - "video-generators"
+  - "video-translation-dubbing"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/vidau.ai.ico"
+markdown: "## Overview\n\nVidAU creates video ads with AI starting from a product link, pictures or a text prompt, and offers models such as Kling, Sora and Veo together in one place.\n\n## Links\n\n- Website: <https://vidau.ai/>\n\nListed under UGC & Ad Videos, AI Video Generators, Video Translation & Dubbing.\n"
+updated_at: "2026-12-07 19:52"

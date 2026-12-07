@@ -1,0 +1,14 @@
+name: "Microsoft Copilot Studio"
+description: "Microsoft Copilot Studio is a no-code platform for building custom agents that publish to Microsoft 365, Teams, and the web, with Power Platform connectors behind them. It is designed for organizations already running on Microsoft technologies. Deployment is cloud-based."
+source_url: "https://copilotstudio.microsoft.com/"
+featured: false
+category:
+  - "agent-builders"
+tags:
+  - "no-code"
+  - "enterprise"
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/copilotstudio.microsoft.com.ico"
+markdown: "## Overview\r\n\r\nMicrosoft Copilot Studio is a no-code platform for building custom agents that publish to Microsoft 365, Teams, and the web. It uses Power Platform connectors behind the scenes and is best suited for organizations already running on Microsoft.\r\n\r\n## Features\r\n\r\n- No-code agent builder\r\n- Publish agents to Microsoft 365, Teams, and the web\r\n- Power Platform connectors for integration with Microsoft and third-party services\r\n- Custom agent creation for enterprise use cases\r\n\r\n## Pricing\r\n\r\nPricing details not specified in the source.\r\n\r\n## Deployment\r\n\r\nCloud-based.\n"
+updated_at: "2026-12-07 19:52"

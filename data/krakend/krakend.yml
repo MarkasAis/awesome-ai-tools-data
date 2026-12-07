@@ -1,0 +1,13 @@
+name: "KrakenD"
+description: "An open-source high-performance API gateway with AI/LLM traffic management capabilities, offering request/response transformation, caching, rate limiting, and token-based access control. Self-hosted and enterprise editions available."
+source_url: "https://krakend.io/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/krakend.io.ico"
+markdown: "## Overview\r\n\r\nKrakenD is an open-source high-performance API gateway that can be used for AI and LLM traffic management. It provides request/response transformation, caching, rate limiting, and token-based access control for API endpoints.\r\n\r\n## Features\r\n\r\n- High-performance API gateway\r\n- Request/response transformation\r\n- Response caching\r\n- Rate limiting and throttling\r\n- Token-based access control\r\n- Stateless architecture\r\n- Self-hosted and enterprise editions\r\n\r\n## Pricing\r\n\r\nOpen-source community edition free under Apache 2.0 license; paid enterprise editions with additional features and support.\r\n\r\n## Deployment\r\n\r\nSelf-hosted\n"
+updated_at: "2026-12-07 19:52"

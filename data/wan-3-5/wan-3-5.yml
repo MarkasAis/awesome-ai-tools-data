@@ -1,0 +1,12 @@
+name: "Wan 3.5"
+description: "Wan 3.5 is a browser generator that makes video from text prompts or images, giving control over camera movement, motion and sound for marketing spots, story scenes and social posts."
+source_url: "https://wan35.app/"
+featured: false
+category:
+  - "text-to-video"
+  - "image-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/wan35.app.ico"
+markdown: "## Overview\n\nWan 3.5 is a browser generator that makes video from text prompts or images, giving control over camera movement, motion and sound for marketing spots, story scenes and social posts.\n\n## Links\n\n- Website: <https://wan35.app/>\n\nListed under Text to Video, Image to Video.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Pixelhunter"
+description: "Pixelhunter resizes images for social networks, cropping and fitting each photo to the size a given platform expects."
+source_url: "https://pixelhunter.io/"
+featured: false
+category:
+  - "photo-editors"
+  - "social-media"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/pixelhunter.io.ico"
+markdown: "## Overview\n\nPixelhunter resizes images for social networks, cropping and fitting each photo to the size a given platform expects.\n\n## Links\n\n- Website: <https://pixelhunter.io/>\n\nListed under AI Photo Editors, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

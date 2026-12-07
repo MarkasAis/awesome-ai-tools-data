@@ -1,0 +1,13 @@
+name: "CodeRabbit"
+description: "CodeRabbit reviews pull requests with AI, triaging them, explaining changes and watching security continuously, for teams shipping with GitHub or GitLab."
+source_url: "https://coderabbit.ai/"
+featured: false
+category:
+  - "code-review"
+  - "developer-tools"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/coderabbit.ai.ico"
+markdown: "## Overview\n\nCodeRabbit reviews pull requests with AI, triaging them, explaining changes and watching security continuously, for teams shipping with GitHub or GitLab.\n\n## Links\n\n- Website: <https://coderabbit.ai/>\n\nListed under Code Review, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

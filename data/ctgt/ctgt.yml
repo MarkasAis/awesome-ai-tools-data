@@ -1,0 +1,12 @@
+name: "CTGT"
+description: "CTGT sells enterprise AI built for regulated domains, with an emphasis on reliable model behavior, quick responses and meeting compliance duties."
+source_url: "https://ctgt.ai/"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ctgt.ai.ico"
+markdown: "## Overview\n\nCTGT sells enterprise AI built for regulated domains, with an emphasis on reliable model behavior, quick responses and meeting compliance duties.\n\n## Links\n\n- Website: <https://ctgt.ai/>\n\nListed under AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

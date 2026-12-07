@@ -1,0 +1,12 @@
+name: "vivid"
+description: "An R package for variable importance, part of the Interpretability/Explicability subsection."
+source_url: "https://cloud.r-project.org/web/packages/vivid/index.html"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cloud.r-project.org.ico"
+markdown: "## Overview\r\n\r\nvivid is an R package for variable importance. Part of the Interpretability/Explicability subsection.\r\n\r\n## Language\r\n\r\nR\r\n\r\n## Category\r\n\r\nInterpretability/Explicability\n"
+updated_at: "2026-12-07 19:52"

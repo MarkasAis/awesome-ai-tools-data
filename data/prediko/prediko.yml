@@ -1,0 +1,14 @@
+name: "Prediko"
+description: "Prediko works as a Shopify app for direct-to-consumer brands, planning stock levels, forecasting demand and drafting purchase orders. A 14-day free trial is available."
+source_url: "https://prediko.io/"
+featured: false
+category:
+  - "ecommerce"
+  - "data-analysis"
+tags:
+  - "free-trial"
+  - "plugin"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/prediko.io.ico"
+markdown: "## Overview\n\nPrediko works as a Shopify app for direct-to-consumer brands, planning stock levels, forecasting demand and drafting purchase orders. A 14-day free trial is available.\n\n## Links\n\n- Website: <https://prediko.io/>\n\nListed under E-commerce, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

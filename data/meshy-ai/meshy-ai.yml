@@ -1,0 +1,12 @@
+name: "Meshy AI"
+description: "Meshy creates 3D models with textures, plus animations, out of a text prompt or an image, within a few minutes."
+source_url: "https://meshy.ai/"
+featured: false
+category:
+  - "3d-generators"
+  - "games-game-dev"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/meshy.ai.ico"
+markdown: "## Overview\n\nMeshy creates 3D models with textures, plus animations, out of a text prompt or an image, within a few minutes.\n\n## Links\n\n- Website: <https://meshy.ai/>\n\nListed under 3D Model Generators, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

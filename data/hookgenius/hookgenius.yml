@@ -1,0 +1,13 @@
+name: "HookGenius"
+description: "HookGenius writes song lyrics, structures and style tags from a single sentence, formatted so you can paste them straight into Suno. The first five songs are free."
+source_url: "https://hookgenius.app/"
+featured: false
+category:
+  - "prompt-tools"
+  - "music-generators"
+tags:
+  - "free-trial"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/hookgenius.app.ico"
+markdown: "## Overview\n\nHookGenius writes song lyrics, structures and style tags from a single sentence, formatted so you can paste them straight into Suno. The first five songs are free.\n\n## Links\n\n- Website: <https://hookgenius.app/>\n\nListed under Prompt Tools, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

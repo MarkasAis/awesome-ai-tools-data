@@ -1,0 +1,14 @@
+name: "Cosmic JS"
+description: "Cosmic is a managed content management system for teams, exposing an MCP endpoint so agents can create and edit entries and generate media, plus AI features inside the product."
+source_url: "https://cosmicjs.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "website-builders"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/cosmicjs.com.ico"
+markdown: "## Overview\n\nCosmic is a managed content management system for teams, exposing an MCP endpoint so agents can create and edit entries and generate media, plus AI features inside the product.\n\n## Links\n\n- Website: <https://cosmicjs.com/>\n\nListed under Developer Tools, AI Website Builders, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

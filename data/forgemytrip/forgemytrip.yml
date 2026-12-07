@@ -1,0 +1,11 @@
+name: "Forgemytrip"
+description: "Forgemytrip creates personalized travel itineraries with AI, based on your preferences and travel dates, to make planning a trip simpler."
+source_url: "https://forgemytrip.com/"
+featured: false
+category:
+  - "travel-planning"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/forgemytrip.com.ico"
+markdown: "## Overview\n\nForgemytrip creates personalized travel itineraries with AI, based on your preferences and travel dates, to make planning a trip simpler.\n\n## Links\n\n- Website: <https://forgemytrip.com/>\n\nListed under Travel Planning.\n"
+updated_at: "2026-12-07 19:52"

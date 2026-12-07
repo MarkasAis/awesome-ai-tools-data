@@ -1,0 +1,16 @@
+name: "Rasa"
+description: "Rasa is an open-source conversational AI platform for building enterprise chat and voice assistants. It offers machine learning-based dialogue management and can be self-hosted. A commercial edition is available for enterprise deployments."
+source_url: "https://rasa.com/"
+featured: false
+category:
+  - "chatbot-builders"
+  - "voice-assistants"
+  - "llmops-observability"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/rasa.com.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://rasa.com/>\r\n- Repository: <https://github.com/rasahq/rasa>\r\n\r\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 19:52"

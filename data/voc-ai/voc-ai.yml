@@ -1,0 +1,14 @@
+name: "VOC AI"
+description: "VOC AI reads e-commerce reviews and turns them into product insights for sellers: paste an Amazon ASIN and get findings in about a minute. It also offers a support chatbot."
+source_url: "https://voc.ai/"
+featured: false
+category:
+  - "review-management"
+  - "ecommerce"
+  - "customer-support"
+tags:
+  - "free-plan"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/voc.ai.ico"
+markdown: "## Overview\n\nVOC AI reads e-commerce reviews and turns them into product insights for sellers: paste an Amazon ASIN and get findings in about a minute. It also offers a support chatbot.\n\n## Links\n\n- Website: <https://voc.ai/>\n\nListed under Review Management, E-commerce, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

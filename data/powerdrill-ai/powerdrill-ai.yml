@@ -1,0 +1,12 @@
+name: "Powerdrill AI"
+description: "Powerdrill Bloom is a data analysis workspace where you ask questions in plain language to get charts and insights, with agents that remember earlier analyses."
+source_url: "https://powerdrill.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "charts-infographics"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/powerdrill.ai.ico"
+markdown: "## Overview\n\nPowerdrill Bloom is a data analysis workspace where you ask questions in plain language to get charts and insights, with agents that remember earlier analyses.\n\n## Links\n\n- Website: <https://powerdrill.ai/>\n\nListed under Data Analysis & BI, Charts & Infographics.\n"
+updated_at: "2026-12-07 19:52"

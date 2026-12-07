@@ -1,0 +1,13 @@
+name: "Prodia"
+description: "Prodia is an API for AI image and video models such as FLUX and Veo, billed per job, for developers who add generation to their apps."
+source_url: "https://app.prodia.com/"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "image-generators"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/app.prodia.com.ico"
+markdown: "## Overview\n\nProdia is an API for AI image and video models such as FLUX and Veo, billed per job, for developers who add generation to their apps.\n\n## Links\n\n- Website: <https://app.prodia.com/>\n\nListed under Model APIs & Hosting, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "OpenArt AI"
+description: "OpenArt brings AI image, video and music creation together with models from Google, OpenAI and Seedance, plus a searchable library of prompts."
+source_url: "https://openart.ai/"
+featured: false
+category:
+  - "art-generators"
+  - "text-to-image"
+  - "video-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/openart.ai.ico"
+markdown: "## Overview\n\nOpenArt brings AI image, video and music creation together with models from Google, OpenAI and Seedance, plus a searchable library of prompts.\n\n## Links\n\n- Website: <https://openart.ai/>\n\nListed under AI Art Generators, Text to Image, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

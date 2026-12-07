@@ -1,0 +1,13 @@
+name: "AI Voice Cloning"
+description: "AnyVoice is an online voice cloning service that copies a voice from about three seconds of audio and generates realistic speech, with free access."
+source_url: "https://anyvoice.net/"
+featured: false
+category:
+  - "voice-cloning"
+  - "text-to-speech"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/anyvoice.net.ico"
+markdown: "## Overview\n\nAnyVoice is an online voice cloning service that copies a voice from about three seconds of audio and generates realistic speech, with free access.\n\n## Links\n\n- Website: <https://anyvoice.net/>\n\nListed under Voice Cloning, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

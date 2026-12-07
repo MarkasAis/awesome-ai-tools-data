@@ -1,0 +1,12 @@
+name: "ruvector-graph-transformer-wasm"
+description: "WASM bindings for browser-side graph transformers with proof verification."
+source_url: "https://crates.io/crates/ruvector-graph-transformer-wasm"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nWASM graph transformers.\r\n\r\n## Features\r\n\r\n- Proof receipts per op\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

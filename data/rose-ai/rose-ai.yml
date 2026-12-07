@@ -1,0 +1,13 @@
+name: "Rose AI"
+description: "Rose is a cloud data platform where analysts find, combine, visualize and share data to support decisions."
+source_url: "https://rose.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "charts-infographics"
+  - "research-tools"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/rose.ai.ico"
+markdown: "## Overview\n\nRose is a cloud data platform where analysts find, combine, visualize and share data to support decisions.\n\n## Links\n\n- Website: <https://rose.ai/>\n\nListed under Data Analysis & BI, Charts & Infographics, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

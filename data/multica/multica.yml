@@ -1,0 +1,13 @@
+name: "Multica"
+description: "Multica is source-available project management for teams of people and coding agents: assign tasks to agents, follow their progress beside human teammates and let skills build up. It can be self-hosted."
+source_url: "https://multica.ai/"
+featured: false
+category:
+  - "project-management"
+  - "autonomous-agents"
+tags:
+  - "self-hosted"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/multica.ai.ico"
+markdown: "## Overview\n\nMultica is source-available project management for teams of people and coding agents: assign tasks to agents, follow their progress beside human teammates and let skills build up. It can be self-hosted.\n\n## Links\n\n- Website: <https://multica.ai/>\n\nListed under Project Management, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

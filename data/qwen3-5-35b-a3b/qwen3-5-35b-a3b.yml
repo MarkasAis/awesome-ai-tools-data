@@ -1,0 +1,11 @@
+name: "Qwen3.5-35B-A3B"
+description: "Alibaba's efficient MoE model with 35B total parameters and 3B activated per token. First in Qwen3.5 series supporting tool calling and multimodal agentic capabilities under Apache 2.0 license."
+source_url: "https://huggingface.co/Qwen/Qwen3.5-35B-A3B"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nQwen3.5-35B-A3B is Alibaba's efficient sparse MoE model from the Qwen3.5 series, released for commercial usage. It demonstrates the effectiveness of sparse activation in achieving high performance with minimal active parameters.\r\n\r\n## Model Architecture\r\n\r\n- **Total Parameters**: 35 billion\r\n- **Activated Parameters**: Only 3 billion per token\r\n- **Architecture**: Mixture-of-Experts with sparse activation\r\n- **Efficiency Ratio**: ~10:1 parameter to active ratio\r\n\r\n## Technical Features\r\n\r\n- **Gated Delta Networks**: Advanced MoE gating mechanism\r\n- **Sparse Activation**: Only activate necessary experts\r\n- **Quantization Support**: Maintains accuracy at 4-bit\r\n- **Tool Calling**: Advanced function-calling capabilities\r\n\r\n## Performance\r\n\r\n- Comparable performance to Claude Sonnet 4.5\r\n- Efficient inference despite 35B total size\r\n- Strong general capabilities\r\n- Low latency responses\r\n- Cost-effective operation\r\n\r\n## Deployment\r\n\r\n- Single GPU deployment (with quantization)\r\n- Minimal memory footprint\r\n- Fast inference\r\n- 4-bit quantization support\r\n- Cloud and edge deployment\r\n\r\n## Capabilities\r\n\r\n- Advanced agent support\r\n- Function and tool calling\r\n- Agentic workflows\r\n- Complex problem solving\r\n- Multilingual support\r\n\r\n## Licensing\r\n\r\nApache 2.0 licensed for commercial and research use.\r\n\r\n## Use Cases\r\n\r\n- Efficient production deployments\r\n- Cost-conscious applications\r\n- Multi-turn conversations\r\n- Tool-using agents\r\n- Agentic AI systems\r\n- Function calling workflows\r\n- Edge deployment scenarios\r\n\r\n## Download & Access\r\n\r\nAvailable on Hugging Face and ModelScope for free download and deployment.\n"
+updated_at: "2026-12-07 19:52"

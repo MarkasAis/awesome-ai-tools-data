@@ -1,0 +1,12 @@
+name: "Nsketch AI"
+description: "A studio for making images and videos from text with more than twenty models, templates, an upscaler and editing tools."
+source_url: "https://nsketch.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "video-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/nsketch.ai.ico"
+markdown: "## Overview\n\nA studio for making images and videos from text with more than twenty models, templates, an upscaler and editing tools.\n\n## Links\n\n- Website: <https://nsketch.ai/>\n\nListed under AI Image Generators, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

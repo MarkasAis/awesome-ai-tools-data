@@ -1,0 +1,12 @@
+name: "Voyager"
+description: "Voyager is a Spotify open-source vector search library and service for efficient nearest neighbor search on large-scale vector datasets."
+source_url: "https://github.com/spotify/voyager"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Voyager\r\n\r\n**Brand:** Spotify  \r\n**Category:** SDKs & Libraries  \r\n**Website:** https://github.com/spotify/voyager  \r\n**License:** Apache-2.0  \r\n**Type:** Open-source approximate nearest-neighbor (ANN) search library and service\r\n\r\n### Overview\r\nVoyager is an open-source vector search library for Python and Java, designed for efficient approximate nearest-neighbor search on large-scale vector datasets. It focuses on ease of use, simplicity, and deployability, and can be used both as an embedded library and as a service.\r\n\r\n### Features\r\n- **Approximate nearest-neighbor search** for high-dimensional vectors.\r\n- **Large-scale vector dataset support**, suitable for production-scale search workloads.\r\n- **Multi-language support**:\r\n  - Python bindings\r\n  - Java bindings\r\n  - Core C++ implementation (in `cpp` directory)\r\n- **Library and service modes**:\r\n  - Usable as a library within Python/Java applications\r\n  - Can be deployed as a standalone service for vector search\r\n- **Performance and benchmarking**:\r\n  - Dedicated `benchmarks` directory for performance tests and comparisons\r\n  - Designed for efficient query performance on large indexes\r\n- **Documentation**:\r\n  - `docs` directory with project documentation and usage guidance\r\n- **Project governance and contribution**:\r\n  - `CODE_OF_CONDUCT.md` defining contributor behavior\r\n  - `CONTRIBUTING.md` with contribution guidelines\r\n  - `OWNERS.md` documenting project ownership/maintainers\r\n- **Configuration and tooling**:\r\n  - C++ formatting via `.clang-format`\r\n  - Git submodules defined in `.gitmodules`\r\n\r\n*(Note: The GitHub page content snippet does not list detailed APIs or algorithms; those would be found in the repository’s README and docs.)*\r\n\r\n### Technology Stack\r\n- Core: C++\r\n- Language bindings: Python, Java\r\n- Repository structure: `cpp/`, `python/`, `java/`, `benchmarks/`, `docs/`\r\n\r\n### Pricing\r\n- **Open Source** – Free to use under the Apache-2.0 license.\r\n  - No commercial pricing plans are listed in the provided content.\n"
+updated_at: "2026-12-07 19:52"

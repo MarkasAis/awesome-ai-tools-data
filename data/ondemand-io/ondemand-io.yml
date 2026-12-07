@@ -1,0 +1,14 @@
+name: "OnDemand.io"
+description: "A platform that lets companies add retrieval-based AI agents to their systems, with ready-made models, APIs and data integrations for automating business work."
+source_url: "https://on-demand.io/"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/on-demand.io.ico"
+markdown: "## Overview\n\nA platform that lets companies add retrieval-based AI agents to their systems, with ready-made models, APIs and data integrations for automating business work.\n\n## Links\n\n- Website: <https://on-demand.io/>\n\nListed under Agent Builders & Frameworks, Workflow Automation, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

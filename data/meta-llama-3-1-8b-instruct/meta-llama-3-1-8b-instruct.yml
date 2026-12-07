@@ -1,0 +1,11 @@
+name: "Meta-Llama-3.1-8B-Instruct"
+description: "Meta-Llama-3.1-8B-Instruct is Meta's instruction-tuned 8B model with a 128K context window, function calling and agent workflow support, and multilingual use across 8 languages."
+source_url: "https://www.siliconflow.com/articles/en/fastest-open-source-LLMs"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/siliconflow.com.ico"
+markdown: "## Overview\r\nMeta Llama 3.1 is a family of multilingual large language models developed by Meta, featuring pretrained and instruction-tuned variants in 8B, 70B, and 405B parameter sizes. This 8B instruction-tuned model is optimized for multilingual dialogue use cases and outperforms many available open-source and closed chat models on common industry benchmarks. The model was trained on over 15 trillion tokens of publicly available data, using techniques like supervised fine-tuning and reinforcement learning with human feedback to enhance helpfulness and safety. Llama 3.1 supports text and code generation, with a knowledge cutoff of December 2023.\r\n\r\n## Features\r\n- Optimized for multilingual dialogue use cases\r\n- Outperforms many open-source and closed models on benchmarks\r\n- Trained on over 15 trillion tokens of data\r\n- Supports text and code generation\r\n- Enhanced helpfulness and safety through fine-tuning and reinforcement learning with human feedback\r\n\r\n## Pricing\r\n$0.06/M Tokens (from comparison table)\n"
+updated_at: "2026-12-07 19:52"

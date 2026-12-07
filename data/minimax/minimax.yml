@@ -1,0 +1,13 @@
+name: "MiniMax"
+description: "MiniMax is an AI company building multimodal base models for speech, text, music and video, along with consumer products that it says have over 300 million users."
+source_url: "https://www.minimax.io/"
+featured: false
+category:
+  - "llms"
+  - "text-to-video"
+  - "music-generators"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/minimax.io.ico"
+markdown: "## Overview\n\nMiniMax is an AI company building multimodal base models for speech, text, music and video, along with consumer products that it says have over 300 million users.\n\n## Links\n\n- Website: <https://www.minimax.io/>\n\nListed under Large Language Models, Text to Video, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

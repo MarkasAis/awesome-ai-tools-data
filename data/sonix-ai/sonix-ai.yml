@@ -1,0 +1,14 @@
+name: "Sonix.ai"
+description: "Sonix.ai automatically converts audio and video to text in minutes. It provides accuracy, speed, multi-language support, and a user-friendly interface for automated transcription."
+source_url: "https://sonix.ai/"
+featured: false
+category:
+  - "speech-to-text"
+  - "transcription"
+  - "recorders-note-takers"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/sonix.ai.ico"
+markdown: "## Overview\r\n\r\nSonix.ai is an automated transcription platform that converts audio and video files into text using AI-powered speech recognition.\r\n\r\n## Key Features\r\n\r\n- Accuracy - high-precision automated transcription\r\n- Speed - converts audio and video to text in minutes\r\n- Multi-language Support - transcribes in multiple languages\r\n- User-Friendly Interface\r\n\r\n## Pricing Model\r\n\r\nFreemium model with free transcription minutes and paid plans for additional usage.\n"
+updated_at: "2026-12-07 19:52"

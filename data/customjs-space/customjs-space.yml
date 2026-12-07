@@ -1,0 +1,15 @@
+name: "CustomJS.space"
+description: "CustomJS offers automation building blocks: form collection, JavaScript execution, PDFs made from HTML templates and email-to-webhook conversion. It plugs into Power Automate, n8n and Make, or any HTTP client."
+source_url: "https://customjs.space/"
+featured: false
+category:
+  - "workflow-automation"
+  - "developer-tools"
+tags:
+  - "api"
+  - "plugin"
+  - "free-plan"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/customjs.space.ico"
+markdown: "## Overview\n\nCustomJS offers automation building blocks: form collection, JavaScript execution, PDFs made from HTML templates and email-to-webhook conversion. It plugs into Power Automate, n8n and Make, or any HTTP client.\n\n## Links\n\n- Website: <https://customjs.space/>\n\nListed under Workflow Automation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

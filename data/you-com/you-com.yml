@@ -1,0 +1,13 @@
+name: "You.com"
+description: "You.com offers AI search and inference, supplying infrastructure meant to raise answer accuracy while lowering latency and cost for AI applications."
+source_url: "https://you.com/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/you.com.ico"
+markdown: "## Overview\n\nYou.com offers AI search and inference, supplying infrastructure meant to raise answer accuracy while lowering latency and cost for AI applications.\n\n## Links\n\n- Website: <https://you.com/>\n\nListed under AI Search Engines, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

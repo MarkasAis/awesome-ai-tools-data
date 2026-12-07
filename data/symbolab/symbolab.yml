@@ -1,0 +1,13 @@
+name: "Symbolab"
+description: "Symbolab is an AI math calculator and problem solver that gives step-by-step solutions for algebra, trigonometry and calculus."
+source_url: "https://symbolab.com/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+tags:
+  - "multilingual"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/symbolab.com.ico"
+markdown: "## Overview\n\nSymbolab is an AI math calculator and problem solver that gives step-by-step solutions for algebra, trigonometry and calculus.\n\n## Links\n\n- Website: <https://symbolab.com/>\n\nListed under Homework Help, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

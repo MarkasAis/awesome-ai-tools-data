@@ -1,0 +1,13 @@
+name: "Allowly"
+description: "Hosted policy decisions and signed receipts for AI-agent actions; the caller enforces, and receipts verify offline with workspace Ed25519 keys using open-source Python and TypeScript verifiers, with a CC BY 4.0 specification and interoperability map."
+source_url: "https://allowly.ai/"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "api"
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/allowly.ai.ico"
+markdown: "## Overview\r\n\r\nAllowly provides hosted policy decisions and signed receipts for AI-agent actions.\r\n\r\n## Features\r\n\r\n- Hosted policy decisions\r\n- Signed receipts for AI-agent actions\r\n- Offline receipt verification with Ed25519 keys\r\n- Open-source Python and TypeScript verifiers\r\n- CC BY 4.0 specification\r\n- Interoperability map\r\n\r\n## Deployment\r\n\r\nHosted (cloud)\r\n\r\n## License\r\n\r\nCC BY 4.0 (specification), open-source verifiers\n"
+updated_at: "2026-12-07 19:52"

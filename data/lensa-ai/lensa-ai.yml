@@ -1,0 +1,13 @@
+name: "Lensa AI"
+description: "Lensa is a photo editing app for creators that applies trending looks like Golden Hour or Y2K Digicam in one tap, with no editing skills needed."
+source_url: "https://lensa.app/"
+featured: false
+category:
+  - "photo-editors"
+  - "avatar-generators"
+tags:
+  - "mobile-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/lensa.app.ico"
+markdown: "## Overview\n\nLensa is a photo editing app for creators that applies trending looks like Golden Hour or Y2K Digicam in one tap, with no editing skills needed.\n\n## Links\n\n- Website: <https://lensa.app/>\n\nListed under AI Photo Editors, Avatars & Headshots.\n"
+updated_at: "2026-12-07 19:52"

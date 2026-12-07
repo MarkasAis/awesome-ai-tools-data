@@ -1,0 +1,15 @@
+name: "Omnara"
+description: "Omnara is an open-source agent platform you can host yourself, offered in place of Claude Managed Agents and the OpenAI Agents API, with a worker process and an integration API."
+source_url: "https://github.com/omnara-ai/omnara"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOmnara is an open-source agent platform you can host yourself, offered in place of Claude Managed Agents and the OpenAI Agents API, with a worker process and an integration API.\n\n## Links\n\n- Repository: <https://github.com/omnara-ai/omnara>\n\nLicense: Apache-2.0.\n\nListed under Agent Infrastructure, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

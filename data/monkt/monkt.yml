@@ -1,0 +1,12 @@
+name: "Monkt"
+description: "Monkt converts PDFs, Word, Excel and PowerPoint files and web pages into clean Markdown or structured JSON that AI systems can consume."
+source_url: "https://monkt.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "pdf-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/monkt.com.ico"
+markdown: "## Overview\n\nMonkt converts PDFs, Word, Excel and PowerPoint files and web pages into clean Markdown or structured JSON that AI systems can consume.\n\n## Links\n\n- Website: <https://monkt.com/>\n\nListed under Document Extraction, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

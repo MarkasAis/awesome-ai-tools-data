@@ -1,0 +1,13 @@
+name: "Wolfia"
+description: "Wolfia is an AI agent that fills in security questionnaires and RFPs from your own documents, redlines contracts, completes vendor portals and runs a trust center."
+source_url: "https://wolfia.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "legal"
+  - "sales-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/wolfia.com.ico"
+markdown: "## Overview\n\nWolfia is an AI agent that fills in security questionnaires and RFPs from your own documents, redlines contracts, completes vendor portals and runs a trust center.\n\n## Links\n\n- Website: <https://wolfia.com/>\n\nListed under Knowledge Bases, Legal & Contracts, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

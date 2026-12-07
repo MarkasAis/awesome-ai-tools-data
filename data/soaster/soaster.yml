@@ -1,0 +1,12 @@
+name: "Soaster"
+description: "Soaster uses AI to write a week of posts for X in your style; once you approve, it schedules, publishes and tidies the account, saving hours daily."
+source_url: "https://soaster.com/"
+featured: false
+category:
+  - "social-media"
+  - "marketing-analytics"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/soaster.com.ico"
+markdown: "## Overview\n\nSoaster uses AI to write a week of posts for X in your style; once you approve, it schedules, publishes and tidies the account, saving hours daily.\n\n## Links\n\n- Website: <https://soaster.com/>\n\nListed under Social Media Management, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

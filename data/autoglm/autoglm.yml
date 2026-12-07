@@ -1,0 +1,13 @@
+name: "AutoGLM沉思"
+description: "AutoGLM沉思 is a research agent from Zhipu that searches deeply, pulls from professional sites and writes structured reports, then outputs slides or web pages from them."
+source_url: "https://autoglm-research.zhipuai.cn/"
+featured: false
+category:
+  - "research-tools"
+  - "report-writing"
+  - "autonomous-agents"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/autoglm-research.zhipuai.cn.ico"
+markdown: "## Overview\n\nAutoGLM沉思 is a research agent from Zhipu that searches deeply, pulls from professional sites and writes structured reports, then outputs slides or web pages from them.\n\n## Links\n\n- Website: <https://autoglm-research.zhipuai.cn/>\n\nListed under Research Tools, Report Writing, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "PromptHero"
+description: "PromptHero is a searchable library of prompts for Stable Diffusion, Midjourney, DALL-E and ChatGPT."
+source_url: "https://prompthero.com/"
+featured: false
+category:
+  - "prompt-tools"
+  - "image-generators"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/prompthero.com.ico"
+markdown: "## Overview\n\nPromptHero is a searchable library of prompts for Stable Diffusion, Midjourney, DALL-E and ChatGPT.\n\n## Links\n\n- Website: <https://prompthero.com/>\n\nListed under Prompt Tools, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

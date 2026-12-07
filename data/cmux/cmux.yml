@@ -1,0 +1,16 @@
+name: "cmux"
+description: "cmux is a free macOS terminal, open source, made for running AI coding agents like Claude Code, Codex and Aider, with vertical tabs, split panes and a built-in browser."
+source_url: "https://cmux.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "cli"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/cmux.com.ico"
+markdown: "## Overview\n\ncmux is a free macOS terminal, open source, made for running AI coding agents like Claude Code, Codex and Aider, with vertical tabs, split panes and a built-in browser.\n\n## Links\n\n- Website: <https://cmux.com/>\n\nListed under Developer Tools, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Horsy.ai"
+description: "Browser extension that summarizes YouTube videos and web pages and lets you chat with them, with a personal knowledge base built from bookmarked pages and open tabs."
+source_url: "https://horsy.ai/"
+featured: false
+category:
+  - "browser-assistants"
+  - "summarizers"
+  - "youtube-tools"
+tags:
+  - "browser-extension"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/horsy.ai.ico"
+markdown: "## Overview\n\nBrowser extension that summarizes YouTube videos and web pages and lets you chat with them, with a personal knowledge base built from bookmarked pages and open tabs.\n\n## Links\n\n- Website: <https://horsy.ai/>\n\nListed under Browser Assistants & Extensions, Summarizers, YouTube Tools.\n"
+updated_at: "2026-12-07 19:52"

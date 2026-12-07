@@ -1,0 +1,12 @@
+name: "Fina Money"
+description: "Fina is a flexible finance tracker with heavy customization and AI help for managing personal or business money."
+source_url: "https://fina.money/"
+featured: false
+category:
+  - "accounting"
+  - "data-analysis"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/fina.money.ico"
+markdown: "## Overview\n\nFina is a flexible finance tracker with heavy customization and AI help for managing personal or business money.\n\n## Links\n\n- Website: <https://fina.money/>\n\nListed under Accounting & Bookkeeping, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

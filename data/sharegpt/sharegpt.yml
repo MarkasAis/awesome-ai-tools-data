@@ -1,0 +1,13 @@
+name: "ShareGPT"
+description: "Pulumi brings AI agents to infrastructure as code: its Neo assistant and agents you configure look into outages, configuration drift and broken deploys unaided, and Pulumi also works with your own coding agent."
+source_url: "https://sharegpt.com/"
+featured: false
+category:
+  - "browser-assistants"
+  - "ai-chatbots"
+tags:
+  - "browser-extension"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/sharegpt.com.ico"
+markdown: "## Overview\n\nPulumi brings AI agents to infrastructure as code: its Neo assistant and agents you configure look into outages, configuration drift and broken deploys unaided, and Pulumi also works with your own coding agent.\n\n## Links\n\n- Website: <https://sharegpt.com/>\n\nListed under Browser Assistants & Extensions, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "UpScore AI"
+description: "UpScore lets IELTS candidates practice Task 2 writing with mock tests, quick feedback and tailored suggestions."
+source_url: "https://upscore.ai/"
+featured: false
+category:
+  - "essay-checkers"
+  - "learning-assistants"
+tags: []
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/upscore.ai.ico"
+markdown: "## Overview\n\nUpScore lets IELTS candidates practice Task 2 writing with mock tests, quick feedback and tailored suggestions.\n\n## Links\n\n- Website: <https://upscore.ai/>\n\nListed under Essay Graders & Feedback, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

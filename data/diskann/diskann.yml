@@ -1,0 +1,12 @@
+name: "DiskANN"
+description: "DiskANN is an ANN index library using Vamana graphs for disk-based billion-scale nearest neighbor search with a low memory footprint. It supports dynamic updates and SSD search, with C++ and Python bindings."
+source_url: "https://github.com/microsoft/DiskANN"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# DiskANN\r\n\r\n- **Description:** DiskANN is a graph-based approximate nearest neighbor search (ANNS) system designed for fast and accurate billion-point nearest neighbor search on a single node, utilizing SSD storage. It is suitable for large-scale vector database applications that require efficient and scalable vector search.\r\n- **Source:** [arXiv:2105.09613](https://arxiv.org/abs/2105.09613)\r\n\r\n## Features\r\n- Graph-based ANNS algorithm\r\n- Optimized for billion-point nearest neighbor search\r\n- Efficient operation on a single node\r\n- Leverages SSD storage for scalability and performance\r\n- Suitable for large-scale vector database and similarity search applications\r\n\r\n## Pricing\r\n- No pricing information provided.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Agent Wallet SDK"
+description: "Non-custodial smart contract wallets for AI agents with on-chain spend limits and operator model. Base L2."
+source_url: "https://www.npmjs.com/package/agentwallet-sdk"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/npmjs.com.ico"
+markdown: "# Agent Wallet SDK\r\n\r\n## Overview\r\nNon-custodial smart contract wallets for AI agents.\r\n\r\n## Features\r\n- Non-custodial smart contract wallets\r\n- On-chain spend limits\r\n- Operator model\r\n- Base L2\r\n\r\n## Pricing\r\nFree and open source.\r\n\r\n## Deployment\r\nClient-side SDK, no server deployment required.\r\n\r\n## Integrations\r\n- npm package: `agentwallet-sdk`\n"
+updated_at: "2026-12-07 19:52"

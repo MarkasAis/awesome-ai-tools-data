@@ -1,0 +1,11 @@
+name: "Standard Compute"
+description: "Hosted router for coding agents that serves OpenAI and Anthropic clients from one key, picks a model for each request unless one is pinned, and sells monthly plans with a fixed compute budget, returning HTTP 402 once it is used. Proprietary commercial product."
+source_url: "https://docs.standardcompute.com/"
+featured: false
+category:
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.standardcompute.com.ico"
+markdown: "## Overview\r\n\r\nStandard Compute is a hosted router for coding agents that serves OpenAI and Anthropic clients from one key. It picks a model for each request unless one is pinned, and sells monthly plans with a fixed compute budget, returning HTTP 402 once it is used.\r\n\r\n## Features\r\n\r\n- OpenAI and Anthropic clients\r\n- One key\r\n- Model selection per request unless pinned\r\n- Monthly plans with fixed compute budget\r\n- HTTP 402 when budget is used\r\n\r\n## Pricing Model\r\n\r\nMonthly plans with fixed compute budget.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://docs.standardcompute.com\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "GLEIF Entity Resolution"
+description: "Resolve a company name to its canonical Legal Entity Identifier"
+source_url: "https://gleif-entity.xplowdiaka.workers.dev/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/gleif-entity.xplowdiaka.workers.dev.ico"
+markdown: "## Overview\r\n\r\nGLEIF Entity Resolution resolves company names to their canonical Legal Entity Identifier (LEI) for AI agents.\r\n\r\n## Features\r\n\r\n- Resolve company name to canonical LEI\r\n- Legal name, status, jurisdiction, address, registration status\r\n- Corporate hierarchy (direct/ultimate parent + children)\r\n- Fuzzy-match confidence score and disambiguation candidates\r\n\r\n## Pricing\r\n\r\n- $0.03 USDC on Base via Coinbase CDP facilitator\r\n- No API key, no account\r\n- Data: GLEIF (CC0)\r\n\r\n## Deployment\r\n\r\nCloud API\n"
+updated_at: "2026-12-07 19:52"

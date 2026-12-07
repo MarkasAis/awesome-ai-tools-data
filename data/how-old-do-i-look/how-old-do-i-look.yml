@@ -1,0 +1,14 @@
+name: "How Old Do I Look"
+description: "Upload a portrait and this free online detector estimates how old your face appears."
+source_url: "https://howolddoilook.me/"
+featured: false
+category:
+  - "image-recognition"
+  - "fun-tools"
+tags:
+  - "free-plan"
+  - "privacy-focused"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/howolddoilook.me.ico"
+markdown: "## Overview\n\nUpload a portrait and this free online detector estimates how old your face appears.\n\n## Links\n\n- Website: <https://howolddoilook.me/>\n\nListed under Image Recognition & Vision, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

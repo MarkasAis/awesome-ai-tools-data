@@ -1,0 +1,12 @@
+name: "Alice"
+description: "Pay-as-you-go transcription service supporting over 100 languages with no file size cap. HIPAA, SOC 2, GDPR, and CCPA compliant with native integration to AI chatbots like Claude and productivity apps including Slack, Gmail, and Salesforce."
+source_url: "https://aliceapp.ai/"
+featured: false
+category:
+  - "transcription"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/aliceapp.ai.ico"
+markdown: "## Overview\r\n\r\nAlice is a usage-based transcription service that charges per hour of transcription rather than a fixed monthly subscription, making it ideal for users with fluctuating transcription needs. It supports more than 100 languages and is trusted by journalists, researchers, legal practitioners, and healthcare professionals.\r\n\r\n## Features\r\n\r\n- Supports more than 100 languages\r\n- No file size cap with fast large-file uploads (300 MB in about 10 seconds)\r\n- HIPAA, SOC 2, GDPR, and CCPA compliant\r\n- Native integration with AI chatbots like Claude\r\n- Integrations with Slack, Gmail, Salesforce, and a dozen other platforms\r\n- Build Claude Skills to automate workflows on top of transcripts\r\n- Ask questions about stored content via chat\r\n\r\n## Pricing\r\n\r\n- First 60 minutes free\r\n- Lite: $9.99 per hour of transcription\r\n- Bulk discounts: Large plan for 100 hours at $2.99 per hour\n"
+updated_at: "2026-12-07 19:52"

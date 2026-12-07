@@ -1,0 +1,13 @@
+name: "Phi"
+description: "Microsoft's Phi family of open small language models, with a cookbook that shows how to get started and use them in practice."
+source_url: "https://github.com/microsoft/PhiCookBook"
+featured: false
+category:
+  - "open-source-models"
+  - "llms"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMicrosoft's Phi family of open small language models, with a cookbook that shows how to get started and use them in practice.\n\n## Links\n\n- Repository: <https://github.com/microsoft/PhiCookBook>\n\nLicense: MIT.\n\nListed under Open-Source Models, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

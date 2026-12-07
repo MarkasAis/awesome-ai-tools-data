@@ -1,0 +1,11 @@
+name: "Auditant"
+description: "Auditant is a hosted audit trail for AI agents. Its Python and TypeScript SDKs record linked hashes of each model and tool call, so edits or deletions can be detected, with an offline verifier. Commercial, free for one agent."
+source_url: "https://auditant.co/"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/auditant.co.ico"
+markdown: "## Overview\r\n\r\nAuditant is a hosted audit trail for AI agents that provides Python and TypeScript SDKs for recording model and tool calls.\r\n\r\n## Features\r\n\r\n- Hosted audit trail for AI agents\r\n- Python and TypeScript SDKs (Apache-2.0)\r\n- Emits hash (not payload) of each model and tool call, linked\r\n- Edit or deletion detection\r\n- Synchronous policy check\r\n- Offline verifier (does not need to touch Auditant)\r\n- Commercial, free for 1 agent\r\n\r\n## Pricing\r\n\r\nCommercial with a free tier for 1 agent. SDKs under Apache-2.0 license.\n"
+updated_at: "2026-12-07 19:52"

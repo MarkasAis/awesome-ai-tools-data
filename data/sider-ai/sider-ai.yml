@@ -1,0 +1,13 @@
+name: "Sider AI"
+description: "Sider is a browser extension and app offering a mix of top AI models together, handy for reading pages, drafting text, crunching data and handling media."
+source_url: "https://sider.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "browser-assistants"
+tags:
+  - "browser-extension"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/sider.ai.ico"
+markdown: "## Overview\n\nSider is a browser extension and app offering a mix of top AI models together, handy for reading pages, drafting text, crunching data and handling media.\n\n## Links\n\n- Website: <https://sider.ai/>\n\nListed under AI Chatbots, Browser Assistants & Extensions.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Lingvanex"
+description: "Lingvanex provides machine translation plus speech recognition covering text, voice and images, across many platforms."
+source_url: "https://lingvanex.com/"
+featured: false
+category:
+  - "translation"
+  - "voice-translation"
+  - "image-translators"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/lingvanex.com.ico"
+markdown: "## Overview\n\nLingvanex provides machine translation plus speech recognition covering text, voice and images, across many platforms.\n\n## Links\n\n- Website: <https://lingvanex.com/>\n\nListed under Translation, Voice Translation, Image Translators.\n"
+updated_at: "2026-12-07 19:52"

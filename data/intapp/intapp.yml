@@ -1,0 +1,14 @@
+name: "Intapp"
+description: "Intapp sells cloud software with built-in AI for law, accounting, consulting and financial firms."
+source_url: "https://intapp.com/"
+featured: false
+category:
+  - "crm"
+  - "legal"
+  - "productivity-tools"
+tags:
+  - "enterprise"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/intapp.com.ico"
+markdown: "## Overview\n\nIntapp sells cloud software with built-in AI for law, accounting, consulting and financial firms.\n\n## Links\n\n- Website: <https://intapp.com/>\n\nListed under CRM, Legal & Contracts, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

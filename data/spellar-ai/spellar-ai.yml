@@ -1,0 +1,17 @@
+name: "Spellar AI"
+description: "Spellar captures Zoom, Google Meet and Teams audio locally, so no bot appears in the meeting, and delivers live AI help, summaries and action items on Mac, iPhone and Chrome."
+source_url: "https://spellar.ai/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "recorders-note-takers"
+  - "transcription"
+tags:
+  - "desktop-app"
+  - "mobile-app"
+  - "browser-extension"
+  - "free-trial"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/spellar.ai.ico"
+markdown: "## Overview\n\nSpellar captures Zoom, Google Meet and Teams audio locally, so no bot appears in the meeting, and delivers live AI help, summaries and action items on Mac, iPhone and Chrome.\n\n## Links\n\n- Website: <https://spellar.ai/>\n\nListed under Meeting Assistants, Recorders & Note Takers, Transcription.\n"
+updated_at: "2026-12-07 19:52"

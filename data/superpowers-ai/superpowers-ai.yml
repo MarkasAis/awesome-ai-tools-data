@@ -1,0 +1,14 @@
+name: "SuperPowers AI"
+description: "SuperPowers AI is built around Super, an assistant reached through iMessage or Meta glasses that orders food, books rides, builds websites, browses and completes cloud jobs."
+source_url: "https://agentsbase.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "autonomous-agents"
+  - "app-builders"
+tags:
+  - "mobile-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/agentsbase.ai.ico"
+markdown: "## Overview\n\nSuperPowers AI is built around Super, an assistant reached through iMessage or Meta glasses that orders food, books rides, builds websites, browses and completes cloud jobs.\n\n## Links\n\n- Website: <https://agentsbase.ai/>\n\nListed under Personal Assistants, Autonomous Agents, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

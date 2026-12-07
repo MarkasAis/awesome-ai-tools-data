@@ -1,0 +1,14 @@
+name: "Manifest API Bot"
+description: "Okapi watches the outside APIs your app and agents rely on, as a free GitHub App, and when one makes a breaking change it creates a pull request containing a fix written by an LLM."
+source_url: "https://www.okapi.bot/"
+featured: false
+category:
+  - "code-review"
+  - "developer-tools"
+tags:
+  - "free-plan"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/okapi.bot.ico"
+markdown: "## Overview\n\nOkapi watches the outside APIs your app and agents rely on, as a free GitHub App, and when one makes a breaking change it creates a pull request containing a fix written by an LLM.\n\n## Links\n\n- Website: <https://www.okapi.bot/>\n\nListed under Code Review, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

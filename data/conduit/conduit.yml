@@ -1,0 +1,12 @@
+name: "Conduit"
+description: "Conduit makes autonomous AI agents for hospitality, so hotels and vacation rental operators can resolve guest messages, manage arrivals and upsells, and coordinate on-site operations."
+source_url: "https://conduit.ai/"
+featured: false
+category:
+  - "customer-support"
+  - "autonomous-agents"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/conduit.ai.ico"
+markdown: "## Overview\n\nConduit makes autonomous AI agents for hospitality, so hotels and vacation rental operators can resolve guest messages, manage arrivals and upsells, and coordinate on-site operations.\n\n## Links\n\n- Website: <https://conduit.ai/>\n\nListed under Customer Support, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

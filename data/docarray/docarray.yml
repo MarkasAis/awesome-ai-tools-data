@@ -1,0 +1,11 @@
+name: "DocArray"
+description: "Python SDK for multi-modal Document handling with serialization, batch transport via DocList/DocVec, async processing with Pydantic validation. Suited for Python/JS/Rust app integration, LangChain document loaders; more structured than raw tensor APIs."
+source_url: "https://docarray.org/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/docarray.org.ico"
+markdown: "## Overview\r\n\r\nDocArray is Jina AI's data type library for multi-modal data handling. It provides Document types for images, text, audio, and embeddings with built-in serialization and transport capabilities.\r\n\r\n## Features\r\n\r\n- **Multi-modal Data Representation**: Define and work with documents containing various data types (images, text, audio, video) using Python classes\r\n- **Document Types**: Typed schemas via `BaseDoc` for different modalities and data structures\r\n- **Pydantic Compatibility**: Built on Pydantic for type validation and integration with the broader Python ecosystem\r\n- **Tensor Shape Specification**: Support for tensor shapes with PyTorch, NumPy, and TensorFlow\r\n- **Serialization**: Built-in serialization formats for data persistence and exchange\r\n- **Transport Capabilities**: Efficient transport of multi-modal documents across services\r\n- **Batch Processing**: `DocVec` and `DocList` collections for bulk operations\r\n- **Flexible Embedding Storage**: Store and manage vector embeddings from any model\r\n- **Open Source**: Distributed under Apache License 2.0, part of the LF AI & Data Foundation\r\n\r\n## Pricing\r\n\r\nDocArray is open-source software and free to use under the Apache License 2.0.\n"
+updated_at: "2026-12-07 19:52"

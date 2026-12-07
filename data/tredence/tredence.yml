@@ -1,0 +1,13 @@
+name: "Tredence"
+description: "Tredence is a data science and AI services company that builds analytics solutions and industry accelerators to help businesses turn data into measurable results."
+source_url: "https://tredence.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "business-strategy"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/tredence.com.ico"
+markdown: "## Overview\n\nTredence is a data science and AI services company that builds analytics solutions and industry accelerators to help businesses turn data into measurable results.\n\n## Links\n\n- Website: <https://tredence.com/>\n\nListed under Data Analysis & BI, Business Ideas & Strategy.\n"
+updated_at: "2026-12-07 19:52"

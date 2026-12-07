@@ -1,0 +1,14 @@
+name: "Tako"
+description: "Tako supplies AI agents with a search API that returns web results with citations plus structured numbers, datasets and charts drawn from trusted sources."
+source_url: "https://tako.com/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "agent-infrastructure"
+  - "research-tools"
+tags:
+  - "api"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/tako.com.ico"
+markdown: "## Overview\n\nTako supplies AI agents with a search API that returns web results with citations plus structured numbers, datasets and charts drawn from trusted sources.\n\n## Links\n\n- Website: <https://tako.com/>\n\nListed under AI Search Engines, Agent Infrastructure, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

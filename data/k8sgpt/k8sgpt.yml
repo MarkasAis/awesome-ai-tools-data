@@ -1,0 +1,13 @@
+name: "K8sGPT"
+description: "Diagnoses and helps fix problems in Kubernetes clusters, using language models to explain errors and suggest remediation, with a choice of AI providers."
+source_url: "https://k8sgpt.ai/"
+featured: false
+category:
+  - "devops-cloud"
+  - "monitoring-logs"
+tags:
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/k8sgpt.ai.ico"
+markdown: "## Overview\n\nDiagnoses and helps fix problems in Kubernetes clusters, using language models to explain errors and suggest remediation, with a choice of AI providers.\n\n## Links\n\n- Website: <https://k8sgpt.ai/>\n\nListed under DevOps & Cloud, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Salesmate"
+description: "Salesmate is an AI-enabled platform that combines CRM, marketing automation, support, communication and workflow tools for companies of mid-market or enterprise size."
+source_url: "https://salesmate.io/"
+featured: false
+category:
+  - "crm"
+  - "sales-assistants"
+  - "lead-generation"
+tags:
+  - "enterprise"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/salesmate.io.ico"
+markdown: "## Overview\n\nSalesmate is an AI-enabled platform that combines CRM, marketing automation, support, communication and workflow tools for companies of mid-market or enterprise size.\n\n## Links\n\n- Website: <https://salesmate.io/>\n\nListed under CRM, Sales Assistants, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

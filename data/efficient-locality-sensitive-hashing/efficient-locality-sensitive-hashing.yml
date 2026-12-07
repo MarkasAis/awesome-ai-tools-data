@@ -1,0 +1,11 @@
+name: "Efficient Locality Sensitive Hashing"
+description: "Efficient Locality Sensitive Hashing is a research thesis by Jingfan Meng on locality-sensitive hashing for approximate nearest neighbor search, covering algorithms, core primitives and applications relevant to vector indexes."
+source_url: "https://repository.gatech.edu/bitstreams/d4bcf2e3-0d86-44c5-8376-d67639a060b4/download"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/repository.gatech.edu.ico"
+markdown: "# Efficient Locality Sensitive Hashing\r\n\r\nThis work by Jingfan Meng is a comprehensive research thesis on efficient locality-sensitive hashing (LSH), covering algorithmic solutions, core primitives, and applications for approximate nearest neighbor search. It is relevant to vector databases because LSH-based indexing is a foundational technique for scalable similarity search over high-dimensional vectors, informing the design of vector indexes, retrieval engines, and similarity search modules in modern vector database systems.\r\n\r\n[https://repository.gatech.edu/bitstreams/d4bcf2e3-0d86-44c5-8376-d67639a060b4/download](https://repository.gatech.edu/bitstreams/d4bcf2e3-0d86-44c5-8376-d67639a060b4/download)\n"
+updated_at: "2026-12-07 19:52"

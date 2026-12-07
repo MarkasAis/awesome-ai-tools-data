@@ -1,0 +1,13 @@
+name: "APIClaw"
+description: "APIClaw is a flat-rate OpenAI-compatible AI API launched in September 2026 that supports Claude, GPT, Kimi, Qwen, DeepSeek, and GLM models. It offers monthly plans from $19 to $129 with a 50 free trial, and is not token-based."
+source_url: "https://apiclaw.biz/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "llm-gateways"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/apiclaw.biz.ico"
+markdown: "## Overview\r\n\r\nAPIClaw is a flat-rate AI API service that is OpenAI-compatible and supports multiple model providers including Claude, GPT, Kimi, Qwen, DeepSeek, and GLM.\r\n\r\n## Features\r\n\r\n- OpenAI-compatible AI API\r\n- Models: Claude, GPT, Kimi, Qwen, DeepSeek, GLM\r\n- Flat-rate pricing\r\n\r\n## Pricing\r\n\r\n- $19–$129 per month\r\n- 50 free trial\r\n- Not token-based\r\n\r\n## Launch Date\r\n\r\nSeptember 27, 2026\n"
+updated_at: "2026-12-07 19:52"

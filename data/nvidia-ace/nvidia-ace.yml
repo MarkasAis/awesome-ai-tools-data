@@ -1,0 +1,14 @@
+name: "NVIDIA ACE"
+description: "NVIDIA ACE creates lifelike AI characters that talk, move and sync their lips, as part of NVIDIA's broader building blocks for agents that reason, plan and act for enterprises."
+source_url: "https://www.nvidia.com/en-us/ai"
+featured: false
+category:
+  - "characters-companions"
+  - "games-game-dev"
+  - "lip-sync"
+tags:
+  - "enterprise"
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/nvidia.com.ico"
+markdown: "## Overview\n\nNVIDIA ACE creates lifelike AI characters that talk, move and sync their lips, as part of NVIDIA's broader building blocks for agents that reason, plan and act for enterprises.\n\n## Links\n\n- Website: <https://www.nvidia.com/en-us/ai>\n\nListed under Characters & Companions, Games & Game Development, Lip Sync.\n"
+updated_at: "2026-12-07 19:52"

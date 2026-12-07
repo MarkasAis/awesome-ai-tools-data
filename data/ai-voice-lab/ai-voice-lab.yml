@@ -1,0 +1,13 @@
+name: "AI Voice Lab"
+description: "AI Voice Lab turns text into lifelike speech and can clone voices, for use in videos, podcasts and other digital content."
+source_url: "https://aivoicelab.net/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-cloning"
+  - "podcast-tools"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/aivoicelab.net.ico"
+markdown: "## Overview\n\nAI Voice Lab turns text into lifelike speech and can clone voices, for use in videos, podcasts and other digital content.\n\n## Links\n\n- Website: <https://aivoicelab.net/>\n\nListed under Text to Speech, Voice Cloning, Podcast Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Vaani Voice"
+description: "Vaani Voice is a platform for building multilingual voice agents that make phone calls, link to your business tools and remember customer context between conversations."
+source_url: "https://vaani.dev/"
+featured: false
+category:
+  - "voice-assistants"
+  - "sales-assistants"
+  - "agent-builders"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/vaani.dev.ico"
+markdown: "## Overview\n\nVaani Voice is a platform for building multilingual voice agents that make phone calls, link to your business tools and remember customer context between conversations.\n\n## Links\n\n- Website: <https://vaani.dev/>\n\nListed under Voice Assistants & Voice Agents, Sales Assistants, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

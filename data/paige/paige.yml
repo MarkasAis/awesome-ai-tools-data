@@ -1,0 +1,12 @@
+name: "Paige"
+description: "Paige makes software that applies AI to cancer diagnosis, treatment decisions and biomarker discovery for pathology teams."
+source_url: "https://paige.ai/"
+featured: false
+category:
+  - "health-medicine"
+  - "image-recognition"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/paige.ai.ico"
+markdown: "## Overview\n\nPaige makes software that applies AI to cancer diagnosis, treatment decisions and biomarker discovery for pathology teams.\n\n## Links\n\n- Website: <https://paige.ai/>\n\nListed under Health & Medicine, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

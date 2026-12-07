@@ -1,0 +1,12 @@
+name: "AI Song Generator"
+description: "AI Song Generator makes songs from a prompt or lyrics, in any genre and with vocals, and the songs are royalty-free."
+source_url: "https://ai-song.ai/"
+featured: false
+category:
+  - "music-generators"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/ai-song.ai.ico"
+markdown: "## Overview\n\nAI Song Generator makes songs from a prompt or lyrics, in any genre and with vocals, and the songs are royalty-free.\n\n## Links\n\n- Website: <https://ai-song.ai/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

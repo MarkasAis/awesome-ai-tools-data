@@ -1,0 +1,11 @@
+name: "RediSearch"
+description: "Redis Stack with vector search via RediSearch module, HNSW/Flat"
+source_url: "https://github.com/RediSearch/RediSearch"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nRedis module for full-text, secondary indexing, vector similarity (KNN/filtered/range).\r\n\r\n## Features\r\n\r\n- Vector similarity: KNN, filtered KNN\r\n- Full-text with tf-idf, phonetic, stemming\r\n- Aggregations, geospatial\r\n- Cluster scaling (Enterprise)\r\n\r\n## License\r\n\r\nRSALv2/SSPLv1\r\n\r\n## Pricing\r\n\r\nOpen-source; Enterprise for clusters.\n"
+updated_at: "2026-12-07 19:52"

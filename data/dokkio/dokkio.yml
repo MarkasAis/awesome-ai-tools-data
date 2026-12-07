@@ -1,0 +1,14 @@
+name: "Dokkio"
+description: "Dokkio is one workspace for finding, sorting and understanding files kept in OneDrive, Slack, Box, Gmail, Google Drive and Dropbox."
+source_url: "https://dokkio.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "document-assistants"
+  - "ai-search-engines"
+tags:
+  - "free-trial"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/dokkio.com.ico"
+markdown: "## Overview\n\nDokkio is one workspace for finding, sorting and understanding files kept in OneDrive, Slack, Box, Gmail, Google Drive and Dropbox.\n\n## Links\n\n- Website: <https://dokkio.com/>\n\nListed under Knowledge Bases, Document Assistants, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Raycast"
+description: "Raycast is a launcher for Mac, and also Windows, that starts apps, answers AI questions and runs thousands of free extensions. An AI keyboard is offered for iPhone."
+source_url: "https://raycast.com/"
+featured: false
+category:
+  - "productivity-tools"
+  - "ai-chatbots"
+  - "personal-assistants"
+tags:
+  - "desktop-app"
+  - "mobile-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/raycast.com.ico"
+markdown: "## Overview\n\nRaycast is a launcher for Mac, and also Windows, that starts apps, answers AI questions and runs thousands of free extensions. An AI keyboard is offered for iPhone.\n\n## Links\n\n- Website: <https://raycast.com/>\n\nListed under Productivity Tools, AI Chatbots, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

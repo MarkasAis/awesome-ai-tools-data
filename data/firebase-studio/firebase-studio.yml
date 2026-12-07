@@ -1,0 +1,13 @@
+name: "Firebase Studio"
+description: "Firebase Studio is a web-based workspace for building full-stack apps with Gemini assistance and full app previews running on cloud emulators."
+source_url: "https://firebase.studio/"
+featured: false
+category:
+  - "app-builders"
+  - "code-assistants"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/firebase.studio.ico"
+markdown: "## Overview\n\nFirebase Studio is a web-based workspace for building full-stack apps with Gemini assistance and full app previews running on cloud emulators.\n\n## Links\n\n- Website: <https://firebase.studio/>\n\nListed under AI App Builders, Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

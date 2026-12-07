@@ -1,0 +1,16 @@
+name: "OpenHuman by TinyHumans"
+description: "TinyHumans makes open source agents including OpenHuman, a private desktop personal AI with long-term memory and many integrations that acts on your behalf."
+source_url: "https://tinyhumans.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "autonomous-agents"
+  - "knowledge-management"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "privacy-focused"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/tinyhumans.ai.ico"
+markdown: "## Overview\n\nTinyHumans makes open source agents including OpenHuman, a private desktop personal AI with long-term memory and many integrations that acts on your behalf.\n\n## Links\n\n- Website: <https://tinyhumans.ai/>\n\nListed under Personal Assistants, Autonomous Agents, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

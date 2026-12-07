@@ -1,0 +1,13 @@
+name: "Yappr"
+description: "Yappr is a Mac app that brings Codex and Claude Code agent status into the notch, where you answer their questions or permission requests by click or voice, and dictate prompts with push-to-talk."
+source_url: "https://www.useyappr.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "speech-to-text"
+tags:
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/useyappr.com.ico"
+markdown: "## Overview\n\nYappr is a Mac app that brings Codex and Claude Code agent status into the notch, where you answer their questions or permission requests by click or voice, and dictate prompts with push-to-talk.\n\n## Links\n\n- Website: <https://www.useyappr.com/>\n\nListed under Developer Tools, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,17 @@
+name: "Caprock"
+description: "Caprock is a free desktop app and plugin that runs Gemini CLI, OpenCode, Codex and Claude Code together and tracks cost, activity and plan limits per repository."
+source_url: "https://github.com/dspv/caprock"
+featured: false
+category:
+  - "developer-tools"
+  - "llmops-observability"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "local"
+  - "free-plan"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCaprock is a free desktop app and plugin that runs Gemini CLI, OpenCode, Codex and Claude Code together and tracks cost, activity and plan limits per repository.\n\n## Links\n\n- Repository: <https://github.com/dspv/caprock>\n\nLicense: Apache-2.0.\n\nListed under Developer Tools, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

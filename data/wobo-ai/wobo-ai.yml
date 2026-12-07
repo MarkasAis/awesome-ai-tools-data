@@ -1,0 +1,13 @@
+name: "Wobo AI"
+description: "Wobo scans millions of job listings, matches you to suitable roles and sends applications in your own voice. The job search is free and needs no card."
+source_url: "https://wobo.ai/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/wobo.ai.ico"
+markdown: "## Overview\n\nWobo scans millions of job listings, matches you to suitable roles and sends applications in your own voice. The job search is free and needs no card.\n\n## Links\n\n- Website: <https://wobo.ai/>\n\nListed under Job Search, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

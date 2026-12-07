@@ -1,0 +1,14 @@
+name: "Stacker"
+description: "Stacker builds customer portals, internal tools and partner apps on top of a database, Google Sheet or Airtable base without writing code."
+source_url: "https://stackerhq.com/"
+featured: false
+category:
+  - "no-code-low-code"
+  - "app-builders"
+  - "workflow-automation"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/stackerhq.com.ico"
+markdown: "## Overview\n\nStacker builds customer portals, internal tools and partner apps on top of a database, Google Sheet or Airtable base without writing code.\n\n## Links\n\n- Website: <https://stackerhq.com/>\n\nListed under No-Code & Low-Code, AI App Builders, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

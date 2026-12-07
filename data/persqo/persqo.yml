@@ -1,0 +1,12 @@
+name: "Persqo"
+description: "Persqo sends AI personas through your web app the way real customers would, in a real browser, ranks the problems it finds and hands your coding agent prompts to fix them; it also helps with AI search visibility."
+source_url: "https://persqo.com/"
+featured: false
+category:
+  - "testing-qa"
+  - "ai-search-visibility"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/persqo.com.ico"
+markdown: "## Overview\n\nPersqo sends AI personas through your web app the way real customers would, in a real browser, ranks the problems it finds and hands your coding agent prompts to fix them; it also helps with AI search visibility.\n\n## Links\n\n- Website: <https://persqo.com/>\n\nListed under Testing & QA, AI Search Visibility (GEO).\n"
+updated_at: "2026-12-07 19:52"

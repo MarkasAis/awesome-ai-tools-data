@@ -1,0 +1,14 @@
+name: "PPIO派欧云"
+description: "PPIO is a cloud provider for AI agents, offering model APIs, agent sandboxes, GPU compute and agent hosting for businesses and developers."
+source_url: "https://ppio.com/"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "gpu-cloud"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ppio.com.ico"
+markdown: "## Overview\n\nPPIO is a cloud provider for AI agents, offering model APIs, agent sandboxes, GPU compute and agent hosting for businesses and developers.\n\n## Links\n\n- Website: <https://ppio.com/>\n\nListed under Model APIs & Hosting, GPU Cloud, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

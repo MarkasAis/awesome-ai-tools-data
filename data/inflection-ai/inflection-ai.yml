@@ -1,0 +1,12 @@
+name: "Inflection AI"
+description: "Inflection AI is an AI-first company working on personal intelligence and a new way for people to interact with computers."
+source_url: "https://inflection.ai/"
+featured: false
+category:
+  - "llms"
+  - "personal-assistants"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/inflection.ai.ico"
+markdown: "## Overview\n\nInflection AI is an AI-first company working on personal intelligence and a new way for people to interact with computers.\n\n## Links\n\n- Website: <https://inflection.ai/>\n\nListed under Large Language Models, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

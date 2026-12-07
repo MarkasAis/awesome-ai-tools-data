@@ -1,0 +1,13 @@
+name: "Musick.ai"
+description: "Musick.ai is a free online song maker that composes music with AI in many genres, with a music theory section and a community music plaza."
+source_url: "https://musick.ai/"
+featured: false
+category:
+  - "music-generators"
+  - "poetry-lyrics"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/musick.ai.ico"
+markdown: "## Overview\n\nMusick.ai is a free online song maker that composes music with AI in many genres, with a music theory section and a community music plaza.\n\n## Links\n\n- Website: <https://musick.ai/>\n\nListed under Music Generators, Poetry & Lyrics.\n"
+updated_at: "2026-12-07 19:52"

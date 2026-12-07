@@ -1,0 +1,13 @@
+name: "ZeroGPT"
+description: "ZeroGPT checks pasted writing for signs it came from ChatGPT, Gemini or other GPT versions. It is free and marks suspect sentences."
+source_url: "https://zerogpt.cc/"
+featured: false
+category:
+  - "ai-detectors"
+  - "plagiarism-checkers"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/zerogpt.cc.ico"
+markdown: "## Overview\n\nZeroGPT checks pasted writing for signs it came from ChatGPT, Gemini or other GPT versions. It is free and marks suspect sentences.\n\n## Links\n\n- Website: <https://zerogpt.cc/>\n\nListed under AI Content Detectors, Plagiarism Checkers.\n"
+updated_at: "2026-12-07 19:52"

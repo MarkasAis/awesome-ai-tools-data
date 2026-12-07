@@ -1,0 +1,12 @@
+name: "Embedding Cache"
+description: "Caching mechanism for storing and reusing previously computed embeddings to reduce API costs and latency. Essential optimization for production RAG systems processing repeated or similar content."
+source_url: "https://github.com/zilliztech/GPTCache"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nEmbedding caches store computed embeddings to avoid redundant API calls. Critical for cost reduction and performance in production systems.\r\n\r\n## Why Cache Embeddings?\r\n\r\n### Cost Savings\r\n- OpenAI embeddings: $0.13 per 1M tokens\r\n- Repeated content → wasted money\r\n- Cache hit rate of 30-50% typical\r\n- 30-50% cost reduction\r\n\r\n### Performance\r\n- API latency: 100-500ms\r\n- Cache lookup: <10ms\r\n- 10-50x faster for cache hits\r\n\r\n## Implementation\r\n\r\n```python\r\nimport hashlib\r\nimport redis\r\n\r\nclass EmbeddingCache:\r\n    def __init__(self, redis_client):\r\n        self.redis = redis_client\r\n        \r\n    def get_embedding(self, text):\r\n        # Create cache key\r\n        key = hashlib.sha256(text.encode()).hexdigest()\r\n        \r\n        # Check cache\r\n        cached = self.redis.get(key)\r\n        if cached:\r\n            return json.loads(cached)\r\n            \r\n        # Compute and cache\r\n        embedding = embedding_model.encode(text)\r\n        self.redis.set(key, json.dumps(embedding), ex=86400)  # 24h TTL\r\n        return embedding\r\n```\r\n\r\n## Cache Strategies\r\n\r\n### Exact Match\r\n- Hash text content\r\n- 100% accuracy\r\n- Lower hit rate\r\n\r\n### Semantic Cache\r\n- Find similar cached texts\r\n- Higher hit rate\r\n- Approximate matches\r\n- Uses vector DB for cache lookup\r\n\r\n## GPTCache\r\n\r\nDedicated library for LLM caching:\r\n- Semantic caching\r\n- Multiple backends (Redis, Milvus)\r\n- Similarity thresholds\r\n- TTL management\r\n\r\n## Best Practices\r\n\r\n1. **Normalize Text**: Lowercase, trim whitespace\r\n2. **Set TTL**: Expire old embeddings\r\n3. **Monitor Hit Rate**: Track cache effectiveness\r\n4. **Size Limits**: Prevent unbounded growth\r\n5. **Invalidation**: Clear when model updates\r\n\r\n## Pricing\r\n\r\nCache storage costs (Redis/Memcached) typically < embedding API costs.\n"
+updated_at: "2026-12-07 19:52"

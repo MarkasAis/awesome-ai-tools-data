@@ -1,0 +1,12 @@
+name: "MediSearch"
+description: "A medical search engine that answers health questions directly with science-based information drawn from trusted medical literature."
+source_url: "https://medisearch.io/"
+featured: false
+category:
+  - "health-medicine"
+  - "ai-search-engines"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/medisearch.io.ico"
+markdown: "## Overview\n\nA medical search engine that answers health questions directly with science-based information drawn from trusted medical literature.\n\n## Links\n\n- Website: <https://medisearch.io/>\n\nListed under Health & Medicine, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Yumzi"
+description: "Yumzi builds restaurant menus from your dishes, notes or PDFs, with automatic layout, files ready to print, QR menus and 25 languages. Free to start."
+source_url: "https://yumzi.app/"
+featured: false
+category:
+  - "document-extraction"
+  - "translation"
+  - "ecommerce"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/yumzi.app.ico"
+markdown: "## Overview\n\nYumzi builds restaurant menus from your dishes, notes or PDFs, with automatic layout, files ready to print, QR menus and 25 languages. Free to start.\n\n## Links\n\n- Website: <https://yumzi.app/>\n\nListed under Document Extraction, Translation, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

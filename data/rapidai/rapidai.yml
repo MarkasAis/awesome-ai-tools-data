@@ -1,0 +1,13 @@
+name: "RapidAI"
+description: "RapidAI is an enterprise platform for hospitals whose clinical AI quantifies and monitors findings in many parts of the body and fits into software clinicians use today."
+source_url: "https://rapidai.com/"
+featured: false
+category:
+  - "health-medicine"
+  - "image-recognition"
+tags:
+  - "enterprise"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/rapidai.com.ico"
+markdown: "## Overview\n\nRapidAI is an enterprise platform for hospitals whose clinical AI quantifies and monitors findings in many parts of the body and fits into software clinicians use today.\n\n## Links\n\n- Website: <https://rapidai.com/>\n\nListed under Health & Medicine, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

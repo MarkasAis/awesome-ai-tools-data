@@ -1,0 +1,13 @@
+name: "Remusic"
+description: "Remusic composes full songs of up to four minutes from a prompt, and adds remixing, track analysis, lyric writing, cover versions and sheet music."
+source_url: "https://remusic.ai/"
+featured: false
+category:
+  - "music-generators"
+  - "poetry-lyrics"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/remusic.ai.ico"
+markdown: "## Overview\n\nRemusic composes full songs of up to four minutes from a prompt, and adds remixing, track analysis, lyric writing, cover versions and sheet music.\n\n## Links\n\n- Website: <https://remusic.ai/>\n\nListed under Music Generators, Poetry & Lyrics.\n"
+updated_at: "2026-12-07 19:52"

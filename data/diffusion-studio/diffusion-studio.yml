@@ -1,0 +1,13 @@
+name: "Diffusion Studio"
+description: "Diffusion Studio is a browser video editor rendering on your own GPU, which agents like Claude Code and Codex can operate, with every edit preserved as code."
+source_url: "https://diffusion.studio/"
+featured: false
+category:
+  - "video-editors"
+  - "short-clips"
+tags:
+  - "local"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/diffusion.studio.ico"
+markdown: "## Overview\n\nDiffusion Studio is a browser video editor rendering on your own GPU, which agents like Claude Code and Codex can operate, with every edit preserved as code.\n\n## Links\n\n- Website: <https://diffusion.studio/>\n\nListed under AI Video Editors, Short Clips & Repurposing.\n"
+updated_at: "2026-12-07 19:52"

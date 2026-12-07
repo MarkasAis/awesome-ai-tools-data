@@ -1,0 +1,13 @@
+name: "Kestra"
+description: "Workflow orchestration platform for data, infrastructure, and AI"
+source_url: "https://github.com/kestra-io/kestra"
+featured: false
+category:
+  - "workflow-automation"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nKestra is a workflow orchestration platform for data, infrastructure, and AI processes defined in code or a UI.\r\n\r\n## Features\r\n\r\n- Workflow orchestration\r\n- Data pipeline management\r\n- Infrastructure automation\r\n- AI process orchestration\r\n- Code or UI definition\r\n\r\n## Deployment\r\n\r\n- Self-hosted\r\n- Vendor cloud\r\n\r\n## License\r\n\r\nApache-2.0 core, separately licensed enterprise features\n"
+updated_at: "2026-12-07 19:52"

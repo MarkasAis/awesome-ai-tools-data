@@ -1,0 +1,13 @@
+name: "PixRemove"
+description: "PixRemove erases photo backgrounds and stray objects using AI. It costs nothing, requires no account, leaves no watermark and downloads HD transparent PNGs."
+source_url: "https://pixremove.com/"
+featured: false
+category:
+  - "background-removers"
+  - "photo-editors"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/pixremove.com.ico"
+markdown: "## Overview\n\nPixRemove erases photo backgrounds and stray objects using AI. It costs nothing, requires no account, leaves no watermark and downloads HD transparent PNGs.\n\n## Links\n\n- Website: <https://pixremove.com/>\n\nListed under Background Removers, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

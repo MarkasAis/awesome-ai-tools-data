@@ -1,0 +1,13 @@
+name: "PC Builder AI"
+description: "PC Builder AI asks what you will use a computer for and your budget, then returns a compatible parts list with current Amazon prices. Free to use."
+source_url: "https://pcbuilderai.com/"
+featured: false
+category:
+  - "ecommerce"
+  - "personal-assistants"
+tags:
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/pcbuilderai.com.ico"
+markdown: "## Overview\n\nPC Builder AI asks what you will use a computer for and your budget, then returns a compatible parts list with current Amazon prices. Free to use.\n\n## Links\n\n- Website: <https://pcbuilderai.com/>\n\nListed under E-commerce, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

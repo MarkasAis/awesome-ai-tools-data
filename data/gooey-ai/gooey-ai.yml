@@ -1,0 +1,15 @@
+name: "Gooey.AI"
+description: "Gooey.AI is a low-code platform for orchestrating AI that works with many models and languages, used to assemble copilots and chatbots for sectors like education and health."
+source_url: "https://gooey.ai/"
+featured: false
+category:
+  - "no-code-low-code"
+  - "agent-builders"
+  - "chatbot-builders"
+tags:
+  - "no-code"
+  - "multilingual"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/gooey.ai.ico"
+markdown: "## Overview\n\nGooey.AI is a low-code platform for orchestrating AI that works with many models and languages, used to assemble copilots and chatbots for sectors like education and health.\n\n## Links\n\n- Website: <https://gooey.ai/>\n\nListed under No-Code & Low-Code, Agent Builders & Frameworks, Chatbot Builders.\n"
+updated_at: "2026-12-07 19:52"

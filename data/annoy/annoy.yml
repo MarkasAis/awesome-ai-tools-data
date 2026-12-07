@@ -1,0 +1,12 @@
+name: "Annoy"
+description: "Annoy (Approximate Nearest Neighbors Oh Yeah) is an ANN index library using random projection trees for fast search over static, read-heavy indexes. It has C++ and Python bindings, multi-threading and memory mapping."
+source_url: "https://github.com/spotify/annoy"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Features\r\n\r\n- Static and dynamic index support\r\n- Memory-mapped files for sharing indices between processes\r\n- Custom distance metrics: Euclidean, Manhattan, Angular, and more\r\n- Python, C++, and other language bindings\r\n\r\n## Installation and Usage\r\n\r\nAnnoy can be installed using pip, and it has an easy-to-use Python API with examples and tutorials available on the project's GitHub page.\n"
+updated_at: "2026-12-07 19:52"

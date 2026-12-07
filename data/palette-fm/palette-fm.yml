@@ -1,0 +1,13 @@
+name: "Palette.fm"
+description: "Palette.fm adds realistic color to black and white photos within seconds, free to try and without signing up."
+source_url: "https://palette.fm/"
+featured: false
+category:
+  - "photo-restoration"
+  - "photo-editors"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/palette.fm.ico"
+markdown: "## Overview\n\nPalette.fm adds realistic color to black and white photos within seconds, free to try and without signing up.\n\n## Links\n\n- Website: <https://palette.fm/>\n\nListed under Photo Restoration, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

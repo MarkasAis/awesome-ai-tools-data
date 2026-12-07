@@ -1,0 +1,13 @@
+name: "讯飞文书"
+description: "iFlytek Wenshu is a writing platform tuned for official documents on the Spark model, supporting material prep, drafting and proofreading, with recording-based notes and draft-from-draft writing."
+source_url: "https://gw.iflydocs.com/"
+featured: false
+category:
+  - "document-assistants"
+  - "writing-assistants"
+  - "report-writing"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/gw.iflydocs.com.ico"
+markdown: "## Overview\n\niFlytek Wenshu is a writing platform tuned for official documents on the Spark model, supporting material prep, drafting and proofreading, with recording-based notes and draft-from-draft writing.\n\n## Links\n\n- Website: <https://gw.iflydocs.com/>\n\nListed under Document Assistants, Writing Assistants, Report Writing.\n"
+updated_at: "2026-12-07 19:52"

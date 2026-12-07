@@ -1,0 +1,12 @@
+name: "Fira"
+description: "Fira cuts research time for financial analysts by finding, analyzing and quoting from large numbers of public-company filings."
+source_url: "https://firaresearch.com/"
+featured: false
+category:
+  - "investing-trading"
+  - "research-tools"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/firaresearch.com.ico"
+markdown: "## Overview\n\nFira cuts research time for financial analysts by finding, analyzing and quoting from large numbers of public-company filings.\n\n## Links\n\n- Website: <https://firaresearch.com/>\n\nListed under Investing & Trading, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

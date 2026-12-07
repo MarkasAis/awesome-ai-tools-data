@@ -1,0 +1,13 @@
+name: "ZooWork"
+description: "A platform for building and running AI agents that draw on a company's knowledge, apps and workflows, with approval steps, security settings and admin control over what they do."
+source_url: "https://zoowork.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/zoowork.ai.ico"
+markdown: "## Overview\n\nA platform for building and running AI agents that draw on a company's knowledge, apps and workflows, with approval steps, security settings and admin control over what they do.\n\n## Links\n\n- Website: <https://zoowork.ai/>\n\nListed under Agent Builders & Frameworks, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

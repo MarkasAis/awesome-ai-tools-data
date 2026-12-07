@@ -1,0 +1,13 @@
+name: "Powabase"
+description: "Powabase is a backend for AI apps, giving each project its own Postgres, auth and storage, plus document retrieval indexed on upload and built-in agents. It positions itself against Supabase."
+source_url: "https://powabase.ai/"
+featured: false
+category:
+  - "app-builders"
+  - "agent-builders"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/powabase.ai.ico"
+markdown: "## Overview\n\nPowabase is a backend for AI apps, giving each project its own Postgres, auth and storage, plus document retrieval indexed on upload and built-in agents. It positions itself against Supabase.\n\n## Links\n\n- Website: <https://powabase.ai/>\n\nListed under AI App Builders, Agent Builders & Frameworks, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

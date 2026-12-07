@@ -1,0 +1,12 @@
+name: "Mentimeter"
+description: "Mentimeter adds live polls, quizzes and audience questions to presentations for meetings, classrooms and events, and can draft the content with AI."
+source_url: "https://mentimeter.com/"
+featured: false
+category:
+  - "presentations"
+  - "forms-surveys"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/mentimeter.com.ico"
+markdown: "## Overview\n\nMentimeter adds live polls, quizzes and audience questions to presentations for meetings, classrooms and events, and can draft the content with AI.\n\n## Links\n\n- Website: <https://mentimeter.com/>\n\nListed under Presentation Makers, Forms & Surveys.\n"
+updated_at: "2026-12-07 19:52"

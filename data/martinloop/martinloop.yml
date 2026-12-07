@@ -1,0 +1,13 @@
+name: "MartinLoop"
+description: "MartinLoop wraps autonomous coding agents in an open-source control layer with hard budget limits, verifier gates, clear reasons for stopping and a receipt for each run, for Claude Code and Codex jobs."
+source_url: "https://github.com/Keesan12/martin-loop"
+featured: false
+category:
+  - "autonomous-agents"
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMartinLoop wraps autonomous coding agents in an open-source control layer with hard budget limits, verifier gates, clear reasons for stopping and a receipt for each run, for Claude Code and Codex jobs.\n\n## Links\n\n- Repository: <https://github.com/Keesan12/martin-loop>\n\nLicense: Apache-2.0.\n\nListed under Autonomous Agents, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

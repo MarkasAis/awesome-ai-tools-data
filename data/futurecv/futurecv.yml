@@ -1,0 +1,13 @@
+name: "FutureCV"
+description: "FutureCV is a Chinese resume maker with many free templates, AI polishing and scoring of resumes and online editing; only the PDF download requires a paid membership."
+source_url: "https://futurecv.cn/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/futurecv.cn.ico"
+markdown: "## Overview\n\nFutureCV is a Chinese resume maker with many free templates, AI polishing and scoring of resumes and online editing; only the PDF download requires a paid membership.\n\n## Links\n\n- Website: <https://futurecv.cn/>\n\nListed under Resumes & Cover Letters, Job Search.\n"
+updated_at: "2026-12-07 19:52"

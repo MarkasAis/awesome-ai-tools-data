@@ -1,0 +1,14 @@
+name: "Hypar"
+description: "Hypar lets architects and developers plan building layouts with site and Revit data, adjust them with automatic measurements and send results back to Revit. It offers a free trial."
+source_url: "https://hypar.io/"
+featured: false
+category:
+  - "interior-architecture"
+  - "3d-generators"
+tags:
+  - "free-trial"
+  - "plugin"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/hypar.io.ico"
+markdown: "## Overview\n\nHypar lets architects and developers plan building layouts with site and Revit data, adjust them with automatic measurements and send results back to Revit. It offers a free trial.\n\n## Links\n\n- Website: <https://hypar.io/>\n\nListed under Interior & Architecture, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

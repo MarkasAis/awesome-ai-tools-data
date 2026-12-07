@@ -1,0 +1,12 @@
+name: "ruvector-mincut"
+description: "Rust implementation of subpolynomial fully-dynamic min-cut algorithm for AI coherence checks, network resilience, and agent coordination. Features 256-core parallel optimization and WASM bindings for browser use."
+source_url: "https://crates.io/crates/ruvector-mincut"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nDynamic min-cut for real-time graph analysis in AI systems.\r\n\r\n## Features\r\n\r\n- Subpolynomial update time (n^0.12)\r\n- Blake3 hash chain audits\r\n- Applications: hallucination gates, neural pruning\r\n- Node.js/WASM bindings\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

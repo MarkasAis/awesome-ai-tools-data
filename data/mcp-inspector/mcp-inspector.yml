@@ -1,0 +1,13 @@
+name: "MCP Inspector"
+description: "MCP Inspector is a visual testing tool for Model Context Protocol servers, used by developers to check that their servers behave as expected."
+source_url: "https://github.com/modelcontextprotocol/inspector"
+featured: false
+category:
+  - "testing-qa"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMCP Inspector is a visual testing tool for Model Context Protocol servers, used by developers to check that their servers behave as expected.\n\n## Links\n\n- Repository: <https://github.com/modelcontextprotocol/inspector>\n\nListed under Testing & QA, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

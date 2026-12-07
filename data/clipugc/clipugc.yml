@@ -1,0 +1,15 @@
+name: "ClipUGC"
+description: "ClipUGC lets you produce UGC-style app videos starring an AI influencer with a consistent face and your own screen recording inside, using a command-line tool, an MCP server or a Claude Code plugin."
+source_url: "https://github.com/clipugc/ClipUGC-CLI"
+featured: false
+category:
+  - "ugc-ad-videos"
+  - "video-generators"
+tags:
+  - "open-source"
+  - "cli"
+  - "plugin"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nClipUGC lets you produce UGC-style app videos starring an AI influencer with a consistent face and your own screen recording inside, using a command-line tool, an MCP server or a Claude Code plugin.\n\n## Links\n\n- Repository: <https://github.com/clipugc/ClipUGC-CLI>\n\nLicense: MIT.\n\nListed under UGC & Ad Videos, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "WalletTriage"
+description: "Real-time wallet risk check for AI agents: one x402-paid GET"
+source_url: "https://wallettriage.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/wallettriage.com.ico"
+markdown: "## Overview\r\n\r\nWalletTriage is a real-time wallet risk check service for AI agents using x402 payments.\r\n\r\n## Features\r\n\r\n- One x402-paid GET request\r\n- Cross-references address's active ERC20 approvals with live exploit threat feed\r\n- Returns risk score (0-100)\r\n- Returns risk level\r\n- Returns revoke-first findings before agent acts\r\n- $0.01 USDC on Base mainnet\r\n- Stateless, no signup or API key\r\n- MCP server available (npx wallettriage-mcp)\r\n- ElizaOS plugin available (plugin-wallettriage)\r\n\r\n## Pricing\r\n\r\n$0.01 USDC per check on Base mainnet.\r\n\r\n## Deployment\r\n\r\nWeb service at wallettriage.com\r\n\r\n## OpenAPI\r\n\r\nhttps://api.wallettriage.com/openapi.yaml\n"
+updated_at: "2026-12-07 19:52"

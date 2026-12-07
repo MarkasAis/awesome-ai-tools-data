@@ -1,0 +1,14 @@
+name: "FineChat.ai"
+description: "A chat site offering free online access to GPT-4o, with multimodal input, a longer context window and an API for integration."
+source_url: "https://finechat.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "llms"
+tags:
+  - "api"
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/finechat.ai.ico"
+markdown: "## Overview\n\nA chat site offering free online access to GPT-4o, with multimodal input, a longer context window and an API for integration.\n\n## Links\n\n- Website: <https://finechat.ai/>\n\nListed under AI Chatbots, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

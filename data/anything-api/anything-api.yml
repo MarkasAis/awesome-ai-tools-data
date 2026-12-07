@@ -1,0 +1,13 @@
+name: "Anything API"
+description: "Describe a web task in plain language and the service builds a dependable API endpoint for it, so developers skip selectors, scraping scripts and upkeep."
+source_url: "https://anything.notte.cc/"
+featured: false
+category:
+  - "web-scraping"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/anything.notte.cc.ico"
+markdown: "## Overview\n\nDescribe a web task in plain language and the service builds a dependable API endpoint for it, so developers skip selectors, scraping scripts and upkeep.\n\n## Links\n\n- Website: <https://anything.notte.cc/>\n\nListed under Web Scraping & Data Extraction, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

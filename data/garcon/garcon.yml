@@ -1,0 +1,14 @@
+name: "Garcon"
+description: "Garcon is a self-hosted workspace in the browser and on mobile for running parallel coding agents, steering them as they work, reviewing diffs and handling Git pull requests."
+source_url: "https://github.com/cfal/garcon"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "self-hosted"
+  - "mobile-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGarcon is a self-hosted workspace in the browser and on mobile for running parallel coding agents, steering them as they work, reviewing diffs and handling Git pull requests.\n\n## Links\n\n- Repository: <https://github.com/cfal/garcon>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

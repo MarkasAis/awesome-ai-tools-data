@@ -1,0 +1,13 @@
+name: "HireFlow"
+description: "HireFlow scans a resume for applicant tracking compatibility and returns a score, missing keywords and fixes within about 30 seconds, without a login."
+source_url: "https://hireflow.net/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/hireflow.net.ico"
+markdown: "## Overview\n\nHireFlow scans a resume for applicant tracking compatibility and returns a score, missing keywords and fixes within about 30 seconds, without a login.\n\n## Links\n\n- Website: <https://hireflow.net/>\n\nListed under Resumes & Cover Letters, Job Search.\n"
+updated_at: "2026-12-07 19:52"

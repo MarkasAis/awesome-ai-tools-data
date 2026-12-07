@@ -1,0 +1,13 @@
+name: "InsForge"
+description: "InsForge is cloud infrastructure for AI coding agents, offering a model gateway, compute, deployment, a database and auth that agents run through a CLI and skills."
+source_url: "https://go.insforge.dev/mogeai"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+tags:
+  - "cli"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/go.insforge.dev.ico"
+markdown: "## Overview\n\nInsForge is cloud infrastructure for AI coding agents, offering a model gateway, compute, deployment, a database and auth that agents run through a CLI and skills.\n\n## Links\n\n- Website: <https://go.insforge.dev/mogeai>\n\nListed under Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

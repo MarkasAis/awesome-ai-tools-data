@@ -1,0 +1,11 @@
+name: "Hyperstack"
+description: "EU-focused GPU cloud with NVIDIA H100, A100, and L40S instances, powered by 100% renewable energy for AI training and inference workloads."
+source_url: "https://www.hyperstack.cloud/"
+featured: false
+category:
+  - "gpu-cloud"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/hyperstack.cloud.ico"
+markdown: "## Overview\r\n\r\nHyperstack is an EU-focused GPU cloud provider offering NVIDIA H100, A100, and L40S instances powered by 100% renewable energy.\r\n\r\n## Features\r\n\r\n- NVIDIA H100, A100, and L40S GPU instances\r\n- EU data center locations\r\n- 100% renewable energy infrastructure\r\n- AI training and inference workloads\r\n\r\n## Pricing\r\n\r\nPaid. Pricing varies by GPU type and usage duration.\n"
+updated_at: "2026-12-07 19:52"

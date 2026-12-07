@@ -1,0 +1,14 @@
+name: "You-TLDR"
+description: "Paste a YouTube link to get a quick summary, a transcript or a translation in over 125 languages, and reuse the video's key points for blog posts."
+source_url: "https://you-tldr.com/"
+featured: false
+category:
+  - "summarizers"
+  - "youtube-tools"
+  - "transcription"
+tags:
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/you-tldr.com.ico"
+markdown: "## Overview\n\nPaste a YouTube link to get a quick summary, a transcript or a translation in over 125 languages, and reuse the video's key points for blog posts.\n\n## Links\n\n- Website: <https://you-tldr.com/>\n\nListed under Summarizers, YouTube Tools, Transcription.\n"
+updated_at: "2026-12-07 19:52"

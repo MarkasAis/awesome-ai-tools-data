@@ -1,0 +1,14 @@
+name: "ShibaClaw"
+description: "ShibaClaw is a personal AI agent you host yourself, chatting through a web UI and adding memory, tool integrations, sub-agents, automations and your choice of local or hosted models."
+source_url: "https://github.com/RikyZ90/ShibaClaw"
+featured: false
+category:
+  - "personal-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nShibaClaw is a personal AI agent you host yourself, chatting through a web UI and adding memory, tool integrations, sub-agents, automations and your choice of local or hosted models.\n\n## Links\n\n- Repository: <https://github.com/RikyZ90/ShibaClaw>\n\nLicense: Apache-2.0.\n\nListed under Personal Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

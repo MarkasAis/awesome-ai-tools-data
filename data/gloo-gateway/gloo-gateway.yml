@@ -1,0 +1,15 @@
+name: "Gloo Gateway"
+description: "Gloo Gateway is an Envoy-based API gateway with AI capabilities for traffic management, security, and observability across hybrid environments. It provides AI-specific routing, transformation, and policy enforcement for Kubernetes and VM workloads."
+source_url: "https://www.solo.io/products/gloo-gateway"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "free-plan"
+  - "enterprise"
+  - "self-hosted"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/solo.io.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://www.solo.io/products/gloo-gateway>\n"
+updated_at: "2026-12-07 19:52"

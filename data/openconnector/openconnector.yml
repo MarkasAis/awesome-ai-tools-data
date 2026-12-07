@@ -1,0 +1,16 @@
+name: "OpenConnector"
+description: "OpenConnector is an open-source authentication gateway that links AI agents to more than 1,700 SaaS providers through an SDK, CLI, MCP, HTTP or OpenAPI."
+source_url: "https://github.com/oomol-lab/open-connector"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+  - "workflow-automation"
+tags:
+  - "open-source"
+  - "api"
+  - "cli"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpenConnector is an open-source authentication gateway that links AI agents to more than 1,700 SaaS providers through an SDK, CLI, MCP, HTTP or OpenAPI.\n\n## Links\n\n- Repository: <https://github.com/oomol-lab/open-connector>\n\nListed under Agent Infrastructure, Developer Tools, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

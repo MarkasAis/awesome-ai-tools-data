@@ -1,0 +1,12 @@
+name: "CodeCarbon"
+description: "A Python package from ML CO2 for tracking and reducing carbon emissions from computing, providing energy and carbon impact estimates for code execution."
+source_url: "https://github.com/mlco2/codecarbon"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nCodeCarbon is a Python package from ML CO2 for tracking and reducing carbon emissions from computing.\r\n\r\n## Features\r\n\r\n- Carbon emission tracking\r\n- Energy impact estimation\r\n- Code execution monitoring\r\n- Carbon reduction\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Copymate"
+description: "Copymate produces batches of search-optimized articles in minutes and can publish them to WordPress sites, including several sites managed from one account."
+source_url: "https://copymate.app/"
+featured: false
+category:
+  - "seo-writing"
+  - "blog-writing"
+  - "content-generators"
+tags:
+  - "plugin"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/copymate.app.ico"
+markdown: "## Overview\n\nCopymate produces batches of search-optimized articles in minutes and can publish them to WordPress sites, including several sites managed from one account.\n\n## Links\n\n- Website: <https://copymate.app/>\n\nListed under SEO Writing, Blog Writing, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

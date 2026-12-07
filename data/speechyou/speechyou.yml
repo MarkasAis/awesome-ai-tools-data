@@ -1,0 +1,14 @@
+name: "Speechyou"
+description: "Speechyou records and transcribes meetings, voice notes and audio files into text, supporting more than 1,700 languages."
+source_url: "https://speechyou.com/"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+  - "meeting-assistants"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/speechyou.com.ico"
+markdown: "## Overview\n\nSpeechyou records and transcribes meetings, voice notes and audio files into text, supporting more than 1,700 languages.\n\n## Links\n\n- Website: <https://speechyou.com/>\n\nListed under Transcription, Speech to Text, Meeting Assistants.\n"
+updated_at: "2026-12-07 19:52"

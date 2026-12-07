@@ -1,0 +1,13 @@
+name: "AIKiss"
+description: "AIKiss converts photos into short romantic kiss clips with AI, with customizable scenes and no editing skills needed."
+source_url: "https://aikiss.ai/"
+featured: false
+category:
+  - "image-to-video"
+  - "video-generators"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/aikiss.ai.ico"
+markdown: "## Overview\n\nAIKiss converts photos into short romantic kiss clips with AI, with customizable scenes and no editing skills needed.\n\n## Links\n\n- Website: <https://aikiss.ai/>\n\nListed under Image to Video, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

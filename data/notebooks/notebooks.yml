@@ -1,0 +1,13 @@
+name: "Notebooks"
+description: "An AI whiteboard for marketers and content creators that links PDFs, videos and websites to ChatGPT, Claude and DeepSeek in one workspace, so context stays in place."
+source_url: "https://notebooks.app/"
+featured: false
+category:
+  - "note-taking"
+  - "productivity-tools"
+  - "knowledge-management"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/notebooks.app.ico"
+markdown: "## Overview\n\nAn AI whiteboard for marketers and content creators that links PDFs, videos and websites to ChatGPT, Claude and DeepSeek in one workspace, so context stays in place.\n\n## Links\n\n- Website: <https://notebooks.app/>\n\nListed under Notes, Productivity Tools, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

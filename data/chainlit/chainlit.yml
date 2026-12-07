@@ -1,0 +1,14 @@
+name: "Chainlit"
+description: "Chainlit is a Python framework, open source, for rapidly creating and launching chat and agent apps with a customizable front end."
+source_url: "https://github.com/Chainlit/chainlit"
+featured: false
+category:
+  - "agent-builders"
+  - "app-builders"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nChainlit is a Python framework, open source, for rapidly creating and launching chat and agent apps with a customizable front end.\n\n## Links\n\n- Repository: <https://github.com/Chainlit/chainlit>\n\nListed under Agent Builders & Frameworks, AI App Builders, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

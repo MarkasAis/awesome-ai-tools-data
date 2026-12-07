@@ -1,0 +1,12 @@
+name: "Deepchecks"
+description: "A Python library for continuous validation and monitoring of machine learning models and data, including drift detection."
+source_url: "https://github.com/deepchecks/deepchecks"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nDeepchecks is a Python library for continuous validation and monitoring of machine learning models and data.\r\n\r\n## Features\r\n\r\n- Continuous model validation\r\n- Data and model drift detection\r\n- ML testing and monitoring\r\n\r\n## Language\r\n\r\nPython\r\n\r\n## License\r\n\r\nOpen source\r\n\r\n## Repository\r\n\r\nhttps://github.com/deepchecks/deepchecks\n"
+updated_at: "2026-12-07 19:52"

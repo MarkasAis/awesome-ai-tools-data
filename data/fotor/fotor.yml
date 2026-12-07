@@ -1,0 +1,14 @@
+name: "Fotor"
+description: "Fotor is an online editor for photos plus a design maker, handling crops, text, effects and retouching, with AI image creation as well. A free tier exists."
+source_url: "https://fotor.com/"
+featured: false
+category:
+  - "photo-editors"
+  - "image-generators"
+  - "graphic-design"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/fotor.com.ico"
+markdown: "## Overview\n\nFotor is an online editor for photos plus a design maker, handling crops, text, effects and retouching, with AI image creation as well. A free tier exists.\n\n## Links\n\n- Website: <https://fotor.com/>\n\nListed under AI Photo Editors, AI Image Generators, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

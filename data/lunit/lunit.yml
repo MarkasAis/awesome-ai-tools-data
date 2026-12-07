@@ -1,0 +1,13 @@
+name: "Lunit"
+description: "Lunit develops medical AI software for early cancer detection and precision oncology, supporting clinicians who read imaging and plan treatment."
+source_url: "https://lunit.io/"
+featured: false
+category:
+  - "health-medicine"
+  - "image-recognition"
+tags:
+  - "enterprise"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/lunit.io.ico"
+markdown: "## Overview\n\nLunit develops medical AI software for early cancer detection and precision oncology, supporting clinicians who read imaging and plan treatment.\n\n## Links\n\n- Website: <https://lunit.io/>\n\nListed under Health & Medicine, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

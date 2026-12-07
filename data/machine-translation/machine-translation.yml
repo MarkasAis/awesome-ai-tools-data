@@ -1,0 +1,13 @@
+name: "Machine Translation"
+description: "Machine Translation runs your text or documents through 22 AI models and returns the translation they agree on most, free and without sign-up."
+source_url: "https://machinetranslation.com/"
+featured: false
+category:
+  - "translation"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/machinetranslation.com.ico"
+markdown: "## Overview\n\nMachine Translation runs your text or documents through 22 AI models and returns the translation they agree on most, free and without sign-up.\n\n## Links\n\n- Website: <https://machinetranslation.com/>\n\nListed under Translation.\n"
+updated_at: "2026-12-07 19:52"

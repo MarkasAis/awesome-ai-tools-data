@@ -1,0 +1,15 @@
+name: "TerraLab AI Agent for QGIS"
+description: "A QGIS plugin that turns plain-language requests into spatial work: it locates datasets, performs analyses and produces maps in your open project, and any change can be undone with one click."
+source_url: "https://github.com/TerraLabAI/QGIS_AI-Agent"
+featured: false
+category:
+  - "data-analysis"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "plugin"
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA QGIS plugin that turns plain-language requests into spatial work: it locates datasets, performs analyses and produces maps in your open project, and any change can be undone with one click.\n\n## Links\n\n- Repository: <https://github.com/TerraLabAI/QGIS_AI-Agent>\n\nLicense: GPL-2.0.\n\nListed under Data Analysis & BI, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

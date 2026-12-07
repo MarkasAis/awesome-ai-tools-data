@@ -1,0 +1,14 @@
+name: "JotMe"
+description: "JotMe handles live translation, transcription, AI note taking, multilingual chat and dictation in 200+ languages for meetings and daily work."
+source_url: "https://jotme.io/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "voice-translation"
+  - "transcription"
+tags:
+  - "multilingual"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/jotme.io.ico"
+markdown: "## Overview\n\nJotMe handles live translation, transcription, AI note taking, multilingual chat and dictation in 200+ languages for meetings and daily work.\n\n## Links\n\n- Website: <https://jotme.io/>\n\nListed under Meeting Assistants, Voice Translation, Transcription.\n"
+updated_at: "2026-12-07 19:52"

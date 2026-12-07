@@ -1,0 +1,14 @@
+name: "Claap"
+description: "Claap captures sales calls, meetings and emails, with or without a meeting bot, keeps the CRM updated, coaches sales reps and forecasts deals, and connects to AI agents."
+source_url: "https://claap.io/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "sales-assistants"
+  - "recorders-note-takers"
+tags:
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/claap.io.ico"
+markdown: "## Overview\n\nClaap captures sales calls, meetings and emails, with or without a meeting bot, keeps the CRM updated, coaches sales reps and forecasts deals, and connects to AI agents.\n\n## Links\n\n- Website: <https://claap.io/>\n\nListed under Meeting Assistants, Sales Assistants, Recorders & Note Takers.\n"
+updated_at: "2026-12-07 19:52"

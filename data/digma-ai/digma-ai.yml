@@ -1,0 +1,13 @@
+name: "Digma AI"
+description: "Digma is a developer tool that has joined the JetBrains AI Platform, so its code and runtime insights now sit within that company's AI products for programmers."
+source_url: "https://digma.ai/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-review"
+  - "monitoring-logs"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/digma.ai.ico"
+markdown: "## Overview\n\nDigma is a developer tool that has joined the JetBrains AI Platform, so its code and runtime insights now sit within that company's AI products for programmers.\n\n## Links\n\n- Website: <https://digma.ai/>\n\nListed under Developer Tools, Code Review, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

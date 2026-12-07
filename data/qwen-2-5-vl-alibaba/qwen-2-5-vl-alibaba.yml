@@ -1,0 +1,12 @@
+name: "Qwen 2.5 VL (Alibaba)"
+description: "Qwen 2.5 VL is Alibaba's vision-language model for document analysis, chart interpretation, OCR and visual reasoning, with support for high-resolution images."
+source_url: "https://github.com/QwenLM/Qwen3-VL"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nQwen 2.5 VL is a flagship open-source vision-language model from Alibaba, available in sizes ranging from 3B to 72B parameters. The 72B model rivals GPT-4o in document understanding benchmarks. It achieves competitive scores including MMBench >80% and MM-Vet >75%.\r\n\r\n## Technical Details\r\n\r\n- **Model sizes**: 3B, 7B, 72B parameters\r\n- **Vision Encoder**: Custom Vision Transformer (ViT) with Native Dynamic Resolution\r\n- **Language Backbone**: Qwen LLM\r\n- **Context Window**: 128k tokens\r\n- **Video Support**: Up to 1 hour of video with Absolute Time Encoding for precise event localization\r\n- **Languages**: Support for 29 languages\r\n- **Key Innovations**: Dynamic resolution ViT handles diverse image sizes without normalization; structured data extraction; object localization; agentic capabilities\r\n\r\n## Features\r\n\r\n- **Native Dynamic Resolution**: Processes images and videos of various sizes without normalization\r\n- **Absolute Time Encoding**: Enables precise video event localization for temporal understanding\r\n- **Object Localization**: Excels at identifying and localizing objects within images\r\n- **Multilingual OCR**: Supports optical character recognition across 29 languages\r\n- **Long Video Understanding**: Processes up to one hour of video content\r\n- **Structured Data Extraction**: Extracts structured data from documents and diagrams\r\n- **Agentic Capabilities**: Can interact with digital environments and perform automated tasks\r\n- **Document Understanding**: Rivals GPT-4o in document and diagram comprehension\r\n\r\n## Use Cases\r\n\r\n- Automated data entry from scanned documents and forms\r\n- Interactive UI agents for user interface automation\r\n- Long video analysis and indexing with timestamp precision\r\n- Multilingual OCR for international document processing\r\n- Log shipping manifest processing and container detail extraction\r\n- Edtech platforms for lecture video indexing and search\r\n\r\n## Licensing\r\n\r\nReleased under the Apache 2.0 license, allowing free commercial and research use.\n"
+updated_at: "2026-12-07 19:52"

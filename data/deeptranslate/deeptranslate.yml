@@ -1,0 +1,15 @@
+name: "DeepTranslate"
+description: "DeepTranslate is a free Chrome and Edge extension that shows websites, PDFs and social posts in two languages side by side, in over 140 languages, using models such as GPT, Claude and Gemini."
+source_url: "https://deeptranslate.ai/"
+featured: false
+category:
+  - "translation"
+  - "browser-assistants"
+tags:
+  - "browser-extension"
+  - "free-plan"
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/deeptranslate.ai.ico"
+markdown: "## Overview\n\nDeepTranslate is a free Chrome and Edge extension that shows websites, PDFs and social posts in two languages side by side, in over 140 languages, using models such as GPT, Claude and Gemini.\n\n## Links\n\n- Website: <https://deeptranslate.ai/>\n\nListed under Translation, Browser Assistants & Extensions.\n"
+updated_at: "2026-12-07 19:52"

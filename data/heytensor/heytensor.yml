@@ -1,0 +1,12 @@
+name: "HeyTensor"
+description: "A browser tool that calculates tensor shapes through PyTorch layers such as Conv2d, Linear and LSTM, and suggests fixes when you paste a shape error."
+source_url: "https://heytensor.com/"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/heytensor.com.ico"
+markdown: "## Overview\n\nA browser tool that calculates tensor shapes through PyTorch layers such as Conv2d, Linear and LSTM, and suggests fixes when you paste a shape error.\n\n## Links\n\n- Website: <https://heytensor.com/>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "TensorFlow Playground"
+description: "An in-browser sandbox where learners adjust and watch a real neural network train, a hands-on way to understand how networks work."
+source_url: "https://playground.tensorflow.org/"
+featured: false
+category:
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/playground.tensorflow.org.ico"
+markdown: "## Overview\n\nAn in-browser sandbox where learners adjust and watch a real neural network train, a hands-on way to understand how networks work.\n\n## Links\n\n- Website: <https://playground.tensorflow.org/>\n\nListed under Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

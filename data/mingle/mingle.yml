@@ -1,0 +1,14 @@
+name: "Mingle"
+description: "Mingle runs locally, with no server, and connects an agent to chat apps you already have, such as Discord and Feishu, so you can talk to it there."
+source_url: "https://github.com/earayu/Mingle"
+featured: false
+category:
+  - "personal-assistants"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "local"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMingle runs locally, with no server, and connects an agent to chat apps you already have, such as Discord and Feishu, so you can talk to it there.\n\n## Links\n\n- Repository: <https://github.com/earayu/Mingle>\n\nLicense: MIT.\n\nListed under Personal Assistants, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

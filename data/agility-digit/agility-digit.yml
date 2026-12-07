@@ -1,0 +1,12 @@
+name: "Agility Digit"
+description: "Digit is a humanoid robot from Agility that already works in factories, warehouses and logistics operations."
+source_url: "https://agilityrobotics.com/"
+featured: false
+category:
+  - "ai-devices-robots"
+tags:
+  - "enterprise"
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/agilityrobotics.com.ico"
+markdown: "## Overview\n\nDigit is a humanoid robot from Agility that already works in factories, warehouses and logistics operations.\n\n## Links\n\n- Website: <https://agilityrobotics.com/>\n\nListed under AI Devices & Robots.\n"
+updated_at: "2026-12-07 19:52"

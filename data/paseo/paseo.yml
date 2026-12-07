@@ -1,0 +1,15 @@
+name: "Paseo"
+description: "Paseo is open-source software for running a swarm of coding agents on your own computers, including OpenCode, Codex and Claude Code. Terminals, diffs, PRs and a browser share one window."
+source_url: "https://paseo.sh/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "mobile-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/paseo.sh.ico"
+markdown: "## Overview\n\nPaseo is open-source software for running a swarm of coding agents on your own computers, including OpenCode, Codex and Claude Code. Terminals, diffs, PRs and a browser share one window.\n\n## Links\n\n- Website: <https://paseo.sh/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

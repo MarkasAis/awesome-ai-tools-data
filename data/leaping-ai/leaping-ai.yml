@@ -1,0 +1,13 @@
+name: "Leaping AI"
+description: "Leaping AI deploys voice and text agents for call centers that answer customer service calls and book appointments, aimed at larger companies."
+source_url: "https://leapingai.com/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+tags:
+  - "enterprise"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/leapingai.com.ico"
+markdown: "## Overview\n\nLeaping AI deploys voice and text agents for call centers that answer customer service calls and book appointments, aimed at larger companies.\n\n## Links\n\n- Website: <https://leapingai.com/>\n\nListed under Voice Assistants & Voice Agents, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

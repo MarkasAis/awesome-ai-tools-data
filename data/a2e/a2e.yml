@@ -1,0 +1,15 @@
+name: "A2E"
+description: "A2E lets people make personal AI videos at no cost, using face and head swapping, lipsync, cloned voices and avatars, and offers developer APIs."
+source_url: "https://a2e.ai/"
+featured: false
+category:
+  - "ai-avatars-video"
+  - "lip-sync"
+  - "voice-cloning"
+tags:
+  - "free-plan"
+  - "api"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/a2e.ai.ico"
+markdown: "## Overview\n\nA2E lets people make personal AI videos at no cost, using face and head swapping, lipsync, cloned voices and avatars, and offers developer APIs.\n\n## Links\n\n- Website: <https://a2e.ai/>\n\nListed under AI Avatars & Talking Heads, Lip Sync, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

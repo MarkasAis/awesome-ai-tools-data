@@ -1,0 +1,13 @@
+name: "ModelRush"
+description: "ModelRush gives developers one OpenAI-style endpoint for voice, video, image and text models, plus a browser playground, tracing of every request, routing by region and published per-model prices."
+source_url: "https://modelrush.ai/"
+featured: false
+category:
+  - "llm-gateways"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/modelrush.ai.ico"
+markdown: "## Overview\n\nModelRush gives developers one OpenAI-style endpoint for voice, video, image and text models, plus a browser playground, tracing of every request, routing by region and published per-model prices.\n\n## Links\n\n- Website: <https://modelrush.ai/>\n\nListed under LLM Gateways & Routers, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Naïve"
+description: "Naïve provides the infrastructure for agents to operate entire companies on their own; choose a company template, launch it and watch a team of agents work it."
+source_url: "https://usenaive.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "autonomous-agents"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/usenaive.ai.ico"
+markdown: "## Overview\n\nNaïve provides the infrastructure for agents to operate entire companies on their own; choose a company template, launch it and watch a team of agents work it.\n\n## Links\n\n- Website: <https://usenaive.ai/>\n\nListed under Agent Infrastructure, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

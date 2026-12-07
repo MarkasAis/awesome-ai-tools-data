@@ -1,0 +1,14 @@
+name: "Seamless Communication"
+description: "Meta research models for translating speech and text across languages, released as code and weights for developers building multilingual speech applications."
+source_url: "https://github.com/facebookresearch/seamless_communication"
+featured: false
+category:
+  - "voice-translation"
+  - "speech-to-text"
+tags:
+  - "open-source"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMeta research models for translating speech and text across languages, released as code and weights for developers building multilingual speech applications.\n\n## Links\n\n- Repository: <https://github.com/facebookresearch/seamless_communication>\n\nListed under Voice Translation, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

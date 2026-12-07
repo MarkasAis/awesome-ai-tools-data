@@ -1,0 +1,15 @@
+name: "Dograh"
+description: "Dograh is an open-source platform for voice agents that you can run on your own servers or its cloud, with your choice of models and MCP control, for phone and live conversation flows."
+source_url: "https://dograh.com/"
+featured: false
+category:
+  - "voice-assistants"
+  - "agent-builders"
+  - "customer-support"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/dograh.com.ico"
+markdown: "## Overview\n\nDograh is an open-source platform for voice agents that you can run on your own servers or its cloud, with your choice of models and MCP control, for phone and live conversation flows.\n\n## Links\n\n- Website: <https://dograh.com/>\n\nListed under Voice Assistants & Voice Agents, Agent Builders & Frameworks, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

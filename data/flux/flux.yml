@@ -1,0 +1,13 @@
+name: "Flux"
+description: "Flux is the official inference code for the FLUX.1 text-to-image models from Black Forest Labs, known for photorealistic output."
+source_url: "https://github.com/black-forest-labs/flux"
+featured: false
+category:
+  - "text-to-image"
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFlux is the official inference code for the FLUX.1 text-to-image models from Black Forest Labs, known for photorealistic output.\n\n## Links\n\n- Repository: <https://github.com/black-forest-labs/flux>\n\nLicense: Apache-2.0.\n\nListed under Text to Image, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

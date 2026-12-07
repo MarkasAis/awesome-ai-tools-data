@@ -1,0 +1,14 @@
+name: "Moltworker"
+description: "Runs the OpenClaw AI agent, previously called Moltbot and Clawdbot, on Cloudflare Workers in a sandbox runtime you host yourself."
+source_url: "https://github.com/cloudflare/moltworker"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "devops-cloud"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nRuns the OpenClaw AI agent, previously called Moltbot and Clawdbot, on Cloudflare Workers in a sandbox runtime you host yourself.\n\n## Links\n\n- Repository: <https://github.com/cloudflare/moltworker>\n\nLicense: Apache-2.0.\n\nListed under Agent Infrastructure, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

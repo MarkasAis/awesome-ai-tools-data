@@ -1,0 +1,11 @@
+name: "Mockaroo"
+description: "Realistic test data generation with AI-suggested schemas."
+source_url: "https://www.mockaroo.com/"
+featured: false
+category:
+  - "testing-qa"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/mockaroo.com.ico"
+markdown: "# Mockaroo\r\n\r\n## Overview\r\n\r\nMockaroo is a realistic test data generation tool with AI-suggested schemas.\r\n\r\n## Features\r\n\r\n- Realistic test data generation\r\n- AI-suggested schemas\r\n- Mock data\r\n\r\n## Pricing\r\n\r\nOpen core (free tier with paid features).\n"
+updated_at: "2026-12-07 19:52"

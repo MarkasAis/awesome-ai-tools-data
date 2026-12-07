@@ -1,0 +1,12 @@
+name: "Buysmart.AI"
+description: "Buysmart.AI is a shopping assistant that follows prices, compares products and looks for good deals across several online stores."
+source_url: "https://buysmart.ai/"
+featured: false
+category:
+  - "ecommerce"
+  - "personal-assistants"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/buysmart.ai.ico"
+markdown: "## Overview\n\nBuysmart.AI is a shopping assistant that follows prices, compares products and looks for good deals across several online stores.\n\n## Links\n\n- Website: <https://buysmart.ai/>\n\nListed under E-commerce, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

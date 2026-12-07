@@ -1,0 +1,12 @@
+name: "Kova"
+description: "Kova creates human-like synthetic speech tuned for streaming use at low cost, and can turn documents or web subjects into audiobooks."
+source_url: "https://kova.ai/"
+featured: false
+category:
+  - "text-to-speech"
+  - "podcast-tools"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/kova.ai.ico"
+markdown: "## Overview\n\nKova creates human-like synthetic speech tuned for streaming use at low cost, and can turn documents or web subjects into audiobooks.\n\n## Links\n\n- Website: <https://kova.ai/>\n\nListed under Text to Speech, Podcast Tools.\n"
+updated_at: "2026-12-07 19:52"

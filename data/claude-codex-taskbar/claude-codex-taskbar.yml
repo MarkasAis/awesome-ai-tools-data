@@ -1,0 +1,15 @@
+name: "claude-codex-taskbar"
+description: "claude-codex-taskbar is a Windows taskbar widget that tracks your Claude Code and Codex limits over 5 hours and weekly, beside processor, memory, graphics and disk meters, with account switching for Claude Code."
+source_url: "https://github.com/chiarorosa/claude-codex-taskbar"
+featured: false
+category:
+  - "llmops-observability"
+  - "productivity-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nclaude-codex-taskbar is a Windows taskbar widget that tracks your Claude Code and Codex limits over 5 hours and weekly, beside processor, memory, graphics and disk meters, with account switching for Claude Code.\n\n## Links\n\n- Repository: <https://github.com/chiarorosa/claude-codex-taskbar>\n\nListed under LLM Ops & Evaluation, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

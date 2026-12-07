@@ -1,0 +1,12 @@
+name: "Lightsprint"
+description: "Lightsprint is a cloud workspace where product managers, designers and ops staff build software while engineers keep control of every merge."
+source_url: "https://lightsprint.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "team-collaboration"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/lightsprint.ai.ico"
+markdown: "## Overview\n\nLightsprint is a cloud workspace where product managers, designers and ops staff build software while engineers keep control of every merge.\n\n## Links\n\n- Website: <https://lightsprint.ai/>\n\nListed under Code Assistants, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

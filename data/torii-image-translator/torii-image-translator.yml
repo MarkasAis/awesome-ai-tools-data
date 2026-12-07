@@ -1,0 +1,14 @@
+name: "Torii Image Translator"
+description: "Torii translates manga, manhwa and webtoons into your language in the browser, and the web app can translate whole chapters in bulk."
+source_url: "https://toriitranslate.com/"
+featured: false
+category:
+  - "image-translators"
+  - "anime-comics"
+  - "ocr"
+tags:
+  - "browser-extension"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/toriitranslate.com.ico"
+markdown: "## Overview\n\nTorii translates manga, manhwa and webtoons into your language in the browser, and the web app can translate whole chapters in bulk.\n\n## Links\n\n- Website: <https://toriitranslate.com/>\n\nListed under Image Translators, Anime & Comics, OCR.\n"
+updated_at: "2026-12-07 19:52"

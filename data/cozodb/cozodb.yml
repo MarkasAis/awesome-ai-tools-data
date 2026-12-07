@@ -1,0 +1,11 @@
+name: "CozoDB"
+description: "General-purpose, transactional, relational-graph-vector database that uses Datalog for queries. Embeddable but capable of handling large amounts of data and concurrency with HNSW indices for high-performance vector similarity searches."
+source_url: "https://cozodb.org/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cozodb.org.ico"
+markdown: "## Overview\r\n\r\nCozoDB is a unique database that combines relational, graph, and vector capabilities in a single system using Datalog as its query language. Starting from version 0.6, it includes vector search capabilities using HNSW indices.\r\n\r\n## Features\r\n\r\n- **Multi-Model**: Combines relational, graph, and vector data models\r\n- **Datalog Queries**: Powerful declarative query language\r\n- **Vector Search**: HNSW-based similarity search since v0.6\r\n- **Embeddable**: Can run embedded in applications\r\n- **Transactional**: Full ACID transaction support\r\n- **Scalable**: Handles large datasets and high concurrency\r\n- **Graph Analytics**: Native support for graph algorithms\r\n- **Time Travel**: Built-in temporal queries\r\n\r\n## Use Cases\r\n\r\n- Knowledge graph applications with vector embeddings\r\n- Complex graph analytics with semantic search\r\n- Applications requiring combined relational and vector queries\r\n- Embedded AI applications\r\n\r\n## Query Language\r\n\r\nUses Datalog, a declarative logic programming language that's particularly powerful for graph queries and recursive operations.\r\n\r\n## Integration\r\n\r\nCan be embedded in Rust, Python, NodeJS, Java and C applications. Works well for AI applications requiring both structured and vector data.\r\n\r\n## Pricing\r\n\r\nFree and open-source under MPL-2.0 license.\n"
+updated_at: "2026-12-07 19:52"

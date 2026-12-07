@@ -1,0 +1,11 @@
+name: "Amazon DocumentDB (with MongoDB compatibility)"
+description: "An AWS document database service compatible with MongoDB, identified as a great choice for vector database needs."
+source_url: "https://aws.amazon.com/documentdb"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "# Amazon DocumentDB (with MongoDB compatibility)\r\nAn AWS document database service compatible with MongoDB, identified as a great choice for vector database needs.\r\n\r\n## Features\r\n*   **Fully Managed:** Eliminates undifferentiated heavy lifting by handling routine database infrastructure tasks such as patching, backups, monitoring, availability, and security.\r\n*   **Low Total Cost of Ownership (TCO):** Reduces TCO with transparent, predictable pricing. Memory-optimized instances offer up to 43% cost savings compared to other popular document databases.\r\n*   **MongoDB-API Compatible:** Compatible with MongoDB APIs and drivers, enabling migration of applications typically without code changes or downtime.\r\n*   **Improved Resilience:** Global Clusters automatically replicate data across up to five AWS Regions with low latency, also supporting local reads performance.\r\n*   **AWS Integrations:** Provides native integrations with Amazon OpenSearch Service (zero-ETL), CloudWatch, AWS IAM, and AWS Backup.\r\n\r\n## Pricing\r\nSpecific pricing plans and details are not provided in the given content. The content indicates that more information can be found on Amazon DocumentDB pricing.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "BridgeMind"
+description: "BridgeMind is a vibe coding platform where developers build software by describing it in plain language, using command-line agents, voice input and shared workspaces."
+source_url: "https://bridgemind.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+  - "agent-builders"
+tags:
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/bridgemind.ai.ico"
+markdown: "## Overview\n\nBridgeMind is a vibe coding platform where developers build software by describing it in plain language, using command-line agents, voice input and shared workspaces.\n\n## Links\n\n- Website: <https://bridgemind.ai/>\n\nListed under Code Assistants, Developer Tools, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

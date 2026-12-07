@@ -1,0 +1,13 @@
+name: "Human or Not"
+description: "A chat-roulette style Turing game where you talk to a stranger and try to tell whether it is a person or an AI bot."
+source_url: "https://humanornot.so/"
+featured: false
+category:
+  - "fun-tools"
+  - "games-game-dev"
+  - "characters-companions"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/humanornot.so.ico"
+markdown: "## Overview\n\nA chat-roulette style Turing game where you talk to a stranger and try to tell whether it is a person or an AI bot.\n\n## Links\n\n- Website: <https://humanornot.so/>\n\nListed under Fun Tools, Games & Game Development, Characters & Companions.\n"
+updated_at: "2026-12-07 19:52"

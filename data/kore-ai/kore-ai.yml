@@ -1,0 +1,14 @@
+name: "Kore.ai"
+description: "Kore.ai offers an enterprise-grade conversational AI platform for building voice and digital assistants with pre-built industry templates. It includes tools for development, testing, and analytics. Pricing is subscription-based enterprise."
+source_url: "https://kore.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "customer-support"
+  - "no-code-low-code"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/kore.ai.ico"
+markdown: "## Pricing\r\n\r\nEnterprise.\r\n\r\n## Links\r\n\r\n- Website: <https://kore.ai/>\n"
+updated_at: "2026-12-07 19:52"

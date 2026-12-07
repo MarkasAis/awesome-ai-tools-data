@@ -1,0 +1,14 @@
+name: "Qortex"
+description: "Qortex offers hosted video intelligence models and an API that read content and creative signals, helping advertisers and publishers with brand understanding."
+source_url: "https://qortex.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "advertising"
+  - "marketing-analytics"
+tags:
+  - "api"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/qortex.ai.ico"
+markdown: "## Overview\n\nQortex offers hosted video intelligence models and an API that read content and creative signals, helping advertisers and publishers with brand understanding.\n\n## Links\n\n- Website: <https://qortex.ai/>\n\nListed under Image Recognition & Vision, Advertising, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

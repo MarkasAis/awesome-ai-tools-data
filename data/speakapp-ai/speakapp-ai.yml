@@ -1,0 +1,13 @@
+name: "SpeakApp AI"
+description: "SpeakApp AI records voice notes, meetings and lectures, then transcribes them and can summarize, rewrite or translate the text."
+source_url: "https://speakapp.com/"
+featured: false
+category:
+  - "speech-to-text"
+  - "transcription"
+  - "recorders-note-takers"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/speakapp.com.ico"
+markdown: "## Overview\n\nSpeakApp AI records voice notes, meetings and lectures, then transcribes them and can summarize, rewrite or translate the text.\n\n## Links\n\n- Website: <https://speakapp.com/>\n\nListed under Speech to Text, Transcription, Recorders & Note Takers.\n"
+updated_at: "2026-12-07 19:52"

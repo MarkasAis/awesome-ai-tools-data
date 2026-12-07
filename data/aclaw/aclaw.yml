@@ -1,0 +1,12 @@
+name: "aClaw"
+description: "aClaw lets you chat with models and agents such as Claude, GPT and Gemini as if they were contacts, billing only for usage with no markup and no API keys."
+source_url: "https://aclaw.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "agent-builders"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/aclaw.ai.ico"
+markdown: "## Overview\n\naClaw lets you chat with models and agents such as Claude, GPT and Gemini as if they were contacts, billing only for usage with no markup and no API keys.\n\n## Links\n\n- Website: <https://aclaw.ai/>\n\nListed under AI Chatbots, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "ponytail"
+description: "ponytail is a plugin that makes AI coding agents behave like a pragmatic senior developer, keeping solutions minimal and avoiding bloated code."
+source_url: "https://ponytail.dev/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/ponytail.dev.ico"
+markdown: "## Overview\n\nponytail is a plugin that makes AI coding agents behave like a pragmatic senior developer, keeping solutions minimal and avoiding bloated code.\n\n## Links\n\n- Website: <https://ponytail.dev/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

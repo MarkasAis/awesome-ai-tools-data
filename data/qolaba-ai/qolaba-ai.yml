@@ -1,0 +1,14 @@
+name: "Qolaba AI"
+description: "A team workspace offering 60+ models for text, images, speech and video in one place. Teams can build custom agents, collaborate and pay for what they use."
+source_url: "https://qolaba.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "content-generators"
+  - "agent-builders"
+tags:
+  - "api"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/qolaba.ai.ico"
+markdown: "## Overview\n\nA team workspace offering 60+ models for text, images, speech and video in one place. Teams can build custom agents, collaborate and pay for what they use.\n\n## Links\n\n- Website: <https://qolaba.ai/>\n\nListed under AI Chatbots, Content Generators, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

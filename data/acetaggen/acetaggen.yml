@@ -1,0 +1,14 @@
+name: "AceTagGen"
+description: "A prompt builder for Suno with guided dropdowns for mood, genre and instruments, a quality scorer and an open REST API for scoring prompts."
+source_url: "https://acetaggen.com/"
+featured: false
+category:
+  - "prompt-tools"
+  - "music-generators"
+tags:
+  - "free-plan"
+  - "api"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/acetaggen.com.ico"
+markdown: "## Overview\n\nA prompt builder for Suno with guided dropdowns for mood, genre and instruments, a quality scorer and an open REST API for scoring prompts.\n\n## Links\n\n- Website: <https://acetaggen.com/>\n\nListed under Prompt Tools, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "pgvector-rust"
+description: "Rust client and examples for pgvector, offering idiomatic Rust APIs for embedding storage and similarity queries in PostgreSQL."
+source_url: "https://github.com/pgvector/pgvector-rust"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# pgvector-rust\r\n\r\n**Category:** SDKs & Libraries  \r\n**Tags:** sdk, pgvector, vector-store  \r\n**Source:** https://github.com/pgvector/pgvector-rust\r\n\r\nRust client library for working with the PostgreSQL `pgvector` extension, providing idiomatic Rust APIs for storing embeddings and running similarity queries.\r\n\r\n---\r\n\r\n## Features\r\n\r\n- **Rust bindings for pgvector**  \r\n  - Provides native Rust types and traits to interact with PostgreSQL `pgvector` columns.\r\n\r\n- **ORM / client support**  \r\n  - Integrates with popular Rust PostgreSQL clients and ORMs:\r\n    - [Rust-Postgres](https://github.com/sfackler/rust-postgres)\r\n    - [SQLx](https://github.com/launchbadge/sqlx)\r\n    - [Diesel](https://github.com/diesel-rs/diesel)\r\n\r\n- **Embedding storage**  \r\n  - Store vector embeddings in PostgreSQL using the `pgvector` extension.\r\n\r\n- **Similarity queries**  \r\n  - Run similarity searches (e.g., nearest-neighbor queries) against stored vectors via supported clients/ORMs.\r\n\r\n- **Examples included**  \r\n  - Repository contains example projects under the `examples/` directory to demonstrate usage with different Rust database libraries.\r\n\r\n- **Versioned and changelogged**  \r\n  - `CHANGELOG.md` maintained for tracking changes across releases.\r\n\r\n- **Dual licensing**  \r\n  - Licensed under both **Apache-2.0** and **MIT**, allowing flexible use in open-source or commercial projects.\r\n\r\n---\r\n\r\n## Licensing\r\n\r\n- **Licenses:**\r\n  - Apache-2.0 (`LICENSE-APACHE`)\r\n  - MIT (`LICENSE-MIT`)\r\n\r\n---\r\n\r\n## Pricing\r\n\r\n- Open-source library; no pricing plans are provided in the repository.\n"
+updated_at: "2026-12-07 19:52"

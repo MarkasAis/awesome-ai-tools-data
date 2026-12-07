@@ -1,0 +1,13 @@
+name: "Wabi"
+description: "Wabi is an assistant that keeps daily life in one place: plan a trip, book a stay, or even turn a joke into a small game with friends."
+source_url: "https://wabi.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "travel-planning"
+  - "app-builders"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/wabi.ai.ico"
+markdown: "## Overview\n\nWabi is an assistant that keeps daily life in one place: plan a trip, book a stay, or even turn a joke into a small game with friends.\n\n## Links\n\n- Website: <https://wabi.ai/>\n\nListed under Personal Assistants, Travel Planning, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

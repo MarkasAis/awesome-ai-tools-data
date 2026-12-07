@@ -1,0 +1,11 @@
+name: "Bloomreach Discovery"
+description: "Commerce-focused platform bundling search and recommendations into a single system. Uses embeddings and relevance models under the hood but presents them as APIs and tools for merchandisers, eliminating the need for a separate vector database in e-commerce setups."
+source_url: "https://www.bloomreach.com/en/products/discovery"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/bloomreach.com.ico"
+markdown: "## Overview\r\n\r\nBloomreach Discovery bundles commerce search and recommendations into a single platform. Under the hood it uses embeddings and relevance models, but presents them as APIs and tools merchandisers can use directly without needing a separate vector database.\r\n\r\n## Features\r\n\r\n- **Commerce search**: optimized search for retail and e-commerce catalogs\r\n- **Recommendations**: personalized product recommendations powered by relevance models\r\n- **Embedding-based retrieval**: semantic search using vector embeddings under the hood\r\n- **Merchandiser tools**: UI and APIs designed for non-technical merchandising teams\r\n- **Revenue optimization**: features focused on driving sales and conversion rates\r\n\r\n## Best For\r\n\r\nRetailers and e-commerce brands that care most about revenue optimization and merchandising workflows.\r\n\r\n## Pricing\r\n\r\nEnterprise pricing; contact sales for details.\n"
+updated_at: "2026-12-07 19:52"

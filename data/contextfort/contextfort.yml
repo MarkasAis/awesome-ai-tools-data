@@ -1,0 +1,13 @@
+name: "ContextFort"
+description: "ContextFort detects and tracks AI browser agents as they run on endpoints, giving security teams visibility and controls so automated agents cannot freely reach sensitive context."
+source_url: "https://contextfort.ai/"
+featured: false
+category:
+  - "ai-security"
+  - "agent-infrastructure"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/contextfort.ai.ico"
+markdown: "## Overview\n\nContextFort detects and tracks AI browser agents as they run on endpoints, giving security teams visibility and controls so automated agents cannot freely reach sensitive context.\n\n## Links\n\n- Website: <https://contextfort.ai/>\n\nListed under AI Security, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

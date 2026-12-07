@@ -1,0 +1,14 @@
+name: "Photoroom"
+description: "Photoroom converts product photos into listing pictures and short videos for online sellers, with background removal and replacement that also works from a phone."
+source_url: "https://photoroom.com/"
+featured: false
+category:
+  - "background-removers"
+  - "photo-editors"
+  - "ecommerce"
+tags:
+  - "mobile-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/photoroom.com.ico"
+markdown: "## Overview\n\nPhotoroom converts product photos into listing pictures and short videos for online sellers, with background removal and replacement that also works from a phone.\n\n## Links\n\n- Website: <https://photoroom.com/>\n\nListed under Background Removers, AI Photo Editors, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

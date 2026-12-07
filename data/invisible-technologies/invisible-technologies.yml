@@ -1,0 +1,13 @@
+name: "Invisible Technologies"
+description: "Invisible Technologies serves enterprises by organizing data, coordinating agents and shipping AI workflows into production, and says it has trained most major AI models."
+source_url: "https://invisibletech.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "agent-builders"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/invisibletech.ai.ico"
+markdown: "## Overview\n\nInvisible Technologies serves enterprises by organizing data, coordinating agents and shipping AI workflows into production, and says it has trained most major AI models.\n\n## Links\n\n- Website: <https://invisibletech.ai/>\n\nListed under Workflow Automation, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

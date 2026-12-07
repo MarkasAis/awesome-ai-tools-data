@@ -1,0 +1,14 @@
+name: "Maestra AI"
+description: "Maestra Live translates meetings, conferences and broadcasts in real time: a QR code lets attendees join and read along in their own language through a browser."
+source_url: "https://maestra.ai/"
+featured: false
+category:
+  - "voice-translation"
+  - "transcription"
+  - "captions-subtitles"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/maestra.ai.ico"
+markdown: "## Overview\n\nMaestra Live translates meetings, conferences and broadcasts in real time: a QR code lets attendees join and read along in their own language through a browser.\n\n## Links\n\n- Website: <https://maestra.ai/>\n\nListed under Voice Translation, Transcription, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

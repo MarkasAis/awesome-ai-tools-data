@@ -1,0 +1,12 @@
+name: "24K Labs"
+description: "AI code analysis services (explain, debug, review, security audit, automation scripts, MCP blueprints) paid per request via x402 USDC micropayments on Base L2. No API keys or subscriptions. Free demo available at /api/demo/explain."
+source_url: "https://24klabs.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/24klabs.ai.ico"
+markdown: "## Overview\r\n\r\n24K Labs provides AI code analysis services for AI agents, paid per request via x402 USDC micropayments on Base L2. Services include code explanation, debugging, review, security audits, automation scripts, and MCP blueprints.\r\n\r\n## Features\r\n\r\n- AI code analysis services: explain, debug, review, security audit\r\n- Automation scripts and MCP blueprints\r\n- Paid per request via x402 USDC micropayments on Base L2\r\n- No API keys or subscriptions\r\n- Free demo at /api/demo/explain\r\n\r\n## Pricing\r\n\r\n- Pay-per-request via x402 USDC on Base L2\r\n\r\n## Deployment\r\n\r\nCloud-hosted at 24klabs.ai\r\n\r\n## Integrations\r\n\r\n- x402 payment protocol\r\n- Base L2 USDC\n"
+updated_at: "2026-12-07 19:52"

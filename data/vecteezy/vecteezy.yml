@@ -1,0 +1,13 @@
+name: "Vecteezy"
+description: "Vecteezy is a marketplace for design assets, with vector art, stock photos and clips to download, an in-browser editor and paid subscription tiers."
+source_url: "https://vecteezy.com/"
+featured: false
+category:
+  - "graphic-design"
+  - "social-media"
+  - "advertising"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/vecteezy.com.ico"
+markdown: "## Overview\n\nVecteezy is a marketplace for design assets, with vector art, stock photos and clips to download, an in-browser editor and paid subscription tiers.\n\n## Links\n\n- Website: <https://vecteezy.com/>\n\nListed under Graphic Design, Social Media Management, Advertising.\n"
+updated_at: "2026-12-07 19:52"

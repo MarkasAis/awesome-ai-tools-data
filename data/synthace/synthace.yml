@@ -1,0 +1,14 @@
+name: "Synthace"
+description: "Synthace lets biology teams design, automate and run experiments that produce rich, well-labeled data ready for AI, to speed up discovery."
+source_url: "https://synthace.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "research-tools"
+  - "data-analysis"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/synthace.com.ico"
+markdown: "## Overview\n\nSynthace lets biology teams design, automate and run experiments that produce rich, well-labeled data ready for AI, to speed up discovery.\n\n## Links\n\n- Website: <https://synthace.com/>\n\nListed under Workflow Automation, Research Tools, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

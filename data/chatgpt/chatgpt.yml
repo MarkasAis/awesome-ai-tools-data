@@ -1,0 +1,15 @@
+name: "ChatGPT"
+description: "ChatGPT is OpenAI's conversational AI platform featuring ChatGPT"
+source_url: "https://chatgpt.com/"
+featured: true
+category:
+  - "llms"
+  - "ai-chatbots"
+  - "content-generators"
+tags:
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/chatgpt.com.ico"
+markdown: "## Overview\r\n\r\nChatGPT is OpenAI's AI assistant platform with agentic capabilities through ChatGPT Work. Users describe a goal and ChatGPT works until the job is done, reading files, using connected apps, and producing documents, spreadsheets, decks, and interactive sites.\r\n\r\n## Features\r\n\r\n- ChatGPT Work: agentic mode where the model pursues a goal across multiple steps and tool calls\r\n- Plan mode: approve the agent's approach before execution starts\r\n- Projects: group instructions and files for recurring agent workflows\r\n- Scheduled tasks: run agents on a repeating schedule (daily briefings, weekly reports)\r\n- Shared workspace agents (Business and Enterprise): deploy agents in Slack or trigger via API\r\n- Role-based admin controls and approval prompts on write actions\r\n- Desktop app with local file access and computer control\r\n\r\n## Pricing\r\n\r\n- Free: limited access to ChatGPT Work\r\n- Go: $8/month, limited access\r\n- Plus: $20/month for regular use\r\n- Pro: starting at $100/month for heavy users\r\n- Business: $20/user/month billed annually, includes workspace agents\r\n- Enterprise: custom pricing\r\n\r\n## Deployment\r\n\r\nCloud-based (OpenAI's servers); desktop app available for local file access.\n"
+updated_at: "2026-12-07 19:52"

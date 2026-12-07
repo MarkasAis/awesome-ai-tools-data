@@ -1,0 +1,13 @@
+name: "TimeLogic API"
+description: "TimeLogic API is a world time and timezone API with cryptographically signed JSON responses. It covers current time by timezone, IP or coordinates, zone conversion, DST checks and business-day date math."
+source_url: "https://timelogicapi.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/timelogicapi.com.ico"
+markdown: "## Overview\r\n\r\nTimeLogic API is a world time and timezone API.\r\n\r\n## Features\r\n\r\n- World time and timezone API\r\n- Cryptographically signed JSON responses\r\n- Get current time by timezone, IP, or coordinates\r\n- Convert between zones\r\n- Check DST changes\r\n- Business-day date math\r\n- WorldTimeAPI-compatible endpoints\r\n- Free plan: 10,000 requests/month\r\n\r\n## Pricing\r\n\r\nFree plan includes 10,000 requests/month on all endpoints.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "oxi"
+description: "oxi is a native Rust desktop coding agent where your Copilot, Cursor, Codex and Claude Code subscriptions share one chat, you can change agent mid-conversation, or you can run models locally."
+source_url: "https://github.com/maziluiosif/oxi"
+featured: false
+category:
+  - "code-assistants"
+  - "local-ai"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\noxi is a native Rust desktop coding agent where your Copilot, Cursor, Codex and Claude Code subscriptions share one chat, you can change agent mid-conversation, or you can run models locally.\n\n## Links\n\n- Repository: <https://github.com/maziluiosif/oxi>\n\nLicense: MIT.\n\nListed under Code Assistants, Local AI.\n"
+updated_at: "2026-12-07 19:52"

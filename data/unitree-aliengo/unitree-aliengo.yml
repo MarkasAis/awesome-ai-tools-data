@@ -1,0 +1,11 @@
+name: "Unitree AlienGo"
+description: "AlienGo is a quadruped robot from Unitree that handles heavier payloads and more demanding jobs, popular with research labs and industrial users."
+source_url: "https://www.unitree.com/products/aliengo"
+featured: false
+category:
+  - "ai-devices-robots"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/unitree.com.ico"
+markdown: "## Overview\n\nAlienGo is a quadruped robot from Unitree that handles heavier payloads and more demanding jobs, popular with research labs and industrial users.\n\n## Links\n\n- Website: <https://www.unitree.com/products/aliengo>\n\nListed under AI Devices & Robots.\n"
+updated_at: "2026-12-07 19:52"

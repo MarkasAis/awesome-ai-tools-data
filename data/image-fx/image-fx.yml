@@ -1,0 +1,13 @@
+name: "Image FX"
+description: "Image FX makes pictures from a written prompt. You pick a model and a style, generate the image online and download it."
+source_url: "https://img-fx.com/"
+featured: false
+category:
+  - "text-to-image"
+  - "image-generators"
+  - "art-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/img-fx.com.ico"
+markdown: "## Overview\n\nImage FX makes pictures from a written prompt. You pick a model and a style, generate the image online and download it.\n\n## Links\n\n- Website: <https://img-fx.com/>\n\nListed under Text to Image, AI Image Generators, AI Art Generators.\n"
+updated_at: "2026-12-07 19:52"

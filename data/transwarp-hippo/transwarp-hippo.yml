@@ -1,0 +1,12 @@
+name: "Transwarp Hippo"
+description: "Transwarp Hippo is an enterprise-grade, cloud-native distributed vector database designed for scalable vector operations, including similarity search and clustering, targeting massive datasets and real-time recommendation systems."
+source_url: "https://www.transwarp.cn/doc/hippo/1.2-EN/hippo-introduction"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/transwarp.cn.ico"
+markdown: "# Transwarp Hippo\r\n\r\n[Transwarp Hippo](https://www.transwarp.cn/doc/hippo/1.2-EN/hippo-introduction) is an enterprise-grade, cloud-native distributed vector database designed for scalable vector operations, including similarity search and clustering, targeting massive datasets and real-time recommendation systems.\r\n\r\n## Features\r\n- Distributed architecture for scalability and high performance on large datasets\r\n- Cloud-native design for flexible deployment and management\r\n- Supports vector similarity search for fast retrieval of similar items\r\n- Clustering support for organizing and analyzing vector data\r\n- RESTful API and Python API for integration with applications\r\n- Real-time recommendation system support\r\n- Management components for monitoring and operations\r\n- Integration with platforms like LangChain\r\n- Suitable for enterprise and industrial applications\r\n\r\n## Pricing\r\nNo pricing information is provided in the available content.\r\n\r\n## Category\r\n- Vector Database Engines\r\n\r\n## Tags\r\n- enterprise\r\n- cloud-native\r\n- distributed\r\n- vector-search\n"
+updated_at: "2026-12-07 19:52"

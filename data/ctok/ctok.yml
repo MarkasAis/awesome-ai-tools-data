@@ -1,0 +1,12 @@
+name: "CTOK"
+description: "CTOK is a service where several people share access to a Claude Code subscription through pooled accounts, so the cost of the premium plan is split between users."
+source_url: "https://ctok.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/ctok.ai.ico"
+markdown: "## Overview\n\nCTOK is a service where several people share access to a Claude Code subscription through pooled accounts, so the cost of the premium plan is split between users.\n\n## Links\n\n- Website: <https://ctok.ai/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

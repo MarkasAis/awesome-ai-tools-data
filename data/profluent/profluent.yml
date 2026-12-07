@@ -1,0 +1,12 @@
+name: "Profluent"
+description: "Profluent is a company that designs proteins with generative AI, aiming to create new biological solutions for medicine and agriculture."
+source_url: "https://www.profluent.bio/"
+featured: false
+category:
+  - "health-medicine"
+  - "ml-platforms"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/profluent.bio.ico"
+markdown: "## Overview\n\nProfluent is a company that designs proteins with generative AI, aiming to create new biological solutions for medicine and agriculture.\n\n## Links\n\n- Website: <https://www.profluent.bio/>\n\nListed under Health & Medicine, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

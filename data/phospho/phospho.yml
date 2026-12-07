@@ -1,0 +1,11 @@
+name: "Phospho"
+description: "Phospho is a robotics software company that adds intelligence to robots so they behave like smart machines."
+source_url: "https://phospho.ai/"
+featured: false
+category:
+  - "ai-devices-robots"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/phospho.ai.ico"
+markdown: "## Overview\n\nPhospho is a robotics software company that adds intelligence to robots so they behave like smart machines.\n\n## Links\n\n- Website: <https://phospho.ai/>\n\nListed under AI Devices & Robots.\n"
+updated_at: "2026-12-07 19:52"

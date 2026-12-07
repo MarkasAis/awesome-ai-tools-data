@@ -1,0 +1,14 @@
+name: "Airtop"
+description: "Airtop converts a workflow described in everyday language into an agent that operates across apps, APIs and websites, for teams that want to automate business tasks."
+source_url: "https://airtop.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+  - "web-scraping"
+tags:
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/airtop.ai.ico"
+markdown: "## Overview\n\nAirtop converts a workflow described in everyday language into an agent that operates across apps, APIs and websites, for teams that want to automate business tasks.\n\n## Links\n\n- Website: <https://airtop.ai/>\n\nListed under Agent Builders & Frameworks, Workflow Automation, Web Scraping & Data Extraction.\n"
+updated_at: "2026-12-07 19:52"

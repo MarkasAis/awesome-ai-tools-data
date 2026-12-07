@@ -1,0 +1,15 @@
+name: "SpecWithCode"
+description: "SpecWithCode lets developers run several coding agents on their own machines under a coordinator, and when one subscription reaches its cap the conversation can carry on with another signed-in provider."
+source_url: "https://github.com/anton-abyzov/specwithcode"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSpecWithCode lets developers run several coding agents on their own machines under a coordinator, and when one subscription reaches its cap the conversation can carry on with another signed-in provider.\n\n## Links\n\n- Repository: <https://github.com/anton-abyzov/specwithcode>\n\nLicense: MIT.\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,16 @@
+name: "Make"
+description: "Make is a visual automation platform that connects apps and services into workflows. It includes AI agent capabilities for tasks such as data processing and content generation. A free tier is available."
+source_url: "https://www.make.com/"
+featured: false
+category:
+  - "no-code-low-code"
+  - "workflow-automation"
+  - "crm"
+tags:
+  - "api"
+  - "free-plan"
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/make.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://www.make.com/>\n"
+updated_at: "2026-12-07 19:52"

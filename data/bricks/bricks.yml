@@ -1,0 +1,13 @@
+name: "Bricks"
+description: "Bricks is an AI spreadsheet that converts CSV and Excel files into dashboards and reports within seconds, acting as a data analyst."
+source_url: "https://thebricks.com/"
+featured: false
+category:
+  - "spreadsheets"
+  - "data-analysis"
+  - "charts-infographics"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/thebricks.com.ico"
+markdown: "## Overview\n\nBricks is an AI spreadsheet that converts CSV and Excel files into dashboards and reports within seconds, acting as a data analyst.\n\n## Links\n\n- Website: <https://thebricks.com/>\n\nListed under Spreadsheets, Data Analysis & BI, Charts & Infographics.\n"
+updated_at: "2026-12-07 19:52"

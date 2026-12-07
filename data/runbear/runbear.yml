@@ -1,0 +1,15 @@
+name: "Runbear"
+description: "Runbear puts shared AI teammates in Slack. They answer using your Notion, Drive and Confluence content and take action in 2,000+ tools, with no coding."
+source_url: "https://runbear.io/"
+featured: false
+category:
+  - "agent-builders"
+  - "customer-support"
+  - "knowledge-management"
+tags:
+  - "no-code"
+  - "plugin"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/runbear.io.ico"
+markdown: "## Overview\n\nRunbear puts shared AI teammates in Slack. They answer using your Notion, Drive and Confluence content and take action in 2,000+ tools, with no coding.\n\n## Links\n\n- Website: <https://runbear.io/>\n\nListed under Agent Builders & Frameworks, Customer Support, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

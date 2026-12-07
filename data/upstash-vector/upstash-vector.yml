@@ -1,0 +1,11 @@
+name: "Upstash Vector"
+description: "Upstash Vector is a serverless, cloud-hosted vector database with scale-to-zero autoscaling, pay-per-use pricing and low-latency search, for production similarity search and RAG with variable workloads."
+source_url: "https://upstash.com/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/upstash.com.ico"
+markdown: "## Overview\r\n\r\nServerless vector DB for AI apps.\r\n\r\n## Pricing\r\n$0.4/100k requests, $0.25/GB storage.\n"
+updated_at: "2026-12-07 19:52"

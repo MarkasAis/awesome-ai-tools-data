@@ -1,0 +1,12 @@
+name: "Bagel AI"
+description: "Bagel AI gathers sales calls, support tickets and chat threads into scoped product decisions that AI tools can then build from."
+source_url: "https://bagel.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "project-management"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/bagel.ai.ico"
+markdown: "## Overview\n\nBagel AI gathers sales calls, support tickets and chat threads into scoped product decisions that AI tools can then build from.\n\n## Links\n\n- Website: <https://bagel.ai/>\n\nListed under Data Analysis & BI, Project Management.\n"
+updated_at: "2026-12-07 19:52"

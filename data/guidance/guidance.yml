@@ -1,0 +1,13 @@
+name: "Guidance"
+description: "Guidance is a library and language for controlling language model output, so developers can structure prompts and constrain what the model generates."
+source_url: "https://github.com/guidance-ai/guidance"
+featured: false
+category:
+  - "developer-tools"
+  - "prompt-tools"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGuidance is a library and language for controlling language model output, so developers can structure prompts and constrain what the model generates.\n\n## Links\n\n- Repository: <https://github.com/guidance-ai/guidance>\n\nLicense: MIT.\n\nListed under Developer Tools, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "babyagi"
+description: "babyagi is a task management system driven by AI that relies on OpenAI and Pinecone to create, rank and carry out tasks."
+source_url: "https://github.com/yoheinakajima/babyagi"
+featured: false
+category:
+  - "autonomous-agents"
+tags:
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nbabyagi is a task management system driven by AI that relies on OpenAI and Pinecone to create, rank and carry out tasks.\n\n## Links\n\n- Repository: <https://github.com/yoheinakajima/babyagi>\n\nListed under Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

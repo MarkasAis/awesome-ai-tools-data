@@ -1,0 +1,11 @@
+name: "Protect AI (AI Radar)"
+description: "Protect AI (AI Radar) offers guardrail tools for LLM supply chain and application security, with classifier models that detect prompt injection and data leakage in real time."
+source_url: "https://www.paloaltonetworks.com/ai-security/prisma-airs"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/paloaltonetworks.com.ico"
+markdown: "# Protect AI (AI Radar)\r\n\r\nProtect AI offers security-focused guardrail tools aimed at LLM supply chain and application security, providing classifiers that detect prompt injection and data leakage in real-time. The solution provides multiple versions (v1, v2) of their classifier model with iterative improvements to reduce bypass rates.\r\n\r\n[https://www.protectai.com/](https://www.protectai.com/)\n"
+updated_at: "2026-12-07 19:52"

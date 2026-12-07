@@ -1,0 +1,13 @@
+name: "万能小in"
+description: "Wanneng Xiao in is a knowledge assistant built on your own documents, supporting document study, question answering, long-form writing and book drafting with many templates."
+source_url: "https://xiaoin.com.cn/"
+featured: false
+category:
+  - "writing-assistants"
+  - "knowledge-management"
+  - "report-writing"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/xiaoin.com.cn.ico"
+markdown: "## Overview\n\nWanneng Xiao in is a knowledge assistant built on your own documents, supporting document study, question answering, long-form writing and book drafting with many templates.\n\n## Links\n\n- Website: <https://xiaoin.com.cn/>\n\nListed under Writing Assistants, Knowledge Bases, Report Writing.\n"
+updated_at: "2026-12-07 19:52"

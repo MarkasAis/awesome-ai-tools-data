@@ -1,0 +1,13 @@
+name: "Scrapeless"
+description: "Scrapeless offers cloud browsers, an AI scraper, a web unlocker and scraping APIs so AI agents, automations and data teams can collect web data reliably."
+source_url: "https://scrapeless.com/"
+featured: false
+category:
+  - "web-scraping"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/scrapeless.com.ico"
+markdown: "## Overview\n\nScrapeless offers cloud browsers, an AI scraper, a web unlocker and scraping APIs so AI agents, automations and data teams can collect web data reliably.\n\n## Links\n\n- Website: <https://scrapeless.com/>\n\nListed under Web Scraping & Data Extraction, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

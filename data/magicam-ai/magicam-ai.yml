@@ -1,0 +1,12 @@
+name: "Magicam AI"
+description: "Magicam swaps faces in real time during live streams from a single photo, and can also change the voice."
+source_url: "https://magicam.ai/"
+featured: false
+category:
+  - "video-editors"
+  - "voice-changers"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/magicam.ai.ico"
+markdown: "## Overview\n\nMagicam swaps faces in real time during live streams from a single photo, and can also change the voice.\n\n## Links\n\n- Website: <https://magicam.ai/>\n\nListed under AI Video Editors, Voice Changers.\n"
+updated_at: "2026-12-07 19:52"

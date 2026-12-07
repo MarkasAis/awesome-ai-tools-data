@@ -1,0 +1,13 @@
+name: "SuperAnnotate"
+description: "SuperAnnotate provides data infrastructure for AI teams, combining an annotation platform, expert labelers and workflows for producing training data."
+source_url: "https://superannotate.com/"
+featured: false
+category:
+  - "ml-platforms"
+  - "image-recognition"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/superannotate.com.ico"
+markdown: "## Overview\n\nSuperAnnotate provides data infrastructure for AI teams, combining an annotation platform, expert labelers and workflows for producing training data.\n\n## Links\n\n- Website: <https://superannotate.com/>\n\nListed under ML Platforms & Training, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

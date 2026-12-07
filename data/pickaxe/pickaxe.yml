@@ -1,0 +1,16 @@
+name: "Pickaxe"
+description: "Pickaxe is a no-code platform for building and sharing AI tools and agents. It includes a marketplace where creators can publish and monetize their AI projects. A free plan is available."
+source_url: "https://pickaxe.co/"
+featured: false
+category:
+  - "no-code-low-code"
+  - "app-builders"
+  - "customer-support"
+tags:
+  - "no-code"
+  - "free-plan"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/pickaxe.co.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://pickaxe.co/>\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "ReadSpeaker"
+description: "ReadSpeaker is a text-to-speech company serving education and business, with accessible web reading, branded custom voices and voice AI built into products across 90+ languages."
+source_url: "https://www.readspeaker.com/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-assistants"
+tags:
+  - "multilingual"
+  - "enterprise"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/readspeaker.com.ico"
+markdown: "## Overview\n\nReadSpeaker is a text-to-speech company serving education and business, with accessible web reading, branded custom voices and voice AI built into products across 90+ languages.\n\n## Links\n\n- Website: <https://www.readspeaker.com/>\n\nListed under Text to Speech, Voice Assistants & Voice Agents.\n"
+updated_at: "2026-12-07 19:52"

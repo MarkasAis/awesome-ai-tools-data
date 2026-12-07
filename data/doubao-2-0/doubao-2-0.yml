@@ -1,0 +1,14 @@
+name: "Doubao 2.0"
+description: "ByteDance's next-generation large language model featuring enhanced reasoning, dialogue, and real-time voice interaction capabilities. Part of ByteDance's broader multimodal AI suite integrating text, image, and video generation."
+source_url: "https://www.doubao.com/"
+featured: false
+category:
+  - "llms"
+  - "ai-chatbots"
+  - "text-to-speech"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/doubao.com.ico"
+markdown: "## Overview\r\n\r\nDoubao 2.0 is ByteDance's next-generation large language model, released around February 2026 alongside Seedream 5.0 (image generation) and SeedDance 2.0 (video generation) as part of a coordinated multimodal AI suite. The release reflects ByteDance's DNA as a content platform company, positioning its AI stack for integrated text-image-video workflows.\r\n\r\n## Features\r\n\r\n- Enhanced reasoning and dialogue capabilities\r\n- Real-time voice interaction with emotional expression\r\n- End-to-end speech capabilities with ultra-low latency\r\n- Character imitation support\r\n- Interactive AI features including real-time voice\r\n\r\n## Ecosystem\r\n\r\nDoubao 2.0 is the centerpiece of ByteDance's Doubao ecosystem, which reports over 50 trillion daily token usage across its large models, a tenfold increase year-over-year. The multimodal suite includes:\r\n\r\n- **Doubao 2.0**: Next-generation LLM with text and voice capabilities\r\n- **Seedream 5.0**: Advanced image generation with improved Chinese cultural aesthetics\r\n- **SeedDance 2.0**: Next-generation video synthesis for content creation\r\n\r\n## Integration\r\n\r\n- Exclusive AI cloud partnership with the 2026 CCTV Spring Festival Gala through ByteDance's Volcano Engine division\r\n- Direct integration with ByteDance's content ecosystem\r\n\r\n## Availability\r\n\r\n- Access via API through ByteDance's Volcano Engine platform\r\n- Historically proprietary with aggressive pricing, undercutting competitors to drive adoption\r\n- Limited international availability (China-first distribution)\n"
+updated_at: "2026-12-07 19:52"

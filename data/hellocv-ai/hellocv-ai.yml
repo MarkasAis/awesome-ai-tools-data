@@ -1,0 +1,15 @@
+name: "HelloCV AI"
+description: "HelloCV builds a personal profile page with bio, work history and resume on a free yourname.cv address, set up in minutes without code."
+source_url: "https://hello.cv/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "website-builders"
+  - "job-search"
+tags:
+  - "free-plan"
+  - "no-code"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/hello.cv.ico"
+markdown: "## Overview\n\nHelloCV builds a personal profile page with bio, work history and resume on a free yourname.cv address, set up in minutes without code.\n\n## Links\n\n- Website: <https://hello.cv/>\n\nListed under Resumes & Cover Letters, AI Website Builders, Job Search.\n"
+updated_at: "2026-12-07 19:52"

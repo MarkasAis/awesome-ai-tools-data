@@ -1,0 +1,13 @@
+name: "Perfect365"
+description: "Perfect365 is a beauty app that lets you try virtual hairstyles and AI makeup looks on your own photo."
+source_url: "https://perfect365.com/"
+featured: false
+category:
+  - "photo-editors"
+  - "image-recognition"
+tags:
+  - "mobile-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/perfect365.com.ico"
+markdown: "## Overview\n\nPerfect365 is a beauty app that lets you try virtual hairstyles and AI makeup looks on your own photo.\n\n## Links\n\n- Website: <https://perfect365.com/>\n\nListed under AI Photo Editors, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

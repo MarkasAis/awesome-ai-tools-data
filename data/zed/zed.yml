@@ -1,0 +1,13 @@
+name: "Zed"
+description: "A fast, performance-focused code editor designed for speed and control. Pairs well with terminal agents for backend work, offering a lightweight editing experience with an \"Ask\" mode for AI assistance."
+source_url: "https://zed.dev/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+  - "team-collaboration"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/zed.dev.ico"
+markdown: "## Overview\r\n\r\nZed is a high-performance code editor that prioritizes speed and developer flow. It provides minimal overhead and pairs effectively with terminal agents, supporting power users who prefer a lightweight editor combined with manual verification via CLI.\r\n\r\n## Use Cases\r\n\r\n- Backend-focused development\r\n- Fast coding sessions with minimal IDE overhead\r\n- Workflows with terminal agents for verification\r\n- Developers who prefer driving verification manually\r\n\r\n## Features\r\n\r\n- Fast and minimal editing experience\r\n- Built-in \"Ask\" mode for AI assistance\r\n- Stays in the editor for quick edits\r\n- Integrates well with CLI-based workflows\r\n- Pairs with terminal agents for search, testing, and scripts\r\n\r\n## Strengths\r\n\r\n- Fast and responsive editing\r\n- Lightweight compared to heavier IDEs\r\n- Great for maintaining flow during coding\r\n- Good for power users who build their own verification loops\r\n- Clean, simple AI chat interface\r\n\r\n## Weaknesses\r\n\r\n- Requires manual setup of verification loops\r\n- Less automatic repo indexing than Cursor\r\n- Not ideal for users who want fully integrated test and diff workflows\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Forecastio"
+description: "Forecastio adds AI sales forecasting to HubSpot, covering pipeline health, deal reviews and guidance, and win-loss analysis. A one-month pilot is free."
+source_url: "https://forecastio.ai/"
+featured: false
+category:
+  - "sales-assistants"
+  - "data-analysis"
+  - "crm"
+tags:
+  - "plugin"
+  - "free-trial"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/forecastio.ai.ico"
+markdown: "## Overview\n\nForecastio adds AI sales forecasting to HubSpot, covering pipeline health, deal reviews and guidance, and win-loss analysis. A one-month pilot is free.\n\n## Links\n\n- Website: <https://forecastio.ai/>\n\nListed under Sales Assistants, Data Analysis & BI, CRM.\n"
+updated_at: "2026-12-07 19:52"

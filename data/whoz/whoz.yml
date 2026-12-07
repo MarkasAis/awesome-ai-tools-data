@@ -1,0 +1,13 @@
+name: "Whoz"
+description: "Whoz maps employee skills, matches people to projects and plans schedules for services firms running large staffing operations."
+source_url: "https://whoz.com/"
+featured: false
+category:
+  - "project-management"
+  - "recruiting-hr"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/whoz.com.ico"
+markdown: "## Overview\n\nWhoz maps employee skills, matches people to projects and plans schedules for services firms running large staffing operations.\n\n## Links\n\n- Website: <https://whoz.com/>\n\nListed under Project Management, Recruiting & HR.\n"
+updated_at: "2026-12-07 19:52"

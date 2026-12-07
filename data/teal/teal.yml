@@ -1,0 +1,13 @@
+name: "Teal"
+description: "Teal is a career platform where job seekers create tailored resumes, follow their applications and manage their whole search from one dashboard."
+source_url: "https://tealhq.com/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+  - "linkedin-tools"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/tealhq.com.ico"
+markdown: "## Overview\n\nTeal is a career platform where job seekers create tailored resumes, follow their applications and manage their whole search from one dashboard.\n\n## Links\n\n- Website: <https://tealhq.com/>\n\nListed under Resumes & Cover Letters, Job Search, LinkedIn Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Redrob"
+description: "Redrob is an AI agent made for professionals such as lawyers and accountants, whose finished product is a document."
+source_url: "https://www.redrob.ai/en"
+featured: false
+category:
+  - "legal"
+  - "accounting"
+  - "document-assistants"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/redrob.ai.ico"
+markdown: "## Overview\n\nRedrob is an AI agent made for professionals such as lawyers and accountants, whose finished product is a document.\n\n## Links\n\n- Website: <https://www.redrob.ai/en>\n\nListed under Legal & Contracts, Accounting & Bookkeeping, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

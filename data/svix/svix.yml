@@ -1,0 +1,13 @@
+name: "Svix"
+description: "Webhooks as a Service. Send up to 50,000 messages/month for free."
+source_url: "https://svix.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/svix.com.ico"
+markdown: "## Overview\r\n\r\nSvix is a Webhooks as a Service platform for sending webhook messages.\r\n\r\n## Features\r\n\r\n- Webhooks as a Service\r\n- Send up to 50,000 messages/month for free\r\n- Reliable webhook delivery\r\n\r\n## Pricing\r\n\r\nFree tier: up to 50,000 messages/month.\n"
+updated_at: "2026-12-07 19:52"

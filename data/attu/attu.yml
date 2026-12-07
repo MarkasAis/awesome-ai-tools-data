@@ -1,0 +1,12 @@
+name: "Attu"
+description: "Attu is a graphical user interface (GUI) tool for managing and administering Milvus vector databases. It simplifies tasks such as data exploration, schema management, and monitoring, making Milvus more accessible for a wide range of users."
+source_url: "https://github.com/zilliztech/attu"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Attu\r\n\r\n[Attu](https://github.com/zilliztech/attu) is a graphical user interface (GUI) tool for managing and administering Milvus vector databases, making it easier for users to browse data, manage schemas, and monitor database activities.\r\n\r\n## Features\r\n- **All-in-one Milvus Administration Tool**: Centralized interface for managing Milvus databases.\r\n- **Data Exploration**: Visual tools for browsing and querying collections and data.\r\n- **Schema Management**: Create, modify, and manage database schemas.\r\n- **Monitoring**: View system status, collection overviews, and system metrics.\r\n- **Vector Search**: Tools for executing and visualizing vector searches within collections.\r\n- **Role and User Management**: Interface for managing roles and permissions.\r\n- **Collection Management**: Create, view, and manage collections, including collection trees and overviews.\r\n- **Deployment Options**:\r\n  - Run as a web application (Docker).\r\n  - Run within Kubernetes clusters.\r\n  - Desktop application available for local use.\r\n- **Customizable Environment**: Supports various environment variables (e.g., server URL, log level, certificates, server port).\r\n- **Reverse Proxy Support**: Can be run behind an nginx proxy.\r\n- **Open Source**: Source code available for contributions and custom builds.\r\n- **Compatibility**: Supports Milvus 2.x versions (with recommended Attu versions for specific Milvus releases).\r\n- **Extensive Documentation and Examples**: Includes guides, deployment examples, and useful sample apps for semantic search.\r\n\r\n## Pricing\r\nAttu is an open-source project. There are no paid plans; it is free to use under the terms of its open-source license.\r\n\r\n## Links\r\n- [GitHub Repository](https://github.com/zilliztech/attu)\r\n- [Milvus Community Discord](https://discord.com/invite/milvus)\n"
+updated_at: "2026-12-07 19:52"

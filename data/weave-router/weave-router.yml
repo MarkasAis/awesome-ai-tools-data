@@ -1,0 +1,12 @@
+name: "Weave Router"
+description: "Proxy that picks a model for each request from the models you enable, accepts Anthropic, OpenAI, and Gemini API formats, and installs into coding agents such as Claude Code, Codex, and Copilot. Open source under Apache-2.0, implemented in Go."
+source_url: "https://github.com/weave-os/router"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nWeave Router is a proxy that picks a model for each request from the models you enable. It accepts Anthropic, OpenAI, and Gemini API formats and installs into coding agents such as Claude Code, Codex, and Copilot.\r\n\r\n## Features\r\n\r\n- Picks a model for each request from enabled models\r\n- Anthropic, OpenAI, and Gemini API formats\r\n- Installs into coding agents (Claude Code, Codex, Copilot)\r\n\r\n## License\r\n\r\nApache-2.0\r\n\r\n## Implementation Language\r\n\r\nGo\r\n\r\n## Repository\r\n\r\nhttps://github.com/weave-os/router\n"
+updated_at: "2026-12-07 19:52"

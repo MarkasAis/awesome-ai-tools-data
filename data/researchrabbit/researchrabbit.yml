@@ -1,0 +1,12 @@
+name: "ResearchRabbit"
+description: "ResearchRabbit helps with literature reviews by finding related papers, drawing citation maps and following research trends."
+source_url: "https://researchrabbit.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "academic-writing"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/researchrabbit.ai.ico"
+markdown: "## Overview\n\nResearchRabbit helps with literature reviews by finding related papers, drawing citation maps and following research trends.\n\n## Links\n\n- Website: <https://researchrabbit.ai/>\n\nListed under Research Tools, Essay & Academic Writing.\n"
+updated_at: "2026-12-07 19:52"

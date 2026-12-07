@@ -1,0 +1,14 @@
+name: "Acti"
+description: "Acti is a keyboard for iOS and Android that lets you type an intent in any text field and have it carried out across your apps and connected services."
+source_url: "https://openacti.com/"
+featured: false
+category:
+  - "personal-assistants"
+  - "productivity-tools"
+tags:
+  - "mobile-app"
+  - "api"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/openacti.com.ico"
+markdown: "## Overview\n\nActi is a keyboard for iOS and Android that lets you type an intent in any text field and have it carried out across your apps and connected services.\n\n## Links\n\n- Website: <https://openacti.com/>\n\nListed under Personal Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

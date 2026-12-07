@@ -1,0 +1,15 @@
+name: "Apache Solr"
+description: "Enterprise search platform featuring full-text search, hit highlighting, faceted search, real-time indexing, dynamic clustering, and rich document (e.g., Word, PDF) handling. Open source under the Apache-2.0 license."
+source_url: "https://solr.apache.org/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "vector-databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "enterprise"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/solr.apache.org.ico"
+markdown: "# Apache Solr\r\n\r\nApache Solr is an enterprise search platform featuring full-text search, hit highlighting, faceted search, real-time indexing, dynamic clustering, and rich document (e.g., Word, PDF) handling.\r\n\r\n## Deployment\r\n\r\nSupports Java, Docker, and Kubernetes deployment.\r\n\r\n## License\r\n\r\nApache-2.0 License.\r\n\r\n## Repository\r\n\r\nSource code available on GitHub.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Vectr"
+description: "Browser-based vector editor and logo maker with an image generator, background remover and SVG converter, plus live collaboration for designers."
+source_url: "https://vectr.com/"
+featured: false
+category:
+  - "graphic-design"
+  - "logo-icon-makers"
+  - "background-removers"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/vectr.com.ico"
+markdown: "## Overview\n\nBrowser-based vector editor and logo maker with an image generator, background remover and SVG converter, plus live collaboration for designers.\n\n## Links\n\n- Website: <https://vectr.com/>\n\nListed under Graphic Design, Logo & Icon Makers, Background Removers.\n"
+updated_at: "2026-12-07 19:52"

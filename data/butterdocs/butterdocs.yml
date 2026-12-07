@@ -1,0 +1,13 @@
+name: "ButterDocs"
+description: "ButterDocs is a word processor for writers that organizes ideas, helps find words and supports collaboration, usable with or without AI help."
+source_url: "https://butterdocs.com/"
+featured: false
+category:
+  - "writing-assistants"
+  - "document-assistants"
+  - "creative-writing"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/butterdocs.com.ico"
+markdown: "## Overview\n\nButterDocs is a word processor for writers that organizes ideas, helps find words and supports collaboration, usable with or without AI help.\n\n## Links\n\n- Website: <https://butterdocs.com/>\n\nListed under Writing Assistants, Document Assistants, Story & Book Writing.\n"
+updated_at: "2026-12-07 19:52"

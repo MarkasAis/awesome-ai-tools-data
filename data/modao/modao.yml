@@ -1,0 +1,14 @@
+name: "Modao"
+description: "Modao is a cloud platform for product teams that covers AI prototype generation, AI slide decks, whiteboards, flowcharts and mind maps, and imports Axure, Sketch and Figma files."
+source_url: "https://aippt.modao.cc/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "presentations"
+  - "diagrams-flowcharts"
+tags:
+  - "plugin"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/aippt.modao.cc.ico"
+markdown: "## Overview\n\nModao is a cloud platform for product teams that covers AI prototype generation, AI slide decks, whiteboards, flowcharts and mind maps, and imports Axure, Sketch and Figma files.\n\n## Links\n\n- Website: <https://aippt.modao.cc/>\n\nListed under UI & UX Design, Presentation Makers, Diagrams & Flowcharts.\n"
+updated_at: "2026-12-07 19:52"

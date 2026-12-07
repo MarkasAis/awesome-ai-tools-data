@@ -1,0 +1,13 @@
+name: "Opus AI"
+description: "A video editing platform that cuts long-form videos into short clips for social channels, with captions."
+source_url: "https://opus.ai/"
+featured: false
+category:
+  - "short-clips"
+  - "video-editors"
+  - "captions-subtitles"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/opus.ai.ico"
+markdown: "## Overview\n\nA video editing platform that cuts long-form videos into short clips for social channels, with captions.\n\n## Links\n\n- Website: <https://opus.ai/>\n\nListed under Short Clips & Repurposing, AI Video Editors, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "WolframAlpha"
+description: "WolframAlpha computes answers to questions in math, science, finance, geography and other fields, drawing on Wolfram's knowledgebase and natural-language queries."
+source_url: "https://wolframalpha.com/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "homework-help"
+  - "data-analysis"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/wolframalpha.com.ico"
+markdown: "## Overview\n\nWolframAlpha computes answers to questions in math, science, finance, geography and other fields, drawing on Wolfram's knowledgebase and natural-language queries.\n\n## Links\n\n- Website: <https://wolframalpha.com/>\n\nListed under AI Search Engines, Homework Help, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

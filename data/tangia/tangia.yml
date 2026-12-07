@@ -1,0 +1,12 @@
+name: "Tangia"
+description: "Tangia gives livestreamers interactive features for their viewers, such as custom text-to-speech, memes and real-time reactions to chat."
+source_url: "https://tangia.co/"
+featured: false
+category:
+  - "fun-tools"
+  - "text-to-speech"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/tangia.co.ico"
+markdown: "## Overview\n\nTangia gives livestreamers interactive features for their viewers, such as custom text-to-speech, memes and real-time reactions to chat.\n\n## Links\n\n- Website: <https://tangia.co/>\n\nListed under Fun Tools, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

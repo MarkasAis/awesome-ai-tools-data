@@ -1,0 +1,13 @@
+name: "Akono"
+description: "Akono is an AI tutor for university students that converts lecture slides into a study plan until the exam, explains each topic one on one and grades realistic mock exams."
+source_url: "https://akono.ai/"
+featured: false
+category:
+  - "learning-assistants"
+  - "quizzes-flashcards"
+  - "homework-help"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/akono.ai.ico"
+markdown: "## Overview\n\nAkono is an AI tutor for university students that converts lecture slides into a study plan until the exam, explains each topic one on one and grades realistic mock exams.\n\n## Links\n\n- Website: <https://akono.ai/>\n\nListed under Learning Assistants, Quizzes & Flashcards, Homework Help.\n"
+updated_at: "2026-12-07 19:52"

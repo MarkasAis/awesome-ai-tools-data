@@ -1,0 +1,12 @@
+name: "DataPerf"
+description: "A benchmarking suite for data-centric AI, providing standardized datasets and tasks to evaluate data preparation, data selection, and data-centric machine learning approaches."
+source_url: "https://sites.google.com/mlcommons.org/dataperf"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/sites.google.com.ico"
+markdown: "## Overview\r\n\r\nDataPerf is a benchmarking suite for data-centric AI developed under MLCommons.\r\n\r\n## Features\r\n\r\n- Standardized datasets for data-centric AI\r\n- Tasks for data preparation and selection\r\n- Benchmarking framework\r\n- MLCommons initiative\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

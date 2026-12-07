@@ -1,0 +1,14 @@
+name: "Mazaal AI"
+description: "Mazaal AI helps organizations build, launch and oversee AI agents that automate complicated workflows, with no coding required."
+source_url: "https://mazaal.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/mazaal.ai.ico"
+markdown: "## Overview\n\nMazaal AI helps organizations build, launch and oversee AI agents that automate complicated workflows, with no coding required.\n\n## Links\n\n- Website: <https://mazaal.ai/>\n\nListed under Agent Builders & Frameworks, Workflow Automation, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

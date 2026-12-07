@@ -1,0 +1,14 @@
+name: "AI Undetect"
+description: "AI Undetect rewrites and rewords machine-written text so that AI detectors are less likely to flag it, and it can also check how detectable a passage is."
+source_url: "https://aiundetect.com/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "ai-detectors"
+  - "rewriting-paraphrasing"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/aiundetect.com.ico"
+markdown: "## Overview\n\nAI Undetect rewrites and rewords machine-written text so that AI detectors are less likely to flag it, and it can also check how detectable a passage is.\n\n## Links\n\n- Website: <https://aiundetect.com/>\n\nListed under AI Humanizers, AI Content Detectors, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

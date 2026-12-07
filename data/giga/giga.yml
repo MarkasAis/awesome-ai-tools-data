@@ -1,0 +1,13 @@
+name: "Giga"
+description: "Giga builds enterprise support agents that resolve complicated customer conversations over chat, voice and email, and can be rolled out within weeks."
+source_url: "https://giga.ai/"
+featured: false
+category:
+  - "customer-support"
+  - "voice-assistants"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/giga.ai.ico"
+markdown: "## Overview\n\nGiga builds enterprise support agents that resolve complicated customer conversations over chat, voice and email, and can be rolled out within weeks.\n\n## Links\n\n- Website: <https://giga.ai/>\n\nListed under Customer Support, Voice Assistants & Voice Agents.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "pgvector-crystal"
+description: "pgvector-crystal is the Crystal client for the pgvector PostgreSQL extension, giving Crystal apps bindings for vector storage and similarity search through the crystal-pg driver."
+source_url: "https://github.com/pgvector/pgvector-crystal"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\npgvector-crystal offers Crystal language bindings for pgvector, enabling vector operations in PostgreSQL from Crystal applications.\r\n\r\n## SDK Features\r\n\r\n- Integration with crystal-pg PostgreSQL driver\r\n- Vector embeddings support (OpenAI, Cohere binary)\r\n- Hybrid search with RRF (Ollama)\r\n- Sparse vector search\r\n- Similarity queries (cosine, L2, etc.)\r\n\r\n## Use Cases\r\n\r\n- App integration for Crystal/Phoenix stacks\r\n- RAG and semantic search\r\n- Embeddings storage/querying\r\n\r\n## Comparisons\r\n\r\n- Community Crystal client vs. official Python/JS/.NET or raw SQL\r\n\r\n## Pricing\r\n\r\nFree open-source (MIT).\n"
+updated_at: "2026-12-07 19:52"

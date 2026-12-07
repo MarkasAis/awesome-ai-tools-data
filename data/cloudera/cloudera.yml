@@ -1,0 +1,13 @@
+name: "Cloudera"
+description: "Cloudera supplies a hybrid platform for data and AI, letting organizations run analytics and models wherever their data sits: public clouds, own data centers or edge sites."
+source_url: "https://cloudera.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "ml-platforms"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/cloudera.com.ico"
+markdown: "## Overview\n\nCloudera supplies a hybrid platform for data and AI, letting organizations run analytics and models wherever their data sits: public clouds, own data centers or edge sites.\n\n## Links\n\n- Website: <https://cloudera.com/>\n\nListed under Data Analysis & BI, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

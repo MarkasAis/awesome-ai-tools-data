@@ -1,0 +1,12 @@
+name: "Vinkius"
+description: "Vinkius connects your apps once so AI agents can do the work, running in isolated, durable sessions that check results and respect set limits."
+source_url: "https://vinkius.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "agent-builders"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/vinkius.com.ico"
+markdown: "## Overview\n\nVinkius connects your apps once so AI agents can do the work, running in isolated, durable sessions that check results and respect set limits.\n\n## Links\n\n- Website: <https://vinkius.com/>\n\nListed under Agent Infrastructure, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Osfin"
+description: "Osfin works alongside banks and payment firms to run payment operations on AI, automating finance tasks like reconciliation for large, complex organizations."
+source_url: "https://osfin.ai/"
+featured: false
+category:
+  - "accounting"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/osfin.ai.ico"
+markdown: "## Overview\n\nOsfin works alongside banks and payment firms to run payment operations on AI, automating finance tasks like reconciliation for large, complex organizations.\n\n## Links\n\n- Website: <https://osfin.ai/>\n\nListed under Accounting & Bookkeeping, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

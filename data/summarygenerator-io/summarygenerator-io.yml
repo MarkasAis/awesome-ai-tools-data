@@ -1,0 +1,13 @@
+name: "SummaryGenerator.io"
+description: "SummaryGenerator.io condenses long text into short summaries in one click, with settings for length and format, in several languages. It is free."
+source_url: "https://summarygenerator.io/"
+featured: false
+category:
+  - "summarizers"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/summarygenerator.io.ico"
+markdown: "## Overview\n\nSummaryGenerator.io condenses long text into short summaries in one click, with settings for length and format, in several languages. It is free.\n\n## Links\n\n- Website: <https://summarygenerator.io/>\n\nListed under Summarizers.\n"
+updated_at: "2026-12-07 19:52"

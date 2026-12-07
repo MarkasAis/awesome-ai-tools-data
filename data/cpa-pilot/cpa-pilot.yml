@@ -1,0 +1,13 @@
+name: "CPA Pilot"
+description: "CPA Pilot offers accountants over ten prebuilt tax workflows for checking returns, looking up tax rules with IRS references and writing client emails."
+source_url: "https://cpapilot.com/"
+featured: false
+category:
+  - "tax"
+  - "accounting"
+tags:
+  - "free-trial"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/cpapilot.com.ico"
+markdown: "## Overview\n\nCPA Pilot offers accountants over ten prebuilt tax workflows for checking returns, looking up tax rules with IRS references and writing client emails.\n\n## Links\n\n- Website: <https://cpapilot.com/>\n\nListed under Tax, Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

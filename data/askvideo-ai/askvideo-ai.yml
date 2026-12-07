@@ -1,0 +1,14 @@
+name: "AskVideo.ai"
+description: "Paste a YouTube link into AskVideo.ai and ask questions about the video to get quick answers, summaries and timestamped highlights without installing anything."
+source_url: "https://askvideo.ai/"
+featured: false
+category:
+  - "youtube-tools"
+  - "summarizers"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/askvideo.ai.ico"
+markdown: "## Overview\n\nPaste a YouTube link into AskVideo.ai and ask questions about the video to get quick answers, summaries and timestamped highlights without installing anything.\n\n## Links\n\n- Website: <https://askvideo.ai/>\n\nListed under YouTube Tools, Summarizers, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

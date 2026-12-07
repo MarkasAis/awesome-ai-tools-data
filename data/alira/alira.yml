@@ -1,0 +1,13 @@
+name: "Alira"
+description: "Alira builds a personal AI setup for Australian real estate agents that drafts content and messages for the agent to approve, starting with a free 30-minute audit."
+source_url: "https://usealira.ai/"
+featured: false
+category:
+  - "content-generators"
+  - "email-assistants"
+tags:
+  - "free-trial"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/usealira.ai.ico"
+markdown: "## Overview\n\nAlira builds a personal AI setup for Australian real estate agents that drafts content and messages for the agent to approve, starting with a free 30-minute audit.\n\n## Links\n\n- Website: <https://usealira.ai/>\n\nListed under Content Generators, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

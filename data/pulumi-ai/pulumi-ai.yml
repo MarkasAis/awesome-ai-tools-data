@@ -1,0 +1,11 @@
+name: "Pulumi AI"
+description: "Pulumi AI adds agents, Neo among them, to infrastructure as code, tackling outages, configuration drift and broken rollouts for cloud teams, and also works with the coding agent you already use."
+source_url: "https://www.pulumi.com/ai"
+featured: false
+category:
+  - "devops-cloud"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/pulumi.com.ico"
+markdown: "## Overview\n\nPulumi AI adds agents, Neo among them, to infrastructure as code, tackling outages, configuration drift and broken rollouts for cloud teams, and also works with the coding agent you already use.\n\n## Links\n\n- Website: <https://www.pulumi.com/ai>\n\nListed under DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

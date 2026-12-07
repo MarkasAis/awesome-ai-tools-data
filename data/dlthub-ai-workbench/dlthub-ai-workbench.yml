@@ -1,0 +1,13 @@
+name: "dltHub AI Workbench"
+description: "The dltHub AI Workbench is a toolkit giving Codex, Cursor and Claude Code guided, stepwise workflows plus an MCP server so they can build, inspect and deploy data pipelines using dlt."
+source_url: "https://github.com/dlt-hub/dlthub-ai-harness"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThe dltHub AI Workbench is a toolkit giving Codex, Cursor and Claude Code guided, stepwise workflows plus an MCP server so they can build, inspect and deploy data pipelines using dlt.\n\n## Links\n\n- Repository: <https://github.com/dlt-hub/dlthub-ai-harness>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Teleprompter"
+description: "Teleprompter is an on-device AI that listens during your meetings and suggests charismatic quotes you can say."
+source_url: "https://github.com/danielgross/teleprompter"
+featured: false
+category:
+  - "meeting-assistants"
+  - "fun-tools"
+tags:
+  - "open-source"
+  - "local"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTeleprompter is an on-device AI that listens during your meetings and suggests charismatic quotes you can say.\n\n## Links\n\n- Repository: <https://github.com/danielgross/teleprompter>\n\nLicense: MIT.\n\nListed under Meeting Assistants, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

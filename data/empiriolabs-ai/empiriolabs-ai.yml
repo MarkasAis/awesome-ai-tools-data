@@ -1,0 +1,13 @@
+name: "EmpirioLabs AI"
+description: "EmpirioLabs AI runs hosted open models and proprietary or custom ones, offering an OpenAI-compatible API that covers 3D, search, audio, video, images and text."
+source_url: "https://empiriolabs.ai/"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "llm-gateways"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/empiriolabs.ai.ico"
+markdown: "## Overview\n\nEmpirioLabs AI runs hosted open models and proprietary or custom ones, offering an OpenAI-compatible API that covers 3D, search, audio, video, images and text.\n\n## Links\n\n- Website: <https://empiriolabs.ai/>\n\nListed under Model APIs & Hosting, LLM Gateways & Routers.\n"
+updated_at: "2026-12-07 19:52"

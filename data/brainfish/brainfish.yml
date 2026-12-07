@@ -1,0 +1,13 @@
+name: "Brainfish"
+description: "Brainfish deploys AI agents that resolve customer requests completely, working across the helpdesk, core systems and tools a company built itself."
+source_url: "https://www.brainfishai.com/"
+featured: false
+category:
+  - "customer-support"
+  - "knowledge-management"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/brainfishai.com.ico"
+markdown: "## Overview\n\nBrainfish deploys AI agents that resolve customer requests completely, working across the helpdesk, core systems and tools a company built itself.\n\n## Links\n\n- Website: <https://www.brainfishai.com/>\n\nListed under Customer Support, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "CloudByte PMS"
+description: "CloudByte PMS follows sessions, prompts and commits from Cursor, Copilot and Claude Code in a single dashboard, with team adoption, ROI, idle seats and prompt governance, plus role-based access."
+source_url: "https://getpms.cloudbyte.ai/"
+featured: false
+category:
+  - "llmops-observability"
+  - "developer-tools"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/getpms.cloudbyte.ai.ico"
+markdown: "## Overview\n\nCloudByte PMS follows sessions, prompts and commits from Cursor, Copilot and Claude Code in a single dashboard, with team adoption, ROI, idle seats and prompt governance, plus role-based access.\n\n## Links\n\n- Website: <https://getpms.cloudbyte.ai/>\n\nListed under LLM Ops & Evaluation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

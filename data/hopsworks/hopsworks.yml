@@ -1,0 +1,12 @@
+name: "Hopsworks"
+description: "A data-intensive AI platform that includes a feature store, helping teams manage the data behind machine learning pipelines."
+source_url: "https://github.com/logicalclocks/hopsworks"
+featured: false
+category:
+  - "ml-platforms"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA data-intensive AI platform that includes a feature store, helping teams manage the data behind machine learning pipelines.\n\n## Links\n\n- Repository: <https://github.com/logicalclocks/hopsworks>\n\nLicense: AGPL-3.0.\n\nListed under ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

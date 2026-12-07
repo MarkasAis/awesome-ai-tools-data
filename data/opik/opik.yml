@@ -1,0 +1,12 @@
+name: "Opik"
+description: "Open-source LLM evaluation and observability platform with automated tracing, LLM-as-judge metrics, and pytest integration for CI pipelines."
+source_url: "https://github.com/comet-ml/opik"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Opik\r\n\r\n## Overview\r\n\r\nOpik is an open-source LLM evaluation and observability platform with automated tracing, LLM-as-judge metrics, and pytest integration for CI pipelines.\r\n\r\n## Features\r\n\r\n- LLM evaluation\r\n- Observability\r\n- Automated tracing\r\n- LLM-as-judge metrics\r\n- pytest integration for CI pipelines\r\n- Open source\r\n\r\n## Pricing\r\n\r\nOpen core (free tier with paid features).\n"
+updated_at: "2026-12-07 19:52"

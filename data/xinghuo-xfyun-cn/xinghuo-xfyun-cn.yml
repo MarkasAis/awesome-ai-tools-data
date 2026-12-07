@@ -1,0 +1,13 @@
+name: "讯飞星火"
+description: "讯飞星火 is iFlytek's AI assistant that remembers context and helps with voice, translation, study, office work, writing and research."
+source_url: "https://xinghuo.xfyun.cn/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "llms"
+  - "speech-to-text"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/xinghuo.xfyun.cn.ico"
+markdown: "## Overview\n\n讯飞星火 is iFlytek's AI assistant that remembers context and helps with voice, translation, study, office work, writing and research.\n\n## Links\n\n- Website: <https://xinghuo.xfyun.cn/>\n\nListed under AI Chatbots, Large Language Models, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

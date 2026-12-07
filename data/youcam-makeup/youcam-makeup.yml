@@ -1,0 +1,13 @@
+name: "YouCam Makeup"
+description: "YouCam Makeup is a beauty editor app from Perfect Corp. for applying virtual makeup and retouching selfies."
+source_url: "https://www.perfectcorp.com/consumer/apps/ymk"
+featured: false
+category:
+  - "photo-editors"
+  - "fashion-try-on"
+tags:
+  - "mobile-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/perfectcorp.com.ico"
+markdown: "## Overview\n\nYouCam Makeup is a beauty editor app from Perfect Corp. for applying virtual makeup and retouching selfies.\n\n## Links\n\n- Website: <https://www.perfectcorp.com/consumer/apps/ymk>\n\nListed under AI Photo Editors, Fashion & Virtual Try-On.\n"
+updated_at: "2026-12-07 19:52"

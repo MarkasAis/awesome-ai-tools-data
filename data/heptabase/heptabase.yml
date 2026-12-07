@@ -1,0 +1,13 @@
+name: "Heptabase"
+description: "Heptabase is a visual knowledge base using whiteboards to help people understand and research complex topics instead of only collecting notes."
+source_url: "https://heptabase.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "note-taking"
+  - "mind-maps"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/heptabase.com.ico"
+markdown: "## Overview\n\nHeptabase is a visual knowledge base using whiteboards to help people understand and research complex topics instead of only collecting notes.\n\n## Links\n\n- Website: <https://heptabase.com/>\n\nListed under Knowledge Bases, Notes, Mind Maps.\n"
+updated_at: "2026-12-07 19:52"

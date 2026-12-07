@@ -1,0 +1,12 @@
+name: "KubeStellar Console"
+description: "KubeStellar Console is an open source dashboard for multiple Kubernetes clusters, with an MCP server through which AI coding agents can query and manage clusters using natural language."
+source_url: "https://github.com/kubestellar/console"
+featured: false
+category:
+  - "devops-cloud"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nKubeStellar Console is an open source dashboard for multiple Kubernetes clusters, with an MCP server through which AI coding agents can query and manage clusters using natural language.\n\n## Links\n\n- Repository: <https://github.com/kubestellar/console>\n\nLicense: Apache-2.0.\n\nListed under DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

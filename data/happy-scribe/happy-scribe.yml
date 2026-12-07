@@ -1,0 +1,13 @@
+name: "Happy Scribe"
+description: "Happy Scribe automatically transcribes interviews and other audio content into text. It supports multiple languages, offers high accuracy, a user-friendly interface, and collaboration features for teams working with transcripts."
+source_url: "https://www.happyscribe.com/"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+  - "captions-subtitles"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/happyscribe.com.ico"
+markdown: "## Overview\r\n\r\nHappy Scribe is a transcription service that automatically converts audio and video into editable, searchable text. It is designed for journalists, researchers, and teams conducting interviews.\r\n\r\n## Key Features\r\n\r\n- High Accuracy transcription\r\n- Multiple Language Support\r\n- User-Friendly Interface\r\n- Collaboration Features for team workflows\r\n\r\n## Pricing Model\r\n\r\nPaid service with transcription plans based on usage.\n"
+updated_at: "2026-12-07 19:52"

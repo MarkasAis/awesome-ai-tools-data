@@ -1,0 +1,13 @@
+name: "ReadMeAI"
+description: "Paste a GitHub repository URL into ReadMeAI and it drafts a README.md with sections for the description, setup, usage and contributions. The tool is free and responds right away."
+source_url: "https://readmeai-six.vercel.app/"
+featured: false
+category:
+  - "api-docs"
+  - "developer-tools"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/readmeai-six.vercel.app.ico"
+markdown: "## Overview\n\nPaste a GitHub repository URL into ReadMeAI and it drafts a README.md with sections for the description, setup, usage and contributions. The tool is free and responds right away.\n\n## Links\n\n- Website: <https://readmeai-six.vercel.app/>\n\nListed under API Design & Documentation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

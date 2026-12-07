@@ -1,0 +1,14 @@
+name: "GoInsight.AI"
+description: "GoInsight.AI is a business platform that coordinates workflow automation and teamwork between people and AI, with governance and security controls built in."
+source_url: "https://www.goinsight.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "knowledge-management"
+  - "chatbot-builders"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/goinsight.ai.ico"
+markdown: "## Overview\n\nGoInsight.AI is a business platform that coordinates workflow automation and teamwork between people and AI, with governance and security controls built in.\n\n## Links\n\n- Website: <https://www.goinsight.ai/>\n\nListed under Workflow Automation, Knowledge Bases, Chatbot Builders.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Gemini 3.8 TTS"
+description: "Google's Gemini 3.8 Flash and Flash-Lite TTS models read written text aloud in a highly expressive voice."
+source_url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-text-to-speech"
+featured: false
+category:
+  - "text-to-speech"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/blog.google.ico"
+markdown: "## Overview\n\nGoogle's Gemini 3.8 Flash and Flash-Lite TTS models read written text aloud in a highly expressive voice.\n\n## Links\n\n- Website: <https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-text-to-speech>\n\nListed under Text to Speech, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

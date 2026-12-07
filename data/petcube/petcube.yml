@@ -1,0 +1,13 @@
+name: "Petcube"
+description: "Petcube makes interactive pet cameras that let owners watch, talk to, play with and treat cats and dogs remotely, with AI alerts and an online vet service."
+source_url: "https://petcube.com/"
+featured: false
+category:
+  - "pets"
+  - "ai-devices-robots"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/petcube.com.ico"
+markdown: "## Overview\n\nPetcube makes interactive pet cameras that let owners watch, talk to, play with and treat cats and dogs remotely, with AI alerts and an online vet service.\n\n## Links\n\n- Website: <https://petcube.com/>\n\nListed under Pets, AI Devices & Robots.\n"
+updated_at: "2026-12-07 19:52"

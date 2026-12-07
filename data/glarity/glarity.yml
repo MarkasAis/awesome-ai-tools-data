@@ -1,0 +1,15 @@
+name: "Glarity"
+description: "Glarity is a free browser extension that summarizes YouTube videos, translates web pages and offers AI chat using GPT-4o, Claude and Gemini."
+source_url: "https://glarity.app/"
+featured: false
+category:
+  - "browser-assistants"
+  - "summarizers"
+  - "translation"
+tags:
+  - "browser-extension"
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/glarity.app.ico"
+markdown: "## Overview\n\nGlarity is a free browser extension that summarizes YouTube videos, translates web pages and offers AI chat using GPT-4o, Claude and Gemini.\n\n## Links\n\n- Website: <https://glarity.app/>\n\nListed under Browser Assistants & Extensions, Summarizers, Translation.\n"
+updated_at: "2026-12-07 19:52"

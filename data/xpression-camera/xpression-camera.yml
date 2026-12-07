@@ -1,0 +1,14 @@
+name: "Xpression Camera"
+description: "Xpression Camera is a virtual camera app that animates a single photo into a live face for Zoom calls, Twitch streams and other video, so you appear as someone else."
+source_url: "https://xpressioncamera.com/"
+featured: false
+category:
+  - "avatar-generators"
+  - "lip-sync"
+  - "ai-avatars-video"
+tags:
+  - "desktop-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/xpressioncamera.com.ico"
+markdown: "## Overview\n\nXpression Camera is a virtual camera app that animates a single photo into a live face for Zoom calls, Twitch streams and other video, so you appear as someone else.\n\n## Links\n\n- Website: <https://xpressioncamera.com/>\n\nListed under Avatars & Headshots, Lip Sync, AI Avatars & Talking Heads.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Ad.com"
+description: "Ad.com is an advertising platform built on search that uses AI and first-party audience data to reach high-intent audiences across several channels."
+source_url: "https://ad.com/"
+featured: false
+category:
+  - "advertising"
+  - "marketing-analytics"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/ad.com.ico"
+markdown: "## Overview\n\nAd.com is an advertising platform built on search that uses AI and first-party audience data to reach high-intent audiences across several channels.\n\n## Links\n\n- Website: <https://ad.com/>\n\nListed under Advertising, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

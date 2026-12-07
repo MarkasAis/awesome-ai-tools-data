@@ -1,0 +1,13 @@
+name: "Aera Browser"
+description: "Aera is a desktop browser for automation: you outline a recurring task once, and a manager sets up the helpers and schedule, using the accounts you already have."
+source_url: "https://getaera.app/"
+featured: false
+category:
+  - "workflow-automation"
+  - "browser-assistants"
+tags:
+  - "desktop-app"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/getaera.app.ico"
+markdown: "## Overview\n\nAera is a desktop browser for automation: you outline a recurring task once, and a manager sets up the helpers and schedule, using the accounts you already have.\n\n## Links\n\n- Website: <https://getaera.app/>\n\nListed under Workflow Automation, Browser Assistants & Extensions.\n"
+updated_at: "2026-12-07 19:52"

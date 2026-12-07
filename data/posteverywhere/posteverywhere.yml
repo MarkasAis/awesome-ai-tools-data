@@ -1,0 +1,11 @@
+name: "PostEverywhere"
+description: "PostEverywhere is a social media scheduler that AI agents such as ChatGPT or Claude can connect to, publishing to the major platforms, or you can post by hand."
+source_url: "https://posteverywhere.ai/"
+featured: false
+category:
+  - "social-media"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/posteverywhere.ai.ico"
+markdown: "## Overview\n\nPostEverywhere is a social media scheduler that AI agents such as ChatGPT or Claude can connect to, publishing to the major platforms, or you can post by hand.\n\n## Links\n\n- Website: <https://posteverywhere.ai/>\n\nListed under Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

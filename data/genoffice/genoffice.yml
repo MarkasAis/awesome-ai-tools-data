@@ -1,0 +1,16 @@
+name: "GenOffice"
+description: "GenOffice is a free office suite for Mac, Windows and Linux with AI assistance, handling spreadsheets, slides, Word files, PDFs, HTML and Markdown. Its source code is open."
+source_url: "https://genoffice.ai/"
+featured: false
+category:
+  - "document-assistants"
+  - "spreadsheets"
+  - "presentations"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/genoffice.ai.ico"
+markdown: "## Overview\n\nGenOffice is a free office suite for Mac, Windows and Linux with AI assistance, handling spreadsheets, slides, Word files, PDFs, HTML and Markdown. Its source code is open.\n\n## Links\n\n- Website: <https://genoffice.ai/>\n\nListed under Document Assistants, Spreadsheets, Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

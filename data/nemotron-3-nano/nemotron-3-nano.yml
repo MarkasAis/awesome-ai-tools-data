@@ -1,0 +1,13 @@
+name: "Nemotron 3 Nano"
+description: "Nvidia's most efficient model with 31.6B total parameters and 3.6B active. Hybrid Mamba-2/Transformer architecture handling 1M tokens without quadratic attention cost, deployable on A100 or H100. 4x faster throughput than Nemotron 2 Nano."
+source_url: "https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron"
+featured: false
+category:
+  - "open-source-models"
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/nvidia.com.ico"
+markdown: "## Overview\r\n\r\nNemotron 3 Nano is Nvidia's most efficient model, designed for edge, PC, and low-latency agent tasks.\r\n\r\n## Specifications\r\n\r\n| Attribute | Value |\r\n|---|---|\r\n| Parameters | 31.6B total / 3.6B active (MoE) |\r\n| Context Window | 1,000,000 tokens |\r\n| Knowledge Cutoff | Jun 2025 |\r\n\r\n## Features\r\n\r\n- 4x faster throughput than Nemotron 2 Nano\r\n- Outperforms Qwen3-30B-A3B-Thinking on coding, reasoning, and math at 3.3x higher throughput\r\n- Hybrid Mamba-2/Transformer architecture handles 1M tokens without quadratic attention cost\r\n- Deployable on A100 or H100; quantized versions fit in 20-32GB VRAM\r\n- Ideal for edge, PC, and low-latency agent tasks\r\n\r\n## License\r\n\r\nNVIDIA Open Model License\n"
+updated_at: "2026-12-07 19:52"

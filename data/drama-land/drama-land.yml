@@ -1,0 +1,13 @@
+name: "Drama.Land"
+description: "Drama.Land makes cinematic music videos from a song idea, built for storytelling, with characters and visual style kept the same across episodes."
+source_url: "https://drama.land/"
+featured: false
+category:
+  - "video-generators"
+  - "music-generators"
+  - "lip-sync"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/drama.land.ico"
+markdown: "## Overview\n\nDrama.Land makes cinematic music videos from a song idea, built for storytelling, with characters and visual style kept the same across episodes.\n\n## Links\n\n- Website: <https://drama.land/>\n\nListed under AI Video Generators, Music Generators, Lip Sync.\n"
+updated_at: "2026-12-07 19:52"

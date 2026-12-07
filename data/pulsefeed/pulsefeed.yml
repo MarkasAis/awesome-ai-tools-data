@@ -1,0 +1,12 @@
+name: "PulseFeed"
+description: "Independent trust & safety oracle + payment guard for x402."
+source_url: "https://pulsefeed.dev/status"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/pulsefeed.dev.ico"
+markdown: "## Overview\r\n\r\nPulseFeed is an independent trust & safety oracle and payment guard for x402 that verifies endpoints before payment.\r\n\r\n## Features\r\n\r\n- Verify any endpoint before payment\r\n- Liveness check\r\n- Uptime/reputation check\r\n- Scam/anomaly scan (payTo hijack between crawls, price bait-and-switch, honeypot/zero payTo, non-USDC asset)\r\n- On-chain receiver profile (does payTo actually hold/receive USDC)\r\n- Continuously audits the whole ecosystem\r\n- Only ~49% of services catalogs call \"healthy\" actually return a valid x402 challenge\r\n- Drop-in guardFetch(payingFetch) blocks dead/scam endpoints before payment (zero deps)\r\n- Free /verify + live /status observatory\r\n- Paid /trust deep check\r\n- Live Security Disclosures feed (receiver hijacks, bait-and-switch, honeypots with on-chain proof)\r\n- Cross-domain Data API (x402 + MCP trust data in one call)\r\n\r\n## Pricing\r\n\r\nFree /verify and /status; paid /trust deep check.\r\n\r\n## Deployment\r\n\r\nWeb service at pulsefeed.dev\r\n\r\n## npm Packages\r\n\r\n- guard SDK: https://www.npmjs.com/package/pulsefeed-x402-guard\r\n- Vercel AI SDK + LangChain tools: https://www.npmjs.com/package/pulsefeed-x402-ai-tools\r\n- MCP: https://www.npmjs.com/package/pulsefeed-x402-mcp\r\n\r\n## Disclosures\r\n\r\nhttps://pulsefeed.dev/incidents\r\n\r\n## Data API\r\n\r\nhttps://pulsefeed.dev/data\r\n\r\n## Observatory\r\n\r\nhttps://pulsefeed.dev/status\n"
+updated_at: "2026-12-07 19:52"

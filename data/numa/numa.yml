@@ -1,0 +1,13 @@
+name: "Numa"
+description: "Numa is an operating system powered by AI for car dealerships, answering every call, booking appointments and protecting customer satisfaction in real time."
+source_url: "https://numa.com/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+  - "calendar-scheduling"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/numa.com.ico"
+markdown: "## Overview\n\nNuma is an operating system powered by AI for car dealerships, answering every call, booking appointments and protecting customer satisfaction in real time.\n\n## Links\n\n- Website: <https://numa.com/>\n\nListed under Voice Assistants & Voice Agents, Customer Support, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

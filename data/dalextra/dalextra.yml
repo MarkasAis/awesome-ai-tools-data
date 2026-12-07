@@ -1,0 +1,13 @@
+name: "DALEXtra"
+description: "An extension to the DALEX package that wraps many kinds of machine learning models so that black-box models can be explained and compared."
+source_url: "https://modeloriented.github.io/DALEXtra"
+featured: false
+category:
+  - "ai-governance"
+  - "ml-platforms"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/modeloriented.github.io.ico"
+markdown: "## Overview\n\nAn extension to the DALEX package that wraps many kinds of machine learning models so that black-box models can be explained and compared.\n\n## Links\n\n- Website: <https://modeloriented.github.io/DALEXtra>\n\nListed under AI Governance & Safety, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

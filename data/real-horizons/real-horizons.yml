@@ -1,0 +1,12 @@
+name: "Real Horizons"
+description: "Real Horizons turns buildings into 3D spaces you can walk through: FORM for interactive architecture visuals, Spatial Studio for virtual tours made with Gaussian splats, and BUILT for construction records."
+source_url: "https://realhorizons.ai/"
+featured: false
+category:
+  - "3d-generators"
+  - "interior-architecture"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/realhorizons.ai.ico"
+markdown: "## Overview\n\nReal Horizons turns buildings into 3D spaces you can walk through: FORM for interactive architecture visuals, Spatial Studio for virtual tours made with Gaussian splats, and BUILT for construction records.\n\n## Links\n\n- Website: <https://realhorizons.ai/>\n\nListed under 3D Model Generators, Interior & Architecture.\n"
+updated_at: "2026-12-07 19:52"

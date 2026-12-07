@@ -1,0 +1,12 @@
+name: "agentest"
+description: "Offline, deterministic tests of what an AI agent actually did, reading OpenTelemetry GenAI traces, A2A AgentCards and MCP tool lists."
+source_url: "https://github.com/srpadmanabhuni/agentest"
+featured: false
+category:
+  - "ai-security"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nagentest is an offline, deterministic testing tool for AI agents that reads OpenTelemetry GenAI traces, A2A AgentCards and MCP tool lists.\r\n\r\n## Features\r\n\r\n- Offline testing\r\n- Deterministic tests of what an AI agent actually did\r\n- Reads OpenTelemetry GenAI traces\r\n- Reads A2A AgentCards\r\n- Reads MCP tool lists\r\n\r\n## Pricing\r\n\r\nOpen source. Repository: https://github.com/srpadmanabhuni/agentest\n"
+updated_at: "2026-12-07 19:52"

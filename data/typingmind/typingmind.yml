@@ -1,0 +1,11 @@
+name: "TypingMind"
+description: "TypingMind is a chat interface for AI models that works with your own API keys, supporting Gemini, ChatGPT, Claude and other LLMs."
+source_url: "https://typingmind.com/"
+featured: false
+category:
+  - "ai-chatbots"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/typingmind.com.ico"
+markdown: "## Overview\n\nTypingMind is a chat interface for AI models that works with your own API keys, supporting Gemini, ChatGPT, Claude and other LLMs.\n\n## Links\n\n- Website: <https://typingmind.com/>\n\nListed under AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

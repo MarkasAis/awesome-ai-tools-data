@@ -1,0 +1,14 @@
+name: "AltText.ai"
+description: "AltText.ai writes image descriptions for accessibility and search in over 130 languages, and can scan a website for images that lack them."
+source_url: "https://alttext.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "seo-tools"
+tags:
+  - "multilingual"
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/alttext.ai.ico"
+markdown: "## Overview\n\nAltText.ai writes image descriptions for accessibility and search in over 130 languages, and can scan a website for images that lack them.\n\n## Links\n\n- Website: <https://alttext.ai/>\n\nListed under Image Recognition & Vision, SEO.\n"
+updated_at: "2026-12-07 19:52"

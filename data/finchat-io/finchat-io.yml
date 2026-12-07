@@ -1,0 +1,12 @@
+name: "FinChat.io"
+description: "Markstream Vue is an MIT-licensed library that renders Markdown as it streams in, built for chat screens of AI apps, with Mermaid diagrams, KaTeX math, server-side rendering and wrappers for Angular, Svelte, React and Vue."
+source_url: "https://finchat.io/"
+featured: false
+category:
+  - "investing-trading"
+  - "research-tools"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/finchat.io.ico"
+markdown: "## Overview\n\nMarkstream Vue is an MIT-licensed library that renders Markdown as it streams in, built for chat screens of AI apps, with Mermaid diagrams, KaTeX math, server-side rendering and wrappers for Angular, Svelte, React and Vue.\n\n## Links\n\n- Website: <https://finchat.io/>\n\nListed under Investing & Trading, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

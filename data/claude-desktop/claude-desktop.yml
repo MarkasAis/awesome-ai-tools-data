@@ -1,0 +1,13 @@
+name: "Claude Desktop"
+description: "The Claude desktop app from Anthropic, aimed at development work, reviewing code and help with programming."
+source_url: "https://claude.ai/desktop"
+featured: false
+category:
+  - "ai-chatbots"
+  - "code-assistants"
+tags:
+  - "desktop-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/claude.ai.ico"
+markdown: "## Overview\n\nThe Claude desktop app from Anthropic, aimed at development work, reviewing code and help with programming.\n\n## Links\n\n- Website: <https://claude.ai/desktop>\n\nListed under AI Chatbots, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

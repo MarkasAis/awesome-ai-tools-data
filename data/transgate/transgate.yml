@@ -1,0 +1,13 @@
+name: "Transgate"
+description: "Transgate transcribes or translates audio and video in over 50 languages, billed pay-as-you-go."
+source_url: "https://transgate.ai/"
+featured: false
+category:
+  - "transcription"
+  - "video-translation-dubbing"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/transgate.ai.ico"
+markdown: "## Overview\n\nTransgate transcribes or translates audio and video in over 50 languages, billed pay-as-you-go.\n\n## Links\n\n- Website: <https://transgate.ai/>\n\nListed under Transcription, Video Translation & Dubbing.\n"
+updated_at: "2026-12-07 19:52"

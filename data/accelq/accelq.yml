@@ -1,0 +1,14 @@
+name: "ACCELQ"
+description: "ACCELQ is a codeless test automation platform where coordinated AI agents test web, API, mobile and packaged apps such as Salesforce and Oracle."
+source_url: "https://accelq.com/"
+featured: false
+category:
+  - "testing-qa"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/accelq.com.ico"
+markdown: "## Overview\n\nACCELQ is a codeless test automation platform where coordinated AI agents test web, API, mobile and packaged apps such as Salesforce and Oracle.\n\n## Links\n\n- Website: <https://accelq.com/>\n\nListed under Testing & QA, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

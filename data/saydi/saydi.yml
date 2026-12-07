@@ -1,0 +1,14 @@
+name: "Saydi"
+description: "Saydi translates speech live at meetings, events and conferences across 60 languages, and attendees install nothing. It is free to try."
+source_url: "https://saydi.ai/"
+featured: false
+category:
+  - "voice-translation"
+  - "meeting-assistants"
+tags:
+  - "multilingual"
+  - "free-trial"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/saydi.ai.ico"
+markdown: "## Overview\n\nSaydi translates speech live at meetings, events and conferences across 60 languages, and attendees install nothing. It is free to try.\n\n## Links\n\n- Website: <https://saydi.ai/>\n\nListed under Voice Translation, Meeting Assistants.\n"
+updated_at: "2026-12-07 19:52"

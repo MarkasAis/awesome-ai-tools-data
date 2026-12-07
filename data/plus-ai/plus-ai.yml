@@ -1,0 +1,12 @@
+name: "Plus AI"
+description: "Plus AI is an add-in for PowerPoint and Google Slides that helps people draft, refine and present slide decks."
+source_url: "https://plusai.com/"
+featured: false
+category:
+  - "presentations"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/plusai.com.ico"
+markdown: "## Overview\n\nPlus AI is an add-in for PowerPoint and Google Slides that helps people draft, refine and present slide decks.\n\n## Links\n\n- Website: <https://plusai.com/>\n\nListed under Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

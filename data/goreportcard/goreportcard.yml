@@ -1,0 +1,13 @@
+name: "GoReportCard"
+description: "Code Quality for Go projects, free for Open Source. Provides code quality reports and analysis specifically for Go (Golang) projects."
+source_url: "https://goreportcard.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/goreportcard.com.ico"
+markdown: "## Overview\r\n\r\nGoReportCard is a code quality tool specifically for Go (Golang) projects.\r\n\r\n## Features\r\n\r\n- Code quality reports for Go projects\r\n- Free for Open Source\r\n- Static analysis\r\n- Code metrics\r\n- Automated reporting\r\n\r\n## Pricing\r\n\r\nFree for Open Source projects.\n"
+updated_at: "2026-12-07 19:52"

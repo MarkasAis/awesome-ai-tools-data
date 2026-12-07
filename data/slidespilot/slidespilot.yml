@@ -1,0 +1,11 @@
+name: "SlidesPilot"
+description: "SlidesPilot builds PowerPoint presentations from PDFs, Word documents and YouTube videos, staying anchored to what your source says."
+source_url: "https://slidespilot.com/"
+featured: false
+category:
+  - "presentations"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/slidespilot.com.ico"
+markdown: "## Overview\n\nSlidesPilot builds PowerPoint presentations from PDFs, Word documents and YouTube videos, staying anchored to what your source says.\n\n## Links\n\n- Website: <https://slidespilot.com/>\n\nListed under Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

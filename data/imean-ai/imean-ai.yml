@@ -1,0 +1,11 @@
+name: "iMean AI"
+description: "iMean AI helps travelers plan trips, suggesting low-cost flights, hotels and tailored itineraries in one place."
+source_url: "https://imean.ai/"
+featured: false
+category:
+  - "travel-planning"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/imean.ai.ico"
+markdown: "## Overview\n\niMean AI helps travelers plan trips, suggesting low-cost flights, hotels and tailored itineraries in one place.\n\n## Links\n\n- Website: <https://imean.ai/>\n\nListed under Travel Planning.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "MagicSlides"
+description: "MagicSlides builds PowerPoint presentations from text, web links, PDFs or YouTube videos, no design skill needed. It supports 136+ languages and has a free option."
+source_url: "https://magicslides.app/"
+featured: false
+category:
+  - "presentations"
+tags:
+  - "free-plan"
+  - "multilingual"
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/magicslides.app.ico"
+markdown: "## Overview\n\nMagicSlides builds PowerPoint presentations from text, web links, PDFs or YouTube videos, no design skill needed. It supports 136+ languages and has a free option.\n\n## Links\n\n- Website: <https://magicslides.app/>\n\nListed under Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "Nivana"
+description: "Hosted model router that profiles each request by task and difficulty, scores every model in its pool on measured quality, live price, and speed, and sends the request to the highest scorer. Proprietary commercial product."
+source_url: "https://nivana.one/docs/routing"
+featured: false
+category:
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/nivana.one.ico"
+markdown: "## Overview\r\n\r\nNivana is a hosted model router that profiles each request by task and difficulty, scores every model in its pool on measured quality, live price, and speed, and sends the request to the highest scorer.\r\n\r\n## Features\r\n\r\n- Profiles each request by task and difficulty\r\n- Scores models on measured quality, live price, and speed\r\n- Sends request to highest scorer\r\n\r\n## Pricing Model\r\n\r\nCommercial pricing.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://nivana.one/docs/routing\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Aimlabs"
+description: "Aimlabs is an aim trainer for gamers that uses AI to set tailored drills, track performance live and provide tools specific to each game."
+source_url: "https://aimlabs.com/"
+featured: false
+category:
+  - "coaching"
+  - "games-game-dev"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/aimlabs.com.ico"
+markdown: "## Overview\n\nAimlabs is an aim trainer for gamers that uses AI to set tailored drills, track performance live and provide tools specific to each game.\n\n## Links\n\n- Website: <https://aimlabs.com/>\n\nListed under Coaching, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

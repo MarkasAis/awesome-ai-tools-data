@@ -1,0 +1,12 @@
+name: "vector-search-papers"
+description: "vector-search-papers is a curated GitHub list of research papers and technical blogs on vector search, approximate nearest neighbor search and vector databases, for people building or studying them."
+source_url: "https://github.com/matchyc/vector-search-papers"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# vector-search-papers\r\n\r\nA curated GitHub repository collecting research papers and technical blogs on vector search, approximate nearest neighbor search (ANN Search), and vector databases. This resource is designed as a comprehensive directory for foundational and advanced research in vector search technologies, relevant for information retrieval, RAG (retrieval-augmented generation), recommendation systems, and more.\r\n\r\n## Features\r\n- **Curated Paper List:** Extensive, regularly updated collection of research papers and technical articles on:\r\n  - Vector search fundamentals and applications\r\n  - Approximate nearest neighbor search (ANN/ANNS) methods\r\n  - Vector databases and indexing strategies\r\n  - Graph-based, GPU-based, MIPS, LSH, and other algorithmic categories\r\n  - Theoretical and survey works, as well as practical system designs\r\n- **Application Coverage:** Papers cover vector search applications in areas such as:\r\n  - Large-scale information retrieval\r\n  - Cross-modal retrieval\r\n  - LLMs-based RAG\r\n  - Recommendation systems\r\n  - Drug discovery\r\n  - Image search\r\n  - LLM inference\r\n- **Introductory Resources:** Links to beginner-friendly explanations and introductory articles about vector search and its importance\r\n- **Community Contributions:** Open for public contributions to add new papers or resources\r\n- **Categorized Table:** Papers organized in a table by title, category, and remarks for easy navigation\r\n- **Open Source:** MIT license\r\n\r\n## Category\r\nCurated Resource Lists\r\n\r\n## Tags\r\nvector-search, research, papers, ann, vector-databases\r\n\r\n## Source\r\n[https://github.com/matchyc/vector-search-papers](https://github.com/matchyc/vector-search-papers)\r\n\r\n## Pricing\r\n- Free (Open Source, MIT License)\n"
+updated_at: "2026-12-07 19:52"

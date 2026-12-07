@@ -1,0 +1,12 @@
+name: "Docsie"
+description: "A knowledge base platform that ingests recordings, files and coding-agent output, lets Claude Code or Codex revise it, and publishes the result as help portals, in-product guidance and courses."
+source_url: "https://docsie.io/"
+featured: false
+category:
+  - "knowledge-management"
+  - "document-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/docsie.io.ico"
+markdown: "## Overview\n\nA knowledge base platform that ingests recordings, files and coding-agent output, lets Claude Code or Codex revise it, and publishes the result as help portals, in-product guidance and courses.\n\n## Links\n\n- Website: <https://docsie.io/>\n\nListed under Knowledge Bases, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

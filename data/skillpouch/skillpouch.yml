@@ -1,0 +1,15 @@
+name: "SkillPouch"
+description: "SkillPouch syncs your AI coding skills, agents, commands, MCP servers and hooks between computers with end-to-end encryption, covering Claude Code, Codex, Cursor and other tools, free and open source."
+source_url: "https://github.com/skillpouch/skillpouch"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "privacy-focused"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSkillPouch syncs your AI coding skills, agents, commands, MCP servers and hooks between computers with end-to-end encryption, covering Claude Code, Codex, Cursor and other tools, free and open source.\n\n## Links\n\n- Repository: <https://github.com/skillpouch/skillpouch>\n\nLicense: AGPL-3.0.\n\nListed under Developer Tools, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

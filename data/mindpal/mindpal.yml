@@ -1,0 +1,14 @@
+name: "MindPal"
+description: "MindPal lets experts build agents without code, including workflows that chain several of them, based on their own materials and method, and publish them under their own name."
+source_url: "https://mindpal.space/"
+featured: false
+category:
+  - "agent-builders"
+  - "no-code-low-code"
+  - "workflow-automation"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/mindpal.space.ico"
+markdown: "## Overview\n\nMindPal lets experts build agents without code, including workflows that chain several of them, based on their own materials and method, and publish them under their own name.\n\n## Links\n\n- Website: <https://mindpal.space/>\n\nListed under Agent Builders & Frameworks, No-Code & Low-Code, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

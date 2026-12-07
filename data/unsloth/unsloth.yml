@@ -1,0 +1,15 @@
+name: "Unsloth"
+description: "Unsloth is a local interface for running and training LLMs and diffusion models, with support for formats such as GGUF and MLX and models like Gemma and FLUX."
+source_url: "https://github.com/unslothai/unsloth"
+featured: false
+category:
+  - "ml-platforms"
+  - "local-ai"
+  - "open-source-models"
+tags:
+  - "open-source"
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nUnsloth is a local interface for running and training LLMs and diffusion models, with support for formats such as GGUF and MLX and models like Gemma and FLUX.\n\n## Links\n\n- Repository: <https://github.com/unslothai/unsloth>\n\nLicense: Apache-2.0.\n\nListed under ML Platforms & Training, Local AI, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

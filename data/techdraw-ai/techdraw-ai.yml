@@ -1,0 +1,13 @@
+name: "TechDraw AI"
+description: "Turn a picture, photo or sketch into a dimensioned CAD drawing for free, exporting DWG, DXF, SVG or PDF files that suit AutoCAD, SolidWorks and CNC machines."
+source_url: "https://techdrawai.com/"
+featured: false
+category:
+  - "design-assistants"
+  - "image-recognition"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/techdrawai.com.ico"
+markdown: "## Overview\n\nTurn a picture, photo or sketch into a dimensioned CAD drawing for free, exporting DWG, DXF, SVG or PDF files that suit AutoCAD, SolidWorks and CNC machines.\n\n## Links\n\n- Website: <https://techdrawai.com/>\n\nListed under Design Assistants, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Personal AI"
+description: "Personal AI builds a stack for AI agents that runs on carrier networks, providing memory, identity and inference on the network so users install no app, and positions itself as an AI memory platform."
+source_url: "https://personal.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "knowledge-management"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/personal.ai.ico"
+markdown: "## Overview\n\nPersonal AI builds a stack for AI agents that runs on carrier networks, providing memory, identity and inference on the network so users install no app, and positions itself as an AI memory platform.\n\n## Links\n\n- Website: <https://personal.ai/>\n\nListed under Personal Assistants, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

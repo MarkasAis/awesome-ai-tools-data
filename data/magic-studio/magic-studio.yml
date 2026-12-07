@@ -1,0 +1,13 @@
+name: "Magic Studio"
+description: "Magic Studio turns selfies into professional headshots for LinkedIn and resumes, and also removes unwanted objects from photos and generates images from a description."
+source_url: "https://magicstudio.com/"
+featured: false
+category:
+  - "avatar-generators"
+  - "photo-editors"
+  - "image-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/magicstudio.com.ico"
+markdown: "## Overview\n\nMagic Studio turns selfies into professional headshots for LinkedIn and resumes, and also removes unwanted objects from photos and generates images from a description.\n\n## Links\n\n- Website: <https://magicstudio.com/>\n\nListed under Avatars & Headshots, AI Photo Editors, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

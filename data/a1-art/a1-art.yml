@@ -1,0 +1,14 @@
+name: "A1.art"
+description: "A free online generator for AI images and videos where users build and find filters to make their own AI art with a click."
+source_url: "https://a1.art/"
+featured: false
+category:
+  - "art-generators"
+  - "image-generators"
+  - "video-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/a1.art.ico"
+markdown: "## Overview\n\nA free online generator for AI images and videos where users build and find filters to make their own AI art with a click.\n\n## Links\n\n- Website: <https://a1.art/>\n\nListed under AI Art Generators, AI Image Generators, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "Outlier AI"
+description: "Outlier connects PhDs, researchers and other domain professionals with AI training tasks in their area of expertise, which they do on their own schedule."
+source_url: "https://outlier.ai/"
+featured: false
+category:
+  - "ml-platforms"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/outlier.ai.ico"
+markdown: "## Overview\n\nOutlier connects PhDs, researchers and other domain professionals with AI training tasks in their area of expertise, which they do on their own schedule.\n\n## Links\n\n- Website: <https://outlier.ai/>\n\nListed under ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

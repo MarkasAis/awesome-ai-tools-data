@@ -1,0 +1,12 @@
+name: "Aside"
+description: "A browser built for agents that completes multi-step work across the websites and accounts you are logged into, such as messages, payments and internal tools."
+source_url: "https://aside.com/"
+featured: false
+category:
+  - "browser-assistants"
+  - "autonomous-agents"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/aside.com.ico"
+markdown: "## Overview\n\nA browser built for agents that completes multi-step work across the websites and accounts you are logged into, such as messages, payments and internal tools.\n\n## Links\n\n- Website: <https://aside.com/>\n\nListed under Browser Assistants & Extensions, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "OpenFrame"
+description: "Flamingo gives managed service providers and IT teams agents for tickets, updates, remote access and security, with each fix approved from a phone. Priced per device with a 14-day trial."
+source_url: "https://flamingo.run/"
+featured: false
+category:
+  - "devops-cloud"
+  - "customer-support"
+  - "monitoring-logs"
+tags:
+  - "free-trial"
+  - "mobile-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/flamingo.run.ico"
+markdown: "## Overview\n\nFlamingo gives managed service providers and IT teams agents for tickets, updates, remote access and security, with each fix approved from a phone. Priced per device with a 14-day trial.\n\n## Links\n\n- Website: <https://flamingo.run/>\n\nListed under DevOps & Cloud, Customer Support, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

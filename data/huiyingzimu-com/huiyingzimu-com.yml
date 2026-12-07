@@ -1,0 +1,14 @@
+name: "绘影字幕"
+description: "Adds subtitles to videos by recognizing the spoken voice, then translates them for bilingual Chinese-English or Chinese-Japanese captions. Aimed at short-video makers, vloggers and course creators."
+source_url: "https://huiyingzimu.com/"
+featured: false
+category:
+  - "captions-subtitles"
+  - "speech-to-text"
+  - "video-translation-dubbing"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/huiyingzimu.com.ico"
+markdown: "## Overview\n\nAdds subtitles to videos by recognizing the spoken voice, then translates them for bilingual Chinese-English or Chinese-Japanese captions. Aimed at short-video makers, vloggers and course creators.\n\n## Links\n\n- Website: <https://huiyingzimu.com/>\n\nListed under Captions & Subtitles, Speech to Text, Video Translation & Dubbing.\n"
+updated_at: "2026-12-07 19:52"

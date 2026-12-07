@@ -1,0 +1,15 @@
+name: "nao"
+description: "nao is an open-source analytics agent built and controlled by your data team, answering questions about your data from Slack, Teams or Claude. Self-hosting costs nothing."
+source_url: "https://getnao.io/"
+featured: false
+category:
+  - "data-analysis"
+  - "sql-database"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/getnao.io.ico"
+markdown: "## Overview\n\nnao is an open-source analytics agent built and controlled by your data team, answering questions about your data from Slack, Teams or Claude. Self-hosting costs nothing.\n\n## Links\n\n- Website: <https://getnao.io/>\n\nListed under Data Analysis & BI, SQL & Database Assistants.\n"
+updated_at: "2026-12-07 19:52"

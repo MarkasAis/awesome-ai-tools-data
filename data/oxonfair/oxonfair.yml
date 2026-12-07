@@ -1,0 +1,12 @@
+name: "OxonFair"
+description: "OxonFair is a toolkit for measuring and reducing unfairness in classifiers built with PyTorch, scikit-learn or AutoGluon."
+source_url: "https://github.com/oxfordinternetinstitute/oxonfair"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOxonFair is a toolkit for measuring and reducing unfairness in classifiers built with PyTorch, scikit-learn or AutoGluon.\n\n## Links\n\n- Repository: <https://github.com/oxfordinternetinstitute/oxonfair>\n\nLicense: Apache-2.0.\n\nListed under AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

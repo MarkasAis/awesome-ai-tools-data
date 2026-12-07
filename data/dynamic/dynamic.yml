@@ -1,0 +1,13 @@
+name: "Dynamic"
+description: "User identity and wallet platform for web3 and AI applications. Provides authentication, embedded wallets, and onboarding SDKs."
+source_url: "https://www.fireblocks.com/dynamic"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/fireblocks.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://dynamic.xyz/>\n"
+updated_at: "2026-12-07 19:52"

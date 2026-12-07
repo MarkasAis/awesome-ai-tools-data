@@ -1,0 +1,14 @@
+name: "Wanaka"
+description: "With Wanaka you describe a game and it helps you create, remix, release and play a 3D world right in the browser, no programming required."
+source_url: "https://wanaka.app/"
+featured: false
+category:
+  - "games-game-dev"
+  - "no-code-low-code"
+  - "3d-generators"
+tags:
+  - "no-code"
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/wanaka.app.ico"
+markdown: "## Overview\n\nWith Wanaka you describe a game and it helps you create, remix, release and play a 3D world right in the browser, no programming required.\n\n## Links\n\n- Website: <https://wanaka.app/>\n\nListed under Games & Game Development, No-Code & Low-Code, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

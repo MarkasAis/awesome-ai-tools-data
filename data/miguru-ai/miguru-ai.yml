@@ -1,0 +1,12 @@
+name: "MiGuru AI"
+description: "MiGuru AI gathers listings from more than 400 job portals, fills in applications automatically and suggests improvements to a candidate's CV."
+source_url: "https://miguru.ai/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/miguru.ai.ico"
+markdown: "## Overview\n\nMiGuru AI gathers listings from more than 400 job portals, fills in applications automatically and suggests improvements to a candidate's CV.\n\n## Links\n\n- Website: <https://miguru.ai/>\n\nListed under Job Search, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

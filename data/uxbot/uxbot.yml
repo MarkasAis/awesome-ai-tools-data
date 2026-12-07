@@ -1,0 +1,14 @@
+name: "UXbot"
+description: "UXbot is a Chinese platform that takes a product idea through AI prototyping, UI design, full-stack code generation and deployment as a web app, mobile app or mini program."
+source_url: "https://uxbot.cn/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "app-builders"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/uxbot.cn.ico"
+markdown: "## Overview\n\nUXbot is a Chinese platform that takes a product idea through AI prototyping, UI design, full-stack code generation and deployment as a web app, mobile app or mini program.\n\n## Links\n\n- Website: <https://uxbot.cn/>\n\nListed under UI & UX Design, AI App Builders, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

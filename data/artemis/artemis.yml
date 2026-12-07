@@ -1,0 +1,13 @@
+name: "ARTEMIS"
+description: "ARTEMIS takes instructions written in everyday language and turns them into Android automation, running whole workflows, saving logs, and plugging into AI coding assistants like Codex and Claude Code."
+source_url: "https://github.com/google/artemis"
+featured: false
+category:
+  - "workflow-automation"
+  - "testing-qa"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nARTEMIS takes instructions written in everyday language and turns them into Android automation, running whole workflows, saving logs, and plugging into AI coding assistants like Codex and Claude Code.\n\n## Links\n\n- Repository: <https://github.com/google/artemis>\n\nLicense: Apache-2.0.\n\nListed under Workflow Automation, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

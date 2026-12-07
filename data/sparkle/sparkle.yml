@@ -1,0 +1,13 @@
+name: "Sparkle"
+description: "Sparkle is a Mac app that hunts down duplicates, junk and wasted storage, and also uses AI to sort your files into folders."
+source_url: "https://makeitsparkle.co/"
+featured: false
+category:
+  - "document-assistants"
+  - "productivity-tools"
+tags:
+  - "desktop-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/makeitsparkle.co.ico"
+markdown: "## Overview\n\nSparkle is a Mac app that hunts down duplicates, junk and wasted storage, and also uses AI to sort your files into folders.\n\n## Links\n\n- Website: <https://makeitsparkle.co/>\n\nListed under Document Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

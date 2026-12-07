@@ -1,0 +1,13 @@
+name: "Rocket"
+description: "Rocket, made by DhiWise, takes a natural language request and produces a full-stack web or mobile app with backend and integrations, then deploys it immediately."
+source_url: "https://dhiwise.com/"
+featured: false
+category:
+  - "app-builders"
+  - "code-assistants"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/dhiwise.com.ico"
+markdown: "## Overview\n\nRocket, made by DhiWise, takes a natural language request and produces a full-stack web or mobile app with backend and integrations, then deploys it immediately.\n\n## Links\n\n- Website: <https://dhiwise.com/>\n\nListed under AI App Builders, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

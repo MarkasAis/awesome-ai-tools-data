@@ -1,0 +1,14 @@
+name: "Templafy"
+description: "Templafy is an enterprise platform that joins company templates, internal data and language models so organizations can produce consistent, compliant documents automatically."
+source_url: "https://templafy.com/"
+featured: false
+category:
+  - "document-assistants"
+  - "presentations"
+  - "report-writing"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/templafy.com.ico"
+markdown: "## Overview\n\nTemplafy is an enterprise platform that joins company templates, internal data and language models so organizations can produce consistent, compliant documents automatically.\n\n## Links\n\n- Website: <https://templafy.com/>\n\nListed under Document Assistants, Presentation Makers, Report Writing.\n"
+updated_at: "2026-12-07 19:52"

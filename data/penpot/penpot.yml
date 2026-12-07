@@ -1,0 +1,15 @@
+name: "Penpot"
+description: "An open-source design and prototyping tool for teams. It supports web standards and allows self-hosting."
+source_url: "https://penpot.app/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "design-assistants"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/penpot.app.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://penpot.app/>\r\n- Repository: <https://github.com/penpot/penpot>\r\n\r\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 19:52"

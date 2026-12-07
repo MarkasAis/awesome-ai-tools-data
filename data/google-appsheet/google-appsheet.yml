@@ -1,0 +1,13 @@
+name: "Google AppSheet"
+description: "Google AppSheet lets businesses build custom applications without writing code, connecting to their existing data."
+source_url: "https://www.appsheet.com/"
+featured: false
+category:
+  - "no-code-low-code"
+  - "app-builders"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/appsheet.com.ico"
+markdown: "## Overview\n\nGoogle AppSheet lets businesses build custom applications without writing code, connecting to their existing data.\n\n## Links\n\n- Website: <https://www.appsheet.com/>\n\nListed under No-Code & Low-Code, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

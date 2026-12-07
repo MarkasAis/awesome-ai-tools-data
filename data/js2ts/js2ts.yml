@@ -1,0 +1,13 @@
+name: "JS2TS"
+description: "Free online tool that uses AI to turn JavaScript into TypeScript, adding generics, interfaces and types, and also handles JSON and CSS conversions."
+source_url: "https://js2ts.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/js2ts.com.ico"
+markdown: "## Overview\n\nFree online tool that uses AI to turn JavaScript into TypeScript, adding generics, interfaces and types, and also handles JSON and CSS conversions.\n\n## Links\n\n- Website: <https://js2ts.com/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

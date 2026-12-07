@@ -1,0 +1,12 @@
+name: "Upload-Post MCP"
+description: "Upload-Post MCP lets agents post to social networks, schedule content and handle analytics, comments and direct messages from one place; it is a TypeScript server and open source."
+source_url: "https://github.com/Upload-Post/upload-post-mcp"
+featured: false
+category:
+  - "social-media"
+tags:
+  - "open-source"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nUpload-Post MCP lets agents post to social networks, schedule content and handle analytics, comments and direct messages from one place; it is a TypeScript server and open source.\n\n## Links\n\n- Repository: <https://github.com/Upload-Post/upload-post-mcp>\n\nLicense: MIT.\n\nListed under Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

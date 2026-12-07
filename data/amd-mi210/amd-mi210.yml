@@ -1,0 +1,11 @@
+name: "AMD MI210"
+description: "AMD MI210 is a data center accelerator based on the CDNA2"
+source_url: "https://getdeploying.com/reference/cloud-gpu"
+featured: false
+category:
+  - "gpu-cloud"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/getdeploying.com.ico"
+markdown: "## Overview\r\n\r\nAMD MI210 is a data center GPU accelerator based on AMD's CDNA2 architecture, released in 2022.\r\n\r\n## Specifications\r\n\r\n- Memory: 64 GB HBM2e\r\n- Architecture: CDNA2\r\n- Released: 2022\r\n\r\n## Pricing\r\n\r\n- Price: $1.00/GPU/hr\r\n- Provider count: 1 provider\r\n- Pricing model: Paid, hourly rental\n"
+updated_at: "2026-12-07 19:52"

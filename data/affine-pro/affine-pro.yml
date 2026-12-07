@@ -1,0 +1,16 @@
+name: "AFFiNE Pro"
+description: "AFFiNE is a local-first workspace joining docs, whiteboards and databases with optional AI. The editor is MIT-licensed and can be self-hosted for free."
+source_url: "https://affine.pro/"
+featured: false
+category:
+  - "note-taking"
+  - "knowledge-management"
+  - "team-collaboration"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "local"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/affine.pro.ico"
+markdown: "## Overview\n\nAFFiNE is a local-first workspace joining docs, whiteboards and databases with optional AI. The editor is MIT-licensed and can be self-hosted for free.\n\n## Links\n\n- Website: <https://affine.pro/>\n\nListed under Notes, Knowledge Bases, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

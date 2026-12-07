@@ -1,0 +1,14 @@
+name: "FilmSpark.ai"
+description: "FilmSpark.ai is a film production console that carries a script through to an export ready for editing, keeping characters and style consistent shot to shot."
+source_url: "https://filmspark.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+  - "script-writing"
+tags:
+  - "free-trial"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/filmspark.ai.ico"
+markdown: "## Overview\n\nFilmSpark.ai is a film production console that carries a script through to an export ready for editing, keeping characters and style consistent shot to shot.\n\n## Links\n\n- Website: <https://filmspark.ai/>\n\nListed under AI Video Generators, Text to Video, Script Writing.\n"
+updated_at: "2026-12-07 19:52"

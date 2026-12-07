@@ -1,0 +1,14 @@
+name: "Wave.video"
+description: "Wave.video is an online platform for editing, recording, multi-streaming and hosting videos, with AI features aimed at video marketing."
+source_url: "https://wave.video/"
+featured: false
+category:
+  - "video-editors"
+  - "video-generators"
+  - "marketing-content"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/wave.video.ico"
+markdown: "## Overview\n\nWave.video is an online platform for editing, recording, multi-streaming and hosting videos, with AI features aimed at video marketing.\n\n## Links\n\n- Website: <https://wave.video/>\n\nListed under AI Video Editors, AI Video Generators, Marketing Content & Plans.\n"
+updated_at: "2026-12-07 19:52"

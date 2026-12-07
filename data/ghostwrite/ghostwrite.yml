@@ -1,0 +1,12 @@
+name: "Ghostwrite"
+description: "Ghostwrite drafts your emails with AI so you spend less time typing replies and more on the conversations that matter."
+source_url: "https://ghostwrite.rip/"
+featured: false
+category:
+  - "email-assistants"
+  - "writing-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/ghostwrite.rip.ico"
+markdown: "## Overview\n\nGhostwrite drafts your emails with AI so you spend less time typing replies and more on the conversations that matter.\n\n## Links\n\n- Website: <https://ghostwrite.rip/>\n\nListed under Email Assistants, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Medeo"
+description: "Medeo creates videos through chat from text, images, audio, existing clips or links, so people can go from an idea to a finished video."
+source_url: "https://medeo.app/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/medeo.app.ico"
+markdown: "## Overview\n\nMedeo creates videos through chat from text, images, audio, existing clips or links, so people can go from an idea to a finished video.\n\n## Links\n\n- Website: <https://medeo.app/>\n\nListed under AI Video Generators, Text to Video.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Find AI"
+description: "Find AI is a search engine where you describe in plain language the companies or people you want, useful for prospecting and hiring."
+source_url: "https://usefind.ai/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "lead-generation"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/usefind.ai.ico"
+markdown: "## Overview\n\nFind AI is a search engine where you describe in plain language the companies or people you want, useful for prospecting and hiring.\n\n## Links\n\n- Website: <https://usefind.ai/>\n\nListed under AI Search Engines, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

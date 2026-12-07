@@ -1,0 +1,13 @@
+name: "Upfirst"
+description: "Upfirst is a low-cost AI answering service for small businesses, picking up calls and texts, taking messages and booking appointments."
+source_url: "https://upfirst.ai/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+  - "calendar-scheduling"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/upfirst.ai.ico"
+markdown: "## Overview\n\nUpfirst is a low-cost AI answering service for small businesses, picking up calls and texts, taking messages and booking appointments.\n\n## Links\n\n- Website: <https://upfirst.ai/>\n\nListed under Voice Assistants & Voice Agents, Customer Support, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Agent Durbar"
+description: "Agent Durbar is an open-source desktop app, styled like an office, where you watch and chat with Codex, Claude Code and Copilot agents and coordinate their work across folders."
+source_url: "https://github.com/three-feathers/agent-durbar"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAgent Durbar is an open-source desktop app, styled like an office, where you watch and chat with Codex, Claude Code and Copilot agents and coordinate their work across folders.\n\n## Links\n\n- Repository: <https://github.com/three-feathers/agent-durbar>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

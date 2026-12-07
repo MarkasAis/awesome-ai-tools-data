@@ -1,0 +1,13 @@
+name: "Brevo"
+description: "Brevo combines email, SMS and WhatsApp marketing with a CRM, live chat and automation, plus AI features for campaigns."
+source_url: "https://brevo.com/"
+featured: false
+category:
+  - "crm"
+  - "email-assistants"
+  - "marketing-content"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/brevo.com.ico"
+markdown: "## Overview\n\nBrevo combines email, SMS and WhatsApp marketing with a CRM, live chat and automation, plus AI features for campaigns.\n\n## Links\n\n- Website: <https://brevo.com/>\n\nListed under CRM, Email Assistants, Marketing Content & Plans.\n"
+updated_at: "2026-12-07 19:52"

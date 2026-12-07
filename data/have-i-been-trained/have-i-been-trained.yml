@@ -1,0 +1,11 @@
+name: "Have I Been Trained?"
+description: "A consumer tool for checking if images or artwork have been used in AI model training datasets."
+source_url: "https://haveibeentrained.com/"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/haveibeentrained.com.ico"
+markdown: "## Overview\r\n\r\nHave I Been Trained? is a consumer tool for checking if images or artwork have been used in AI model training datasets.\r\n\r\n## Features\r\n\r\n- AI training data lookup\r\n- Image copyright checking\r\n- Artwork protection\r\n\r\n## Pricing\r\n\r\nFree.\n"
+updated_at: "2026-12-07 19:52"

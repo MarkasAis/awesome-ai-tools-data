@@ -1,0 +1,13 @@
+name: "Catena Labs"
+description: "Regulated financial institution building payment infrastructure and stablecoin rails for AI agents. Provides agent banking and compliance tooling for autonomous commerce."
+source_url: "https://catena.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "enterprise"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/catena.com.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://catena.xyz/>\n"
+updated_at: "2026-12-07 19:52"

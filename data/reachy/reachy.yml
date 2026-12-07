@@ -1,0 +1,15 @@
+name: "Reachy"
+description: "Reachy runs on your own computer as a LinkedIn sales agent, spotting buyers who show intent, messaging them from your account and replying until a call is scheduled."
+source_url: "https://reachy.ai/"
+featured: false
+category:
+  - "linkedin-tools"
+  - "sales-assistants"
+  - "lead-generation"
+tags:
+  - "local"
+  - "desktop-app"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/reachy.ai.ico"
+markdown: "## Overview\n\nReachy runs on your own computer as a LinkedIn sales agent, spotting buyers who show intent, messaging them from your account and replying until a call is scheduled.\n\n## Links\n\n- Website: <https://reachy.ai/>\n\nListed under LinkedIn Tools, Sales Assistants, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

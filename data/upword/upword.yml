@@ -1,0 +1,12 @@
+name: "Upword"
+description: "Upword is a research assistant for organizing and summarizing sources, building up a knowledge base and producing reports faster."
+source_url: "https://upword.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "summarizers"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/upword.ai.ico"
+markdown: "## Overview\n\nUpword is a research assistant for organizing and summarizing sources, building up a knowledge base and producing reports faster.\n\n## Links\n\n- Website: <https://upword.ai/>\n\nListed under Research Tools, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

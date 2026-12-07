@@ -1,0 +1,16 @@
+name: "AI Puffer"
+description: "AI Puffer is a no-cost plugin for WordPress that doubles as an MCP server, letting ChatGPT or Claude manage your site within limits you set; it also includes a visitor-facing chatbot and AI-powered forms."
+source_url: "https://aipower.org/"
+featured: false
+category:
+  - "content-generators"
+  - "chatbot-builders"
+  - "developer-tools"
+tags:
+  - "free-plan"
+  - "plugin"
+  - "api"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/aipower.org.ico"
+markdown: "## Overview\n\nAI Puffer is a no-cost plugin for WordPress that doubles as an MCP server, letting ChatGPT or Claude manage your site within limits you set; it also includes a visitor-facing chatbot and AI-powered forms.\n\n## Links\n\n- Website: <https://aipower.org/>\n\nListed under Content Generators, Chatbot Builders, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

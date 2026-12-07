@@ -1,0 +1,12 @@
+name: "Jules"
+description: "Jules is Google's autonomous coding agent that takes on the routine tasks, such as bug fixes, so developers can concentrate on the code they want to write."
+source_url: "https://jules.google/"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/jules.google.ico"
+markdown: "## Overview\n\nJules is Google's autonomous coding agent that takes on the routine tasks, such as bug fixes, so developers can concentrate on the code they want to write.\n\n## Links\n\n- Website: <https://jules.google/>\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

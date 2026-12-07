@@ -1,0 +1,13 @@
+name: "Lexica"
+description: "Lexica is an AI image generation engine that also works as a searchable archive of millions of Stable Diffusion images and the prompts behind them."
+source_url: "https://lexica.art/"
+featured: false
+category:
+  - "text-to-image"
+  - "image-generators"
+  - "art-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/lexica.art.ico"
+markdown: "## Overview\n\nLexica is an AI image generation engine that also works as a searchable archive of millions of Stable Diffusion images and the prompts behind them.\n\n## Links\n\n- Website: <https://lexica.art/>\n\nListed under Text to Image, AI Image Generators, AI Art Generators.\n"
+updated_at: "2026-12-07 19:52"

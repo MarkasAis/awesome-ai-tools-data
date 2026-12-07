@@ -1,0 +1,11 @@
+name: "OpenAI GPT-5"
+description: "The successor to the GPT series, this unified system intelligently routes prompts to different internal models based on complexity, excelling in general intelligence and multimodal reasoning."
+source_url: "https://openai.com/gpt-5"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/openai.com.ico"
+markdown: "## Overview\r\n\r\nOpenAI GPT-5 is presented as a 'unified system' that employs an internal router to select the most appropriate model for a given request. Simple queries are handled by a fast 'main' model, while more complex problems are escalated to a 'thinking' model.\r\n\r\n## Key Features\r\n\r\n*   **Unified System:** Dynamically routes prompts to specialized internal models.\r\n*   **General Intelligence:** Designed for broad applicability across various tasks.\r\n*   **Multimodal Reasoning:** Although primarily text-focused, it is part of a system that can handle diverse request types.\r\n*   **High Performance:** Achieves high scores in expert-level reasoning benchmarks like GPQA Diamond.\r\n\r\n## Benchmarks\r\n\r\n| Benchmark            | Score        | Ranking       | Max Context Window |\r\n| :------------------- | :----------- | :------------ | :----------------- |\r\n| LMArena Elo (Text)     | 1437         | Rank 4        | 400k Tokens        |\r\n| GPQA Diamond         | ~89.4%       |               |                    |\r\n| MMMU                 | -            |               |                    |\r\n\r\n## Architecturall Influence\r\n\r\nGPT-5 incorporates 'thinking' variants for highly formidable coding agents and shows architecturall influence from the 'thinking' meta, dynamically allocating GPU power to 'think harder' on difficult problems.\n"
+updated_at: "2026-12-07 19:52"

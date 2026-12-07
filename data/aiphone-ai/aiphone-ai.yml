@@ -1,0 +1,15 @@
+name: "AIPhone.ai"
+description: "AI Phone interprets phone and video conversations live, offering two-way spoken translation and on-screen subtitles in 150+ languages, including calls made through WhatsApp."
+source_url: "https://aiphone.ai/"
+featured: false
+category:
+  - "voice-translation"
+  - "transcription"
+  - "captions-subtitles"
+tags:
+  - "multilingual"
+  - "mobile-app"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/aiphone.ai.ico"
+markdown: "## Overview\n\nAI Phone interprets phone and video conversations live, offering two-way spoken translation and on-screen subtitles in 150+ languages, including calls made through WhatsApp.\n\n## Links\n\n- Website: <https://aiphone.ai/>\n\nListed under Voice Translation, Transcription, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

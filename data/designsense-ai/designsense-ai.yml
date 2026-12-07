@@ -1,0 +1,13 @@
+name: "DesignSense AI"
+description: "DesignSense AI redesigns interiors and exteriors from a photo, applying a chosen style to give instant visual makeovers."
+source_url: "https://designsense.ai/"
+featured: false
+category:
+  - "interior-architecture"
+  - "image-to-image"
+tags:
+  - "mobile-app"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/designsense.ai.ico"
+markdown: "## Overview\n\nDesignSense AI redesigns interiors and exteriors from a photo, applying a chosen style to give instant visual makeovers.\n\n## Links\n\n- Website: <https://designsense.ai/>\n\nListed under Interior & Architecture, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

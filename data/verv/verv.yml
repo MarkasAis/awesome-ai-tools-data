@@ -1,0 +1,13 @@
+name: "VERV"
+description: "VERV turns a product photo into polished ad images and videos using templates, aimed at brands and online sellers who need ad creative fast."
+source_url: "https://verv.fm/"
+featured: false
+category:
+  - "ugc-ad-videos"
+  - "advertising"
+  - "image-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/verv.fm.ico"
+markdown: "## Overview\n\nVERV turns a product photo into polished ad images and videos using templates, aimed at brands and online sellers who need ad creative fast.\n\n## Links\n\n- Website: <https://verv.fm/>\n\nListed under UGC & Ad Videos, Advertising, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

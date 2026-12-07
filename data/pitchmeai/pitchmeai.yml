@@ -1,0 +1,14 @@
+name: "PitchMeAI"
+description: "PitchMeAI is a Chrome extension that adapts your resume to a job, finds the email of whoever is hiring and drafts an intro, so you reach a person instead of the ATS."
+source_url: "https://pitchmeai.com/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+  - "email-assistants"
+tags:
+  - "browser-extension"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/pitchmeai.com.ico"
+markdown: "## Overview\n\nPitchMeAI is a Chrome extension that adapts your resume to a job, finds the email of whoever is hiring and drafts an intro, so you reach a person instead of the ATS.\n\n## Links\n\n- Website: <https://pitchmeai.com/>\n\nListed under Resumes & Cover Letters, Job Search, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

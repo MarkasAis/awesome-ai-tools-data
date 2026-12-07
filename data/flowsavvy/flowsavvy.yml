@@ -1,0 +1,14 @@
+name: "FlowSavvy"
+description: "FlowSavvy is a calendar that places your tasks into free time automatically and reshuffles them when plans change, so busy people keep their to-dos on track."
+source_url: "https://flowsavvy.app/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "productivity-tools"
+  - "personal-assistants"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/flowsavvy.app.ico"
+markdown: "## Overview\n\nFlowSavvy is a calendar that places your tasks into free time automatically and reshuffles them when plans change, so busy people keep their to-dos on track.\n\n## Links\n\n- Website: <https://flowsavvy.app/>\n\nListed under Calendar & Scheduling, Productivity Tools, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

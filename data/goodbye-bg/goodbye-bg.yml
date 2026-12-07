@@ -1,0 +1,14 @@
+name: "goodbye.bg"
+description: "goodbye.bg removes image backgrounds for free right in your browser, so photos never reach a server. It outputs transparent PNGs without an account or watermark."
+source_url: "https://goodbye.bg/"
+featured: false
+category:
+  - "background-removers"
+tags:
+  - "free-plan"
+  - "privacy-focused"
+  - "local"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/goodbye.bg.ico"
+markdown: "## Overview\n\ngoodbye.bg removes image backgrounds for free right in your browser, so photos never reach a server. It outputs transparent PNGs without an account or watermark.\n\n## Links\n\n- Website: <https://goodbye.bg/>\n\nListed under Background Removers.\n"
+updated_at: "2026-12-07 19:52"

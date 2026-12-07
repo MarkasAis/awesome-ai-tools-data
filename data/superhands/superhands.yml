@@ -1,0 +1,12 @@
+name: "Superhands"
+description: "Superhands lets a team define a design system once, have agents check work against it in familiar tools, and correct a mistake at its source."
+source_url: "https://superhands.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "workflow-automation"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/superhands.ai.ico"
+markdown: "## Overview\n\nSuperhands lets a team define a design system once, have agents check work against it in familiar tools, and correct a mistake at its source.\n\n## Links\n\n- Website: <https://superhands.ai/>\n\nListed under Knowledge Bases, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

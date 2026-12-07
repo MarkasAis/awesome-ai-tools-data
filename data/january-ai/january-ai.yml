@@ -1,0 +1,13 @@
+name: "January AI"
+description: "January AI supplies health apps with building blocks such as meal scanning and glucose prediction without a sensor, available through APIs or ready-made experiences."
+source_url: "https://january.ai/"
+featured: false
+category:
+  - "health-medicine"
+  - "coaching"
+tags:
+  - "api"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/january.ai.ico"
+markdown: "## Overview\n\nJanuary AI supplies health apps with building blocks such as meal scanning and glucose prediction without a sensor, available through APIs or ready-made experiences.\n\n## Links\n\n- Website: <https://january.ai/>\n\nListed under Health & Medicine, Coaching.\n"
+updated_at: "2026-12-07 19:52"

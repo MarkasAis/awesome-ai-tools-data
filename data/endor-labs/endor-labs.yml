@@ -1,0 +1,12 @@
+name: "Endor Labs"
+description: "Endor Labs reviews every pull request for security flaws that rule-based scanners miss, such as broken access control and insecure design, and proposes a fix with each finding."
+source_url: "https://www.endorlabs.com/ai-code-security-review"
+featured: false
+category:
+  - "ai-security"
+  - "code-review"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/endorlabs.com.ico"
+markdown: "## Overview\n\nEndor Labs reviews every pull request for security flaws that rule-based scanners miss, such as broken access control and insecure design, and proposes a fix with each finding.\n\n## Links\n\n- Website: <https://www.endorlabs.com/ai-code-security-review>\n\nListed under AI Security, Code Review.\n"
+updated_at: "2026-12-07 19:52"

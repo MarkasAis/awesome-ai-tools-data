@@ -1,0 +1,13 @@
+name: "BgEraser"
+description: "BgEraser removes photo backgrounds with AI in batches, leaving them transparent or filled with a solid color, and exports PNG files or a ZIP. It is free to use."
+source_url: "https://bgeraser.com/"
+featured: false
+category:
+  - "background-removers"
+  - "photo-editors"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/bgeraser.com.ico"
+markdown: "## Overview\n\nBgEraser removes photo backgrounds with AI in batches, leaving them transparent or filled with a solid color, and exports PNG files or a ZIP. It is free to use.\n\n## Links\n\n- Website: <https://bgeraser.com/>\n\nListed under Background Removers, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

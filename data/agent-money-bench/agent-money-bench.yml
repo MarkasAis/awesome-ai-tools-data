@@ -1,0 +1,12 @@
+name: "Agent Money Bench"
+description: "A benchmark that tests how AI agents make spending decisions when given real budgets, with queries, scoring methods, results and sample payment traces."
+source_url: "https://github.com/BlockRunAI/agent-money-bench"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA benchmark that tests how AI agents make spending decisions when given real budgets, with queries, scoring methods, results and sample payment traces.\n\n## Links\n\n- Repository: <https://github.com/BlockRunAI/agent-money-bench>\n\nListed under LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

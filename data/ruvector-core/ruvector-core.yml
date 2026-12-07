@@ -1,0 +1,12 @@
+name: "ruvector-core"
+description: "Rust core for high-performance on-device HNSW vector search with SIMD and compression, achieving low-latency multi-threaded queries for edge AI RAG. Up to 3,597 QPS; optimized for real-time vs cloud alternatives."
+source_url: "https://crates.io/crates/ruvector-core"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\nruvector-core provides low-latency edge vector engine.\r\n\r\n## Features\r\n- HNSW + SIMD distances\r\n- Adaptive compression\r\n- Multi-threaded QPS\r\n\r\n## Use Cases\r\n- IoT real-time retrieval\r\n- Edge RAG agents\r\n- CV on-device\r\n\r\n## Comparisons\r\n- Edge SIMD vs cloud Qdrant\r\n- High QPS on CPU\r\n\r\n## Pricing\r\nFree open-source.\n"
+updated_at: "2026-12-07 19:52"

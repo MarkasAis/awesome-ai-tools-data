@@ -1,0 +1,13 @@
+name: "Kylon"
+description: "Kylon is a company workspace where AI agents join as team members, each with separate memory and permissions, and carry out real tasks next to people."
+source_url: "https://kylon.io/"
+featured: false
+category:
+  - "team-collaboration"
+  - "autonomous-agents"
+  - "app-builders"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/kylon.io.ico"
+markdown: "## Overview\n\nKylon is a company workspace where AI agents join as team members, each with separate memory and permissions, and carry out real tasks next to people.\n\n## Links\n\n- Website: <https://kylon.io/>\n\nListed under Team Collaboration, Autonomous Agents, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

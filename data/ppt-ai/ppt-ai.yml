@@ -1,0 +1,13 @@
+name: "PPT.AI"
+description: "PPT.AI generates presentations from text, documents or other content using templates, aiming to cut the time spent on slides; it can be tried free."
+source_url: "https://ppt.ai/"
+featured: false
+category:
+  - "presentations"
+  - "graphic-design"
+tags:
+  - "free-trial"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/ppt.ai.ico"
+markdown: "## Overview\n\nPPT.AI generates presentations from text, documents or other content using templates, aiming to cut the time spent on slides; it can be tried free.\n\n## Links\n\n- Website: <https://ppt.ai/>\n\nListed under Presentation Makers, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

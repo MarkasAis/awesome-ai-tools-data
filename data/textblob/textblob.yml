@@ -1,0 +1,12 @@
+name: "TextBlob"
+description: "TextBlob is a simple Python library for processing text, giving beginners an approachable interface to common natural language processing tasks."
+source_url: "https://textblob.readthedocs.io/"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/textblob.readthedocs.io.ico"
+markdown: "## Overview\n\nTextBlob is a simple Python library for processing text, giving beginners an approachable interface to common natural language processing tasks.\n\n## Links\n\n- Website: <https://textblob.readthedocs.io/>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

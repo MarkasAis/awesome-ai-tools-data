@@ -1,0 +1,13 @@
+name: "Jupid"
+description: "Jupid does bookkeeping with AI for freelancers and LLC owners: connect a bank, and it categorizes spending, spots deductions and produces your Schedule C. The first 100 transactions cost nothing."
+source_url: "https://jupid.com/"
+featured: false
+category:
+  - "accounting"
+  - "tax"
+tags:
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/jupid.com.ico"
+markdown: "## Overview\n\nJupid does bookkeeping with AI for freelancers and LLC owners: connect a bank, and it categorizes spending, spots deductions and produces your Schedule C. The first 100 transactions cost nothing.\n\n## Links\n\n- Website: <https://jupid.com/>\n\nListed under Accounting & Bookkeeping, Tax.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Pangram"
+description: "Pangram checks essays, articles and documents for text written or helped along by ChatGPT, Claude or Gemini, through a website, a browser extension and an API."
+source_url: "https://pangram.com/"
+featured: false
+category:
+  - "ai-detectors"
+  - "plagiarism-checkers"
+  - "essay-checkers"
+tags:
+  - "api"
+  - "browser-extension"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/pangram.com.ico"
+markdown: "## Overview\n\nPangram checks essays, articles and documents for text written or helped along by ChatGPT, Claude or Gemini, through a website, a browser extension and an API.\n\n## Links\n\n- Website: <https://pangram.com/>\n\nListed under AI Content Detectors, Plagiarism Checkers, Essay Graders & Feedback.\n"
+updated_at: "2026-12-07 19:52"

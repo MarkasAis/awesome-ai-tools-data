@@ -1,0 +1,14 @@
+name: "FireCut AI"
+description: "FireCut is a plugin for Adobe's Premiere Pro and Blackmagic's DaVinci Resolve that automates cutting silences, adding captions, zoom effects and chapters. A free trial is offered."
+source_url: "https://firecut.ai/"
+featured: false
+category:
+  - "video-editors"
+  - "captions-subtitles"
+tags:
+  - "plugin"
+  - "free-trial"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/firecut.ai.ico"
+markdown: "## Overview\n\nFireCut is a plugin for Adobe's Premiere Pro and Blackmagic's DaVinci Resolve that automates cutting silences, adding captions, zoom effects and chapters. A free trial is offered.\n\n## Links\n\n- Website: <https://firecut.ai/>\n\nListed under AI Video Editors, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

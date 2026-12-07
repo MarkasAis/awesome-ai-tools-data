@@ -1,0 +1,11 @@
+name: "TestMu AI Agent Testing"
+description: "Testing platform for chat, voice, phone, video, and image AI agents that uses simulated users, hallucination checks, and quality scoring."
+source_url: "https://www.testmuai.com/agent-testing"
+featured: false
+category:
+  - "llmops-observability"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/testmuai.com.ico"
+markdown: "# TestMu AI Agent Testing\r\n\r\n## Overview\r\n\r\nTestMu AI Agent Testing is a testing platform for chat, voice, phone, video, and image AI agents that uses simulated users, hallucination checks, and quality scoring.\r\n\r\n## Features\r\n\r\n- AI agent testing\r\n- Chat, voice, phone, video, and image AI agents\r\n- Simulated users\r\n- Hallucination checks\r\n- Quality scoring\r\n\r\n## Pricing\r\n\r\nCommercial (paid).\n"
+updated_at: "2026-12-07 19:52"

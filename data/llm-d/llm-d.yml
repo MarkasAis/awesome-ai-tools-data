@@ -1,0 +1,12 @@
+name: "llm-d"
+description: "A distributed LLM inference platform for Kubernetes, providing large-scale model serving with disaggregated inference architecture. Designed for high-throughput LLM deployments in cloud-native environments."
+source_url: "https://llm-d.ai/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/llm-d.ai.ico"
+markdown: "## Overview\r\n\r\nllm-d is a distributed LLM inference platform for Kubernetes, providing large-scale model serving with disaggregated inference architecture. It is designed for high-throughput LLM deployments in cloud-native environments.\r\n\r\n## Features\r\n\r\n- Distributed LLM inference\r\n- Kubernetes-native deployment\r\n- Disaggregated inference architecture\r\n- High-throughput model serving\r\n- Scalable for large models\r\n- Open-source\r\n\r\n## Pricing\r\n\r\nFree and open-source. Self-hosted; infrastructure costs borne by the operator.\r\n\r\n## Deployment\r\n\r\nSelf-hosted (Kubernetes)\n"
+updated_at: "2026-12-07 19:52"

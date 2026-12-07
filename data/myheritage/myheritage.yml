@@ -1,0 +1,12 @@
+name: "MyHeritage"
+description: "MyHeritage is a genealogy service for building family trees, DNA testing and searching historical records, with AI tools for old family photos."
+source_url: "https://myheritage.com/"
+featured: false
+category:
+  - "research-tools"
+  - "photo-restoration"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/myheritage.com.ico"
+markdown: "## Overview\n\nMyHeritage is a genealogy service for building family trees, DNA testing and searching historical records, with AI tools for old family photos.\n\n## Links\n\n- Website: <https://myheritage.com/>\n\nListed under Research Tools, Photo Restoration.\n"
+updated_at: "2026-12-07 19:52"

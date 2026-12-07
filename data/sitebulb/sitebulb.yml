@@ -1,0 +1,12 @@
+name: "Sitebulb"
+description: "Technical SEO audit tool with visual reports and prioritized recommendations for website optimization."
+source_url: "https://sitebulb.com/"
+featured: false
+category:
+  - "ai-search-visibility"
+tags:
+  - "self-hosted"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/sitebulb.com.ico"
+markdown: "## Overview\r\n\r\nSitebulb is a technical SEO audit tool that provides visual reports, prioritized recommendations, and in-depth analysis for website optimization.\r\n\r\n## Features\r\n\r\n- Technical SEO auditing\r\n- Visual crawl maps and reports\r\n- Prioritized optimization recommendations\r\n- Issue categorization by severity\r\n- Website architecture visualization\r\n- Scheduled audits\r\n\r\n## Pricing\r\n\r\nPaid subscription. Visit the official website for pricing details.\n"
+updated_at: "2026-12-07 19:52"

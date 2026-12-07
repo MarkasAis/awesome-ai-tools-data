@@ -1,0 +1,11 @@
+name: "bestAIpacks"
+description: "bestAIpacks is an independent directory that sorts AI tools by category, adds hand-written reviews and pricing, and pairs each pick with prompts that get good results from it."
+source_url: "https://bestaipacks.com/"
+featured: false
+category:
+  - "prompt-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/bestaipacks.com.ico"
+markdown: "## Overview\n\nbestAIpacks is an independent directory that sorts AI tools by category, adds hand-written reviews and pricing, and pairs each pick with prompts that get good results from it.\n\n## Links\n\n- Website: <https://bestaipacks.com/>\n\nListed under Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

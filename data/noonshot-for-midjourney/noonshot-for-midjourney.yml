@@ -1,0 +1,13 @@
+name: "Noonshot for Midjourney"
+description: "A free prompt generator that helps you assemble well-formed Midjourney prompts so you can get to good images faster."
+source_url: "https://promptfolder.com/midjourney-prompt-helper"
+featured: false
+category:
+  - "prompt-tools"
+  - "image-to-prompt"
+tags:
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/promptfolder.com.ico"
+markdown: "## Overview\n\nA free prompt generator that helps you assemble well-formed Midjourney prompts so you can get to good images faster.\n\n## Links\n\n- Website: <https://promptfolder.com/midjourney-prompt-helper>\n\nListed under Prompt Tools, Image to Prompt.\n"
+updated_at: "2026-12-07 19:52"

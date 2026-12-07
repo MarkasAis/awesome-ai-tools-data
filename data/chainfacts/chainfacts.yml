@@ -1,0 +1,12 @@
+name: "Chainfacts"
+description: "Chainfacts is a pre-trade rug screen for any Base ERC-20 token, returning deterministic contract-security facts, holder concentration and a 0-100 risk score, each with a reproducible sha256 attestation. Pay per call in USDC."
+source_url: "https://chainfacts-x402.onrender.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/chainfacts-x402.onrender.com.ico"
+markdown: "## Overview\r\n\r\nChainfacts provides verifiable token risk / pre-trade rug screens for any Base ERC-20.\r\n\r\n## Features\r\n\r\n- Deterministic contract-security facts (upgradeable proxy / EIP-1967, ownership renounced, mint authority, paused)\r\n- Holder concentration metrics (Gini, HHI, Nakamoto, top-1/3/5/10 share)\r\n- 0-100 risk score\r\n- Block-pinned with reproducible sha256 attestation\r\n- Independently recomputable by any agent\r\n- 3 pay-per-call routes\r\n- USDC on Base\r\n- No API key required\r\n\r\n## Pricing\r\n\r\n- POST /[redacted secret]: $0.01\r\n- POST /batch-[redacted secret] (up to 25 tokens): $0.005\r\n- POST /onchain-snapshot-analyze: $0.003\r\n\r\n## Deployment\r\n\r\nCloud-hosted at chainfacts-x402.onrender.com\r\n\r\n## Links\r\n\r\n- [Offerings](https://chainfacts-x402.onrender.com/offerings)\r\n- [Health](https://chainfacts-x402.onrender.com/health)\n"
+updated_at: "2026-12-07 19:52"

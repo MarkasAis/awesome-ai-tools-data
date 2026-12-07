@@ -1,0 +1,14 @@
+name: "Pencil"
+description: "Pencil, at pen.dev, is an agent-driven design canvas that lives in the IDE: sketch with agents, fine-tune on canvas, and ship the design back into the repository."
+source_url: "https://www.pen.dev/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "design-assistants"
+  - "developer-tools"
+tags:
+  - "plugin"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/pen.dev.ico"
+markdown: "## Overview\n\nPencil, at pen.dev, is an agent-driven design canvas that lives in the IDE: sketch with agents, fine-tune on canvas, and ship the design back into the repository.\n\n## Links\n\n- Website: <https://www.pen.dev/>\n\nListed under UI & UX Design, Design Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

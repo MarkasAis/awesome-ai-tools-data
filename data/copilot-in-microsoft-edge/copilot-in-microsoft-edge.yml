@@ -1,0 +1,12 @@
+name: "Copilot in Microsoft Edge"
+description: "Copilot in Edge is Microsoft's AI assistant built into the browser, helping you compare options and finish tasks across open tabs without leaving the page."
+source_url: "https://www.microsoft.com/en-us/edge/features/bing-chat"
+featured: false
+category:
+  - "browser-assistants"
+  - "ai-search-engines"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/microsoft.com.ico"
+markdown: "## Overview\n\nCopilot in Edge is Microsoft's AI assistant built into the browser, helping you compare options and finish tasks across open tabs without leaving the page.\n\n## Links\n\n- Website: <https://www.microsoft.com/en-us/edge/features/bing-chat>\n\nListed under Browser Assistants & Extensions, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

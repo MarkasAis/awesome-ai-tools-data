@@ -1,0 +1,11 @@
+name: "GraphRAG"
+description: "Microsoft's approach to RAG that uses knowledge graphs to enhance retrieval. GraphRAG builds structured representations of documents enabling better context understanding and multi-hop reasoning for complex queries."
+source_url: "https://microsoft.github.io/graphrag"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/microsoft.github.io.ico"
+markdown: "## Overview\r\n\r\nGraphRAG is Microsoft's knowledge graph-enhanced approach to Retrieval Augmented Generation, addressing limitations of traditional vector-only RAG through structured knowledge representation.\r\n\r\n## How It Works\r\n\r\n1. **Document Processing**: Extract entities and relationships\r\n2. **Graph Construction**: Build knowledge graph from documents\r\n3. **Community Detection**: Identify topical clusters\r\n4. **Hierarchical Summarization**: Create multi-level summaries\r\n5. **Graph-Enhanced Retrieval**: Query using graph structure\r\n\r\n## Advantages Over Traditional RAG\r\n\r\n**Better Context**:\r\n- Understand document structure\r\n- Capture relationships\r\n- Multi-hop reasoning\r\n\r\n**Complex Queries**:\r\n- Answer questions requiring synthesis\r\n- Handle multi-document reasoning\r\n- Support exploratory queries\r\n\r\n**Improved Coverage**:\r\n- Community summaries for broad queries\r\n- Fine-grained retrieval for specific questions\r\n\r\n## Use Cases\r\n\r\n- Complex document analysis\r\n- Enterprise knowledge bases\r\n- Research literature review\r\n- Multi-document summarization\r\n- Investigative queries\r\n\r\n## Components\r\n\r\n- Entity extraction (NER)\r\n- Relationship extraction\r\n- Graph database (Neo4j compatible)\r\n- Vector embeddings for semantic search\r\n- LLM for synthesis\r\n\r\n## Availability\r\n\r\nOpen-source: microsoft/graphrag on GitHub\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "BrowserAct"
+description: "BrowserAct builds repeatable web scrapers without coding, pulling structured, current data from any site at scale and sending it on to your apps, automations and AI agents."
+source_url: "https://browseract.com/"
+featured: false
+category:
+  - "web-scraping"
+  - "agent-infrastructure"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/browseract.com.ico"
+markdown: "## Overview\n\nBrowserAct builds repeatable web scrapers without coding, pulling structured, current data from any site at scale and sending it on to your apps, automations and AI agents.\n\n## Links\n\n- Website: <https://browseract.com/>\n\nListed under Web Scraping & Data Extraction, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

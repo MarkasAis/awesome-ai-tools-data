@@ -1,0 +1,13 @@
+name: "Loops"
+description: "Loops is an email service built for software teams and their agents. It sends marketing, product and transactional messages tied to one contact record, and a free start is possible."
+source_url: "https://loops.so/"
+featured: false
+category:
+  - "email-assistants"
+  - "newsletters"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/loops.so.ico"
+markdown: "## Overview\n\nLoops is an email service built for software teams and their agents. It sends marketing, product and transactional messages tied to one contact record, and a free start is possible.\n\n## Links\n\n- Website: <https://loops.so/>\n\nListed under Email Assistants, Newsletter Tools.\n"
+updated_at: "2026-12-07 19:52"

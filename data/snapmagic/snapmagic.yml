@@ -1,0 +1,12 @@
+name: "SnapMagic"
+description: "SnapMagic Engineer is an agentic assistant for electronics design that builds circuits from trusted CAD models and fits into engineers' existing tools."
+source_url: "https://snapmagic.com/"
+featured: false
+category:
+  - "design-assistants"
+  - "developer-tools"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/snapmagic.com.ico"
+markdown: "## Overview\n\nSnapMagic Engineer is an agentic assistant for electronics design that builds circuits from trusted CAD models and fits into engineers' existing tools.\n\n## Links\n\n- Website: <https://snapmagic.com/>\n\nListed under Design Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

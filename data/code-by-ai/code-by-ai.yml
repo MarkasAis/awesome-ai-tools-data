@@ -1,0 +1,11 @@
+name: "Code By AI"
+description: "Hosted gateway for coding agents that serves Claude, GPT, and Gemini models on one API key and one balance over the Anthropic Messages, OpenAI Responses, OpenAI Chat Completions, and Gemini protocols. Billed per token with no subscription. Proprietary commercial product."
+source_url: "https://www.codebyai.net/"
+featured: false
+category:
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/codebyai.net.ico"
+markdown: "## Overview\r\n\r\nCode By AI is a hosted gateway for coding agents that serves Claude, GPT, and Gemini models on one API key and one balance. It supports the Anthropic Messages, OpenAI Responses, OpenAI Chat Completions, and Gemini protocols.\r\n\r\n## Pricing Model\r\n\r\nBilled per token with no subscription.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://www.codebyai.net\n"
+updated_at: "2026-12-07 19:52"

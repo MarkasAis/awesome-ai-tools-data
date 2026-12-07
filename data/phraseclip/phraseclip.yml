@@ -1,0 +1,13 @@
+name: "PhraseClip"
+description: "PhraseClip is a browser tool that translates words or phrases you highlight on a page and saves them to a personal vocabulary list with examples and audio."
+source_url: "https://phraseclip.com/"
+featured: false
+category:
+  - "translation"
+  - "language-learning"
+tags:
+  - "browser-extension"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/phraseclip.com.ico"
+markdown: "## Overview\n\nPhraseClip is a browser tool that translates words or phrases you highlight on a page and saves them to a personal vocabulary list with examples and audio.\n\n## Links\n\n- Website: <https://phraseclip.com/>\n\nListed under Translation, Language Learning.\n"
+updated_at: "2026-12-07 19:52"

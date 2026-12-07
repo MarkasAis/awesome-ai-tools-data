@@ -1,0 +1,15 @@
+name: "Sparkco"
+description: "Sparkco is a publication for AI builders covering agent testing, simulated environments, agent command-line tools and open research by the team that made Ancha."
+source_url: "https://sparkco.ai/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-infrastructure"
+  - "testing-qa"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/sparkco.ai.ico"
+markdown: "## Overview\n\nSparkco is a publication for AI builders covering agent testing, simulated environments, agent command-line tools and open research by the team that made Ancha.\n\n## Links\n\n- Website: <https://sparkco.ai/>\n\nListed under Developer Tools, Agent Infrastructure, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

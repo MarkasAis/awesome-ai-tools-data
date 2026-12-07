@@ -1,0 +1,12 @@
+name: "PipeBio"
+description: "PipeBio, now part of Benchling, runs sequencing data through bioinformatics workflows to find and refine biologics candidates, passing hits straight to registration."
+source_url: "https://www.benchling.com/pipebio"
+featured: false
+category:
+  - "data-analysis"
+  - "research-tools"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/benchling.com.ico"
+markdown: "## Overview\n\nPipeBio, now part of Benchling, runs sequencing data through bioinformatics workflows to find and refine biologics candidates, passing hits straight to registration.\n\n## Links\n\n- Website: <https://www.benchling.com/pipebio>\n\nListed under Data Analysis & BI, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

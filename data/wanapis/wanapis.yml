@@ -1,0 +1,14 @@
+name: "WanAPIs"
+description: "WanAPIs is an OpenAI-compatible gateway for developers that reaches GPT, Claude, Gemini, DeepSeek and media models with one key, plus failover and usage logs."
+source_url: "https://wanapis.com/"
+featured: false
+category:
+  - "llm-gateways"
+  - "model-apis-hosting"
+tags:
+  - "api"
+  - "multilingual"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/wanapis.com.ico"
+markdown: "## Overview\n\nWanAPIs is an OpenAI-compatible gateway for developers that reaches GPT, Claude, Gemini, DeepSeek and media models with one key, plus failover and usage logs.\n\n## Links\n\n- Website: <https://wanapis.com/>\n\nListed under LLM Gateways & Routers, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

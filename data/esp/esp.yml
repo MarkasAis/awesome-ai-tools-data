@@ -1,0 +1,12 @@
+name: "ESP"
+description: "GetESP analyzes an uploaded email list to identify which email service providers its addresses use and how spam filters treat them, to improve deliverability."
+source_url: "https://getesp.io/"
+featured: false
+category:
+  - "email-assistants"
+  - "data-analysis"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/getesp.io.ico"
+markdown: "## Overview\n\nGetESP analyzes an uploaded email list to identify which email service providers its addresses use and how spam filters treat them, to improve deliverability.\n\n## Links\n\n- Website: <https://getesp.io/>\n\nListed under Email Assistants, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "brethof-brain"
+description: "Brethof Keel gives AI coding agents a persistent memory, running locally or hosted, that supplies relevant memories, rules and plans with each prompt across projects and tools."
+source_url: "https://brethof.ai/brain"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+tags:
+  - "local"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/brethof.ai.ico"
+markdown: "## Overview\n\nBrethof Keel gives AI coding agents a persistent memory, running locally or hosted, that supplies relevant memories, rules and plans with each prompt across projects and tools.\n\n## Links\n\n- Website: <https://brethof.ai/brain>\n\nListed under Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

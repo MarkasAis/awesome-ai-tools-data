@@ -1,0 +1,13 @@
+name: "Basedash"
+description: "Basedash brings BI dashboards, embedded analytics, data pipelines, a hosted warehouse and a shared metrics definition layer into one product, queried by asking questions."
+source_url: "https://basedash.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "charts-infographics"
+  - "sql-database"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/basedash.com.ico"
+markdown: "## Overview\n\nBasedash brings BI dashboards, embedded analytics, data pipelines, a hosted warehouse and a shared metrics definition layer into one product, queried by asking questions.\n\n## Links\n\n- Website: <https://basedash.com/>\n\nListed under Data Analysis & BI, Charts & Infographics, SQL & Database Assistants.\n"
+updated_at: "2026-12-07 19:52"

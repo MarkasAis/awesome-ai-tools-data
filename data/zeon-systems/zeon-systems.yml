@@ -1,0 +1,12 @@
+name: "Zeon Systems"
+description: "Zeon Systems applies AI-driven robotics to lab work, converting written experiment protocols into robot actions with computer vision and standard off-the-shelf hardware."
+source_url: "https://zeonsystems.ai/"
+featured: false
+category:
+  - "ai-devices-robots"
+  - "research-tools"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/zeonsystems.ai.ico"
+markdown: "## Overview\n\nZeon Systems applies AI-driven robotics to lab work, converting written experiment protocols into robot actions with computer vision and standard off-the-shelf hardware.\n\n## Links\n\n- Website: <https://zeonsystems.ai/>\n\nListed under AI Devices & Robots, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

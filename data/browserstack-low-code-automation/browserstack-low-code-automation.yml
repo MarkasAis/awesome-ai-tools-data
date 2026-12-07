@@ -1,0 +1,11 @@
+name: "BrowserStack Low Code Automation"
+description: "AI-powered low-code platform with self-healing agents, NL test authoring, and real device cloud execution."
+source_url: "https://www.browserstack.com/low-code-automation"
+featured: false
+category:
+  - "testing-qa"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/browserstack.com.ico"
+markdown: "# BrowserStack Low Code Automation\r\n\r\n## Overview\r\n\r\nBrowserStack Low Code Automation is an AI-powered low-code platform with self-healing agents, NL test authoring, and real device cloud execution.\r\n\r\n## Features\r\n\r\n- AI-powered low-code platform\r\n- Self-healing agents\r\n- NL test authoring\r\n- Real device cloud execution\r\n\r\n## Pricing\r\n\r\nCommercial (paid).\n"
+updated_at: "2026-12-07 19:52"

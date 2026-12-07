@@ -1,0 +1,11 @@
+name: "ASMR Technique"
+description: "Agentic Search and Memory Retrieval technique by Supermemory using parallel reader agents and search agents that achieved ~99% accuracy on LongMemEval benchmark."
+source_url: "https://blog.supermemory.ai/we-broke-the-frontier-in-agent-memory-introducing-99-sota-memory-system"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/blog.supermemory.ai.ico"
+markdown: "## Overview\r\n\r\nASMR (Agentic Search and Memory Retrieval) is a breakthrough technique developed by Supermemory that uses multi-agent orchestration instead of traditional vector database retrieval.\r\n\r\n## Architecture\r\n\r\n### Parallel Reader Agents\r\nThe system deploys an agent orchestrator utilizing 3 parallel reader (observer) agents powered by Gemini 2.0 Flash, which read through raw sessions concurrently. Their goal is targeted knowledge extraction across six vectors:\r\n- Personal Information\r\n- Preferences\r\n- Events\r\n- Temporal Data\r\n- Updates\r\n- Assistant Info\r\n\r\n### Parallel Search Agents\r\nWhen a question arrives, the system does not query a vector database but instead deploys 3 parallel search agents:\r\n- Agent 1: Searches for direct facts and explicit statements\r\n- Agent 2: Looks for related context, social cues, and implications\r\n- Agent 3: Provides additional perspectives\r\n\r\n## Performance\r\n\r\nASMR achieved approximately 99% on LongMemEval_s, published on March 22, 2026, putting it ahead of every publicly benchmarked memory system.\r\n\r\n## Why It Works\r\n\r\nBy using agents that actively read and reason over stored findings rather than relying on semantic similarity alone, ASMR better handles:\r\n- Contradictory information\r\n- Temporal reasoning\r\n- Multi-session context\r\n- Complex queries requiring synthesis\r\n\r\n## Pricing\r\n\r\nPlanned for open-source release in April 2026.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "DeepHermes-3 8B"
+description: "Nous Research's first toggle-on reasoning model based on Llama 3.1 8B, unifying intuitive responses with long chain-of-thought reasoning. Switchable via system prompt for flexible reasoning depth."
+source_url: "https://huggingface.co/NousResearch/DeepHermes-3-Llama-3-8B-Preview"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nDeepHermes-3 is Nous Research's innovative \"toggle-on reasoning\" model, representing a new paradigm for LLMs that unify two opposing capabilities in a single model. The 8B variant enables efficient deployment while maintaining reasoning power.\r\n\r\n## Dual Capabilities\r\n\r\n### Traditional Mode\r\n- Intuitive responses\r\n- Fast generation\r\n- Conversational style\r\n- Immediate answers\r\n\r\n### Reasoning Mode\r\n- Extended chain of thought\r\n- Deep problem analysis\r\n- Step-by-step decomposition\r\n- Improved accuracy\r\n\r\n## Toggle Mechanism\r\n\r\n- **Control**: System prompt switching\r\n- **Flexibility**: Choose reasoning depth per query\r\n- **Efficiency**: Fast when reasoning not needed\r\n- **Quality**: Deep thinking when required\r\n\r\n## Model Architecture\r\n\r\n- **Base**: Llama 3.1 8B\r\n- **Enhancement**: Instruction tuning for reasoning\r\n- **Parameters**: 8 billion\r\n- **Status**: Preview release\r\n\r\n## Model Variants\r\n\r\n**Available sizes:**\r\n- 3B (Llama 3 based)\r\n- 8B (Llama 3.1 based)\r\n- 24B (Mistral based)\r\n\r\n## Use Cases\r\n\r\n- Task-dependent reasoning requirements\r\n- Consumer-grade local deployment\r\n- Research exploration\r\n- Custom fine-tuning\r\n- Inference optimization studies\r\n\r\n## Performance\r\n\r\n- Competitive with base Llama 3.1 8B\r\n- Reasoning mode improves accuracy on complex tasks\r\n- Efficient inference in both modes\r\n\r\n## Licensing Considerations\r\n\r\nNote: Not fully open-source in traditional sense. Organizations with 700M+ monthly active users require Meta's explicit approval for commercial use.\r\n\r\n## Deployment\r\n\r\n- Local inference on consumer hardware\r\n- Cloud and on-premises options\r\n- Quantization support\r\n- Fine-tuning capabilities\n"
+updated_at: "2026-12-07 19:52"

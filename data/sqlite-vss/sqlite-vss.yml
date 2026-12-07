@@ -1,0 +1,12 @@
+name: "SQLite VSS"
+description: "SQLite extension using FAISS for vector similarity search, enabling hybrid SQL+vector queries with ACID transactions on lightweight embedded SQL infrastructure. Cost-effective for local/edge apps vs dedicated VDBs."
+source_url: "https://github.com/asg017/sqlite-vss"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nSQLite extension bringing FAISS-based vector search to SQLite. Note: Development shifted to sqlite-vec.\r\n\r\n## Features\r\n\r\n- FAISS ANN search\r\n- FTS5-like API\r\n\r\n## Use Cases\r\n\r\n- Semantic search in SQLite\r\n- Edge RAG\r\n\r\n## Comparisons\r\n\r\nEmbedded ACID SQL vs separate VDBs; no sync needed.\r\n\r\n## Pricing\r\n\r\nFree OSS.\n"
+updated_at: "2026-12-07 19:52"

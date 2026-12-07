@@ -1,0 +1,14 @@
+name: "Tsenta"
+description: "Tsenta is a job-hunting agent, usable from the browser, iPhone or Android, that submits applications for you on more than 300,000 corporate career sites. Twenty-five applications are free to start."
+source_url: "https://tsenta.com/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+tags:
+  - "mobile-app"
+  - "free-trial"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/tsenta.com.ico"
+markdown: "## Overview\n\nTsenta is a job-hunting agent, usable from the browser, iPhone or Android, that submits applications for you on more than 300,000 corporate career sites. Twenty-five applications are free to start.\n\n## Links\n\n- Website: <https://tsenta.com/>\n\nListed under Job Search, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

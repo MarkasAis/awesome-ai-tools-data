@@ -1,0 +1,14 @@
+name: "Mythex"
+description: "Mythex builds web apps, websites and phone apps through a chat with AI, with a live preview, a real database and one-click publishing, plus a remote MCP server that Codex, Cursor and Claude can use."
+source_url: "https://mythex.ai/"
+featured: false
+category:
+  - "app-builders"
+  - "website-builders"
+tags:
+  - "no-code"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/mythex.ai.ico"
+markdown: "## Overview\n\nMythex builds web apps, websites and phone apps through a chat with AI, with a live preview, a real database and one-click publishing, plus a remote MCP server that Codex, Cursor and Claude can use.\n\n## Links\n\n- Website: <https://mythex.ai/>\n\nListed under AI App Builders, AI Website Builders.\n"
+updated_at: "2026-12-07 19:52"

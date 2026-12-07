@@ -1,0 +1,13 @@
+name: "HeyPhoto"
+description: "HeyPhoto edits faces in photos with AI, changing expressions, hairstyles, makeup and apparent age, and it is free to try."
+source_url: "https://hey-photo.com/"
+featured: false
+category:
+  - "photo-editors"
+  - "avatar-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/hey-photo.com.ico"
+markdown: "## Overview\n\nHeyPhoto edits faces in photos with AI, changing expressions, hairstyles, makeup and apparent age, and it is free to try.\n\n## Links\n\n- Website: <https://hey-photo.com/>\n\nListed under AI Photo Editors, Avatars & Headshots.\n"
+updated_at: "2026-12-07 19:52"

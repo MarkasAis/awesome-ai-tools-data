@@ -1,0 +1,11 @@
+name: "AI Energy Score"
+description: "A Hugging Face initiative for measuring and comparing the energy efficiency of AI models, providing transparency in AI environmental impact."
+source_url: "https://huggingface.co/AIEnergyScore"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nAI Energy Score is a Hugging Face initiative for measuring and comparing AI model energy efficiency.\r\n\r\n## Features\r\n\r\n- Energy efficiency measurement\r\n- Model comparison\r\n- Environmental transparency\r\n\r\n## Pricing\r\n\r\nPricing information not available.\n"
+updated_at: "2026-12-07 19:52"

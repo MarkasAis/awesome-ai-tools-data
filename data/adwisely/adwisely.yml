@@ -1,0 +1,13 @@
+name: "Adwisely"
+description: "Adwisely is a Shopify app that uses AI to build Facebook and Google ads from a store's products and run them inside the merchant's own ad accounts."
+source_url: "https://adwisely.com/"
+featured: false
+category:
+  - "advertising"
+  - "ecommerce"
+tags:
+  - "plugin"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/adwisely.com.ico"
+markdown: "## Overview\n\nAdwisely is a Shopify app that uses AI to build Facebook and Google ads from a store's products and run them inside the merchant's own ad accounts.\n\n## Links\n\n- Website: <https://adwisely.com/>\n\nListed under Advertising, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

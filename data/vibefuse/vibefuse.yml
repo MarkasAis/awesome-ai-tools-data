@@ -1,0 +1,14 @@
+name: "VibeFuse"
+description: "VibeFuse is a free Windows desktop app that hosts Qwen, Cursor, Gemini, Codex and Claude Code agents as widgets on one canvas, and lets them operate custom widgets from a marketplace."
+source_url: "https://fuseintelligence.org/products/vibefuse"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/fuseintelligence.org.ico"
+markdown: "## Overview\n\nVibeFuse is a free Windows desktop app that hosts Qwen, Cursor, Gemini, Codex and Claude Code agents as widgets on one canvas, and lets them operate custom widgets from a marketplace.\n\n## Links\n\n- Website: <https://fuseintelligence.org/products/vibefuse>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

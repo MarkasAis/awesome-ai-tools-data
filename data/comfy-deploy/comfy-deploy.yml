@@ -1,0 +1,14 @@
+name: "Comfy Deploy"
+description: "Comfy Deploy hosts ComfyUI on H100 and A100 cloud GPUs, so teams can share workflows, wrap them in simple apps and publish production APIs with one click."
+source_url: "https://comfydeploy.com/"
+featured: false
+category:
+  - "devops-cloud"
+  - "image-generators"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/comfydeploy.com.ico"
+markdown: "## Overview\n\nComfy Deploy hosts ComfyUI on H100 and A100 cloud GPUs, so teams can share workflows, wrap them in simple apps and publish production APIs with one click.\n\n## Links\n\n- Website: <https://comfydeploy.com/>\n\nListed under DevOps & Cloud, AI Image Generators, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

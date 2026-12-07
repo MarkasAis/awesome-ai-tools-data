@@ -1,0 +1,15 @@
+name: "Portable Handoff"
+description: "Portable Handoff is a local CLI that packs your coding session into a capsule of Markdown or JSON so work can resume in Cursor, Codex or Claude Code, with no need to explain the project again."
+source_url: "https://github.com/legoambarish/portable-handoff"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPortable Handoff is a local CLI that packs your coding session into a capsule of Markdown or JSON so work can resume in Cursor, Codex or Claude Code, with no need to explain the project again.\n\n## Links\n\n- Repository: <https://github.com/legoambarish/portable-handoff>\n\nLicense: Apache-2.0.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

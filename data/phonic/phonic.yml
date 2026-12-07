@@ -1,0 +1,14 @@
+name: "Phonic"
+description: "Phonic builds speech-to-speech models and a platform for conversational voice agents that sound natural and respond with little delay, aimed at customer-facing use."
+source_url: "https://phonic.ai/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+  - "speech-to-text"
+tags:
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/phonic.ai.ico"
+markdown: "## Overview\n\nPhonic builds speech-to-speech models and a platform for conversational voice agents that sound natural and respond with little delay, aimed at customer-facing use.\n\n## Links\n\n- Website: <https://phonic.ai/>\n\nListed under Voice Assistants & Voice Agents, Customer Support, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

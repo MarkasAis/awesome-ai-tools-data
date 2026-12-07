@@ -1,0 +1,12 @@
+name: "ChatHub"
+description: "ChatHub lets people send one question to several chatbots at once and compare the answers from GPT, Claude and Gemini side by side."
+source_url: "https://chathub.gg/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "llms"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/chathub.gg.ico"
+markdown: "## Overview\n\nChatHub lets people send one question to several chatbots at once and compare the answers from GPT, Claude and Gemini side by side.\n\n## Links\n\n- Website: <https://chathub.gg/>\n\nListed under AI Chatbots, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

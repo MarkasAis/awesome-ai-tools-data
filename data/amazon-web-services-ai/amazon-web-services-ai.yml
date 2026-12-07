@@ -1,0 +1,14 @@
+name: "Amazon Web Services AI"
+description: "AWS AI services that plug into applications for personalized recommendations, contact center upgrades, safety checks and customer engagement, offered through APIs."
+source_url: "https://aws.amazon.com/machine-learning/ai-services"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "ml-platforms"
+tags:
+  - "api"
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Overview\n\nAWS AI services that plug into applications for personalized recommendations, contact center upgrades, safety checks and customer engagement, offered through APIs.\n\n## Links\n\n- Website: <https://aws.amazon.com/machine-learning/ai-services>\n\nListed under Model APIs & Hosting, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

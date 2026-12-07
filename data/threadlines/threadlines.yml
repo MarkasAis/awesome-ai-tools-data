@@ -1,0 +1,15 @@
+name: "Threadlines"
+description: "Threadlines is a free desktop app, open source, for coding agents like Claude Code, Codex and OpenCode, where multiple agents join one conversation and every conversation gets a dedicated Git worktree."
+source_url: "https://www.threadlines.dev/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/threadlines.dev.ico"
+markdown: "## Overview\n\nThreadlines is a free desktop app, open source, for coding agents like Claude Code, Codex and OpenCode, where multiple agents join one conversation and every conversation gets a dedicated Git worktree.\n\n## Links\n\n- Website: <https://www.threadlines.dev/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

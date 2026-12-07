@@ -1,0 +1,12 @@
+name: "CoWriter AI"
+description: "CoWriter is an AI helper for student writing: draft essays and papers, add citations in Harvard, APA or MLA formats, and edit, all in one place."
+source_url: "https://cowriter.ai/"
+featured: false
+category:
+  - "academic-writing"
+  - "writing-assistants"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/cowriter.ai.ico"
+markdown: "## Overview\n\nCoWriter is an AI helper for student writing: draft essays and papers, add citations in Harvard, APA or MLA formats, and edit, all in one place.\n\n## Links\n\n- Website: <https://cowriter.ai/>\n\nListed under Essay & Academic Writing, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

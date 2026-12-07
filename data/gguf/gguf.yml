@@ -1,0 +1,12 @@
+name: "GGUF"
+description: "GPT-Generated Unified Format for storing quantized model weights, designed for CPU inference and consumer hardware. Enables running LLMs on laptops and edge devices with flexible layer offloading to GPU."
+source_url: "https://github.com/ggml-org/ggml"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nGGUF (GPT-Generated Unified Format) is not a quantization technique itself, but a file format for storing quantized models optimized for CPU inference. It's the successor to GGML format and enables running large language models on consumer hardware.\r\n\r\n## Features\r\n\r\n- **CPU-Optimized**: Designed for efficient CPU inference\r\n- **Hybrid Execution**: Offload layers to GPU for acceleration\r\n- **Multiple Quantization Levels**: Q4_K_M, Q5, Q8, and more\r\n- **Memory Efficient**: Runs on laptops with 8-24GB RAM\r\n- **Cross-Platform**: Works on Mac (including Apple Silicon), Windows, Linux\r\n- **Single File Format**: All model data in one portable file\r\n- **Flexible Precision**: Different quantization levels for speed/quality tradeoffs\r\n\r\n## Popular Variants\r\n\r\n- **Q4_K_M**: 4-bit quantization, keeps 92% quality (best for Ollama)\r\n- **Q5_K_M**: 5-bit, better quality with slightly larger size\r\n- **Q8_0**: 8-bit, near full quality\r\n\r\n## Performance\r\n\r\nGGUF Q4_K_M achieves 6.74 perplexity (close to baseline 6.56) while enabling deployment on consumer hardware. Best for CPU deployment and hardware flexibility.\r\n\r\n## Use Cases\r\n\r\n- Running LLMs on laptops and desktops\r\n- Edge deployment without GPU\r\n- Development and testing locally\r\n- Privacy-focused local AI applications\r\n- Offline AI applications\r\n\r\n## Integration\r\n\r\nPrimary format for Ollama, LM Studio, and llama.cpp. Supported by many local LLM tools.\r\n\r\n## Pricing\r\n\r\nFree and open-source format. Many pre-quantized GGUF models available on Hugging Face.\n"
+updated_at: "2026-12-07 19:52"

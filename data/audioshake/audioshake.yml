@@ -1,0 +1,14 @@
+name: "AudioShake"
+description: "AudioShake separates any recording into individual stems such as vocals and instruments, making audio easier to remix, customize and make accessible."
+source_url: "https://audioshake.ai/"
+featured: false
+category:
+  - "audio-editing"
+  - "music-generators"
+  - "podcast-tools"
+tags:
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/audioshake.ai.ico"
+markdown: "## Overview\n\nAudioShake separates any recording into individual stems such as vocals and instruments, making audio easier to remix, customize and make accessible.\n\n## Links\n\n- Website: <https://audioshake.ai/>\n\nListed under Audio Editing & Enhancement, Music Generators, Podcast Tools.\n"
+updated_at: "2026-12-07 19:52"

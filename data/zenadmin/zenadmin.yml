@@ -1,0 +1,13 @@
+name: "ZenAdmin"
+description: "IT asset lifecycle platform for global teams, managing devices and software from purchase to retirement with automation and security in one place."
+source_url: "https://zenadmin.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "devops-cloud"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/zenadmin.ai.ico"
+markdown: "## Overview\n\nIT asset lifecycle platform for global teams, managing devices and software from purchase to retirement with automation and security in one place.\n\n## Links\n\n- Website: <https://zenadmin.ai/>\n\nListed under Workflow Automation, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

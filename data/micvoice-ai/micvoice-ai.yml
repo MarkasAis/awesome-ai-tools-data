@@ -1,0 +1,13 @@
+name: "MicVoice AI"
+description: "MicVoice AI generates realistic speech from text, changes voices, and supports many languages with customizable voices."
+source_url: "https://micvoice.ai/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-changers"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/micvoice.ai.ico"
+markdown: "## Overview\n\nMicVoice AI generates realistic speech from text, changes voices, and supports many languages with customizable voices.\n\n## Links\n\n- Website: <https://micvoice.ai/>\n\nListed under Text to Speech, Voice Changers.\n"
+updated_at: "2026-12-07 19:52"

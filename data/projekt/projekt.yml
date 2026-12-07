@@ -1,0 +1,13 @@
+name: "Projekt"
+description: "Projekt is a visual workspace for design engineers who build with AI coding agents, using your own API keys, a live preview and inline editing. It is currently collecting waitlist signups."
+source_url: "https://getprojekt.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+  - "app-builders"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/getprojekt.com.ico"
+markdown: "## Overview\n\nProjekt is a visual workspace for design engineers who build with AI coding agents, using your own API keys, a live preview and inline editing. It is currently collecting waitlist signups.\n\n## Links\n\n- Website: <https://getprojekt.com/>\n\nListed under Code Assistants, Developer Tools, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

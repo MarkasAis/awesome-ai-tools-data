@@ -1,0 +1,13 @@
+name: "YouArt"
+description: "YouArt generates AI images and videos with many models, templates and workflows, and has a free mode that runs selected models at no credit cost."
+source_url: "https://youart.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "video-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/youart.ai.ico"
+markdown: "## Overview\n\nYouArt generates AI images and videos with many models, templates and workflows, and has a free mode that runs selected models at no credit cost.\n\n## Links\n\n- Website: <https://youart.ai/>\n\nListed under AI Image Generators, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

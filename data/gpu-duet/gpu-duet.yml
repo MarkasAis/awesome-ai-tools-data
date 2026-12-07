@@ -1,0 +1,14 @@
+name: "gpu-duet"
+description: "gpu-duet runs local LLM + voice-cloning TTS on one 8 GB GPU. It runs Qwen3-TTS 1.7B on a patched C++ engine next to a llama.cpp LLM, with the LLM pausing after each sentence until TTS synthesis completes. Apache-2.0 licensed."
+source_url: "https://github.com/korexil/gpu-duet"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "local"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\ngpu-duet runs a local LLM plus voice-cloning TTS on a single 8 GB GPU, using Qwen3-TTS 1.7B on a patched C++ engine alongside llama.cpp.\r\n\r\n## License\r\n\r\nApache-2.0\r\n\r\n## Deployment\r\n\r\nSelf-hosted, local HTTP service\r\n\r\n## Repository\r\n\r\nhttps://github.com/korexil/gpu-duet\n"
+updated_at: "2026-12-07 19:52"

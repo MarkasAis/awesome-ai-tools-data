@@ -1,0 +1,13 @@
+name: "Blainy"
+description: "Blainy is an academic writing assistant for producing research papers, with citation support and the ability to chat with PDFs."
+source_url: "https://blainy.com/"
+featured: false
+category:
+  - "academic-writing"
+  - "research-tools"
+  - "pdf-tools"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/blainy.com.ico"
+markdown: "## Overview\n\nBlainy is an academic writing assistant for producing research papers, with citation support and the ability to chat with PDFs.\n\n## Links\n\n- Website: <https://blainy.com/>\n\nListed under Essay & Academic Writing, Research Tools, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

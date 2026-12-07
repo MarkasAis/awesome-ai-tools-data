@@ -1,0 +1,13 @@
+name: "Slite"
+description: "Slite plugs into the tools where work gets done and keeps a company knowledge base current, so teams and their AI get reliable answers."
+source_url: "https://slite.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "team-collaboration"
+  - "document-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/slite.com.ico"
+markdown: "## Overview\n\nSlite plugs into the tools where work gets done and keeps a company knowledge base current, so teams and their AI get reliable answers.\n\n## Links\n\n- Website: <https://slite.com/>\n\nListed under Knowledge Bases, Team Collaboration, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Seasalt.ai"
+description: "Seasalt.ai builds conversation tools with voice recognition, language understanding and live meeting insights for contact centers and teams."
+source_url: "https://seasalt.ai/"
+featured: false
+category:
+  - "speech-to-text"
+  - "customer-support"
+  - "meeting-assistants"
+tags:
+  - "enterprise"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/seasalt.ai.ico"
+markdown: "## Overview\n\nSeasalt.ai builds conversation tools with voice recognition, language understanding and live meeting insights for contact centers and teams.\n\n## Links\n\n- Website: <https://seasalt.ai/>\n\nListed under Speech to Text, Customer Support, Meeting Assistants.\n"
+updated_at: "2026-12-07 19:52"

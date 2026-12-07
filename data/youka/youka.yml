@@ -1,0 +1,13 @@
+name: "Youka"
+description: "Youka makes karaoke and lyric clips from any song by syncing lyrics, removing vocals and producing a finished MP4."
+source_url: "https://youka.io/"
+featured: false
+category:
+  - "audio-editing"
+  - "captions-subtitles"
+  - "fun-tools"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/youka.io.ico"
+markdown: "## Overview\n\nYouka makes karaoke and lyric clips from any song by syncing lyrics, removing vocals and producing a finished MP4.\n\n## Links\n\n- Website: <https://youka.io/>\n\nListed under Audio Editing & Enhancement, Captions & Subtitles, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

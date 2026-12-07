@@ -1,0 +1,13 @@
+name: "EbSynth"
+description: "EbSynth is VFX software that spreads the look of one hand-edited frame across a whole video clip, useful for retouching, rotoscoping and stylizing footage."
+source_url: "https://ebsynth.com/"
+featured: false
+category:
+  - "video-to-video"
+  - "video-editors"
+tags:
+  - "desktop-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/ebsynth.com.ico"
+markdown: "## Overview\n\nEbSynth is VFX software that spreads the look of one hand-edited frame across a whole video clip, useful for retouching, rotoscoping and stylizing footage.\n\n## Links\n\n- Website: <https://ebsynth.com/>\n\nListed under Video to Video, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

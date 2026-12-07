@@ -1,0 +1,15 @@
+name: "Verdent"
+description: "Verdent coordinates several coding agents running side by side. It adds a planning mode, your own API keys, a low-cost mode and review of code, in VS Code, JetBrains and desktop apps."
+source_url: "https://verdent.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "code-review"
+  - "developer-tools"
+tags:
+  - "plugin"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/verdent.ai.ico"
+markdown: "## Overview\n\nVerdent coordinates several coding agents running side by side. It adds a planning mode, your own API keys, a low-cost mode and review of code, in VS Code, JetBrains and desktop apps.\n\n## Links\n\n- Website: <https://verdent.ai/>\n\nListed under Code Assistants, Code Review, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

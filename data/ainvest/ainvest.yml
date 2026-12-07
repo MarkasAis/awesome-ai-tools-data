@@ -1,0 +1,11 @@
+name: "AInvest"
+description: "AInvest is an investing platform that combines AI stock analysis, live market updates and portfolio tracking for traders."
+source_url: "https://ainvest.com/"
+featured: false
+category:
+  - "investing-trading"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/ainvest.com.ico"
+markdown: "## Overview\n\nAInvest is an investing platform that combines AI stock analysis, live market updates and portfolio tracking for traders.\n\n## Links\n\n- Website: <https://ainvest.com/>\n\nListed under Investing & Trading.\n"
+updated_at: "2026-12-07 19:52"

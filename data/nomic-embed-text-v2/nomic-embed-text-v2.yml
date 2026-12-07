@@ -1,0 +1,12 @@
+name: "Nomic Embed Text V2"
+description: "Nomic Embed Text V2 is a multilingual embedding model from Nomic AI, the first to use a Mixture-of-Experts design for text embeddings. It covers about 100 languages with 475M total parameters."
+source_url: "https://huggingface.co/nomic-ai/nomic-embed-text-v2"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nNomic Embed Text V2 is a multilingual embedding model from Nomic AI and the first to use a Mixture-of-Experts (MoE) architecture for text embeddings. Trained on 1.6 billion contrastive pairs from mC4 and multilingual CC News across approximately 100 languages, it is designed for semantic search, RAG, and recommendation tasks.\r\n\r\n## Architecture\r\n\r\n- **Mixture-of-Experts (MoE)**: Alternating MoE layers with 8 experts and top-2 routing, activating only 305M out of 475M total parameters during inference\r\n- **Dynamic routing**: Input is dynamically routed to only a subset of total parameters for optimal balance between performance and efficiency\r\n\r\n## Features\r\n\r\n- **Multilingual coverage**: Trained on ~100 languages from mC4 and multilingual CC News\r\n- **High benchmark performance**: Strong results on BEIR and MIRACL benchmarks, competitive with models twice its size\r\n- **Matryoshka Representation Learning**: Supports truncation from 768 to 256 dimensions while maintaining embedding quality\r\n- **Fully open-source**: Pre-training and fine-tuning datasets, training code, and model weights are all open-sourced\r\n\r\n## Usage Considerations\r\n\r\n- Use structured input formats like `search_document: <text>` or `search_query: <text>` for optimal performance\r\n- Maximum input length of 512 tokens\r\n- Performance may vary across different languages, especially low-resource ones\r\n\r\n## Deployment\r\n\r\n- Available on Hugging Face\r\n- Pre-training and fine-tuning code is open-source for customization\r\n- Can be deployed with BentoML for scalable API serving\n"
+updated_at: "2026-12-07 19:52"

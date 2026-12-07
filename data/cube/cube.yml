@@ -1,0 +1,15 @@
+name: "Cube"
+description: "Cube helps data engineers and application developers access data from modern data stores, organize it into consistent definitions, and deliver it to every application. The fastest way to use Cube is with Cube Cloud, which has a free tier limited to 1,000 queries per day."
+source_url: "https://cube.dev/"
+featured: false
+category:
+  - "data-analysis"
+  - "marketing-analytics"
+  - "sql-database"
+tags:
+  - "api"
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/cube.dev.ico"
+markdown: "## Overview\r\n\r\nCube helps data engineers and application developers access data from modern data stores.\r\n\r\n## Features\r\n\r\n- Access data from modern data stores\r\n- Organize data into consistent definitions\r\n- Deliver data to every application\r\n- Cube Cloud free tier: 1,000 queries per day\r\n\r\n## Pricing\r\n\r\nCube Cloud free tier limited to 1,000 queries per day.\n"
+updated_at: "2026-12-07 19:52"

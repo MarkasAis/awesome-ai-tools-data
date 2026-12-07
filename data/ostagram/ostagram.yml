@@ -1,0 +1,12 @@
+name: "Ostagram"
+description: "Ostagram is a platform for image style transfer, applying the look of one picture to another."
+source_url: "https://www.ostagram.me/"
+featured: false
+category:
+  - "art-generators"
+  - "image-to-image"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/ostagram.me.ico"
+markdown: "## Overview\n\nOstagram is a platform for image style transfer, applying the look of one picture to another.\n\n## Links\n\n- Website: <https://www.ostagram.me/>\n\nListed under AI Art Generators, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Amazon Q"
+description: "Amazon Q is an AWS assistant for developers and teams that answers questions, writes and debugs code, and automates tasks in AWS environments."
+source_url: "https://aws.amazon.com/q"
+featured: false
+category:
+  - "code-assistants"
+  - "devops-cloud"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Overview\n\nAmazon Q is an AWS assistant for developers and teams that answers questions, writes and debugs code, and automates tasks in AWS environments.\n\n## Links\n\n- Website: <https://aws.amazon.com/q>\n\nListed under Code Assistants, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

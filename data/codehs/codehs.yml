@@ -1,0 +1,12 @@
+name: "CodeHS"
+description: "CodeHS gives K-12 schools a computer science platform with curriculum, an in-browser editor, grading tools and teacher training, including AI and digital literacy."
+source_url: "https://codehs.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/codehs.com.ico"
+markdown: "## Overview\n\nCodeHS gives K-12 schools a computer science platform with curriculum, an in-browser editor, grading tools and teacher training, including AI and digital literacy.\n\n## Links\n\n- Website: <https://codehs.com/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

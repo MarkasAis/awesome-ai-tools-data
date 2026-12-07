@@ -1,0 +1,12 @@
+name: "Butterfree"
+description: "Butterfree is an open-source Python tool from QuintoAndar for building feature stores that prepare data for machine learning."
+source_url: "https://github.com/quintoandar/butterfree"
+featured: false
+category:
+  - "ml-platforms"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nButterfree is an open-source Python tool from QuintoAndar for building feature stores that prepare data for machine learning.\n\n## Links\n\n- Repository: <https://github.com/quintoandar/butterfree>\n\nLicense: Apache-2.0.\n\nListed under ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

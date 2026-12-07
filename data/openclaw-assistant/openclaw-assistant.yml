@@ -1,0 +1,12 @@
+name: "OpenClaw Assistant"
+description: "A hosted AI helper for small businesses that carries out tasks without supervision, such as answering calls, sending emails, writing reports and making bookings, day and night."
+source_url: "https://openclawapp.netlify.app/assistant"
+featured: false
+category:
+  - "personal-assistants"
+  - "workflow-automation"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/openclawapp.netlify.app.ico"
+markdown: "## Overview\n\nA hosted AI helper for small businesses that carries out tasks without supervision, such as answering calls, sending emails, writing reports and making bookings, day and night.\n\n## Links\n\n- Website: <https://openclawapp.netlify.app/assistant>\n\nListed under Personal Assistants, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

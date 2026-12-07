@@ -1,0 +1,12 @@
+name: "Gretel"
+description: "Gretel's synthetic data tools now appear under NVIDIA NeMo, where developers build pipelines that produce data for conversational AI, benchmarks and agent workflows."
+source_url: "https://www.nvidia.com/en-us/use-cases/synthetic-data-generation-for-agentic-ai"
+featured: false
+category:
+  - "data-analysis"
+  - "ml-platforms"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/nvidia.com.ico"
+markdown: "## Overview\n\nGretel's synthetic data tools now appear under NVIDIA NeMo, where developers build pipelines that produce data for conversational AI, benchmarks and agent workflows.\n\n## Links\n\n- Website: <https://www.nvidia.com/en-us/use-cases/synthetic-data-generation-for-agentic-ai>\n\nListed under Data Analysis & BI, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

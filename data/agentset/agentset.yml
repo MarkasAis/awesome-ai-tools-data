@@ -1,0 +1,13 @@
+name: "Agentset"
+description: "Agentset lets developers create and evaluate retrieval-augmented chat and search apps over their own data, as open source software with production-grade RAG set up in minutes."
+source_url: "https://agentset.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/agentset.ai.ico"
+markdown: "## Overview\n\nAgentset lets developers create and evaluate retrieval-augmented chat and search apps over their own data, as open source software with production-grade RAG set up in minutes.\n\n## Links\n\n- Website: <https://agentset.ai/>\n\nListed under Agent Builders & Frameworks, Vector Databases & Search.\n"
+updated_at: "2026-12-07 19:52"

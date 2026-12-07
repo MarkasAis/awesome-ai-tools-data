@@ -1,0 +1,14 @@
+name: "PyGPT"
+description: "PyGPT is a personal AI assistant that runs on Windows, Linux and macOS, offering chat, vision, agents, RAG, tools, MCP, voice control and image or video generation, plus Ollama support. Open source."
+source_url: "https://pygpt.net/"
+featured: false
+category:
+  - "local-ai"
+  - "personal-assistants"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/pygpt.net.ico"
+markdown: "## Overview\n\nPyGPT is a personal AI assistant that runs on Windows, Linux and macOS, offering chat, vision, agents, RAG, tools, MCP, voice control and image or video generation, plus Ollama support. Open source.\n\n## Links\n\n- Website: <https://pygpt.net/>\n\nListed under Local AI, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

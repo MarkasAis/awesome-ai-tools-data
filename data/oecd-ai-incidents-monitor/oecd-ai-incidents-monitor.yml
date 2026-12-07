@@ -1,0 +1,11 @@
+name: "OECD AI Incidents Monitor"
+description: "The OECD AI Incidents Monitor tracks AI incidents globally, providing data and analysis on AI-related harms and risks to support policy and governance decisions."
+source_url: "https://oecd.ai/en/incidents"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/oecd.ai.ico"
+markdown: "## Overview\r\n\r\nThe OECD AI Incidents Monitor tracks AI incidents globally, providing data and analysis on AI-related harms and risks to support policy and governance decisions.\r\n\r\n## Features\r\n\r\n- Global AI incident tracking\r\n- Data and analysis on AI harms\r\n- Support for policy and governance decisions\r\n\r\n## Pricing\r\n\r\nFree access.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Delta"
+description: "Delta is a code hosting service made for agents, where developers and their coding agents work in shared live threads and each code change links back to the discussion behind it."
+source_url: "https://delta.dev/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+  - "team-collaboration"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/delta.dev.ico"
+markdown: "## Overview\n\nDelta is a code hosting service made for agents, where developers and their coding agents work in shared live threads and each code change links back to the discussion behind it.\n\n## Links\n\n- Website: <https://delta.dev/>\n\nListed under Developer Tools, Code Assistants, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

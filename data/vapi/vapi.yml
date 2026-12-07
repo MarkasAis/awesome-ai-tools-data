@@ -1,0 +1,14 @@
+name: "Vapi"
+description: "Vapi is a developer platform for building, testing, and deploying voice AI agents. It provides APIs for low-latency voice conversations and phone number provisioning. Usage is billed per minute."
+source_url: "https://vapi.ai/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+  - "text-to-speech"
+tags:
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/vapi.ai.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://vapi.ai/>\n"
+updated_at: "2026-12-07 19:52"

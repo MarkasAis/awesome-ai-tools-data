@@ -1,0 +1,14 @@
+name: "Typesense"
+description: "Blazing fast, typo-tolerant search engine optimized for developer happiness and ease of use. Open source under the GPL-3.0 license."
+source_url: "https://typesense.org/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "vector-databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/typesense.org.ico"
+markdown: "# Typesense\r\n\r\nTypesense is a blazing fast, typo-tolerant search engine optimized for developer happiness and ease of use.\r\n\r\n## Deployment\r\n\r\nSupports C++, Docker, Kubernetes, deb deployment.\r\n\r\n## License\r\n\r\nGPL-3.0 License.\r\n\r\n## Repository\r\n\r\nSource code available on GitHub.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "ExamAI"
+description: "ExamAI is a learning management system for schools and universities, handling courses, lessons, exams, results and diplomas, and AI grading of both handwritten and online answer scripts."
+source_url: "https://quino.ai/"
+featured: false
+category:
+  - "learning-assistants"
+  - "quizzes-flashcards"
+tags:
+  - "enterprise"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/quino.ai.ico"
+markdown: "## Overview\n\nExamAI is a learning management system for schools and universities, handling courses, lessons, exams, results and diplomas, and AI grading of both handwritten and online answer scripts.\n\n## Links\n\n- Website: <https://quino.ai/>\n\nListed under Learning Assistants, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

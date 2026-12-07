@@ -1,0 +1,13 @@
+name: "MTailor"
+description: "MTailor makes custom-fitted clothing, taking your body measurements with a smartphone so garments are cut to your size."
+source_url: "https://mtailor.com/"
+featured: false
+category:
+  - "fashion-try-on"
+  - "image-recognition"
+tags:
+  - "mobile-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/mtailor.com.ico"
+markdown: "## Overview\n\nMTailor makes custom-fitted clothing, taking your body measurements with a smartphone so garments are cut to your size.\n\n## Links\n\n- Website: <https://mtailor.com/>\n\nListed under Fashion & Virtual Try-On, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

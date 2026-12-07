@@ -1,0 +1,12 @@
+name: "SpotScribe"
+description: "Pulls full transcripts from Spotify podcast episodes, writes AI summaries, lets you chat with an episode, and offers copy or download of the text."
+source_url: "https://spotscribe.io/"
+featured: false
+category:
+  - "transcription"
+  - "summarizers"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/spotscribe.io.ico"
+markdown: "## Overview\n\nPulls full transcripts from Spotify podcast episodes, writes AI summaries, lets you chat with an episode, and offers copy or download of the text.\n\n## Links\n\n- Website: <https://spotscribe.io/>\n\nListed under Transcription, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

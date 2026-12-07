@@ -1,0 +1,12 @@
+name: "Sourcely"
+description: "Paste in text, an essay or a paper and Sourcely finds matching academic sources, summarizes them and helps you cite."
+source_url: "https://sourcely.net/"
+featured: false
+category:
+  - "research-tools"
+  - "academic-writing"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/sourcely.net.ico"
+markdown: "## Overview\n\nPaste in text, an essay or a paper and Sourcely finds matching academic sources, summarizes them and helps you cite.\n\n## Links\n\n- Website: <https://sourcely.net/>\n\nListed under Research Tools, Essay & Academic Writing.\n"
+updated_at: "2026-12-07 19:52"

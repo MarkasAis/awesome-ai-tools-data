@@ -1,0 +1,14 @@
+name: "Melaya SDKs"
+description: "Melaya SDKs are official open-source libraries in nine languages for integrating apps with Melaya's agent platform, covering sign-in, agents, pipelines, evaluations and control of devices."
+source_url: "https://github.com/melaya-labs/melaya"
+featured: false
+category:
+  - "agent-builders"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMelaya SDKs are official open-source libraries in nine languages for integrating apps with Melaya's agent platform, covering sign-in, agents, pipelines, evaluations and control of devices.\n\n## Links\n\n- Repository: <https://github.com/melaya-labs/melaya>\n\nListed under Agent Builders & Frameworks, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

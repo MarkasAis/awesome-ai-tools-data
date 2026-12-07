@@ -1,0 +1,13 @@
+name: "Zread"
+description: "Zread reads GitHub repositories and writes structured documentation, project insights and API guides in a single click."
+source_url: "https://zread.ai/"
+featured: false
+category:
+  - "api-docs"
+  - "developer-tools"
+  - "knowledge-management"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/zread.ai.ico"
+markdown: "## Overview\n\nZread reads GitHub repositories and writes structured documentation, project insights and API guides in a single click.\n\n## Links\n\n- Website: <https://zread.ai/>\n\nListed under API Design & Documentation, Developer Tools, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

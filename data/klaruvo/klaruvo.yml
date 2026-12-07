@@ -1,0 +1,14 @@
+name: "Klaruvo"
+description: "Klaruvo is a desktop image editor that runs fully offline, removing watermarks, objects and clutter, cutting out subjects and upscaling, with batch processing."
+source_url: "https://www.powersoftware.app/en-US/product/detail/klaruvo"
+featured: false
+category:
+  - "photo-editors"
+  - "background-removers"
+tags:
+  - "desktop-app"
+  - "local"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/powersoftware.app.ico"
+markdown: "## Overview\n\nKlaruvo is a desktop image editor that runs fully offline, removing watermarks, objects and clutter, cutting out subjects and upscaling, with batch processing.\n\n## Links\n\n- Website: <https://www.powersoftware.app/en-US/product/detail/klaruvo>\n\nListed under AI Photo Editors, Background Removers.\n"
+updated_at: "2026-12-07 19:52"

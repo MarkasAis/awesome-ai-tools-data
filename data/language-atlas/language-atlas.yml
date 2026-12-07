@@ -1,0 +1,13 @@
+name: "Language Atlas"
+description: "Language Atlas teaches French and Spanish for free through structured courses, flashcards and adaptive lessons, built around thirty minutes of study a day."
+source_url: "https://languageatlas.com/"
+featured: false
+category:
+  - "language-learning"
+  - "courses-tutorials"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/languageatlas.com.ico"
+markdown: "## Overview\n\nLanguage Atlas teaches French and Spanish for free through structured courses, flashcards and adaptive lessons, built around thirty minutes of study a day.\n\n## Links\n\n- Website: <https://languageatlas.com/>\n\nListed under Language Learning, Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

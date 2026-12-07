@@ -1,0 +1,13 @@
+name: "JetBrains AI"
+description: "JetBrains makes developer IDEs such as IntelliJ IDEA, with built-in AI that assists with completing and analyzing code, and an agent-based way to build software."
+source_url: "https://jetbrains.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/jetbrains.com.ico"
+markdown: "## Overview\n\nJetBrains makes developer IDEs such as IntelliJ IDEA, with built-in AI that assists with completing and analyzing code, and an agent-based way to build software.\n\n## Links\n\n- Website: <https://jetbrains.com/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

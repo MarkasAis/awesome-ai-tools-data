@@ -1,0 +1,12 @@
+name: "TLDR This"
+description: "TLDR This shortens long articles and texts into clear summaries, extracts metadata, and offers a clutter-free reading view."
+source_url: "https://tldrthis.com/"
+featured: false
+category:
+  - "summarizers"
+  - "research-tools"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/tldrthis.com.ico"
+markdown: "## Overview\n\nTLDR This shortens long articles and texts into clear summaries, extracts metadata, and offers a clutter-free reading view.\n\n## Links\n\n- Website: <https://tldrthis.com/>\n\nListed under Summarizers, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

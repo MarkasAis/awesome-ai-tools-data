@@ -1,0 +1,15 @@
+name: "ComfyUI"
+description: "ComfyUI is a node-based interface and backend for building and running diffusion model workflows, with local inference."
+source_url: "https://github.com/Comfy-Org/ComfyUI"
+featured: false
+category:
+  - "image-generators"
+  - "local-ai"
+tags:
+  - "open-source"
+  - "local"
+  - "api"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nComfyUI is a node-based interface and backend for building and running diffusion model workflows, with local inference.\n\n## Links\n\n- Repository: <https://github.com/Comfy-Org/ComfyUI>\n\nLicense: GPL-3.0.\n\nListed under AI Image Generators, Local AI.\n"
+updated_at: "2026-12-07 19:52"

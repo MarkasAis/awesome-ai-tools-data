@@ -1,0 +1,14 @@
+name: "Warmwind"
+description: "Warmwind runs AI workers that operate existing business software and older systems through mouse and keyboard, so companies can automate office routines even when no API exists."
+source_url: "https://warmwind.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+  - "productivity-tools"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/warmwind.com.ico"
+markdown: "## Overview\n\nWarmwind runs AI workers that operate existing business software and older systems through mouse and keyboard, so companies can automate office routines even when no API exists.\n\n## Links\n\n- Website: <https://warmwind.com/>\n\nListed under Agent Builders & Frameworks, Workflow Automation, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

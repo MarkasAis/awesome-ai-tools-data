@@ -1,0 +1,14 @@
+name: "Spacely AI"
+description: "Spacely AI redesigns rooms and homes, producing photorealistic renders in a chosen style. It is free to try and needs no credit card."
+source_url: "https://spacely.ai/"
+featured: false
+category:
+  - "interior-architecture"
+  - "image-to-image"
+  - "design-assistants"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/spacely.ai.ico"
+markdown: "## Overview\n\nSpacely AI redesigns rooms and homes, producing photorealistic renders in a chosen style. It is free to try and needs no credit card.\n\n## Links\n\n- Website: <https://spacely.ai/>\n\nListed under Interior & Architecture, Image to Image, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "SciSummary"
+description: "SciSummary uses AI to shrink academic papers and similar scientific writing into short summaries for researchers and students, and it also doubles as a reference and document manager."
+source_url: "https://scisummary.com/"
+featured: false
+category:
+  - "summarizers"
+  - "research-tools"
+  - "academic-writing"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/scisummary.com.ico"
+markdown: "## Overview\n\nSciSummary uses AI to shrink academic papers and similar scientific writing into short summaries for researchers and students, and it also doubles as a reference and document manager.\n\n## Links\n\n- Website: <https://scisummary.com/>\n\nListed under Summarizers, Research Tools, Essay & Academic Writing.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "dotdog"
+description: "With dotdog, developers describe software in .dog spec files, compile them into .dag graphs, verify completeness and detect drift, then query the graphs through an MCP server."
+source_url: "https://github.com/specdog/dotdog"
+featured: false
+category:
+  - "developer-tools"
+  - "api-docs"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nWith dotdog, developers describe software in .dog spec files, compile them into .dag graphs, verify completeness and detect drift, then query the graphs through an MCP server.\n\n## Links\n\n- Repository: <https://github.com/specdog/dotdog>\n\nLicense: MIT.\n\nListed under Developer Tools, API Design & Documentation.\n"
+updated_at: "2026-12-07 19:52"

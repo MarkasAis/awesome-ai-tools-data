@@ -1,0 +1,15 @@
+name: "Onyx"
+description: "Onyx is open-source enterprise software that connects to your team's knowledge, giving people and agents full context for research, content work and automation."
+source_url: "https://onyx.app/"
+featured: false
+category:
+  - "knowledge-management"
+  - "ai-search-engines"
+  - "workflow-automation"
+tags:
+  - "open-source"
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/onyx.app.ico"
+markdown: "## Overview\n\nOnyx is open-source enterprise software that connects to your team's knowledge, giving people and agents full context for research, content work and automation.\n\n## Links\n\n- Website: <https://onyx.app/>\n\nListed under Knowledge Bases, AI Search Engines, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

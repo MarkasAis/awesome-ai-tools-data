@@ -1,0 +1,14 @@
+name: "AICamp"
+description: "AICamp is a shared AI workspace for teams: members share prompts, create agents tailored to their work and use several top LLMs in a single secure place, kept simple compared with enterprise tools."
+source_url: "https://aicamp.so/"
+featured: false
+category:
+  - "team-collaboration"
+  - "ai-chatbots"
+  - "prompt-tools"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/aicamp.so.ico"
+markdown: "## Overview\n\nAICamp is a shared AI workspace for teams: members share prompts, create agents tailored to their work and use several top LLMs in a single secure place, kept simple compared with enterprise tools.\n\n## Links\n\n- Website: <https://aicamp.so/>\n\nListed under Team Collaboration, AI Chatbots, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

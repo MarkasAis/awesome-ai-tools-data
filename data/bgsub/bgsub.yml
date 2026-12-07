@@ -1,0 +1,13 @@
+name: "BgSub"
+description: "Web app that cuts out or swaps the background of an image automatically, working in the browser so nothing needs to be uploaded."
+source_url: "https://bgsub.cn/"
+featured: false
+category:
+  - "background-removers"
+  - "background-generators"
+tags:
+  - "privacy-focused"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/bgsub.cn.ico"
+markdown: "## Overview\n\nWeb app that cuts out or swaps the background of an image automatically, working in the browser so nothing needs to be uploaded.\n\n## Links\n\n- Website: <https://bgsub.cn/>\n\nListed under Background Removers, Background Generators.\n"
+updated_at: "2026-12-07 19:52"

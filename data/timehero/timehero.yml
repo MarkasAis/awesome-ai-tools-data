@@ -1,0 +1,13 @@
+name: "TimeHero"
+description: "TimeHero is an AI planner that fits your tasks and projects into free time on your calendar, weighing priorities, and shifts them as plans change."
+source_url: "https://timehero.com/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "project-management"
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/timehero.com.ico"
+markdown: "## Overview\n\nTimeHero is an AI planner that fits your tasks and projects into free time on your calendar, weighing priorities, and shifts them as plans change.\n\n## Links\n\n- Website: <https://timehero.com/>\n\nListed under Calendar & Scheduling, Project Management, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

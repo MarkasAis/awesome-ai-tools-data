@@ -1,0 +1,15 @@
+name: "ElectroNeek"
+description: "ElectroNeek offers cloud AI workflows and agents, plus page-priced document processing and RPA bots for legacy systems such as AS/400 and Citrix."
+source_url: "https://electroneek.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "document-extraction"
+  - "no-code-low-code"
+tags:
+  - "self-hosted"
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/electroneek.com.ico"
+markdown: "## Overview\n\nElectroNeek offers cloud AI workflows and agents, plus page-priced document processing and RPA bots for legacy systems such as AS/400 and Citrix.\n\n## Links\n\n- Website: <https://electroneek.com/>\n\nListed under Workflow Automation, Document Extraction, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Ludex"
+description: "Ludex is a scanner app for sports and trading cards: take a photo, identify the card and see its estimated value straight away."
+source_url: "https://ludex.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "ecommerce"
+tags:
+  - "mobile-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/ludex.com.ico"
+markdown: "## Overview\n\nLudex is a scanner app for sports and trading cards: take a photo, identify the card and see its estimated value straight away.\n\n## Links\n\n- Website: <https://ludex.com/>\n\nListed under Image Recognition & Vision, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

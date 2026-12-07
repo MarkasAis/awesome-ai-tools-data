@@ -1,0 +1,12 @@
+name: "Autofaiss"
+description: "Automatic index selection and tuning library for FAISS that selects optimal KNN index configurations to maximize recall given memory and query speed constraints, eliminating manual hyperparameter tuning."
+source_url: "https://github.com/criteo/autofaiss"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nAutofaiss is a Python library developed by Criteo that automatically creates FAISS KNN indices with optimal similarity search parameters. It wraps the FAISS library and automatically tunes the best KNN index to maximize recall given RAM and query speed constraints.\r\n\r\n## Key Features\r\n\r\n- **Automatic Index Building**: Creates optimal indices based on memory and speed constraints\r\n- **Hyperparameter Tuning**: Automatically sets hyperparameters to optimize the trade-off between recall and search time\r\n- **Distributed Processing**: Supports building indices in parallel using PySpark\r\n- **Index Scoring**: Provides metrics like recall and query speed evaluation\r\n- **Performance**: Can automatically build large-scale indices (200 million vectors, 1TB) in 3 hours using low memory (15 GB) with millisecond latency (10ms)\r\n\r\n## Problem Solved\r\n\r\nFAISS offers hundreds of algorithm combinations with up to 6 hyperparameters per index type. Autofaiss eliminates the need to manually select and tune these parameters by automatically finding the optimal configuration for your specific requirements.\r\n\r\n## Installation\r\n\r\nAvailable via pip:\r\n```\r\npip install autofaiss\r\n```\r\n\r\n## Use Cases\r\n\r\n- Large-scale similarity search optimization\r\n- Automatic index tuning for production deployments\r\n- Distributed vector index creation\r\n- Memory-constrained vector search applications\n"
+updated_at: "2026-12-07 19:52"

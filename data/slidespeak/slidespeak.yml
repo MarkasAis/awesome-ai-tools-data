@@ -1,0 +1,13 @@
+name: "SlideSpeak"
+description: "SlideSpeak creates PowerPoint presentations from ideas or documents and exports editable .pptx files. Free to try."
+source_url: "https://slidespeak.co/"
+featured: false
+category:
+  - "presentations"
+  - "summarizers"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/slidespeak.co.ico"
+markdown: "## Overview\n\nSlideSpeak creates PowerPoint presentations from ideas or documents and exports editable .pptx files. Free to try.\n\n## Links\n\n- Website: <https://slidespeak.co/>\n\nListed under Presentation Makers, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

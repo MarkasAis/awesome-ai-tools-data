@@ -1,0 +1,11 @@
+name: "YiIotCloud"
+description: "A cloud video service with smart surveillance features, serving both businesses and home users."
+source_url: "https://yiiotcloud.com/"
+featured: false
+category:
+  - "image-recognition"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/yiiotcloud.com.ico"
+markdown: "## Overview\n\nA cloud video service with smart surveillance features, serving both businesses and home users.\n\n## Links\n\n- Website: <https://yiiotcloud.com/>\n\nListed under Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

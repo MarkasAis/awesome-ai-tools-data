@@ -1,0 +1,13 @@
+name: "Polyglotta"
+description: "Polyglotta is a multilingual translator app for curious people who work across languages."
+source_url: "https://polyglotta.app/"
+featured: false
+category:
+  - "translation"
+  - "language-learning"
+tags:
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/polyglotta.app.ico"
+markdown: "## Overview\n\nPolyglotta is a multilingual translator app for curious people who work across languages.\n\n## Links\n\n- Website: <https://polyglotta.app/>\n\nListed under Translation, Language Learning.\n"
+updated_at: "2026-12-07 19:52"

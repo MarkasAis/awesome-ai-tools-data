@@ -1,0 +1,13 @@
+name: "Vue.ai"
+description: "Vue.ai is an enterprise AI platform for retailers, covering product handling, personalization and the shopping experience across e-commerce operations."
+source_url: "https://vue.ai/"
+featured: false
+category:
+  - "ecommerce"
+  - "image-recognition"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/vue.ai.ico"
+markdown: "## Overview\n\nVue.ai is an enterprise AI platform for retailers, covering product handling, personalization and the shopping experience across e-commerce operations.\n\n## Links\n\n- Website: <https://vue.ai/>\n\nListed under E-commerce, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

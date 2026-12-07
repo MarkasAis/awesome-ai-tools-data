@@ -1,0 +1,14 @@
+name: "UniFab AI Video Enhancer"
+description: "UniFab improves video and audio with upscaling to 16K, HDR conversion and noise reduction, and includes a converter and editor for many formats."
+source_url: "https://unifab.ai/"
+featured: false
+category:
+  - "video-enhancers"
+  - "audio-editing"
+  - "video-editors"
+tags:
+  - "desktop-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/unifab.ai.ico"
+markdown: "## Overview\n\nUniFab improves video and audio with upscaling to 16K, HDR conversion and noise reduction, and includes a converter and editor for many formats.\n\n## Links\n\n- Website: <https://unifab.ai/>\n\nListed under Video Enhancers, Audio Editing & Enhancement, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "AIScan"
+description: "AI visibility auditing for websites with 18 pay-per-use x402"
+source_url: "https://getaiscan.app/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/getaiscan.app.ico"
+markdown: "## Overview\r\n\r\nAIScan is an AI visibility auditing platform for websites, offering 18 pay-per-use x402 capabilities on Base. It measures AI answer visibility, agent readiness, and provides fix packs and llms.txt/mcp.json generation.\r\n\r\n## Features\r\n\r\n- AI visibility auditing for websites\r\n- 18 pay-per-use x402 capabilities on Base\r\n- Pricing: 0.06-3.50 USDC\r\n- 4 scores: AEO, GEO, Agent Readiness, MCP Readiness (only scanner that checks MCP)\r\n- Brand visibility measurement across 30 AI answers\r\n- Mention rate, share of voice metrics\r\n- Fix packs for optimization\r\n- llms.txt and mcp.json generation\r\n- A2A agent card\r\n- Free discovery at /api/agent/index\r\n- No API keys, no signup\r\n- OpenAPI specification available\r\n\r\n## Pricing\r\n\r\n- 0.06-3.50 USDC per capability on Base\r\n\r\n## Deployment\r\n\r\nCloud-hosted at getaiscan.app\r\n\r\n## Integrations\r\n\r\n- x402 payment protocol\r\n- Base mainnet USDC\r\n- A2A agent card\r\n- OpenAPI\r\n- llms.txt/mcp.json generation\n"
+updated_at: "2026-12-07 19:52"

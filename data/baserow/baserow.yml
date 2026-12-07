@@ -1,0 +1,16 @@
+name: "Baserow"
+description: "Baserow is an open source no-code database and app builder. Teams can generate apps with a prompt, automate work and set AI agents loose with permissions they control, in the cloud or self-hosted."
+source_url: "https://baserow.io/"
+featured: false
+category:
+  - "no-code-low-code"
+  - "app-builders"
+  - "workflow-automation"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/baserow.io.ico"
+markdown: "## Overview\n\nBaserow is an open source no-code database and app builder. Teams can generate apps with a prompt, automate work and set AI agents loose with permissions they control, in the cloud or self-hosted.\n\n## Links\n\n- Website: <https://baserow.io/>\n\nListed under No-Code & Low-Code, AI App Builders, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

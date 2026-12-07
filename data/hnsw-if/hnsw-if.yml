@@ -1,0 +1,11 @@
+name: "HNSW-IF"
+description: "Hybrid billion-scale vector search method combining HNSW with inverted file indexes, enabling cost-efficient search by keeping centroids in memory while storing vectors on disk."
+source_url: "https://blog.vespa.ai/vespa-hybrid-billion-scale-vector-search"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/blog.vespa.ai.ico"
+markdown: "## Overview\r\n\r\nHNSW-IF (Hierarchical Navigable Small World - Inverted File) is Vespa's cost-efficient hybrid method for approximate nearest neighbor search, combining in-memory HNSW for centroids with disk-backed inverted file storage.\r\n\r\n## Architecture\r\n\r\n### Indexing Process\r\n- Vectors that are not cluster centroids search for k closest centroids in HNSW graph\r\n- Index closest centroid IDs using inverted indexes\r\n- Inverted index dictionary maps centroid IDs to posting lists of non-centroid vector IDs\r\n\r\n### Query Process\r\n1. Search centroid vectors using HNSW for k closest centroids\r\n2. Search inverted index using logical disjunction (OR) of retrieved centroid IDs\r\n3. Access disk-backed vector data via memory-mapped forward index\r\n\r\n## Cost Efficiency\r\n\r\n- Traditional HNSW for 1B vectors (768 dims, float) requires ~4 TiB memory\r\n- HNSW-IF keeps only centroids in memory\r\n- Bulk of vector data stored on disk\r\n- Dramatic cost reduction for billion-scale deployments\r\n\r\n## Performance\r\n\r\n- Searching 200M centroid vectors with HNSW: 2-3 ms single-threaded\r\n- Maintains high accuracy with reduced memory footprint\r\n- Scalable to billions of vectors\r\n\r\n## Technical Details\r\n\r\n- Vespa paged tensor attributes for disk-backed storage\r\n- Memory-mapped forward index\r\n- Posting lists don't contain vector data\r\n- Efficient centroid-based retrieval\r\n\r\n## Use Cases\r\n\r\n- Billion-scale vector search on budget\r\n- Cost-sensitive large-scale deployments\r\n- Filtered vector search\r\n- Hybrid keyword + semantic search\r\n\r\n## Recognition\r\n\r\nNoted in 2025 academic papers on vector database architectures as a leading approach for cost-efficient large-scale vector search.\n"
+updated_at: "2026-12-07 19:52"

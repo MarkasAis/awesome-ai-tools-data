@@ -1,0 +1,14 @@
+name: "Pomerado"
+description: "Pomerado is an open-source tool that exposes any website as an API or MCP server within minutes, offered as a faster and more stable choice than browser agents."
+source_url: "https://pomerado.ai/"
+featured: false
+category:
+  - "web-scraping"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/pomerado.ai.ico"
+markdown: "## Overview\n\nPomerado is an open-source tool that exposes any website as an API or MCP server within minutes, offered as a faster and more stable choice than browser agents.\n\n## Links\n\n- Website: <https://pomerado.ai/>\n\nListed under Web Scraping & Data Extraction, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

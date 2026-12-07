@@ -1,0 +1,680 @@
+- id: ai-chatbots
+  name: "AI Chatbots"
+  description: "Conversational AI apps for questions, drafting and everyday tasks."
+  priority: 1
+- id: ai-search-engines
+  name: "AI Search Engines"
+  description: "Search tools that answer with summaries and cited sources."
+  priority: 2
+- id: personal-assistants
+  name: "Personal Assistants"
+  description: "Assistants that manage tasks, reminders and personal information."
+  priority: 3
+- id: browser-assistants
+  name: "Browser Assistants & Extensions"
+  description: "AI that works inside the browser: sidebars, extensions and AI browsers."
+  priority: 4
+- id: prompt-tools
+  name: "Prompt Tools"
+  description: "Prompt libraries, prompt builders and prompt management."
+  priority: 5
+- id: writing-assistants
+  name: "Writing Assistants"
+  description: "General writing help: drafting, editing, tone and replies."
+  priority: 101
+- id: content-generators
+  name: "Content Generators"
+  description: "Generate articles, posts and other content from a brief."
+  priority: 102
+- id: copywriting
+  name: "Copywriting"
+  description: "Ad copy, landing pages, product descriptions and sales text."
+  priority: 103
+- id: blog-writing
+  name: "Blog Writing"
+  description: "Plan, draft and optimize blog posts."
+  priority: 104
+- id: seo-writing
+  name: "SEO Writing"
+  description: "Write and optimize content to rank in search."
+  priority: 105
+- id: academic-writing
+  name: "Essay & Academic Writing"
+  description: "Help with essays, papers, citations and academic drafts."
+  priority: 106
+- id: report-writing
+  name: "Report Writing"
+  description: "Turn data and notes into structured reports."
+  priority: 107
+- id: creative-writing
+  name: "Story & Book Writing"
+  description: "Fiction, novels, books and creative writing companions."
+  priority: 108
+- id: script-writing
+  name: "Script Writing"
+  description: "Scripts for video, film, ads and podcasts."
+  priority: 109
+- id: poetry-lyrics
+  name: "Poetry & Lyrics"
+  description: "Poems, song lyrics and verse."
+  priority: 110
+- id: rewriting-paraphrasing
+  name: "Rewriting & Paraphrasing"
+  description: "Rephrase, simplify or change the tone of existing text."
+  priority: 111
+- id: summarizers
+  name: "Summarizers"
+  description: "Condense articles, videos, documents and threads."
+  priority: 112
+- id: translation
+  name: "Translation"
+  description: "Translate text and documents between languages."
+  priority: 113
+- id: handwriting
+  name: "Handwriting Generators"
+  description: "Turn typed text into realistic handwriting."
+  priority: 115
+- id: newsletters
+  name: "Newsletter Tools"
+  description: "Write, curate and send newsletters with AI help."
+  priority: 116
+- id: ai-detectors
+  name: "AI Content Detectors"
+  description: "Estimate whether text, images or media were made by AI."
+  priority: 201
+- id: ai-humanizers
+  name: "AI Humanizers"
+  description: "Rewrite AI-generated text so it reads more naturally."
+  priority: 202
+- id: plagiarism-checkers
+  name: "Plagiarism Checkers"
+  description: "Find copied or unoriginal passages in text."
+  priority: 203
+- id: grammar-checkers
+  name: "Grammar & Spelling Checkers"
+  description: "Catch grammar, spelling and style issues."
+  priority: 204
+- id: essay-checkers
+  name: "Essay Graders & Feedback"
+  description: "Grade essays and give writing feedback."
+  priority: 205
+- id: image-generators
+  name: "AI Image Generators"
+  description: "Create images and photos from prompts."
+  priority: 301
+- id: text-to-image
+  name: "Text to Image"
+  description: "Models and apps that turn a text prompt into a picture."
+  priority: 302
+- id: image-to-image
+  name: "Image to Image"
+  description: "Turn an existing image into a new style or scene."
+  priority: 303
+- id: photo-editors
+  name: "AI Photo Editors"
+  description: "Edit photos with prompts, inpainting and smart selections."
+  priority: 304
+- id: image-enhancers
+  name: "Image Upscalers & Enhancers"
+  description: "Upscale, sharpen and clean up images."
+  priority: 305
+- id: photo-restoration
+  name: "Photo Restoration"
+  description: "Repair, colorize and restore old photos."
+  priority: 306
+- id: background-removers
+  name: "Background Removers"
+  description: "Cut out subjects and remove image backgrounds."
+  priority: 307
+- id: background-generators
+  name: "Background Generators"
+  description: "Generate new backgrounds and product scenes."
+  priority: 308
+- id: avatar-generators
+  name: "Avatars & Headshots"
+  description: "Profile pictures, avatars and professional headshots."
+  priority: 309
+- id: art-generators
+  name: "AI Art Generators"
+  description: "Make artwork and stylized images."
+  priority: 310
+- id: illustration
+  name: "Illustration Generators"
+  description: "Illustrations, icons sets and drawn artwork."
+  priority: 311
+- id: anime-comics
+  name: "Anime & Comics"
+  description: "Anime characters, manga panels and comic strips."
+  priority: 312
+- id: pixel-art
+  name: "Pixel Art"
+  description: "Pixel art sprites and retro graphics."
+  priority: 313
+- id: tattoo-design
+  name: "Tattoo Design"
+  description: "Tattoo ideas and stencils."
+  priority: 315
+- id: fashion-try-on
+  name: "Fashion & Virtual Try-On"
+  description: "Clothing design, model photos and virtual try-on."
+  priority: 316
+- id: image-to-prompt
+  name: "Image to Prompt"
+  description: "Describe an image as a prompt you can reuse."
+  priority: 317
+- id: image-recognition
+  name: "Image Recognition & Vision"
+  description: "Classify, segment and understand images and video frames."
+  priority: 318
+- id: ocr
+  name: "OCR"
+  description: "Read text from images, scans and screenshots."
+  priority: 319
+- id: image-translators
+  name: "Image Translators"
+  description: "Translate the text inside images."
+  priority: 320
+- id: emoji-sticker-gif
+  name: "Emoji, Sticker & GIF Makers"
+  description: "Custom emoji, stickers, memes and GIFs."
+  priority: 321
+- id: graphic-design
+  name: "Graphic Design"
+  description: "Social graphics, marketing visuals and layouts."
+  priority: 401
+- id: design-assistants
+  name: "Design Assistants"
+  description: "AI helpers inside design workflows."
+  priority: 402
+- id: ui-ux-design
+  name: "UI & UX Design"
+  description: "Wireframes, mockups, UI components and website designs."
+  priority: 403
+- id: logo-icon-makers
+  name: "Logo & Icon Makers"
+  description: "Logos, brand marks and icons."
+  priority: 404
+- id: posters-banners
+  name: "Posters, Banners & Covers"
+  description: "Posters, banners, flyers and cover art."
+  priority: 405
+- id: fonts-typography
+  name: "Fonts & Typography"
+  description: "Font pairing, identification and generated typefaces."
+  priority: 406
+- id: interior-architecture
+  name: "Interior & Architecture"
+  description: "Room redesigns, home staging, landscaping and architecture."
+  priority: 407
+- id: 3d-generators
+  name: "3D Model Generators"
+  description: "3D models, textures and scenes from text or images."
+  priority: 408
+- id: charts-infographics
+  name: "Charts & Infographics"
+  description: "Charts, graphs and infographics from data or text."
+  priority: 409
+- id: video-generators
+  name: "AI Video Generators"
+  description: "Create videos and films from prompts, scripts or assets."
+  priority: 501
+- id: text-to-video
+  name: "Text to Video"
+  description: "Models and apps that turn text into video clips."
+  priority: 502
+- id: image-to-video
+  name: "Image to Video"
+  description: "Animate still images into short videos."
+  priority: 503
+- id: video-to-video
+  name: "Video to Video"
+  description: "Restyle or rework existing footage."
+  priority: 504
+- id: video-editors
+  name: "AI Video Editors"
+  description: "Edit footage with AI cuts, effects and text-based editing."
+  priority: 505
+- id: video-enhancers
+  name: "Video Enhancers"
+  description: "Upscale, stabilize and restore video."
+  priority: 506
+- id: short-clips
+  name: "Short Clips & Repurposing"
+  description: "Cut long videos into short clips for social platforms."
+  priority: 507
+- id: ugc-ad-videos
+  name: "UGC & Ad Videos"
+  description: "Product videos, UGC-style ads and spokesperson videos."
+  priority: 508
+- id: ai-avatars-video
+  name: "AI Avatars & Talking Heads"
+  description: "Presenter videos from digital avatars."
+  priority: 509
+- id: lip-sync
+  name: "Lip Sync"
+  description: "Match mouth movement to new audio."
+  priority: 510
+- id: animation
+  name: "Animation & Cartoons"
+  description: "Animated characters, cartoons and motion graphics."
+  priority: 511
+- id: video-translation-dubbing
+  name: "Video Translation & Dubbing"
+  description: "Translate and dub video into other languages."
+  priority: 512
+- id: thumbnail-makers
+  name: "Thumbnail Makers"
+  description: "Thumbnails for YouTube and other platforms."
+  priority: 513
+- id: captions-subtitles
+  name: "Captions & Subtitles"
+  description: "Automatic captions and subtitle files."
+  priority: 514
+- id: screen-recording
+  name: "Screen & Video Recording"
+  description: "Record screens and cameras with AI editing."
+  priority: 515
+- id: text-to-speech
+  name: "Text to Speech"
+  description: "Natural-sounding speech from text."
+  priority: 601
+- id: speech-to-text
+  name: "Speech to Text"
+  description: "Recognize speech and turn it into text."
+  priority: 602
+- id: transcription
+  name: "Transcription"
+  description: "Transcripts for meetings, interviews and media."
+  priority: 603
+- id: voice-cloning
+  name: "Voice Cloning"
+  description: "Clone a voice from a short sample."
+  priority: 604
+- id: voice-changers
+  name: "Voice Changers"
+  description: "Change how a voice sounds, live or recorded."
+  priority: 605
+- id: voice-assistants
+  name: "Voice Assistants & Voice Agents"
+  description: "Talk to AI by voice, or deploy voice agents for calls."
+  priority: 606
+- id: voice-translation
+  name: "Voice Translation"
+  description: "Translate speech between languages."
+  priority: 607
+- id: audio-editing
+  name: "Audio Editing & Enhancement"
+  description: "Clean up, enhance and edit audio and voice recordings."
+  priority: 608
+- id: music-generators
+  name: "Music Generators"
+  description: "Songs, beats, vocals and soundtracks from prompts."
+  priority: 609
+- id: podcast-tools
+  name: "Podcast Tools"
+  description: "Record, edit and produce podcasts."
+  priority: 610
+- id: code-assistants
+  name: "Code Assistants"
+  description: "Coding agents, editors and completion tools."
+  priority: 701
+- id: code-review
+  name: "Code Review"
+  description: "Automated review of pull requests and code quality."
+  priority: 702
+- id: developer-tools
+  name: "Developer Tools"
+  description: "Other AI tools for developers: terminals, docs, debugging and more."
+  priority: 703
+- id: app-builders
+  name: "AI App Builders"
+  description: "Build full apps from a prompt."
+  priority: 704
+- id: website-builders
+  name: "AI Website Builders"
+  description: "Generate and host websites from a description."
+  priority: 705
+- id: no-code-low-code
+  name: "No-Code & Low-Code"
+  description: "Build software without writing much code."
+  priority: 706
+- id: testing-qa
+  name: "Testing & QA"
+  description: "Generate, run and maintain software tests."
+  priority: 707
+- id: devops-cloud
+  name: "DevOps & Cloud"
+  description: "Infrastructure, deployments and incident help."
+  priority: 708
+- id: monitoring-logs
+  name: "Monitoring & Logs"
+  description: "Observe systems and analyze logs with AI."
+  priority: 709
+- id: sql-database
+  name: "SQL & Database Assistants"
+  description: "Write queries and talk to databases in plain language."
+  priority: 710
+- id: api-docs
+  name: "API Design & Documentation"
+  description: "Design APIs and generate developer documentation."
+  priority: 711
+- id: web-scraping
+  name: "Web Scraping & Data Extraction"
+  description: "Collect and structure data from websites."
+  priority: 712
+- id: ai-security
+  name: "AI Security"
+  description: "Security testing for code and AI systems."
+  priority: 713
+- id: agent-builders
+  name: "Agent Builders & Frameworks"
+  description: "Frameworks and platforms for building AI agents."
+  priority: 801
+- id: autonomous-agents
+  name: "Autonomous Agents"
+  description: "Agents that plan and carry out tasks on their own."
+  priority: 802
+- id: workflow-automation
+  name: "Workflow Automation"
+  description: "Automate processes and SOPs across apps."
+  priority: 803
+- id: chatbot-builders
+  name: "Chatbot Builders"
+  description: "Build and deploy chatbots trained on your own content."
+  priority: 804
+- id: productivity-tools
+  name: "Productivity Tools"
+  description: "General AI productivity apps and suites."
+  priority: 901
+- id: meeting-assistants
+  name: "Meeting Assistants"
+  description: "Join calls, take notes and write follow-ups."
+  priority: 902
+- id: recorders-note-takers
+  name: "Recorders & Note Takers"
+  description: "Record conversations and get summaries."
+  priority: 903
+- id: note-taking
+  name: "Notes"
+  description: "Note-taking apps with AI writing and search."
+  priority: 904
+- id: knowledge-management
+  name: "Knowledge Bases"
+  description: "Organize, search and chat with company or personal knowledge."
+  priority: 905
+- id: presentations
+  name: "Presentation Makers"
+  description: "Slides and decks from a prompt or document."
+  priority: 906
+- id: spreadsheets
+  name: "Spreadsheets"
+  description: "Formulas, analysis and automation in spreadsheets."
+  priority: 907
+- id: pdf-tools
+  name: "PDF Tools"
+  description: "Chat with, summarize and edit PDFs."
+  priority: 908
+- id: document-assistants
+  name: "Document Assistants"
+  description: "Work with documents and files using AI."
+  priority: 909
+- id: document-extraction
+  name: "Document Extraction"
+  description: "Pull structured data out of documents and forms."
+  priority: 910
+- id: email-assistants
+  name: "Email Assistants"
+  description: "Write, sort and answer email."
+  priority: 911
+- id: calendar-scheduling
+  name: "Calendar & Scheduling"
+  description: "Plan time, book meetings and manage calendars."
+  priority: 912
+- id: project-management
+  name: "Project Management"
+  description: "Plan projects and track tasks with AI."
+  priority: 913
+- id: team-collaboration
+  name: "Team Collaboration"
+  description: "Shared workspaces and team communication with AI."
+  priority: 914
+- id: mind-maps
+  name: "Mind Maps"
+  description: "Mind maps and idea boards from text."
+  priority: 915
+- id: diagrams-flowcharts
+  name: "Diagrams & Flowcharts"
+  description: "Flowcharts, architecture and process diagrams."
+  priority: 916
+- id: forms-surveys
+  name: "Forms & Surveys"
+  description: "Build forms and surveys and analyze answers."
+  priority: 917
+- id: data-analysis
+  name: "Data Analysis & BI"
+  description: "Analyze data and build dashboards by asking questions."
+  priority: 1001
+- id: customer-support
+  name: "Customer Support"
+  description: "Support agents, help desks and customer chat."
+  priority: 1002
+- id: accounting
+  name: "Accounting & Bookkeeping"
+  description: "Bookkeeping, invoices and financial reporting."
+  priority: 1003
+- id: tax
+  name: "Tax"
+  description: "Tax preparation and tax research."
+  priority: 1004
+- id: investing-trading
+  name: "Investing & Trading"
+  description: "Market research, portfolio and trading tools."
+  priority: 1005
+- id: recruiting-hr
+  name: "Recruiting & HR"
+  description: "Sourcing, screening and HR operations."
+  priority: 1006
+- id: business-strategy
+  name: "Business Ideas & Strategy"
+  description: "Business plans, ideas and consulting help."
+  priority: 1007
+- id: ecommerce
+  name: "E-commerce"
+  description: "Product listings, store tools and shopping assistants."
+  priority: 1008
+- id: legal
+  name: "Legal & Contracts"
+  description: "Legal research, contract drafting and review."
+  priority: 1009
+- id: naming-domains
+  name: "Naming & Domains"
+  description: "Brand names and domain name ideas."
+  priority: 1010
+- id: real-estate
+  name: "Real Estate"
+  description: "Listings, valuations and property marketing."
+  priority: 1011
+- id: seo-tools
+  name: "SEO"
+  description: "Keyword research, audits and on-page optimization."
+  priority: 1101
+- id: ai-search-visibility
+  name: "AI Search Visibility (GEO)"
+  description: "Track and improve how brands appear in AI answers."
+  priority: 1102
+- id: social-media
+  name: "Social Media Management"
+  description: "Create, schedule and analyze social posts."
+  priority: 1103
+- id: linkedin-tools
+  name: "LinkedIn Tools"
+  description: "LinkedIn posts, outreach and profile help."
+  priority: 1104
+- id: youtube-tools
+  name: "YouTube Tools"
+  description: "Ideas, scripts, titles and analytics for YouTube."
+  priority: 1105
+- id: advertising
+  name: "Advertising"
+  description: "Create, target and optimize ads."
+  priority: 1106
+- id: marketing-analytics
+  name: "Marketing Analytics"
+  description: "Measure campaigns and audiences."
+  priority: 1107
+- id: lead-generation
+  name: "Lead Generation"
+  description: "Find and enrich prospects."
+  priority: 1108
+- id: sales-assistants
+  name: "Sales Assistants"
+  description: "Outreach, call coaching and deal support."
+  priority: 1109
+- id: crm
+  name: "CRM"
+  description: "Customer relationship management with AI."
+  priority: 1110
+- id: review-management
+  name: "Review Management"
+  description: "Collect, analyze and answer reviews."
+  priority: 1111
+- id: marketing-content
+  name: "Marketing Content & Plans"
+  description: "Campaign ideas, marketing plans and content calendars."
+  priority: 1112
+- id: learning-assistants
+  name: "Learning Assistants"
+  description: "Tutors and study companions."
+  priority: 1201
+- id: homework-help
+  name: "Homework Help"
+  description: "Step-by-step help with homework and math."
+  priority: 1202
+- id: language-learning
+  name: "Language Learning"
+  description: "Practice and learn new languages."
+  priority: 1203
+- id: courses-tutorials
+  name: "Courses & Tutorials"
+  description: "Create or take courses and tutorials."
+  priority: 1204
+- id: quizzes-flashcards
+  name: "Quizzes & Flashcards"
+  description: "Quizzes, flashcards and practice tests."
+  priority: 1205
+- id: research-tools
+  name: "Research Tools"
+  description: "Literature search, paper reading and deep research."
+  priority: 1206
+- id: coaching
+  name: "Coaching"
+  description: "Personal, career and skills coaching."
+  priority: 1207
+- id: job-search
+  name: "Job Search"
+  description: "Find jobs and apply faster."
+  priority: 1301
+- id: resumes-cover-letters
+  name: "Resumes & Cover Letters"
+  description: "Write and tailor resumes and cover letters."
+  priority: 1302
+- id: interview-prep
+  name: "Interview Prep"
+  description: "Practice interviews and get feedback."
+  priority: 1303
+- id: travel-planning
+  name: "Travel Planning"
+  description: "Trip plans, itineraries and bookings."
+  priority: 1304
+- id: dating
+  name: "Dating"
+  description: "Profiles, openers and dating advice."
+  priority: 1305
+- id: gift-ideas
+  name: "Gift Ideas"
+  description: "Gift suggestions for any person or occasion."
+  priority: 1306
+- id: cooking-recipes
+  name: "Cooking & Recipes"
+  description: "Recipes, meal plans and kitchen help."
+  priority: 1307
+- id: health-medicine
+  name: "Health & Medicine"
+  description: "Health information, clinical and medical tools."
+  priority: 1308
+- id: mental-health
+  name: "Mental Health & Wellbeing"
+  description: "Journaling, therapy support and wellbeing."
+  priority: 1309
+- id: sports-fitness
+  name: "Sports & Fitness"
+  description: "Workout plans, coaching and sports analysis."
+  priority: 1310
+- id: religion-spirituality
+  name: "Religion & Spirituality"
+  description: "Study and reflection tools for faith and spirituality."
+  priority: 1311
+- id: pets
+  name: "Pets"
+  description: "Pet care, training and pet portraits."
+  priority: 1312
+- id: fun-tools
+  name: "Fun Tools"
+  description: "Playful generators, quotes, jokes and novelty apps."
+  priority: 1401
+- id: games-game-dev
+  name: "Games & Game Development"
+  description: "AI games and tools for game creators."
+  priority: 1402
+- id: characters-companions
+  name: "Characters & Companions"
+  description: "Chat with AI characters and companions."
+  priority: 1403
+- id: llms
+  name: "Large Language Models"
+  description: "Language model families and the apps that serve them."
+  priority: 1501
+- id: open-source-models
+  name: "Open-Source Models"
+  description: "Open-weight models you can run yourself."
+  priority: 1502
+- id: model-apis-hosting
+  name: "Model APIs & Hosting"
+  description: "APIs and platforms to run and serve AI models."
+  priority: 1503
+- id: local-ai
+  name: "Local AI"
+  description: "Run models on your own computer or server."
+  priority: 1504
+- id: llm-gateways
+  name: "LLM Gateways & Routers"
+  description: "One API in front of many model providers."
+  priority: 1505
+- id: vector-databases
+  name: "Vector Databases & Search"
+  description: "Store embeddings and run semantic search."
+  priority: 1506
+- id: llmops-observability
+  name: "LLM Ops & Evaluation"
+  description: "Trace, evaluate and monitor AI applications."
+  priority: 1507
+- id: ml-platforms
+  name: "ML Platforms & Training"
+  description: "Train, fine-tune and manage machine learning models."
+  priority: 1508
+- id: gpu-cloud
+  name: "GPU Cloud"
+  description: "Rent GPUs for training and inference."
+  priority: 1509
+- id: ai-governance
+  name: "AI Governance & Safety"
+  description: "Policies, risk management and compliance for AI."
+  priority: 1510
+- id: agent-infrastructure
+  name: "Agent Infrastructure"
+  description: "Sandboxes, memory, browsers and payments for agents."
+  priority: 1511
+- id: ai-devices-robots
+  name: "AI Devices & Robots"
+  description: "AI hardware, wearables, smart devices and robots."
+  priority: 1601

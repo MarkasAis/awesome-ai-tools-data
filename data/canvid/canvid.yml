@@ -1,0 +1,13 @@
+name: "Canvid"
+description: "Canvid records your screen on Windows or Mac and polishes it automatically with zoom effects, clearer microphone sound, blurred webcam backgrounds and captions."
+source_url: "https://canvid.com/"
+featured: false
+category:
+  - "screen-recording"
+  - "video-editors"
+tags:
+  - "desktop-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/canvid.com.ico"
+markdown: "## Overview\n\nCanvid records your screen on Windows or Mac and polishes it automatically with zoom effects, clearer microphone sound, blurred webcam backgrounds and captions.\n\n## Links\n\n- Website: <https://canvid.com/>\n\nListed under Screen & Video Recording, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

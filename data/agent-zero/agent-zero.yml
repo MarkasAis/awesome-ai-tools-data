@@ -1,0 +1,13 @@
+name: "Agent Zero"
+description: "Personal agent with a Linux desktop, browser, files, skills, and"
+source_url: "https://github.com/agent0ai/agent-zero"
+featured: false
+category:
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nAgent Zero is a personal AI agent that provides a Linux desktop environment, browser access, file management, skills, and plugins for autonomous task execution.\r\n\r\n## Features\r\n\r\n- Linux desktop environment for agent operations\r\n- Web browser control and automation\r\n- File system access and management\r\n- Skills and plugin system for extensibility\r\n- Personal agent for delegating tasks\r\n\r\n## Deployment\r\n\r\n- Self-hosted with Docker\r\n- Desktop launcher available\r\n\r\n## License\r\n\r\nMIT License\n"
+updated_at: "2026-12-07 19:52"

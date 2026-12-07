@@ -1,0 +1,14 @@
+name: "Lunary AI"
+description: "Lunary is an open-source platform for teams building LLM chatbots and agents, offering observability, prompt management and testing."
+source_url: "https://lunary.ai/"
+featured: false
+category:
+  - "llmops-observability"
+  - "prompt-tools"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/lunary.ai.ico"
+markdown: "## Overview\n\nLunary is an open-source platform for teams building LLM chatbots and agents, offering observability, prompt management and testing.\n\n## Links\n\n- Website: <https://lunary.ai/>\n\nListed under LLM Ops & Evaluation, Prompt Tools, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

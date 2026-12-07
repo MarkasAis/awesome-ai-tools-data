@@ -1,0 +1,14 @@
+name: "Vheer"
+description: "Free browser tool for generating images and videos from prompts, plus simple utilities like an image resizer that work without an account."
+source_url: "https://vheer.com/"
+featured: false
+category:
+  - "image-generators"
+  - "text-to-image"
+  - "image-to-video"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/vheer.com.ico"
+markdown: "## Overview\n\nFree browser tool for generating images and videos from prompts, plus simple utilities like an image resizer that work without an account.\n\n## Links\n\n- Website: <https://vheer.com/>\n\nListed under AI Image Generators, Text to Image, Image to Video.\n"
+updated_at: "2026-12-07 19:52"

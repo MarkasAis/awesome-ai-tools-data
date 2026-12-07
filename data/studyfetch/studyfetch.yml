@@ -1,0 +1,12 @@
+name: "StudyFetch"
+description: "StudyFetch turns slides, lecture material, notes from class and study guides into flashcards, quizzes and practice exams, with an AI tutor to help along the way."
+source_url: "https://studyfetch.com/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/studyfetch.com.ico"
+markdown: "## Overview\n\nStudyFetch turns slides, lecture material, notes from class and study guides into flashcards, quizzes and practice exams, with an AI tutor to help along the way.\n\n## Links\n\n- Website: <https://studyfetch.com/>\n\nListed under Quizzes & Flashcards, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

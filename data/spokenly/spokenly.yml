@@ -1,0 +1,18 @@
+name: "Spokenly"
+description: "Spokenly is a dictation app for desktop and mobile that types what you say into any app, using Whisper models on the device or cloud models, in over 100 languages."
+source_url: "https://spokenly.app/"
+featured: false
+category:
+  - "speech-to-text"
+  - "transcription"
+  - "productivity-tools"
+tags:
+  - "free-plan"
+  - "local"
+  - "multilingual"
+  - "desktop-app"
+  - "mobile-app"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/spokenly.app.ico"
+markdown: "## Overview\n\nSpokenly is a dictation app for desktop and mobile that types what you say into any app, using Whisper models on the device or cloud models, in over 100 languages.\n\n## Links\n\n- Website: <https://spokenly.app/>\n\nListed under Speech to Text, Transcription, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

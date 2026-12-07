@@ -1,0 +1,14 @@
+name: "Rill"
+description: "Rill is a free browser for Mac where coding agents like Claude Code and Codex operate next to you: give them a job from any page and carry on browsing meanwhile."
+source_url: "https://rill.love/"
+featured: false
+category:
+  - "browser-assistants"
+  - "developer-tools"
+tags:
+  - "desktop-app"
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/rill.love.ico"
+markdown: "## Overview\n\nRill is a free browser for Mac where coding agents like Claude Code and Codex operate next to you: give them a job from any page and carry on browsing meanwhile.\n\n## Links\n\n- Website: <https://rill.love/>\n\nListed under Browser Assistants & Extensions, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

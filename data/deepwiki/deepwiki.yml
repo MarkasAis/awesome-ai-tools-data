@@ -1,0 +1,13 @@
+name: "DeepWiki"
+description: "DeepWiki turns a GitHub repository into a structured, browsable wiki with documentation and diagrams, so developers can understand unfamiliar code faster."
+source_url: "https://deepwiki.com/"
+featured: false
+category:
+  - "api-docs"
+  - "knowledge-management"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/deepwiki.com.ico"
+markdown: "## Overview\n\nDeepWiki turns a GitHub repository into a structured, browsable wiki with documentation and diagrams, so developers can understand unfamiliar code faster.\n\n## Links\n\n- Website: <https://deepwiki.com/>\n\nListed under API Design & Documentation, Knowledge Bases, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

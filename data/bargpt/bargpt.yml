@@ -1,0 +1,11 @@
+name: "BarGPT"
+description: "An AI bartender that invents cocktail recipes from the ingredients you have and your taste preferences."
+source_url: "https://bargpt.app/"
+featured: false
+category:
+  - "cooking-recipes"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/bargpt.app.ico"
+markdown: "## Overview\n\nAn AI bartender that invents cocktail recipes from the ingredients you have and your taste preferences.\n\n## Links\n\n- Website: <https://bargpt.app/>\n\nListed under Cooking & Recipes.\n"
+updated_at: "2026-12-07 19:52"

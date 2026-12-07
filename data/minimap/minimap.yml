@@ -1,0 +1,12 @@
+name: "Minimap"
+description: "Minimap is a game tracker for PC and console players that syncs achievements and trophies, manages backlogs, shows playtime stats and suggests new games to try."
+source_url: "https://minimap.net/"
+featured: false
+category:
+  - "games-game-dev"
+  - "personal-assistants"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/minimap.net.ico"
+markdown: "## Overview\n\nMinimap is a game tracker for PC and console players that syncs achievements and trophies, manages backlogs, shows playtime stats and suggests new games to try.\n\n## Links\n\n- Website: <https://minimap.net/>\n\nListed under Games & Game Development, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

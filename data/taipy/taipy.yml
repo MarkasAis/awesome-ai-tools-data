@@ -1,0 +1,12 @@
+name: "Taipy"
+description: "Taipy lets Python developers turn data and BI pilots into production web applications without giving up performance or customization."
+source_url: "https://taipy.io/"
+featured: false
+category:
+  - "data-analysis"
+  - "app-builders"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/taipy.io.ico"
+markdown: "## Overview\n\nTaipy lets Python developers turn data and BI pilots into production web applications without giving up performance or customization.\n\n## Links\n\n- Website: <https://taipy.io/>\n\nListed under Data Analysis & BI, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

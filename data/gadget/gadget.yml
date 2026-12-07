@@ -1,0 +1,12 @@
+name: "Gadget"
+description: "Gadget is a development platform where web apps get built, hosted and scaled within hours, with AI and all supporting pieces integrated from the start."
+source_url: "https://gadget.dev/"
+featured: false
+category:
+  - "app-builders"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/gadget.dev.ico"
+markdown: "## Overview\n\nGadget is a development platform where web apps get built, hosted and scaled within hours, with AI and all supporting pieces integrated from the start.\n\n## Links\n\n- Website: <https://gadget.dev/>\n\nListed under AI App Builders, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

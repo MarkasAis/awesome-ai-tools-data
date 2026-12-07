@@ -1,0 +1,14 @@
+name: "Speakeasy"
+description: "Enterprise AI control plane for governing access, policy, and auditability across agents, MCP servers, and Skills."
+source_url: "https://speakeasy.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "ai-governance"
+tags:
+  - "enterprise"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/speakeasy.com.ico"
+markdown: "## Overview\r\n\r\nSpeakeasy AI Control Plane is an enterprise AI control plane.\r\n\r\n## Features\r\n\r\n- Governing access across agents, MCP servers, and Skills\r\n- Policy enforcement\r\n- Auditability\r\n\r\n## Deployment\r\n\r\nHosted (cloud)\r\n\r\n## Pricing\r\n\r\nEnterprise; not specified\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "OnClarity"
+description: "OnClarity is a customer experience platform with AI that listens to each conversation, takes action, verifies the result and learns from it, deployable in your region or on your own servers."
+source_url: "https://www.onclarity.com/"
+featured: false
+category:
+  - "customer-support"
+  - "marketing-analytics"
+tags:
+  - "enterprise"
+  - "self-hosted"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/onclarity.com.ico"
+markdown: "## Overview\n\nOnClarity is a customer experience platform with AI that listens to each conversation, takes action, verifies the result and learns from it, deployable in your region or on your own servers.\n\n## Links\n\n- Website: <https://www.onclarity.com/>\n\nListed under Customer Support, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

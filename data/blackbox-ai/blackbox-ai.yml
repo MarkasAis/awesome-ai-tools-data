@@ -1,0 +1,14 @@
+name: "Blackbox AI"
+description: "Blackbox AI offers secure AI infrastructure with security agents watching GPU machines and encrypted prompts, plus a coding assistant for completions, chat and search."
+source_url: "https://blackbox.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+  - "gpu-cloud"
+tags:
+  - "privacy-focused"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/blackbox.ai.ico"
+markdown: "## Overview\n\nBlackbox AI offers secure AI infrastructure with security agents watching GPU machines and encrypted prompts, plus a coding assistant for completions, chat and search.\n\n## Links\n\n- Website: <https://blackbox.ai/>\n\nListed under Code Assistants, Developer Tools, GPU Cloud.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "AnyRouter"
+description: "AnyRouter is an OpenAI- and Anthropic-compatible gateway reaching 150 or more models across dozens of providers, with failover, audit logs and bring-your-own-key support."
+source_url: "https://anyrouter.dev/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/anyrouter.dev.ico"
+markdown: "## Overview\n\nAnyRouter is an OpenAI- and Anthropic-compatible gateway reaching 150 or more models across dozens of providers, with failover, audit logs and bring-your-own-key support.\n\n## Links\n\n- Website: <https://anyrouter.dev/>\n\nListed under LLM Gateways & Routers.\n"
+updated_at: "2026-12-07 19:52"

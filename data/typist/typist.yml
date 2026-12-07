@@ -1,0 +1,15 @@
+name: "Typist"
+description: "Transcribes audio and video in more than 99 languages, with 60 free minutes and no card needed. Exports to TXT, DOCX, PDF and SRT."
+source_url: "https://iamtypist.dev/"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+  - "captions-subtitles"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/iamtypist.dev.ico"
+markdown: "## Overview\n\nTranscribes audio and video in more than 99 languages, with 60 free minutes and no card needed. Exports to TXT, DOCX, PDF and SRT.\n\n## Links\n\n- Website: <https://iamtypist.dev/>\n\nListed under Transcription, Speech to Text, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

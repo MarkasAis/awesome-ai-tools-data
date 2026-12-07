@@ -1,0 +1,15 @@
+name: "AI Toolbox"
+description: "AI Toolbox is a browser extension for organizing your chats with Claude, Gemini, Grok and ChatGPT, adding folders, search, prompt chaining and bulk export. It was previously called ChatGPT Toolbox."
+source_url: "https://ai-toolbox.co/"
+featured: false
+category:
+  - "browser-assistants"
+  - "productivity-tools"
+  - "prompt-tools"
+tags:
+  - "browser-extension"
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/ai-toolbox.co.ico"
+markdown: "## Overview\n\nAI Toolbox is a browser extension for organizing your chats with Claude, Gemini, Grok and ChatGPT, adding folders, search, prompt chaining and bulk export. It was previously called ChatGPT Toolbox.\n\n## Links\n\n- Website: <https://ai-toolbox.co/>\n\nListed under Browser Assistants & Extensions, Productivity Tools, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

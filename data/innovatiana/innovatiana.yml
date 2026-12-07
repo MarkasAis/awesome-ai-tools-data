@@ -1,0 +1,12 @@
+name: "Innovatiana"
+description: "Innovatiana builds labeled training datasets for AI developers, with trained annotators who are fairly employed, for images, video, text, audio and LLMs."
+source_url: "https://innovatiana.com/"
+featured: false
+category:
+  - "ml-platforms"
+  - "image-recognition"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/innovatiana.com.ico"
+markdown: "## Overview\n\nInnovatiana builds labeled training datasets for AI developers, with trained annotators who are fairly employed, for images, video, text, audio and LLMs.\n\n## Links\n\n- Website: <https://innovatiana.com/>\n\nListed under ML Platforms & Training, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

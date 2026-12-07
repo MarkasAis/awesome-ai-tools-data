@@ -1,0 +1,13 @@
+name: "Charlie Labs"
+description: "Always-on AI processes called daemons, defined in simple Markdown files, that handle recurring engineering work across Slack, Linear and GitHub without prompting."
+source_url: "https://charlielabs.ai/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "developer-tools"
+  - "code-assistants"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/charlielabs.ai.ico"
+markdown: "## Overview\n\nAlways-on AI processes called daemons, defined in simple Markdown files, that handle recurring engineering work across Slack, Linear and GitHub without prompting.\n\n## Links\n\n- Website: <https://charlielabs.ai/>\n\nListed under Autonomous Agents, Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

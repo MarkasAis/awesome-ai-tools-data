@@ -1,0 +1,12 @@
+name: "Opal Camera"
+description: "Opal Electronics, a California hardware company, makes webcams that use machine learning to improve video and capture directional audio for calls."
+source_url: "https://op.al/"
+featured: false
+category:
+  - "ai-devices-robots"
+  - "screen-recording"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/op.al.ico"
+markdown: "## Overview\n\nOpal Electronics, a California hardware company, makes webcams that use machine learning to improve video and capture directional audio for calls.\n\n## Links\n\n- Website: <https://op.al/>\n\nListed under AI Devices & Robots, Screen & Video Recording.\n"
+updated_at: "2026-12-07 19:52"

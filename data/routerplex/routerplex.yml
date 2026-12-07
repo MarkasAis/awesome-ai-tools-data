@@ -1,0 +1,13 @@
+name: "RouterPlex"
+description: "RouterPlex is an OpenAI-compatible gateway giving one key for Claude, GPT, Gemini and DeepSeek models, with spend-controlled keys and a one-time starter credit."
+source_url: "https://routerplex.com/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "api"
+  - "free-trial"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/routerplex.com.ico"
+markdown: "## Overview\n\nRouterPlex is an OpenAI-compatible gateway giving one key for Claude, GPT, Gemini and DeepSeek models, with spend-controlled keys and a one-time starter credit.\n\n## Links\n\n- Website: <https://routerplex.com/>\n\nListed under LLM Gateways & Routers.\n"
+updated_at: "2026-12-07 19:52"

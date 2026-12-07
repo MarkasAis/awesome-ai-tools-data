@@ -1,0 +1,13 @@
+name: "AskSia AI"
+description: "AskSia is a study tutor and homework helper for college students that transcribes lectures live and converts PDFs, documents and recordings into notes, summaries and exam plans."
+source_url: "https://asksia.ai/"
+featured: false
+category:
+  - "learning-assistants"
+  - "homework-help"
+  - "summarizers"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/asksia.ai.ico"
+markdown: "## Overview\n\nAskSia is a study tutor and homework helper for college students that transcribes lectures live and converts PDFs, documents and recordings into notes, summaries and exam plans.\n\n## Links\n\n- Website: <https://asksia.ai/>\n\nListed under Learning Assistants, Homework Help, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

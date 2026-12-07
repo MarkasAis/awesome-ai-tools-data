@@ -1,0 +1,13 @@
+name: "GeoSpy AI"
+description: "GeoSpy determines the location shown in a photo using AI, and is made for investigation teams at police and government agencies and in enterprises."
+source_url: "https://geospy.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "research-tools"
+tags:
+  - "enterprise"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/geospy.ai.ico"
+markdown: "## Overview\n\nGeoSpy determines the location shown in a photo using AI, and is made for investigation teams at police and government agencies and in enterprises.\n\n## Links\n\n- Website: <https://geospy.ai/>\n\nListed under Image Recognition & Vision, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

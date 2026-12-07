@@ -1,0 +1,14 @@
+name: "Lody"
+description: "Lody is a team hub where several coding agents, such as Claude Code and Codex, work simultaneously in separate Git worktrees. Colleagues can review diffs, pass sessions along and steer from a phone."
+source_url: "https://lody.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "agent-builders"
+  - "developer-tools"
+tags:
+  - "mobile-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/lody.ai.ico"
+markdown: "## Overview\n\nLody is a team hub where several coding agents, such as Claude Code and Codex, work simultaneously in separate Git worktrees. Colleagues can review diffs, pass sessions along and steer from a phone.\n\n## Links\n\n- Website: <https://lody.ai/>\n\nListed under Code Assistants, Agent Builders & Frameworks, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

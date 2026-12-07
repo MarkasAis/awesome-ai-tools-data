@@ -1,0 +1,12 @@
+name: "LiftmyCV"
+description: "A job search agent that finds openings and applies on your behalf across major job boards and applicant tracking systems."
+source_url: "https://liftmycv.com/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/liftmycv.com.ico"
+markdown: "## Overview\n\nA job search agent that finds openings and applies on your behalf across major job boards and applicant tracking systems.\n\n## Links\n\n- Website: <https://liftmycv.com/>\n\nListed under Job Search, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

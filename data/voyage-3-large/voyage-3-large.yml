@@ -1,0 +1,12 @@
+name: "voyage-3-large"
+description: "State-of-the-art general-purpose and multilingual embedding model from Voyage AI that ranks first across eight domains spanning 100 datasets, outperforming OpenAI and Cohere models by significant margins."
+source_url: "https://blog.voyageai.com/2025/01/07/voyage-3-large"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/blog.voyageai.com.ico"
+markdown: "## Overview\r\n\r\nvoyage-3-large is a state-of-the-art general-purpose and multilingual embedding model released in January 2025 that ranks first across eight evaluated domains spanning 100 datasets, including law, finance, and code.\r\n\r\n## Features\r\n\r\n- Outperforms OpenAI-v3-large by an average of 9.74%\r\n- Outperforms Cohere-v3-English by an average of 20.71%\r\n- Domain-specific excellence across law, finance, code, and more\r\n- Multilingual support for global applications\r\n- Long text support for processing extensive documents\r\n- Flexible output sizes (2048, 1024, 512, 256 dimensions)\r\n\r\n## Performance\r\n\r\n- Top ranking across 100 datasets in 8 domains\r\n- Partnership with Anthropic as their preferred embedding provider\r\n- Advanced technology reduces storage costs by up to 200 times\r\n\r\n## Pricing\r\n\r\nCompetitive pricing with generous free tiers available\n"
+updated_at: "2026-12-07 19:52"

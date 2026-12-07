@@ -1,0 +1,12 @@
+name: "Warmy"
+description: "Warmy is an email deliverability tool that uses an AI-based algorithm to warm up sending accounts so messages land in inboxes reliably."
+source_url: "https://warmy.io/"
+featured: false
+category:
+  - "email-assistants"
+  - "lead-generation"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/warmy.io.ico"
+markdown: "## Overview\n\nWarmy is an email deliverability tool that uses an AI-based algorithm to warm up sending accounts so messages land in inboxes reliably.\n\n## Links\n\n- Website: <https://warmy.io/>\n\nListed under Email Assistants, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

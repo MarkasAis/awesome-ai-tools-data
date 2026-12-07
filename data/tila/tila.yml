@@ -1,0 +1,13 @@
+name: "Tila"
+description: "Infinite canvas for multi-agent workflow automation and content creation, combining generative models for text, images and video in one visual workspace."
+source_url: "https://tila.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "content-generators"
+  - "image-generators"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/tila.ai.ico"
+markdown: "## Overview\n\nInfinite canvas for multi-agent workflow automation and content creation, combining generative models for text, images and video in one visual workspace.\n\n## Links\n\n- Website: <https://tila.ai/>\n\nListed under Agent Builders & Frameworks, Content Generators, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

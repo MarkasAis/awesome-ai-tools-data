@@ -1,0 +1,13 @@
+name: "Humanizer.org"
+description: "Humanizer.org rewrites AI-written text so it reads naturally and aims to pass AI detectors. A free version is available."
+source_url: "https://humanizer.org/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "rewriting-paraphrasing"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/humanizer.org.ico"
+markdown: "## Overview\n\nHumanizer.org rewrites AI-written text so it reads naturally and aims to pass AI detectors. A free version is available.\n\n## Links\n\n- Website: <https://humanizer.org/>\n\nListed under AI Humanizers, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

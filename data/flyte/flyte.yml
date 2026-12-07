@@ -1,0 +1,13 @@
+name: "Flyte"
+description: "Flyte is an open-source orchestrator for data, machine learning and AI pipelines that recovers from failures, runs dynamic workflows and scales to production."
+source_url: "https://flyte.org/"
+featured: false
+category:
+  - "workflow-automation"
+  - "ml-platforms"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/flyte.org.ico"
+markdown: "## Overview\n\nFlyte is an open-source orchestrator for data, machine learning and AI pipelines that recovers from failures, runs dynamic workflows and scales to production.\n\n## Links\n\n- Website: <https://flyte.org/>\n\nListed under Workflow Automation, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

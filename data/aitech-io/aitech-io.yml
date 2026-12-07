@@ -1,0 +1,12 @@
+name: "AITECH.io"
+description: "AITECH Cloud Network rents GPU capacity and AI infrastructure to developers who build agents or run HPC jobs, generative AI and ML workloads."
+source_url: "https://aitech.io/"
+featured: false
+category:
+  - "gpu-cloud"
+  - "model-apis-hosting"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aitech.io.ico"
+markdown: "## Overview\n\nAITECH Cloud Network rents GPU capacity and AI infrastructure to developers who build agents or run HPC jobs, generative AI and ML workloads.\n\n## Links\n\n- Website: <https://aitech.io/>\n\nListed under GPU Cloud, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "URLtoText"
+description: "URLtoText takes any web address and returns the text content of the page, free to use, for research and downstream processing."
+source_url: "https://urltotext.com/"
+featured: false
+category:
+  - "web-scraping"
+  - "research-tools"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/urltotext.com.ico"
+markdown: "## Overview\n\nURLtoText takes any web address and returns the text content of the page, free to use, for research and downstream processing.\n\n## Links\n\n- Website: <https://urltotext.com/>\n\nListed under Web Scraping & Data Extraction, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

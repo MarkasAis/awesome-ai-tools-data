@@ -1,0 +1,15 @@
+name: "Unified AI System"
+description: "Unified AI System is an Apache-2.0 gateway you host yourself that fronts local and cloud models behind a single API in the OpenAI style, with budgeted virtual keys, caching, an audit trail and MCP server security."
+source_url: "https://github.com/happy520ai/unified-ai-system"
+featured: false
+category:
+  - "llm-gateways"
+  - "ai-governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nUnified AI System is an Apache-2.0 gateway you host yourself that fronts local and cloud models behind a single API in the OpenAI style, with budgeted virtual keys, caching, an audit trail and MCP server security.\n\n## Links\n\n- Repository: <https://github.com/happy520ai/unified-ai-system>\n\nLicense: Apache-2.0.\n\nListed under LLM Gateways & Routers, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

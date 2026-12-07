@@ -1,0 +1,13 @@
+name: "Squidbrake"
+description: "Squidbrake adds change control to AI agents: everyday tasks proceed automatically, while anything irreversible needs a teammate to approve it first, and every action goes in a tamper-evident log."
+source_url: "https://github.com/batrapulkit/squidbrake"
+featured: false
+category:
+  - "ai-governance"
+  - "ai-security"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSquidbrake adds change control to AI agents: everyday tasks proceed automatically, while anything irreversible needs a teammate to approve it first, and every action goes in a tamper-evident log.\n\n## Links\n\n- Repository: <https://github.com/batrapulkit/squidbrake>\n\nLicense: Apache-2.0.\n\nListed under AI Governance & Safety, AI Security.\n"
+updated_at: "2026-12-07 19:52"

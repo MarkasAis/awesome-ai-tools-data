@@ -1,0 +1,12 @@
+name: "Nace.AI"
+description: "Nace.AI supplies specialized small models that handle audit, accounting and billing workflows at a fraction of what large models cost, or lets you build your own."
+source_url: "https://nace.ai/"
+featured: false
+category:
+  - "accounting"
+  - "document-extraction"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/nace.ai.ico"
+markdown: "## Overview\n\nNace.AI supplies specialized small models that handle audit, accounting and billing workflows at a fraction of what large models cost, or lets you build your own.\n\n## Links\n\n- Website: <https://nace.ai/>\n\nListed under Accounting & Bookkeeping, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "JinaEmbeddingFunction"
+description: "A wrapper embedding function for Jina Embedding models, used to generate vector embeddings."
+source_url: "https://pkg.go.dev/github.com/amikos-tech/chroma-go/pkg/embeddings/jina"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/pkg.go.dev.ico"
+markdown: "# JinaEmbeddingFunction\r\n\r\nJinaEmbeddingFunction is a Go wrapper embedding function designed for Jina Embedding models, used to generate vector embeddings. It is part of the `chroma-go` project and is available as a Go module.\r\n\r\n## Features\r\n\r\n*   **Go Module Integration**: Utilizes the official Go module system (introduced in Go 1.11) for dependency management, ensuring predictable builds through tagged versions.\r\n*   **Redistributable License**: The package is distributed under a redistributable license, allowing for minimal restrictions on its use, modification, and redistribution.\r\n*   **Embedding Functionality**: Provides types for handling embedding requests and responses, specifically `EmbeddingRequest`, `EmbeddingResponse`, and `EmbeddingType`.\r\n*   **Package Structure**: Organized with standard Go package sections including Index, Constants, Variables, Functions, and Types for comprehensive documentation and usage.\r\n\r\n## Pricing\r\n\r\nPricing information is not available for this open-source Go package.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Martian"
+description: "Martian is a model router that uses model understanding to dynamically route requests to the optimal LLM based on capability, cost, and latency. It provides a single API with automatic fallbacks, caching, and detailed analytics for production workloads."
+source_url: "https://www.withmartian.com/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/withmartian.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://www.withmartian.com/>\n"
+updated_at: "2026-12-07 19:52"

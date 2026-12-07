@@ -1,0 +1,12 @@
+name: "Segment Anything"
+description: "Segment Anything is a Meta AI model that picks out and cuts out any object in a picture after one click."
+source_url: "https://aidemos.meta.com/segment-anything"
+featured: false
+category:
+  - "image-recognition"
+  - "background-removers"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/aidemos.meta.com.ico"
+markdown: "## Overview\n\nSegment Anything is a Meta AI model that picks out and cuts out any object in a picture after one click.\n\n## Links\n\n- Website: <https://aidemos.meta.com/segment-anything>\n\nListed under Image Recognition & Vision, Background Removers.\n"
+updated_at: "2026-12-07 19:52"

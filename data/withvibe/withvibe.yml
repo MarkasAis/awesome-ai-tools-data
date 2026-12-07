@@ -1,0 +1,14 @@
+name: "WithVibe"
+description: "WithVibe is a self-hosted shared workspace for R&D teams to launch isolated environments seeded with code, build with AI, share the live session, and clear automated agent gates before shipping."
+source_url: "https://github.com/withvibe/withvibe"
+featured: false
+category:
+  - "code-assistants"
+  - "team-collaboration"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nWithVibe is a self-hosted shared workspace for R&D teams to launch isolated environments seeded with code, build with AI, share the live session, and clear automated agent gates before shipping.\n\n## Links\n\n- Repository: <https://github.com/withvibe/withvibe>\n\nLicense: AGPL-3.0.\n\nListed under Code Assistants, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "Kobiton"
+description: "Mobile device cloud with AI-driven scriptless automation."
+source_url: "https://kobiton.com/"
+featured: false
+category:
+  - "testing-qa"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/kobiton.com.ico"
+markdown: "# Kobiton\r\n\r\n## Overview\r\n\r\nKobiton is a mobile device cloud with AI-driven scriptless automation.\r\n\r\n## Features\r\n\r\n- Mobile device cloud\r\n- AI-driven scriptless automation\r\n- Mobile app testing\r\n\r\n## Pricing\r\n\r\nCommercial (paid).\n"
+updated_at: "2026-12-07 19:52"

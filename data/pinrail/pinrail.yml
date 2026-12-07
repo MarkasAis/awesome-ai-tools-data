@@ -1,0 +1,14 @@
+name: "Pinrail"
+description: "Pinrail is an open-source desktop app in which coding agents request human review before acting; the request appears in a view matched to its content, like a diff, and structured decisions return to the agent."
+source_url: "https://github.com/forgeplane/pinrail"
+featured: false
+category:
+  - "code-review"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPinrail is an open-source desktop app in which coding agents request human review before acting; the request appears in a view matched to its content, like a diff, and structured decisions return to the agent.\n\n## Links\n\n- Repository: <https://github.com/forgeplane/pinrail>\n\nLicense: Apache-2.0.\n\nListed under Code Review, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Hermoso MCP"
+description: "Hermoso MCP connects your AI to the Hermoso marketing platform so it can study ads, build creatives and run campaigns across linked channels, through a command-line tool and a server speaking MCP."
+source_url: "https://github.com/hermoso-ai/hermoso"
+featured: false
+category:
+  - "advertising"
+  - "marketing-content"
+tags:
+  - "open-source"
+  - "cli"
+  - "self-hosted"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nHermoso MCP connects your AI to the Hermoso marketing platform so it can study ads, build creatives and run campaigns across linked channels, through a command-line tool and a server speaking MCP.\n\n## Links\n\n- Repository: <https://github.com/hermoso-ai/hermoso>\n\nLicense: Apache-2.0.\n\nListed under Advertising, Marketing Content & Plans.\n"
+updated_at: "2026-12-07 19:52"

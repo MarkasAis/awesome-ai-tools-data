@@ -1,0 +1,13 @@
+name: "Toki"
+description: "Toki is an AI agent that handles executive-assistant chores for you: answering emails, booking meetings and organizing your day once you tell it what matters."
+source_url: "https://toki.com/"
+featured: false
+category:
+  - "personal-assistants"
+  - "calendar-scheduling"
+  - "email-assistants"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/toki.com.ico"
+markdown: "## Overview\n\nToki is an AI agent that handles executive-assistant chores for you: answering emails, booking meetings and organizing your day once you tell it what matters.\n\n## Links\n\n- Website: <https://toki.com/>\n\nListed under Personal Assistants, Calendar & Scheduling, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

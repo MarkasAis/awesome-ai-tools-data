@@ -1,0 +1,12 @@
+name: "AI Detector Pro"
+description: "AI Detector Pro judges whether writing came from a person or a model such as GPT-4, Gemini or ChatGPT, and can revise text so it sounds more human."
+source_url: "https://aidetector.pro/"
+featured: false
+category:
+  - "ai-detectors"
+  - "ai-humanizers"
+tags: []
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/aidetector.pro.ico"
+markdown: "## Overview\n\nAI Detector Pro judges whether writing came from a person or a model such as GPT-4, Gemini or ChatGPT, and can revise text so it sounds more human.\n\n## Links\n\n- Website: <https://aidetector.pro/>\n\nListed under AI Content Detectors, AI Humanizers.\n"
+updated_at: "2026-12-07 19:52"

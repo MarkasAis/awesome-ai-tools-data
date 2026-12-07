@@ -1,0 +1,12 @@
+name: "NextByte"
+description: "Builds training environments where AI agents practice jobs that last for hours, with a reward signal designed to resist being gamed."
+source_url: "https://www.nextbyte.ai/"
+featured: false
+category:
+  - "ml-platforms"
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/nextbyte.ai.ico"
+markdown: "## Overview\n\nBuilds training environments where AI agents practice jobs that last for hours, with a reward signal designed to resist being gamed.\n\n## Links\n\n- Website: <https://www.nextbyte.ai/>\n\nListed under ML Platforms & Training, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

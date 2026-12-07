@@ -1,0 +1,13 @@
+name: "Twine Launcher"
+description: "Twine is an Android home-screen launcher with a built-in AI assistant that organizes apps, answers quick questions and helps manage tasks."
+source_url: "https://twinelauncher.com/"
+featured: false
+category:
+  - "personal-assistants"
+  - "productivity-tools"
+tags:
+  - "mobile-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/twinelauncher.com.ico"
+markdown: "## Overview\n\nTwine is an Android home-screen launcher with a built-in AI assistant that organizes apps, answers quick questions and helps manage tasks.\n\n## Links\n\n- Website: <https://twinelauncher.com/>\n\nListed under Personal Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

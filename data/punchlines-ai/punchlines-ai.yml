@@ -1,0 +1,12 @@
+name: "Punchlines.ai"
+description: "Punchlines.ai writes jokes with you: type a setup and a GPT model tuned on late-night monologue gags supplies punchlines."
+source_url: "https://punchlines.ai/"
+featured: false
+category:
+  - "fun-tools"
+  - "creative-writing"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/punchlines.ai.ico"
+markdown: "## Overview\n\nPunchlines.ai writes jokes with you: type a setup and a GPT model tuned on late-night monologue gags supplies punchlines.\n\n## Links\n\n- Website: <https://punchlines.ai/>\n\nListed under Fun Tools, Story & Book Writing.\n"
+updated_at: "2026-12-07 19:52"

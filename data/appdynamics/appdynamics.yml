@@ -1,0 +1,13 @@
+name: "AppDynamics"
+description: "AppDynamics, now part of Splunk Observability, gives unified visibility across environments and stacks so teams can spot problems early and find root causes quickly."
+source_url: "https://www.splunk.com/en_us/appdynamics-joins-splunk.html?301=appdynamics"
+featured: false
+category:
+  - "monitoring-logs"
+  - "devops-cloud"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/splunk.com.ico"
+markdown: "## Overview\n\nAppDynamics, now part of Splunk Observability, gives unified visibility across environments and stacks so teams can spot problems early and find root causes quickly.\n\n## Links\n\n- Website: <https://www.splunk.com/en_us/appdynamics-joins-splunk.html?301=appdynamics>\n\nListed under Monitoring & Logs, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "LLMChat"
+description: "LLMChat is a chat app that connects to many language models, keeps your data stored locally and lets you create custom AI assistants."
+source_url: "https://llmchat.co/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "llms"
+tags:
+  - "local"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/llmchat.co.ico"
+markdown: "## Overview\n\nLLMChat is a chat app that connects to many language models, keeps your data stored locally and lets you create custom AI assistants.\n\n## Links\n\n- Website: <https://llmchat.co/>\n\nListed under AI Chatbots, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

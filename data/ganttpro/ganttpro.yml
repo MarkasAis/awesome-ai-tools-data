@@ -1,0 +1,13 @@
+name: "GanttPRO"
+description: "Gantt chart software in the browser for planning, scheduling and managing projects with teammates, including workload planning. Sign-up is free."
+source_url: "https://ganttpro.com/"
+featured: false
+category:
+  - "project-management"
+  - "team-collaboration"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/ganttpro.com.ico"
+markdown: "## Overview\n\nGantt chart software in the browser for planning, scheduling and managing projects with teammates, including workload planning. Sign-up is free.\n\n## Links\n\n- Website: <https://ganttpro.com/>\n\nListed under Project Management, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

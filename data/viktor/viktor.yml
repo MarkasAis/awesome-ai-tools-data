@@ -1,0 +1,15 @@
+name: "Viktor"
+description: "Viktor is an AI colleague living inside Slack and Teams from Microsoft, plugged into thousands of tools, that handles real tasks like dashboards, reports, code and campaigns. A free start is offered."
+source_url: "https://viktor.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "team-collaboration"
+  - "productivity-tools"
+tags:
+  - "free-plan"
+  - "plugin"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/viktor.com.ico"
+markdown: "## Overview\n\nViktor is an AI colleague living inside Slack and Teams from Microsoft, plugged into thousands of tools, that handles real tasks like dashboards, reports, code and campaigns. A free start is offered.\n\n## Links\n\n- Website: <https://viktor.com/>\n\nListed under Agent Builders & Frameworks, Team Collaboration, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

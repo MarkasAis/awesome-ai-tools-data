@@ -1,0 +1,13 @@
+name: "MarianaAI"
+description: "MarianaAI is an AI medical scribe that listens to patient encounters, writes the clinical documentation, offers real-time decision support and helps with billing."
+source_url: "https://marianaai.com/"
+featured: false
+category:
+  - "health-medicine"
+  - "transcription"
+tags:
+  - "enterprise"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/marianaai.com.ico"
+markdown: "## Overview\n\nMarianaAI is an AI medical scribe that listens to patient encounters, writes the clinical documentation, offers real-time decision support and helps with billing.\n\n## Links\n\n- Website: <https://marianaai.com/>\n\nListed under Health & Medicine, Transcription.\n"
+updated_at: "2026-12-07 19:52"

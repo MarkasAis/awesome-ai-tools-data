@@ -1,0 +1,13 @@
+name: "dif.sh"
+description: "dif.sh stores feature flags and split-test experiments as Markdown files inside a code repository, made for developers plus their coding agents. One command installs it, with no signup."
+source_url: "https://dif.sh/"
+featured: false
+category:
+  - "developer-tools"
+  - "devops-cloud"
+tags:
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/dif.sh.ico"
+markdown: "## Overview\n\ndif.sh stores feature flags and split-test experiments as Markdown files inside a code repository, made for developers plus their coding agents. One command installs it, with no signup.\n\n## Links\n\n- Website: <https://dif.sh/>\n\nListed under Developer Tools, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

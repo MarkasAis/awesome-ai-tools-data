@@ -1,0 +1,14 @@
+name: "Rowboat"
+description: "Rowboat lets you create several agents, put them in a group chat and have them work together toward shared goals. It is free and open source."
+source_url: "https://rowboatlabs.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "free-plan"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/rowboatlabs.com.ico"
+markdown: "## Overview\n\nRowboat lets you create several agents, put them in a group chat and have them work together toward shared goals. It is free and open source.\n\n## Links\n\n- Website: <https://rowboatlabs.com/>\n\nListed under Agent Builders & Frameworks, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

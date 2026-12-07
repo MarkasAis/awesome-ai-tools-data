@@ -1,0 +1,13 @@
+name: "Nume"
+description: "Nume acts as an AI finance chief for startups, small businesses and finance teams, turning live company data into ongoing financial insight and reporting."
+source_url: "https://www.nume.ai/"
+featured: false
+category:
+  - "accounting"
+  - "report-writing"
+  - "data-analysis"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/nume.ai.ico"
+markdown: "## Overview\n\nNume acts as an AI finance chief for startups, small businesses and finance teams, turning live company data into ongoing financial insight and reporting.\n\n## Links\n\n- Website: <https://www.nume.ai/>\n\nListed under Accounting & Bookkeeping, Report Writing, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

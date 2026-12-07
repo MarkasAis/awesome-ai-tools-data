@@ -1,0 +1,14 @@
+name: "TwinMind"
+description: "TwinMind is an AI memory app that records conversations and meetings, lets you search them later, and shares those memories with ChatGPT, Claude and similar tools."
+source_url: "https://twinmind.com/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "recorders-note-takers"
+  - "note-taking"
+tags:
+  - "mobile-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/twinmind.com.ico"
+markdown: "## Overview\n\nTwinMind is an AI memory app that records conversations and meetings, lets you search them later, and shares those memories with ChatGPT, Claude and similar tools.\n\n## Links\n\n- Website: <https://twinmind.com/>\n\nListed under Meeting Assistants, Recorders & Note Takers, Notes.\n"
+updated_at: "2026-12-07 19:52"

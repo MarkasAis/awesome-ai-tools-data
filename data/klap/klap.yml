@@ -1,0 +1,13 @@
+name: "Klap"
+description: "Klap is an AI tool that cuts long videos into vertical short clips, with virality scores, speaker-following reframing, captions and scheduling."
+source_url: "https://klap.app/"
+featured: false
+category:
+  - "short-clips"
+  - "video-editors"
+  - "captions-subtitles"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/klap.app.ico"
+markdown: "## Overview\n\nKlap is an AI tool that cuts long videos into vertical short clips, with virality scores, speaker-following reframing, captions and scheduling.\n\n## Links\n\n- Website: <https://klap.app/>\n\nListed under Short Clips & Repurposing, AI Video Editors, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

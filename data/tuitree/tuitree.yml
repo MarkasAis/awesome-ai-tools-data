@@ -1,0 +1,13 @@
+name: "tuitree"
+description: "tuitree gives you a terminal dashboard of Git worktrees alongside GitHub PRs, useful for following several coding agents that work in parallel."
+source_url: "https://github.com/8thlyr/tuitree"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ntuitree gives you a terminal dashboard of Git worktrees alongside GitHub PRs, useful for following several coding agents that work in parallel.\n\n## Links\n\n- Repository: <https://github.com/8thlyr/tuitree>\n\nLicense: MIT.\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

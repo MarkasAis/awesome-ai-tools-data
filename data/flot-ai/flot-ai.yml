@@ -1,0 +1,14 @@
+name: "Flot AI"
+description: "Flot AI is a copilot built on ChatGPT and GPT-4 that helps with writing, reading and memorizing inside any app or website."
+source_url: "https://flot.ai/"
+featured: false
+category:
+  - "writing-assistants"
+  - "rewriting-paraphrasing"
+  - "browser-assistants"
+tags:
+  - "browser-extension"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/flot.ai.ico"
+markdown: "## Overview\n\nFlot AI is a copilot built on ChatGPT and GPT-4 that helps with writing, reading and memorizing inside any app or website.\n\n## Links\n\n- Website: <https://flot.ai/>\n\nListed under Writing Assistants, Rewriting & Paraphrasing, Browser Assistants & Extensions.\n"
+updated_at: "2026-12-07 19:52"

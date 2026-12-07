@@ -1,0 +1,12 @@
+name: "Interviews Chat"
+description: "An AI interview copilot that gives real-time support during interviews, with personalized prep and plans that have no usage cap."
+source_url: "https://interviews.chat/"
+featured: false
+category:
+  - "interview-prep"
+  - "job-search"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/interviews.chat.ico"
+markdown: "## Overview\n\nAn AI interview copilot that gives real-time support during interviews, with personalized prep and plans that have no usage cap.\n\n## Links\n\n- Website: <https://interviews.chat/>\n\nListed under Interview Prep, Job Search.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "HNSWLIB"
+description: "HNSWLIB is an ANN index library implementing Hierarchical Navigable Small World graphs for fast approximate nearest neighbor search, with L2 and cosine metrics and C++ and Python bindings. A building block for vector engines."
+source_url: "https://github.com/nmslib/hnswlib"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Features\r\n\r\n- Fast query performance\r\n- Support for multi-core parallelism\r\n- Custom distance metrics: Euclidean, Cosine, L1, and more\r\n- Python and C++ interfaces\r\n\r\n## Installation and Usage\r\n\r\nHNSWLIB can be installed using pip, and its API is easy to use with Python and C++ examples provided in the official repository.\n"
+updated_at: "2026-12-07 19:52"

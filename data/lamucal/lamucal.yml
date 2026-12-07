@@ -1,0 +1,12 @@
+name: "Lamucal"
+description: "Lamucal turns YouTube links and MP3 files into chords, tabs and lyrics, with transposing, track separation and vocal removal for guitar, ukulele or piano players."
+source_url: "https://lamucal.com/"
+featured: false
+category:
+  - "music-generators"
+  - "audio-editing"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/lamucal.com.ico"
+markdown: "## Overview\n\nLamucal turns YouTube links and MP3 files into chords, tabs and lyrics, with transposing, track separation and vocal removal for guitar, ukulele or piano players.\n\n## Links\n\n- Website: <https://lamucal.com/>\n\nListed under Music Generators, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

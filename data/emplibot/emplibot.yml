@@ -1,0 +1,14 @@
+name: "Emplibot"
+description: "Emplibot automates content marketing by writing SEO-optimized blog posts and publishing them for you, so a small team can keep a blog running."
+source_url: "https://emplibot.com/"
+featured: false
+category:
+  - "blog-writing"
+  - "seo-writing"
+  - "content-generators"
+tags:
+  - "free-trial"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/emplibot.com.ico"
+markdown: "## Overview\n\nEmplibot automates content marketing by writing SEO-optimized blog posts and publishing them for you, so a small team can keep a blog running.\n\n## Links\n\n- Website: <https://emplibot.com/>\n\nListed under Blog Writing, SEO Writing, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

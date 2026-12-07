@@ -1,0 +1,13 @@
+name: "Sofodata"
+description: "Create secure RESTful APIs from CSV files. Upload a CSV file and instantly access the data via its API allowing faster application development. The free plan includes 2 APIs and 2,500 API calls per month. You don't need a credit card."
+source_url: "https://sofodata.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/sofodata.com.ico"
+markdown: "## Overview\r\n\r\nSofodata creates secure RESTful APIs from CSV files.\r\n\r\n## Features\r\n\r\n- Create RESTful APIs from CSV files\r\n- Upload CSV and access data via API\r\n- Free plan: 2 APIs and 2,500 API calls per month\r\n- No credit card required\r\n\r\n## Pricing\r\n\r\nFree plan includes 2 APIs and 2,500 API calls per month, no credit card.\n"
+updated_at: "2026-12-07 19:52"

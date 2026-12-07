@@ -1,0 +1,14 @@
+name: "Jinni AI"
+description: "Jinni is an AI assistant that lives in WhatsApp, answering questions in natural conversation across several languages and helping with everyday productivity."
+source_url: "https://askjinni.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "personal-assistants"
+tags:
+  - "multilingual"
+  - "mobile-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/askjinni.ai.ico"
+markdown: "## Overview\n\nJinni is an AI assistant that lives in WhatsApp, answering questions in natural conversation across several languages and helping with everyday productivity.\n\n## Links\n\n- Website: <https://askjinni.ai/>\n\nListed under AI Chatbots, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

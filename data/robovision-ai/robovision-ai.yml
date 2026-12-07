@@ -1,0 +1,13 @@
+name: "Robovision AI"
+description: "Robovision AI is a computer vision platform for building, training and deploying vision applications on the edge or in the cloud, used in packaging, food, semiconductor and healthcare settings."
+source_url: "https://robovision.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/robovision.ai.ico"
+markdown: "## Overview\n\nRobovision AI is a computer vision platform for building, training and deploying vision applications on the edge or in the cloud, used in packaging, food, semiconductor and healthcare settings.\n\n## Links\n\n- Website: <https://robovision.ai/>\n\nListed under Image Recognition & Vision, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "KitchenGPT"
+description: "KitchenGPT redesigns your kitchen from one uploaded photo across over 200 styles, keeping the existing layout so you can preview results before ordering."
+source_url: "https://kitchengpt.io/"
+featured: false
+category:
+  - "interior-architecture"
+  - "image-to-image"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/kitchengpt.io.ico"
+markdown: "## Overview\n\nKitchenGPT redesigns your kitchen from one uploaded photo across over 200 styles, keeping the existing layout so you can preview results before ordering.\n\n## Links\n\n- Website: <https://kitchengpt.io/>\n\nListed under Interior & Architecture, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

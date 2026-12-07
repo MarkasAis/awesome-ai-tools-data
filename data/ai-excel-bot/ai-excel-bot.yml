@@ -1,0 +1,13 @@
+name: "AI Excel Bot"
+description: "AI Excel Bot is a ChatGPT-based helper that writes and explains formulas for Excel and Google Sheets directly in the spreadsheet."
+source_url: "https://aiexcelbot.com/"
+featured: false
+category:
+  - "spreadsheets"
+  - "productivity-tools"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/aiexcelbot.com.ico"
+markdown: "## Overview\n\nAI Excel Bot is a ChatGPT-based helper that writes and explains formulas for Excel and Google Sheets directly in the spreadsheet.\n\n## Links\n\n- Website: <https://aiexcelbot.com/>\n\nListed under Spreadsheets, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

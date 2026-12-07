@@ -1,0 +1,13 @@
+name: "Entelligence"
+description: "Entelligence helps engineering teams run coding agents more cheaply and reliably, with a model router, usage insights and automated review of pull requests."
+source_url: "https://entelligence.ai/"
+featured: false
+category:
+  - "code-review"
+  - "developer-tools"
+  - "llmops-observability"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/entelligence.ai.ico"
+markdown: "## Overview\n\nEntelligence helps engineering teams run coding agents more cheaply and reliably, with a model router, usage insights and automated review of pull requests.\n\n## Links\n\n- Website: <https://entelligence.ai/>\n\nListed under Code Review, Developer Tools, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

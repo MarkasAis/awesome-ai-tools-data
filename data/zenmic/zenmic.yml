@@ -1,0 +1,12 @@
+name: "ZenMic"
+description: "ZenMic generates spoken audio from your text, files, links or subjects using more than 30 human-sounding voices, with complete control over the script and MP3 downloads. It suits ESL teachers, training teams and podcasters."
+source_url: "https://zenmic.com/"
+featured: false
+category:
+  - "text-to-speech"
+  - "podcast-tools"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/zenmic.com.ico"
+markdown: "## Overview\n\nZenMic generates spoken audio from your text, files, links or subjects using more than 30 human-sounding voices, with complete control over the script and MP3 downloads. It suits ESL teachers, training teams and podcasters.\n\n## Links\n\n- Website: <https://zenmic.com/>\n\nListed under Text to Speech, Podcast Tools.\n"
+updated_at: "2026-12-07 19:52"

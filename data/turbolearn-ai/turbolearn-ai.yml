@@ -1,0 +1,14 @@
+name: "TurboLearn AI"
+description: "TurboLearn turns videos, audio, PDFs and web pages into lessons, notes, flashcards and quizzes for students. It is free to start."
+source_url: "https://www.turbo.ai/"
+featured: false
+category:
+  - "learning-assistants"
+  - "note-taking"
+  - "quizzes-flashcards"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/turbo.ai.ico"
+markdown: "## Overview\n\nTurboLearn turns videos, audio, PDFs and web pages into lessons, notes, flashcards and quizzes for students. It is free to start.\n\n## Links\n\n- Website: <https://www.turbo.ai/>\n\nListed under Learning Assistants, Notes, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

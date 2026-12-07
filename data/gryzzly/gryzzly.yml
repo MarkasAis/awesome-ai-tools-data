@@ -1,0 +1,13 @@
+name: "Gryzzly"
+description: "Gryzzly is a Slack chatbot for logging working time, watching project budgets and tracking profitability."
+source_url: "https://gryzzly.io/"
+featured: false
+category:
+  - "project-management"
+  - "data-analysis"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/gryzzly.io.ico"
+markdown: "## Overview\n\nGryzzly is a Slack chatbot for logging working time, watching project budgets and tracking profitability.\n\n## Links\n\n- Website: <https://gryzzly.io/>\n\nListed under Project Management, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "IP Geolocation - Forever Free"
+description: "IP Geolocation API - Forever free plan for developers with a 1,000 requests per day limit."
+source_url: "https://ipgeolocation.io/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/ipgeolocation.io.ico"
+markdown: "## Overview\r\n\r\nIP Geolocation API with a forever free plan for developers.\r\n\r\n## Features\r\n\r\n- IP geolocation API\r\n- Forever free plan\r\n- 1,000 requests per day limit\r\n\r\n## Pricing\r\n\r\nForever free plan with 1,000 requests per day limit.\n"
+updated_at: "2026-12-07 19:52"

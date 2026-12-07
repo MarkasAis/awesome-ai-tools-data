@@ -1,0 +1,12 @@
+name: "Drizz"
+description: "Drizz tests AI agents in simulated companies: run an agent against stand-in copies of Slack, Gmail and Calendar many times from one starting state, and grade each run."
+source_url: "https://drizz.dev/"
+featured: false
+category:
+  - "testing-qa"
+  - "llmops-observability"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/drizz.dev.ico"
+markdown: "## Overview\n\nDrizz tests AI agents in simulated companies: run an agent against stand-in copies of Slack, Gmail and Calendar many times from one starting state, and grade each run.\n\n## Links\n\n- Website: <https://drizz.dev/>\n\nListed under Testing & QA, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Defang"
+description: "Defang helps organizations adopt AI while keeping control of their own engineering, finding what limits returns and building a production workflow they own."
+source_url: "https://defang.io/"
+featured: false
+category:
+  - "devops-cloud"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/defang.io.ico"
+markdown: "## Overview\n\nDefang helps organizations adopt AI while keeping control of their own engineering, finding what limits returns and building a production workflow they own.\n\n## Links\n\n- Website: <https://defang.io/>\n\nListed under DevOps & Cloud, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

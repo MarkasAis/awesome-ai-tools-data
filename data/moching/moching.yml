@@ -1,0 +1,14 @@
+name: "Moching"
+description: "Moching takes over your PC as a desktop AI agent, combining screen perception, browser control, Office automation and a large set of native tools."
+source_url: "https://github.com/moching-ai-dev/moching"
+featured: false
+category:
+  - "personal-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMoching takes over your PC as a desktop AI agent, combining screen perception, browser control, Office automation and a large set of native tools.\n\n## Links\n\n- Repository: <https://github.com/moching-ai-dev/moching>\n\nListed under Personal Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

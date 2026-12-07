@@ -1,0 +1,13 @@
+name: "data.world"
+description: "data.world is a cloud data catalog built on a knowledge graph, helping enterprises find data, govern it and collaborate on data products and analytics."
+source_url: "https://data.world/"
+featured: false
+category:
+  - "knowledge-management"
+  - "data-analysis"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/data.world.ico"
+markdown: "## Overview\n\ndata.world is a cloud data catalog built on a knowledge graph, helping enterprises find data, govern it and collaborate on data products and analytics.\n\n## Links\n\n- Website: <https://data.world/>\n\nListed under Knowledge Bases, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

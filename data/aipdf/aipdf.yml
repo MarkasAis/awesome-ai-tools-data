@@ -1,0 +1,13 @@
+name: "aiPDF"
+description: "aiPDF lets you ask questions of a PDF, an online article, a video from YouTube or a podcast, get a summary and pick out the main insights."
+source_url: "https://aipdf.ai/"
+featured: false
+category:
+  - "pdf-tools"
+  - "summarizers"
+  - "document-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/aipdf.ai.ico"
+markdown: "## Overview\n\naiPDF lets you ask questions of a PDF, an online article, a video from YouTube or a podcast, get a summary and pick out the main insights.\n\n## Links\n\n- Website: <https://aipdf.ai/>\n\nListed under PDF Tools, Summarizers, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "text-generation-webui"
+description: "text-generation-webui is a Gradio-based web interface for running large language models locally. It supports text generation, chat, and model inference for writing tasks. The project is open source and self-hosted."
+source_url: "https://github.com/oobabooga/textgen"
+featured: false
+category:
+  - "writing-assistants"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "local"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://github.com/oobabooga/text-generation-webui>\r\n\r\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 19:52"

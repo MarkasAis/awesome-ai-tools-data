@@ -1,0 +1,12 @@
+name: "Ready"
+description: "Ready monitors the sources you choose, maps how people and events relate, and alerts you as soon as something shifts around you."
+source_url: "https://ready.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "productivity-tools"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/ready.ai.ico"
+markdown: "## Overview\n\nReady monitors the sources you choose, maps how people and events relate, and alerts you as soon as something shifts around you.\n\n## Links\n\n- Website: <https://ready.ai/>\n\nListed under Research Tools, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

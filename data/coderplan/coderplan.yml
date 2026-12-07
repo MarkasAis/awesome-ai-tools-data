@@ -1,0 +1,13 @@
+name: "CoderPlan"
+description: "CoderPlan is an API gateway for developers that routes Gemini CLI, Codex and Claude Code traffic plus third-party models, billed pay-as-you-go with per-call records of credits, tokens, caching and cost."
+source_url: "https://coderplan.ai/"
+featured: false
+category:
+  - "llm-gateways"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/coderplan.ai.ico"
+markdown: "## Overview\n\nCoderPlan is an API gateway for developers that routes Gemini CLI, Codex and Claude Code traffic plus third-party models, billed pay-as-you-go with per-call records of credits, tokens, caching and cost.\n\n## Links\n\n- Website: <https://coderplan.ai/>\n\nListed under LLM Gateways & Routers, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

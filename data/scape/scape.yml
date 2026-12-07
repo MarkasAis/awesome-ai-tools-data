@@ -1,0 +1,13 @@
+name: "Scape"
+description: "Scape is an email app for professionals that drafts replies by itself, brings the important messages to the top and records meetings without a bot."
+source_url: "https://scape.app/"
+featured: false
+category:
+  - "email-assistants"
+  - "meeting-assistants"
+tags:
+  - "desktop-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/scape.app.ico"
+markdown: "## Overview\n\nScape is an email app for professionals that drafts replies by itself, brings the important messages to the top and records meetings without a bot.\n\n## Links\n\n- Website: <https://scape.app/>\n\nListed under Email Assistants, Meeting Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "BetterClaw"
+description: "Hand an AI agent a task written in everyday English and it works nonstop in the cloud across 500+ apps, answering through Slack, Telegram or Gmail, with your own model keys."
+source_url: "https://betterclaw.io/"
+featured: false
+category:
+  - "agent-builders"
+  - "autonomous-agents"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/betterclaw.io.ico"
+markdown: "## Overview\n\nHand an AI agent a task written in everyday English and it works nonstop in the cloud across 500+ apps, answering through Slack, Telegram or Gmail, with your own model keys.\n\n## Links\n\n- Website: <https://betterclaw.io/>\n\nListed under Agent Builders & Frameworks, Autonomous Agents, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

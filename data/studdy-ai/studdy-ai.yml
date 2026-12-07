@@ -1,0 +1,13 @@
+name: "Studdy AI"
+description: "Studdy is an AI tutor that explains problems stage by stage on a shared interactive whiteboard, covering maths, science and other subjects. You can try it free."
+source_url: "https://studdyai.com/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/studdyai.com.ico"
+markdown: "## Overview\n\nStuddy is an AI tutor that explains problems stage by stage on a shared interactive whiteboard, covering maths, science and other subjects. You can try it free.\n\n## Links\n\n- Website: <https://studdyai.com/>\n\nListed under Homework Help, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

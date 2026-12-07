@@ -1,0 +1,14 @@
+name: "Anvil"
+description: "Anvil stores personas, skills and rules in a database encrypted on your own computer, then carries that memory into Claude Code, Codex, Copilot, Cline and other AI assistants. Everything stays local."
+source_url: "https://xrosswarden.com/anvil"
+featured: false
+category:
+  - "developer-tools"
+  - "knowledge-management"
+tags:
+  - "local"
+  - "privacy-focused"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/xrosswarden.com.ico"
+markdown: "## Overview\n\nAnvil stores personas, skills and rules in a database encrypted on your own computer, then carries that memory into Claude Code, Codex, Copilot, Cline and other AI assistants. Everything stays local.\n\n## Links\n\n- Website: <https://xrosswarden.com/anvil>\n\nListed under Developer Tools, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

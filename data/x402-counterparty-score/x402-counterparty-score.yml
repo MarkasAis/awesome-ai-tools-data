@@ -1,0 +1,11 @@
+name: "x402 Counterparty Score"
+description: "x402 Counterparty Score gives a trusted, caution or avoid verdict for any x402 endpoint or pay-to address, with wash-trading ratio and repeat-buyer rate from public on-chain settlement data, refreshed daily."
+source_url: "https://x402score.org/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/x402score.org.ico"
+markdown: "## Overview\r\n\r\nx402 Counterparty Score provides trust verdicts for x402 endpoints and pay-to addresses.\r\n\r\n## Features\r\n\r\n- Trust verdict (trusted/caution/avoid)\r\n- Wash-trading ratio, real-buyer count, and repeat-buyer rate\r\n- Deterministic economic-authenticity scoring computed from public on-chain settlement data\r\n- Refreshed daily\r\n\r\n## Pricing\r\n\r\n- $0.02 USDC per call on Base via CDP facilitator\r\n- Free sample tool for schema validation\r\n- No API keys\r\n\r\n## Deployment\r\n\r\nCloud API\n"
+updated_at: "2026-12-07 19:52"

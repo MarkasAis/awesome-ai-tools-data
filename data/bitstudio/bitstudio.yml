@@ -1,0 +1,13 @@
+name: "bitStudio"
+description: "bitStudio produces consistent fashion imagery with AI from flat lay shots and product photos, and reuses models and presets across catalogs and campaigns for ecommerce brands."
+source_url: "https://bitstudio.ai/"
+featured: false
+category:
+  - "fashion-try-on"
+  - "ecommerce"
+tags:
+  - "free-trial"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/bitstudio.ai.ico"
+markdown: "## Overview\n\nbitStudio produces consistent fashion imagery with AI from flat lay shots and product photos, and reuses models and presets across catalogs and campaigns for ecommerce brands.\n\n## Links\n\n- Website: <https://bitstudio.ai/>\n\nListed under Fashion & Virtual Try-On, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Video Killed The Radio Star"
+description: "A notebook and set of tools that automate music video production end to end with generative AI."
+source_url: "https://github.com/dmarx/video-killed-the-radio-star"
+featured: false
+category:
+  - "video-generators"
+  - "animation"
+  - "music-generators"
+tags:
+  - "open-source"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA notebook and set of tools that automate music video production end to end with generative AI.\n\n## Links\n\n- Repository: <https://github.com/dmarx/video-killed-the-radio-star>\n\nLicense: MIT.\n\nListed under AI Video Generators, Animation & Cartoons, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Workday"
+description: "Workday is an enterprise platform covering HR, finance and IT, with agentic AI, planning and analytics for managing workforce and money."
+source_url: "https://workday.com/"
+featured: false
+category:
+  - "recruiting-hr"
+  - "accounting"
+  - "data-analysis"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/workday.com.ico"
+markdown: "## Overview\n\nWorkday is an enterprise platform covering HR, finance and IT, with agentic AI, planning and analytics for managing workforce and money.\n\n## Links\n\n- Website: <https://workday.com/>\n\nListed under Recruiting & HR, Accounting & Bookkeeping, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

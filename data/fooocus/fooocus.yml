@@ -1,0 +1,13 @@
+name: "Fooocus"
+description: "Fooocus Online is an AI image generator that turns ideas into pictures, with generation and editing tools available for free."
+source_url: "https://fooocus.one/"
+featured: false
+category:
+  - "image-generators"
+  - "text-to-image"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/fooocus.one.ico"
+markdown: "## Overview\n\nFooocus Online is an AI image generator that turns ideas into pictures, with generation and editing tools available for free.\n\n## Links\n\n- Website: <https://fooocus.one/>\n\nListed under AI Image Generators, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,16 @@
+name: "Screenity"
+description: "Screenity records your screen and edits the video afterward, adding scenes, zoom effects and captions. It is open source, free and respects privacy."
+source_url: "https://screenity.io/"
+featured: false
+category:
+  - "screen-recording"
+  - "video-editors"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "privacy-focused"
+  - "browser-extension"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/screenity.io.ico"
+markdown: "## Overview\n\nScreenity records your screen and edits the video afterward, adding scenes, zoom effects and captions. It is open source, free and respects privacy.\n\n## Links\n\n- Website: <https://screenity.io/>\n\nListed under Screen & Video Recording, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

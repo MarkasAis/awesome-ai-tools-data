@@ -1,0 +1,12 @@
+name: "Modulate"
+description: "Modulate builds voice AI that reads real conversations, including a listening model aimed at understanding what is said and how, and it also serves voice chat and voice skin use cases."
+source_url: "https://modulate.ai/"
+featured: false
+category:
+  - "voice-assistants"
+  - "speech-to-text"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/modulate.ai.ico"
+markdown: "## Overview\n\nModulate builds voice AI that reads real conversations, including a listening model aimed at understanding what is said and how, and it also serves voice chat and voice skin use cases.\n\n## Links\n\n- Website: <https://modulate.ai/>\n\nListed under Voice Assistants & Voice Agents, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

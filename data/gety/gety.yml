@@ -1,0 +1,15 @@
+name: "Gety"
+description: "Gety is a file search engine that runs on your machine, finding any document in a flash through OCR and meaning-based matching, and feeds exact context to AI agents."
+source_url: "https://gety.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "document-assistants"
+  - "ai-search-engines"
+tags:
+  - "local"
+  - "privacy-focused"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/gety.ai.ico"
+markdown: "## Overview\n\nGety is a file search engine that runs on your machine, finding any document in a flash through OCR and meaning-based matching, and feeds exact context to AI agents.\n\n## Links\n\n- Website: <https://gety.ai/>\n\nListed under Knowledge Bases, Document Assistants, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

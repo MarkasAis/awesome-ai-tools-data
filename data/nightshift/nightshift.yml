@@ -1,0 +1,14 @@
+name: "Nightshift"
+description: "Nightshift is a plugin for Cursor, Codex and Claude Code that plans a job with you, runs it as an unattended shift with failure recovery, and leaves a receipt per item listing changes and checks."
+source_url: "https://github.com/orwa-mahmoud/nightshift"
+featured: false
+category:
+  - "autonomous-agents"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nNightshift is a plugin for Cursor, Codex and Claude Code that plans a job with you, runs it as an unattended shift with failure recovery, and leaves a receipt per item listing changes and checks.\n\n## Links\n\n- Repository: <https://github.com/orwa-mahmoud/nightshift>\n\nLicense: MIT.\n\nListed under Autonomous Agents, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

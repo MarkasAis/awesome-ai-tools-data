@@ -1,0 +1,11 @@
+name: "Amazon ElastiCache Vector Search"
+description: "Amazon ElastiCache Vector Search extends ElastiCache for Redis with HNSW indexing for k-NN similarity and hybrid lexical plus vector search. It suits semantic caching, real-time recommendations and RAG on hot data."
+source_url: "https://aws.amazon.com/blogs/database/announcing-vector-search-for-amazon-elasticache"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Overview\r\n\r\nAmazon ElastiCache now supports vector indexing, searching, and updating billions of high-dimensional vectors with microsecond latencies and up to 99% recall.\r\n\r\n## Key Features\r\n\r\n**Performance**:\r\n- Microsecond latencies\r\n- Up to 99% recall\r\n- HNSW algorithm support\r\n- O(log N) time complexity\r\n\r\n**Scale**:\r\n- Billions of vectors\r\n- High-throughput scenarios\r\n- Sub-millisecond response times\r\n\r\n**Integration**:\r\n- Amazon Bedrock\r\n- Amazon SageMaker\r\n- Anthropic\r\n- OpenAI\r\n\r\n## Use Cases\r\n\r\n**Semantic Caching**:\r\n- 92% cache hit ratios\r\n- Reduce LLM costs and latency\r\n- Reuse responses for similar queries\r\n\r\n**Real-Time Search**:\r\n- Sub-millisecond similarity search\r\n- In-memory performance\r\n- High-throughput applications\r\n\r\n## Benefits\r\n\r\n- Managed service (no infrastructure)\r\n- AWS ecosystem integration\r\n- High availability\r\n- Cost-effective for caching\r\n\r\n## Availability\r\n\r\nAvailable in AWS ElastiCache for Redis\n"
+updated_at: "2026-12-07 19:52"

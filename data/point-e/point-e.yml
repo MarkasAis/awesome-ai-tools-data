@@ -1,0 +1,13 @@
+name: "Point-E"
+description: "Point-E is OpenAI's model that generates 3D point clouds with diffusion, giving researchers a way to synthesize 3D objects from prompts."
+source_url: "https://github.com/openai/point-e"
+featured: false
+category:
+  - "3d-generators"
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPoint-E is OpenAI's model that generates 3D point clouds with diffusion, giving researchers a way to synthesize 3D objects from prompts.\n\n## Links\n\n- Repository: <https://github.com/openai/point-e>\n\nLicense: MIT.\n\nListed under 3D Model Generators, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

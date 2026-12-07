@@ -1,0 +1,12 @@
+name: "Databox"
+description: "Databox is an agentic analytics platform that joins performance figures, company context and AI workflows so your team or your agents can act sooner."
+source_url: "https://databox.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "marketing-analytics"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/databox.com.ico"
+markdown: "## Overview\n\nDatabox is an agentic analytics platform that joins performance figures, company context and AI workflows so your team or your agents can act sooner.\n\n## Links\n\n- Website: <https://databox.com/>\n\nListed under Data Analysis & BI, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

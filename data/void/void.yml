@@ -1,0 +1,15 @@
+name: "Void"
+description: "Void is a code editor forked from VS Code with open source code and built-in AI, which keeps your data private and lets you connect any model you prefer."
+source_url: "https://voideditor.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "privacy-focused"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/voideditor.com.ico"
+markdown: "## Overview\n\nVoid is a code editor forked from VS Code with open source code and built-in AI, which keeps your data private and lets you connect any model you prefer.\n\n## Links\n\n- Website: <https://voideditor.com/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

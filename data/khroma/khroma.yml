@@ -1,0 +1,12 @@
+name: "Khroma"
+description: "An AI color palette generator that learns user preferences to create combinations. It is designed for designers seeking color inspiration."
+source_url: "https://khroma.co/"
+featured: false
+category:
+  - "graphic-design"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/khroma.co.ico"
+markdown: "## Pricing\r\n\r\nFree.\r\n\r\n## Links\r\n\r\n- Website: <https://khroma.co/>\r\n\r\nLicense: Proprietary.\n"
+updated_at: "2026-12-07 19:52"

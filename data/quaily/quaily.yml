@@ -1,0 +1,12 @@
+name: "Quaily"
+description: "Quaily is a newsletter service for creators that sends to email, Telegram and Discord, connects with Obsidian and has AI writing help."
+source_url: "https://quaily.com/"
+featured: false
+category:
+  - "newsletters"
+  - "content-generators"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/quaily.com.ico"
+markdown: "## Overview\n\nQuaily is a newsletter service for creators that sends to email, Telegram and Discord, connects with Obsidian and has AI writing help.\n\n## Links\n\n- Website: <https://quaily.com/>\n\nListed under Newsletter Tools, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "TinyFish"
+description: "Serverless infrastructure that lets AI web agents work across hundreds of sites at once, signing in, navigating, extracting data and automating web tasks through one API."
+source_url: "https://tinyfish.ai/"
+featured: false
+category:
+  - "web-scraping"
+  - "agent-infrastructure"
+  - "agent-builders"
+tags:
+  - "api"
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/tinyfish.ai.ico"
+markdown: "## Overview\n\nServerless infrastructure that lets AI web agents work across hundreds of sites at once, signing in, navigating, extracting data and automating web tasks through one API.\n\n## Links\n\n- Website: <https://tinyfish.ai/>\n\nListed under Web Scraping & Data Extraction, Agent Infrastructure, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "TickerTrends"
+description: "TickerTrends tracks early demand signals and KPI-style indicators for public and private companies, for investors and analysts watching consumer and business buying intent."
+source_url: "https://tickertrends.io/"
+featured: false
+category:
+  - "investing-trading"
+  - "data-analysis"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/tickertrends.io.ico"
+markdown: "## Overview\n\nTickerTrends tracks early demand signals and KPI-style indicators for public and private companies, for investors and analysts watching consumer and business buying intent.\n\n## Links\n\n- Website: <https://tickertrends.io/>\n\nListed under Investing & Trading, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

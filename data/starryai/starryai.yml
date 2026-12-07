@@ -1,0 +1,15 @@
+name: "starryai"
+description: "starryai generates images and videos from text ideas, edits existing ones, or takes a photo as inspiration, and offers a free tier."
+source_url: "https://starryai.com/"
+featured: false
+category:
+  - "art-generators"
+  - "text-to-image"
+  - "image-to-image"
+tags:
+  - "free-plan"
+  - "mobile-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/starryai.com.ico"
+markdown: "## Overview\n\nstarryai generates images and videos from text ideas, edits existing ones, or takes a photo as inspiration, and offers a free tier.\n\n## Links\n\n- Website: <https://starryai.com/>\n\nListed under AI Art Generators, Text to Image, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

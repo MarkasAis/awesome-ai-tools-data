@@ -1,0 +1,14 @@
+name: "Google Stitch"
+description: "A Google AI tool for generating user interface designs from natural language descriptions. It is currently available as a preview project."
+source_url: "https://stitch.google.com/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "graphic-design"
+  - "no-code-low-code"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/stitch.google.com.ico"
+markdown: "## Pricing\r\n\r\nFree.\r\n\r\n## Links\r\n\r\n- Website: <https://stitch.google.com/>\r\n\r\nLicense: Proprietary.\n"
+updated_at: "2026-12-07 19:52"

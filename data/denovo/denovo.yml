@@ -1,0 +1,12 @@
+name: "Denovo"
+description: "Denovo is an AI business builder that sets up your site, brand, payments through Stripe and first customers, and keeps at it until someone actually pays."
+source_url: "https://denovo.dev/"
+featured: false
+category:
+  - "app-builders"
+  - "business-strategy"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/denovo.dev.ico"
+markdown: "## Overview\n\nDenovo is an AI business builder that sets up your site, brand, payments through Stripe and first customers, and keeps at it until someone actually pays.\n\n## Links\n\n- Website: <https://denovo.dev/>\n\nListed under AI App Builders, Business Ideas & Strategy.\n"
+updated_at: "2026-12-07 19:52"

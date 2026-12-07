@@ -1,0 +1,13 @@
+name: "Rozetta"
+description: "Rozetta is a Japanese company known for machine translation that now builds closed, domain-specific generative AI for firms, notably in pharma and finance."
+source_url: "https://rozetta.jp/"
+featured: false
+category:
+  - "translation"
+  - "document-assistants"
+tags:
+  - "enterprise"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/rozetta.jp.ico"
+markdown: "## Overview\n\nRozetta is a Japanese company known for machine translation that now builds closed, domain-specific generative AI for firms, notably in pharma and finance.\n\n## Links\n\n- Website: <https://rozetta.jp/>\n\nListed under Translation, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

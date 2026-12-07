@@ -1,0 +1,12 @@
+name: "Klavis AI"
+description: "Klavis AI builds reinforcement learning environments and training data for areas such as long-horizon coding, science, knowledge work and agent tool use."
+source_url: "https://klavis.ai/"
+featured: false
+category:
+  - "ml-platforms"
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/klavis.ai.ico"
+markdown: "## Overview\n\nKlavis AI builds reinforcement learning environments and training data for areas such as long-horizon coding, science, knowledge work and agent tool use.\n\n## Links\n\n- Website: <https://klavis.ai/>\n\nListed under ML Platforms & Training, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

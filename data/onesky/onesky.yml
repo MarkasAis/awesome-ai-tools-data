@@ -1,0 +1,13 @@
+name: "OneSky"
+description: "OneSky is a localization hub where a team of AI agents translates and checks quality across more than 100 languages, covering websites, apps, marketing, documents and databases."
+source_url: "https://onesky.ai/"
+featured: false
+category:
+  - "translation"
+tags:
+  - "multilingual"
+  - "enterprise"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/onesky.ai.ico"
+markdown: "## Overview\n\nOneSky is a localization hub where a team of AI agents translates and checks quality across more than 100 languages, covering websites, apps, marketing, documents and databases.\n\n## Links\n\n- Website: <https://onesky.ai/>\n\nListed under Translation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Kusho AI"
+description: "KushoAI runs autonomous agents inside CI/CD pipelines to test, repair and monitor software continuously, and is known for AI-driven API testing."
+source_url: "https://kusho.ai/"
+featured: false
+category:
+  - "testing-qa"
+  - "devops-cloud"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/kusho.ai.ico"
+markdown: "## Overview\n\nKushoAI runs autonomous agents inside CI/CD pipelines to test, repair and monitor software continuously, and is known for AI-driven API testing.\n\n## Links\n\n- Website: <https://kusho.ai/>\n\nListed under Testing & QA, DevOps & Cloud, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

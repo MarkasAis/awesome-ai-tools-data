@@ -1,0 +1,12 @@
+name: "Analytics Vidhya"
+description: "Analytics Vidhya is a hub for analytics practitioners and AI learners, publishing courses, articles and industry news on data science and ML."
+source_url: "https://www.analyticsvidhya.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/analyticsvidhya.com.ico"
+markdown: "## Overview\n\nAnalytics Vidhya is a hub for analytics practitioners and AI learners, publishing courses, articles and industry news on data science and ML.\n\n## Links\n\n- Website: <https://www.analyticsvidhya.com/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

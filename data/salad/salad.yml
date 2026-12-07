@@ -1,0 +1,14 @@
+name: "Salad"
+description: "Distributed cloud platform leveraging consumer GPUs for containerized AI workloads. Provides scalable inference and batch processing at low cost. Pricing is paid."
+source_url: "https://salad.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "transcription"
+  - "devops-cloud"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/salad.com.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://salad.com/>\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "a0.dev"
+description: "a0.dev builds iOS and Android apps with AI and deploys them directly to the App Store and Google Play."
+source_url: "https://a0.dev/"
+featured: false
+category:
+  - "app-builders"
+  - "code-assistants"
+tags:
+  - "mobile-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/a0.dev.ico"
+markdown: "## Overview\n\na0.dev builds iOS and Android apps with AI and deploys them directly to the App Store and Google Play.\n\n## Links\n\n- Website: <https://a0.dev/>\n\nListed under AI App Builders, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

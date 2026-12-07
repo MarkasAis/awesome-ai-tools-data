@@ -1,0 +1,15 @@
+name: "Tolgee"
+description: "Tolgee is an open-source localization platform for developers, with in-app translation, integrations and collaboration tools for apps that serve many languages, free to start."
+source_url: "https://tolgee.io/"
+featured: false
+category:
+  - "translation"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/tolgee.io.ico"
+markdown: "## Overview\n\nTolgee is an open-source localization platform for developers, with in-app translation, integrations and collaboration tools for apps that serve many languages, free to start.\n\n## Links\n\n- Website: <https://tolgee.io/>\n\nListed under Translation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

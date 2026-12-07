@@ -1,0 +1,12 @@
+name: "Shortwave"
+description: "Shortwave is an email client with an AI agent that organizes, writes, searches and schedules from a single prompt."
+source_url: "https://shortwave.com/"
+featured: false
+category:
+  - "email-assistants"
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/shortwave.com.ico"
+markdown: "## Overview\n\nShortwave is an email client with an AI agent that organizes, writes, searches and schedules from a single prompt.\n\n## Links\n\n- Website: <https://shortwave.com/>\n\nListed under Email Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

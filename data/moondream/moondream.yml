@@ -1,0 +1,14 @@
+name: "Moondream"
+description: "Family of open-source vision language models for visual reasoning and object detection, offered in several sizes from edge devices to production servers."
+source_url: "https://moondream.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "open-source-models"
+tags:
+  - "open-source"
+  - "local"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/moondream.ai.ico"
+markdown: "## Overview\n\nFamily of open-source vision language models for visual reasoning and object detection, offered in several sizes from edge devices to production servers.\n\n## Links\n\n- Website: <https://moondream.ai/>\n\nListed under Image Recognition & Vision, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

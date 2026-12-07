@@ -1,0 +1,13 @@
+name: "Ibex Medical Analytics"
+description: "Ibex makes AI diagnostic software that assists pathologists in cancer diagnosis, reviewing tissue slides to support better patient care."
+source_url: "https://ibex-ai.com/"
+featured: false
+category:
+  - "health-medicine"
+  - "image-recognition"
+tags:
+  - "enterprise"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/ibex-ai.com.ico"
+markdown: "## Overview\n\nIbex makes AI diagnostic software that assists pathologists in cancer diagnosis, reviewing tissue slides to support better patient care.\n\n## Links\n\n- Website: <https://ibex-ai.com/>\n\nListed under Health & Medicine, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

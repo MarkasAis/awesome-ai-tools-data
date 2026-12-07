@@ -1,0 +1,12 @@
+name: "Tendem"
+description: "Tendem completes any task you hand over by combining quick AI workflows with a human expert who checks the outcome."
+source_url: "https://tendem.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "productivity-tools"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/tendem.ai.ico"
+markdown: "## Overview\n\nTendem completes any task you hand over by combining quick AI workflows with a human expert who checks the outcome.\n\n## Links\n\n- Website: <https://tendem.ai/>\n\nListed under Workflow Automation, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

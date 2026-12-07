@@ -1,0 +1,15 @@
+name: "Audeus"
+description: "Audeus speaks your PDFs, Word files, EPUBs, webpages and scanned pages out loud using natural AI voices that highlight each word as it goes."
+source_url: "https://audeus.com/"
+featured: false
+category:
+  - "text-to-speech"
+  - "productivity-tools"
+tags:
+  - "browser-extension"
+  - "mobile-app"
+  - "free-trial"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/audeus.com.ico"
+markdown: "## Overview\n\nAudeus speaks your PDFs, Word files, EPUBs, webpages and scanned pages out loud using natural AI voices that highlight each word as it goes.\n\n## Links\n\n- Website: <https://audeus.com/>\n\nListed under Text to Speech, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

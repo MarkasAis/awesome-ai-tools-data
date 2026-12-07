@@ -1,0 +1,15 @@
+name: "Tencent WorkBuddy"
+description: "WorkBuddy is a Mac and Windows desktop agent. Type what you need in one line and it hands back completed reports, slide decks and spreadsheets assembled from your own files, free to begin."
+source_url: "https://workbuddy.ai/"
+featured: false
+category:
+  - "productivity-tools"
+  - "document-assistants"
+  - "data-analysis"
+tags:
+  - "desktop-app"
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/workbuddy.ai.ico"
+markdown: "## Overview\n\nWorkBuddy is a Mac and Windows desktop agent. Type what you need in one line and it hands back completed reports, slide decks and spreadsheets assembled from your own files, free to begin.\n\n## Links\n\n- Website: <https://workbuddy.ai/>\n\nListed under Productivity Tools, Document Assistants, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

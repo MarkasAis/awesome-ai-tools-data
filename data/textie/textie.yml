@@ -1,0 +1,12 @@
+name: "Textie"
+description: "A multi-purpose AI toolkit for daily work: writing, chat, image making, slide decks, voice features and translating documents."
+source_url: "https://textie.ai/"
+featured: false
+category:
+  - "content-generators"
+  - "ai-chatbots"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/textie.ai.ico"
+markdown: "## Overview\n\nA multi-purpose AI toolkit for daily work: writing, chat, image making, slide decks, voice features and translating documents.\n\n## Links\n\n- Website: <https://textie.ai/>\n\nListed under Content Generators, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

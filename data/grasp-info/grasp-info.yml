@@ -1,0 +1,16 @@
+name: "Grasp.info"
+description: "Grasp summarizes PDFs, Word and PowerPoint files and YouTube videos, reads handwriting with OCR, makes quizzes and translates pages through its Chrome extension, in many languages."
+source_url: "https://grasp.info/"
+featured: false
+category:
+  - "summarizers"
+  - "pdf-tools"
+  - "quizzes-flashcards"
+tags:
+  - "browser-extension"
+  - "multilingual"
+  - "free-trial"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/grasp.info.ico"
+markdown: "## Overview\n\nGrasp summarizes PDFs, Word and PowerPoint files and YouTube videos, reads handwriting with OCR, makes quizzes and translates pages through its Chrome extension, in many languages.\n\n## Links\n\n- Website: <https://grasp.info/>\n\nListed under Summarizers, PDF Tools, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

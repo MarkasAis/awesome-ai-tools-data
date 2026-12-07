@@ -1,0 +1,11 @@
+name: "Reflag"
+description: "Reflag, previously known as Bucket, is a TypeScript feature management tool that handles feature flags and tracks how customers adopt features."
+source_url: "https://reflag.com/"
+featured: false
+category:
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/reflag.com.ico"
+markdown: "## Overview\n\nReflag, previously known as Bucket, is a TypeScript feature management tool that handles feature flags and tracks how customers adopt features.\n\n## Links\n\n- Website: <https://reflag.com/>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

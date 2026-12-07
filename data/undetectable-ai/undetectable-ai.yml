@@ -1,0 +1,14 @@
+name: "Undetectable AI"
+description: "Undetectable AI is an AI humanizer tool designed to rewrite text so it bypasses AI detection algorithms, with a user-friendly interface and versatile use cases. The listing identifies it as open source."
+source_url: "https://undetectable.ai/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "ai-detectors"
+  - "academic-writing"
+tags:
+  - "open-source"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/undetectable.ai.ico"
+markdown: "## Overview\r\n\r\nUndetectable AI is a text rewriting tool intended to humanize AI-generated content so it remains undetectable to AI detection algorithms.\r\n\r\n## Key Features\r\n\r\n- Advanced AI detection avoidance\r\n- User-friendly interface\r\n- Versatile use cases\r\n\r\n## Pricing\r\n\r\nDescribed as open source in the source listing.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Me.bot"
+description: "Me.bot is an AI companion for personal use that gradually learns what you think and remember, supporting your creativity and self-expression."
+source_url: "https://me.bot/"
+featured: false
+category:
+  - "personal-assistants"
+  - "knowledge-management"
+  - "note-taking"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/me.bot.ico"
+markdown: "## Overview\n\nMe.bot is an AI companion for personal use that gradually learns what you think and remember, supporting your creativity and self-expression.\n\n## Links\n\n- Website: <https://me.bot/>\n\nListed under Personal Assistants, Knowledge Bases, Notes.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "ClawMe"
+description: "ClawMe builds a personal homepage through chat, with custom domains, Google Analytics tracking and optimization for both search engines and AI answers."
+source_url: "https://clawme.ai/"
+featured: false
+category:
+  - "website-builders"
+  - "seo-tools"
+  - "ai-search-visibility"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/clawme.ai.ico"
+markdown: "## Overview\n\nClawMe builds a personal homepage through chat, with custom domains, Google Analytics tracking and optimization for both search engines and AI answers.\n\n## Links\n\n- Website: <https://clawme.ai/>\n\nListed under AI Website Builders, SEO, AI Search Visibility (GEO).\n"
+updated_at: "2026-12-07 19:52"

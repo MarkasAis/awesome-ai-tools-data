@@ -1,0 +1,14 @@
+name: "Khoj"
+description: "Khoj is an open-source assistant for personal use that covers chat, search and automation over many document types and platforms."
+source_url: "https://khoj.dev/"
+featured: false
+category:
+  - "personal-assistants"
+  - "knowledge-management"
+  - "ai-search-engines"
+tags:
+  - "open-source"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/khoj.dev.ico"
+markdown: "## Overview\n\nKhoj is an open-source assistant for personal use that covers chat, search and automation over many document types and platforms.\n\n## Links\n\n- Website: <https://khoj.dev/>\n\nListed under Personal Assistants, Knowledge Bases, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Quetext"
+description: "Quetext checks text for plagiarism and AI-written passages, searching billions of sources with its DeepSearch technology."
+source_url: "https://quetext.com/"
+featured: false
+category:
+  - "plagiarism-checkers"
+  - "ai-detectors"
+tags: []
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/quetext.com.ico"
+markdown: "## Overview\n\nQuetext checks text for plagiarism and AI-written passages, searching billions of sources with its DeepSearch technology.\n\n## Links\n\n- Website: <https://quetext.com/>\n\nListed under Plagiarism Checkers, AI Content Detectors.\n"
+updated_at: "2026-12-07 19:52"

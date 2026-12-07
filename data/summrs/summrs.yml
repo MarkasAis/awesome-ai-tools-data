@@ -1,0 +1,13 @@
+name: "Summrs"
+description: "Summrs applies trending effects, AI portraits and edits to your photos using ready-made templates, producing shareable social content without editing skills."
+source_url: "https://summrs.com/"
+featured: false
+category:
+  - "photo-editors"
+  - "video-editors"
+  - "social-media"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/summrs.com.ico"
+markdown: "## Overview\n\nSummrs applies trending effects, AI portraits and edits to your photos using ready-made templates, producing shareable social content without editing skills.\n\n## Links\n\n- Website: <https://summrs.com/>\n\nListed under AI Photo Editors, AI Video Editors, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

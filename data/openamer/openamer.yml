@@ -1,0 +1,15 @@
+name: "OpenAmer"
+description: "OpenAmer is an AI agent for Windows that improves itself, runs locally, uses native tools in-process and coordinates background work through one heartbeat."
+source_url: "https://github.com/openamer/openamer"
+featured: false
+category:
+  - "personal-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "local"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpenAmer is an AI agent for Windows that improves itself, runs locally, uses native tools in-process and coordinates background work through one heartbeat.\n\n## Links\n\n- Repository: <https://github.com/openamer/openamer>\n\nLicense: Apache-2.0.\n\nListed under Personal Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "model-diagnostics"
+description: "A Python library for model diagnostics, providing tools to evaluate and debug machine learning models."
+source_url: "https://github.com/lorentzenchr/model-diagnostics"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nmodel-diagnostics is a Python library for evaluating and debugging machine learning models.\r\n\r\n## Features\r\n\r\n- Model diagnostics\r\n- Model evaluation\r\n- Debugging tools\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

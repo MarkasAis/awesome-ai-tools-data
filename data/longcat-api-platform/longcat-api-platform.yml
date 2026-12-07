@@ -1,0 +1,14 @@
+name: "LongCat API Platform"
+description: "API access to the LongCat model series, compatible with OpenAI and Anthropic formats, with a one-million-token context window and strong throughput for agent workloads."
+source_url: "https://longcat.chat/"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "llms"
+  - "agent-builders"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/longcat.chat.ico"
+markdown: "## Overview\n\nAPI access to the LongCat model series, compatible with OpenAI and Anthropic formats, with a one-million-token context window and strong throughput for agent workloads.\n\n## Links\n\n- Website: <https://longcat.chat/>\n\nListed under Model APIs & Hosting, Large Language Models, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

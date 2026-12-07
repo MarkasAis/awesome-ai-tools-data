@@ -1,0 +1,12 @@
+name: "Illuminate"
+description: "Illuminate from Google converts research papers and other content into AI-generated audio discussions, so you can absorb complex material by listening."
+source_url: "https://illuminate.google.com/home?pli=1"
+featured: false
+category:
+  - "podcast-tools"
+  - "research-tools"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/illuminate.google.com.ico"
+markdown: "## Overview\n\nIlluminate from Google converts research papers and other content into AI-generated audio discussions, so you can absorb complex material by listening.\n\n## Links\n\n- Website: <https://illuminate.google.com/home?pli=1>\n\nListed under Podcast Tools, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

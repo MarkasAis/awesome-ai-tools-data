@@ -1,0 +1,14 @@
+name: "GPT Workspace"
+description: "GPT Workspace adds an AI reasoning agent to Gmail, Drive, Google Docs, Sheets and Slides, automating writing, data work and email without leaving those apps."
+source_url: "https://gpt.space/"
+featured: false
+category:
+  - "productivity-tools"
+  - "spreadsheets"
+  - "email-assistants"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/gpt.space.ico"
+markdown: "## Overview\n\nGPT Workspace adds an AI reasoning agent to Gmail, Drive, Google Docs, Sheets and Slides, automating writing, data work and email without leaving those apps.\n\n## Links\n\n- Website: <https://gpt.space/>\n\nListed under Productivity Tools, Spreadsheets, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

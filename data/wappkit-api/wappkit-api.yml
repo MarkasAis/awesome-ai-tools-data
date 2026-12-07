@@ -1,0 +1,13 @@
+name: "Wappkit API"
+description: "An OpenAI-compatible gateway built on New API that works with Cursor, Cline, Dify and Cherry Studio, with central control of models, keys, quotas and request logs."
+source_url: "https://api.wappkit.com/"
+featured: false
+category:
+  - "llm-gateways"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/api.wappkit.com.ico"
+markdown: "## Overview\n\nAn OpenAI-compatible gateway built on New API that works with Cursor, Cline, Dify and Cherry Studio, with central control of models, keys, quotas and request logs.\n\n## Links\n\n- Website: <https://api.wappkit.com/>\n\nListed under LLM Gateways & Routers, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

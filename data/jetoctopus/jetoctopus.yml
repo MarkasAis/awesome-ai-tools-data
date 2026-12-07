@@ -1,0 +1,12 @@
+name: "JetOctopus"
+description: "Cloud-based SEO crawler with log file analysis and technical SEO insights for large websites."
+source_url: "https://jetoctopus.com/"
+featured: false
+category:
+  - "ai-search-visibility"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/jetoctopus.com.ico"
+markdown: "## Overview\r\n\r\nJetOctopus is a cloud-based SEO crawler that provides technical SEO insights, log file analysis, and site auditing capabilities for large websites.\r\n\r\n## Features\r\n\r\n- Cloud-based SEO crawling\r\n- Log file analysis\r\n- Technical SEO auditing\r\n- Site health monitoring\r\n- JavaScript rendering\r\n- API access\r\n\r\n## Pricing\r\n\r\nPaid subscription. Visit the official website for pricing details.\n"
+updated_at: "2026-12-07 19:52"

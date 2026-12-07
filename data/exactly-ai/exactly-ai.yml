@@ -1,0 +1,13 @@
+name: "Exactly.ai"
+description: "Exactly.ai lets brands and artists train custom models on their own work, so design, illustration and photography come out consistent with their style."
+source_url: "https://exactly.ai/"
+featured: false
+category:
+  - "art-generators"
+  - "illustration"
+  - "image-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/exactly.ai.ico"
+markdown: "## Overview\n\nExactly.ai lets brands and artists train custom models on their own work, so design, illustration and photography come out consistent with their style.\n\n## Links\n\n- Website: <https://exactly.ai/>\n\nListed under AI Art Generators, Illustration Generators, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

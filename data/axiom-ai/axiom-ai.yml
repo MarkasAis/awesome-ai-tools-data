@@ -1,0 +1,16 @@
+name: "Axiom.ai"
+description: "Axiom builds browser automations and web scrapers without code, using AI agents to create the bots while run data stays private."
+source_url: "https://axiom.ai/"
+featured: false
+category:
+  - "web-scraping"
+  - "no-code-low-code"
+  - "workflow-automation"
+tags:
+  - "no-code"
+  - "browser-extension"
+  - "privacy-focused"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/axiom.ai.ico"
+markdown: "## Overview\n\nAxiom builds browser automations and web scrapers without code, using AI agents to create the bots while run data stays private.\n\n## Links\n\n- Website: <https://axiom.ai/>\n\nListed under Web Scraping & Data Extraction, No-Code & Low-Code, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

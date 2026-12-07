@@ -1,0 +1,13 @@
+name: "PixMiller"
+description: "PixMiller is an online AI photo editor that removes backgrounds, erases unwanted objects, makes ID photos and restyles portraits, with no signup to try."
+source_url: "https://pixmiller.com/"
+featured: false
+category:
+  - "background-removers"
+  - "photo-editors"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/pixmiller.com.ico"
+markdown: "## Overview\n\nPixMiller is an online AI photo editor that removes backgrounds, erases unwanted objects, makes ID photos and restyles portraits, with no signup to try.\n\n## Links\n\n- Website: <https://pixmiller.com/>\n\nListed under Background Removers, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "SolarWinds"
+description: "SolarWinds sells software for observability, databases and IT service management aimed at hybrid IT teams, and has introduced goal-oriented AI."
+source_url: "https://solarwinds.com/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "devops-cloud"
+tags:
+  - "free-trial"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/solarwinds.com.ico"
+markdown: "## Overview\n\nSolarWinds sells software for observability, databases and IT service management aimed at hybrid IT teams, and has introduced goal-oriented AI.\n\n## Links\n\n- Website: <https://solarwinds.com/>\n\nListed under Monitoring & Logs, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

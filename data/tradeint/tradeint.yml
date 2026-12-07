@@ -1,0 +1,13 @@
+name: "TradeInt"
+description: "TradeInt lets importers, exporters and analysts search customs shipment records from over 200 countries to spot suppliers, buyers and market shifts."
+source_url: "https://tradeint.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "research-tools"
+  - "lead-generation"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/tradeint.com.ico"
+markdown: "## Overview\n\nTradeInt lets importers, exporters and analysts search customs shipment records from over 200 countries to spot suppliers, buyers and market shifts.\n\n## Links\n\n- Website: <https://tradeint.com/>\n\nListed under Data Analysis & BI, Research Tools, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

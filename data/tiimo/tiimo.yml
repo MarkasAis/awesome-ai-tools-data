@@ -1,0 +1,12 @@
+name: "Tiimo"
+description: "Tiimo is a visual daily planner with AI help, designed for people with executive-function challenges to stay focused, organized and on track."
+source_url: "https://tiimoapp.com/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "personal-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/tiimoapp.com.ico"
+markdown: "## Overview\n\nTiimo is a visual daily planner with AI help, designed for people with executive-function challenges to stay focused, organized and on track.\n\n## Links\n\n- Website: <https://tiimoapp.com/>\n\nListed under Calendar & Scheduling, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

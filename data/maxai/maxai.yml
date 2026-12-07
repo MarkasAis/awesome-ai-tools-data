@@ -1,0 +1,14 @@
+name: "MaxAI"
+description: "MaxAI is a browser extension that puts several top AI models in one sidebar, to help you read, write, search and reply faster on any website."
+source_url: "https://maxai.co/"
+featured: false
+category:
+  - "browser-assistants"
+  - "ai-chatbots"
+  - "summarizers"
+tags:
+  - "browser-extension"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/maxai.co.ico"
+markdown: "## Overview\n\nMaxAI is a browser extension that puts several top AI models in one sidebar, to help you read, write, search and reply faster on any website.\n\n## Links\n\n- Website: <https://maxai.co/>\n\nListed under Browser Assistants & Extensions, AI Chatbots, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

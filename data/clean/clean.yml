@@ -1,0 +1,12 @@
+name: "Clean"
+description: "Clean predicts which companies are close to buying by linking dated company records, so sales teams and agents see the decision makers, the timing and an angle for contact."
+source_url: "https://tryclean.ai/"
+featured: false
+category:
+  - "sales-assistants"
+  - "lead-generation"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/tryclean.ai.ico"
+markdown: "## Overview\n\nClean predicts which companies are close to buying by linking dated company records, so sales teams and agents see the decision makers, the timing and an angle for contact.\n\n## Links\n\n- Website: <https://tryclean.ai/>\n\nListed under Sales Assistants, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

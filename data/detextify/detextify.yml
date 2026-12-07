@@ -1,0 +1,13 @@
+name: "Detextify"
+description: "Detextify is a Python library that removes unwanted fake text from images made by generators like Stable Diffusion, Midjourney and DALL-E."
+source_url: "https://github.com/iuliaturc/detextify"
+featured: false
+category:
+  - "image-enhancers"
+  - "photo-editors"
+tags:
+  - "open-source"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDetextify is a Python library that removes unwanted fake text from images made by generators like Stable Diffusion, Midjourney and DALL-E.\n\n## Links\n\n- Repository: <https://github.com/iuliaturc/detextify>\n\nLicense: MIT.\n\nListed under Image Upscalers & Enhancers, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

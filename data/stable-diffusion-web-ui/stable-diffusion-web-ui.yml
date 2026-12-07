@@ -1,0 +1,15 @@
+name: "Stable Diffusion web UI"
+description: "Run Stable Diffusion image models on your own computer through a web page, with a wide range of options for creating and editing pictures."
+source_url: "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
+featured: false
+category:
+  - "text-to-image"
+  - "image-generators"
+  - "local-ai"
+tags:
+  - "open-source"
+  - "local"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nRun Stable Diffusion image models on your own computer through a web page, with a wide range of options for creating and editing pictures.\n\n## Links\n\n- Repository: <https://github.com/AUTOMATIC1111/stable-diffusion-webui>\n\nLicense: AGPL-3.0.\n\nListed under Text to Image, AI Image Generators, Local AI.\n"
+updated_at: "2026-12-07 19:52"

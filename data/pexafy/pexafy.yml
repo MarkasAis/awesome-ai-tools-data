@@ -1,0 +1,13 @@
+name: "Pexafy"
+description: "Pexafy is a semantic image search API across 9 free photo sources, returning results in one JSON schema. It offers plain-language queries, reverse image search and filters for color, orientation and license."
+source_url: "https://pexafy.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/pexafy.com.ico"
+markdown: "## Overview\r\n\r\nPexafy is a semantic image search API across multiple free photo sources.\r\n\r\n## Features\r\n\r\n- Semantic image search API\r\n- 9 free photo sources (Unsplash, Pexels, Pixabay, Kaboompics & more)\r\n- 9M+ photos under one JSON schema\r\n- Plain-language queries\r\n- Reverse image search\r\n- Filters on color, orientation and license\r\n- CORS open on read endpoints\r\n- Free plan: 5,000 API requests/month and 1 key\r\n- No app review\r\n\r\n## Pricing\r\n\r\nFree plan includes 5,000 API requests/month and 1 key, no app review.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Vibld"
+description: "Vibld generates standard React, TypeScript and Vite projects without a proprietary runtime, so the open-source builder's output can be published straight to Docker, GitHub or Cloudflare."
+source_url: "https://vibld.com/"
+featured: false
+category:
+  - "app-builders"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/vibld.com.ico"
+markdown: "## Overview\n\nVibld generates standard React, TypeScript and Vite projects without a proprietary runtime, so the open-source builder's output can be published straight to Docker, GitHub or Cloudflare.\n\n## Links\n\n- Website: <https://vibld.com/>\n\nListed under AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "GPT-trainer"
+description: "GPT-trainer is a no-code builder for AI agents and multi-agent chatbots trained on company data, mainly for customer support."
+source_url: "https://gpt-trainer.com/"
+featured: false
+category:
+  - "chatbot-builders"
+  - "agent-builders"
+  - "customer-support"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/gpt-trainer.com.ico"
+markdown: "## Overview\n\nGPT-trainer is a no-code builder for AI agents and multi-agent chatbots trained on company data, mainly for customer support.\n\n## Links\n\n- Website: <https://gpt-trainer.com/>\n\nListed under Chatbot Builders, Agent Builders & Frameworks, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

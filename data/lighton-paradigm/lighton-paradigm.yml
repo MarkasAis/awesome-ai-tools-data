@@ -1,0 +1,14 @@
+name: "LightOn Paradigm"
+description: "LightOn makes company documents readable by AI agents, offering a secure enterprise platform with language models and search over multimodal data."
+source_url: "https://lighton.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "ai-search-engines"
+  - "llms"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/lighton.ai.ico"
+markdown: "## Overview\n\nLightOn makes company documents readable by AI agents, offering a secure enterprise platform with language models and search over multimodal data.\n\n## Links\n\n- Website: <https://lighton.ai/>\n\nListed under Knowledge Bases, AI Search Engines, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

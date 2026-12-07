@@ -1,0 +1,13 @@
+name: "Sprout"
+description: "Sprout helps people hunt for jobs: it surfaces roles, asks a few questions, drafts tailored CVs, cover letters and applications, and logs every step centrally."
+source_url: "https://usesprout.com/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/usesprout.com.ico"
+markdown: "## Overview\n\nSprout helps people hunt for jobs: it surfaces roles, asks a few questions, drafts tailored CVs, cover letters and applications, and logs every step centrally.\n\n## Links\n\n- Website: <https://usesprout.com/>\n\nListed under Job Search, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

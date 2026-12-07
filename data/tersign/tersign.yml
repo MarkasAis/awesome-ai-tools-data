@@ -1,0 +1,12 @@
+name: "Tersign"
+description: "Neutral evidence layer for x402 agent commerce: seller-signed"
+source_url: "https://tersign.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/tersign.ai.ico"
+markdown: "## Overview\r\n\r\nTersign is a neutral evidence layer for x402 agent commerce.\r\n\r\n## Features\r\n\r\n- Seller-signed EIP-712 receipts\r\n- Agent action records\r\n- Counter-signed into per-seller hash chains on a public ledger\r\n- Verifiable by anyone without an account\r\n- Refunds\r\n- Deterministic dispute triage\r\n- Exportable evidence packs for audits and disputes\r\n- One-line verification: `npx tersign verify --ledger https://tersign.ai`\r\n\r\n## Pricing\r\n\r\nOpen source; verification via npx.\r\n\r\n## Deployment\r\n\r\nCloud-hosted at tersign.ai\r\n\r\n## Links\r\n\r\n- [npm](https://www.npmjs.com/package/tersign)\r\n- [Conformance vectors](https://github.com/tersignhq/evidence-record-conformance)\r\n- [llms.txt](https://tersign.ai/llms.txt)\n"
+updated_at: "2026-12-07 19:52"

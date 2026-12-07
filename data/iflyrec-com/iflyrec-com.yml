@@ -1,0 +1,14 @@
+name: "科大讯飞"
+description: "iFLYTEK's Tingjian service uses its speech recognition to turn recordings and video into text, with subtitles, live interpretation, translation and AI writing for office work."
+source_url: "https://iflyrec.com/"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+  - "meeting-assistants"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/iflyrec.com.ico"
+markdown: "## Overview\n\niFLYTEK's Tingjian service uses its speech recognition to turn recordings and video into text, with subtitles, live interpretation, translation and AI writing for office work.\n\n## Links\n\n- Website: <https://iflyrec.com/>\n\nListed under Transcription, Speech to Text, Meeting Assistants.\n"
+updated_at: "2026-12-07 19:52"

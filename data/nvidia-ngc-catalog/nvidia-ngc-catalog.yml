@@ -1,0 +1,12 @@
+name: "NVIDIA NGC Catalog"
+description: "Curated GPU-optimized containers, models, SDKs, and Helm charts for PyTorch, TensorFlow, TensorRT, CUDA, and more, hosted by NVIDIA for AI and HPC workloads."
+source_url: "https://catalog.ngc.nvidia.com/"
+featured: false
+category:
+  - "gpu-cloud"
+tags:
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/catalog.ngc.nvidia.com.ico"
+markdown: "## Overview\r\n\r\nNVIDIA NGC Catalog is a hub of GPU-optimized software for AI, data science, and HPC workloads.\r\n\r\n## Features\r\n\r\n- GPU-optimized containers for PyTorch, TensorFlow, TensorRT, CUDA\r\n- Pre-trained models and model collections\r\n- SDKs and Helm charts for deployment\r\n- NVIDIA-curated and verified software\r\n- CLI and API access\r\n\r\n## Pricing\r\n\r\nFree. Many resources are free to use; some enterprise offerings may require NVIDIA AI Enterprise subscription.\n"
+updated_at: "2026-12-07 19:52"

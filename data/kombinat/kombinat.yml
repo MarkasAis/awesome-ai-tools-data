@@ -1,0 +1,15 @@
+name: "Kombinat"
+description: "Kombinat runs background jobs for Claude Code, Codex and other command-line agents on a timer or webhook trigger. You describe each routine in a markdown file kept in your repository, and it executes on your own Mac or Linux machine."
+source_url: "https://github.com/Danilqa/kombinat"
+featured: false
+category:
+  - "workflow-automation"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "cli"
+  - "self-hosted"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nKombinat runs background jobs for Claude Code, Codex and other command-line agents on a timer or webhook trigger. You describe each routine in a markdown file kept in your repository, and it executes on your own Mac or Linux machine.\n\n## Links\n\n- Repository: <https://github.com/Danilqa/kombinat>\n\nLicense: MIT.\n\nListed under Workflow Automation, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

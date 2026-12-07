@@ -1,0 +1,12 @@
+name: "SpriteCanvas"
+description: "SpriteCanvas is an AI tool for 2D game developers that animates a character from a description or reference image, lets you check every frame, and exports sprite sheets as transparent PNGs paired with a JSON atlas."
+source_url: "https://spritecanvas.com/"
+featured: false
+category:
+  - "pixel-art"
+  - "games-game-dev"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/spritecanvas.com.ico"
+markdown: "## Overview\n\nSpriteCanvas is an AI tool for 2D game developers that animates a character from a description or reference image, lets you check every frame, and exports sprite sheets as transparent PNGs paired with a JSON atlas.\n\n## Links\n\n- Website: <https://spritecanvas.com/>\n\nListed under Pixel Art, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "AIVideo"
+description: "AIVideo collects the latest generative models in one place with a built-in editor, workflows, automations and an MCP server for producing ready-to-publish videos."
+source_url: "https://aivideo.com/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+  - "video-editors"
+tags:
+  - "api"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/aivideo.com.ico"
+markdown: "## Overview\n\nAIVideo collects the latest generative models in one place with a built-in editor, workflows, automations and an MCP server for producing ready-to-publish videos.\n\n## Links\n\n- Website: <https://aivideo.com/>\n\nListed under AI Video Generators, Text to Video, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

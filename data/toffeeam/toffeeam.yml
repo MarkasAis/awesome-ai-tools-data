@@ -1,0 +1,12 @@
+name: "ToffeeAM"
+description: "ToffeeAM optimizes parts for 3D printing by combining generative design with multiphysics simulation, for companies working in advanced manufacturing."
+source_url: "https://toffeex.com/"
+featured: false
+category:
+  - "design-assistants"
+  - "3d-generators"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/toffeex.com.ico"
+markdown: "## Overview\n\nToffeeAM optimizes parts for 3D printing by combining generative design with multiphysics simulation, for companies working in advanced manufacturing.\n\n## Links\n\n- Website: <https://toffeex.com/>\n\nListed under Design Assistants, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

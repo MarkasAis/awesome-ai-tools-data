@@ -1,0 +1,13 @@
+name: "OpenAI Downtime Monitor"
+description: "OpenAI Downtime Monitor is a free page, hosted on Portkey's status service, that follows how reliably and how fast the APIs of OpenAI and other LLM vendors respond, with real-time and past data."
+source_url: "https://status.portkey.ai/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "llmops-observability"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/status.portkey.ai.ico"
+markdown: "## Overview\n\nOpenAI Downtime Monitor is a free page, hosted on Portkey's status service, that follows how reliably and how fast the APIs of OpenAI and other LLM vendors respond, with real-time and past data.\n\n## Links\n\n- Website: <https://status.portkey.ai/>\n\nListed under Monitoring & Logs, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "FlowGram.AI"
+description: "FlowGram gives developers a ready-made canvas, form and variable system for building their own AI workflow platforms, so they can ship them with less effort."
+source_url: "https://github.com/bytedance/flowgram.ai"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFlowGram gives developers a ready-made canvas, form and variable system for building their own AI workflow platforms, so they can ship them with less effort.\n\n## Links\n\n- Repository: <https://github.com/bytedance/flowgram.ai>\n\nLicense: MIT.\n\nListed under Agent Builders & Frameworks, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Portkey"
+description: "Portkey is a control panel for Gen AI applications featuring an observability suite and an AI gateway. It lets teams send and log up to 10,000 requests for free every month."
+source_url: "https://portkey.ai/"
+featured: false
+category:
+  - "llms"
+  - "monitoring-logs"
+  - "developer-tools"
+tags:
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/portkey.ai.ico"
+markdown: "## Overview\r\n\r\nPortkey is a control panel for generative AI applications that combines an observability suite with an AI gateway, helping teams manage and monitor Gen AI workloads.\r\n\r\n## Features\r\n\r\n- Control panel for Gen AI applications\r\n- Observability suite for AI workloads\r\n- AI gateway for routing and managing model requests\r\n- Free tier: send and log up to 10,000 requests per month\r\n\r\n## Pricing\r\n\r\nFreemium. Free tier includes up to 10,000 logged requests per month. Paid plans available for higher volumes.\r\n\r\n## Deployment\r\n\r\nCloud-hosted.\r\n\r\n## Integrations\r\n\r\nAI gateway integrations with multiple LLM providers.\n"
+updated_at: "2026-12-07 19:52"

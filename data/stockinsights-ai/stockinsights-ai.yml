@@ -1,0 +1,12 @@
+name: "StockInsights AI"
+description: "StockInsights lets investors ask questions about company filings and earnings call transcripts, with generated summaries and sorted 8-K filings."
+source_url: "https://stockinsights.ai/"
+featured: false
+category:
+  - "investing-trading"
+  - "research-tools"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/stockinsights.ai.ico"
+markdown: "## Overview\n\nStockInsights lets investors ask questions about company filings and earnings call transcripts, with generated summaries and sorted 8-K filings.\n\n## Links\n\n- Website: <https://stockinsights.ai/>\n\nListed under Investing & Trading, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

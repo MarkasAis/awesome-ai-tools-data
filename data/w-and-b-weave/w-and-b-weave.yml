@@ -1,0 +1,11 @@
+name: "W&B Weave"
+description: "LLM observability platform from Weights & Biases that automatically tracks all LLM calls, evaluations, and experiments with support for prompt engineering and vector store integration."
+source_url: "https://wandb.ai/site/traces"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/wandb.ai.ico"
+markdown: "## Overview\r\n\r\nW&B Weave is Weights & Biases' LLM observability platform that provides automatic tracking of every LLM call, enabling developers to monitor, debug, and optimize AI applications in both development and production.\r\n\r\n## Automatic Tracking\r\n\r\nUsing the `@weave.op` decorator, Weave automatically captures:\r\n- All inputs and outputs\r\n- Costs and token usage\r\n- Latency metrics\r\n- Evaluation results\r\n- Model versions and configurations\r\n\r\n## Prompt Engineering Support\r\n\r\nWeave provides:\r\n- Tracking and logging of different prompts\r\n- Performance visualization and comparison\r\n- Side-by-side experiment comparison\r\n- Prompt optimization insights\r\n- A/B testing capabilities\r\n\r\n## Experiment Tracking\r\n\r\n- Track every model, metric, and hyperparameter\r\n- Full visibility into AI workflow\r\n- Reproduce results with saved configurations\r\n- Git commit tracking\r\n- Model weights versioning\r\n- Sample test predictions logging\r\n\r\n## Tracing and Monitoring\r\n\r\n- Granular-level logging of inputs, outputs, code, and metadata\r\n- Visualization of LLM call traces\r\n- Debug issues during development\r\n- Monitor agents and AI applications in production\r\n\r\n## Integration Ecosystem\r\n\r\n- **LLM Frameworks**: LangChain, LlamaIndex\r\n- **ML Frameworks**: PyTorch, HuggingFace Transformers\r\n- **Vector Stores**: Integrated through LangChain and LlamaIndex\r\n\r\n## Enterprise Features\r\n\r\n- Centralized dashboard for all experiments\r\n- Cost tracking and optimization\r\n- Team collaboration tools\r\n- Model performance comparison\n"
+updated_at: "2026-12-07 19:52"

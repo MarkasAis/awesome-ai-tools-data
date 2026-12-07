@@ -1,0 +1,11 @@
+name: "Learn About"
+description: "Learn About is a Google learning companion you talk with to study new topics. It adapts to your interests, accepts uploaded material, and provides interactive guides for difficult ideas."
+source_url: "https://learning.google.com/experiments/learn-about"
+featured: false
+category:
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/learning.google.com.ico"
+markdown: "## Overview\n\nLearn About is a Google learning companion you talk with to study new topics. It adapts to your interests, accepts uploaded material, and provides interactive guides for difficult ideas.\n\n## Links\n\n- Website: <https://learning.google.com/experiments/learn-about>\n\nListed under Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

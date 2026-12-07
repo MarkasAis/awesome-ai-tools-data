@@ -1,0 +1,12 @@
+name: "Archi AI"
+description: "Archi AI redesigns interiors and exteriors from a photo you upload, producing realistic images in a choice of styles."
+source_url: "https://archi.ai/"
+featured: false
+category:
+  - "interior-architecture"
+  - "image-to-image"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/archi.ai.ico"
+markdown: "## Overview\n\nArchi AI redesigns interiors and exteriors from a photo you upload, producing realistic images in a choice of styles.\n\n## Links\n\n- Website: <https://archi.ai/>\n\nListed under Interior & Architecture, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

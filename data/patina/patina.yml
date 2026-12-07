@@ -1,0 +1,16 @@
+name: "patina"
+description: "patina is a command-line tool and agent skill that finds and rewrites AI-sounding phrasing in Korean, English, Chinese and Japanese text while keeping the original claims and numbers."
+source_url: "https://github.com/devswha/patina"
+featured: false
+category:
+  - "ai-humanizers"
+  - "rewriting-paraphrasing"
+tags:
+  - "open-source"
+  - "cli"
+  - "plugin"
+  - "multilingual"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\npatina is a command-line tool and agent skill that finds and rewrites AI-sounding phrasing in Korean, English, Chinese and Japanese text while keeping the original claims and numbers.\n\n## Links\n\n- Repository: <https://github.com/devswha/patina>\n\nLicense: MIT.\n\nListed under AI Humanizers, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

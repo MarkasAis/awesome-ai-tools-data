@@ -1,0 +1,12 @@
+name: "Plugger"
+description: "Design generator that makes social posts, banners, artwork and marketing creatives in many formats from a text description."
+source_url: "https://plugger.ai/"
+featured: false
+category:
+  - "graphic-design"
+  - "social-media"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/plugger.ai.ico"
+markdown: "## Overview\n\nDesign generator that makes social posts, banners, artwork and marketing creatives in many formats from a text description.\n\n## Links\n\n- Website: <https://plugger.ai/>\n\nListed under Graphic Design, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

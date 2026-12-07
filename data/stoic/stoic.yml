@@ -1,0 +1,14 @@
+name: "stoic."
+description: "Stoic is an AI journal where users write for a couple of minutes a day, get tailored prompts and mood tracking, and the company says it never sells their data."
+source_url: "https://getstoic.com/"
+featured: false
+category:
+  - "mental-health"
+  - "coaching"
+tags:
+  - "free-plan"
+  - "privacy-focused"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/getstoic.com.ico"
+markdown: "## Overview\n\nStoic is an AI journal where users write for a couple of minutes a day, get tailored prompts and mood tracking, and the company says it never sells their data.\n\n## Links\n\n- Website: <https://getstoic.com/>\n\nListed under Mental Health & Wellbeing, Coaching.\n"
+updated_at: "2026-12-07 19:52"

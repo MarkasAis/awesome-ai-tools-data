@@ -1,0 +1,13 @@
+name: "IP.City"
+description: "100 Free IP geolocation requests per day."
+source_url: "https://ip.city/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/ip.city.ico"
+markdown: "## Overview\r\n\r\nIP.City provides free IP geolocation requests.\r\n\r\n## Features\r\n\r\n- IP geolocation API\r\n- 100 free requests per day\r\n\r\n## Pricing\r\n\r\n100 free IP geolocation requests per day.\n"
+updated_at: "2026-12-07 19:52"

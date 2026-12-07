@@ -1,0 +1,16 @@
+name: "WhisperUI"
+description: "WhisperUI converts recordings to text in the cloud or offline on your own computer, through web and desktop apps for Windows and macOS. A three-day trial is free."
+source_url: "https://whisperui.com/"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+  - "captions-subtitles"
+tags:
+  - "local"
+  - "desktop-app"
+  - "free-trial"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/whisperui.com.ico"
+markdown: "## Overview\n\nWhisperUI converts recordings to text in the cloud or offline on your own computer, through web and desktop apps for Windows and macOS. A three-day trial is free.\n\n## Links\n\n- Website: <https://whisperui.com/>\n\nListed under Transcription, Speech to Text, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

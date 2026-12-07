@@ -1,0 +1,13 @@
+name: "CinemaFlow AI"
+description: "CinemaFlow AI converts a written script into a finished cinematic video or animation in one click, with editing tools to adjust the result."
+source_url: "https://cinemaflow.ai/"
+featured: false
+category:
+  - "text-to-video"
+  - "video-generators"
+  - "animation"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/cinemaflow.ai.ico"
+markdown: "## Overview\n\nCinemaFlow AI converts a written script into a finished cinematic video or animation in one click, with editing tools to adjust the result.\n\n## Links\n\n- Website: <https://cinemaflow.ai/>\n\nListed under Text to Video, AI Video Generators, Animation & Cartoons.\n"
+updated_at: "2026-12-07 19:52"

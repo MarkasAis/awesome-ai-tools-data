@@ -1,0 +1,12 @@
+name: "Duolingo Ninja"
+description: "DuoNinja is for people learning languages from content they enjoy, with courses you can take or write yourself, flashcards and spaced repetition."
+source_url: "https://www.duoninja.com/"
+featured: false
+category:
+  - "language-learning"
+tags:
+  - "browser-extension"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/duoninja.com.ico"
+markdown: "## Overview\n\nDuoNinja is for people learning languages from content they enjoy, with courses you can take or write yourself, flashcards and spaced repetition.\n\n## Links\n\n- Website: <https://www.duoninja.com/>\n\nListed under Language Learning.\n"
+updated_at: "2026-12-07 19:52"

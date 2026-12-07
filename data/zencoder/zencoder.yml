@@ -1,0 +1,14 @@
+name: "Zencoder"
+description: "Zencoder is an AI coding agent that writes, reviews and fixes code and plugs into popular IDEs and developer tools to coordinate development work."
+source_url: "https://zencoder.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "code-review"
+  - "developer-tools"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/zencoder.ai.ico"
+markdown: "## Overview\n\nZencoder is an AI coding agent that writes, reviews and fixes code and plugs into popular IDEs and developer tools to coordinate development work.\n\n## Links\n\n- Website: <https://zencoder.ai/>\n\nListed under Code Assistants, Code Review, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

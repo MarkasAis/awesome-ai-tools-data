@@ -1,0 +1,14 @@
+name: "SendShort"
+description: "SendShort cuts long videos into short clips with automatic captions and supports faceless video creation in several languages."
+source_url: "https://sendshort.ai/"
+featured: false
+category:
+  - "short-clips"
+  - "captions-subtitles"
+  - "video-editors"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/sendshort.ai.ico"
+markdown: "## Overview\n\nSendShort cuts long videos into short clips with automatic captions and supports faceless video creation in several languages.\n\n## Links\n\n- Website: <https://sendshort.ai/>\n\nListed under Short Clips & Repurposing, Captions & Subtitles, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

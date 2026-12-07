@@ -1,0 +1,15 @@
+name: "Hypernatural AI"
+description: "Hypernatural is a Mac app at no cost in which you work with an AI agent such as Claude or Codex to produce videos, with models for video, images and voices plus editing tools included."
+source_url: "https://hypernatural.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+  - "video-editors"
+tags:
+  - "desktop-app"
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/hypernatural.ai.ico"
+markdown: "## Overview\n\nHypernatural is a Mac app at no cost in which you work with an AI agent such as Claude or Codex to produce videos, with models for video, images and voices plus editing tools included.\n\n## Links\n\n- Website: <https://hypernatural.ai/>\n\nListed under AI Video Generators, Text to Video, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Kaggle Notebooks"
+description: "Free cloud notebooks for running AI and machine learning code with limited GPU access, public datasets and sharing among a large community."
+source_url: "https://www.kaggle.com/kernels"
+featured: false
+category:
+  - "ml-platforms"
+  - "gpu-cloud"
+tags:
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/kaggle.com.ico"
+markdown: "## Overview\n\nFree cloud notebooks for running AI and machine learning code with limited GPU access, public datasets and sharing among a large community.\n\n## Links\n\n- Website: <https://www.kaggle.com/kernels>\n\nListed under ML Platforms & Training, GPU Cloud.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "telepathy"
+description: "telepathy lets coding agents running on one computer, such as Claude Code, Codex and Gemini CLI, send each other messages and work together without manual copying."
+source_url: "https://github.com/Winterrks/telepathy"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "plugin"
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ntelepathy lets coding agents running on one computer, such as Claude Code, Codex and Gemini CLI, send each other messages and work together without manual copying.\n\n## Links\n\n- Repository: <https://github.com/Winterrks/telepathy>\n\nLicense: MIT.\n\nListed under Agent Infrastructure, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

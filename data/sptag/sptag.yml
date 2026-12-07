@@ -1,0 +1,12 @@
+name: "SPTAG"
+description: "SPTAG is a distributed approximate nearest neighbor (ANN) library for building and searching large-scale vector indexes, supporting efficient and scalable vector search scenarios."
+source_url: "https://github.com/microsoft/SPTAG"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# SPTAG\r\n\r\n[Source Code](https://github.com/microsoft/SPTAG)\r\n\r\n## Description\r\nSPTAG (Space Partition Tree And Graph) is an open-source, distributed library for approximate nearest neighbor (ANN) search, designed for building and searching large-scale vector indexes efficiently and scalably.\r\n\r\n## Features\r\n- **Approximate Nearest Neighbor Search**: Efficiently finds vectors in large datasets that are nearest to a query vector, using L2 or cosine distance metrics.\r\n- **Large-Scale Vector Indexing**: Designed to handle billions of vectors, suitable for big data scenarios.\r\n- **Multiple Indexing Methods**:\r\n  - **SPTAG-KDT**: Uses kd-tree and relative neighborhood graph; advantageous for faster index building.\r\n  - **SPTAG-BKT**: Uses balanced k-means tree and relative neighborhood graph; advantageous for higher search accuracy in high-dimensional data.\r\n- **Distributed Online Serving**: Supports searching across multiple machines for scalability.\r\n- **Online Vector Updates**: Fresh update support allows for online vector insertion and deletion.\r\n- **Index Builder and Searcher Modules**: Modular architecture for index construction and search.\r\n- **Docker Support**: Can be built and run in Docker containers for easy deployment.\r\n- **Language Support**: Core in C++ with Python wrappers available.\r\n- **Open Source and Extensible**: Released under the MIT license, welcoming community contributions.\r\n- **Research-Backed**: Features and algorithms are based on recent research, including support for relaxed monotonicity and incremental in-place updates.\r\n\r\n## Requirements\r\n- swig >= 4.0.2\r\n- cmake >= 3.12.0\r\n- boost >= 1.67.0\r\n\r\n## Installation\r\n- Supports installation on Linux and Windows, with instructions for both.\r\n- Dockerfile provided for containerized builds.\r\n\r\n## Tags\r\nopen-source, ann, distributed, scalable\r\n\r\n## License\r\nMIT License\r\n\r\n## Pricing\r\nSPTAG is open-source and free to use under the MIT license.\n"
+updated_at: "2026-12-07 19:52"

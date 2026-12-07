@@ -1,0 +1,14 @@
+name: "CopilotKit"
+description: "A frontend framework that connects LLMs and agents to an app's live context and interface, so users and AI agents work together inside it."
+source_url: "https://copilotkit.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/copilotkit.ai.ico"
+markdown: "## Overview\n\nA frontend framework that connects LLMs and agents to an app's live context and interface, so users and AI agents work together inside it.\n\n## Links\n\n- Website: <https://copilotkit.ai/>\n\nListed under Agent Builders & Frameworks, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

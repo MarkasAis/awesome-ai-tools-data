@@ -1,0 +1,11 @@
+name: "Metal"
+description: "Production-ready, fully-managed ML retrieval platform with vector database and REST API for building AI products with embeddings. Features simple /search endpoint for ANN queries and integrations with OpenAI and CLIP."
+source_url: "https://www.metal.ai/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/metal.ai.ico"
+markdown: "## Overview\r\n\r\nMetal is a production-ready, fully-managed ML retrieval platform for professional users and developers seeking a tool to find meaning in unstructured data with embeddings. It includes a vector database and critical components for common LLM applications.\r\n\r\n## Features\r\n\r\n- **Managed Service**: Build AI products without managing infrastructure - hosting and high availability handled automatically\r\n- **REST API**: Simple and straightforward API available at https://api.getmetal.io\r\n- **ANN Queries**: Convenient /search endpoint for running approximate nearest neighbor queries\r\n- **Integrations**: Built-in support for OpenAI, CLIP, and other embedding models\r\n- **SDK Support**: TypeScript/JavaScript SDK available via npm (@getmetal/metal-sdk)\r\n\r\n## API Capabilities\r\n\r\n- **Text and Image Indexing**: Support for indexing from URLs or Base64-encoded data\r\n- **Search with Filtering**: Advanced search with metadata filtering capabilities\r\n- **Metadata Support**: Custom metadata fields for enriched search results\r\n- **Authentication**: Metal API Keys for secure access to API and SDKs\r\n\r\n## Integration\r\n\r\nMetal integrates with:\r\n- JavaScript and TypeScript applications\r\n- LangChain framework\r\n- OpenAI embeddings\r\n- Various LLM providers\r\n\r\n## Use Cases\r\n\r\n- Building LLM applications with memory\r\n- Semantic search over unstructured data\r\n- Recommendation systems\r\n- Document similarity search\r\n- Image search with CLIP embeddings\r\n\r\n## Pricing\r\n\r\nStarts at $25 per month with a free account available to get started.\n"
+updated_at: "2026-12-07 19:52"

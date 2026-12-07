@@ -1,0 +1,13 @@
+name: "agent-media"
+description: "agent-media creates a ten-part micro drama from one prompt with consistent cast, voices and subtitles in each episode, then posts to Instagram, TikTok and YouTube."
+source_url: "https://agent-media.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "ugc-ad-videos"
+  - "social-media"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/agent-media.ai.ico"
+markdown: "## Overview\n\nagent-media creates a ten-part micro drama from one prompt with consistent cast, voices and subtitles in each episode, then posts to Instagram, TikTok and YouTube.\n\n## Links\n\n- Website: <https://agent-media.ai/>\n\nListed under AI Video Generators, UGC & Ad Videos, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

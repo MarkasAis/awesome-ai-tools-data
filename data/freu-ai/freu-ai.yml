@@ -1,0 +1,14 @@
+name: "Freu AI"
+description: "Freu is a Mac agent that learns your workflows across apps once, then runs them locally on the machine with no recurring usage cost."
+source_url: "https://freu.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "personal-assistants"
+tags:
+  - "desktop-app"
+  - "local"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/freu.ai.ico"
+markdown: "## Overview\n\nFreu is a Mac agent that learns your workflows across apps once, then runs them locally on the machine with no recurring usage cost.\n\n## Links\n\n- Website: <https://freu.ai/>\n\nListed under Workflow Automation, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

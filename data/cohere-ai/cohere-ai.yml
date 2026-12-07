@@ -1,0 +1,12 @@
+name: "Cohere AI"
+description: "High-performance multilingual embedding model from Cohere supporting 100+ languages with 1024 dimensions, optimized for semantic search, RAG, and cross-lingual retrieval tasks."
+source_url: "https://docs.cohere.com/"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.cohere.com.ico"
+markdown: "## Overview\r\n\r\nembed-multilingual-v3.0 is a high-performance embedding model from Cohere's Embed V3 model family, specifically tailored for multilingual text representation with support for 100+ languages.\r\n\r\n## Key Features\r\n\r\n- **Dimensionality**: 1024 dimensions\r\n- **Languages**: 100+ languages supported\r\n- **Training Data**: Nearly 1B English and 0.5B non-English training pairs\r\n- **Cross-lingual**: Search within and across languages\r\n\r\n## Capabilities\r\n\r\n### Within-Language Search\r\nSearch with a French query on French documents\r\n\r\n### Cross-Language Search\r\nSearch with a Chinese query on Finnish documents\r\n\r\n## Use Cases\r\n\r\n- **Multilingual Semantic Search**: Find relevant content across languages\r\n- **RAG (Retrieval Augmented Generation)**: Context retrieval for LLMs\r\n- **Text Classification**: Categorize text in multiple languages\r\n- **Document Clustering**: Group similar documents regardless of language\r\n\r\n## Input Types\r\n\r\nRequires specifying input type for optimal performance:\r\n- `input_type=\"search_document\"`: For embedding passages/documents\r\n- `input_type=\"search_query\"`: For embedding search queries\r\n\r\n## Availability (2026)\r\n\r\nAccessible through multiple platforms:\r\n- Cohere API\r\n- AWS SageMaker\r\n- Azure AI\r\n- Oracle Cloud Infrastructure\r\n- Private deployments with CUDA driver 12.2+ and NVIDIA driver 535+\r\n\r\n## Integration\r\n\r\n- Compatible with major vector databases\r\n- Supported by LangChain and LlamaIndex\r\n- RESTful API access\n"
+updated_at: "2026-12-07 19:52"

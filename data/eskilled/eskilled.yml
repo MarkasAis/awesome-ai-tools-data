@@ -1,0 +1,12 @@
+name: "eSkilled"
+description: "eSkilled uses AI to help instructors design, publish and run online courses, including learner engagement and quizzes."
+source_url: "https://eskilled.io/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "quizzes-flashcards"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/eskilled.io.ico"
+markdown: "## Overview\n\neSkilled uses AI to help instructors design, publish and run online courses, including learner engagement and quizzes.\n\n## Links\n\n- Website: <https://eskilled.io/>\n\nListed under Courses & Tutorials, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

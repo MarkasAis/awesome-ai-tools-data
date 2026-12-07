@@ -1,0 +1,12 @@
+name: "MinusX"
+description: "MinusX is an open-source agentic BI platform where an AI analyst answers data questions on Metabase for founders and their teams."
+source_url: "https://minusx.ai/"
+featured: false
+category:
+  - "data-analysis"
+tags:
+  - "open-source"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/minusx.ai.ico"
+markdown: "## Overview\n\nMinusX is an open-source agentic BI platform where an AI analyst answers data questions on Metabase for founders and their teams.\n\n## Links\n\n- Website: <https://minusx.ai/>\n\nListed under Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

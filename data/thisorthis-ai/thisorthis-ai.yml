@@ -1,0 +1,12 @@
+name: "thisorthis.ai"
+description: "thisorthis.ai asks each visitor to vote monthly for the AI they prefer, then shows a monthly leaderboard, ranking history and a map of favorites."
+source_url: "https://thisorthis.ai/"
+featured: false
+category:
+  - "llms"
+  - "research-tools"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/thisorthis.ai.ico"
+markdown: "## Overview\n\nthisorthis.ai asks each visitor to vote monthly for the AI they prefer, then shows a monthly leaderboard, ranking history and a map of favorites.\n\n## Links\n\n- Website: <https://thisorthis.ai/>\n\nListed under Large Language Models, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

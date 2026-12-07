@@ -1,0 +1,14 @@
+name: "MyScript Notes"
+description: "MyScript Notes is a note-taking app where you handwrite, type, sketch and annotate, then convert handwriting to text and search or study notes with generative AI."
+source_url: "https://www.myscript.com/notes"
+featured: false
+category:
+  - "note-taking"
+  - "ocr"
+  - "learning-assistants"
+tags:
+  - "mobile-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/myscript.com.ico"
+markdown: "## Overview\n\nMyScript Notes is a note-taking app where you handwrite, type, sketch and annotate, then convert handwriting to text and search or study notes with generative AI.\n\n## Links\n\n- Website: <https://www.myscript.com/notes>\n\nListed under Notes, OCR, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

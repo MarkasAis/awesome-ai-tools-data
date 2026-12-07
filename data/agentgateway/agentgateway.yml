@@ -1,0 +1,12 @@
+name: "agentgateway"
+description: "Linux Foundation proxy built on MCP and A2A that acts as an LLM gateway, an MCP gateway with tool federation and OAuth, and an A2A gateway for agent-to-agent communication. Open source under Apache-2.0, implemented in Rust."
+source_url: "https://github.com/agentgateway/agentgateway"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nagentgateway is a Linux Foundation proxy built on MCP and A2A that acts as an LLM gateway, an MCP gateway with tool federation and OAuth, and an A2A gateway for agent-to-agent communication.\r\n\r\n## Features\r\n\r\n- LLM gateway\r\n- MCP gateway with tool federation and OAuth\r\n- A2A gateway for agent-to-agent communication\r\n- Built on MCP and A2A\r\n- Linux Foundation project\r\n\r\n## License\r\n\r\nApache-2.0\r\n\r\n## Implementation Language\r\n\r\nRust\r\n\r\n## Repository\r\n\r\nhttps://github.com/agentgateway/agentgateway\n"
+updated_at: "2026-12-07 19:52"

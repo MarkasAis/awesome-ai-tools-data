@@ -1,0 +1,13 @@
+name: "Octavia"
+description: "Octavia is an assistant for crypto and Web3 communities that helps manage the community, do research, trade and take actions on the blockchain."
+source_url: "https://octavia.one/"
+featured: false
+category:
+  - "investing-trading"
+  - "personal-assistants"
+  - "research-tools"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/octavia.one.ico"
+markdown: "## Overview\n\nOctavia is an assistant for crypto and Web3 communities that helps manage the community, do research, trade and take actions on the blockchain.\n\n## Links\n\n- Website: <https://octavia.one/>\n\nListed under Investing & Trading, Personal Assistants, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

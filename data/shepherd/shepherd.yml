@@ -1,0 +1,13 @@
+name: "Shepherd"
+description: "A learning co-pilot for students that brings notes, tutoring, assessments and a study schedule together in a single place."
+source_url: "https://shepherd.study/"
+featured: false
+category:
+  - "learning-assistants"
+  - "note-taking"
+  - "quizzes-flashcards"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/shepherd.study.ico"
+markdown: "## Overview\n\nA learning co-pilot for students that brings notes, tutoring, assessments and a study schedule together in a single place.\n\n## Links\n\n- Website: <https://shepherd.study/>\n\nListed under Learning Assistants, Notes, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

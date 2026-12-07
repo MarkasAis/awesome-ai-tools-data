@@ -1,0 +1,13 @@
+name: "Aura IDE"
+description: "Aura IDE is an open source AI coding harness for the desktop. It plans tasks, edits through diffs you can review, checks each change and records what happened."
+source_url: "https://github.com/CarpseDeam/Aura-IDE"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAura IDE is an open source AI coding harness for the desktop. It plans tasks, edits through diffs you can review, checks each change and records what happened.\n\n## Links\n\n- Repository: <https://github.com/CarpseDeam/Aura-IDE>\n\nLicense: MIT.\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

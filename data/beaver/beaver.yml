@@ -1,0 +1,13 @@
+name: "Beaver"
+description: "Beaver is a research assistant inside Zotero. From one side panel you can search your library, chat with PDFs, find new papers and get citations down to the sentence."
+source_url: "https://beaverapp.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "pdf-tools"
+tags:
+  - "plugin"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/beaverapp.ai.ico"
+markdown: "## Overview\n\nBeaver is a research assistant inside Zotero. From one side panel you can search your library, chat with PDFs, find new papers and get citations down to the sentence.\n\n## Links\n\n- Website: <https://beaverapp.ai/>\n\nListed under Research Tools, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

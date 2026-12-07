@@ -1,0 +1,12 @@
+name: "19Pine AI"
+description: "Pine is an assistant for everyday admin that phones companies for you, negotiates bills, cancels subscriptions and files complaints."
+source_url: "https://19pine.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "customer-support"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/19pine.ai.ico"
+markdown: "## Overview\n\nPine is an assistant for everyday admin that phones companies for you, negotiates bills, cancels subscriptions and files complaints.\n\n## Links\n\n- Website: <https://19pine.ai/>\n\nListed under Personal Assistants, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

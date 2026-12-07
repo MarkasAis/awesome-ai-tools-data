@@ -1,0 +1,12 @@
+name: "JobHire AI"
+description: "JobHire AI is a career assistant that tailors resumes, writes cover letters and helps you apply to jobs faster."
+source_url: "https://jobhire.ai/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/jobhire.ai.ico"
+markdown: "## Overview\n\nJobHire AI is a career assistant that tailors resumes, writes cover letters and helps you apply to jobs faster.\n\n## Links\n\n- Website: <https://jobhire.ai/>\n\nListed under Job Search, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

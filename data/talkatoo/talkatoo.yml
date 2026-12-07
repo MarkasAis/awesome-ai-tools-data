@@ -1,0 +1,13 @@
+name: "Talkatoo"
+description: "Talkatoo gives veterinary professionals voice dictation and an AI scribe that turn spoken words into clinical notes, cutting time spent typing records."
+source_url: "https://talkatoo.com/"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+  - "health-medicine"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/talkatoo.com.ico"
+markdown: "## Overview\n\nTalkatoo gives veterinary professionals voice dictation and an AI scribe that turn spoken words into clinical notes, cutting time spent typing records.\n\n## Links\n\n- Website: <https://talkatoo.com/>\n\nListed under Transcription, Speech to Text, Health & Medicine.\n"
+updated_at: "2026-12-07 19:52"

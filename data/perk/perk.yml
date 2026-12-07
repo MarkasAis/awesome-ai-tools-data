@@ -1,0 +1,13 @@
+name: "Perk"
+description: "Perk is a platform for business travel and spend that gives travelers a large inventory and easy booking while companies keep control, with round-the-clock support."
+source_url: "https://perk.com/"
+featured: false
+category:
+  - "travel-planning"
+  - "accounting"
+tags:
+  - "enterprise"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/perk.com.ico"
+markdown: "## Overview\n\nPerk is a platform for business travel and spend that gives travelers a large inventory and easy booking while companies keep control, with round-the-clock support.\n\n## Links\n\n- Website: <https://perk.com/>\n\nListed under Travel Planning, Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "AVCLabs AI"
+description: "AVCLabs supplies AI tools to sharpen low-resolution video, repair old photos, blur faces and erase unwanted objects, on desktop or in the browser."
+source_url: "https://avclabs.com/"
+featured: false
+category:
+  - "video-enhancers"
+  - "image-enhancers"
+  - "photo-restoration"
+tags:
+  - "desktop-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/avclabs.com.ico"
+markdown: "## Overview\n\nAVCLabs supplies AI tools to sharpen low-resolution video, repair old photos, blur faces and erase unwanted objects, on desktop or in the browser.\n\n## Links\n\n- Website: <https://avclabs.com/>\n\nListed under Video Enhancers, Image Upscalers & Enhancers, Photo Restoration.\n"
+updated_at: "2026-12-07 19:52"

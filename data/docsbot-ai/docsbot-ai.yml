@@ -1,0 +1,13 @@
+name: "DocsBot AI"
+description: "DocsBot builds AI agents for businesses that draw on your own knowledge and can act in connected tools, handling customer support and team tasks."
+source_url: "https://docsbot.ai/"
+featured: false
+category:
+  - "chatbot-builders"
+  - "customer-support"
+  - "knowledge-management"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/docsbot.ai.ico"
+markdown: "## Overview\n\nDocsBot builds AI agents for businesses that draw on your own knowledge and can act in connected tools, handling customer support and team tasks.\n\n## Links\n\n- Website: <https://docsbot.ai/>\n\nListed under Chatbot Builders, Customer Support, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

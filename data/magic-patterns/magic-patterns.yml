@@ -1,0 +1,14 @@
+name: "Magic Patterns"
+description: "Magic Patterns is a design workspace where teams plan, try out ideas and prototype interfaces, linking agents and codebases, and it outputs React code or Figma files."
+source_url: "https://magicpatterns.com/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "design-assistants"
+  - "app-builders"
+tags:
+  - "plugin"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/magicpatterns.com.ico"
+markdown: "## Overview\n\nMagic Patterns is a design workspace where teams plan, try out ideas and prototype interfaces, linking agents and codebases, and it outputs React code or Figma files.\n\n## Links\n\n- Website: <https://magicpatterns.com/>\n\nListed under UI & UX Design, Design Assistants, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

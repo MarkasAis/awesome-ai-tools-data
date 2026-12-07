@@ -1,0 +1,14 @@
+name: "Thread Navigator"
+description: "Thread Navigator unrolls X (Twitter) threads into a clean, readable page and keeps them organized, with Notion export and a Chrome extension."
+source_url: "https://threadnavigator.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "productivity-tools"
+tags:
+  - "browser-extension"
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/threadnavigator.com.ico"
+markdown: "## Overview\n\nThread Navigator unrolls X (Twitter) threads into a clean, readable page and keeps them organized, with Notion export and a Chrome extension.\n\n## Links\n\n- Website: <https://threadnavigator.com/>\n\nListed under Knowledge Bases, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

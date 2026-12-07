@@ -1,0 +1,11 @@
+name: "Ministral-3-3B-Instruct-2512"
+description: "Ministral-3-3B-Instruct-2512 is Mistral AI's smallest multimodal instruct model, built for edge and resource-constrained use. It pairs a 3.4B language model with a vision encoder and fits in about 8 GB of VRAM in FP8."
+source_url: "https://huggingface.co/mistralai/Ministral-3B-Instruct-2410"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nMinistral-3-3B-Instruct-2512 is a multimodal SLM developed by Mistral AI. It’s the smallest instruct model in the Ministral 3 family, designed specifically for edge and resource-constrained deployments.\r\n\r\n## Features\r\n\r\n- Combines a 3.4B language model with a 0.4B vision encoder\r\n- Supports basic visual understanding alongside chat and instruction following\r\n- Can run on a single GPU\r\n- Fits into roughly 8 GB of VRAM in FP8, or even less with further quantization\r\n- Supports up to 256k tokens context\r\n- Designed with function calling and structured (JSON-style) outputs in mind\r\n\r\n## Use Cases\r\n\r\n- Lightweight image tasks: screenshot understanding, image captioning, simple visual Q&A\r\n- Tool-using and agentic workflows\r\n- Document-heavy prompts, long logs, or multi-file inputs\r\n\r\n## Considerations\r\n\r\n- Vision is functional, not deep: visual reasoning capability is limited\r\n- Suggested for simple descriptions and basic Q&A rather than detailed image analysis or complex visual reasoning\r\n- For stronger multimodal reasoning, consider Ministral-3-3B-Reasoning-2512 instead\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "PageIndex"
+description: "Open-source tool by VectifyAI for pagewise document indexing that converts PDF pages into image representations for downstream multimodal embedding and retrieval. Designed to support late-interaction-based retrieval approaches like ColPali by preserving original document layout and visual structure."
+source_url: "https://github.com/VectifyAI/PageIndex"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# PageIndex\r\n\r\nOpen-source tool by VectifyAI for pagewise document indexing that converts PDF pages into image representations for downstream multimodal embedding and retrieval. Designed to support late-interaction-based retrieval approaches like ColPali by preserving original document layout and visual structure.\r\n\r\n[https://github.com/VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex)\n"
+updated_at: "2026-12-07 19:52"

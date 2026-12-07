@@ -1,0 +1,13 @@
+name: "Img2Sheet"
+description: "Img2Sheet reads structured data out of images and sends it straight into Google Sheets, saving manual typing."
+source_url: "https://img2sheet.com/"
+featured: false
+category:
+  - "ocr"
+  - "document-extraction"
+  - "spreadsheets"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/img2sheet.com.ico"
+markdown: "## Overview\n\nImg2Sheet reads structured data out of images and sends it straight into Google Sheets, saving manual typing.\n\n## Links\n\n- Website: <https://img2sheet.com/>\n\nListed under OCR, Document Extraction, Spreadsheets.\n"
+updated_at: "2026-12-07 19:52"

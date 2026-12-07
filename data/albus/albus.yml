@@ -1,0 +1,13 @@
+name: "Albus"
+description: "Albus is a cloud workspace for building knowledge bases for a business, with AI to organize ideas, analyze documents and generate images and audio."
+source_url: "https://albus.org/"
+featured: false
+category:
+  - "knowledge-management"
+  - "mind-maps"
+  - "research-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/albus.org.ico"
+markdown: "## Overview\n\nAlbus is a cloud workspace for building knowledge bases for a business, with AI to organize ideas, analyze documents and generate images and audio.\n\n## Links\n\n- Website: <https://albus.org/>\n\nListed under Knowledge Bases, Mind Maps, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

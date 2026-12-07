@@ -1,0 +1,11 @@
+name: "Prompt.fun"
+description: "Prompt.fun is a community marketplace where users find and share AI prompts, and creators can earn money from the ones they publish."
+source_url: "https://prompt.fun/"
+featured: false
+category:
+  - "prompt-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/prompt.fun.ico"
+markdown: "## Overview\n\nPrompt.fun is a community marketplace where users find and share AI prompts, and creators can earn money from the ones they publish.\n\n## Links\n\n- Website: <https://prompt.fun/>\n\nListed under Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

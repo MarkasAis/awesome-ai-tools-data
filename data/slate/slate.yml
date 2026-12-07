@@ -1,0 +1,12 @@
+name: "Slate"
+description: "Slate is an interactive classroom where you ask for a course on any subject and study with AI classmates who quiz you and adjust to your speed."
+source_url: "https://slateup.ai/"
+featured: false
+category:
+  - "learning-assistants"
+  - "courses-tutorials"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/slateup.ai.ico"
+markdown: "## Overview\n\nSlate is an interactive classroom where you ask for a course on any subject and study with AI classmates who quiz you and adjust to your speed.\n\n## Links\n\n- Website: <https://slateup.ai/>\n\nListed under Learning Assistants, Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

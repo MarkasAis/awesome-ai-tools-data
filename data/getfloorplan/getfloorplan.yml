@@ -1,0 +1,12 @@
+name: "GetFloorPlan"
+description: "GetFloorPlan turns a 2D floor plan into furnished 3D renderings and a virtual tour, for homes and property listings."
+source_url: "https://getfloorplan.com/"
+featured: false
+category:
+  - "interior-architecture"
+  - "3d-generators"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/getfloorplan.com.ico"
+markdown: "## Overview\n\nGetFloorPlan turns a 2D floor plan into furnished 3D renderings and a virtual tour, for homes and property listings.\n\n## Links\n\n- Website: <https://getfloorplan.com/>\n\nListed under Interior & Architecture, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

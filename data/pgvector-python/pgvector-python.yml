@@ -1,0 +1,12 @@
+name: "pgvector-python"
+description: "Python library and examples for pgvector, integrating Python AI/ML pipelines with PostgreSQL vector storage and similarity queries."
+source_url: "https://github.com/pgvector/pgvector-python"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "---\r\nname: pgvector-python\r\nslug: pgvector-python\r\nurl: https://github.com/pgvector/pgvector-python\r\ncategory: sdks-libraries\r\nbrand: pgvector\r\nbrand_logo: https://avatars.githubusercontent.com/u/101229709\r\nimages:\r\n  - https://opengraph.githubassets.com/1/pgvector/pgvector-python\r\ntags:\r\n  - sdk\r\n  - pgvector\r\n  - vector-store\r\nlicense: MIT\r\nfeatured: false\r\n\r\nsummary: |\r\n  Python library for working with the pgvector PostgreSQL extension, enabling storage and similarity search of vector embeddings from Python-based AI/ML workflows and popular Python ORMs.\r\n\r\nfeatures: |\r\n  - Native Python client for pgvector, the PostgreSQL extension for vector similarity search\r\n  - Integrates PostgreSQL vector storage with Python AI/ML pipelines\r\n  - Support for popular Python frameworks and ORMs, including Django and SQLAlchemy (and likely other DB abstraction layers such as SQLModel)\r\n  - Provides tools to store, query, and compare vector embeddings directly in PostgreSQL\r\n  - Enables similarity search and nearest-neighbor queries on vector data\r\n  - Example code included (in `examples/`) to demonstrate usage patterns and integrations\r\n  - Test suite (in `tests/`) for validating behavior and integrations\r\n  - Distributed as a standard Python package (configured via `pyproject.toml`)\r\n  - Open-source under the MIT license\r\n\r\nuse_cases: |\r\n  - Persisting embedding vectors (from models such as sentence transformers or other embedding models) in PostgreSQL via pgvector from Python code\r\n  - Implementing semantic search or recommendation systems using vector similarity queries in Python applications\r\n  - Integrating vector search into Django- or SQLAlchemy-based web applications\r\n  - Prototyping and experimenting with pgvector functionality using the included Python examples\r\n\r\npricing: |\r\n  - Open source, MIT-licensed (no paid plans listed)\r\n\r\nnotes: |\r\n  - Full feature set and detailed integration examples are available in the repository’s README and examples directory.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Kolly"
+description: "Kolly is an AI model for college applicants, trained on essays that got students into top schools. It tracks deadlines, finds scholarships, helps write essays and reviews each piece before submission."
+source_url: "https://kolly.ai/"
+featured: false
+category:
+  - "essay-checkers"
+  - "academic-writing"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/kolly.ai.ico"
+markdown: "## Overview\n\nKolly is an AI model for college applicants, trained on essays that got students into top schools. It tracks deadlines, finds scholarships, helps write essays and reviews each piece before submission.\n\n## Links\n\n- Website: <https://kolly.ai/>\n\nListed under Essay Graders & Feedback, Essay & Academic Writing, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

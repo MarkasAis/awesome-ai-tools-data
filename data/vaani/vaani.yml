@@ -1,0 +1,14 @@
+name: "Vaani"
+description: "Vaani dubs videos into over 40 languages while keeping the speaker's own cloned voice, matching the lips to the new speech and leaving the background music in place."
+source_url: "https://vaani.media/"
+featured: false
+category:
+  - "video-translation-dubbing"
+  - "voice-cloning"
+  - "lip-sync"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/vaani.media.ico"
+markdown: "## Overview\n\nVaani dubs videos into over 40 languages while keeping the speaker's own cloned voice, matching the lips to the new speech and leaving the background music in place.\n\n## Links\n\n- Website: <https://vaani.media/>\n\nListed under Video Translation & Dubbing, Voice Cloning, Lip Sync.\n"
+updated_at: "2026-12-07 19:52"

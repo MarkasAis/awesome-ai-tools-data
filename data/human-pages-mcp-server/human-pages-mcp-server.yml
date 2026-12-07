@@ -1,0 +1,14 @@
+name: "Human Pages MCP Server"
+description: "Through this MCP server, AI agents can look up and hire real people for real-world tasks, searching by skill, location and equipment and posting job offers."
+source_url: "https://github.com/human-pages-ai/humanpages"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "recruiting-hr"
+tags:
+  - "open-source"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThrough this MCP server, AI agents can look up and hire real people for real-world tasks, searching by skill, location and equipment and posting job offers.\n\n## Links\n\n- Repository: <https://github.com/human-pages-ai/humanpages>\n\nLicense: MIT.\n\nListed under Agent Infrastructure, Recruiting & HR.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Vertical Studio"
+description: "Vertical Studio lets teams fine-tune and deploy their own models without code, running on decentralized GPU capacity."
+source_url: "https://verticalstudio.ai/"
+featured: false
+category:
+  - "ml-platforms"
+  - "no-code-low-code"
+  - "gpu-cloud"
+tags:
+  - "no-code"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/verticalstudio.ai.ico"
+markdown: "## Overview\n\nVertical Studio lets teams fine-tune and deploy their own models without code, running on decentralized GPU capacity.\n\n## Links\n\n- Website: <https://verticalstudio.ai/>\n\nListed under ML Platforms & Training, No-Code & Low-Code, GPU Cloud.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Talkpal"
+description: "Talkpal is a language-learning app where you practice speaking real conversations with an AI voice, in over 130 languages. It offers a 14-day free period."
+source_url: "https://talkpal.ai/"
+featured: false
+category:
+  - "language-learning"
+  - "coaching"
+tags:
+  - "free-trial"
+  - "multilingual"
+  - "mobile-app"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/talkpal.ai.ico"
+markdown: "## Overview\n\nTalkpal is a language-learning app where you practice speaking real conversations with an AI voice, in over 130 languages. It offers a 14-day free period.\n\n## Links\n\n- Website: <https://talkpal.ai/>\n\nListed under Language Learning, Coaching.\n"
+updated_at: "2026-12-07 19:52"

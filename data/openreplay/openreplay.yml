@@ -1,0 +1,15 @@
+name: "OpenReplay"
+description: "OpenReplay is an open-source tool that records user sessions and product usage, and it can be self-hosted to keep data under the team's own control."
+source_url: "https://openreplay.com/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "privacy-focused"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/openreplay.com.ico"
+markdown: "## Overview\n\nOpenReplay is an open-source tool that records user sessions and product usage, and it can be self-hosted to keep data under the team's own control.\n\n## Links\n\n- Website: <https://openreplay.com/>\n\nListed under Monitoring & Logs, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

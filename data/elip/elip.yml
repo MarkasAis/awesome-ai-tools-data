@@ -1,0 +1,13 @@
+name: "Elip"
+description: "Elip is a career agent that finds jobs, explains why each fits and updates when your goals shift, remembering what matters to you. Free for candidates."
+source_url: "https://tryelip.ai/"
+featured: false
+category:
+  - "job-search"
+  - "personal-assistants"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/tryelip.ai.ico"
+markdown: "## Overview\n\nElip is a career agent that finds jobs, explains why each fits and updates when your goals shift, remembering what matters to you. Free for candidates.\n\n## Links\n\n- Website: <https://tryelip.ai/>\n\nListed under Job Search, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

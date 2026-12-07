@@ -1,0 +1,12 @@
+name: "SnapAppraise"
+description: "Photos of diamonds, gold, watches or estate jewelry are valued online in under a minute, using real comparable sales. The appraisal is free."
+source_url: "https://snapappraise.com/"
+featured: false
+category:
+  - "image-recognition"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/snapappraise.com.ico"
+markdown: "## Overview\n\nPhotos of diamonds, gold, watches or estate jewelry are valued online in under a minute, using real comparable sales. The appraisal is free.\n\n## Links\n\n- Website: <https://snapappraise.com/>\n\nListed under Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

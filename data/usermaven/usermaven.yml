@@ -1,0 +1,13 @@
+name: "Usermaven"
+description: "Usermaven is a website and product analytics service that ties each marketing touchpoint to revenue, with real-time data and a focus on privacy."
+source_url: "https://usermaven.com/"
+featured: false
+category:
+  - "marketing-analytics"
+  - "data-analysis"
+tags:
+  - "privacy-focused"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/usermaven.com.ico"
+markdown: "## Overview\n\nUsermaven is a website and product analytics service that ties each marketing touchpoint to revenue, with real-time data and a focus on privacy.\n\n## Links\n\n- Website: <https://usermaven.com/>\n\nListed under Marketing Analytics, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

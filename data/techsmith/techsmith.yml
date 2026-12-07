@@ -1,0 +1,14 @@
+name: "TechSmith"
+description: "TechSmith makes Camtasia and related software for recording screens and editing training videos, tutorials and how-to guides."
+source_url: "https://techsmith.com/"
+featured: false
+category:
+  - "screen-recording"
+  - "video-editors"
+  - "courses-tutorials"
+tags:
+  - "desktop-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/techsmith.com.ico"
+markdown: "## Overview\n\nTechSmith makes Camtasia and related software for recording screens and editing training videos, tutorials and how-to guides.\n\n## Links\n\n- Website: <https://techsmith.com/>\n\nListed under Screen & Video Recording, AI Video Editors, Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

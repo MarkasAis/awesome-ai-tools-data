@@ -1,0 +1,11 @@
+name: "Gemini 2.5 Pro"
+description: "Google's Gemini 2.5 Pro, released March 2025, ranks #1 on the"
+source_url: "https://deepmind.google/technologies/gemini"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/deepmind.google.ico"
+markdown: "## Overview\r\n\r\nGemini 2.5 Pro was released by Google on March 26, 2025. It represents Google's most significant advancement in the AI race at the time of release, with a focus on complex reasoning and layered problem-solving.\r\n\r\n## Architecture\r\n\r\n- **Thinking model foundation**: Uses reinforcement learning and chain-of-thought (CoT) prompting built into the core architecture\r\n- **Reasoning architecture**: Analyzes context patterns and draws logical conclusions when predicting outputs\r\n- **Early fusion**: Blends vision and language data during training from the ground up\r\n\r\n## Features\r\n\r\n- **Advanced reasoning**: Breaks down complex problems, analyzing both the big picture and fine details\r\n- **Real-time web browsing**: Can access and incorporate live internet data\r\n- **Multimodal understanding**: Processes text, images, audio, and video simultaneously\r\n- **Enhanced coding capability**: Significant improvement over Gemini 2.0 and 1.5 for coding tasks\r\n\r\n## Benchmark Performance\r\n\r\n- **#1 on LMArena leaderboard**: Rankings based on real human preference, not just benchmarks\r\n- **GPQA**: Top scores in graduate-level science tasks\r\n- **AIME 2025**: Top performance in advanced math competitions\r\n- **Humanity's Last Exam**: 18.8% score without shortcuts like majority voting\r\n\r\n## Use Cases\r\n\r\n- Complex, layered problem-solving\r\n- Mathematics and science tasks\r\n- Coding applications\r\n- Multimodal content analysis\r\n\r\n## Limitations\r\n\r\n- Still in experimental release phase\r\n- Proprietary model, not available for open modification\r\n- API or Google platform access only\n"
+updated_at: "2026-12-07 19:52"

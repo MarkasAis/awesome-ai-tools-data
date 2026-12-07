@@ -1,0 +1,13 @@
+name: "CurrencyBeacon"
+description: "Realtime currency data API for fintech apps. The free plan includes 5,000 calls per month."
+source_url: "https://currencybeacon.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/currencybeacon.com.ico"
+markdown: "## Overview\r\n\r\nCurrencyBeacon is a realtime currency data API for fintech apps.\r\n\r\n## Features\r\n\r\n- Realtime currency data\r\n- For fintech applications\r\n- Free plan: 5,000 calls per month\r\n\r\n## Pricing\r\n\r\nFree plan includes 5,000 calls per month.\n"
+updated_at: "2026-12-07 19:52"

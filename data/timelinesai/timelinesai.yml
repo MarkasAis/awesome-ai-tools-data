@@ -1,0 +1,14 @@
+name: "TimelinesAI"
+description: "TimelinesAI connects WhatsApp numbers, both API and personal, to your CRM, syncs chats into one inbox your team shares, and adds workflows driven by AI."
+source_url: "https://timelines.ai/"
+featured: false
+category:
+  - "crm"
+  - "customer-support"
+  - "team-collaboration"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/timelines.ai.ico"
+markdown: "## Overview\n\nTimelinesAI connects WhatsApp numbers, both API and personal, to your CRM, syncs chats into one inbox your team shares, and adds workflows driven by AI.\n\n## Links\n\n- Website: <https://timelines.ai/>\n\nListed under CRM, Customer Support, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

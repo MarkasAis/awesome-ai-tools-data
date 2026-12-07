@@ -1,0 +1,14 @@
+name: "Flux AI Studio"
+description: "Flux AI Studio is a free online image generator built on the Flux models from Black Forest Labs, producing photorealistic scenes and artwork from text prompts."
+source_url: "https://fluxai.studio/"
+featured: false
+category:
+  - "text-to-image"
+  - "image-generators"
+  - "image-to-image"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/fluxai.studio.ico"
+markdown: "## Overview\n\nFlux AI Studio is a free online image generator built on the Flux models from Black Forest Labs, producing photorealistic scenes and artwork from text prompts.\n\n## Links\n\n- Website: <https://fluxai.studio/>\n\nListed under Text to Image, AI Image Generators, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

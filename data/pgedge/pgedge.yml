@@ -1,0 +1,11 @@
+name: "pgEdge"
+description: "Distributed PostgreSQL extension for edge deployments enabling low-latency vector processing closer to users across multi-region nodes with consistency. Supports on-device vector ops in edge environments vs centralized cloud DBs like Qdrant."
+source_url: "https://www.pgedge.com/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/pgedge.com.ico"
+markdown: "## Overview\r\npgEdge enables distributed low-latency vector search at the edge.\r\n\r\n## Features\r\n- Multi-region PostgreSQL\r\n- Edge data processing\r\n- Consistency guarantees\r\n\r\n## Use Cases\r\n- IoT distributed AI\r\n- Real-time edge analytics\r\n- CV inference networks\r\n\r\n## Comparisons\r\n- Edge-distributed vs cloud Qdrant\r\n- Postgres-based edge vector ops\r\n\r\n## Pricing\r\nContact pgEdge.\n"
+updated_at: "2026-12-07 19:52"

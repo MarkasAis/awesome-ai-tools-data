@@ -1,0 +1,13 @@
+name: "稿定设计"
+description: "Gaoding is an online design platform with templates and editing tools for business visuals across many scenarios."
+source_url: "https://gaoding.com/"
+featured: false
+category:
+  - "graphic-design"
+  - "photo-editors"
+  - "social-media"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/gaoding.com.ico"
+markdown: "## Overview\n\nGaoding is an online design platform with templates and editing tools for business visuals across many scenarios.\n\n## Links\n\n- Website: <https://gaoding.com/>\n\nListed under Graphic Design, AI Photo Editors, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

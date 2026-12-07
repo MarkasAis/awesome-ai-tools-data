@@ -1,0 +1,12 @@
+name: "ChefGPT"
+description: "An AI chef that creates recipes from the ingredients you have, and can log calories and macros from a photo of your meal."
+source_url: "https://chefgpt.xyz/"
+featured: false
+category:
+  - "cooking-recipes"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/chefgpt.xyz.ico"
+markdown: "## Overview\n\nAn AI chef that creates recipes from the ingredients you have, and can log calories and macros from a photo of your meal.\n\n## Links\n\n- Website: <https://chefgpt.xyz/>\n\nListed under Cooking & Recipes.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Coday"
+description: "Coday is a Windows desktop app that sends AI requests from Cursor, Windsurf, Devin, Kiro and VS Code to the OpenAI-compatible or Claude endpoint you choose, converting protocols and failing over between sources."
+source_url: "https://github.com/HyperClockUp/Coday"
+featured: false
+category:
+  - "llm-gateways"
+  - "developer-tools"
+tags:
+  - "desktop-app"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCoday is a Windows desktop app that sends AI requests from Cursor, Windsurf, Devin, Kiro and VS Code to the OpenAI-compatible or Claude endpoint you choose, converting protocols and failing over between sources.\n\n## Links\n\n- Repository: <https://github.com/HyperClockUp/Coday>\n\nListed under LLM Gateways & Routers, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

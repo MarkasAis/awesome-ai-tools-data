@@ -1,0 +1,14 @@
+name: "AGRO"
+description: "AGRO is a durable Docker workspace for autonomous coding agents on a laptop or remote VM, where work continues after disconnecting and parallel agents get separate worktrees."
+source_url: "https://github.com/mifunedev/agro"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAGRO is a durable Docker workspace for autonomous coding agents on a laptop or remote VM, where work continues after disconnecting and parallel agents get separate worktrees.\n\n## Links\n\n- Repository: <https://github.com/mifunedev/agro>\n\nLicense: Apache-2.0.\n\nListed under Agent Infrastructure, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

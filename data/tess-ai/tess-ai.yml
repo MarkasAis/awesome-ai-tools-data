@@ -1,0 +1,14 @@
+name: "Tess AI"
+description: "Tess AI runs autonomous agents across more than 250 models to complete professional tasks, with organizational memory and cost and connector controls per team and employee."
+source_url: "https://tess.im/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "agent-builders"
+  - "research-tools"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/tess.im.ico"
+markdown: "## Overview\n\nTess AI runs autonomous agents across more than 250 models to complete professional tasks, with organizational memory and cost and connector controls per team and employee.\n\n## Links\n\n- Website: <https://tess.im/>\n\nListed under Autonomous Agents, Agent Builders & Frameworks, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "ColoringMaker"
+description: "ColoringMaker creates printable coloring pages from a text description, for children, teachers and anyone who enjoys coloring."
+source_url: "https://coloringmaker.com/"
+featured: false
+category:
+  - "text-to-image"
+  - "illustration"
+  - "fun-tools"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/coloringmaker.com.ico"
+markdown: "## Overview\n\nColoringMaker creates printable coloring pages from a text description, for children, teachers and anyone who enjoys coloring.\n\n## Links\n\n- Website: <https://coloringmaker.com/>\n\nListed under Text to Image, Illustration Generators, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

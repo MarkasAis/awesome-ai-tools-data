@@ -1,0 +1,13 @@
+name: "Ready.net"
+description: "Ready.net helps government agencies, utilities and broadband offices plan and run community services, covering regulatory filings, funding applications and oversight."
+source_url: "https://ready.net/"
+featured: false
+category:
+  - "data-analysis"
+  - "project-management"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/ready.net.ico"
+markdown: "## Overview\n\nReady.net helps government agencies, utilities and broadband offices plan and run community services, covering regulatory filings, funding applications and oversight.\n\n## Links\n\n- Website: <https://ready.net/>\n\nListed under Data Analysis & BI, Project Management.\n"
+updated_at: "2026-12-07 19:52"

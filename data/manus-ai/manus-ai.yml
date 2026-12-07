@@ -1,0 +1,12 @@
+name: "Manus AI"
+description: "Manus is a general-purpose cloud agent that plans and carries out multi-step tasks and workflows on its own instead of only answering questions."
+source_url: "https://manus.im/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "productivity-tools"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/manus.im.ico"
+markdown: "## Overview\n\nManus is a general-purpose cloud agent that plans and carries out multi-step tasks and workflows on its own instead of only answering questions.\n\n## Links\n\n- Website: <https://manus.im/>\n\nListed under Autonomous Agents, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

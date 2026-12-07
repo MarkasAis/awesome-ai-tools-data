@@ -1,0 +1,13 @@
+name: "Pipp"
+description: "Pipp is a team inbox for customer support at small companies, where staff can work alongside its built-in AI or hand the queue to their own agent through an MCP server."
+source_url: "https://pipp.so/"
+featured: false
+category:
+  - "customer-support"
+  - "email-assistants"
+tags:
+  - "api"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/pipp.so.ico"
+markdown: "## Overview\n\nPipp is a team inbox for customer support at small companies, where staff can work alongside its built-in AI or hand the queue to their own agent through an MCP server.\n\n## Links\n\n- Website: <https://pipp.so/>\n\nListed under Customer Support, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

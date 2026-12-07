@@ -1,0 +1,13 @@
+name: "Hindsight"
+description: "An MIT-licensed memory layer for AI agents that lets them learn from past mistakes and improve over time, from the team behind Vectorize."
+source_url: "https://hindsight.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "knowledge-management"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/hindsight.ai.ico"
+markdown: "## Overview\n\nAn MIT-licensed memory layer for AI agents that lets them learn from past mistakes and improve over time, from the team behind Vectorize.\n\n## Links\n\n- Website: <https://hindsight.ai/>\n\nListed under Agent Infrastructure, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

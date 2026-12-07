@@ -1,0 +1,12 @@
+name: "GrabJobs"
+description: "GrabJobs is a hiring platform where job seekers apply without a CV and employers use AI matching and automated steps to fill roles."
+source_url: "https://grabjobs.co/"
+featured: false
+category:
+  - "job-search"
+  - "recruiting-hr"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/grabjobs.co.ico"
+markdown: "## Overview\n\nGrabJobs is a hiring platform where job seekers apply without a CV and employers use AI matching and automated steps to fill roles.\n\n## Links\n\n- Website: <https://grabjobs.co/>\n\nListed under Job Search, Recruiting & HR.\n"
+updated_at: "2026-12-07 19:52"

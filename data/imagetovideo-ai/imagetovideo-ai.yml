@@ -1,0 +1,13 @@
+name: "ImageToVideo AI"
+description: "ImageToVideo AI is a free web service that animates an uploaded picture into a clip, with no watermark."
+source_url: "https://imagetovideoai.io/"
+featured: false
+category:
+  - "image-to-video"
+  - "video-generators"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/imagetovideoai.io.ico"
+markdown: "## Overview\n\nImageToVideo AI is a free web service that animates an uploaded picture into a clip, with no watermark.\n\n## Links\n\n- Website: <https://imagetovideoai.io/>\n\nListed under Image to Video, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

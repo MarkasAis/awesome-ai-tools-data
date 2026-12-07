@@ -1,0 +1,12 @@
+name: "Picarta AI"
+description: "Picarta predicts where a photo was taken anywhere in the world, using vision transformer models for image geolocation."
+source_url: "https://picarta.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "research-tools"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/picarta.ai.ico"
+markdown: "## Overview\n\nPicarta predicts where a photo was taken anywhere in the world, using vision transformer models for image geolocation.\n\n## Links\n\n- Website: <https://picarta.ai/>\n\nListed under Image Recognition & Vision, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

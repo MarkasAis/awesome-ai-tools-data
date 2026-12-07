@@ -1,0 +1,14 @@
+name: "ZBrain"
+description: "ZBrain helps enterprises gauge AI readiness, spot use cases and build custom AI agents and solutions on a platform designed for governance."
+source_url: "https://zbrain.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+  - "knowledge-management"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/zbrain.ai.ico"
+markdown: "## Overview\n\nZBrain helps enterprises gauge AI readiness, spot use cases and build custom AI agents and solutions on a platform designed for governance.\n\n## Links\n\n- Website: <https://zbrain.ai/>\n\nListed under Agent Builders & Frameworks, Workflow Automation, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

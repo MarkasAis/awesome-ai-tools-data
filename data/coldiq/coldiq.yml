@@ -1,0 +1,15 @@
+name: "ColdIQ"
+description: "ColdIQ gives coding agents and sales teams one API key for lead search, email finding and contact enrichment across more than 40 data providers, paid by usage."
+source_url: "https://coldiq.com/"
+featured: false
+category:
+  - "lead-generation"
+  - "sales-assistants"
+  - "developer-tools"
+tags:
+  - "api"
+  - "free-trial"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/coldiq.com.ico"
+markdown: "## Overview\n\nColdIQ gives coding agents and sales teams one API key for lead search, email finding and contact enrichment across more than 40 data providers, paid by usage.\n\n## Links\n\n- Website: <https://coldiq.com/>\n\nListed under Lead Generation, Sales Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

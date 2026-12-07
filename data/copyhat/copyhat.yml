@@ -1,0 +1,12 @@
+name: "Copyhat"
+description: "Copyhat helps with writing by suggesting questions on any topic, composing emails, answering philosophical dilemmas and writing livelier conversation openers."
+source_url: "https://copyhat.com/"
+featured: false
+category:
+  - "writing-assistants"
+  - "email-assistants"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/copyhat.com.ico"
+markdown: "## Overview\n\nCopyhat helps with writing by suggesting questions on any topic, composing emails, answering philosophical dilemmas and writing livelier conversation openers.\n\n## Links\n\n- Website: <https://copyhat.com/>\n\nListed under Writing Assistants, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

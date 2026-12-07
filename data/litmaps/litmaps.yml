@@ -1,0 +1,11 @@
+name: "Litmaps"
+description: "Litmaps is literature review software that helps researchers find key papers faster and see how they connect through dynamic visual maps."
+source_url: "https://www.litmaps.com/"
+featured: false
+category:
+  - "research-tools"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/litmaps.com.ico"
+markdown: "## Overview\n\nLitmaps is literature review software that helps researchers find key papers faster and see how they connect through dynamic visual maps.\n\n## Links\n\n- Website: <https://www.litmaps.com/>\n\nListed under Research Tools.\n"
+updated_at: "2026-12-07 19:52"

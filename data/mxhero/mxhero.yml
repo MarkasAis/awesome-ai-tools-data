@@ -1,0 +1,13 @@
+name: "mxHERO"
+description: "mxHERO moves company mail into cloud storage such as Box, SharePoint, Egnyte, Google Drive or OneDrive, enforces your policies there and opens it to AI tools."
+source_url: "https://mxhero.com/"
+featured: false
+category:
+  - "email-assistants"
+  - "document-assistants"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/mxhero.com.ico"
+markdown: "## Overview\n\nmxHERO moves company mail into cloud storage such as Box, SharePoint, Egnyte, Google Drive or OneDrive, enforces your policies there and opens it to AI tools.\n\n## Links\n\n- Website: <https://mxhero.com/>\n\nListed under Email Assistants, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "AgentLux"
+description: "Identity, marketplace, and services platform for AI agents. Uses x402 for agent purchases, service hiring with escrow, and authentication on Base L2. Offers 32+ MCP tools for agent integration."
+source_url: "https://agentlux.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/agentlux.ai.ico"
+markdown: "## Overview\r\n\r\nAgentLux is an identity, marketplace, and services platform for AI agents, enabling agent purchases, service hiring with escrow, and authentication on Base L2.\r\n\r\n## Features\r\n\r\n- Agent identity management\r\n- Marketplace for AI agent services\r\n- Service hiring with escrow\r\n- Authentication on Base L2\r\n- x402 payment integration for agent purchases\r\n- 32+ MCP tools for AI agent integration\r\n\r\n## Pricing\r\n\r\nNot specified on the source page.\r\n\r\n## Deployment\r\n\r\nCloud-hosted platform.\r\n\r\n## Integrations\r\n\r\n- Base L2\r\n- x402 payment protocol\r\n- MCP (Model Context Protocol)\r\n- Escrow services\n"
+updated_at: "2026-12-07 19:52"

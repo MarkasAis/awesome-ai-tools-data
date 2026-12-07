@@ -1,0 +1,12 @@
+name: "Remento"
+description: "Remento records people telling family stories out loud and turns the speech into a written keepsake life story book, with no writing needed."
+source_url: "https://remento.co/"
+featured: false
+category:
+  - "speech-to-text"
+  - "creative-writing"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/remento.co.ico"
+markdown: "## Overview\n\nRemento records people telling family stories out loud and turns the speech into a written keepsake life story book, with no writing needed.\n\n## Links\n\n- Website: <https://remento.co/>\n\nListed under Speech to Text, Story & Book Writing.\n"
+updated_at: "2026-12-07 19:52"

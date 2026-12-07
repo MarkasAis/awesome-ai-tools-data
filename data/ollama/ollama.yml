@@ -1,0 +1,14 @@
+name: "Ollama"
+description: "Ollama runs large language models locally through a simple command-line interface. It bundles model weights, handles quantization, and offers an OpenAI-compatible API for open models like LLaMA, Mistral and DeepSeek."
+source_url: "https://ollama.com/"
+featured: false
+category:
+  - "llms"
+  - "developer-tools"
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ollama.com.ico"
+markdown: "## Overview\r\n\r\nOllama is an open source tool designed to make running large language models locally as simple as possible. It provides a CLI-first interface for downloading, managing, and running models like Qwen3, DeepSeek V3.2, Gemma 3, and many others on consumer hardware.\r\n\r\n## Features\r\n\r\n- Extremely simple setup - run models with a single command (e.g., `ollama run qwen3:30b`)\r\n- Supports a wide catalog of open source models\r\n- Runs on consumer GPUs (RTX 4060-4090) and Apple Silicon Macs\r\n- Automatic model downloads and management\r\n- GGUF quantization support out of the box\r\n- Ideal for development and prototyping\r\n- Can run 30B models on Apple Silicon Macs with 32GB unified memory\r\n\r\n## Deployment\r\n\r\n- Best suited for development and prototyping\r\n- For production workloads, consider vLLM or Text Generation Inference for better batching and throughput\r\n- Supports quantized models (GGUF format) for reduced memory footprint\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Eden"
+description: "Eden is an imaging operations platform that joins PACS, remote radiology reads, diagnosis assisted by AI and formatted reports, deployed across more than 2,600 radiology departments."
+source_url: "https://edenmed.com/"
+featured: false
+category:
+  - "health-medicine"
+tags:
+  - "enterprise"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/edenmed.com.ico"
+markdown: "## Overview\n\nEden is an imaging operations platform that joins PACS, remote radiology reads, diagnosis assisted by AI and formatted reports, deployed across more than 2,600 radiology departments.\n\n## Links\n\n- Website: <https://edenmed.com/>\n\nListed under Health & Medicine.\n"
+updated_at: "2026-12-07 19:52"

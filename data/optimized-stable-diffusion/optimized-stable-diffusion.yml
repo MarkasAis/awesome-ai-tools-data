@@ -1,0 +1,14 @@
+name: "Optimized Stable Diffusion"
+description: "A modified Stable Diffusion that runs on GPUs with less video memory, so more people can generate images on modest hardware."
+source_url: "https://github.com/basujindal/stable-diffusion"
+featured: false
+category:
+  - "text-to-image"
+  - "local-ai"
+tags:
+  - "open-source"
+  - "local"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA modified Stable Diffusion that runs on GPUs with less video memory, so more people can generate images on modest hardware.\n\n## Links\n\n- Repository: <https://github.com/basujindal/stable-diffusion>\n\nListed under Text to Image, Local AI.\n"
+updated_at: "2026-12-07 19:52"

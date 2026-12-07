@@ -1,0 +1,11 @@
+name: "Chroma-hnswlib"
+description: "Python library (chroma-hnswlib) fork of hnswlib for ChromaDB indexing with async batch vector ingest, HNSW param tuning (ef_construction/search). Core for Python/JS app embedding pipelines and LangChain; faster in-process ANN vs remote API calls to vector DBs."
+source_url: "https://pypi.org/project/chroma-hnswlib"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/pypi.org.ico"
+markdown: "## Overview\r\n\r\nChroma-hnswlib is Chroma's fork of the hnswlib library, optimized specifically for ChromaDB's vector indexing requirements. It serves as the core HNSW indexing engine powering Chroma's vector similarity search.\r\n\r\n## Adoption\r\n\r\n- **Weekly Downloads**: 408,522 (as of 2024)\r\n- **Latest Version**: 0.7.6 (July 2024)\r\n- **Platform Support**: Windows, macOS, and Linux with multiple Python versions\r\n\r\n## Key Features\r\n\r\n- **HNSW Algorithm**: Hierarchical Navigable Small World graph-based indexing\r\n- **Performance Optimized**: Tailored for Chroma's specific use cases\r\n- **Multi-Platform**: Prebuilt wheels for major operating systems\r\n- **Python Integration**: Native Python bindings for ease of use\r\n\r\n## Platform Availability\r\n\r\n- Linux (multiple distributions)\r\n- macOS (Intel and Apple Silicon)\r\n- Windows\r\n- Python 3.8 through 3.11+\r\n\r\n## Integration\r\n\r\nAutomat ically installed as a dependency when using ChromaDB. Can also be used standalone for custom vector indexing implementations.\r\n\r\n## Use Cases\r\n\r\n- Core indexing for ChromaDB deployments\r\n- Custom HNSW implementations in Python\r\n- High-performance ANN search in Python applications\r\n- Research and experimentation with HNSW parameters\n"
+updated_at: "2026-12-07 19:52"

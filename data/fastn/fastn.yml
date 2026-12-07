@@ -1,0 +1,12 @@
+name: "fastn"
+description: "fastn lets SaaS companies embed native integrations in their product, built by AI agents, customizable by customers and monitored on every run."
+source_url: "https://fastn.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "developer-tools"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/fastn.ai.ico"
+markdown: "## Overview\n\nfastn lets SaaS companies embed native integrations in their product, built by AI agents, customizable by customers and monitored on every run.\n\n## Links\n\n- Website: <https://fastn.ai/>\n\nListed under Workflow Automation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

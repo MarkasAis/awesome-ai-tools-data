@@ -1,0 +1,12 @@
+name: "Genmo AI"
+description: "A research lab working on generalist world models, whose Mochi model creates high-quality videos from text and images."
+source_url: "https://genmo.ai/"
+featured: false
+category:
+  - "text-to-video"
+  - "video-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/genmo.ai.ico"
+markdown: "## Overview\n\nA research lab working on generalist world models, whose Mochi model creates high-quality videos from text and images.\n\n## Links\n\n- Website: <https://genmo.ai/>\n\nListed under Text to Video, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "NVIDIA NeMo Retriever"
+description: "Collection of industry-leading Nemotron RAG models delivering 50% better accuracy, 15x faster multimodal PDF extraction, and 35x better storage efficiency for building enterprise-grade retrieval-augmented generation pipelines."
+source_url: "https://huggingface.co/collections/nvidia/nemotron-rag"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nNVIDIA NeMo™ Retriever is a collection of industry-leading Nemotron RAG models delivering 50% better accuracy, 15x faster multimodal PDF extraction, and 35x better storage efficiency, enabling enterprises to build retrieval-augmented generation (RAG) pipelines.\r\n\r\n## Microservices Architecture\r\n\r\nNeMo Retriever is a collection of microservices that present a single API for indexing and querying of user data, using specialized NVIDIA NIM microservices to find, contextualize, and extract text, tables, and images for downstream generative applications.\r\n\r\n## Performance Improvements\r\n\r\n- 15x throughput increase in multimodal data extraction\r\n- 3x better embedding throughput\r\n- 1.6x better reranking throughput compared to open-source alternatives\r\n- Capable of processing hundreds of thousands of documents at scale\r\n\r\n## Enterprise-Ready Capabilities\r\n\r\nNeMo Retriever exhibits a high level of accuracy when retrieving across various modalities through enterprise documents. The NVIDIA RAG Blueprint is a reference solution and foundational starting point for building Retrieval-Augmented Generation (RAG) pipelines with NVIDIA NIM microservices, designed to be decomposable and configurable for enterprise needs.\r\n\r\n## Use Cases\r\n\r\n- AI chatbots\r\n- Customer service applications\r\n- Security analysis\r\n- Supply chain insights\r\n\r\n## Pricing\r\n\r\nEnterprise pricing available through NVIDIA AI Enterprise.\n"
+updated_at: "2026-12-07 19:52"

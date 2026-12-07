@@ -1,0 +1,15 @@
+name: "RenameClick"
+description: "RenameClick is a Mac and Windows app that names and files documents according to what they contain, running AI locally after a single model download, and lets you search by content."
+source_url: "https://rename.click/"
+featured: false
+category:
+  - "document-assistants"
+  - "document-extraction"
+tags:
+  - "desktop-app"
+  - "local"
+  - "privacy-focused"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/rename.click.ico"
+markdown: "## Overview\n\nRenameClick is a Mac and Windows app that names and files documents according to what they contain, running AI locally after a single model download, and lets you search by content.\n\n## Links\n\n- Website: <https://rename.click/>\n\nListed under Document Assistants, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

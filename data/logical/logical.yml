@@ -1,0 +1,15 @@
+name: "Logical"
+description: "Logical runs on your Mac, spots to-dos in your mail, group chats and message threads as they come in without needing integrations, and keeps your data private."
+source_url: "https://logical.io/"
+featured: false
+category:
+  - "personal-assistants"
+  - "productivity-tools"
+tags:
+  - "desktop-app"
+  - "local"
+  - "privacy-focused"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/logical.io.ico"
+markdown: "## Overview\n\nLogical runs on your Mac, spots to-dos in your mail, group chats and message threads as they come in without needing integrations, and keeps your data private.\n\n## Links\n\n- Website: <https://logical.io/>\n\nListed under Personal Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

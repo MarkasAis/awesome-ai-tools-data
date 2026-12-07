@@ -1,0 +1,13 @@
+name: "Lightfield"
+description: "Lightfield is a CRM designed around AI: it fills itself in from emails, calls and chats, so sales teams no longer type customer details by hand."
+source_url: "https://lightfield.com/"
+featured: false
+category:
+  - "crm"
+  - "sales-assistants"
+  - "meeting-assistants"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/lightfield.com.ico"
+markdown: "## Overview\n\nLightfield is a CRM designed around AI: it fills itself in from emails, calls and chats, so sales teams no longer type customer details by hand.\n\n## Links\n\n- Website: <https://lightfield.com/>\n\nListed under CRM, Sales Assistants, Meeting Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Cubox"
+description: "Cubox saves web pages and articles into a clean reading space where you can annotate, and AI helps you understand and find saved items later."
+source_url: "https://cubox.pro/"
+featured: false
+category:
+  - "knowledge-management"
+  - "note-taking"
+  - "research-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/cubox.pro.ico"
+markdown: "## Overview\n\nCubox saves web pages and articles into a clean reading space where you can annotate, and AI helps you understand and find saved items later.\n\n## Links\n\n- Website: <https://cubox.pro/>\n\nListed under Knowledge Bases, Notes, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

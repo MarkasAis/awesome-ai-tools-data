@@ -1,0 +1,11 @@
+name: "DeepInfra"
+description: "Cost-effective hosted inference API platform for open source LLMs, offering competitive pricing for batch workloads and a wide selection of open models."
+source_url: "https://deepinfra.com/"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/deepinfra.com.ico"
+markdown: "## Overview\r\n\r\nDeepInfra is a hosted API platform providing cost-effective inference for open source large language models. It enables developers to access a wide selection of open models without managing infrastructure, with competitive pricing suited for batch workloads.\r\n\r\n## Features\r\n\r\n- Wide selection of open source LLMs available via API\r\n- Competitive pricing, particularly cost-effective for batch workloads\r\n- No infrastructure management required\r\n- Supports models including DeepSeek V3.2 Speciale, GLM-4.7, MiMo-V2-Flash via API at $0.20–0.80/M tokens\r\n- Serverless deployment model\r\n\r\n## Pricing\r\n\r\n- Pay-per-use pricing model\r\n- API pricing estimated at $0.20–0.80 per million tokens depending on the model\n"
+updated_at: "2026-12-07 19:52"

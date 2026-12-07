@@ -1,0 +1,12 @@
+name: "Flow Music"
+description: "Flow Music is a music studio built on generative AI where you create, remix and share songs, and also direct music videos and design new instruments."
+source_url: "https://www.flowmusic.app/"
+featured: false
+category:
+  - "music-generators"
+  - "audio-editing"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/flowmusic.app.ico"
+markdown: "## Overview\n\nFlow Music is a music studio built on generative AI where you create, remix and share songs, and also direct music videos and design new instruments.\n\n## Links\n\n- Website: <https://www.flowmusic.app/>\n\nListed under Music Generators, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

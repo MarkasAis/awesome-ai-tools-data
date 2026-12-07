@@ -1,0 +1,15 @@
+name: "Upheal"
+description: "Upheal writes progress notes and treatment plans from therapy sessions for mental health practitioners, and offers an EHR and billing for the whole practice."
+source_url: "https://upheal.io/"
+featured: false
+category:
+  - "note-taking"
+  - "mental-health"
+  - "recorders-note-takers"
+tags:
+  - "free-plan"
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/upheal.io.ico"
+markdown: "## Overview\n\nUpheal writes progress notes and treatment plans from therapy sessions for mental health practitioners, and offers an EHR and billing for the whole practice.\n\n## Links\n\n- Website: <https://upheal.io/>\n\nListed under Notes, Mental Health & Wellbeing, Recorders & Note Takers.\n"
+updated_at: "2026-12-07 19:52"

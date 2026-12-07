@@ -1,0 +1,13 @@
+name: "Abhyas AI"
+description: "Abhyas AI is an adaptive learning platform that tailors study plans and practice material for students preparing for competitive exams."
+source_url: "https://abhyas.ai/"
+featured: false
+category:
+  - "learning-assistants"
+  - "quizzes-flashcards"
+  - "coaching"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/abhyas.ai.ico"
+markdown: "## Overview\n\nAbhyas AI is an adaptive learning platform that tailors study plans and practice material for students preparing for competitive exams.\n\n## Links\n\n- Website: <https://abhyas.ai/>\n\nListed under Learning Assistants, Quizzes & Flashcards, Coaching.\n"
+updated_at: "2026-12-07 19:52"

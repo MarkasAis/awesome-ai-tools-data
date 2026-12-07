@@ -1,0 +1,12 @@
+name: "LLM Gateway"
+description: "Gateway and dashboard that route requests to multiple LLM providers through one API, keep provider keys in one place, and track token usage and cost. Open source under AGPL-3.0, implemented in TypeScript."
+source_url: "https://github.com/theopenco/llmgateway"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nLLM Gateway is a gateway and dashboard that routes requests to multiple LLM providers through one API. It keeps provider keys in one place and tracks token usage and cost.\r\n\r\n## Features\r\n\r\n- Route requests to multiple LLM providers through one API\r\n- Keep provider keys in one place\r\n- Track token usage and cost\r\n- Dashboard for management\r\n\r\n## License\r\n\r\nAGPL-3.0\r\n\r\n## Implementation Language\r\n\r\nTypeScript\r\n\r\n## Repository\r\n\r\nhttps://github.com/theopenco/llmgateway\n"
+updated_at: "2026-12-07 19:52"

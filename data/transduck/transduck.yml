@@ -1,0 +1,12 @@
+name: "TransDuck"
+description: "A video translation platform for creators that dubs videos, separates voices and generates subtitles. The homepage currently shows a maintenance notice."
+source_url: "https://transduck.com/"
+featured: false
+category:
+  - "video-translation-dubbing"
+  - "captions-subtitles"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/transduck.com.ico"
+markdown: "## Overview\n\nA video translation platform for creators that dubs videos, separates voices and generates subtitles. The homepage currently shows a maintenance notice.\n\n## Links\n\n- Website: <https://transduck.com/>\n\nListed under Video Translation & Dubbing, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

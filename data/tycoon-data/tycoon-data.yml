@@ -1,0 +1,12 @@
+name: "Tycoon Data"
+description: "Tycoon Data licenses private data held by industry figures, top researchers and well-known software products, and sells it straight to frontier AI labs."
+source_url: "https://tycoon.us/"
+featured: false
+category:
+  - "data-analysis"
+  - "model-apis-hosting"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/tycoon.us.ico"
+markdown: "## Overview\n\nTycoon Data licenses private data held by industry figures, top researchers and well-known software products, and sells it straight to frontier AI labs.\n\n## Links\n\n- Website: <https://tycoon.us/>\n\nListed under Data Analysis & BI, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Ethiack"
+description: "Ethiack's AI agent Hackian continuously tests an organization's attack surface and proves exploitability, filtering out most scanner noise."
+source_url: "https://ethiack.com/"
+featured: false
+category:
+  - "ai-security"
+  - "testing-qa"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/ethiack.com.ico"
+markdown: "## Overview\n\nEthiack's AI agent Hackian continuously tests an organization's attack surface and proves exploitability, filtering out most scanner noise.\n\n## Links\n\n- Website: <https://ethiack.com/>\n\nListed under AI Security, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

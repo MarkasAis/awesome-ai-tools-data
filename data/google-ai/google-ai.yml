@@ -1,0 +1,12 @@
+name: "Google AI"
+description: "Google AI is the company's home for its AI research and tools, including the Gemini models."
+source_url: "https://ai.google/"
+featured: false
+category:
+  - "llms"
+  - "ai-chatbots"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ai.google.ico"
+markdown: "## Overview\n\nGoogle AI is the company's home for its AI research and tools, including the Gemini models.\n\n## Links\n\n- Website: <https://ai.google/>\n\nListed under Large Language Models, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

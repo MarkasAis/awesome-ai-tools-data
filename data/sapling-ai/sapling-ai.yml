@@ -1,0 +1,15 @@
+name: "Sapling AI"
+description: "Sapling gives developers and businesses a language model API and assistant covering grammar checks, autocomplete, AI detection, paraphrasing and sentiment analysis."
+source_url: "https://sapling.ai/"
+featured: false
+category:
+  - "grammar-checkers"
+  - "writing-assistants"
+  - "ai-detectors"
+tags:
+  - "api"
+  - "enterprise"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/sapling.ai.ico"
+markdown: "## Overview\n\nSapling gives developers and businesses a language model API and assistant covering grammar checks, autocomplete, AI detection, paraphrasing and sentiment analysis.\n\n## Links\n\n- Website: <https://sapling.ai/>\n\nListed under Grammar & Spelling Checkers, Writing Assistants, AI Content Detectors.\n"
+updated_at: "2026-12-07 19:52"

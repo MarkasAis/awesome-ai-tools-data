@@ -1,0 +1,12 @@
+name: "Trunk"
+description: "Trunk speeds up CI by skipping unneeded jobs, quarantining flaky tests and running a parallel merge queue for engineering teams."
+source_url: "https://trunk.io/"
+featured: false
+category:
+  - "testing-qa"
+  - "devops-cloud"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/trunk.io.ico"
+markdown: "## Overview\n\nTrunk speeds up CI by skipping unneeded jobs, quarantining flaky tests and running a parallel merge queue for engineering teams.\n\n## Links\n\n- Website: <https://trunk.io/>\n\nListed under Testing & QA, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

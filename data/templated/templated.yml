@@ -1,0 +1,15 @@
+name: "Templated"
+description: "Templated is a no-code service with an API that produces images, videos and PDFs automatically from customizable design templates."
+source_url: "https://templated.io/"
+featured: false
+category:
+  - "graphic-design"
+  - "no-code-low-code"
+  - "social-media"
+tags:
+  - "api"
+  - "no-code"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/templated.io.ico"
+markdown: "## Overview\n\nTemplated is a no-code service with an API that produces images, videos and PDFs automatically from customizable design templates.\n\n## Links\n\n- Website: <https://templated.io/>\n\nListed under Graphic Design, No-Code & Low-Code, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

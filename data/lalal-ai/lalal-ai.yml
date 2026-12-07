@@ -1,0 +1,12 @@
+name: "LALAL.AI"
+description: "LALAL.AI separates vocals from instrumentals in audio and video files, so you can isolate stems from a track."
+source_url: "https://lalal.ai/"
+featured: false
+category:
+  - "audio-editing"
+  - "music-generators"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/lalal.ai.ico"
+markdown: "## Overview\n\nLALAL.AI separates vocals from instrumentals in audio and video files, so you can isolate stems from a track.\n\n## Links\n\n- Website: <https://lalal.ai/>\n\nListed under Audio Editing & Enhancement, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Typedream"
+description: "Typedream is an AI website builder that creates a landing page from a single sentence."
+source_url: "https://typedream.com/"
+featured: false
+category:
+  - "website-builders"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/typedream.com.ico"
+markdown: "## Overview\n\nTypedream is an AI website builder that creates a landing page from a single sentence.\n\n## Links\n\n- Website: <https://typedream.com/>\n\nListed under AI Website Builders, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

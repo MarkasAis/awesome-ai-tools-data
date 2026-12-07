@@ -1,0 +1,14 @@
+name: "AnimeAI.app"
+description: "AnimeAI turns a selfie into an anime avatar, portrait or profile picture online, free and without signing up."
+source_url: "https://animeai.app/"
+featured: false
+category:
+  - "avatar-generators"
+  - "anime-comics"
+  - "image-to-image"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/animeai.app.ico"
+markdown: "## Overview\n\nAnimeAI turns a selfie into an anime avatar, portrait or profile picture online, free and without signing up.\n\n## Links\n\n- Website: <https://animeai.app/>\n\nListed under Avatars & Headshots, Anime & Comics, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

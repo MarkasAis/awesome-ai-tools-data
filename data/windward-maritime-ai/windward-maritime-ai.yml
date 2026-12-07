@@ -1,0 +1,13 @@
+name: "Windward Maritime AI"
+description: "Windward applies AI to live maritime data to give shipping, trading and logistics teams risk prediction, anomaly detection and operational insight."
+source_url: "https://windward.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "marketing-analytics"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/windward.ai.ico"
+markdown: "## Overview\n\nWindward applies AI to live maritime data to give shipping, trading and logistics teams risk prediction, anomaly detection and operational insight.\n\n## Links\n\n- Website: <https://windward.ai/>\n\nListed under Data Analysis & BI, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

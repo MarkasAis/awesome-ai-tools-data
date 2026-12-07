@@ -1,0 +1,14 @@
+name: "MiniMax AI"
+description: "MiniMax is a Chinese AI company that develops its own multimodal foundation models and releases AI-native products built on them for users worldwide."
+source_url: "https://minimax.cn/"
+featured: false
+category:
+  - "llms"
+  - "text-to-video"
+  - "text-to-image"
+tags:
+  - "multilingual"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/minimax.cn.ico"
+markdown: "## Overview\n\nMiniMax is a Chinese AI company that develops its own multimodal foundation models and releases AI-native products built on them for users worldwide.\n\n## Links\n\n- Website: <https://minimax.cn/>\n\nListed under Large Language Models, Text to Video, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

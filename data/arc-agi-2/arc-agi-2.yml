@@ -1,0 +1,11 @@
+name: "ARC AGI 2"
+description: "A Python benchmark for AGI evaluation, part of the LLM Evaluations and Benchmarks section."
+source_url: "https://arcprize.org/arc-agi/2"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/arcprize.org.ico"
+markdown: "## Overview\r\n\r\nARC AGI 2 is a Python benchmark for AGI evaluation. Part of the LLM Evaluations and Benchmarks section.\r\n\r\n## Language\r\n\r\nPython\r\n\r\n## Category\r\n\r\nLLM Evaluations and Benchmarks\r\n\r\n## Website\r\n\r\nhttps://arcprize.org/arc-agi/2\n"
+updated_at: "2026-12-07 19:52"

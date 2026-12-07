@@ -1,0 +1,13 @@
+name: "Spellbook"
+description: "Spellbook helps transactional lawyers draft, review and negotiate contracts with LLMs such as GPT-5 and Claude, working directly inside Microsoft Word."
+source_url: "https://spellbook.com/"
+featured: false
+category:
+  - "legal"
+  - "document-assistants"
+tags:
+  - "plugin"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/spellbook.com.ico"
+markdown: "## Overview\n\nSpellbook helps transactional lawyers draft, review and negotiate contracts with LLMs such as GPT-5 and Claude, working directly inside Microsoft Word.\n\n## Links\n\n- Website: <https://spellbook.com/>\n\nListed under Legal & Contracts, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

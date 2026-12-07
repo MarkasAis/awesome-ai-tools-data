@@ -1,0 +1,14 @@
+name: "buildd"
+description: "A free microlearning app with interactive, game-like lessons on startups and business skills, personalized to each learner with AI."
+source_url: "https://buildd.co/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+  - "mobile-app"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/buildd.co.ico"
+markdown: "## Overview\n\nA free microlearning app with interactive, game-like lessons on startups and business skills, personalized to each learner with AI.\n\n## Links\n\n- Website: <https://buildd.co/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

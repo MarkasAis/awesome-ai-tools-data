@@ -1,0 +1,11 @@
+name: "BetterBench"
+description: "A Stanford database and platform for evaluating and comparing AI model benchmarks, providing transparency in benchmark methodologies."
+source_url: "https://betterbench.stanford.edu/"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/betterbench.stanford.edu.ico"
+markdown: "## Overview\r\n\r\nBetterBench is a Stanford database and platform for evaluating and comparing AI model benchmarks.\r\n\r\n## Features\r\n\r\n- Benchmark evaluation\r\n- Benchmark comparison\r\n- Transparency in methodologies\r\n- Database of benchmarks\r\n\r\n## Pricing\r\n\r\nPricing information not available.\n"
+updated_at: "2026-12-07 19:52"

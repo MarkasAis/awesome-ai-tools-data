@@ -1,0 +1,14 @@
+name: "VALSEA"
+description: "VALSEA provides multilingual transcription and a live voice API that handle 122 languages along with accents and dialects, and says it beats general-purpose speech APIs on accuracy and price."
+source_url: "https://valsea.ai/"
+featured: false
+category:
+  - "speech-to-text"
+  - "model-apis-hosting"
+tags:
+  - "api"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/valsea.ai.ico"
+markdown: "## Overview\n\nVALSEA provides multilingual transcription and a live voice API that handle 122 languages along with accents and dialects, and says it beats general-purpose speech APIs on accuracy and price.\n\n## Links\n\n- Website: <https://valsea.ai/>\n\nListed under Speech to Text, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

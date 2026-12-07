@@ -1,0 +1,11 @@
+name: "Prompt Cowboy"
+description: "Prompt Cowboy takes a loose idea and rewrites it as a clear, effective prompt for ChatGPT, Claude or other language models within seconds."
+source_url: "https://promptcowboy.ai/"
+featured: false
+category:
+  - "prompt-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/promptcowboy.ai.ico"
+markdown: "## Overview\n\nPrompt Cowboy takes a loose idea and rewrites it as a clear, effective prompt for ChatGPT, Claude or other language models within seconds.\n\n## Links\n\n- Website: <https://promptcowboy.ai/>\n\nListed under Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Foglift"
+description: "AI-powered GEO readiness scanner that analyzes llms.txt, structured data, crawlability, and AI search visibility. Offers a free scan with API and MCP server access for integration into existing workflows."
+source_url: "https://foglift.io/"
+featured: false
+category:
+  - "ai-search-visibility"
+tags:
+  - "api"
+  - "free-plan"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/foglift.io.ico"
+markdown: "## Overview\r\n\r\nFoglift is an AI-powered GEO readiness scanner that analyzes technical AI search factors including llms.txt, structured data, crawlability, and overall AI search visibility.\r\n\r\n## Features\r\n\r\n- AI-powered GEO readiness scanning\r\n- llms.txt analysis\r\n- Structured data analysis\r\n- Crawlability analysis for AI crawlers\r\n- AI search visibility assessment\r\n- Free scan available\r\n- API and MCP server access\r\n\r\n## Pricing\r\n\r\nFree scan available; paid platform with API and MCP server access.\n"
+updated_at: "2026-12-07 19:52"

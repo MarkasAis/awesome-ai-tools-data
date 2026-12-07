@@ -1,0 +1,14 @@
+name: "Humanloop"
+description: "Humanloop built tooling for creating, testing and watching LLM applications, with shared prompt management, and its team is now moving to Anthropic."
+source_url: "https://humanloop.com/"
+featured: false
+category:
+  - "prompt-tools"
+  - "llmops-observability"
+  - "developer-tools"
+tags:
+  - "enterprise"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/humanloop.com.ico"
+markdown: "## Overview\n\nHumanloop built tooling for creating, testing and watching LLM applications, with shared prompt management, and its team is now moving to Anthropic.\n\n## Links\n\n- Website: <https://humanloop.com/>\n\nListed under Prompt Tools, LLM Ops & Evaluation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

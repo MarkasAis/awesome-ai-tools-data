@@ -1,0 +1,11 @@
+name: "MusicLM"
+description: "MusicLM is a Google Research model that creates high-fidelity music from written descriptions, with audio samples on its page."
+source_url: "https://google-research.github.io/seanet/musiclm/examples"
+featured: false
+category:
+  - "music-generators"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/google-research.github.io.ico"
+markdown: "## Overview\n\nMusicLM is a Google Research model that creates high-fidelity music from written descriptions, with audio samples on its page.\n\n## Links\n\n- Website: <https://google-research.github.io/seanet/musiclm/examples>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "SkyDeck AI"
+description: "SkyDeck AI hosts always-on agents such as Claude Code in persistent pods where teammates work together in shared terminals, with every run governed by the company."
+source_url: "https://skydeck.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "team-collaboration"
+  - "autonomous-agents"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/skydeck.ai.ico"
+markdown: "## Overview\n\nSkyDeck AI hosts always-on agents such as Claude Code in persistent pods where teammates work together in shared terminals, with every run governed by the company.\n\n## Links\n\n- Website: <https://skydeck.ai/>\n\nListed under Agent Infrastructure, Team Collaboration, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

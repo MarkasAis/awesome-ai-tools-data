@@ -1,0 +1,11 @@
+name: "Ginkgo Bioworks"
+description: "Ginkgo Bioworks lets biotech teams run experiments in its cloud lab or set up their own autonomous labs, treating biology programming like software."
+source_url: "https://www.ginkgo.bio/"
+featured: false
+category:
+  - "research-tools"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/ginkgo.bio.ico"
+markdown: "## Overview\n\nGinkgo Bioworks lets biotech teams run experiments in its cloud lab or set up their own autonomous labs, treating biology programming like software.\n\n## Links\n\n- Website: <https://www.ginkgo.bio/>\n\nListed under Research Tools.\n"
+updated_at: "2026-12-07 19:52"

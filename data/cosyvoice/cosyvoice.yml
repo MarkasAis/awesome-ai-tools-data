@@ -1,0 +1,13 @@
+name: "CosyVoice"
+description: "CosyVoice is an Alibaba-developed multilingual and zero-shot voice cloning model capable of high-fidelity speech synthesis. It supports in-context voice cloning with detailed multi-dialect representations."
+source_url: "https://github.com/QwenAudio/CosyVoice"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nCosyVoice is an open-source multilingual and zero-shot voice cloning model from Alibaba, capable of high-fidelity speech synthesis with multi-dialect support.\r\n\r\n## License\r\n\r\nOpen source\r\n\r\n## Deployment\r\n\r\nSelf-hosted, local\r\n\r\n## Repository\r\n\r\nhttps://github.com/FunAudioLLM/CosyVoice\n"
+updated_at: "2026-12-07 19:52"

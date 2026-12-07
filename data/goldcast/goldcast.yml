@@ -1,0 +1,14 @@
+name: "Goldcast"
+description: "Goldcast is a video platform built around AI for B2B marketers, who use it to produce, organize and reuse video for webinars, events and campaigns."
+source_url: "https://goldcast.io/"
+featured: false
+category:
+  - "video-editors"
+  - "short-clips"
+  - "marketing-content"
+tags:
+  - "enterprise"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/goldcast.io.ico"
+markdown: "## Overview\n\nGoldcast is a video platform built around AI for B2B marketers, who use it to produce, organize and reuse video for webinars, events and campaigns.\n\n## Links\n\n- Website: <https://goldcast.io/>\n\nListed under AI Video Editors, Short Clips & Repurposing, Marketing Content & Plans.\n"
+updated_at: "2026-12-07 19:52"

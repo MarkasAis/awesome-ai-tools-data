@@ -1,0 +1,13 @@
+name: "Presscloud"
+description: "Presscloud lets small businesses write a press release, send it to relevant journalists from a database of 83,000 contacts and monitor the coverage."
+source_url: "https://presscloud.ai/"
+featured: false
+category:
+  - "content-generators"
+  - "marketing-content"
+tags:
+  - "free-trial"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/presscloud.ai.ico"
+markdown: "## Overview\n\nPresscloud lets small businesses write a press release, send it to relevant journalists from a database of 83,000 contacts and monitor the coverage.\n\n## Links\n\n- Website: <https://presscloud.ai/>\n\nListed under Content Generators, Marketing Content & Plans.\n"
+updated_at: "2026-12-07 19:52"

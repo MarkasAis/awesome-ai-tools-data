@@ -1,0 +1,13 @@
+name: "Fairly AI"
+description: "Fairly AI provides model risk management and AI governance for financial services and regulated industries. It supports model validation, documentation, and monitoring workflows. Pricing is enterprise paid."
+source_url: "https://www.fairly.ai/"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "enterprise"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/fairly.ai.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://www.fairly.ai/>\n"
+updated_at: "2026-12-07 19:52"

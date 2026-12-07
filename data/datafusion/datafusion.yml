@@ -1,0 +1,12 @@
+name: "DataFusion"
+description: "A general-purpose analytical engine with built-in vector processing capabilities, excelling at traditional analytical workloads and efficient handling of vector operations. It is an example of a vector engine."
+source_url: "https://datafusion.apache.org/index.html"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/datafusion.apache.org.ico"
+markdown: "# Apache DataFusion\r\n\r\nApache DataFusion is an extensible query engine written in Rust that uses Apache Arrow as its in-memory format. It provides libraries and binaries for developers to build fast and feature-rich database and analytic systems customized to particular workloads.\r\n\r\n## Features\r\n\r\n*   **Extensible Query Engine**: Written in Rust, utilizing Apache Arrow as its in-memory format.\r\n*   **APIs**: Offers both SQL and DataFrame APIs.\r\n*   **Performance**: Excellent performance, as highlighted by benchmarks.\r\n*   **Built-in Format Support**: Supports CSV, Parquet, JSON, and Avro data formats out of the box.\r\n*   **Customization**: Extensive customization options, allowing for additional data sources, query languages, functions, and custom operators.\r\n*   **Query Planner**: Features a full query planner.\r\n*   **Execution Engine**: Includes a columnar, streaming, multi-threaded, vectorized execution engine.\r\n*   **Partitioned Data Sources**: Supports partitioned data sources.\r\n*   **Python Bindings**: Python Bindings are available for integration.\r\n\r\n## Related Subprojects\r\n\r\n*   **DataFusion Python**: Provides a Python interface for SQL and DataFrame queries.\r\n*   **DataFusion Ray**: Offers a distributed version of DataFusion that scales out on Ray clusters.\r\n*   **DataFusion Comet**: An accelerator for Apache Spark based on DataFusion.\r\n\r\n## Pricing\r\n\r\nAs an Apache Software Foundation project, DataFusion is open-source and free to use.\n"
+updated_at: "2026-12-07 19:52"

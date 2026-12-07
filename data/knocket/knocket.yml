@@ -1,0 +1,13 @@
+name: "Knocket"
+description: "Knocket is a free contact layer for products that brings web chat, mobile, Telegram and AI conversations into one inbox."
+source_url: "https://knocket.trtc.io/"
+featured: false
+category:
+  - "customer-support"
+  - "chatbot-builders"
+tags:
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/knocket.trtc.io.ico"
+markdown: "## Overview\n\nKnocket is a free contact layer for products that brings web chat, mobile, Telegram and AI conversations into one inbox.\n\n## Links\n\n- Website: <https://knocket.trtc.io/>\n\nListed under Customer Support, Chatbot Builders.\n"
+updated_at: "2026-12-07 19:52"

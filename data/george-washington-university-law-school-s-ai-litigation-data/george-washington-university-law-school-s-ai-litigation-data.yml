@@ -1,0 +1,11 @@
+name: "George Washington University Law School's AI Litigation Database"
+description: "A database tracking AI-related litigation cases, maintained by George Washington University Law School."
+source_url: "https://blogs.gwu.edu/law-eti/ai-litigation-database"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/blogs.gwu.edu.ico"
+markdown: "## Overview\r\n\r\nA database tracking AI-related litigation cases, maintained by George Washington University Law School.\r\n\r\n## Features\r\n\r\n- AI litigation case tracking\r\n- Legal case database\r\n- AI law and policy research\r\n\r\n## Pricing\r\n\r\nFree access.\n"
+updated_at: "2026-12-07 19:52"

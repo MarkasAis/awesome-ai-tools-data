@@ -1,0 +1,14 @@
+name: "Ddict"
+description: "Ddict is a free browser tool that translates sentences and looks up words on any site once you select the text, helpful for reading and language study."
+source_url: "https://ddict.me/"
+featured: false
+category:
+  - "translation"
+  - "language-learning"
+tags:
+  - "browser-extension"
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/ddict.me.ico"
+markdown: "## Overview\n\nDdict is a free browser tool that translates sentences and looks up words on any site once you select the text, helpful for reading and language study.\n\n## Links\n\n- Website: <https://ddict.me/>\n\nListed under Translation, Language Learning.\n"
+updated_at: "2026-12-07 19:52"

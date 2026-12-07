@@ -1,0 +1,12 @@
+name: "effector"
+description: "effector is a Python package implementing methods that show how each input feature affects a model's predictions, across the whole data set and within regions."
+source_url: "https://github.com/givasile/effector"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\neffector is a Python package implementing methods that show how each input feature affects a model's predictions, across the whole data set and within regions.\n\n## Links\n\n- Repository: <https://github.com/givasile/effector>\n\nLicense: MIT.\n\nListed under AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Hacktron"
+description: "Hacktron performs ongoing red teaming, reviews of pull requests and white-box penetration tests, finding exploitable vulnerabilities and confirming they are real in code and applications."
+source_url: "https://hacktron.ai/"
+featured: false
+category:
+  - "ai-security"
+  - "code-review"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/hacktron.ai.ico"
+markdown: "## Overview\n\nHacktron performs ongoing red teaming, reviews of pull requests and white-box penetration tests, finding exploitable vulnerabilities and confirming they are real in code and applications.\n\n## Links\n\n- Website: <https://hacktron.ai/>\n\nListed under AI Security, Code Review.\n"
+updated_at: "2026-12-07 19:52"

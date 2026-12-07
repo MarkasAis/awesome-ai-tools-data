@@ -1,0 +1,13 @@
+name: "PDF GPT"
+description: "PDF GPT is an app for reading PDFs with AI: summarize a document, search inside it or ask it questions in a chat."
+source_url: "https://pdfgpt.chat/"
+featured: false
+category:
+  - "pdf-tools"
+  - "summarizers"
+  - "research-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/pdfgpt.chat.ico"
+markdown: "## Overview\n\nPDF GPT is an app for reading PDFs with AI: summarize a document, search inside it or ask it questions in a chat.\n\n## Links\n\n- Website: <https://pdfgpt.chat/>\n\nListed under PDF Tools, Summarizers, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

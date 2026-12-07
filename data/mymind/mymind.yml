@@ -1,0 +1,13 @@
+name: "mymind"
+description: "mymind is a private home for whatever you want to keep: your notes, pictures, quotes, highlights. AI does the sorting so you never categorize anything yourself."
+source_url: "https://mymind.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "note-taking"
+tags:
+  - "privacy-focused"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/mymind.com.ico"
+markdown: "## Overview\n\nmymind is a private home for whatever you want to keep: your notes, pictures, quotes, highlights. AI does the sorting so you never categorize anything yourself.\n\n## Links\n\n- Website: <https://mymind.com/>\n\nListed under Knowledge Bases, Notes.\n"
+updated_at: "2026-12-07 19:52"

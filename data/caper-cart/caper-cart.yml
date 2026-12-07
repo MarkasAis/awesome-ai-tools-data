@@ -1,0 +1,12 @@
+name: "Caper Cart"
+description: "Caper makes smart shopping carts for grocery stores that scan items as shoppers add them, for a more personal, interactive store visit."
+source_url: "https://caper.ai/"
+featured: false
+category:
+  - "ai-devices-robots"
+  - "ecommerce"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/caper.ai.ico"
+markdown: "## Overview\n\nCaper makes smart shopping carts for grocery stores that scan items as shoppers add them, for a more personal, interactive store visit.\n\n## Links\n\n- Website: <https://caper.ai/>\n\nListed under AI Devices & Robots, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "DocDraft"
+description: "Drafts legal documents such as leases, contracts and LLC papers with AI and adds review by an attorney, aimed at individuals and small businesses."
+source_url: "https://docdraft.ai/"
+featured: false
+category:
+  - "legal"
+  - "document-assistants"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/docdraft.ai.ico"
+markdown: "## Overview\n\nDrafts legal documents such as leases, contracts and LLC papers with AI and adds review by an attorney, aimed at individuals and small businesses.\n\n## Links\n\n- Website: <https://docdraft.ai/>\n\nListed under Legal & Contracts, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Generador de Voz Online Gratis"
+description: "Free online voice generator that turns text into natural speech using over 600 AI voices in more than 80 languages, with MP3 download and no signup."
+source_url: "https://generadordevoz.com/"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/generadordevoz.com.ico"
+markdown: "## Overview\n\nFree online voice generator that turns text into natural speech using over 600 AI voices in more than 80 languages, with MP3 download and no signup.\n\n## Links\n\n- Website: <https://generadordevoz.com/>\n\nListed under Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

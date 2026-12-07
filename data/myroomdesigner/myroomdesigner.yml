@@ -1,0 +1,12 @@
+name: "MyRoomDesigner"
+description: "Upload a room photo and get redesign options you can customize, for people planning interiors or looking for products to match."
+source_url: "https://myroomdesigner.ai/"
+featured: false
+category:
+  - "interior-architecture"
+  - "design-assistants"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/myroomdesigner.ai.ico"
+markdown: "## Overview\n\nUpload a room photo and get redesign options you can customize, for people planning interiors or looking for products to match.\n\n## Links\n\n- Website: <https://myroomdesigner.ai/>\n\nListed under Interior & Architecture, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

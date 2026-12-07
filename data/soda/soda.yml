@@ -1,0 +1,12 @@
+name: "Soda"
+description: "Soda keeps a running record of each customer built from calls, apps and conversations, so teams who deal with customers hold on to context across relationships."
+source_url: "https://getsoda.app/"
+featured: false
+category:
+  - "crm"
+  - "knowledge-management"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/getsoda.app.ico"
+markdown: "## Overview\n\nSoda keeps a running record of each customer built from calls, apps and conversations, so teams who deal with customers hold on to context across relationships.\n\n## Links\n\n- Website: <https://getsoda.app/>\n\nListed under CRM, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

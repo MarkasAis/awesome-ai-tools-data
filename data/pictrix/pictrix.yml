@@ -1,0 +1,14 @@
+name: "PicTrix"
+description: "PicTrix, which absorbed SVG.io, turns text prompts into editable SVG illustrations in various styles, with API access among its plans."
+source_url: "https://pictrix.ai/svgio"
+featured: false
+category:
+  - "illustration"
+  - "graphic-design"
+  - "logo-icon-makers"
+tags:
+  - "api"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/pictrix.ai.ico"
+markdown: "## Overview\n\nPicTrix, which absorbed SVG.io, turns text prompts into editable SVG illustrations in various styles, with API access among its plans.\n\n## Links\n\n- Website: <https://pictrix.ai/svgio>\n\nListed under Illustration Generators, Graphic Design, Logo & Icon Makers.\n"
+updated_at: "2026-12-07 19:52"

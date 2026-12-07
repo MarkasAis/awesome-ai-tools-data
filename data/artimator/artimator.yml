@@ -1,0 +1,13 @@
+name: "Artimator"
+description: "Artimator creates original images in many styles from a text description or photo, using models such as Stable Diffusion and Leonardo. It is free to use."
+source_url: "https://artimator.io/"
+featured: false
+category:
+  - "art-generators"
+  - "text-to-image"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/artimator.io.ico"
+markdown: "## Overview\n\nArtimator creates original images in many styles from a text description or photo, using models such as Stable Diffusion and Leonardo. It is free to use.\n\n## Links\n\n- Website: <https://artimator.io/>\n\nListed under AI Art Generators, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

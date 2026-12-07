@@ -1,0 +1,14 @@
+name: "Sana AI"
+description: "An AI agent platform where employees chat with and search all company knowledge, including meetings, with a free account available."
+source_url: "https://sana.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "productivity-tools"
+tags:
+  - "free-plan"
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/sana.ai.ico"
+markdown: "## Overview\n\nAn AI agent platform where employees chat with and search all company knowledge, including meetings, with a free account available.\n\n## Links\n\n- Website: <https://sana.ai/>\n\nListed under Knowledge Bases, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

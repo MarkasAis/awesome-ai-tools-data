@@ -1,0 +1,14 @@
+name: "Product Manager Skills"
+description: "Product Manager Skills is a skill pack for Windsurf, Cursor, Codex and Claude Code that helps product managers read SaaS metrics, critique PRDs, build roadmaps, run discovery and plan career moves."
+source_url: "https://github.com/Digidai/product-manager-skills"
+featured: false
+category:
+  - "project-management"
+  - "coaching"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nProduct Manager Skills is a skill pack for Windsurf, Cursor, Codex and Claude Code that helps product managers read SaaS metrics, critique PRDs, build roadmaps, run discovery and plan career moves.\n\n## Links\n\n- Repository: <https://github.com/Digidai/product-manager-skills>\n\nListed under Project Management, Coaching.\n"
+updated_at: "2026-12-07 19:52"

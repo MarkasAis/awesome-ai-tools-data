@@ -1,0 +1,15 @@
+name: "Nero AI"
+description: "Nero AI is an online toolkit for making, editing, upscaling and sharpening pictures and videos, with an API and both free and paid usage."
+source_url: "https://ai.nero.com/"
+featured: false
+category:
+  - "image-generators"
+  - "image-enhancers"
+  - "photo-editors"
+tags:
+  - "api"
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/ai.nero.com.ico"
+markdown: "## Overview\n\nNero AI is an online toolkit for making, editing, upscaling and sharpening pictures and videos, with an API and both free and paid usage.\n\n## Links\n\n- Website: <https://ai.nero.com/>\n\nListed under AI Image Generators, Image Upscalers & Enhancers, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

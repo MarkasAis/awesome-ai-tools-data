@@ -1,0 +1,12 @@
+name: "Tributi"
+description: "Tributi prepares personal income tax returns for people in Colombia, working out the lowest tax owed and delivering the filing in as little as two hours."
+source_url: "https://tributi.com/"
+featured: false
+category:
+  - "tax"
+  - "accounting"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/tributi.com.ico"
+markdown: "## Overview\n\nTributi prepares personal income tax returns for people in Colombia, working out the lowest tax owed and delivering the filing in as little as two hours.\n\n## Links\n\n- Website: <https://tributi.com/>\n\nListed under Tax, Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

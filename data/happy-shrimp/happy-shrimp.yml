@@ -1,0 +1,12 @@
+name: "Happy Shrimp"
+description: "Happy Shrimp creates a complete song from a single line of description, including lyrics, vocals and production, and lets visitors browse trending tracks."
+source_url: "https://happyshrimp.ai/"
+featured: false
+category:
+  - "music-generators"
+  - "poetry-lyrics"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/happyshrimp.ai.ico"
+markdown: "## Overview\n\nHappy Shrimp creates a complete song from a single line of description, including lyrics, vocals and production, and lets visitors browse trending tracks.\n\n## Links\n\n- Website: <https://happyshrimp.ai/>\n\nListed under Music Generators, Poetry & Lyrics.\n"
+updated_at: "2026-12-07 19:52"

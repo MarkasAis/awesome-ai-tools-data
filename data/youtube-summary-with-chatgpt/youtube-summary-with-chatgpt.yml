@@ -1,0 +1,14 @@
+name: "YouTube Summary with ChatGPT"
+description: "Harness is an AI-driven software delivery platform whose purpose-built agents help manage the whole development lifecycle, from CI/CD pipelines to smart deploys that can roll back on their own."
+source_url: "https://chromewebstore.google.com/detail/youtube-summary-with-chat/nmmicjeknamkfloonkhhcjmomieiodli"
+featured: false
+category:
+  - "summarizers"
+  - "browser-assistants"
+  - "youtube-tools"
+tags:
+  - "browser-extension"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/chromewebstore.google.com.ico"
+markdown: "## Overview\n\nHarness is an AI-driven software delivery platform whose purpose-built agents help manage the whole development lifecycle, from CI/CD pipelines to smart deploys that can roll back on their own.\n\n## Links\n\n- Website: <https://chromewebstore.google.com/detail/youtube-summary-with-chat/nmmicjeknamkfloonkhhcjmomieiodli>\n\nListed under Summarizers, Browser Assistants & Extensions, YouTube Tools.\n"
+updated_at: "2026-12-07 19:52"

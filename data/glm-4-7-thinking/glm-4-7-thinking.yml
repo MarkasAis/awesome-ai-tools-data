@@ -1,0 +1,12 @@
+name: "GLM-4.7 (Thinking)"
+description: "A large language model from Z AI with strong thinking and coding capabilities, achieving 89% on LiveCodeBench and a 200K context window."
+source_url: "https://whatllm.org/blog/best-open-source-models-february-2026"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/whatllm.org.ico"
+markdown: "## Overview\r\nGLM-4.7 (Thinking) is an open-source large language model developed by Z AI, known for its reliable performance in thinking and coding tasks. It secured a top spot in February 2026 rankings.\r\n\r\n## Key Features\r\n- **Cognitive Capabilities:** Achieves a Quality Index of 41.78, reflecting strong cognitive and reasoning abilities.\r\n- **Coding Proficiency:** Scores 89% on LiveCodeBench, making it a highly effective model for code generation and analysis.\r\n- **Extensive Context:** Supports a 200K token context window, enabling it to handle complex and lengthy inputs.\r\n\r\n## Performance\r\n- **Quality Index:** 41.78\r\n- **LiveCodeBench:** 89%\r\n- **AIME 2025:** 95%\r\n- **MMLU-Pro:** 86%\r\n\r\n## Licensing\r\nGLM-4.7 (Thinking) is released under an open license, facilitating its use for self-hosting, fine-tuning, and commercial deployment.\n"
+updated_at: "2026-12-07 19:52"

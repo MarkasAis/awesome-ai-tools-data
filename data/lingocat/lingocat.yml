@@ -1,0 +1,13 @@
+name: "Lingocat"
+description: "Lingocat is a language learning app built around speaking practice, using interactive exercises set in everyday scenarios."
+source_url: "https://getlingocat.com/"
+featured: false
+category:
+  - "language-learning"
+  - "voice-assistants"
+tags:
+  - "mobile-app"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/getlingocat.com.ico"
+markdown: "## Overview\n\nLingocat is a language learning app built around speaking practice, using interactive exercises set in everyday scenarios.\n\n## Links\n\n- Website: <https://getlingocat.com/>\n\nListed under Language Learning, Voice Assistants & Voice Agents.\n"
+updated_at: "2026-12-07 19:52"

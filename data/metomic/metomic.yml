@@ -1,0 +1,13 @@
+name: "Metomic"
+description: "Metomic is a data firewall for AI agents that inspects incoming messages, blocks outgoing leaks and governs each tool call touching enterprise data."
+source_url: "https://metomic.io/"
+featured: false
+category:
+  - "ai-security"
+  - "ai-governance"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/metomic.io.ico"
+markdown: "## Overview\n\nMetomic is a data firewall for AI agents that inspects incoming messages, blocks outgoing leaks and governs each tool call touching enterprise data.\n\n## Links\n\n- Website: <https://metomic.io/>\n\nListed under AI Security, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

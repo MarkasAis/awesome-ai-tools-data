@@ -1,0 +1,16 @@
+name: "BoltAI"
+description: "BoltAI is a native Mac app that brings ChatGPT, Claude, Gemini and on-device models into one quick desktop workspace with a privacy focus."
+source_url: "https://boltai.com/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "llms"
+  - "local-ai"
+tags:
+  - "desktop-app"
+  - "local"
+  - "privacy-focused"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/boltai.com.ico"
+markdown: "## Overview\n\nBoltAI is a native Mac app that brings ChatGPT, Claude, Gemini and on-device models into one quick desktop workspace with a privacy focus.\n\n## Links\n\n- Website: <https://boltai.com/>\n\nListed under AI Chatbots, Large Language Models, Local AI.\n"
+updated_at: "2026-12-07 19:52"

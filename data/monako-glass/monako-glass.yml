@@ -1,0 +1,12 @@
+name: "Monako Glass"
+description: "Monako Glass is a pair of smart glasses with a Linux computer inside, aimed at hands-free work with coding agents and gesture control."
+source_url: "https://monako.ai/"
+featured: false
+category:
+  - "ai-devices-robots"
+  - "developer-tools"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/monako.ai.ico"
+markdown: "## Overview\n\nMonako Glass is a pair of smart glasses with a Linux computer inside, aimed at hands-free work with coding agents and gesture control.\n\n## Links\n\n- Website: <https://monako.ai/>\n\nListed under AI Devices & Robots, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "MaxAsk"
+description: "MaxAsk is an AI-assisted search service that answers questions in context and lets people compare the sources behind each answer."
+source_url: "https://maxask.com/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "research-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/maxask.com.ico"
+markdown: "## Overview\n\nMaxAsk is an AI-assisted search service that answers questions in context and lets people compare the sources behind each answer.\n\n## Links\n\n- Website: <https://maxask.com/>\n\nListed under AI Search Engines, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

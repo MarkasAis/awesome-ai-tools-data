@@ -1,0 +1,13 @@
+name: "Thispersonnotexist.org"
+description: "Creates portraits of nonexistent people with StyleGAN3, filtered by gender, age, ethnicity and emotion. Eight free HD images per run, no signup."
+source_url: "https://thispersonnotexist.org/"
+featured: false
+category:
+  - "image-generators"
+  - "avatar-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/thispersonnotexist.org.ico"
+markdown: "## Overview\n\nCreates portraits of nonexistent people with StyleGAN3, filtered by gender, age, ethnicity and emotion. Eight free HD images per run, no signup.\n\n## Links\n\n- Website: <https://thispersonnotexist.org/>\n\nListed under AI Image Generators, Avatars & Headshots.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "JubJub"
+description: "Canonical ownership layer for media. Publish to all major media platforms via MCP, with on-chain ownership records on Base, cross-platform analytics, and automatic royalty and revenue splits. USDC on Base."
+source_url: "https://jubjubapp.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/jubjubapp.com.ico"
+markdown: "## Overview\r\n\r\nJubJub is a canonical ownership layer for media. Users can publish to all major media platforms via MCP, with on-chain ownership records on Base, cross-platform analytics, and automatic royalty and revenue splits.\r\n\r\n## Features\r\n\r\n- Canonical ownership layer for media\r\n- Publish to all major media platforms via MCP\r\n- On-chain ownership records on Base\r\n- Cross-platform analytics\r\n- Automatic royalty and revenue splits\r\n- USDC on Base\r\n\r\n## Pricing\r\n\r\nUSDC on Base via x402 micropayments.\r\n\r\n## Integration\r\n\r\nMCP Server: https://api.jubjubapp.com/v2/mcp\n"
+updated_at: "2026-12-07 19:52"

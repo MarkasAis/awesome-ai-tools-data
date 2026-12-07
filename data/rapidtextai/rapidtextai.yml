@@ -1,0 +1,14 @@
+name: "RapidTextAI"
+description: "RapidTextAI drafts SEO articles, optimizes them and posts them on a timetable after one campaign setup, sending them to Medium, LinkedIn, WordPress and thousands of other apps through Zapier."
+source_url: "https://app.rapidtextai.com/"
+featured: false
+category:
+  - "seo-writing"
+  - "content-generators"
+  - "blog-writing"
+tags:
+  - "plugin"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/app.rapidtextai.com.ico"
+markdown: "## Overview\n\nRapidTextAI drafts SEO articles, optimizes them and posts them on a timetable after one campaign setup, sending them to Medium, LinkedIn, WordPress and thousands of other apps through Zapier.\n\n## Links\n\n- Website: <https://app.rapidtextai.com/>\n\nListed under SEO Writing, Content Generators, Blog Writing.\n"
+updated_at: "2026-12-07 19:52"

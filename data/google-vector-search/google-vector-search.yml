@@ -1,0 +1,11 @@
+name: "Google Vector Search"
+description: "Managed vector search service as part of Google Vertex AI, enabling efficient similarity search over high-dimensional vectors for AI applications."
+source_url: "https://cloud.google.com/vertex-ai/docs/vector-search/overview"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cloud.google.com.ico"
+markdown: "## Overview\r\n\r\nGoogle Vector Search is a fully managed service for high-scale vector similarity searches using Approximate Nearest Neighbor (ANN) powered by ScaNN technology.\r\n\r\n## Features\r\n\r\n- Matches queries against billions of vectors\r\n- Integrated with Vertex AI Matching Engine\r\n- Supports filtering and metadata\r\n\r\n## Pricing\r\n\r\nUsage-based pricing through Google Cloud.\n"
+updated_at: "2026-12-07 19:52"

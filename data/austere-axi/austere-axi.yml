@@ -1,0 +1,14 @@
+name: "austere-axi"
+description: "Coding agents using austere-axi write compact review pages that a person annotates in a browser tab on their own machine, commenting on table cells, diagram nodes or diff lines, and the agent patches just those parts."
+source_url: "https://github.com/MandalorianBatman/austere-axi"
+featured: false
+category:
+  - "code-review"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCoding agents using austere-axi write compact review pages that a person annotates in a browser tab on their own machine, commenting on table cells, diagram nodes or diff lines, and the agent patches just those parts.\n\n## Links\n\n- Repository: <https://github.com/MandalorianBatman/austere-axi>\n\nLicense: MIT.\n\nListed under Code Review, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

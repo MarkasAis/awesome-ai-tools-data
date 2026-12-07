@@ -1,0 +1,13 @@
+name: "ExcelMaster.ai"
+description: "ExcelMaster.ai acts as a spreadsheet agent that writes formulas and VBA, runs Python code and tidies data by itself, positioned against Microsoft Copilot."
+source_url: "https://excelmaster.ai/"
+featured: false
+category:
+  - "spreadsheets"
+  - "data-analysis"
+tags:
+  - "free-trial"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/excelmaster.ai.ico"
+markdown: "## Overview\n\nExcelMaster.ai acts as a spreadsheet agent that writes formulas and VBA, runs Python code and tidies data by itself, positioned against Microsoft Copilot.\n\n## Links\n\n- Website: <https://excelmaster.ai/>\n\nListed under Spreadsheets, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

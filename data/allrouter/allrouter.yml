@@ -1,0 +1,12 @@
+name: "AllRouter"
+description: "An aggregator-type OpenAI and Anthropic-compatible aggregator accepting Alipay and WeChat payment. Operator-claimed Kimi K3 at official Moonshot list price."
+source_url: "https://allrouter.ai/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/allrouter.ai.ico"
+markdown: "## Overview\r\n\r\nAllRouter is an aggregator-type OpenAI and Anthropic-compatible aggregator.\r\n\r\n## Features\r\n\r\n- Aggregator-type gateway\r\n- OpenAI and Anthropic-compatible\r\n- Alipay and WeChat payment accepted\r\n- Operator-claimed Kimi K3 at official Moonshot list price\r\n\r\n## Pricing\r\n\r\nPaid service with Alipay/WeChat payment. Prices change frequently; verify on-site.\r\n\r\n## Deployment\r\n\r\nCloud-hosted aggregator service.\r\n\r\n## Trust Notes\r\n\r\nOperator-claimed pricing; verify on-site.\n"
+updated_at: "2026-12-07 19:52"

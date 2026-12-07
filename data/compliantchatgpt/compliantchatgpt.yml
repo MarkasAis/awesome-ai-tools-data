@@ -1,0 +1,14 @@
+name: "CompliantChatGPT"
+description: "A HIPAA-compliant assistant built on OpenAI models that answers healthcare questions while protecting patient information."
+source_url: "https://compliantchatgpt.com/"
+featured: false
+category:
+  - "health-medicine"
+  - "document-assistants"
+tags:
+  - "enterprise"
+  - "privacy-focused"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/compliantchatgpt.com.ico"
+markdown: "## Overview\n\nA HIPAA-compliant assistant built on OpenAI models that answers healthcare questions while protecting patient information.\n\n## Links\n\n- Website: <https://compliantchatgpt.com/>\n\nListed under Health & Medicine, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

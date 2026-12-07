@@ -1,0 +1,13 @@
+name: "Candidately"
+description: "Candidately offers recruitment and staffing agencies a client portal, resume builder with AI, job listings and talent marketplace, layered over Bullhorn and Salesforce."
+source_url: "https://candidately.com/"
+featured: false
+category:
+  - "recruiting-hr"
+  - "resumes-cover-letters"
+tags:
+  - "plugin"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/candidately.com.ico"
+markdown: "## Overview\n\nCandidately offers recruitment and staffing agencies a client portal, resume builder with AI, job listings and talent marketplace, layered over Bullhorn and Salesforce.\n\n## Links\n\n- Website: <https://candidately.com/>\n\nListed under Recruiting & HR, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

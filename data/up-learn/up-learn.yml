@@ -1,0 +1,13 @@
+name: "Up Learn"
+description: "Up Learn offers online courses for A Level and GCSE Science students, written by experts and adapted to each learner by AI, with a guarantee to refund your money and a free trial."
+source_url: "https://uplearn.co.uk/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags:
+  - "free-trial"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/uplearn.co.uk.ico"
+markdown: "## Overview\n\nUp Learn offers online courses for A Level and GCSE Science students, written by experts and adapted to each learner by AI, with a guarantee to refund your money and a free trial.\n\n## Links\n\n- Website: <https://uplearn.co.uk/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

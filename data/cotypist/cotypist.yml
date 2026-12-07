@@ -1,0 +1,15 @@
+name: "Cotypist"
+description: "Cotypist is on-device autocomplete for Mac that suggests your following words inline in whichever app you write in, so you can type quicker."
+source_url: "https://cotypist.app/"
+featured: false
+category:
+  - "writing-assistants"
+  - "email-assistants"
+tags:
+  - "desktop-app"
+  - "local"
+  - "privacy-focused"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/cotypist.app.ico"
+markdown: "## Overview\n\nCotypist is on-device autocomplete for Mac that suggests your following words inline in whichever app you write in, so you can type quicker.\n\n## Links\n\n- Website: <https://cotypist.app/>\n\nListed under Writing Assistants, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

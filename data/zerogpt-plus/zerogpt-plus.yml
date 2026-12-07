@@ -1,0 +1,14 @@
+name: "ZeroGPT Plus"
+description: "ZeroGPT Plus checks whether text was written by AI and offers writing improvement tools, with free multilingual features for students, writers and editors."
+source_url: "https://zerogpt.plus/"
+featured: false
+category:
+  - "ai-detectors"
+  - "writing-assistants"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/zerogpt.plus.ico"
+markdown: "## Overview\n\nZeroGPT Plus checks whether text was written by AI and offers writing improvement tools, with free multilingual features for students, writers and editors.\n\n## Links\n\n- Website: <https://zerogpt.plus/>\n\nListed under AI Content Detectors, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

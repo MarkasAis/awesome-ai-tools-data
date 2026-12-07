@@ -1,0 +1,15 @@
+name: "TaskHandoff"
+description: "TaskHandoff is a free, self-hostable control center for AI-driven work on remote machines and servers, covering AI sessions, Docker workspaces and repositories from the desktop, a browser or a phone."
+source_url: "https://docs.thandoff.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "devops-cloud"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "mobile-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.thandoff.com.ico"
+markdown: "## Overview\n\nTaskHandoff is a free, self-hostable control center for AI-driven work on remote machines and servers, covering AI sessions, Docker workspaces and repositories from the desktop, a browser or a phone.\n\n## Links\n\n- Website: <https://docs.thandoff.com/>\n\nListed under Developer Tools, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

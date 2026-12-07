@@ -1,0 +1,12 @@
+name: "Homestyler AI"
+description: "Upload a photo of a room and see it redesigned in seconds, with 3D home modeling, decoration tools and realistic rendering for interior design."
+source_url: "https://homestyler.ai/"
+featured: false
+category:
+  - "interior-architecture"
+  - "3d-generators"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/homestyler.ai.ico"
+markdown: "## Overview\n\nUpload a photo of a room and see it redesigned in seconds, with 3D home modeling, decoration tools and realistic rendering for interior design.\n\n## Links\n\n- Website: <https://homestyler.ai/>\n\nListed under Interior & Architecture, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

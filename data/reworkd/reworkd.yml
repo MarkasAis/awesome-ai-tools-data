@@ -1,0 +1,12 @@
+name: "Reworkd"
+description: "Reworkd automates web data extraction from start to finish, generating code and keeping scrapers working when sites change."
+source_url: "https://reworkd.ai/"
+featured: false
+category:
+  - "web-scraping"
+  - "agent-builders"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/reworkd.ai.ico"
+markdown: "## Overview\n\nReworkd automates web data extraction from start to finish, generating code and keeping scrapers working when sites change.\n\n## Links\n\n- Website: <https://reworkd.ai/>\n\nListed under Web Scraping & Data Extraction, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

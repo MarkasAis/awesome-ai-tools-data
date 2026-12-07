@@ -1,0 +1,14 @@
+name: "ClearScript"
+description: "ClearScript is a private writing space where you can rewrite AI-drafted text in your own voice, run unlimited AI detection and fix grammar in one place."
+source_url: "https://clearscript.ai/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "ai-detectors"
+  - "grammar-checkers"
+tags:
+  - "privacy-focused"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/clearscript.ai.ico"
+markdown: "## Overview\n\nClearScript is a private writing space where you can rewrite AI-drafted text in your own voice, run unlimited AI detection and fix grammar in one place.\n\n## Links\n\n- Website: <https://clearscript.ai/>\n\nListed under AI Humanizers, AI Content Detectors, Grammar & Spelling Checkers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Morphik"
+description: "Morphik uses AI to handle operator back-office work, including payables, billing, collections, reconciliation and closing the month, inside the software you already use. Your staff approve the output."
+source_url: "https://morphik.ai/"
+featured: false
+category:
+  - "accounting"
+  - "workflow-automation"
+  - "document-extraction"
+tags:
+  - "open-source"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/morphik.ai.ico"
+markdown: "## Overview\n\nMorphik uses AI to handle operator back-office work, including payables, billing, collections, reconciliation and closing the month, inside the software you already use. Your staff approve the output.\n\n## Links\n\n- Website: <https://morphik.ai/>\n\nListed under Accounting & Bookkeeping, Workflow Automation, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

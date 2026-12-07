@@ -1,0 +1,15 @@
+name: "Corti"
+description: "Corti sells AI building blocks for healthcare and other critical fields, covering language models, transcription, agents and medical coding, all behind one API that can be audited and runs on a sovereign stack."
+source_url: "https://corti.ai/"
+featured: false
+category:
+  - "health-medicine"
+  - "speech-to-text"
+  - "model-apis-hosting"
+tags:
+  - "api"
+  - "enterprise"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/corti.ai.ico"
+markdown: "## Overview\n\nCorti sells AI building blocks for healthcare and other critical fields, covering language models, transcription, agents and medical coding, all behind one API that can be audited and runs on a sovereign stack.\n\n## Links\n\n- Website: <https://corti.ai/>\n\nListed under Health & Medicine, Speech to Text, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

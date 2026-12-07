@@ -1,0 +1,12 @@
+name: "CT Read"
+description: "CT Read analyzes X-ray, CT, MRI and ultrasound images and returns a clear report, written so people without medical training can follow it."
+source_url: "https://ctread.com/"
+featured: false
+category:
+  - "health-medicine"
+  - "image-recognition"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/ctread.com.ico"
+markdown: "## Overview\n\nCT Read analyzes X-ray, CT, MRI and ultrasound images and returns a clear report, written so people without medical training can follow it.\n\n## Links\n\n- Website: <https://ctread.com/>\n\nListed under Health & Medicine, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

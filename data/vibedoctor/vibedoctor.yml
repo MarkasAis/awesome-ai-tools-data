@@ -1,0 +1,14 @@
+name: "VibeDoctor"
+description: "VibeDoctor scans and monitors apps made with AI coding tools, checking security, performance and quality, and finds hallucinated imports and phantom packages. A free scan and MCP support are included."
+source_url: "https://vibedoctor.io/"
+featured: false
+category:
+  - "code-review"
+  - "ai-security"
+tags:
+  - "free-plan"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/vibedoctor.io.ico"
+markdown: "## Overview\n\nVibeDoctor scans and monitors apps made with AI coding tools, checking security, performance and quality, and finds hallucinated imports and phantom packages. A free scan and MCP support are included.\n\n## Links\n\n- Website: <https://vibedoctor.io/>\n\nListed under Code Review, AI Security.\n"
+updated_at: "2026-12-07 19:52"

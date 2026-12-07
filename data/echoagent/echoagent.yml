@@ -1,0 +1,14 @@
+name: "EchoAgent"
+description: "EchoAgent is a Mac and Windows app with a phone companion where you add your own bots, friends' bots and coding CLIs to one group chat and have them cooperate on tasks."
+source_url: "https://echoagent.dev/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "team-collaboration"
+tags:
+  - "desktop-app"
+  - "mobile-app"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/echoagent.dev.ico"
+markdown: "## Overview\n\nEchoAgent is a Mac and Windows app with a phone companion where you add your own bots, friends' bots and coding CLIs to one group chat and have them cooperate on tasks.\n\n## Links\n\n- Website: <https://echoagent.dev/>\n\nListed under Agent Infrastructure, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

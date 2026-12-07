@@ -1,0 +1,12 @@
+name: "CheckList"
+description: "Open-source behavioral testing methodology and tool for NLP models with systematic test generation for capabilities, resilience, and edge cases, Python toolkit for creating test suites, automated test suite execution, LLM-as-a-judge grading, and adversarial prompt generation. Licensed under MIT."
+source_url: "https://github.com/marcotcr/checklist"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nCheckList is an open-source behavioral testing methodology and tool for NLP models with systematic test generation capabilities.\r\n\r\n## Features\r\n\r\n- Systematic test generation for capabilities, resilience, and edge cases\r\n- Python toolkit for creating test suites\r\n- Automated test suite execution\r\n- LLM-as-a-judge grading\r\n- Adversarial prompt generation\r\n- Beyond-accuracy testing\r\n\r\n## Pricing\r\n\r\nFree and open-source under the MIT license. Repository: https://github.com/marcotcr/checklist\n"
+updated_at: "2026-12-07 19:52"

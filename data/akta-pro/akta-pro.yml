@@ -1,0 +1,14 @@
+name: "akta.pro"
+description: "akta.pro is an API supplying intelligence on private companies along with news signals, intended for agent workflows, research and monitoring."
+source_url: "https://akta.pro/"
+featured: false
+category:
+  - "research-tools"
+  - "web-scraping"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/akta.pro.ico"
+markdown: "## Overview\n\nakta.pro is an API supplying intelligence on private companies along with news signals, intended for agent workflows, research and monitoring.\n\n## Links\n\n- Website: <https://akta.pro/>\n\nListed under Research Tools, Web Scraping & Data Extraction, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

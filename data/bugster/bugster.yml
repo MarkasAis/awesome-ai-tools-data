@@ -1,0 +1,12 @@
+name: "Bugster"
+description: "Bugster runs automated browser-based end-to-end tests on every pull request, using AI testing agents that need almost no upkeep."
+source_url: "https://bugster.dev/"
+featured: false
+category:
+  - "testing-qa"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/bugster.dev.ico"
+markdown: "## Overview\n\nBugster runs automated browser-based end-to-end tests on every pull request, using AI testing agents that need almost no upkeep.\n\n## Links\n\n- Website: <https://bugster.dev/>\n\nListed under Testing & QA, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

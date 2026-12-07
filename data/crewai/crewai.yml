@@ -1,0 +1,15 @@
+name: "CrewAI"
+description: "CrewAI is an open-source Python framework for orchestrating role-playing autonomous AI agents. It enables developers to create multi-agent workflows for complex tasks. The framework is available under the MIT license."
+source_url: "https://crewai.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "customer-support"
+  - "no-code-low-code"
+tags:
+  - "open-source"
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/crewai.com.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://crewai.com/>\r\n- Repository: <https://github.com/crewAIInc/crewAI>\r\n\r\nLicense: MIT.\n"
+updated_at: "2026-12-07 19:52"

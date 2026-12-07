@@ -1,0 +1,13 @@
+name: "BlendAI"
+description: "BlendAI puts many text and image models in one chat, can route each question to a suitable model, and makes videos and reusable workflows."
+source_url: "https://tryblend.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "image-generators"
+  - "workflow-automation"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/tryblend.ai.ico"
+markdown: "## Overview\n\nBlendAI puts many text and image models in one chat, can route each question to a suitable model, and makes videos and reusable workflows.\n\n## Links\n\n- Website: <https://tryblend.ai/>\n\nListed under AI Chatbots, AI Image Generators, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

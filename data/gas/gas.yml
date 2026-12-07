@@ -1,0 +1,15 @@
+name: "gas"
+description: "gas is a free, open-source menu bar app with a floating panel that tracks how much of your Grok, Codex and Claude Code plan limits is used and when they reset, so a cap never takes you by surprise."
+source_url: "https://github.com/gilador/gas"
+featured: false
+category:
+  - "developer-tools"
+  - "productivity-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ngas is a free, open-source menu bar app with a floating panel that tracks how much of your Grok, Codex and Claude Code plan limits is used and when they reset, so a cap never takes you by surprise.\n\n## Links\n\n- Repository: <https://github.com/gilador/gas>\n\nLicense: MIT.\n\nListed under Developer Tools, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "AISaver"
+description: "AISaver is an online collection of AI video and photo tools for creators, including face swaps, AI video, image edits and other creative content, free to try."
+source_url: "https://aisaver.io/"
+featured: false
+category:
+  - "photo-editors"
+  - "video-editors"
+  - "fun-tools"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/aisaver.io.ico"
+markdown: "## Overview\n\nAISaver is an online collection of AI video and photo tools for creators, including face swaps, AI video, image edits and other creative content, free to try.\n\n## Links\n\n- Website: <https://aisaver.io/>\n\nListed under AI Photo Editors, AI Video Editors, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

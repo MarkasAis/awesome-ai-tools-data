@@ -1,0 +1,15 @@
+name: "Local Deep Research"
+description: "Local Deep Research runs deep research over arXiv, PubMed, the web and your private documents using local or cloud LLMs, with encrypted local storage."
+source_url: "https://github.com/LearningCircuit/local-deep-research"
+featured: false
+category:
+  - "research-tools"
+  - "local-ai"
+tags:
+  - "open-source"
+  - "local"
+  - "privacy-focused"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLocal Deep Research runs deep research over arXiv, PubMed, the web and your private documents using local or cloud LLMs, with encrypted local storage.\n\n## Links\n\n- Repository: <https://github.com/LearningCircuit/local-deep-research>\n\nLicense: MIT.\n\nListed under Research Tools, Local AI.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "TinaMind"
+description: "TinaMind is an AI workspace combining XMind-compatible mind maps, whiteboards, a chatbot and smart documents, running on several top language models."
+source_url: "https://tinamind.com/"
+featured: false
+category:
+  - "productivity-tools"
+  - "mind-maps"
+  - "ai-chatbots"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/tinamind.com.ico"
+markdown: "## Overview\n\nTinaMind is an AI workspace combining XMind-compatible mind maps, whiteboards, a chatbot and smart documents, running on several top language models.\n\n## Links\n\n- Website: <https://tinamind.com/>\n\nListed under Productivity Tools, Mind Maps, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

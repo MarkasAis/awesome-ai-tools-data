@@ -1,0 +1,13 @@
+name: "Rool"
+description: "Rool gives you a private cloud machine in the EU with files, software and lasting memory, running AI models that the company hosts itself."
+source_url: "https://rool.dev/"
+featured: false
+category:
+  - "productivity-tools"
+  - "local-ai"
+tags:
+  - "privacy-focused"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/rool.dev.ico"
+markdown: "## Overview\n\nRool gives you a private cloud machine in the EU with files, software and lasting memory, running AI models that the company hosts itself.\n\n## Links\n\n- Website: <https://rool.dev/>\n\nListed under Productivity Tools, Local AI.\n"
+updated_at: "2026-12-07 19:52"

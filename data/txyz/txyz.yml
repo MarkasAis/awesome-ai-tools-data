@@ -1,0 +1,13 @@
+name: "TXYZ"
+description: "TXYZ helps academics and professionals do research with AI tools that read papers, search sources and assist writing in one knowledge platform."
+source_url: "https://txyz.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "academic-writing"
+  - "ai-search-engines"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/txyz.ai.ico"
+markdown: "## Overview\n\nTXYZ helps academics and professionals do research with AI tools that read papers, search sources and assist writing in one knowledge platform.\n\n## Links\n\n- Website: <https://txyz.ai/>\n\nListed under Research Tools, Essay & Academic Writing, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

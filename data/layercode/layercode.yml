@@ -1,0 +1,14 @@
+name: "Layercode"
+description: "Layercode gives TypeScript developers voice AI infrastructure for building low-latency voice agents while they keep full control of their own backend."
+source_url: "https://layercode.com/"
+featured: false
+category:
+  - "voice-assistants"
+  - "agent-builders"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/layercode.com.ico"
+markdown: "## Overview\n\nLayercode gives TypeScript developers voice AI infrastructure for building low-latency voice agents while they keep full control of their own backend.\n\n## Links\n\n- Website: <https://layercode.com/>\n\nListed under Voice Assistants & Voice Agents, Agent Builders & Frameworks, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

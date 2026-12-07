@@ -1,0 +1,14 @@
+name: "DingTalk"
+description: "DingTalk is an Alibaba workplace platform for enterprise communication, collaboration and app development, now positioned around AI."
+source_url: "https://dingtalk.com/"
+featured: false
+category:
+  - "team-collaboration"
+  - "productivity-tools"
+tags:
+  - "enterprise"
+  - "mobile-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/dingtalk.com.ico"
+markdown: "## Overview\n\nDingTalk is an Alibaba workplace platform for enterprise communication, collaboration and app development, now positioned around AI.\n\n## Links\n\n- Website: <https://dingtalk.com/>\n\nListed under Team Collaboration, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

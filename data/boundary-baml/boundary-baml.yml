@@ -1,0 +1,14 @@
+name: "Boundary BAML"
+description: "BAML is a programming language and toolchain for getting typed, structured output from language models, with testing, tracing and alerting built around the same types."
+source_url: "https://boundaryml.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-builders"
+  - "prompt-tools"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/boundaryml.com.ico"
+markdown: "## Overview\n\nBAML is a programming language and toolchain for getting typed, structured output from language models, with testing, tracing and alerting built around the same types.\n\n## Links\n\n- Website: <https://boundaryml.com/>\n\nListed under Developer Tools, Agent Builders & Frameworks, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

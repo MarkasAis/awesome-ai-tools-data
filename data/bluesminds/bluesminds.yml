@@ -1,0 +1,15 @@
+name: "Bluesminds"
+description: "Bluesminds is an enterprise AI platform where organizations connect their data, apply AI to it and use it for decisions, with agents and an API to many models."
+source_url: "https://bluesminds.com/"
+featured: false
+category:
+  - "llms"
+  - "agent-builders"
+  - "model-apis-hosting"
+tags:
+  - "enterprise"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/bluesminds.com.ico"
+markdown: "## Overview\n\nBluesminds is an enterprise AI platform where organizations connect their data, apply AI to it and use it for decisions, with agents and an API to many models.\n\n## Links\n\n- Website: <https://bluesminds.com/>\n\nListed under Large Language Models, Agent Builders & Frameworks, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

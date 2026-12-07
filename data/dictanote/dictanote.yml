@@ -1,0 +1,13 @@
+name: "Dictanote"
+description: "Dictanote is a note-taking app where people switch between typing and speaking, using dictation and transcription to capture notes."
+source_url: "https://dictanote.co/"
+featured: false
+category:
+  - "speech-to-text"
+  - "note-taking"
+  - "transcription"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/dictanote.co.ico"
+markdown: "## Overview\n\nDictanote is a note-taking app where people switch between typing and speaking, using dictation and transcription to capture notes.\n\n## Links\n\n- Website: <https://dictanote.co/>\n\nListed under Speech to Text, Notes, Transcription.\n"
+updated_at: "2026-12-07 19:52"

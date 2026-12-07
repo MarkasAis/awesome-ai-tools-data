@@ -1,0 +1,12 @@
+name: "ModernBERT Embed"
+description: "Open-source embedding model from Nomic AI based on ModernBERT-base with 149M parameters. Supports 8192 token sequences and Matryoshka Representation Learning for 3x memory reduction."
+source_url: "https://huggingface.co/nomic-ai/modernbert-embed-base"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nModernBERT Embed is an embedding model trained from ModernBERT-base, bringing the new advances of ModernBERT to embeddings. Trained on the Nomic Embed weakly-supervised and supervised datasets.\r\n\r\n## Key Features\r\n\r\n- Based on ModernBERT-base with 149M parameters\r\n- Outperforms both nomic-embed-text-v1 and nomic-embed-text-v1.5 on MTEB\r\n- Maximum sequence length of 8192 tokens\r\n- Supports Matryoshka Representation Learning dimensions of 256\r\n- 2 valid output dimensionalities: 768 and 256\r\n- 3x memory reduction with minimal performance loss using dimension 256\r\n\r\n## Usage Requirements\r\n\r\nThis model requires prefixes to be added to the input (similar to Nomic Embed):\r\n- Add `search_query:` prefix to queries\r\n- Add `search_document:` prefix to documents\r\n\r\n## Applications\r\n\r\n- Semantic search\r\n- Classification\r\n- Clustering\r\n- Reranking tasks\r\n\r\n## License\r\n\r\nApache 2.0 licensed - fully commercially permissible\r\n\r\n## Requirements\r\n\r\nRequires transformers>=4.48.0\r\n\r\n## Availability\r\n\r\nAvailable on Hugging Face at `nomic-ai/modernbert-embed-base`\n"
+updated_at: "2026-12-07 19:52"

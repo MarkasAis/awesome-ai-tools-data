@@ -1,0 +1,13 @@
+name: "ResearchGPT"
+description: "Type a stock ticker and ResearchGPT writes a sourced investment memo with bull and bear cases, peer comparison and risks, aimed at analysts, advisers and active investors."
+source_url: "https://researchgpt.com/"
+featured: false
+category:
+  - "research-tools"
+  - "investing-trading"
+  - "report-writing"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/researchgpt.com.ico"
+markdown: "## Overview\n\nType a stock ticker and ResearchGPT writes a sourced investment memo with bull and bear cases, peer comparison and risks, aimed at analysts, advisers and active investors.\n\n## Links\n\n- Website: <https://researchgpt.com/>\n\nListed under Research Tools, Investing & Trading, Report Writing.\n"
+updated_at: "2026-12-07 19:52"

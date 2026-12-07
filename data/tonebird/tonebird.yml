@@ -1,0 +1,12 @@
+name: "ToneBird"
+description: "ToneBird drafts replies in email and chat apps using your past conversations and linked documents; you pick a suggestion, edit it and send."
+source_url: "https://tonebird.ai/"
+featured: false
+category:
+  - "writing-assistants"
+  - "email-assistants"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/tonebird.ai.ico"
+markdown: "## Overview\n\nToneBird drafts replies in email and chat apps using your past conversations and linked documents; you pick a suggestion, edit it and send.\n\n## Links\n\n- Website: <https://tonebird.ai/>\n\nListed under Writing Assistants, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

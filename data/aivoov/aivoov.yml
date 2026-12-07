@@ -1,0 +1,13 @@
+name: "AiVOOV"
+description: "AiVOOV converts text into lifelike voiceovers in more than 150 languages, for videos, marketing, e-learning and podcasts."
+source_url: "https://aivoov.com/"
+featured: false
+category:
+  - "text-to-speech"
+  - "podcast-tools"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/aivoov.com.ico"
+markdown: "## Overview\n\nAiVOOV converts text into lifelike voiceovers in more than 150 languages, for videos, marketing, e-learning and podcasts.\n\n## Links\n\n- Website: <https://aivoov.com/>\n\nListed under Text to Speech, Podcast Tools.\n"
+updated_at: "2026-12-07 19:52"

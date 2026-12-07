@@ -1,0 +1,13 @@
+name: "AI Novelist"
+description: "A Japanese-language AI that writes stories and prose, trained on a huge body of Japanese text."
+source_url: "https://ai-novel.com/"
+featured: false
+category:
+  - "creative-writing"
+  - "writing-assistants"
+tags:
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/ai-novel.com.ico"
+markdown: "## Overview\n\nA Japanese-language AI that writes stories and prose, trained on a huge body of Japanese text.\n\n## Links\n\n- Website: <https://ai-novel.com/>\n\nListed under Story & Book Writing, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

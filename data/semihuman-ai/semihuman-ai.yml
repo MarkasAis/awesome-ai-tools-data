@@ -1,0 +1,12 @@
+name: "Semihuman AI"
+description: "Semihuman AI rewrites machine-generated text so it reads like a person wrote it, aiming to pass AI detectors and plagiarism checks."
+source_url: "https://semihuman.ai/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "ai-detectors"
+tags: []
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/semihuman.ai.ico"
+markdown: "## Overview\n\nSemihuman AI rewrites machine-generated text so it reads like a person wrote it, aiming to pass AI detectors and plagiarism checks.\n\n## Links\n\n- Website: <https://semihuman.ai/>\n\nListed under AI Humanizers, AI Content Detectors.\n"
+updated_at: "2026-12-07 19:52"

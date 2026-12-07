@@ -1,0 +1,12 @@
+name: "Beautiful Soup"
+description: "Beautiful Soup is a Python library for parsing HTML and XML so you can pull data out of web pages, a common first step in AI data pipelines."
+source_url: "https://www.crummy.com/software/BeautifulSoup"
+featured: false
+category:
+  - "web-scraping"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/crummy.com.ico"
+markdown: "## Overview\n\nBeautiful Soup is a Python library for parsing HTML and XML so you can pull data out of web pages, a common first step in AI data pipelines.\n\n## Links\n\n- Website: <https://www.crummy.com/software/BeautifulSoup>\n\nListed under Web Scraping & Data Extraction, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

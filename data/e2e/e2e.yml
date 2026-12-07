@@ -1,0 +1,12 @@
+name: "e2e"
+description: "End-to-end testing framework for web and mobile apps that combines natural-language agent steps with locator assertions and replays verified actions without model calls."
+source_url: "https://github.com/e2e-inc/e2e"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# e2e\r\n\r\n## Overview\r\n\r\ne2e is an end-to-end testing framework for web and mobile apps that combines natural-language agent steps with locator assertions and replays verified actions without model calls.\r\n\r\n## Features\r\n\r\n- End-to-end testing for web and mobile apps\r\n- Natural-language agent steps\r\n- Locator assertions\r\n- Verified action replay\r\n- No model calls required\r\n- Open source\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

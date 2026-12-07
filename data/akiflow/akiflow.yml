@@ -1,0 +1,13 @@
+name: "Akiflow"
+description: "Akiflow is a time-blocking planner that merges tasks and calendars from different apps, adds AI, and helps busy people schedule focused days."
+source_url: "https://akiflow.com/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "productivity-tools"
+  - "personal-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/akiflow.com.ico"
+markdown: "## Overview\n\nAkiflow is a time-blocking planner that merges tasks and calendars from different apps, adds AI, and helps busy people schedule focused days.\n\n## Links\n\n- Website: <https://akiflow.com/>\n\nListed under Calendar & Scheduling, Productivity Tools, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

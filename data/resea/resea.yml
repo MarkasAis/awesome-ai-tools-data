@@ -1,0 +1,13 @@
+name: "Resea"
+description: "Resea supports research and AI-assisted writing and then smooths the result so it reads naturally, while keeping sources traceable and verifiable."
+source_url: "https://resea.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "ai-humanizers"
+  - "writing-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/resea.ai.ico"
+markdown: "## Overview\n\nResea supports research and AI-assisted writing and then smooths the result so it reads naturally, while keeping sources traceable and verifiable.\n\n## Links\n\n- Website: <https://resea.ai/>\n\nListed under Research Tools, AI Humanizers, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

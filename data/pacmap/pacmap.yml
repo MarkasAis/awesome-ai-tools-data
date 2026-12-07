@@ -1,0 +1,12 @@
+name: "PaCMAP"
+description: "Pairwise Controlled Manifold Approximation - a dimensionality reduction technique that preserves both local and global structure better than UMAP or t-SNE. Particularly effective for visualizing complex embedding spaces."
+source_url: "https://github.com/YingfanWang/PaCMAP"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nPaCMAP (Pairwise Controlled Manifold Approximation) is a dimensionality reduction method that preserves local and global structure through careful control of pair selection during optimization.\r\n\r\n## Key Innovation\r\n\r\nThree types of point pairs:\r\n- **Near pairs**: Preserve local structure\r\n- **Mid-near pairs**: Maintain global structure\r\n- **Further pairs**: Prevent collapse\r\n\r\n## Advantages\r\n\r\n**Better Structure Preservation**:\r\n- Superior global structure vs. t-SNE\r\n- Better local structure vs. UMAP\r\n- Balanced representation\r\n\r\n**Stability**:\r\n- More resilient to hyperparameters\r\n- Consistent results\r\n- Less tuning required\r\n\r\n**Speed**:\r\n- Competitive with UMAP\r\n- Faster than t-SNE\r\n- Scales well\r\n\r\n## Use Cases\r\n\r\n- Embedding space visualization\r\n- Quality assessment for vector models\r\n- Cluster analysis\r\n- Anomaly detection\r\n- Interactive exploration\r\n\r\n## Comparison\r\n\r\n- vs. t-SNE: Better global structure, faster\r\n- vs. UMAP: Better balance, more stable\r\n- vs. PCA: Non-linear, preserves structure\r\n\r\n## Availability\r\n\r\nPython package: pacmap on PyPI\r\n\r\nGitHub: YingfanWang/PaCMAP\n"
+updated_at: "2026-12-07 19:52"

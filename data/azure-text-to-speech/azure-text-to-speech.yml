@@ -1,0 +1,14 @@
+name: "Azure Text to Speech"
+description: "Microsoft's Speech Studio lets you browse voices and build text-to-speech with Azure cognitive services. A free monthly allowance of 500,000 characters is included."
+source_url: "https://speech.microsoft.com/portal/voicegallery"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "api"
+  - "free-plan"
+  - "enterprise"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/speech.microsoft.com.ico"
+markdown: "## Overview\n\nMicrosoft's Speech Studio lets you browse voices and build text-to-speech with Azure cognitive services. A free monthly allowance of 500,000 characters is included.\n\n## Links\n\n- Website: <https://speech.microsoft.com/portal/voicegallery>\n\nListed under Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

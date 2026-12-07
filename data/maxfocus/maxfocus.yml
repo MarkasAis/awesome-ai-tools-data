@@ -1,0 +1,13 @@
+name: "MaxFocus"
+description: "MaxFocus is a browser extension that shows a preview of a link before you click it and lets you read articles without distractions."
+source_url: "https://maxfoc.us/"
+featured: false
+category:
+  - "browser-assistants"
+  - "productivity-tools"
+tags:
+  - "browser-extension"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/maxfoc.us.ico"
+markdown: "## Overview\n\nMaxFocus is a browser extension that shows a preview of a link before you click it and lets you read articles without distractions.\n\n## Links\n\n- Website: <https://maxfoc.us/>\n\nListed under Browser Assistants & Extensions, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

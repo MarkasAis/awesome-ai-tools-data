@@ -1,0 +1,12 @@
+name: "PopAi"
+description: "PopAi builds editable slide decks from a prompt, a PDF, a Word or PowerPoint file or a webpage."
+source_url: "https://popai.pro/"
+featured: false
+category:
+  - "presentations"
+  - "pdf-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/popai.pro.ico"
+markdown: "## Overview\n\nPopAi builds editable slide decks from a prompt, a PDF, a Word or PowerPoint file or a webpage.\n\n## Links\n\n- Website: <https://popai.pro/>\n\nListed under Presentation Makers, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

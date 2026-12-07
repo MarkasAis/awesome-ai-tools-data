@@ -1,0 +1,15 @@
+name: "Engineering Corpus"
+description: "Engineering Corpus is an MCP server and CLI that sends research agents to see how existing public projects solved a problem, citing precise lines in a fixed commit along with each file's licensing."
+source_url: "https://github.com/ymcbzrgn/engineering-corpus"
+featured: false
+category:
+  - "research-tools"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "cli"
+  - "local"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nEngineering Corpus is an MCP server and CLI that sends research agents to see how existing public projects solved a problem, citing precise lines in a fixed commit along with each file's licensing.\n\n## Links\n\n- Repository: <https://github.com/ymcbzrgn/engineering-corpus>\n\nLicense: MIT.\n\nListed under Research Tools, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

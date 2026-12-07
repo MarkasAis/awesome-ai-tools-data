@@ -1,0 +1,13 @@
+name: "Zapier Agents"
+description: "Zapier Agents is an AI agent feature within the Zapier automation platform. It enables users to create agents that interact with thousands of apps and automate tasks. Access is included in paid Zapier plans."
+source_url: "https://zapier.com/agents"
+featured: false
+category:
+  - "workflow-automation"
+tags:
+  - "api"
+  - "free-plan"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/zapier.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://zapier.com/agents>\n"
+updated_at: "2026-12-07 19:52"

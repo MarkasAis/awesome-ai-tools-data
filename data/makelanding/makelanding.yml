@@ -1,0 +1,12 @@
+name: "MakeLanding"
+description: "MakeLanding writes a full landing page from a short project description, including sales copy, a logo, illustrations and icons."
+source_url: "https://makelanding.ai/"
+featured: false
+category:
+  - "website-builders"
+  - "copywriting"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/makelanding.ai.ico"
+markdown: "## Overview\n\nMakeLanding writes a full landing page from a short project description, including sales copy, a logo, illustrations and icons.\n\n## Links\n\n- Website: <https://makelanding.ai/>\n\nListed under AI Website Builders, Copywriting.\n"
+updated_at: "2026-12-07 19:52"

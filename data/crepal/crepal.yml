@@ -1,0 +1,13 @@
+name: "CrePal"
+description: "CrePal is a video creation agent that picks the right mix of image and video models, writes the script, generates visuals and edits a finished video from a prompt."
+source_url: "https://crepal.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+  - "video-editors"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/crepal.ai.ico"
+markdown: "## Overview\n\nCrePal is a video creation agent that picks the right mix of image and video models, writes the script, generates visuals and edits a finished video from a prompt.\n\n## Links\n\n- Website: <https://crepal.ai/>\n\nListed under AI Video Generators, Text to Video, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

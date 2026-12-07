@@ -1,0 +1,13 @@
+name: "CommitLore"
+description: "CommitLore keeps project constraints and rejected options in git trailers and notes, so a coding agent editing a file is shown just the decisions that still apply."
+source_url: "https://github.com/MongLong0214/commitlore"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCommitLore keeps project constraints and rejected options in git trailers and notes, so a coding agent editing a file is shown just the decisions that still apply.\n\n## Links\n\n- Repository: <https://github.com/MongLong0214/commitlore>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

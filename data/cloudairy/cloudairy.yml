@@ -1,0 +1,13 @@
+name: "Cloudairy"
+description: "Cloudairy lets businesses run ready-made or custom AI agents that produce docs, boards and projects, pausing to ask before any action."
+source_url: "https://cloudairy.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "diagrams-flowcharts"
+  - "project-management"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/cloudairy.com.ico"
+markdown: "## Overview\n\nCloudairy lets businesses run ready-made or custom AI agents that produce docs, boards and projects, pausing to ask before any action.\n\n## Links\n\n- Website: <https://cloudairy.com/>\n\nListed under Agent Builders & Frameworks, Diagrams & Flowcharts, Project Management.\n"
+updated_at: "2026-12-07 19:52"

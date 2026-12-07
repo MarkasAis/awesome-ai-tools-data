@@ -1,0 +1,13 @@
+name: "AgentsMesh"
+description: "AgentsMesh gives each team member a group of coding agents, such as Aider, Gemini CLI, Codex CLI and Claude Code, on remote workstations with sandboxing. You can self-host it."
+source_url: "https://agentsmesh.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags:
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/agentsmesh.ai.ico"
+markdown: "## Overview\n\nAgentsMesh gives each team member a group of coding agents, such as Aider, Gemini CLI, Codex CLI and Claude Code, on remote workstations with sandboxing. You can self-host it.\n\n## Links\n\n- Website: <https://agentsmesh.ai/>\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Encore AI"
+description: "Encore helps shoppers find deals on secondhand products, saving time and money, and is free to use."
+source_url: "https://shopencore.ai/"
+featured: false
+category:
+  - "ecommerce"
+  - "ai-search-engines"
+tags:
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/shopencore.ai.ico"
+markdown: "## Overview\n\nEncore helps shoppers find deals on secondhand products, saving time and money, and is free to use.\n\n## Links\n\n- Website: <https://shopencore.ai/>\n\nListed under E-commerce, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

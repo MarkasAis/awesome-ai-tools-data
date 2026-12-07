@@ -1,0 +1,12 @@
+name: "VoxDeck"
+description: "VoxDeck creates slides from brief prompts, adding animated visuals, three-dimensional graphs and AI avatars, so no design background is needed."
+source_url: "https://voxdeck.ai/"
+featured: false
+category:
+  - "presentations"
+  - "charts-infographics"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/voxdeck.ai.ico"
+markdown: "## Overview\n\nVoxDeck creates slides from brief prompts, adding animated visuals, three-dimensional graphs and AI avatars, so no design background is needed.\n\n## Links\n\n- Website: <https://voxdeck.ai/>\n\nListed under Presentation Makers, Charts & Infographics.\n"
+updated_at: "2026-12-07 19:52"

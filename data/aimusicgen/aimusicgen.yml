@@ -1,0 +1,12 @@
+name: "AIMusicGen"
+description: "AIMusicGen creates songs from text or lyrics, with royalty-free output for people who want music quickly."
+source_url: "https://aimusicgen.ai/"
+featured: false
+category:
+  - "music-generators"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/aimusicgen.ai.ico"
+markdown: "## Overview\n\nAIMusicGen creates songs from text or lyrics, with royalty-free output for people who want music quickly.\n\n## Links\n\n- Website: <https://aimusicgen.ai/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

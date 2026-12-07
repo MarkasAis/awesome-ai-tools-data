@@ -1,0 +1,12 @@
+name: "AI Garden Planner"
+description: "Homeowners upload a photo of their garden and receive a garden design plan with plant recommendations suited to their space."
+source_url: "https://aigardenplanner.com/"
+featured: false
+category:
+  - "interior-architecture"
+  - "image-to-image"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/aigardenplanner.com.ico"
+markdown: "## Overview\n\nHomeowners upload a photo of their garden and receive a garden design plan with plant recommendations suited to their space.\n\n## Links\n\n- Website: <https://aigardenplanner.com/>\n\nListed under Interior & Architecture, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

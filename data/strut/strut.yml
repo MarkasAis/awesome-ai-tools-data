@@ -1,0 +1,12 @@
+name: "Strut"
+description: "Strut is a writing workspace with AI for lengthy documents: messy notes get shaped into essays, articles, reports or manuscripts that the writer still owns."
+source_url: "https://strut.so/"
+featured: false
+category:
+  - "writing-assistants"
+  - "note-taking"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/strut.so.ico"
+markdown: "## Overview\n\nStrut is a writing workspace with AI for lengthy documents: messy notes get shaped into essays, articles, reports or manuscripts that the writer still owns.\n\n## Links\n\n- Website: <https://strut.so/>\n\nListed under Writing Assistants, Notes.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Alloy Automation"
+description: "Alloy is an integration platform for software companies, supporting secure AI agent actions and in-product integration marketplaces without building each connector by hand."
+source_url: "https://runalloy.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "developer-tools"
+tags:
+  - "enterprise"
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/runalloy.com.ico"
+markdown: "## Overview\n\nAlloy is an integration platform for software companies, supporting secure AI agent actions and in-product integration marketplaces without building each connector by hand.\n\n## Links\n\n- Website: <https://runalloy.com/>\n\nListed under Workflow Automation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

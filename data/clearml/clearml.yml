@@ -1,0 +1,17 @@
+name: "ClearML"
+description: "Open-source MLOps platform for experiment management, orchestration, and GPU cluster management. Can be self-hosted or used as a managed service. Pricing is open source for self-hosted deployment."
+source_url: "https://clear.ml/"
+featured: false
+category:
+  - "developer-tools"
+  - "devops-cloud"
+  - "gpu-cloud"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "enterprise"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/clear.ml.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://clear.ml/>\r\n- Repository: <https://github.com/allegroai/clearml>\r\n\r\nLicense: Apache 2.0.\n"
+updated_at: "2026-12-07 19:52"

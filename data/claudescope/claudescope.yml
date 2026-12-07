@@ -1,0 +1,14 @@
+name: "claudescope"
+description: "claudescope is a local-first CLI that indexes your Claude Code session transcripts into a searchable dashboard, so you can run full-text search over everything from your earlier coding sessions."
+source_url: "https://fervon.dev/claudescope"
+featured: false
+category:
+  - "developer-tools"
+  - "knowledge-management"
+tags:
+  - "cli"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/fervon.dev.ico"
+markdown: "## Overview\n\nclaudescope is a local-first CLI that indexes your Claude Code session transcripts into a searchable dashboard, so you can run full-text search over everything from your earlier coding sessions.\n\n## Links\n\n- Website: <https://fervon.dev/claudescope>\n\nListed under Developer Tools, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

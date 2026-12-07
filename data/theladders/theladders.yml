@@ -1,0 +1,12 @@
+name: "TheLadders"
+description: "TheLadders is a job board for professional and executive roles paying above $100K, with AI-assisted matching and career resources."
+source_url: "https://theladders.com/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/theladders.com.ico"
+markdown: "## Overview\n\nTheLadders is a job board for professional and executive roles paying above $100K, with AI-assisted matching and career resources.\n\n## Links\n\n- Website: <https://theladders.com/>\n\nListed under Job Search, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

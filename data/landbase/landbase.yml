@@ -1,0 +1,14 @@
+name: "Landbase"
+description: "Landbase is a contact and company database, with hundreds of millions of people records, that AI agents like Claude or ChatGPT can query through MCP to qualify and refresh prospects."
+source_url: "https://landbase.com/"
+featured: false
+category:
+  - "lead-generation"
+  - "sales-assistants"
+  - "crm"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/landbase.com.ico"
+markdown: "## Overview\n\nLandbase is a contact and company database, with hundreds of millions of people records, that AI agents like Claude or ChatGPT can query through MCP to qualify and refresh prospects.\n\n## Links\n\n- Website: <https://landbase.com/>\n\nListed under Lead Generation, Sales Assistants, CRM.\n"
+updated_at: "2026-12-07 19:52"

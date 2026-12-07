@@ -1,0 +1,13 @@
+name: "Saphira AI"
+description: "Saphira AI offers agents for teams engineering complex hardware, turning technical context into failure analyses, requirements, validation evidence and certification-ready decisions."
+source_url: "https://saphira.ai/"
+featured: false
+category:
+  - "report-writing"
+  - "ai-governance"
+tags:
+  - "enterprise"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/saphira.ai.ico"
+markdown: "## Overview\n\nSaphira AI offers agents for teams engineering complex hardware, turning technical context into failure analyses, requirements, validation evidence and certification-ready decisions.\n\n## Links\n\n- Website: <https://saphira.ai/>\n\nListed under Report Writing, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

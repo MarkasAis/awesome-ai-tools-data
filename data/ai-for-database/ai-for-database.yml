@@ -1,0 +1,14 @@
+name: "AI for Database"
+description: "AI for Database connects to Google Sheets, MongoDB, MySQL or Postgres, so you type questions in everyday English and get answers, dashboards and alerts with no SQL needed. A free tier is offered."
+source_url: "https://aifordatabase.com/"
+featured: false
+category:
+  - "sql-database"
+  - "data-analysis"
+tags:
+  - "no-code"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/aifordatabase.com.ico"
+markdown: "## Overview\n\nAI for Database connects to Google Sheets, MongoDB, MySQL or Postgres, so you type questions in everyday English and get answers, dashboards and alerts with no SQL needed. A free tier is offered.\n\n## Links\n\n- Website: <https://aifordatabase.com/>\n\nListed under SQL & Database Assistants, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

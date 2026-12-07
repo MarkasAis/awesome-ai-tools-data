@@ -1,0 +1,14 @@
+name: "TimeTackle"
+description: "TimeTackle tracks time from Google and Outlook calendars, tagging and reporting automatically to help teams see where hours go."
+source_url: "https://timetackle.com/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "productivity-tools"
+  - "marketing-analytics"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/timetackle.com.ico"
+markdown: "## Overview\n\nTimeTackle tracks time from Google and Outlook calendars, tagging and reporting automatically to help teams see where hours go.\n\n## Links\n\n- Website: <https://timetackle.com/>\n\nListed under Calendar & Scheduling, Productivity Tools, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

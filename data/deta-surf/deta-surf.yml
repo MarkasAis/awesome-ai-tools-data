@@ -1,0 +1,14 @@
+name: "Deta Surf"
+description: "Deta Surf is a browser with built-in AI that understands your context, helping manage files and organize your digital life."
+source_url: "https://deta.surf/"
+featured: false
+category:
+  - "browser-assistants"
+  - "knowledge-management"
+  - "research-tools"
+tags:
+  - "desktop-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/deta.surf.ico"
+markdown: "## Overview\n\nDeta Surf is a browser with built-in AI that understands your context, helping manage files and organize your digital life.\n\n## Links\n\n- Website: <https://deta.surf/>\n\nListed under Browser Assistants & Extensions, Knowledge Bases, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

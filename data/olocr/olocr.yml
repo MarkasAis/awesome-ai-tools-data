@@ -1,0 +1,13 @@
+name: "OLOCR"
+description: "OLOCR is a free browser-based OCR service that pulls out the text and tables in PDFs and pictures and exports them to Excel, Word or plain text, with no install."
+source_url: "https://olocr.com/"
+featured: false
+category:
+  - "ocr"
+  - "document-extraction"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/olocr.com.ico"
+markdown: "## Overview\n\nOLOCR is a free browser-based OCR service that pulls out the text and tables in PDFs and pictures and exports them to Excel, Word or plain text, with no install.\n\n## Links\n\n- Website: <https://olocr.com/>\n\nListed under OCR, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

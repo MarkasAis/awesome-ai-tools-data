@@ -1,0 +1,13 @@
+name: "Context Engine"
+description: "Context Engine is a single memory shared by AI agents and teammates: tools such as Claude, ChatGPT and Cursor add to it while working, and people read, query and upload files."
+source_url: "https://contextengine.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "team-collaboration"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/contextengine.com.ico"
+markdown: "## Overview\n\nContext Engine is a single memory shared by AI agents and teammates: tools such as Claude, ChatGPT and Cursor add to it while working, and people read, query and upload files.\n\n## Links\n\n- Website: <https://contextengine.com/>\n\nListed under Knowledge Bases, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

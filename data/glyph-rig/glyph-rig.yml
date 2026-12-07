@@ -1,0 +1,13 @@
+name: "Glyph Rig"
+description: "Glyph Rig is a zsh CLI that tags each Claude Code, Codex or Antigravity run with your chosen label, plus project, machine and start time, and reports remaining quota."
+source_url: "https://github.com/fru-dev3/glyph"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGlyph Rig is a zsh CLI that tags each Claude Code, Codex or Antigravity run with your chosen label, plus project, machine and start time, and reports remaining quota.\n\n## Links\n\n- Repository: <https://github.com/fru-dev3/glyph>\n\nLicense: MIT.\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

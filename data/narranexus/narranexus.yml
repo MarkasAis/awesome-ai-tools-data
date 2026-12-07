@@ -1,0 +1,13 @@
+name: "NarraNexus"
+description: "NarraNexus is a workspace with a ready-made team of AI agents that remember context, collaborate and use tools, including multi-agent coding workflows."
+source_url: "https://github.com/NetMindAI-Open/NarraNexus"
+featured: false
+category:
+  - "agent-builders"
+  - "code-assistants"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nNarraNexus is a workspace with a ready-made team of AI agents that remember context, collaborate and use tools, including multi-agent coding workflows.\n\n## Links\n\n- Repository: <https://github.com/NetMindAI-Open/NarraNexus>\n\nLicense: Apache-2.0.\n\nListed under Agent Builders & Frameworks, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

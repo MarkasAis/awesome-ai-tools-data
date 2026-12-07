@@ -1,0 +1,12 @@
+name: "LogicBalls"
+description: "LogicBalls is an AI writing tool for many kinds of content that asks clarifying questions before drafting, to avoid guessing and invented sources."
+source_url: "https://logicballs.com/"
+featured: false
+category:
+  - "content-generators"
+  - "writing-assistants"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/logicballs.com.ico"
+markdown: "## Overview\n\nLogicBalls is an AI writing tool for many kinds of content that asks clarifying questions before drafting, to avoid guessing and invented sources.\n\n## Links\n\n- Website: <https://logicballs.com/>\n\nListed under Content Generators, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

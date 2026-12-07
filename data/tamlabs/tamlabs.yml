@@ -1,0 +1,14 @@
+name: "TamLabs"
+description: "TamLabs builds teams of agents for complicated work, including an editor inside Microsoft Word that applies edits requested in chat, keeps formatting and previews each change."
+source_url: "https://tamlabs.ai/"
+featured: false
+category:
+  - "document-assistants"
+  - "writing-assistants"
+  - "agent-builders"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/tamlabs.ai.ico"
+markdown: "## Overview\n\nTamLabs builds teams of agents for complicated work, including an editor inside Microsoft Word that applies edits requested in chat, keeps formatting and previews each change.\n\n## Links\n\n- Website: <https://tamlabs.ai/>\n\nListed under Document Assistants, Writing Assistants, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

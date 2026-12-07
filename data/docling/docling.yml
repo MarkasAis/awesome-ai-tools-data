@@ -1,0 +1,12 @@
+name: "Docling"
+description: "Open-source document parsing framework from IBM with 97.9% accuracy in complex table extraction and excellent text fidelity. Self-hostable solution for converting PDFs, spreadsheets, and scanned images into structured data for RAG pipelines."
+source_url: "https://github.com/docling-project/docling"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nDocling is an open-source framework for parsing documents into structured data, developed by IBM. It excels at complex table extraction and provides self-hosting capabilities for privacy-sensitive applications.\r\n\r\n## Features\r\n\r\n- **High Accuracy**: 97.9% accuracy in complex table extraction\r\n- **Excellent Text Fidelity**: Preserves document structure and formatting\r\n- **Self-Hostable**: Run entirely on-premises without API charges\r\n- **Multiple Formats**: Handles PDFs, spreadsheets, scanned images\r\n- **Complex Layouts**: Handles multi-column and nested structures\r\n- **Multimodal**: Processes both text and images\r\n- **Open Source**: Free to use and modify\r\n\r\n## Performance\r\n\r\nComprehensive evaluation reveals Docling as the superior framework for extracting structured data from sustainability reports. Achieves 100% accuracy on simple tables and 97.9% on complex structures. Processing time is 17+ seconds for complex documents but provides better accuracy than alternatives.\r\n\r\n## Use Cases\r\n\r\n- Enterprise RAG pipelines requiring privacy\r\n- Complex document processing (financial reports, research papers)\r\n- Applications with sensitive data\r\n- On-premises AI deployments\r\n- Organizations wanting to avoid per-page API charges\r\n\r\n## Comparison\r\n\r\n- **vs LlamaParse**: Slower but more accurate, self-hostable\r\n- **vs Unstructured**: Better on complex tables, slower processing\r\n\r\n## Integration\r\n\r\nWorks with LangChain, LlamaIndex, and can be integrated with IBM watsonx.data and Granite models.\r\n\r\n## Pricing\r\n\r\nFree and open-source. No per-page charges.\n"
+updated_at: "2026-12-07 19:52"

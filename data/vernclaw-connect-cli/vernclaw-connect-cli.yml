@@ -1,0 +1,15 @@
+name: "Vernclaw Connect CLI"
+description: "Vernclaw supplies ready-made plugins and connectors for OpenClaw that handle SEO data, social media reading and content creation, billed by credits with audit logs and permission settings."
+source_url: "https://vernclaw.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-infrastructure"
+tags:
+  - "cli"
+  - "plugin"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/vernclaw.com.ico"
+markdown: "## Overview\n\nVernclaw supplies ready-made plugins and connectors for OpenClaw that handle SEO data, social media reading and content creation, billed by credits with audit logs and permission settings.\n\n## Links\n\n- Website: <https://vernclaw.com/>\n\nListed under Developer Tools, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

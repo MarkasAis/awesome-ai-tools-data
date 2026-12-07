@@ -1,0 +1,14 @@
+name: "Lovino"
+description: "Formerly LensGo, Lovino makes AI images and video from text or pictures with 45+ models, offering 3 free credits a day and no card required."
+source_url: "https://lovino.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "image-generators"
+  - "video-to-video"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/lovino.ai.ico"
+markdown: "## Overview\n\nFormerly LensGo, Lovino makes AI images and video from text or pictures with 45+ models, offering 3 free credits a day and no card required.\n\n## Links\n\n- Website: <https://lovino.ai/>\n\nListed under AI Video Generators, AI Image Generators, Video to Video.\n"
+updated_at: "2026-12-07 19:52"

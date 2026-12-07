@@ -1,0 +1,15 @@
+name: "TRTC (Tencent Real-Time Communication)"
+description: "Tencent RTC gives developers APIs for live voice, video, chat and streaming plus conversational AI agents, designed for under 300 ms latency."
+source_url: "https://trtc.io/"
+featured: false
+category:
+  - "developer-tools"
+  - "voice-assistants"
+  - "agent-infrastructure"
+tags:
+  - "api"
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/trtc.io.ico"
+markdown: "## Overview\n\nTencent RTC gives developers APIs for live voice, video, chat and streaming plus conversational AI agents, designed for under 300 ms latency.\n\n## Links\n\n- Website: <https://trtc.io/>\n\nListed under Developer Tools, Voice Assistants & Voice Agents, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

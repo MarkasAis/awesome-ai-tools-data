@@ -1,0 +1,12 @@
+name: "Overcut"
+description: "Overcut runs agent workflows across Git, ticketing and Slack to work through engineering backlogs and pull requests, and the system learns from its own results."
+source_url: "https://overcut.ai/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/overcut.ai.ico"
+markdown: "## Overview\n\nOvercut runs agent workflows across Git, ticketing and Slack to work through engineering backlogs and pull requests, and the system learns from its own results.\n\n## Links\n\n- Website: <https://overcut.ai/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

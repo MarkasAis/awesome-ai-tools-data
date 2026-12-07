@@ -1,0 +1,13 @@
+name: "AIPM"
+description: "AIPM is an open-source registry with a CLI where developers find, publish and install reusable skills for Cursor, Codex and Claude Code, each added by a single command."
+source_url: "https://www.aipm-registry.com/"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/aipm-registry.com.ico"
+markdown: "## Overview\n\nAIPM is an open-source registry with a CLI where developers find, publish and install reusable skills for Cursor, Codex and Claude Code, each added by a single command.\n\n## Links\n\n- Website: <https://www.aipm-registry.com/>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

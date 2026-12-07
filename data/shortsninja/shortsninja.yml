@@ -1,0 +1,13 @@
+name: "ShortsNinja"
+description: "Automates faceless short videos for TikTok and YouTube, so creators can produce channel content without appearing on camera."
+source_url: "https://shortsninja.com/"
+featured: false
+category:
+  - "text-to-video"
+  - "short-clips"
+  - "social-media"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/shortsninja.com.ico"
+markdown: "## Overview\n\nAutomates faceless short videos for TikTok and YouTube, so creators can produce channel content without appearing on camera.\n\n## Links\n\n- Website: <https://shortsninja.com/>\n\nListed under Text to Video, Short Clips & Repurposing, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

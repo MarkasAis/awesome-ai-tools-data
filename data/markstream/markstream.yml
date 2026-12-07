@@ -1,0 +1,12 @@
+name: "Markstream"
+description: "Markstream provides MIT-licensed renderers that display Markdown as it streams in AI apps, available for Angular, Svelte, Solid, React and Vue, with Mermaid, KaTeX, server-side rendering and virtualized history lists."
+source_url: "https://github.com/Simon-He95/markstream-vue"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMarkstream provides MIT-licensed renderers that display Markdown as it streams in AI apps, available for Angular, Svelte, Solid, React and Vue, with Mermaid, KaTeX, server-side rendering and virtualized history lists.\n\n## Links\n\n- Repository: <https://github.com/Simon-He95/markstream-vue>\n\nLicense: MIT.\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

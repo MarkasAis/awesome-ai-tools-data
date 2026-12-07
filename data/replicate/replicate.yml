@@ -1,0 +1,15 @@
+name: "Replicate"
+description: "Serverless GPU platform for running machine learning models via API. Enables developers to deploy and scale inference without managing infrastructure. Pricing is freemium with paid usage."
+source_url: "https://replicate.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "devops-cloud"
+  - "image-generators"
+tags:
+  - "free-plan"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/replicate.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://replicate.com/>\n"
+updated_at: "2026-12-07 19:52"

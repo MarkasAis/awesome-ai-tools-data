@@ -1,0 +1,12 @@
+name: "PR-Agent"
+description: "PR-Agent is an open-source tool that reviews pull requests automatically, giving feedback and suggestions on the changes."
+source_url: "https://github.com/The-PR-Agent/pr-agent"
+featured: false
+category:
+  - "code-review"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPR-Agent is an open-source tool that reviews pull requests automatically, giving feedback and suggestions on the changes.\n\n## Links\n\n- Repository: <https://github.com/The-PR-Agent/pr-agent>\n\nLicense: MIT.\n\nListed under Code Review.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "ExplainaBoard"
+description: "A Python tool for NLP model explainability, created by Carnegie Mellon University, part of the Interpretability/Explicability subsection."
+source_url: "https://github.com/neulab/ExplainaBoard"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nExplainaBoard is a Python tool for NLP model explainability. Part of the Interpretability/Explicability subsection.\r\n\r\n## Language\r\n\r\nPython\r\n\r\n## License\r\n\r\nOpen source\r\n\r\n## Creator\r\n\r\nCarnegie Mellon University\r\n\r\n## Repository\r\n\r\nhttps://github.com/neulab/ExplainaBoard\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Datarails"
+description: "Datarails is an AI finance platform that combines financial and operational data while keeping existing Excel models, so finance teams can trust AI outputs."
+source_url: "https://datarails.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "spreadsheets"
+  - "accounting"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/datarails.com.ico"
+markdown: "## Overview\n\nDatarails is an AI finance platform that combines financial and operational data while keeping existing Excel models, so finance teams can trust AI outputs.\n\n## Links\n\n- Website: <https://datarails.com/>\n\nListed under Data Analysis & BI, Spreadsheets, Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

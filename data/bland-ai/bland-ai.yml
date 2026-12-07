@@ -1,0 +1,14 @@
+name: "Bland AI"
+description: "Bland AI offers an API for building AI phone agents that can handle inbound and outbound calls with sub-second latency. It is aimed at developers automating phone-based workflows. Pricing is per-minute with a free trial."
+source_url: "https://bland.ai/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+  - "text-to-speech"
+tags:
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/bland.ai.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://bland.ai/>\n"
+updated_at: "2026-12-07 19:52"

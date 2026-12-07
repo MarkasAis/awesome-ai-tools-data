@@ -1,0 +1,12 @@
+name: "Bunting Labs"
+description: "Bunting Labs converts map PDFs such as plan sets and utility maps into GIS-ready data by georectifying, vectorizing and extracting metadata automatically."
+source_url: "https://buntinglabs.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "image-recognition"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/buntinglabs.com.ico"
+markdown: "## Overview\n\nBunting Labs converts map PDFs such as plan sets and utility maps into GIS-ready data by georectifying, vectorizing and extracting metadata automatically.\n\n## Links\n\n- Website: <https://buntinglabs.com/>\n\nListed under Document Extraction, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

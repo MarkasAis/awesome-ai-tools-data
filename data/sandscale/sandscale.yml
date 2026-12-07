@@ -1,0 +1,14 @@
+name: "Sandscale"
+description: "Sandscale runs every coding agent task in a separate cloud microVM, supporting Cursor, Codex and Claude Code over MCP and offering a TypeScript SDK; one monthly plan covers isolated sandboxes, workspaces and machines for builds."
+source_url: "https://sandscale.dev/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "devops-cloud"
+tags:
+  - "api"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/sandscale.dev.ico"
+markdown: "## Overview\n\nSandscale runs every coding agent task in a separate cloud microVM, supporting Cursor, Codex and Claude Code over MCP and offering a TypeScript SDK; one monthly plan covers isolated sandboxes, workspaces and machines for builds.\n\n## Links\n\n- Website: <https://sandscale.dev/>\n\nListed under Agent Infrastructure, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

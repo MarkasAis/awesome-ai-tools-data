@@ -1,0 +1,12 @@
+name: "Wopee.io"
+description: "Wopee.io takes a pasted web app URL, and its agents generate test cases, execute them across browsers and fix them themselves when the UI changes; it also does visual regression testing."
+source_url: "https://wopee.io/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "free-trial"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/wopee.io.ico"
+markdown: "## Overview\n\nWopee.io takes a pasted web app URL, and its agents generate test cases, execute them across browsers and fix them themselves when the UI changes; it also does visual regression testing.\n\n## Links\n\n- Website: <https://wopee.io/>\n\nListed under Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

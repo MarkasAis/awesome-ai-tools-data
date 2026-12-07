@@ -1,0 +1,13 @@
+name: "LuxReal"
+description: "LuxReal is a studio for producing ads and short dramas, using 3D spatial understanding to keep characters, scenes and props consistent, from reading the script to exporting."
+source_url: "https://luxreal.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "ugc-ad-videos"
+  - "3d-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/luxreal.ai.ico"
+markdown: "## Overview\n\nLuxReal is a studio for producing ads and short dramas, using 3D spatial understanding to keep characters, scenes and props consistent, from reading the script to exporting.\n\n## Links\n\n- Website: <https://luxreal.ai/>\n\nListed under AI Video Generators, UGC & Ad Videos, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

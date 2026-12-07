@@ -1,0 +1,12 @@
+name: "PopHop"
+description: "PopHop is a community platform where members can sell, teach and earn, combining chat, courses, feeds, job listings, payments and analytics."
+source_url: "https://pophop.chat/"
+featured: false
+category:
+  - "team-collaboration"
+  - "courses-tutorials"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/pophop.chat.ico"
+markdown: "## Overview\n\nPopHop is a community platform where members can sell, teach and earn, combining chat, courses, feeds, job listings, payments and analytics.\n\n## Links\n\n- Website: <https://pophop.chat/>\n\nListed under Team Collaboration, Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

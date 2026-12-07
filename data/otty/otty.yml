@@ -1,0 +1,13 @@
+name: "Otty"
+description: "Native terminal app for developers who care about how typing feels, GPU-accelerated and made to work smoothly with coding agents."
+source_url: "https://otty.sh/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/otty.sh.ico"
+markdown: "## Overview\n\nNative terminal app for developers who care about how typing feels, GPU-accelerated and made to work smoothly with coding agents.\n\n## Links\n\n- Website: <https://otty.sh/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

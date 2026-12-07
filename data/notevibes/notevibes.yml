@@ -1,0 +1,15 @@
+name: "Notevibes"
+description: "Notevibes produces spoken narration, audiobooks, podcasts and songs from a catalog of 2,600+ voices or your clone, in 130+ languages, with an AI producer doing the work."
+source_url: "https://notevibes.com/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-cloning"
+  - "podcast-tools"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/notevibes.com.ico"
+markdown: "## Overview\n\nNotevibes produces spoken narration, audiobooks, podcasts and songs from a catalog of 2,600+ voices or your clone, in 130+ languages, with an AI producer doing the work.\n\n## Links\n\n- Website: <https://notevibes.com/>\n\nListed under Text to Speech, Voice Cloning, Podcast Tools.\n"
+updated_at: "2026-12-07 19:52"

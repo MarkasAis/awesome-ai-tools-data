@@ -1,0 +1,12 @@
+name: "YDB"
+description: "YDB is an open-source distributed SQL database with vector search capabilities under Apache License 2.0. It supports high-performance vector similarity search for AI and machine learning applications."
+source_url: "https://ydb.tech/"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ydb.tech.ico"
+markdown: "# YDB\r\n\r\nYDB is an open-source distributed SQL database with vector search capabilities under Apache License 2.0. It supports high-performance vector similarity search for AI and machine learning applications.\r\n\r\n[https://ydb.tech/](https://ydb.tech/)\n"
+updated_at: "2026-12-07 19:52"

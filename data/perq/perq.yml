@@ -1,0 +1,13 @@
+name: "PERQ"
+description: "PERQ is a marketing platform for multifamily housing that turns paid search and websites into qualified leads and signed leases, with automated lead follow-up."
+source_url: "https://perq.com/"
+featured: false
+category:
+  - "lead-generation"
+  - "advertising"
+  - "crm"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/perq.com.ico"
+markdown: "## Overview\n\nPERQ is a marketing platform for multifamily housing that turns paid search and websites into qualified leads and signed leases, with automated lead follow-up.\n\n## Links\n\n- Website: <https://perq.com/>\n\nListed under Lead Generation, Advertising, CRM.\n"
+updated_at: "2026-12-07 19:52"

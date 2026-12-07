@@ -1,0 +1,12 @@
+name: "Replicant"
+description: "Replicant builds AI-powered voice agents for contact center automation, handling tier-1 customer service calls across industries. It integrates with major CCaaS platforms. Custom enterprise pricing."
+source_url: "https://replicant.com/"
+featured: false
+category:
+  - "voice-assistants"
+tags:
+  - "enterprise"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/replicant.com.ico"
+markdown: "## Pricing\r\n\r\nEnterprise.\r\n\r\n## Links\r\n\r\n- Website: <https://replicant.ai/>\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "FinalBit"
+description: "FinalBit is an AI filmmaking platform for writing scripts, generating coverage, building storyboards, planning budgets, scheduling shoots and making pitch decks."
+source_url: "https://www.finalbitai.com/"
+featured: false
+category:
+  - "script-writing"
+  - "creative-writing"
+  - "video-generators"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/finalbitai.com.ico"
+markdown: "## Overview\n\nFinalBit is an AI filmmaking platform for writing scripts, generating coverage, building storyboards, planning budgets, scheduling shoots and making pitch decks.\n\n## Links\n\n- Website: <https://www.finalbitai.com/>\n\nListed under Script Writing, Story & Book Writing, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

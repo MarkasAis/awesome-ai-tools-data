@@ -1,0 +1,15 @@
+name: "Teameet"
+description: "Teameet hosts free, unlimited video meetings with live translation, captions, screen sharing, cloud recording and transcription for teams and families."
+source_url: "https://teameet.cc/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "voice-translation"
+  - "team-collaboration"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/teameet.cc.ico"
+markdown: "## Overview\n\nTeameet hosts free, unlimited video meetings with live translation, captions, screen sharing, cloud recording and transcription for teams and families.\n\n## Links\n\n- Website: <https://teameet.cc/>\n\nListed under Meeting Assistants, Voice Translation, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

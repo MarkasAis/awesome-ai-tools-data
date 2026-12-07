@@ -1,0 +1,12 @@
+name: "nomic-embed-text-v2-moe"
+description: "Multilingual MoE text embedding model excelling at multilingual retrieval with SoTA performance compared to ~300M parameter models, supporting ~100 languages with Matryoshka Embeddings trained on 1.6B pairs."
+source_url: "https://ollama.com/library/nomic-embed-text-v2-moe"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ollama.com.ico"
+markdown: "## Overview\r\n\r\nnomic-embed-text-v2-moe is a multilingual MoE (Mixture of Experts) text embedding model that excels at multilingual retrieval. It offers high performance with state-of-the-art multilingual performance compared to ~300M parameter models.\r\n\r\n## Key Features\r\n\r\n### Multilingual Support\r\n\r\nSupports approximately 100 languages, providing reliable multilingual, cross-lingual, and code retrieval capabilities.\r\n\r\n### Training\r\n\r\nTrained on over 1.6 billion pairs, ensuring comprehensive coverage across languages and domains.\r\n\r\n### Matryoshka Embeddings\r\n\r\nSupports flexible embedding dimensions through Matryoshka Embeddings, allowing you to truncate vectors to smaller dimensions without retraining.\r\n\r\n## Performance\r\n\r\nOffers state-of-the-art multilingual performance compared to models with around 300M parameters, making it highly efficient for its size.\r\n\r\n## Local Deployment\r\n\r\nAvailable through Ollama, allowing you to:\r\n- Run the model completely offline\r\n- Ensure complete data privacy\r\n- Eliminate internet dependency for processing documents\r\n- Deploy on your own infrastructure\r\n\r\n## Use Cases\r\n\r\n- Multilingual semantic search\r\n- Cross-lingual information retrieval\r\n- International document processing\r\n- Code search across multiple programming languages\r\n- RAG systems for multilingual content\r\n\r\n## Integration\r\n\r\n- Available through Ollama for easy local deployment\r\n- Compatible with various embedding frameworks\r\n- Can be used with Chroma, Milvus, and other vector databases\r\n\r\n## Pricing\r\n\r\nFree and open-source, runs locally through Ollama.\n"
+updated_at: "2026-12-07 19:52"

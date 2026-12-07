@@ -1,0 +1,12 @@
+name: "Agent Passport System (APS)"
+description: "Open-source governance and delegation layer for x402. Provides cryptographic agent identity, scoped delegation with spending caps, rotation-aware DID verification, and signed receipts with per-condition attestation. Apache 2.0."
+source_url: "https://github.com/agent-passport-system/agent-passport-system"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nAgent Passport System (APS) is an open-source governance and delegation layer for x402 payments.\r\n\r\n## Features\r\n\r\n- Cryptographic agent identity\r\n- Scoped delegation with spending caps\r\n- Rotation-aware DID verification\r\n- Signed receipts with per-condition attestation\r\n\r\n## Pricing\r\n\r\nOpen source, free to use.\r\n\r\n## License\r\n\r\nApache 2.0\r\n\r\n## Repository\r\n\r\nhttps://github.com/aeoess/agent-passport-system\n"
+updated_at: "2026-12-07 19:52"

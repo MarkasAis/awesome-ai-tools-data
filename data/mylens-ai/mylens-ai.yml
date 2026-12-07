@@ -1,0 +1,12 @@
+name: "MyLens AI"
+description: "Converts your source material into interactive graphics and slide decks tailored to each audience, and can present one-to-one in a live session when you can't."
+source_url: "https://mylens.ai/"
+featured: false
+category:
+  - "presentations"
+  - "data-analysis"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/mylens.ai.ico"
+markdown: "## Overview\n\nConverts your source material into interactive graphics and slide decks tailored to each audience, and can present one-to-one in a live session when you can't.\n\n## Links\n\n- Website: <https://mylens.ai/>\n\nListed under Presentation Makers, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

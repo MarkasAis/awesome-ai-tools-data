@@ -1,0 +1,12 @@
+name: "Ophelia"
+description: "Ophelia is a video editing agent for social content. Drop in clips or a product shot, state your goal and receive finished carousels, Reels and TikToks in return."
+source_url: "https://ophelias.ai/"
+featured: false
+category:
+  - "video-editors"
+  - "social-media"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/ophelias.ai.ico"
+markdown: "## Overview\n\nOphelia is a video editing agent for social content. Drop in clips or a product shot, state your goal and receive finished carousels, Reels and TikToks in return.\n\n## Links\n\n- Website: <https://ophelias.ai/>\n\nListed under AI Video Editors, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

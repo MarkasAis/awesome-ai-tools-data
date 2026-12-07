@@ -1,0 +1,12 @@
+name: "Oksuro"
+description: "A collection of over 7,000 curated AI stock images, each shown with the prompt that made it, which you can download or modify further."
+source_url: "https://oksuro.com/"
+featured: false
+category:
+  - "image-generators"
+  - "prompt-tools"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/oksuro.com.ico"
+markdown: "## Overview\n\nA collection of over 7,000 curated AI stock images, each shown with the prompt that made it, which you can download or modify further.\n\n## Links\n\n- Website: <https://oksuro.com/>\n\nListed under AI Image Generators, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

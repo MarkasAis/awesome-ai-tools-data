@@ -1,0 +1,14 @@
+name: "Sprag"
+description: "Sprag is an open-source router on the command line that cuts token spend for Codex and Claude Code by sending test runs and lookups to cheaper models, and it displays the savings in the status line."
+source_url: "https://github.com/rootstudioyaml/sprag"
+featured: false
+category:
+  - "developer-tools"
+  - "llm-gateways"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSprag is an open-source router on the command line that cuts token spend for Codex and Claude Code by sending test runs and lookups to cheaper models, and it displays the savings in the status line.\n\n## Links\n\n- Repository: <https://github.com/rootstudioyaml/sprag>\n\nLicense: Apache-2.0.\n\nListed under Developer Tools, LLM Gateways & Routers.\n"
+updated_at: "2026-12-07 19:52"

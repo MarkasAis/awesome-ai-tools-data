@@ -1,0 +1,12 @@
+name: "Menlo Research"
+description: "Menlo Research makes robots plus the software around them. Asimov, its first project, is an open humanoid sold as a DIY kit with a free digital twin you run in a browser."
+source_url: "https://menlo.ai/"
+featured: false
+category:
+  - "ai-devices-robots"
+tags:
+  - "open-source"
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/menlo.ai.ico"
+markdown: "## Overview\n\nMenlo Research makes robots plus the software around them. Asimov, its first project, is an open humanoid sold as a DIY kit with a free digital twin you run in a browser.\n\n## Links\n\n- Website: <https://menlo.ai/>\n\nListed under AI Devices & Robots.\n"
+updated_at: "2026-12-07 19:52"

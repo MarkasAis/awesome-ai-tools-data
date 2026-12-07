@@ -1,0 +1,14 @@
+name: "AmyMind"
+description: "AmyMind builds mind maps from text, images and documents with AI help, and exports them to PowerPoint, PDF and Word; it is free to use."
+source_url: "https://amymind.com/"
+featured: false
+category:
+  - "mind-maps"
+  - "diagrams-flowcharts"
+  - "knowledge-management"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/amymind.com.ico"
+markdown: "## Overview\n\nAmyMind builds mind maps from text, images and documents with AI help, and exports them to PowerPoint, PDF and Word; it is free to use.\n\n## Links\n\n- Website: <https://amymind.com/>\n\nListed under Mind Maps, Diagrams & Flowcharts, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

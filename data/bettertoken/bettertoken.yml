@@ -1,0 +1,12 @@
+name: "BetterToken"
+description: "An aggregator-type OpenAI- and Anthropic-compatible gateway (chat/completions, responses, messages) for Claude, GPT, Gemini, DeepSeek, Kimi, GLM, MiniMax and Qwen. Prepaid pay-as-you-go pricing. Public pricing JSON at /api/pricing with each model's access-group ratio applied. Card payment accepted."
+source_url: "https://bettertoken.ai/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/bettertoken.ai.ico"
+markdown: "## Overview\r\n\r\nBetterToken is an aggregator-type OpenAI- and Anthropic-compatible gateway for multiple model providers.\r\n\r\n## Features\r\n\r\n- Aggregator-type gateway\r\n- OpenAI- and Anthropic-compatible (chat/completions, responses, messages)\r\n- Models: Claude, GPT, Gemini, DeepSeek, Kimi, GLM, MiniMax and Qwen\r\n- Prepaid pay-as-you-go pricing\r\n- Public pricing JSON at /api/pricing with each model's access-group ratio applied\r\n- Card payment accepted\r\n\r\n## Pricing\r\n\r\nPaid service with prepaid pay-as-you-go pricing. Card payment accepted. Prices change frequently; verify on-site.\r\n\r\n## Deployment\r\n\r\nCloud-hosted aggregator service.\n"
+updated_at: "2026-12-07 19:52"

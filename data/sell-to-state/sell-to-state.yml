@@ -1,0 +1,14 @@
+name: "Sell to State"
+description: "Sell to State collects structured public procurement data on tenders, suppliers and agencies from dozens of countries, with a daily email of new tenders in your sector."
+source_url: "https://selltostate.com/"
+featured: false
+category:
+  - "research-tools"
+  - "lead-generation"
+tags:
+  - "api"
+  - "cli"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/selltostate.com.ico"
+markdown: "## Overview\n\nSell to State collects structured public procurement data on tenders, suppliers and agencies from dozens of countries, with a daily email of new tenders in your sector.\n\n## Links\n\n- Website: <https://selltostate.com/>\n\nListed under Research Tools, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

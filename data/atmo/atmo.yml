@@ -1,0 +1,13 @@
+name: "Atmo"
+description: "Atmo develops weather prediction systems built on AI for national governments, militaries and enterprises that need high-resolution forecasts."
+source_url: "https://atmo.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "ml-platforms"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/atmo.ai.ico"
+markdown: "## Overview\n\nAtmo develops weather prediction systems built on AI for national governments, militaries and enterprises that need high-resolution forecasts.\n\n## Links\n\n- Website: <https://atmo.ai/>\n\nListed under Data Analysis & BI, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

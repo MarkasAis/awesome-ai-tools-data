@@ -1,0 +1,12 @@
+name: "Snapdeck"
+description: "Snapdeck drafts a slide deck from a subject you give it, lets you tweak the slides with AI, and exports the result to PowerPoint or Figma."
+source_url: "https://snapdeck.app/"
+featured: false
+category:
+  - "presentations"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/snapdeck.app.ico"
+markdown: "## Overview\n\nSnapdeck drafts a slide deck from a subject you give it, lets you tweak the slides with AI, and exports the result to PowerPoint or Figma.\n\n## Links\n\n- Website: <https://snapdeck.app/>\n\nListed under Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

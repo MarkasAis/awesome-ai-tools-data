@@ -1,0 +1,13 @@
+name: "Runtime Cloud"
+description: "Runtime Cloud runs AI agents inside isolated Firecracker microVMs, charging only for active CPU time, with pause and wake that preserves memory and SDK compatibility with E2B and Daytona."
+source_url: "https://withruntime.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "devops-cloud"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/withruntime.com.ico"
+markdown: "## Overview\n\nRuntime Cloud runs AI agents inside isolated Firecracker microVMs, charging only for active CPU time, with pause and wake that preserves memory and SDK compatibility with E2B and Daytona.\n\n## Links\n\n- Website: <https://withruntime.com/>\n\nListed under Agent Infrastructure, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "NxCode"
+description: "NxCode builds and publishes an app from a plain description, with a free build plan to review first and paid hosting from $5 a month, no coding needed."
+source_url: "https://nxcode.io/"
+featured: false
+category:
+  - "app-builders"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/nxcode.io.ico"
+markdown: "## Overview\n\nNxCode builds and publishes an app from a plain description, with a free build plan to review first and paid hosting from $5 a month, no coding needed.\n\n## Links\n\n- Website: <https://nxcode.io/>\n\nListed under AI App Builders, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

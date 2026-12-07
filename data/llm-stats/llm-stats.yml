@@ -1,0 +1,11 @@
+name: "LLM Stats"
+description: "LLM Stats ranks more than 300 language models on intelligence, speed and price, with a composite score and separate pricing and speed data for comparison."
+source_url: "https://llm-stats.com/"
+featured: false
+category:
+  - "llms"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/llm-stats.com.ico"
+markdown: "## Overview\n\nLLM Stats ranks more than 300 language models on intelligence, speed and price, with a composite score and separate pricing and speed data for comparison.\n\n## Links\n\n- Website: <https://llm-stats.com/>\n\nListed under Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

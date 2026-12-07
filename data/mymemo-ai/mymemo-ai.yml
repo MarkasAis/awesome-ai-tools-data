@@ -1,0 +1,12 @@
+name: "MyMemo AI"
+description: "MyMemo is a personal second brain where you collect varied content and talk to it through top AI models, so everything becomes searchable."
+source_url: "https://mymemo.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "note-taking"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/mymemo.ai.ico"
+markdown: "## Overview\n\nMyMemo is a personal second brain where you collect varied content and talk to it through top AI models, so everything becomes searchable.\n\n## Links\n\n- Website: <https://mymemo.ai/>\n\nListed under Knowledge Bases, Notes.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Grok AI"
+description: "Grok is xAI's assistant for chatting, making images, writing code and getting current answers pulled from the web and the X platform, on web, iOS and Android."
+source_url: "https://grok.com/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "llms"
+tags:
+  - "mobile-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/grok.com.ico"
+markdown: "## Overview\n\nGrok is xAI's assistant for chatting, making images, writing code and getting current answers pulled from the web and the X platform, on web, iOS and Android.\n\n## Links\n\n- Website: <https://grok.com/>\n\nListed under AI Chatbots, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

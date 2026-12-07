@@ -1,0 +1,12 @@
+name: "Agent Router"
+description: "Gateway built on Envoy Gateway that gives applications one OpenAI-compatible API for hosted models, self-hosted inference, and MCP servers. Formerly Envoy AI Gateway and now an Agentic AI Foundation project. Open source under Apache-2.0, implemented in Go."
+source_url: "https://github.com/theagentrouter/agent-router"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nAgent Router is a gateway built on Envoy Gateway that provides applications with one OpenAI-compatible API for hosted models, self-hosted inference, and MCP servers. It was formerly known as Envoy AI Gateway and is now an Agentic AI Foundation project.\r\n\r\n## Features\r\n\r\n- OpenAI-compatible API for hosted models, self-hosted inference, and MCP servers\r\n- Built on Envoy Gateway\r\n- Routing, failover, keys, budgets, and logging for model traffic\r\n- One API in front of many providers\r\n\r\n## License\r\n\r\nApache-2.0\r\n\r\n## Implementation Language\r\n\r\nGo\r\n\r\n## Repository\r\n\r\nhttps://github.com/theagentrouter/agent-router\n"
+updated_at: "2026-12-07 19:52"

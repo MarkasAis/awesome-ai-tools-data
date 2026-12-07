@@ -1,0 +1,13 @@
+name: "PortraitArt"
+description: "PortraitArt restyles your photos as cartoons, sketches, oil paintings or watercolors using a photo-to-art generator."
+source_url: "https://portraitart.app/"
+featured: false
+category:
+  - "art-generators"
+  - "image-to-image"
+  - "avatar-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/portraitart.app.ico"
+markdown: "## Overview\n\nPortraitArt restyles your photos as cartoons, sketches, oil paintings or watercolors using a photo-to-art generator.\n\n## Links\n\n- Website: <https://portraitart.app/>\n\nListed under AI Art Generators, Image to Image, Avatars & Headshots.\n"
+updated_at: "2026-12-07 19:52"

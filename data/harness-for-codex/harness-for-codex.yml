@@ -1,0 +1,13 @@
+name: "Harness for Codex"
+description: "This language-agnostic repository template sets up steady Codex development workflows, bundling agent instructions, scripts for setup, checks, tests and evals, CI, hooks and docs."
+source_url: "https://github.com/ganimjeong/Harness-for-codex"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThis language-agnostic repository template sets up steady Codex development workflows, bundling agent instructions, scripts for setup, checks, tests and evals, CI, hooks and docs.\n\n## Links\n\n- Repository: <https://github.com/ganimjeong/Harness-for-codex>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

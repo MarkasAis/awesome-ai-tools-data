@@ -1,0 +1,12 @@
+name: "CLIP Interrogator"
+description: "Upload a picture and this Hugging Face Space returns a text prompt that could recreate similar artwork, with likely medium and artist style."
+source_url: "https://huggingface.co/spaces/pharma/CLIP-Interrogator"
+featured: false
+category:
+  - "image-to-prompt"
+  - "prompt-tools"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nUpload a picture and this Hugging Face Space returns a text prompt that could recreate similar artwork, with likely medium and artist style.\n\n## Links\n\n- Website: <https://huggingface.co/spaces/pharma/CLIP-Interrogator>\n\nListed under Image to Prompt, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

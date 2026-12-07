@@ -1,0 +1,13 @@
+name: "Reveals"
+description: "Upload a single product photo, pick a preset such as smoke or glitter, and get an eye-catching product video in minutes."
+source_url: "https://reveals.app/"
+featured: false
+category:
+  - "ugc-ad-videos"
+  - "image-to-video"
+  - "ecommerce"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/reveals.app.ico"
+markdown: "## Overview\n\nUpload a single product photo, pick a preset such as smoke or glitter, and get an eye-catching product video in minutes.\n\n## Links\n\n- Website: <https://reveals.app/>\n\nListed under UGC & Ad Videos, Image to Video, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

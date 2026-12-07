@@ -1,0 +1,12 @@
+name: "Helly"
+description: "Assistant that follows your work across apps, records what you did and why, and quietly handles upcoming follow-up steps without being asked."
+source_url: "https://gethelly.com/"
+featured: false
+category:
+  - "personal-assistants"
+  - "productivity-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/gethelly.com.ico"
+markdown: "## Overview\n\nAssistant that follows your work across apps, records what you did and why, and quietly handles upcoming follow-up steps without being asked.\n\n## Links\n\n- Website: <https://gethelly.com/>\n\nListed under Personal Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

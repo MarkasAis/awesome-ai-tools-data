@@ -1,0 +1,14 @@
+name: "Talo AI"
+description: "Talo translates speech live during video calls, so participants speaking different languages can talk to each other directly."
+source_url: "https://taloai.com/"
+featured: false
+category:
+  - "voice-translation"
+  - "translation"
+  - "meeting-assistants"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/taloai.com.ico"
+markdown: "## Overview\n\nTalo translates speech live during video calls, so participants speaking different languages can talk to each other directly.\n\n## Links\n\n- Website: <https://taloai.com/>\n\nListed under Voice Translation, Translation, Meeting Assistants.\n"
+updated_at: "2026-12-07 19:52"

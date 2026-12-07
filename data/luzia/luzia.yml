@@ -1,0 +1,14 @@
+name: "Luzia"
+description: "Luzia is a free AI helper reachable through its app or WhatsApp, which can write text, translate, answer your questions and create images."
+source_url: "https://luzia.com/"
+featured: false
+category:
+  - "personal-assistants"
+  - "ai-chatbots"
+tags:
+  - "mobile-app"
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/luzia.com.ico"
+markdown: "## Overview\n\nLuzia is a free AI helper reachable through its app or WhatsApp, which can write text, translate, answer your questions and create images.\n\n## Links\n\n- Website: <https://luzia.com/>\n\nListed under Personal Assistants, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

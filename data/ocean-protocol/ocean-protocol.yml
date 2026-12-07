@@ -1,0 +1,14 @@
+name: "Ocean Protocol"
+description: "Ocean Protocol is a tokenized marketplace where owners can monetize AI models and data while keeping the underlying data private."
+source_url: "https://oceanprotocol.com/"
+featured: false
+category:
+  - "ml-platforms"
+  - "model-apis-hosting"
+  - "data-analysis"
+tags:
+  - "privacy-focused"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/oceanprotocol.com.ico"
+markdown: "## Overview\n\nOcean Protocol is a tokenized marketplace where owners can monetize AI models and data while keeping the underlying data private.\n\n## Links\n\n- Website: <https://oceanprotocol.com/>\n\nListed under ML Platforms & Training, Model APIs & Hosting, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

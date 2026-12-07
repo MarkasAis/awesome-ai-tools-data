@@ -1,0 +1,12 @@
+name: "ruvllm-wasm"
+description: "Browser-based LLM inference using WebGPU for RuVector ecosystem, enabling lightweight AI model execution in WASM environments."
+source_url: "https://crates.io/crates/ruvllm-wasm"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nWASM module for LLM inference in browsers with WebGPU acceleration.\r\n\r\n## Features\r\n\r\n- LLM inference in browser/edge\r\n- WebGPU support\r\n- Integration with RuVector\r\n\r\n## Pricing\r\n\r\nOpen-source, free.\n"
+updated_at: "2026-12-07 19:52"

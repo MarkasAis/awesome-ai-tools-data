@@ -1,0 +1,14 @@
+name: "RedactAI"
+description: "RedactAI is a free LinkedIn post generator that writes posts matching your own writing style and professional background."
+source_url: "https://redactai.io/"
+featured: false
+category:
+  - "linkedin-tools"
+  - "content-generators"
+  - "social-media"
+tags:
+  - "free-plan"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/redactai.io.ico"
+markdown: "## Overview\n\nRedactAI is a free LinkedIn post generator that writes posts matching your own writing style and professional background.\n\n## Links\n\n- Website: <https://redactai.io/>\n\nListed under LinkedIn Tools, Content Generators, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

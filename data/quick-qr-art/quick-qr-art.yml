@@ -1,0 +1,12 @@
+name: "Quick QR Art"
+description: "Turns an ordinary QR code into a decorative piece of AI artwork that still scans correctly."
+source_url: "https://quickqr.art/"
+featured: false
+category:
+  - "art-generators"
+  - "graphic-design"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/quickqr.art.ico"
+markdown: "## Overview\n\nTurns an ordinary QR code into a decorative piece of AI artwork that still scans correctly.\n\n## Links\n\n- Website: <https://quickqr.art/>\n\nListed under AI Art Generators, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

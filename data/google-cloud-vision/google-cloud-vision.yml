@@ -1,0 +1,13 @@
+name: "Google Cloud Vision"
+description: "Google Cloud Vision offers pre-trained APIs for building computer vision apps, applying image recognition to pull useful information out of pictures and video footage."
+source_url: "https://cloud.google.com/vision"
+featured: false
+category:
+  - "image-recognition"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/cloud.google.com.ico"
+markdown: "## Overview\n\nGoogle Cloud Vision offers pre-trained APIs for building computer vision apps, applying image recognition to pull useful information out of pictures and video footage.\n\n## Links\n\n- Website: <https://cloud.google.com/vision>\n\nListed under Image Recognition & Vision, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

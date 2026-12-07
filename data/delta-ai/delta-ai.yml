@@ -1,0 +1,12 @@
+name: "Delta AI"
+description: "Delta AI designs the backend before any code exists, mapping out service boundaries, domains and contracts, then drafts a spec for each service and opens PRs in your GitHub organization that implement it."
+source_url: "https://app.delta-ai.dev/"
+featured: false
+category:
+  - "app-builders"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/app.delta-ai.dev.ico"
+markdown: "## Overview\n\nDelta AI designs the backend before any code exists, mapping out service boundaries, domains and contracts, then drafts a spec for each service and opens PRs in your GitHub organization that implement it.\n\n## Links\n\n- Website: <https://app.delta-ai.dev/>\n\nListed under AI App Builders, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

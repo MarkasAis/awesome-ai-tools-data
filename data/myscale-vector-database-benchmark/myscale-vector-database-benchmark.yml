@@ -1,0 +1,11 @@
+name: "MyScale Vector Database Benchmark"
+description: "Benchmark framework and results from MyScale for comparing vector database and ANN index performance using large‑scale datasets and common query workloads relevant to AI applications."
+source_url: "https://myscale.github.io/benchmark"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/myscale.github.io.ico"
+markdown: "# MyScale Vector Database Benchmark\r\n\r\nBenchmark framework and results from MyScale for comparing vector database and ANN index performance using large‑scale datasets and common query workloads relevant to AI applications.\r\n\r\n[https://myscale.github.io/benchmark/#/benchmark](https://myscale.github.io/benchmark/#/benchmark)\n"
+updated_at: "2026-12-07 19:52"

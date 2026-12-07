@@ -1,0 +1,13 @@
+name: "Questera AI"
+description: "Questera deploys AI agents that monitor customer signals as they happen, decide what to do next and take action on every channel to lift revenue."
+source_url: "https://questera.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "marketing-analytics"
+  - "advertising"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/questera.ai.ico"
+markdown: "## Overview\n\nQuestera deploys AI agents that monitor customer signals as they happen, decide what to do next and take action on every channel to lift revenue.\n\n## Links\n\n- Website: <https://questera.ai/>\n\nListed under Agent Builders & Frameworks, Marketing Analytics, Advertising.\n"
+updated_at: "2026-12-07 19:52"

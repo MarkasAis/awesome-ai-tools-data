@@ -1,0 +1,11 @@
+name: "Trint"
+description: "Trint transcribes spoken words from video and audio files into text. It offers accurate transcriptions, a user-friendly interface, integration capabilities, and real-time collaboration for editorial and media teams."
+source_url: "https://trint.com/"
+featured: false
+category:
+  - "transcription"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/trint.com.ico"
+markdown: "## Overview\r\n\r\nTrint is an automated transcription platform that converts spoken words from video and audio files into searchable, editable text. It is widely used by journalists, media organizations, and content creators.\r\n\r\n## Key Features\r\n\r\n- Accurate Transcriptions - speech-to-text conversion for audio and video\r\n- User-Friendly Interface - easy-to-use editor for reviewing transcripts\r\n- Integration Capabilities - connects with publishing and editing workflows\r\n- Real-Time Collaboration - multiple users can work on transcripts together\r\n\r\n## Pricing Model\r\n\r\nPaid service with subscription plans for individuals and teams.\n"
+updated_at: "2026-12-07 19:52"

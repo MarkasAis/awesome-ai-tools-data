@@ -1,0 +1,11 @@
+name: "Gemini"
+description: "Gemini is Google DeepMind's family of multimodal models, which includes a Deep Think mode for harder reasoning problems."
+source_url: "https://deepmind.google/gemini"
+featured: false
+category:
+  - "llms"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/deepmind.google.ico"
+markdown: "## Overview\n\nGemini is Google DeepMind's family of multimodal models, which includes a Deep Think mode for harder reasoning problems.\n\n## Links\n\n- Website: <https://deepmind.google/gemini>\n\nListed under Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

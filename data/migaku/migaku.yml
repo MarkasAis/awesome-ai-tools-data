@@ -1,0 +1,13 @@
+name: "Migaku"
+description: "Migaku helps people learn a language by reading and watching shows and videos from YouTube, Netflix and other platforms."
+source_url: "https://migaku.com/"
+featured: false
+category:
+  - "language-learning"
+  - "ocr"
+  - "captions-subtitles"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/migaku.com.ico"
+markdown: "## Overview\n\nMigaku helps people learn a language by reading and watching shows and videos from YouTube, Netflix and other platforms.\n\n## Links\n\n- Website: <https://migaku.com/>\n\nListed under Language Learning, OCR, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

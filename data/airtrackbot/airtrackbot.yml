@@ -1,0 +1,12 @@
+name: "AirTrackBot"
+description: "AirTrackBot is a Telegram bot that compares flight fares, sends price alerts and predicts fares so travelers can decide when to book."
+source_url: "https://airtrackbot.com/"
+featured: false
+category:
+  - "travel-planning"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/airtrackbot.com.ico"
+markdown: "## Overview\n\nAirTrackBot is a Telegram bot that compares flight fares, sends price alerts and predicts fares so travelers can decide when to book.\n\n## Links\n\n- Website: <https://airtrackbot.com/>\n\nListed under Travel Planning.\n"
+updated_at: "2026-12-07 19:52"

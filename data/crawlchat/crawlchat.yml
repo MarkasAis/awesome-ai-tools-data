@@ -1,0 +1,13 @@
+name: "CrawlChat"
+description: "CrawlChat builds AI agents on a product's documentation that answer support questions with links to the source pages, on the web, Discord and Slack, and stay grounded in the docs."
+source_url: "https://www.crawlchat.com/"
+featured: false
+category:
+  - "customer-support"
+  - "knowledge-management"
+  - "chatbot-builders"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/crawlchat.com.ico"
+markdown: "## Overview\n\nCrawlChat builds AI agents on a product's documentation that answer support questions with links to the source pages, on the web, Discord and Slack, and stay grounded in the docs.\n\n## Links\n\n- Website: <https://www.crawlchat.com/>\n\nListed under Customer Support, Knowledge Bases, Chatbot Builders.\n"
+updated_at: "2026-12-07 19:52"

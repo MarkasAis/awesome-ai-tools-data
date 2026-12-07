@@ -1,0 +1,13 @@
+name: "魔音工坊"
+description: "Moyin Gongfang is an online dubbing tool that converts text into speech with voices of different genders and accents, for short videos and audiobooks."
+source_url: "https://moyin.com/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-cloning"
+  - "audio-editing"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/moyin.com.ico"
+markdown: "## Overview\n\nMoyin Gongfang is an online dubbing tool that converts text into speech with voices of different genders and accents, for short videos and audiobooks.\n\n## Links\n\n- Website: <https://moyin.com/>\n\nListed under Text to Speech, Voice Cloning, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

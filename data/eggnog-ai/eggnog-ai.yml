@@ -1,0 +1,13 @@
+name: "Eggnog AI"
+description: "Eggnog is a small studio that builds playful AI apps, with a focus on fun and entertainment for everyday users."
+source_url: "https://eggnog.ai/"
+featured: false
+category:
+  - "fun-tools"
+  - "characters-companions"
+tags:
+  - "mobile-app"
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/eggnog.ai.ico"
+markdown: "## Overview\n\nEggnog is a small studio that builds playful AI apps, with a focus on fun and entertainment for everyday users.\n\n## Links\n\n- Website: <https://eggnog.ai/>\n\nListed under Fun Tools, Characters & Companions.\n"
+updated_at: "2026-12-07 19:52"

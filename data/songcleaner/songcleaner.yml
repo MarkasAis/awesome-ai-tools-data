@@ -1,0 +1,13 @@
+name: "SongCleaner"
+description: "SongCleaner detects explicit words in an uploaded song, lets you choose which to mute, and gives back a clean version and an instrumental, free to try without an account."
+source_url: "https://songcleaner.com/"
+featured: false
+category:
+  - "audio-editing"
+  - "speech-to-text"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/songcleaner.com.ico"
+markdown: "## Overview\n\nSongCleaner detects explicit words in an uploaded song, lets you choose which to mute, and gives back a clean version and an instrumental, free to try without an account.\n\n## Links\n\n- Website: <https://songcleaner.com/>\n\nListed under Audio Editing & Enhancement, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

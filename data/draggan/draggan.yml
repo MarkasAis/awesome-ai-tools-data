@@ -1,0 +1,13 @@
+name: "DragGAN"
+description: "DragGAN is the official code for a SIGGRAPH 2023 method that lets you edit images by dragging points to reshape objects on a generated image."
+source_url: "https://github.com/XingangPan/DragGAN"
+featured: false
+category:
+  - "photo-editors"
+  - "image-to-image"
+tags:
+  - "open-source"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDragGAN is the official code for a SIGGRAPH 2023 method that lets you edit images by dragging points to reshape objects on a generated image.\n\n## Links\n\n- Repository: <https://github.com/XingangPan/DragGAN>\n\nListed under AI Photo Editors, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

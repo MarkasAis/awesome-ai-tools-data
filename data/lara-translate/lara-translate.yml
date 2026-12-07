@@ -1,0 +1,14 @@
+name: "Lara Translate"
+description: "Lara translates text, conversations and full documents into more than 200 languages with an AI translator."
+source_url: "https://laratranslate.com/"
+featured: false
+category:
+  - "translation"
+  - "document-assistants"
+tags:
+  - "multilingual"
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/laratranslate.com.ico"
+markdown: "## Overview\n\nLara translates text, conversations and full documents into more than 200 languages with an AI translator.\n\n## Links\n\n- Website: <https://laratranslate.com/>\n\nListed under Translation, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

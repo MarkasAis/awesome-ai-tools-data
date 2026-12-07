@@ -1,0 +1,11 @@
+name: "OnSecurity"
+description: "OnSecurity provides CREST-approved penetration testing for UK businesses across web apps, networks, cloud, mobile and phishing, with AI assisting the testers."
+source_url: "https://onsecurity.io/"
+featured: false
+category:
+  - "ai-security"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/onsecurity.io.ico"
+markdown: "## Overview\n\nOnSecurity provides CREST-approved penetration testing for UK businesses across web apps, networks, cloud, mobile and phishing, with AI assisting the testers.\n\n## Links\n\n- Website: <https://onsecurity.io/>\n\nListed under AI Security.\n"
+updated_at: "2026-12-07 19:52"

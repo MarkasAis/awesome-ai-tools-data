@@ -1,0 +1,12 @@
+name: "ruvector-verified"
+description: "Rust crate for proof-carrying vector operations using lean-agentic dependent types, providing formal verification with ~500ns proofs for secure vector computations in AI systems."
+source_url: "https://crates.io/crates/ruvector-verified"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nProof-carrying vector ops with dependent types.\r\n\r\n## Features\r\n\r\n- ~500ns proofs\r\n- 82-byte attestations\r\n- 3-tier gated proof routing (Reflex <10ns, Standard <1us, Deep <100us)\r\n- FastTermArena O(1) dedup\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

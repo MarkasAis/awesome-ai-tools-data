@@ -1,0 +1,14 @@
+name: "GPT Subtitler"
+description: "GPT Subtitler translates subtitle files into over 100 languages using context-aware language models, and can also transcribe audio or video into captions you review and export."
+source_url: "https://gptsubtitler.com/"
+featured: false
+category:
+  - "translation"
+  - "captions-subtitles"
+  - "transcription"
+tags:
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/gptsubtitler.com.ico"
+markdown: "## Overview\n\nGPT Subtitler translates subtitle files into over 100 languages using context-aware language models, and can also transcribe audio or video into captions you review and export.\n\n## Links\n\n- Website: <https://gptsubtitler.com/>\n\nListed under Translation, Captions & Subtitles, Transcription.\n"
+updated_at: "2026-12-07 19:52"

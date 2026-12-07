@@ -1,0 +1,12 @@
+name: "Google Rich Results Test"
+description: "Free testing tool from Google for validating structured data markup on web pages. Helps verify that schema.org markup is correctly implemented and eligible for rich results in Google Search."
+source_url: "https://search.google.com/test/rich-results"
+featured: false
+category:
+  - "ai-search-visibility"
+tags:
+  - "free-plan"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/search.google.com.ico"
+markdown: "## Overview\r\n\r\nGoogle Rich Results Test is a free tool from Google for testing and validating structured data markup on web pages to ensure eligibility for rich results.\r\n\r\n## Features\r\n\r\n- Structured data validation and testing\r\n- Rich results eligibility checking\r\n- Schema.org markup verification\r\n- Free Google-provided testing tool\r\n\r\n## Pricing\r\n\r\nFree.\n"
+updated_at: "2026-12-07 19:52"

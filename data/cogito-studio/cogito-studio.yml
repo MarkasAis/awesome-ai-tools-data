@@ -1,0 +1,13 @@
+name: "Cogito Studio"
+description: "Cogito Studio is a desktop AI workspace for several operating systems that connects to multiple model providers and MCP tools, with workspace management and local data storage."
+source_url: "https://github.com/CogitoForge-AI/cogito-studio"
+featured: false
+category:
+  - "productivity-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCogito Studio is a desktop AI workspace for several operating systems that connects to multiple model providers and MCP tools, with workspace management and local data storage.\n\n## Links\n\n- Repository: <https://github.com/CogitoForge-AI/cogito-studio>\n\nLicense: MIT.\n\nListed under Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

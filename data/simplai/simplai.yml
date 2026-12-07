@@ -1,0 +1,15 @@
+name: "SimplAI"
+description: "SimplAI is an agent operating system for regulated enterprises to build, run and govern AI agents, deployable on-premises or fully air-gapped."
+source_url: "https://simplai.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "ai-governance"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+  - "self-hosted"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/simplai.ai.ico"
+markdown: "## Overview\n\nSimplAI is an agent operating system for regulated enterprises to build, run and govern AI agents, deployable on-premises or fully air-gapped.\n\n## Links\n\n- Website: <https://simplai.ai/>\n\nListed under Agent Builders & Frameworks, AI Governance & Safety, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

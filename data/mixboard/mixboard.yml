@@ -1,0 +1,13 @@
+name: "Mixboard"
+description: "Mixboard is a Google concepting board where you develop and refine ideas by combining prompts and images into mood boards with AI editing."
+source_url: "https://mixboard.google.com/"
+featured: false
+category:
+  - "design-assistants"
+  - "text-to-image"
+  - "image-to-image"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/mixboard.google.com.ico"
+markdown: "## Overview\n\nMixboard is a Google concepting board where you develop and refine ideas by combining prompts and images into mood boards with AI editing.\n\n## Links\n\n- Website: <https://mixboard.google.com/>\n\nListed under Design Assistants, Text to Image, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

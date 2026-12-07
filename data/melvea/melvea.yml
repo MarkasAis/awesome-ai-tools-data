@@ -1,0 +1,12 @@
+name: "Melvea"
+description: "Melvea is a citation-backed honey intelligence API with structured data on 150+ varieties, each datum traceable to a published source. Includes a variety catalog and flavor recommendations, paid per call in USDC on Base."
+source_url: "https://api.melvea.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/api.melvea.com.ico"
+markdown: "## Overview\r\n\r\nMelvea provides citation-backed honey intelligence with structured varietal data and verifiable research provenance for 150+ honey varieties.\r\n\r\n## Features\r\n\r\n- Structured varietal data for 150+ honey varieties\r\n- Verifiable research provenance (DOI/PMID)\r\n- Variety catalog endpoint\r\n- Per-variety research citations\r\n- Grounded flavor/use recommendations\r\n- Every compositional datum resolvable to a real published source\r\n- $0.02–$0.10 USDC per call on Base\r\n\r\n## Pricing\r\n\r\n- $0.02–$0.10 USDC per call on Base\r\n\r\n## Deployment\r\n\r\nCloud-hosted on Base mainnet via x402 payment rail.\n"
+updated_at: "2026-12-07 19:52"

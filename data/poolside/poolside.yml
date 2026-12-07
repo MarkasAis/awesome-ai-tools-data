@@ -1,0 +1,13 @@
+name: "Poolside"
+description: "Poolside develops foundation models and an assistant platform for software development that companies can run securely inside their own environments."
+source_url: "https://poolside.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "llms"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/poolside.ai.ico"
+markdown: "## Overview\n\nPoolside develops foundation models and an assistant platform for software development that companies can run securely inside their own environments.\n\n## Links\n\n- Website: <https://poolside.ai/>\n\nListed under Code Assistants, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

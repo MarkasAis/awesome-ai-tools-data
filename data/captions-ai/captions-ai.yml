@@ -1,0 +1,13 @@
+name: "Captions AI"
+description: "Captions is a video editor plus AI video generator that takes creators from an idea to a clip ready for sharing, whatever their skill level."
+source_url: "https://captions.ai/"
+featured: false
+category:
+  - "video-editors"
+  - "captions-subtitles"
+  - "video-translation-dubbing"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/captions.ai.ico"
+markdown: "## Overview\n\nCaptions is a video editor plus AI video generator that takes creators from an idea to a clip ready for sharing, whatever their skill level.\n\n## Links\n\n- Website: <https://captions.ai/>\n\nListed under AI Video Editors, Captions & Subtitles, Video Translation & Dubbing.\n"
+updated_at: "2026-12-07 19:52"

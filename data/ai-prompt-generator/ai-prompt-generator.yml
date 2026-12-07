@@ -1,0 +1,12 @@
+name: "AI Prompt Generator"
+description: "Free tool that rewrites a vague idea as a clean, structured prompt, for text models like ChatGPT, Claude and Gemini or image tools like Midjourney, Stable Diffusion and Flux, and for AI video."
+source_url: "https://aipromptgenerator.net/"
+featured: false
+category:
+  - "prompt-tools"
+tags:
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/aipromptgenerator.net.ico"
+markdown: "## Overview\n\nFree tool that rewrites a vague idea as a clean, structured prompt, for text models like ChatGPT, Claude and Gemini or image tools like Midjourney, Stable Diffusion and Flux, and for AI video.\n\n## Links\n\n- Website: <https://aipromptgenerator.net/>\n\nListed under Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

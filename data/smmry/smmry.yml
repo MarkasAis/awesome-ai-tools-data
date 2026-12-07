@@ -1,0 +1,12 @@
+name: "Smmry"
+description: "Smmry is a free text summarizer that condenses long articles, documents and reports into short summaries."
+source_url: "https://smmry.com/"
+featured: false
+category:
+  - "summarizers"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/smmry.com.ico"
+markdown: "## Overview\n\nSmmry is a free text summarizer that condenses long articles, documents and reports into short summaries.\n\n## Links\n\n- Website: <https://smmry.com/>\n\nListed under Summarizers.\n"
+updated_at: "2026-12-07 19:52"

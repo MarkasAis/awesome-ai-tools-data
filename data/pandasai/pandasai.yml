@@ -1,0 +1,14 @@
+name: "PandasAI"
+description: "Ask questions of your data in plain language and get dashboards, charts and automated reports, built on a Python library that connects to many data sources."
+source_url: "https://pandas-ai.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "sql-database"
+  - "charts-infographics"
+tags:
+  - "open-source"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/pandas-ai.com.ico"
+markdown: "## Overview\n\nAsk questions of your data in plain language and get dashboards, charts and automated reports, built on a Python library that connects to many data sources.\n\n## Links\n\n- Website: <https://pandas-ai.com/>\n\nListed under Data Analysis & BI, SQL & Database Assistants, Charts & Infographics.\n"
+updated_at: "2026-12-07 19:52"

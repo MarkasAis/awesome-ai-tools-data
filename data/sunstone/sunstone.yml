@@ -1,0 +1,14 @@
+name: "Sunstone"
+description: "Sunstone is a VS Code extension that builds an index of folders you open, kept on your computer, and lets whichever model you pick in the chat dropdown, Copilot included, search through them."
+source_url: "https://marketplace.visualstudio.com/items?itemName=SunstoneNorth.sunstone"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "plugin"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/marketplace.visualstudio.com.ico"
+markdown: "## Overview\n\nSunstone is a VS Code extension that builds an index of folders you open, kept on your computer, and lets whichever model you pick in the chat dropdown, Copilot included, search through them.\n\n## Links\n\n- Website: <https://marketplace.visualstudio.com/items?itemName=SunstoneNorth.sunstone>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

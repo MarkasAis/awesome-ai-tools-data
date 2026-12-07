@@ -1,0 +1,12 @@
+name: "Artlist"
+description: "Artlist gives video creators licensed music, sound effects and stock footage, along with AI voiceovers and editing tools."
+source_url: "https://artlist.io/"
+featured: false
+category:
+  - "video-editors"
+  - "text-to-speech"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/artlist.io.ico"
+markdown: "## Overview\n\nArtlist gives video creators licensed music, sound effects and stock footage, along with AI voiceovers and editing tools.\n\n## Links\n\n- Website: <https://artlist.io/>\n\nListed under AI Video Editors, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

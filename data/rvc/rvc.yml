@@ -1,0 +1,13 @@
+name: "RVC"
+description: "Retrieval-based Voice Conversion lets you train a voice conversion model with ten minutes or less of voice data, through a web interface."
+source_url: "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI"
+featured: false
+category:
+  - "voice-changers"
+  - "voice-cloning"
+tags:
+  - "open-source"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nRetrieval-based Voice Conversion lets you train a voice conversion model with ten minutes or less of voice data, through a web interface.\n\n## Links\n\n- Repository: <https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI>\n\nLicense: MIT.\n\nListed under Voice Changers, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

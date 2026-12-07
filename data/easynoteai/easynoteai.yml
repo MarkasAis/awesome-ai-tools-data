@@ -1,0 +1,14 @@
+name: "EasyNoteAI"
+description: "EasyNoteAI creates notes from recordings, videos and PDFs, plus outlines, summaries, flashcards, quizzes and chatbots, to support studying."
+source_url: "https://easynoteai.com/"
+featured: false
+category:
+  - "note-taking"
+  - "summarizers"
+  - "quizzes-flashcards"
+tags:
+  - "multilingual"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/easynoteai.com.ico"
+markdown: "## Overview\n\nEasyNoteAI creates notes from recordings, videos and PDFs, plus outlines, summaries, flashcards, quizzes and chatbots, to support studying.\n\n## Links\n\n- Website: <https://easynoteai.com/>\n\nListed under Notes, Summarizers, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

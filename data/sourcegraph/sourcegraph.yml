@@ -1,0 +1,13 @@
+name: "Sourcegraph"
+description: "Sourcegraph gives developers and AI agents context across a whole codebase through code search and intelligence, so AI-written changes are accurate."
+source_url: "https://sourcegraph.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/sourcegraph.com.ico"
+markdown: "## Overview\n\nSourcegraph gives developers and AI agents context across a whole codebase through code search and intelligence, so AI-written changes are accurate.\n\n## Links\n\n- Website: <https://sourcegraph.com/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

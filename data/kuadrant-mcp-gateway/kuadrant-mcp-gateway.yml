@@ -1,0 +1,12 @@
+name: "Kuadrant MCP Gateway"
+description: "Envoy-based gateway that aggregates and routes multiple MCP servers behind one endpoint and uses Istio and Gateway API policy attachment for authentication, authorization, and rate limiting. Open source under Apache-2.0, implemented in Go."
+source_url: "https://github.com/Kuadrant/mcp-gateway"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nKuadrant MCP Gateway is an Envoy-based gateway that aggregates and routes multiple MCP servers behind one endpoint. It uses Istio and Gateway API policy attachment for authentication, authorization, and rate limiting.\r\n\r\n## Features\r\n\r\n- Aggregates and routes multiple MCP servers behind one endpoint\r\n- Envoy-based\r\n- Authentication, authorization, and rate limiting via Istio and Gateway API policy attachment\r\n\r\n## License\r\n\r\nApache-2.0\r\n\r\n## Implementation Language\r\n\r\nGo\r\n\r\n## Repository\r\n\r\nhttps://github.com/Kuadrant/mcp-gateway\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "RAGFlow"
+description: "Open-source RAG engine for LLM apps with deep document parsing, multi-granularity chunking, hybrid retrieval integrating vector stores (e.g., Elasticsearch), and visual workflow builder."
+source_url: "https://ragflow.io/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ragflow.io.ico"
+markdown: "## Overview\r\n\r\nRAGFlow simplifies RAG deployment for LLM apps with end-to-end pipelines from parsing to grounded generation.\r\n\r\n## Key RAG Features\r\n\r\n- **Chunking**: Layout-aware (tables, images), adaptive granularity\r\n- **Retrieval**: Semantic + keyword hybrid, multi-vector\r\n- **Vector Store Integrations**: Elasticsearch, Infinity (native)\r\n- **Reranking**: Multi-strategy fusion, citations\r\n\r\n## Use Cases\r\n\r\n- Complex doc analysis (PDFs, scans)\r\n- RAG chat interfaces\r\n- Enterprise knowledge bases\r\n\r\n## Comparisons\r\n\r\n| Aspect | LangChain | LlamaIndex | RAGFlow |\r\n|--------|-----------|------------|---------|\r\n| Parsing | Basic | Good | Advanced visual docs |\r\n| UI/Workflow | Code-based | Index mgmt | Visual builder |\r\n| Deployment | Flexible | Local/cloud | Self-hosted focus |\r\n\r\n## Pricing\r\n\r\nFree open-source (Apache 2.0).\n"
+updated_at: "2026-12-07 19:52"

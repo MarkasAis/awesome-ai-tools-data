@@ -1,0 +1,14 @@
+name: "LLM Latency Tracker"
+description: "LLM Latency Tracker monitors how fast and how reliably 45 AI inference APIs respond across four regions, and shares results through a free JSON API and MCP server."
+source_url: "https://llmlatency.dev/"
+featured: false
+category:
+  - "llmops-observability"
+  - "developer-tools"
+tags:
+  - "api"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/llmlatency.dev.ico"
+markdown: "## Overview\n\nLLM Latency Tracker monitors how fast and how reliably 45 AI inference APIs respond across four regions, and shares results through a free JSON API and MCP server.\n\n## Links\n\n- Website: <https://llmlatency.dev/>\n\nListed under LLM Ops & Evaluation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

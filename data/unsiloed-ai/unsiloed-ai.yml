@@ -1,0 +1,13 @@
+name: "Unsiloed AI"
+description: "Unsiloed AI extracts content from spreadsheets, PDFs and images and returns it as Markdown or JSON that language models and agents can read, using its own vision models."
+source_url: "https://unsiloed.ai/"
+featured: false
+category:
+  - "document-extraction"
+  - "ocr"
+tags:
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/unsiloed.ai.ico"
+markdown: "## Overview\n\nUnsiloed AI extracts content from spreadsheets, PDFs and images and returns it as Markdown or JSON that language models and agents can read, using its own vision models.\n\n## Links\n\n- Website: <https://unsiloed.ai/>\n\nListed under Document Extraction, OCR.\n"
+updated_at: "2026-12-07 19:52"

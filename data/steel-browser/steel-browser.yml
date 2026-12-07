@@ -1,0 +1,12 @@
+name: "Steel Browser"
+description: "Open-source browser API for AI agents."
+source_url: "https://github.com/steel-dev/steel-browser"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Steel Browser\r\n\r\n## Overview\r\n\r\nSteel Browser is an open-source browser API for AI agents.\r\n\r\n## Features\r\n\r\n- Browser API for AI agents\r\n- Open source\r\n- Headless browser\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

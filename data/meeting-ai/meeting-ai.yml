@@ -1,0 +1,13 @@
+name: "Meeting.ai"
+description: "Ein KI-Notetaker, der Zoom-, Google-Meet- und Teams-Meetings sowie Treffen vor Ort transkribiert und daraus Protokolle und Aufgaben erstellt."
+source_url: "https://meeting.ai/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "recorders-note-takers"
+  - "transcription"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/meeting.ai.ico"
+markdown: "## Overview\n\nEin KI-Notetaker, der Zoom-, Google-Meet- und Teams-Meetings sowie Treffen vor Ort transkribiert und daraus Protokolle und Aufgaben erstellt.\n\n## Links\n\n- Website: <https://meeting.ai/>\n\nListed under Meeting Assistants, Recorders & Note Takers, Transcription.\n"
+updated_at: "2026-12-07 19:52"

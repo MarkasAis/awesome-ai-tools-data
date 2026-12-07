@@ -1,0 +1,12 @@
+name: "Feyn"
+description: "Trains custom models on your own data, keeps them improving in production and runs cheaper inference, leaving you with the model weights."
+source_url: "https://feyn.ai/"
+featured: false
+category:
+  - "ml-platforms"
+  - "model-apis-hosting"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/feyn.ai.ico"
+markdown: "## Overview\n\nTrains custom models on your own data, keeps them improving in production and runs cheaper inference, leaving you with the model weights.\n\n## Links\n\n- Website: <https://feyn.ai/>\n\nListed under ML Platforms & Training, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Jev Chat Assistant"
+description: "Jev helps you handle messages: it reads the conversation, weighs what the other side means and how risky a reply is, then offers draft responses you complete with one tap. Sending stays up to you."
+source_url: "https://github.com/jev-chat/jev-chat-jarvis"
+featured: false
+category:
+  - "personal-assistants"
+  - "writing-assistants"
+tags:
+  - "open-source"
+  - "mobile-app"
+  - "desktop-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nJev helps you handle messages: it reads the conversation, weighs what the other side means and how risky a reply is, then offers draft responses you complete with one tap. Sending stays up to you.\n\n## Links\n\n- Repository: <https://github.com/jev-chat/jev-chat-jarvis>\n\nLicense: MIT.\n\nListed under Personal Assistants, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

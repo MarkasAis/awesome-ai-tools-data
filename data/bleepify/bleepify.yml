@@ -1,0 +1,12 @@
+name: "Bleepify"
+description: "Bleepify finds profanity in videos and bleeps or removes it automatically, giving quick, accurate censoring."
+source_url: "https://bleepify.me/"
+featured: false
+category:
+  - "video-editors"
+  - "audio-editing"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/bleepify.me.ico"
+markdown: "## Overview\n\nBleepify finds profanity in videos and bleeps or removes it automatically, giving quick, accurate censoring.\n\n## Links\n\n- Website: <https://bleepify.me/>\n\nListed under AI Video Editors, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

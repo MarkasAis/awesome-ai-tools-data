@@ -1,0 +1,14 @@
+name: "Yepic Studio"
+description: "Yepic Studio makes personalized videos fronted by lifelike avatars, using voice synthesis in many languages."
+source_url: "https://studio.yepic.ai/"
+featured: false
+category:
+  - "ai-avatars-video"
+  - "text-to-video"
+  - "video-translation-dubbing"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/studio.yepic.ai.ico"
+markdown: "## Overview\n\nYepic Studio makes personalized videos fronted by lifelike avatars, using voice synthesis in many languages.\n\n## Links\n\n- Website: <https://studio.yepic.ai/>\n\nListed under AI Avatars & Talking Heads, Text to Video, Video Translation & Dubbing.\n"
+updated_at: "2026-12-07 19:52"

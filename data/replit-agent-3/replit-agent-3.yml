@@ -1,0 +1,14 @@
+name: "Replit Agent 3"
+description: "Replit is a platform where people set direction and agents carry out the work, building apps and automations. It also connects to ChatGPT and Claude through MCP."
+source_url: "https://agent3.replit.com/"
+featured: false
+category:
+  - "app-builders"
+  - "code-assistants"
+  - "autonomous-agents"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/agent3.replit.com.ico"
+markdown: "## Overview\n\nReplit is a platform where people set direction and agents carry out the work, building apps and automations. It also connects to ChatGPT and Claude through MCP.\n\n## Links\n\n- Website: <https://agent3.replit.com/>\n\nListed under AI App Builders, Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

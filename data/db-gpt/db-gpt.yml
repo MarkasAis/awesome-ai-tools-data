@@ -1,0 +1,14 @@
+name: "DB-GPT"
+description: "DB-GPT is a framework for building data agents and AI-native data apps on private LLMs, with management of multiple models and optimized Text2SQL."
+source_url: "https://github.com/eosphoros-ai/DB-GPT"
+featured: false
+category:
+  - "sql-database"
+  - "agent-builders"
+  - "data-analysis"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDB-GPT is a framework for building data agents and AI-native data apps on private LLMs, with management of multiple models and optimized Text2SQL.\n\n## Links\n\n- Repository: <https://github.com/eosphoros-ai/DB-GPT>\n\nLicense: MIT.\n\nListed under SQL & Database Assistants, Agent Builders & Frameworks, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

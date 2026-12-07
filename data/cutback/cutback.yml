@@ -1,0 +1,14 @@
+name: "Cutback"
+description: "Premiere Pro assistant that speeds up editing by building rough cuts from raw footage and multicam, transcribing, translating, removing silences and adding animations."
+source_url: "https://cutback.video/"
+featured: false
+category:
+  - "video-editors"
+  - "captions-subtitles"
+  - "transcription"
+tags:
+  - "plugin"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/cutback.video.ico"
+markdown: "## Overview\n\nPremiere Pro assistant that speeds up editing by building rough cuts from raw footage and multicam, transcribing, translating, removing silences and adding animations.\n\n## Links\n\n- Website: <https://cutback.video/>\n\nListed under AI Video Editors, Captions & Subtitles, Transcription.\n"
+updated_at: "2026-12-07 19:52"

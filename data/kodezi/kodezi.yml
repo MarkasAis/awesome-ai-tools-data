@@ -1,0 +1,13 @@
+name: "Kodezi"
+description: "Kodezi acts as an AI CTO for codebases, an autonomous system that maintains and evolves code, with tooling for debugging, conversion and documentation."
+source_url: "https://kodezi.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+  - "code-review"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/kodezi.com.ico"
+markdown: "## Overview\n\nKodezi acts as an AI CTO for codebases, an autonomous system that maintains and evolves code, with tooling for debugging, conversion and documentation.\n\n## Links\n\n- Website: <https://kodezi.com/>\n\nListed under Code Assistants, Developer Tools, Code Review.\n"
+updated_at: "2026-12-07 19:52"

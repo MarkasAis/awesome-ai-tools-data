@@ -1,0 +1,15 @@
+name: "unslop"
+description: "Removes telltale AI writing habits such as flattering openers, filler and heavy dash use from text, while leaving code, links and headings untouched."
+source_url: "https://github.com/MohamedAbdallah-14/unslop"
+featured: false
+category:
+  - "ai-humanizers"
+  - "writing-assistants"
+tags:
+  - "open-source"
+  - "cli"
+  - "plugin"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nRemoves telltale AI writing habits such as flattering openers, filler and heavy dash use from text, while leaving code, links and headings untouched.\n\n## Links\n\n- Repository: <https://github.com/MohamedAbdallah-14/unslop>\n\nLicense: MIT.\n\nListed under AI Humanizers, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

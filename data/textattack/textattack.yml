@@ -1,0 +1,12 @@
+name: "TextAttack"
+description: "A Python framework for adversarial attacks, data augmentation, and adversarial training in NLP, used for testing model resilience."
+source_url: "https://github.com/QData/TextAttack"
+featured: false
+category:
+  - "ai-security"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nTextAttack is a Python framework for adversarial attacks, data augmentation, and adversarial training in NLP.\r\n\r\n## Features\r\n\r\n- Adversarial attacks\r\n- Data augmentation\r\n- Adversarial training\r\n- NLP model resilience\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

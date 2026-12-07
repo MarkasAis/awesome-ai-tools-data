@@ -1,0 +1,13 @@
+name: "MagickPen"
+description: "MagickPen is a writing assistant with more than 90 templates for quickly producing customizable content on several platforms."
+source_url: "https://magickpen.com/"
+featured: false
+category:
+  - "content-generators"
+  - "writing-assistants"
+  - "copywriting"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/magickpen.com.ico"
+markdown: "## Overview\n\nMagickPen is a writing assistant with more than 90 templates for quickly producing customizable content on several platforms.\n\n## Links\n\n- Website: <https://magickpen.com/>\n\nListed under Content Generators, Writing Assistants, Copywriting.\n"
+updated_at: "2026-12-07 19:52"

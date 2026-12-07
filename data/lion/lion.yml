@@ -1,0 +1,13 @@
+name: "LION"
+description: "LION provides 20 keyless data and compliance tools for AI agents, paid by x402 USDC micropayments on Base. Services include OFAC screening, token risk, EU VAT validation and SEC financials, with attested responses and MCP."
+source_url: "https://lionx402.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/lionx402.com.ico"
+markdown: "## Overview\r\n\r\nLION offers keyless data and compliance tools for AI agents, accessible via x402 USDC micropayments on Base. The platform provides 20 tools spanning sanctions screening, token risk, tax validation, firmographics, and financial data.\r\n\r\n## Features\r\n\r\n- 20 keyless data & compliance tools for AI agents\r\n- x402 USDC micropayments on Base\r\n- OFAC sanctions screening\r\n- On-chain token risk assessment\r\n- EU VAT validation\r\n- Firmographics + SEC financials\r\n- CPG/retail prices\r\n- Ed25519-attested responses for offline verification\r\n- No API key, no signup required\r\n- MCP endpoint available\r\n\r\n## Pricing\r\n\r\n- Paid per-call via x402 USDC micropayments on Base\r\n\r\n## Deployment\r\n\r\nCloud-hosted API\r\n\r\n## Integrations\r\n\r\n- MCP: https://lionx402.com/api/mcp\r\n- Quickstart: https://github.com/8dp6brm9hp-svg/lion-mcp-public\n"
+updated_at: "2026-12-07 19:52"

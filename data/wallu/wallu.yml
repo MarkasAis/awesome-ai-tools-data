@@ -1,0 +1,14 @@
+name: "Wallu"
+description: "Wallu is a support bot for Discord servers that answers FAQs and member questions around the clock, in the member's own language, alongside any ticket bot."
+source_url: "https://wallubot.com/"
+featured: false
+category:
+  - "customer-support"
+  - "ai-chatbots"
+tags:
+  - "multilingual"
+  - "plugin"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/wallubot.com.ico"
+markdown: "## Overview\n\nWallu is a support bot for Discord servers that answers FAQs and member questions around the clock, in the member's own language, alongside any ticket bot.\n\n## Links\n\n- Website: <https://wallubot.com/>\n\nListed under Customer Support, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

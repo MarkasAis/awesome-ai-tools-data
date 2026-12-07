@@ -1,0 +1,11 @@
+name: "YOYO"
+description: "YOYO is a light version control tool for fast AI-assisted coding, letting developers revert to an earlier state instantly."
+source_url: "https://runyoyo.com/"
+featured: false
+category:
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/runyoyo.com.ico"
+markdown: "## Overview\n\nYOYO is a light version control tool for fast AI-assisted coding, letting developers revert to an earlier state instantly.\n\n## Links\n\n- Website: <https://runyoyo.com/>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

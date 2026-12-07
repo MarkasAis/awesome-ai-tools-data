@@ -1,0 +1,11 @@
+name: "Aimusiclab"
+description: "Aimusiclab generates original tracks in many styles from lyrics you supply, or purely instrumental pieces, using AI music models."
+source_url: "https://aimusiclab.co/"
+featured: false
+category:
+  - "music-generators"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/aimusiclab.co.ico"
+markdown: "## Overview\n\nAimusiclab generates original tracks in many styles from lyrics you supply, or purely instrumental pieces, using AI music models.\n\n## Links\n\n- Website: <https://aimusiclab.co/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

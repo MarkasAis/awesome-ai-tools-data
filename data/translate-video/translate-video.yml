@@ -1,0 +1,14 @@
+name: "Translate.Video"
+description: "Translate.Video dubs and subtitles videos into more than 75 languages with generative AI voiceovers, aimed at creators and companies reaching global viewers."
+source_url: "https://translate.video/"
+featured: false
+category:
+  - "video-translation-dubbing"
+  - "captions-subtitles"
+  - "voice-cloning"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/translate.video.ico"
+markdown: "## Overview\n\nTranslate.Video dubs and subtitles videos into more than 75 languages with generative AI voiceovers, aimed at creators and companies reaching global viewers.\n\n## Links\n\n- Website: <https://translate.video/>\n\nListed under Video Translation & Dubbing, Captions & Subtitles, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

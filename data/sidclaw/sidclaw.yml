@@ -1,0 +1,13 @@
+name: "SidClaw"
+description: "SidClaw puts an approval and accountability layer around AI agents, running each tool call through identity, policy and human sign-off steps and keeping a trace of the outcome."
+source_url: "https://github.com/sidclawhq/platform"
+featured: false
+category:
+  - "ai-governance"
+  - "ai-security"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSidClaw puts an approval and accountability layer around AI agents, running each tool call through identity, policy and human sign-off steps and keeping a trace of the outcome.\n\n## Links\n\n- Repository: <https://github.com/sidclawhq/platform>\n\nLicense: Apache-2.0.\n\nListed under AI Governance & Safety, AI Security.\n"
+updated_at: "2026-12-07 19:52"

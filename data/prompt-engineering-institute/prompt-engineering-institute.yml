@@ -1,0 +1,12 @@
+name: "Prompt Engineering Institute"
+description: "Prompt Engineering Institute is a learning site with articles, free lessons and paid professional training covering prompt writing, automation, retrieval-augmented generation, language models and agents."
+source_url: "https://promptengineering.org/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "prompt-tools"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/promptengineering.org.ico"
+markdown: "## Overview\n\nPrompt Engineering Institute is a learning site with articles, free lessons and paid professional training covering prompt writing, automation, retrieval-augmented generation, language models and agents.\n\n## Links\n\n- Website: <https://promptengineering.org/>\n\nListed under Courses & Tutorials, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

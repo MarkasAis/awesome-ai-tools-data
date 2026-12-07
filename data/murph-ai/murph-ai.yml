@@ -1,0 +1,12 @@
+name: "Murph AI"
+description: "Murph AI lets companies deploy a whole organization of AI workers on demand, with governance and security controls that keep their activity managed."
+source_url: "https://www.murph.ai/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "agent-builders"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/murph.ai.ico"
+markdown: "## Overview\n\nMurph AI lets companies deploy a whole organization of AI workers on demand, with governance and security controls that keep their activity managed.\n\n## Links\n\n- Website: <https://www.murph.ai/>\n\nListed under Autonomous Agents, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Typeform"
+description: "Typeform is a no-code form builder with AI that can start automated workflows to add detail to leads and follow up on responses."
+source_url: "https://typeform.com/"
+featured: false
+category:
+  - "forms-surveys"
+  - "lead-generation"
+tags:
+  - "no-code"
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/typeform.com.ico"
+markdown: "## Overview\n\nTypeform is a no-code form builder with AI that can start automated workflows to add detail to leads and follow up on responses.\n\n## Links\n\n- Website: <https://typeform.com/>\n\nListed under Forms & Surveys, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Strix"
+description: "Strix hunts for security holes with autonomous penetration testing of source code, APIs, cloud setups and infrastructure, returning validated findings with pull requests that fix them. It has a free start."
+source_url: "https://strix.ai/"
+featured: false
+category:
+  - "ai-security"
+  - "testing-qa"
+tags:
+  - "free-trial"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/strix.ai.ico"
+markdown: "## Overview\n\nStrix hunts for security holes with autonomous penetration testing of source code, APIs, cloud setups and infrastructure, returning validated findings with pull requests that fix them. It has a free start.\n\n## Links\n\n- Website: <https://strix.ai/>\n\nListed under AI Security, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

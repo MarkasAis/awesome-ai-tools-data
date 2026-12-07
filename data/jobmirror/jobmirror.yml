@@ -1,0 +1,12 @@
+name: "JobMirror"
+description: "JobMirror is an AI career toolkit that compares your resume with a real job posting, points out missing or weak requirements, helps rewrite lines and indicates which draft is ready to go out."
+source_url: "https://jobmirror.app/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/jobmirror.app.ico"
+markdown: "## Overview\n\nJobMirror is an AI career toolkit that compares your resume with a real job posting, points out missing or weak requirements, helps rewrite lines and indicates which draft is ready to go out.\n\n## Links\n\n- Website: <https://jobmirror.app/>\n\nListed under Resumes & Cover Letters, Job Search.\n"
+updated_at: "2026-12-07 19:52"

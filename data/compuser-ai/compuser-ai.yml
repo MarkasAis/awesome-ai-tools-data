@@ -1,0 +1,13 @@
+name: "Compuser.ai"
+description: "Compuser is an AI operator in your browser that carries out computer tasks for you securely, using a virtual PC that belongs to you."
+source_url: "https://compuser.ai/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "browser-assistants"
+tags:
+  - "privacy-focused"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/compuser.ai.ico"
+markdown: "## Overview\n\nCompuser is an AI operator in your browser that carries out computer tasks for you securely, using a virtual PC that belongs to you.\n\n## Links\n\n- Website: <https://compuser.ai/>\n\nListed under Autonomous Agents, Browser Assistants & Extensions.\n"
+updated_at: "2026-12-07 19:52"

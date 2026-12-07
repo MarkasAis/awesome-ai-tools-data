@@ -1,0 +1,12 @@
+name: "Topview AI"
+description: "Topview's video agent plans and builds each scene of short films, marketing clips and ads from product links, scripts or references, all on a single canvas."
+source_url: "https://topview.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "ugc-ad-videos"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/topview.ai.ico"
+markdown: "## Overview\n\nTopview's video agent plans and builds each scene of short films, marketing clips and ads from product links, scripts or references, all on a single canvas.\n\n## Links\n\n- Website: <https://topview.ai/>\n\nListed under AI Video Generators, UGC & Ad Videos.\n"
+updated_at: "2026-12-07 19:52"

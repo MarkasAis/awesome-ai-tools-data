@@ -1,0 +1,14 @@
+name: "NanoCorp"
+description: "NanoCorp lets you start an autonomous AI business from an idea: agents hire staff, run scheduled tasks and report back, with no coding required."
+source_url: "https://nanocorp.so/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "business-strategy"
+  - "agent-builders"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/nanocorp.so.ico"
+markdown: "## Overview\n\nNanoCorp lets you start an autonomous AI business from an idea: agents hire staff, run scheduled tasks and report back, with no coding required.\n\n## Links\n\n- Website: <https://nanocorp.so/>\n\nListed under Autonomous Agents, Business Ideas & Strategy, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

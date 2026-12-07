@@ -1,0 +1,14 @@
+name: "Balabolka"
+description: "Balabolka is a free text-to-speech program for Windows that reads text aloud with the voices installed on the computer."
+source_url: "https://www.cross-plus-a.com/balabolka.htm"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "desktop-app"
+  - "free-plan"
+  - "local"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/cross-plus-a.com.ico"
+markdown: "## Overview\n\nBalabolka is a free text-to-speech program for Windows that reads text aloud with the voices installed on the computer.\n\n## Links\n\n- Website: <https://www.cross-plus-a.com/balabolka.htm>\n\nListed under Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

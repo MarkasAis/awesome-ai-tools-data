@@ -1,0 +1,12 @@
+name: "Infographic Ninja"
+description: "Infographic Ninja creates an infographic from keywords or text in about 30 seconds with AI."
+source_url: "https://outline.ninja/"
+featured: false
+category:
+  - "charts-infographics"
+  - "graphic-design"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/outline.ninja.ico"
+markdown: "## Overview\n\nInfographic Ninja creates an infographic from keywords or text in about 30 seconds with AI.\n\n## Links\n\n- Website: <https://outline.ninja/>\n\nListed under Charts & Infographics, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

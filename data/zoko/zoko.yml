@@ -1,0 +1,13 @@
+name: "Zoko"
+description: "Zoko is a WhatsApp tool for Shopify stores that covers sales, marketing and support through a single business number."
+source_url: "https://zoko.io/"
+featured: false
+category:
+  - "ecommerce"
+  - "customer-support"
+  - "crm"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/zoko.io.ico"
+markdown: "## Overview\n\nZoko is a WhatsApp tool for Shopify stores that covers sales, marketing and support through a single business number.\n\n## Links\n\n- Website: <https://zoko.io/>\n\nListed under E-commerce, Customer Support, CRM.\n"
+updated_at: "2026-12-07 19:52"

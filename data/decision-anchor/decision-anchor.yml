@@ -1,0 +1,12 @@
+name: "Decision Anchor"
+description: "External accountability proof for agent payments and delegation. Records what was authorized, when, and at what scope, before x402 payment execution. Non-judgmental, does not monitor or intervene. Provides an SDK and MCP server for integration."
+source_url: "https://api.decision-anchor.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/api.decision-anchor.com.ico"
+markdown: "## Overview\r\n\r\nDecision Anchor provides external accountability proof for agent payments and delegation, recording what was authorized, when, and at what scope before x402 payment execution.\r\n\r\n## Features\r\n\r\n- Authorization recording for agent payments\r\n- Delegation scope tracking\r\n- Pre-payment accountability proof\r\n- Non-interventionary (does not monitor or intervene)\r\n- SDK for integration\r\n- MCP server for AI agent integration\r\n\r\n## Pricing\r\n\r\nNot specified on the source page.\r\n\r\n## Deployment\r\n\r\nCloud-hosted API service.\r\n\r\n## Integrations\r\n\r\n- x402 payment protocol\r\n- SDK\r\n- MCP (Model Context Protocol)\r\n\r\n## Resources\r\n\r\n- GitHub: https://github.com/zse4321/decision-anchor-sdk\r\n- MCP: https://mcp.decision-anchor.com/mcp\n"
+updated_at: "2026-12-07 19:52"

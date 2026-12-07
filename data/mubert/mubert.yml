@@ -1,0 +1,13 @@
+name: "Mubert"
+description: "AIWG installs reusable agents, skills, rules and workflows into the AI coding tools you already use, such as Claude Code, Codex, Copilot and Cursor, adding session memory and lifecycle processes."
+source_url: "https://mubert.com/"
+featured: false
+category:
+  - "music-generators"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/mubert.com.ico"
+markdown: "## Overview\n\nAIWG installs reusable agents, skills, rules and workflows into the AI coding tools you already use, such as Claude Code, Codex, Copilot and Cursor, adding session memory and lifecycle processes.\n\n## Links\n\n- Website: <https://mubert.com/>\n\nListed under Music Generators, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

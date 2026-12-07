@@ -1,0 +1,14 @@
+name: "aisw"
+description: "aisw is an open-source CLI that stores logins for Claude Code, Codex, Gemini and Antigravity as named profiles so you can change accounts with one command."
+source_url: "https://github.com/burakdede/aisw"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\naisw is an open-source CLI that stores logins for Claude Code, Codex, Gemini and Antigravity as named profiles so you can change accounts with one command.\n\n## Links\n\n- Repository: <https://github.com/burakdede/aisw>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

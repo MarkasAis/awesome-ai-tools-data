@@ -1,0 +1,13 @@
+name: "RetroFix"
+description: "RetroFix lets you build workflows in plain English that connect over 2,800 apps, including browser automation, without writing code."
+source_url: "https://retrofix.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/retrofix.ai.ico"
+markdown: "## Overview\n\nRetroFix lets you build workflows in plain English that connect over 2,800 apps, including browser automation, without writing code.\n\n## Links\n\n- Website: <https://retrofix.ai/>\n\nListed under Workflow Automation, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

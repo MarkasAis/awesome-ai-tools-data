@@ -1,0 +1,15 @@
+name: "Elastic Stack"
+description: "Elastic is the company behind Elasticsearch, a search database for AI workloads, with products in search, agents, observability and security. A free start is offered."
+source_url: "https://elastic.co/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "vector-databases"
+  - "ai-search-engines"
+tags:
+  - "open-source"
+  - "free-trial"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/elastic.co.ico"
+markdown: "## Overview\n\nElastic is the company behind Elasticsearch, a search database for AI workloads, with products in search, agents, observability and security. A free start is offered.\n\n## Links\n\n- Website: <https://elastic.co/>\n\nListed under Monitoring & Logs, Vector Databases & Search, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

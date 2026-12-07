@@ -1,0 +1,13 @@
+name: "Datlo"
+description: "Datlo is a market intelligence platform in Portuguese for go-to-market teams that need data about prospects and the markets they sell into."
+source_url: "https://datlo.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "lead-generation"
+  - "sales-assistants"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/datlo.com.ico"
+markdown: "## Overview\n\nDatlo is a market intelligence platform in Portuguese for go-to-market teams that need data about prospects and the markets they sell into.\n\n## Links\n\n- Website: <https://datlo.com/>\n\nListed under Data Analysis & BI, Lead Generation, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

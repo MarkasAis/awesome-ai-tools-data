@@ -1,0 +1,14 @@
+name: "SpeakON"
+description: "SpeakON is an iPhone voice app: press and talk, and it turns your speech into clean writing, organized notes and routine tasks handled by an agent, with you approving."
+source_url: "https://speakon.app/"
+featured: false
+category:
+  - "speech-to-text"
+  - "note-taking"
+  - "writing-assistants"
+tags:
+  - "mobile-app"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/speakon.app.ico"
+markdown: "## Overview\n\nSpeakON is an iPhone voice app: press and talk, and it turns your speech into clean writing, organized notes and routine tasks handled by an agent, with you approving.\n\n## Links\n\n- Website: <https://speakon.app/>\n\nListed under Speech to Text, Notes, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

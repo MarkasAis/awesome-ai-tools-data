@@ -1,0 +1,12 @@
+name: "Electric AI"
+description: "Electric handles IT for small and mid-sized companies, automating device management and security work through the whole employee lifecycle."
+source_url: "https://electric.ai/"
+featured: false
+category:
+  - "devops-cloud"
+  - "ai-security"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/electric.ai.ico"
+markdown: "## Overview\n\nElectric handles IT for small and mid-sized companies, automating device management and security work through the whole employee lifecycle.\n\n## Links\n\n- Website: <https://electric.ai/>\n\nListed under DevOps & Cloud, AI Security.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Arcwise"
+description: "Arcwise connects to Google Sheets and company data to spot shifts in key metrics early, helping teams analyze numbers and report on them for better decisions."
+source_url: "https://arcwise.app/"
+featured: false
+category:
+  - "data-analysis"
+  - "spreadsheets"
+tags:
+  - "plugin"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/arcwise.app.ico"
+markdown: "## Overview\n\nArcwise connects to Google Sheets and company data to spot shifts in key metrics early, helping teams analyze numbers and report on them for better decisions.\n\n## Links\n\n- Website: <https://arcwise.app/>\n\nListed under Data Analysis & BI, Spreadsheets.\n"
+updated_at: "2026-12-07 19:52"

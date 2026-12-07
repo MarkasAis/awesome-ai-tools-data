@@ -1,0 +1,13 @@
+name: "Microsoft Power BI"
+description: "Microsoft's business analytics service for data visualization and interactive dashboards that turn company data into reports for decisions."
+source_url: "https://powerbi.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "charts-infographics"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/powerbi.com.ico"
+markdown: "## Overview\n\nMicrosoft's business analytics service for data visualization and interactive dashboards that turn company data into reports for decisions.\n\n## Links\n\n- Website: <https://powerbi.com/>\n\nListed under Data Analysis & BI, Charts & Infographics.\n"
+updated_at: "2026-12-07 19:52"

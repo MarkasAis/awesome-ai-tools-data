@@ -1,0 +1,12 @@
+name: "ChatLaw"
+description: "Open-source legal assistant language model developed by Beijing University of Posts and Telecommunications and collaborating institutions. Designed to provide legal consultation, document analysis, and domain-specific reasoning for the Chinese legal system."
+source_url: "https://github.com/PKU-YuanGroup/ChatLaw"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nChatLaw is a domain-specific open-source language model fine-tuned for legal assistance tasks. Developed by Beijing University of Posts and Telecommunications and collaborating institutions, it provides specialized support for the Chinese legal system.\r\n\r\n## Capabilities\r\n\r\n- Legal consultation and Q&A\r\n- Chinese legal document analysis\r\n- Case law reference and reasoning\r\n- Legal document drafting assistance\r\n- Multi-round legal dialogue\r\n\r\n## Architecture\r\n\r\n- Fine-tuned variant based on existing open-source LLMs\r\n- Domain corpus: Chinese legal texts, judgments, regulations, and legal literature\r\n- Released with open weights\r\n\r\n## Use Cases\r\n\r\n- Legal professionals seeking reference information\r\n- Law students and researchers\r\n- Public legal education and consultation\r\n- Law firm automation and document review\r\n\r\n## Deployment\r\n\r\n- Open weights available for download\r\n- Can be deployed on local infrastructure for privacy-sensitive legal applications\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Relingo"
+description: "Relingo spots unfamiliar words while you browse the web or watch videos and highlights them, so you pick up English, Japanese, Chinese and other vocabulary in context."
+source_url: "https://relingo.net/"
+featured: false
+category:
+  - "language-learning"
+  - "translation"
+tags:
+  - "browser-extension"
+  - "multilingual"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/relingo.net.ico"
+markdown: "## Overview\n\nRelingo spots unfamiliar words while you browse the web or watch videos and highlights them, so you pick up English, Japanese, Chinese and other vocabulary in context.\n\n## Links\n\n- Website: <https://relingo.net/>\n\nListed under Language Learning, Translation.\n"
+updated_at: "2026-12-07 19:52"

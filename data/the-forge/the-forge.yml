@@ -1,0 +1,13 @@
+name: "The Forge"
+description: "The Forge has several LLMs write candidate programs, then compiles and benchmarks them with a JIT compiler judge and evolves the best through mutation and selection."
+source_url: "https://github.com/ModernOps888/the-forge"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThe Forge has several LLMs write candidate programs, then compiles and benchmarks them with a JIT compiler judge and evolves the best through mutation and selection.\n\n## Links\n\n- Repository: <https://github.com/ModernOps888/the-forge>\n\nLicense: MIT.\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

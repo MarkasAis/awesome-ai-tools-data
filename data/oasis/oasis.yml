@@ -1,0 +1,13 @@
+name: "Oasis"
+description: "Oasis lets you dictate or type rough input and gets back finished writing in the format you need, such as emails or messages, so drafting takes little effort."
+source_url: "https://theoasis.com/"
+featured: false
+category:
+  - "writing-assistants"
+  - "speech-to-text"
+  - "email-assistants"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/theoasis.com.ico"
+markdown: "## Overview\n\nOasis lets you dictate or type rough input and gets back finished writing in the format you need, such as emails or messages, so drafting takes little effort.\n\n## Links\n\n- Website: <https://theoasis.com/>\n\nListed under Writing Assistants, Speech to Text, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

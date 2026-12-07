@@ -1,0 +1,13 @@
+name: "Matrix"
+description: "Matrix is a runtime for agent-run companies: you set an objective, it coordinates agents over a long task, ships the outputs and checks the proof."
+source_url: "https://matrix.build/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "agent-builders"
+  - "business-strategy"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/matrix.build.ico"
+markdown: "## Overview\n\nMatrix is a runtime for agent-run companies: you set an objective, it coordinates agents over a long task, ships the outputs and checks the proof.\n\n## Links\n\n- Website: <https://matrix.build/>\n\nListed under Autonomous Agents, Agent Builders & Frameworks, Business Ideas & Strategy.\n"
+updated_at: "2026-12-07 19:52"

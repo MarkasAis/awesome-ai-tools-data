@@ -1,0 +1,14 @@
+name: "idea-to-blueprint"
+description: "idea-to-blueprint is a skill for Claude Code and Codex that converts a rough idea into a researched build spec with epics and acceptance criteria, then guides delivery one epic at a time."
+source_url: "https://github.com/iniesohidham/idea-to-blueprint"
+featured: false
+category:
+  - "code-assistants"
+  - "business-strategy"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nidea-to-blueprint is a skill for Claude Code and Codex that converts a rough idea into a researched build spec with epics and acceptance criteria, then guides delivery one epic at a time.\n\n## Links\n\n- Repository: <https://github.com/iniesohidham/idea-to-blueprint>\n\nLicense: MIT.\n\nListed under Code Assistants, Business Ideas & Strategy.\n"
+updated_at: "2026-12-07 19:52"

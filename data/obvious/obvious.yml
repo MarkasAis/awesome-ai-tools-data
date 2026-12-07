@@ -1,0 +1,13 @@
+name: "Obvious"
+description: "Software workspace in which agents handle the coding, taking change requests through prototypes and plans to reviewed pull requests."
+source_url: "https://obvious.ai/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+  - "code-review"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/obvious.ai.ico"
+markdown: "## Overview\n\nSoftware workspace in which agents handle the coding, taking change requests through prototypes and plans to reviewed pull requests.\n\n## Links\n\n- Website: <https://obvious.ai/>\n\nListed under Developer Tools, Code Assistants, Code Review.\n"
+updated_at: "2026-12-07 19:52"

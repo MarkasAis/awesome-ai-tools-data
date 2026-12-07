@@ -1,0 +1,13 @@
+name: "Arcadium 3D"
+description: "Arcadium 3D is a free browser tool to sketch floor plans, rooms and entire houses in 3D, with AI-generated visualizations."
+source_url: "https://arcadium3d.com/"
+featured: false
+category:
+  - "interior-architecture"
+  - "3d-generators"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/arcadium3d.com.ico"
+markdown: "## Overview\n\nArcadium 3D is a free browser tool to sketch floor plans, rooms and entire houses in 3D, with AI-generated visualizations.\n\n## Links\n\n- Website: <https://arcadium3d.com/>\n\nListed under Interior & Architecture, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "DataCamp"
+description: "DataCamp teaches skills in data science, artificial intelligence and analytics through interactive, practical lessons, projects and certificates."
+source_url: "https://datacamp.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/datacamp.com.ico"
+markdown: "## Overview\n\nDataCamp teaches skills in data science, artificial intelligence and analytics through interactive, practical lessons, projects and certificates.\n\n## Links\n\n- Website: <https://datacamp.com/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

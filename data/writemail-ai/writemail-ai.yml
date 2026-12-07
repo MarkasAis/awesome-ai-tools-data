@@ -1,0 +1,13 @@
+name: "WriteMail.ai"
+description: "WriteMail.ai turns a few key points into polished emails that people can send, and it offers a free tier with no signup needed."
+source_url: "https://writemail.ai/"
+featured: false
+category:
+  - "email-assistants"
+  - "writing-assistants"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/writemail.ai.ico"
+markdown: "## Overview\n\nWriteMail.ai turns a few key points into polished emails that people can send, and it offers a free tier with no signup needed.\n\n## Links\n\n- Website: <https://writemail.ai/>\n\nListed under Email Assistants, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

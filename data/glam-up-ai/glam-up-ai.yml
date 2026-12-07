@@ -1,0 +1,14 @@
+name: "Glam Up AI"
+description: "Glam Up is a beauty app acting as a personal AI consultant, analyzing your face and suggesting colors and style changes. The download is free."
+source_url: "https://glamup.ai/"
+featured: false
+category:
+  - "coaching"
+  - "image-recognition"
+tags:
+  - "mobile-app"
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/glamup.ai.ico"
+markdown: "## Overview\n\nGlam Up is a beauty app acting as a personal AI consultant, analyzing your face and suggesting colors and style changes. The download is free.\n\n## Links\n\n- Website: <https://glamup.ai/>\n\nListed under Coaching, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

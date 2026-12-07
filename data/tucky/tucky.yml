@@ -1,0 +1,14 @@
+name: "Tucky"
+description: "Tucky is a macOS notes app pinned to the side of your screen with an agent inside. Notes cost nothing, and an account adds unlimited notes plus credits for the model."
+source_url: "https://tucky.io/"
+featured: false
+category:
+  - "note-taking"
+  - "personal-assistants"
+tags:
+  - "desktop-app"
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/tucky.io.ico"
+markdown: "## Overview\n\nTucky is a macOS notes app pinned to the side of your screen with an agent inside. Notes cost nothing, and an account adds unlimited notes plus credits for the model.\n\n## Links\n\n- Website: <https://tucky.io/>\n\nListed under Notes, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

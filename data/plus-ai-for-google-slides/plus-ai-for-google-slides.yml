@@ -1,0 +1,14 @@
+name: "Plus AI for Google Slides"
+description: "An add-on that builds a presentation and edits slides with AI without leaving Google Slides. A free trial is available."
+source_url: "https://plusai.com/google-slides-ai"
+featured: false
+category:
+  - "presentations"
+  - "writing-assistants"
+tags:
+  - "plugin"
+  - "free-trial"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/plusai.com.ico"
+markdown: "## Overview\n\nAn add-on that builds a presentation and edits slides with AI without leaving Google Slides. A free trial is available.\n\n## Links\n\n- Website: <https://plusai.com/google-slides-ai>\n\nListed under Presentation Makers, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

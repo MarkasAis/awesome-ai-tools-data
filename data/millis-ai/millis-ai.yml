@@ -1,0 +1,14 @@
+name: "Millis AI"
+description: "Millis helps developers build LLM-based voice agents that respond with very low latency, on infrastructure that scales."
+source_url: "https://millis.ai/"
+featured: false
+category:
+  - "voice-assistants"
+  - "agent-builders"
+  - "customer-support"
+tags:
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/millis.ai.ico"
+markdown: "## Overview\n\nMillis helps developers build LLM-based voice agents that respond with very low latency, on infrastructure that scales.\n\n## Links\n\n- Website: <https://millis.ai/>\n\nListed under Voice Assistants & Voice Agents, Agent Builders & Frameworks, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

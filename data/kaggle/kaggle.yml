@@ -1,0 +1,13 @@
+name: "Kaggle"
+description: "Kaggle is Google's data science community with competitions, datasets, notebooks and crowdsourced benchmarks for evaluating models and AI agents."
+source_url: "https://kaggle.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "research-tools"
+  - "ml-platforms"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/kaggle.com.ico"
+markdown: "## Overview\n\nKaggle is Google's data science community with competitions, datasets, notebooks and crowdsourced benchmarks for evaluating models and AI agents.\n\n## Links\n\n- Website: <https://kaggle.com/>\n\nListed under Data Analysis & BI, Research Tools, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

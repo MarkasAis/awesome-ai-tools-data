@@ -1,0 +1,14 @@
+name: "Continue"
+description: "Continue is an open-source coding assistant for VS Code and JetBrains offering chat and autocomplete on any model. The team has since joined Cursor."
+source_url: "https://continue.dev/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/continue.dev.ico"
+markdown: "## Overview\n\nContinue is an open-source coding assistant for VS Code and JetBrains offering chat and autocomplete on any model. The team has since joined Cursor.\n\n## Links\n\n- Website: <https://continue.dev/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

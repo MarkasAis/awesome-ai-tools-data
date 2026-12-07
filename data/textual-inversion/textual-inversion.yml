@@ -1,0 +1,13 @@
+name: "Textual Inversion"
+description: "This is the official release of the Textual Inversion paper, with code, data and example results for teaching Stable Diffusion a new concept from a handful of pictures."
+source_url: "https://github.com/rinongal/textual_inversion"
+featured: false
+category:
+  - "ml-platforms"
+  - "text-to-image"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThis is the official release of the Textual Inversion paper, with code, data and example results for teaching Stable Diffusion a new concept from a handful of pictures.\n\n## Links\n\n- Repository: <https://github.com/rinongal/textual_inversion>\n\nLicense: MIT.\n\nListed under ML Platforms & Training, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

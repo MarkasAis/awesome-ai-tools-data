@@ -1,0 +1,13 @@
+name: "Copilotly"
+description: "Copilotly bundles over a hundred specialist AI assistants for areas such as legal, health, finance and careers under a single subscription that starts free."
+source_url: "https://copilotly.com/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "writing-assistants"
+tags:
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/copilotly.com.ico"
+markdown: "## Overview\n\nCopilotly bundles over a hundred specialist AI assistants for areas such as legal, health, finance and careers under a single subscription that starts free.\n\n## Links\n\n- Website: <https://copilotly.com/>\n\nListed under AI Chatbots, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

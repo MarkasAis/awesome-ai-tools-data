@@ -1,0 +1,13 @@
+name: "Flowstep"
+description: "Flowstep generates app interfaces spanning several screens from a prompt. Refine them by chatting or by hand, paste into Figma, export the code, or link your IDE using MCP."
+source_url: "https://flowstep.ai/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "design-assistants"
+tags:
+  - "plugin"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/flowstep.ai.ico"
+markdown: "## Overview\n\nFlowstep generates app interfaces spanning several screens from a prompt. Refine them by chatting or by hand, paste into Figma, export the code, or link your IDE using MCP.\n\n## Links\n\n- Website: <https://flowstep.ai/>\n\nListed under UI & UX Design, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

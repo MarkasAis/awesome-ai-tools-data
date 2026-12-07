@@ -1,0 +1,13 @@
+name: "Tomorrow.io Weather API"
+description: "Offers free plan of weather API. Provides accurate and up-to-date weather forecasting with global coverage, historical data and weather monitoring solutions."
+source_url: "https://tomorrow.io/weather-api"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/tomorrow.io.ico"
+markdown: "## Overview\r\n\r\nTomorrow.io Weather API provides weather forecasting.\r\n\r\n## Features\r\n\r\n- Accurate and up-to-date weather forecasting\r\n- Global coverage\r\n- Historical data\r\n- Weather monitoring solutions\r\n- Free plan available\r\n\r\n## Pricing\r\n\r\nOffers free plan.\n"
+updated_at: "2026-12-07 19:52"

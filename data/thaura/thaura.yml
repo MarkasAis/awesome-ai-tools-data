@@ -1,0 +1,12 @@
+name: "Thaura"
+description: "An AI assistant from a company that takes no investor money, runs its own servers and publishes a Constitution, positioned as an ethical, privacy-minded alternative."
+source_url: "https://thaura.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+tags:
+  - "privacy-focused"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/thaura.ai.ico"
+markdown: "## Overview\n\nAn AI assistant from a company that takes no investor money, runs its own servers and publishes a Constitution, positioned as an ethical, privacy-minded alternative.\n\n## Links\n\n- Website: <https://thaura.ai/>\n\nListed under AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

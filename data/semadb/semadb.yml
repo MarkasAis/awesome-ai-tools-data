@@ -1,0 +1,12 @@
+name: "SemaDB"
+description: "A vector database with multi-index hybrid keyword search capabilities, offering both pure vector search (v1) and hybrid keyword search (v2) implementations through a simple REST API with JSON or MessagePack support."
+source_url: "https://semadb.com/"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/semadb.com.ico"
+markdown: "## Overview\r\n\r\nSemaDB provides vector and hybrid search capabilities through two versions: v1 for pure vector search and v2 for multi-index hybrid keyword search with higher overhead but more features.\r\n\r\n## Key Features\r\n\r\n- **Quantized Vector Search**: Uses quantizers to reduce memory usage while maintaining search quality\r\n- **Hybrid Search**: Combines vector and keyword search to find relevant documents\r\n- **Filter Search**: Supports filtering based on queries or metadata\r\n- **Simple REST API**: JSON or MessagePack based, no custom query language required\r\n- **No Custom Clients**: Standard HTTP clients work out of the box\r\n\r\n## Two Versions\r\n\r\n### Version 1 (v1)\r\n- Pure vector search implementation\r\n- Lower overhead and simpler architecture\r\n- Optimized for semantic similarity search\r\n\r\n### Version 2 (v2)\r\n- Multi-index implementation\r\n- Hybrid keyword search support\r\n- Higher overhead but more versatile\r\n- Better for combining semantic and lexical matching\r\n\r\n## API Design\r\n\r\nSemaDB features a RESTful API that is:\r\n- JSON or MessagePack based for efficient data transfer\r\n- No need to learn a new query language\r\n- Compatible with standard HTTP clients\r\n- Easy integration with existing applications\r\n\r\n## Use Cases\r\n\r\n- Semantic search applications\r\n- Hybrid retrieval combining keywords and vectors\r\n- RAG implementations requiring metadata filtering\r\n- Applications needing simple REST-based vector search\r\n- Memory-constrained deployments with quantization\r\n\r\n## Technical Features\r\n\r\n- Vector quantization for reduced memory footprint\r\n- Metadata filtering capabilities\r\n- Support for multiple similarity metrics\r\n- Efficient storage and retrieval\r\n\r\n## Pricing\r\n\r\nOpen-source with self-hosting options.\n"
+updated_at: "2026-12-07 19:52"

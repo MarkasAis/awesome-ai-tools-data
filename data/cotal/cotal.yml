@@ -1,0 +1,13 @@
+name: "Cotal"
+description: "Cotal is an open publish-subscribe standard through which agents like OpenCode, Codex and Claude Code cooperate in a shared live space, with presence, channel and durable message support."
+source_url: "https://github.com/Cotal-AI/Cotal"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCotal is an open publish-subscribe standard through which agents like OpenCode, Codex and Claude Code cooperate in a shared live space, with presence, channel and durable message support.\n\n## Links\n\n- Repository: <https://github.com/Cotal-AI/Cotal>\n\nLicense: Apache-2.0.\n\nListed under Agent Infrastructure, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

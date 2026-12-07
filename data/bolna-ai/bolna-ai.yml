@@ -1,0 +1,16 @@
+name: "Bolna AI"
+description: "Bolna provides voice agents that place and answer phone calls across Indian languages and English, built for India. Billing is per minute, with a free start."
+source_url: "https://bolna.ai/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+  - "lead-generation"
+tags:
+  - "open-source"
+  - "multilingual"
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/bolna.ai.ico"
+markdown: "## Overview\n\nBolna provides voice agents that place and answer phone calls across Indian languages and English, built for India. Billing is per minute, with a free start.\n\n## Links\n\n- Website: <https://bolna.ai/>\n\nListed under Voice Assistants & Voice Agents, Customer Support, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

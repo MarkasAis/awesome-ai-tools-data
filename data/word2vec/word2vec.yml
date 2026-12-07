@@ -1,0 +1,12 @@
+name: "Word2vec"
+description: "Word2vec is a machine learning technique for generating vector embeddings of words from large corpora. It produces the high-dimensional representations that vector databases store and index for similarity search."
+source_url: "https://code.google.com/archive/p/word2vec"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/code.google.com.ico"
+markdown: "# Word2vec\r\n\r\n**Category:** SDKs & Libraries  \r\n**Tags:** vector-embeddings, machine-learning, open-source, python\r\n\r\n## Description\r\nWord2vec is a widely used machine learning technique for generating vector embeddings of words, leveraging their distributional properties in large text corpora. It is relevant for applications involving vector databases, as it creates high-dimensional vector representations used for vector search and similarity tasks.\r\n\r\n## Features\r\n- Generates vector embeddings for words based on their usage in large corpora\r\n- Suitable for tasks such as word similarity, clustering, and semantic search\r\n- Outputs high-dimensional vectors that can be indexed and searched in vector databases\r\n- Open-source implementation\r\n- Available in Python and other languages\r\n\r\n## Pricing\r\n- Open-source (free to use)\r\n\r\n## Source\r\n[https://code.google.com/archive/p/word2vec/](https://code.google.com/archive/p/word2vec/)\n"
+updated_at: "2026-12-07 19:52"

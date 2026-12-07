@@ -1,0 +1,11 @@
+name: "Vectoree"
+description: "Hosted OpenAI-compatible gateway for coding agents with one project key across multiple providers, plus auth, PostgreSQL and object storage, a CLI and agent skill, billed pay-as-you-go with a $5 welcome credit. Proprietary commercial product."
+source_url: "https://vectoree.ai/"
+featured: false
+category:
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/vectoree.ai.ico"
+markdown: "## Overview\r\n\r\nVectoree is a hosted OpenAI-compatible gateway for coding agents with one project key across multiple providers. It includes auth, PostgreSQL and object storage, a CLI and agent skill, and is billed pay-as-you-go with a $5 welcome credit.\r\n\r\n## Features\r\n\r\n- OpenAI-compatible gateway\r\n- One project key across multiple providers\r\n- Authentication\r\n- PostgreSQL and object storage\r\n- CLI and agent skill\r\n- Pay-as-you-go billing\r\n- $5 welcome credit\r\n\r\n## Pricing Model\r\n\r\nPay-as-you-go with a $5 welcome credit.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://vectoree.ai\n"
+updated_at: "2026-12-07 19:52"

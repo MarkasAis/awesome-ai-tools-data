@@ -1,0 +1,13 @@
+name: "Stately AI"
+description: "Stately draws how your app behaves as a visual flow generated from code, so you can inspect retries and edge cases and see what a pull request changes."
+source_url: "https://stately.ai/"
+featured: false
+category:
+  - "diagrams-flowcharts"
+  - "developer-tools"
+  - "workflow-automation"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/stately.ai.ico"
+markdown: "## Overview\n\nStately draws how your app behaves as a visual flow generated from code, so you can inspect retries and edge cases and see what a pull request changes.\n\n## Links\n\n- Website: <https://stately.ai/>\n\nListed under Diagrams & Flowcharts, Developer Tools, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

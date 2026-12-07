@@ -1,0 +1,12 @@
+name: "Medwriter"
+description: "Medwriter is an AI scribe for clinics that drafts the medical note while the appointment takes place, so practices can see more patients without lowering care quality."
+source_url: "https://medwriter.ai/"
+featured: false
+category:
+  - "health-medicine"
+  - "transcription"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/medwriter.ai.ico"
+markdown: "## Overview\n\nMedwriter is an AI scribe for clinics that drafts the medical note while the appointment takes place, so practices can see more patients without lowering care quality.\n\n## Links\n\n- Website: <https://medwriter.ai/>\n\nListed under Health & Medicine, Transcription.\n"
+updated_at: "2026-12-07 19:52"

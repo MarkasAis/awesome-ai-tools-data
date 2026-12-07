@@ -1,0 +1,15 @@
+name: "Metorial"
+description: "Metorial is an open source gateway giving companies a single MCP address behind SSO, linking AI agents to more than 1,000 integrations with role-based tool access, shared skills and audit trails."
+source_url: "https://metorial.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "llm-gateways"
+tags:
+  - "open-source"
+  - "enterprise"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/metorial.com.ico"
+markdown: "## Overview\n\nMetorial is an open source gateway giving companies a single MCP address behind SSO, linking AI agents to more than 1,000 integrations with role-based tool access, shared skills and audit trails.\n\n## Links\n\n- Website: <https://metorial.com/>\n\nListed under Agent Infrastructure, LLM Gateways & Routers.\n"
+updated_at: "2026-12-07 19:52"

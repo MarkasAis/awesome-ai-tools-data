@@ -1,0 +1,13 @@
+name: "Nightfall AI"
+description: "Nightfall secures MCP servers, AI agents and the data moving across endpoints and SaaS apps in real time, catching activity that older tools miss."
+source_url: "https://nightfall.ai/"
+featured: false
+category:
+  - "ai-security"
+  - "ai-governance"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/nightfall.ai.ico"
+markdown: "## Overview\n\nNightfall secures MCP servers, AI agents and the data moving across endpoints and SaaS apps in real time, catching activity that older tools miss.\n\n## Links\n\n- Website: <https://nightfall.ai/>\n\nListed under AI Security, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

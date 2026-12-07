@@ -1,0 +1,13 @@
+name: "PicDoc"
+description: "PicDoc converts written text into charts, diagrams and infographics, offering smart editing so you can tweak the visual afterwards."
+source_url: "https://picdoc.cn/"
+featured: false
+category:
+  - "charts-infographics"
+  - "diagrams-flowcharts"
+  - "presentations"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/picdoc.cn.ico"
+markdown: "## Overview\n\nPicDoc converts written text into charts, diagrams and infographics, offering smart editing so you can tweak the visual afterwards.\n\n## Links\n\n- Website: <https://picdoc.cn/>\n\nListed under Charts & Infographics, Diagrams & Flowcharts, Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Pixverse AI"
+description: "Pixverse AI animates still pictures and text prompts into short clips, with animation effects and style transfer. It runs online and needs no technical skills, with a free option offered."
+source_url: "https://pixverseai.org/"
+featured: false
+category:
+  - "image-to-video"
+  - "text-to-video"
+  - "video-generators"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/pixverseai.org.ico"
+markdown: "## Overview\n\nPixverse AI animates still pictures and text prompts into short clips, with animation effects and style transfer. It runs online and needs no technical skills, with a free option offered.\n\n## Links\n\n- Website: <https://pixverseai.org/>\n\nListed under Image to Video, Text to Video, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

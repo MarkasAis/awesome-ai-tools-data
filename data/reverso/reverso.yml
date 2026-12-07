@@ -1,0 +1,12 @@
+name: "Reverso"
+description: "Reverso is a translation service that shows words and phrases with example sentences in context, helping people pick the right wording."
+source_url: "https://www.reverso.net/"
+featured: false
+category:
+  - "translation"
+  - "language-learning"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/reverso.net.ico"
+markdown: "## Overview\n\nReverso is a translation service that shows words and phrases with example sentences in context, helping people pick the right wording.\n\n## Links\n\n- Website: <https://www.reverso.net/>\n\nListed under Translation, Language Learning.\n"
+updated_at: "2026-12-07 19:52"

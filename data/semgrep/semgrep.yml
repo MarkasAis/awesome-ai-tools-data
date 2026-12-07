@@ -1,0 +1,13 @@
+name: "Semgrep"
+description: "Semgrep is an application security platform for developers and coding agents that scans source code for bugs and vulnerabilities, adding AI-assisted static analysis, dependency scanning and secrets detection."
+source_url: "https://semgrep.dev/"
+featured: false
+category:
+  - "ai-security"
+  - "code-review"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/semgrep.dev.ico"
+markdown: "## Overview\n\nSemgrep is an application security platform for developers and coding agents that scans source code for bugs and vulnerabilities, adding AI-assisted static analysis, dependency scanning and secrets detection.\n\n## Links\n\n- Website: <https://semgrep.dev/>\n\nListed under AI Security, Code Review.\n"
+updated_at: "2026-12-07 19:52"

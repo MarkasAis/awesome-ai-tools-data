@@ -1,0 +1,13 @@
+name: "Responso"
+description: "Responso is a help desk for online stores that gathers customer messages from marketplaces and sales channels into one inbox; a free trial is available."
+source_url: "https://responso.com/"
+featured: false
+category:
+  - "customer-support"
+  - "ecommerce"
+tags:
+  - "free-trial"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/responso.com.ico"
+markdown: "## Overview\n\nResponso is a help desk for online stores that gathers customer messages from marketplaces and sales channels into one inbox; a free trial is available.\n\n## Links\n\n- Website: <https://responso.com/>\n\nListed under Customer Support, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

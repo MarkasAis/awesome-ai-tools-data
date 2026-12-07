@@ -1,0 +1,13 @@
+name: "Calendarific"
+description: "Enterprise-grade Public holiday API service for over 200 countries. The free plan includes 500 calls per month."
+source_url: "https://calendarific.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/calendarific.com.ico"
+markdown: "## Overview\r\n\r\nCalendarific is an enterprise-grade public holiday API service.\r\n\r\n## Features\r\n\r\n- Public holiday data for over 200 countries\r\n- Free plan: 500 calls per month\r\n\r\n## Pricing\r\n\r\nFree plan includes 500 calls per month.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "truelens-eval"
+description: "A Python library for model evaluation, created by Truera."
+source_url: "https://pypi.org/project/trulens-eval"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/pypi.org.ico"
+markdown: "## Overview\r\n\r\ntruelens-eval is a Python library for model evaluation. Part of the Interpretability/Explicability subsection.\r\n\r\n## Language\r\n\r\nPython\r\n\r\n## Package\r\n\r\nPyPI: https://pypi.org/project/trulens-eval/\r\n\r\n## Creator\r\n\r\nTruera\n"
+updated_at: "2026-12-07 19:52"

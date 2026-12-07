@@ -1,0 +1,11 @@
+name: "Hi3D"
+description: "Hi3D produces detailed 3D models from pictures within seconds, for people who want assets that can go straight into real projects."
+source_url: "https://hi3d.ai/"
+featured: false
+category:
+  - "3d-generators"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/hi3d.ai.ico"
+markdown: "## Overview\n\nHi3D produces detailed 3D models from pictures within seconds, for people who want assets that can go straight into real projects.\n\n## Links\n\n- Website: <https://hi3d.ai/>\n\nListed under 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

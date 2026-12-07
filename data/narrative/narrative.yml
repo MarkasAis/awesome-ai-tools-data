@@ -1,0 +1,13 @@
+name: "Narrative"
+description: "Narrative is a video editor for web and iPhone: say what you want, and it trims your footage and returns an editable timeline."
+source_url: "https://usenarrative.ai/"
+featured: false
+category:
+  - "video-editors"
+  - "short-clips"
+tags:
+  - "mobile-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/usenarrative.ai.ico"
+markdown: "## Overview\n\nNarrative is a video editor for web and iPhone: say what you want, and it trims your footage and returns an editable timeline.\n\n## Links\n\n- Website: <https://usenarrative.ai/>\n\nListed under AI Video Editors, Short Clips & Repurposing.\n"
+updated_at: "2026-12-07 19:52"

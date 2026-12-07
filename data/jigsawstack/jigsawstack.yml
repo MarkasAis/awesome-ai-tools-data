@@ -1,0 +1,14 @@
+name: "JigsawStack"
+description: "JigsawStack provides small custom AI models trained for specific tasks, such as scraping, OCR and document extraction, on scalable infrastructure."
+source_url: "https://jigsawstack.com/"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "web-scraping"
+  - "ocr"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/jigsawstack.com.ico"
+markdown: "## Overview\n\nJigsawStack provides small custom AI models trained for specific tasks, such as scraping, OCR and document extraction, on scalable infrastructure.\n\n## Links\n\n- Website: <https://jigsawstack.com/>\n\nListed under Model APIs & Hosting, Web Scraping & Data Extraction, OCR.\n"
+updated_at: "2026-12-07 19:52"

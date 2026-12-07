@@ -1,0 +1,13 @@
+name: "Moxt"
+description: "Moxt is a workspace where people and AI agents work together as one team, with agents that learn and keep working around the clock."
+source_url: "https://moxt.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "team-collaboration"
+  - "productivity-tools"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/moxt.ai.ico"
+markdown: "## Overview\n\nMoxt is a workspace where people and AI agents work together as one team, with agents that learn and keep working around the clock.\n\n## Links\n\n- Website: <https://moxt.ai/>\n\nListed under Agent Builders & Frameworks, Team Collaboration, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

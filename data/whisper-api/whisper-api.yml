@@ -1,0 +1,16 @@
+name: "Whisper API"
+description: "Whisper API converts speech in audio and video files up to 10GB into text using OpenAI's Whisper model, with over 98 languages, adjustable model settings and a few free credits to start."
+source_url: "https://whisper-api.com/"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+  - "model-apis-hosting"
+tags:
+  - "api"
+  - "multilingual"
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/whisper-api.com.ico"
+markdown: "## Overview\n\nWhisper API converts speech in audio and video files up to 10GB into text using OpenAI's Whisper model, with over 98 languages, adjustable model settings and a few free credits to start.\n\n## Links\n\n- Website: <https://whisper-api.com/>\n\nListed under Transcription, Speech to Text, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "SWE-agent"
+description: "SWE-agent, from Princeton, reads a GitHub issue and attempts a fix on its own, moving around the repo, changing files and running tests with a language model of your choice."
+source_url: "https://github.com/SWE-agent/SWE-agent"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSWE-agent, from Princeton, reads a GitHub issue and attempts a fix on its own, moving around the repo, changing files and running tests with a language model of your choice.\n\n## Links\n\n- Repository: <https://github.com/SWE-agent/SWE-agent>\n\nLicense: MIT.\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

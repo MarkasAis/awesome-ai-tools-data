@@ -1,0 +1,12 @@
+name: "Adomate"
+description: "Adomate is an AI ad agent for Meta. It researches what already performs well, drafts brand-matched creatives, and helps you push the best ones live."
+source_url: "https://adomate.com/"
+featured: false
+category:
+  - "advertising"
+  - "marketing-analytics"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/adomate.com.ico"
+markdown: "## Overview\n\nAdomate is an AI ad agent for Meta. It researches what already performs well, drafts brand-matched creatives, and helps you push the best ones live.\n\n## Links\n\n- Website: <https://adomate.com/>\n\nListed under Advertising, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

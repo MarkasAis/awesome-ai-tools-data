@@ -1,0 +1,12 @@
+name: "foorilla"
+description: "foorilla is a workspace for coders, builders and makers, and the home of the ai-jobs.net board listing AI, machine learning and data science jobs."
+source_url: "https://foorilla.com/"
+featured: false
+category:
+  - "job-search"
+  - "developer-tools"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/foorilla.com.ico"
+markdown: "## Overview\n\nfoorilla is a workspace for coders, builders and makers, and the home of the ai-jobs.net board listing AI, machine learning and data science jobs.\n\n## Links\n\n- Website: <https://foorilla.com/>\n\nListed under Job Search, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

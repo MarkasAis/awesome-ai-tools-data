@@ -1,0 +1,13 @@
+name: "The Polyglot Protocol"
+description: "The Polyglot Protocol is a transferable rulebook that guides coding agents through examining a repository, choosing a language, building, testing and auditing generated code."
+source_url: "https://github.com/sabir-gbs/the-polyglot-protocol"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThe Polyglot Protocol is a transferable rulebook that guides coding agents through examining a repository, choosing a language, building, testing and auditing generated code.\n\n## Links\n\n- Repository: <https://github.com/sabir-gbs/the-polyglot-protocol>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

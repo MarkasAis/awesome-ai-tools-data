@@ -1,0 +1,12 @@
+name: "exe.dev"
+description: "exe.dev provides AI agents with a private computer: long-lived Linux VMs, throwaway sandboxes and a coding agent that runs in the browser."
+source_url: "https://exe.dev/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/exe.dev.ico"
+markdown: "## Overview\n\nexe.dev provides AI agents with a private computer: long-lived Linux VMs, throwaway sandboxes and a coding agent that runs in the browser.\n\n## Links\n\n- Website: <https://exe.dev/>\n\nListed under Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

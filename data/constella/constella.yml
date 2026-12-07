@@ -1,0 +1,14 @@
+name: "Constella"
+description: "Constella is a shared memory for teams and agents that recalls past decisions, such as what was agreed in standup, with an API for agents you build."
+source_url: "https://constella.app/"
+featured: false
+category:
+  - "knowledge-management"
+  - "note-taking"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/constella.app.ico"
+markdown: "## Overview\n\nConstella is a shared memory for teams and agents that recalls past decisions, such as what was agreed in standup, with an API for agents you build.\n\n## Links\n\n- Website: <https://constella.app/>\n\nListed under Knowledge Bases, Notes, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

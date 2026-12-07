@@ -1,0 +1,14 @@
+name: "Draft AI"
+description: "A content platform for teams that generates articles with AI and adds structured workflows, collaboration tools and brand voice settings."
+source_url: "https://getdraft.ai/"
+featured: false
+category:
+  - "blog-writing"
+  - "content-generators"
+  - "team-collaboration"
+tags:
+  - "enterprise"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/getdraft.ai.ico"
+markdown: "## Overview\n\nA content platform for teams that generates articles with AI and adds structured workflows, collaboration tools and brand voice settings.\n\n## Links\n\n- Website: <https://getdraft.ai/>\n\nListed under Blog Writing, Content Generators, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

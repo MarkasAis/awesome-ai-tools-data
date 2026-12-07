@@ -1,0 +1,13 @@
+name: "AIHumanize"
+description: "AIHumanize rewrites machine-written text so it passes for human writing and can slip past AI detectors, with no signup required to try it."
+source_url: "https://aihumanize.com/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "rewriting-paraphrasing"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/aihumanize.com.ico"
+markdown: "## Overview\n\nAIHumanize rewrites machine-written text so it passes for human writing and can slip past AI detectors, with no signup required to try it.\n\n## Links\n\n- Website: <https://aihumanize.com/>\n\nListed under AI Humanizers, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

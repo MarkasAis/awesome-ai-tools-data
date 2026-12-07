@@ -1,0 +1,13 @@
+name: "Greip"
+description: "Greip is an API that helps online businesses block fraud in real time using risk signals from IP addresses, emails, phone numbers, cards and payments."
+source_url: "https://greip.io/"
+featured: false
+category:
+  - "ai-security"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/greip.io.ico"
+markdown: "## Overview\n\nGreip is an API that helps online businesses block fraud in real time using risk signals from IP addresses, emails, phone numbers, cards and payments.\n\n## Links\n\n- Website: <https://greip.io/>\n\nListed under AI Security, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

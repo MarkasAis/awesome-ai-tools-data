@@ -1,0 +1,12 @@
+name: "Snyk Agent Scan"
+description: "Security scanner for AI agents and MCP servers. Detects vulnerabilities in tool configurations, permissions, and data flows."
+source_url: "https://github.com/snyk/agent-scan"
+featured: false
+category:
+  - "ai-security"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nSnyk Agent Scan is a security scanner for AI agents and MCP servers.\r\n\r\n## Features\r\n\r\n- Security scanner for AI agents and MCP servers\r\n- Detects vulnerabilities in tool configurations\r\n- Detects vulnerabilities in permissions\r\n- Detects vulnerabilities in data flows\r\n\r\n## Pricing\r\n\r\nOpen source. Repository: https://github.com/snyk/agent-scan\n"
+updated_at: "2026-12-07 19:52"

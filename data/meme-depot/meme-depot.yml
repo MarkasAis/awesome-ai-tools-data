@@ -1,0 +1,12 @@
+name: "Meme Depot"
+description: "Meme Depot is a library for saving GIFs, videos and images, where AI adds tags so you can search and find a particular meme months later."
+source_url: "https://memedepot.com/"
+featured: false
+category:
+  - "fun-tools"
+  - "document-assistants"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/memedepot.com.ico"
+markdown: "## Overview\n\nMeme Depot is a library for saving GIFs, videos and images, where AI adds tags so you can search and find a particular meme months later.\n\n## Links\n\n- Website: <https://memedepot.com/>\n\nListed under Fun Tools, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

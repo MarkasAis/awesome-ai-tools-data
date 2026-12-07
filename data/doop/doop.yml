@@ -1,0 +1,14 @@
+name: "Doop"
+description: "Doop is a multiplayer design canvas, free in beta and open source, with a design MCP so Claude Code, Codex and other agents can work next to you on layouts."
+source_url: "https://doop.design/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "design-assistants"
+tags:
+  - "open-source"
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/doop.design.ico"
+markdown: "## Overview\n\nDoop is a multiplayer design canvas, free in beta and open source, with a design MCP so Claude Code, Codex and other agents can work next to you on layouts.\n\n## Links\n\n- Website: <https://doop.design/>\n\nListed under UI & UX Design, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

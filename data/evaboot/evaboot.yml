@@ -1,0 +1,13 @@
+name: "Evaboot"
+description: "A Chrome extension for exporting tidy lead lists from LinkedIn Sales Navigator with a click, finding verified work emails along the way."
+source_url: "https://evaboot.com/"
+featured: false
+category:
+  - "lead-generation"
+  - "web-scraping"
+tags:
+  - "browser-extension"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/evaboot.com.ico"
+markdown: "## Overview\n\nA Chrome extension for exporting tidy lead lists from LinkedIn Sales Navigator with a click, finding verified work emails along the way.\n\n## Links\n\n- Website: <https://evaboot.com/>\n\nListed under Lead Generation, Web Scraping & Data Extraction.\n"
+updated_at: "2026-12-07 19:52"

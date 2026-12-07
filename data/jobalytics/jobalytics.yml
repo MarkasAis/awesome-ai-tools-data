@@ -1,0 +1,14 @@
+name: "Jobalytics"
+description: "Jobalytics checks a resume against a job posting, shows the match percentage and missing keywords, and helps it get past applicant tracking filters."
+source_url: "https://jobalytics.app/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+tags:
+  - "free-plan"
+  - "browser-extension"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/jobalytics.app.ico"
+markdown: "## Overview\n\nJobalytics checks a resume against a job posting, shows the match percentage and missing keywords, and helps it get past applicant tracking filters.\n\n## Links\n\n- Website: <https://jobalytics.app/>\n\nListed under Resumes & Cover Letters, Job Search.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Plane"
+description: "Plane manages projects for human teams and AI agents, bundling projects, a wiki and AI, and can run in the cloud, self-hosted or fully air-gapped."
+source_url: "https://plane.so/"
+featured: false
+category:
+  - "project-management"
+  - "team-collaboration"
+  - "knowledge-management"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/plane.so.ico"
+markdown: "## Overview\n\nPlane manages projects for human teams and AI agents, bundling projects, a wiki and AI, and can run in the cloud, self-hosted or fully air-gapped.\n\n## Links\n\n- Website: <https://plane.so/>\n\nListed under Project Management, Team Collaboration, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

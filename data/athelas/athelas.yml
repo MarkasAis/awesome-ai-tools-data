@@ -1,0 +1,14 @@
+name: "Athelas"
+description: "Athelas is a clinic platform combining electronic health records, billing and revenue cycle management, and ambient AI that documents patient visits."
+source_url: "https://athelas.com/"
+featured: false
+category:
+  - "health-medicine"
+  - "transcription"
+  - "document-assistants"
+tags:
+  - "enterprise"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/athelas.com.ico"
+markdown: "## Overview\n\nAthelas is a clinic platform combining electronic health records, billing and revenue cycle management, and ambient AI that documents patient visits.\n\n## Links\n\n- Website: <https://athelas.com/>\n\nListed under Health & Medicine, Transcription, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

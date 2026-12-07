@@ -1,0 +1,14 @@
+name: "hCaptcha"
+description: "hCaptcha protects websites, apps and APIs against abuse with live bot detection, fraud prevention, account protection and controls for AI agents, with privacy as a design priority."
+source_url: "https://hcaptcha.com/"
+featured: false
+category:
+  - "ai-security"
+tags:
+  - "api"
+  - "privacy-focused"
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/hcaptcha.com.ico"
+markdown: "## Overview\n\nhCaptcha protects websites, apps and APIs against abuse with live bot detection, fraud prevention, account protection and controls for AI agents, with privacy as a design priority.\n\n## Links\n\n- Website: <https://hcaptcha.com/>\n\nListed under AI Security.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "CarAPI.dev"
+description: "Comprehensive automotive data API with VIN decoding, stolen vehicle checks, vehicle valuation, inspection data, and more. Free tier includes 100 requests/month across all 9 endpoints."
+source_url: "https://carapi.dev/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/carapi.dev.ico"
+markdown: "## Overview\r\n\r\nCarAPI.dev is a comprehensive automotive data API.\r\n\r\n## Features\r\n\r\n- VIN decoding\r\n- Stolen vehicle checks\r\n- Vehicle valuation\r\n- Inspection data\r\n- 9 endpoints\r\n- Free tier: 100 requests/month across all endpoints\r\n\r\n## Pricing\r\n\r\nFree tier includes 100 requests/month across all 9 endpoints.\n"
+updated_at: "2026-12-07 19:52"

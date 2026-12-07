@@ -1,0 +1,12 @@
+name: "Scrolltide"
+description: "Scrolltide gathers templates and AI prompts for websites with cinematic scrolling: paste a prompt into your AI tool and get a site that moves."
+source_url: "https://scrolltide.co/"
+featured: false
+category:
+  - "prompt-tools"
+  - "website-builders"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/scrolltide.co.ico"
+markdown: "## Overview\n\nScrolltide gathers templates and AI prompts for websites with cinematic scrolling: paste a prompt into your AI tool and get a site that moves.\n\n## Links\n\n- Website: <https://scrolltide.co/>\n\nListed under Prompt Tools, AI Website Builders.\n"
+updated_at: "2026-12-07 19:52"

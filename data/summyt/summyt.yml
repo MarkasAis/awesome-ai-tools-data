@@ -1,0 +1,12 @@
+name: "SummYT"
+description: "SummYT summarizes YouTube videos from a pasted link, pulling out the key points so people can understand long videos in less time."
+source_url: "https://summyt.app/"
+featured: false
+category:
+  - "summarizers"
+  - "learning-assistants"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/summyt.app.ico"
+markdown: "## Overview\n\nSummYT summarizes YouTube videos from a pasted link, pulling out the key points so people can understand long videos in less time.\n\n## Links\n\n- Website: <https://summyt.app/>\n\nListed under Summarizers, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

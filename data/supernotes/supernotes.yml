@@ -1,0 +1,13 @@
+name: "Supernotes"
+description: "Collaborative note app built on notecards that support Markdown, LaTeX, images and emoji, for organizing ideas and sharing with others. Free to get started."
+source_url: "https://supernotes.app/"
+featured: false
+category:
+  - "note-taking"
+  - "knowledge-management"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/supernotes.app.ico"
+markdown: "## Overview\n\nCollaborative note app built on notecards that support Markdown, LaTeX, images and emoji, for organizing ideas and sharing with others. Free to get started.\n\n## Links\n\n- Website: <https://supernotes.app/>\n\nListed under Notes, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

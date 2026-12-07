@@ -1,0 +1,12 @@
+name: "Looking Glass (ru-DALLE)"
+description: "A Colab notebook that makes fine-tuning the ruDALL-E image model quick and simple for hobbyists and artists."
+source_url: "https://colab.research.google.com/drive/11vdS9dpcZz2Q2efkOjcwyax4oob6N40G"
+featured: false
+category:
+  - "text-to-image"
+  - "ml-platforms"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/colab.research.google.com.ico"
+markdown: "## Overview\n\nA Colab notebook that makes fine-tuning the ruDALL-E image model quick and simple for hobbyists and artists.\n\n## Links\n\n- Website: <https://colab.research.google.com/drive/11vdS9dpcZz2Q2efkOjcwyax4oob6N40G>\n\nListed under Text to Image, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

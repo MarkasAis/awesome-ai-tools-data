@@ -1,0 +1,12 @@
+name: "Donely"
+description: "Donely is a cloud dashboard for deploying and scaling any number of OpenClaw agents, with no DevOps experience needed."
+source_url: "https://donely.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "agent-builders"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/donely.ai.ico"
+markdown: "## Overview\n\nDonely is a cloud dashboard for deploying and scaling any number of OpenClaw agents, with no DevOps experience needed.\n\n## Links\n\n- Website: <https://donely.ai/>\n\nListed under Agent Infrastructure, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

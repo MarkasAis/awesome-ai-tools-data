@@ -1,0 +1,12 @@
+name: "Speak"
+description: "Speak is a language learning app where people hold real conversations with an AI tutor and receive feedback on their speaking."
+source_url: "https://speak.com/"
+featured: false
+category:
+  - "language-learning"
+  - "voice-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/speak.com.ico"
+markdown: "## Overview\n\nSpeak is a language learning app where people hold real conversations with an AI tutor and receive feedback on their speaking.\n\n## Links\n\n- Website: <https://speak.com/>\n\nListed under Language Learning, Voice Assistants & Voice Agents.\n"
+updated_at: "2026-12-07 19:52"

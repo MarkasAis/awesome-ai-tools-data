@@ -1,0 +1,12 @@
+name: "Intenta"
+description: "Rewrites stiff AI-generated writing into natural human language, letting you choose a tone while the meaning stays intact."
+source_url: "https://intenta.ai/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "rewriting-paraphrasing"
+tags: []
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/intenta.ai.ico"
+markdown: "## Overview\n\nRewrites stiff AI-generated writing into natural human language, letting you choose a tone while the meaning stays intact.\n\n## Links\n\n- Website: <https://intenta.ai/>\n\nListed under AI Humanizers, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

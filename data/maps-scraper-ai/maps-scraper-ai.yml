@@ -1,0 +1,12 @@
+name: "Maps Scraper AI"
+description: "Maps Scraper AI pulls business listings, reviews and locations out of Google Maps so marketers and sales teams can build lead lists and study markets."
+source_url: "https://mapsscraper.ai/"
+featured: false
+category:
+  - "web-scraping"
+  - "lead-generation"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/mapsscraper.ai.ico"
+markdown: "## Overview\n\nMaps Scraper AI pulls business listings, reviews and locations out of Google Maps so marketers and sales teams can build lead lists and study markets.\n\n## Links\n\n- Website: <https://mapsscraper.ai/>\n\nListed under Web Scraping & Data Extraction, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

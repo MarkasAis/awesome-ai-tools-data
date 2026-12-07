@@ -1,0 +1,13 @@
+name: "JARVIS"
+description: "JARVIS is a Microsoft system in which a large language model acts as controller and connects to models from the machine learning community to solve tasks."
+source_url: "https://github.com/microsoft/JARVIS"
+featured: false
+category:
+  - "autonomous-agents"
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nJARVIS is a Microsoft system in which a large language model acts as controller and connects to models from the machine learning community to solve tasks.\n\n## Links\n\n- Repository: <https://github.com/microsoft/JARVIS>\n\nLicense: MIT.\n\nListed under Autonomous Agents, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

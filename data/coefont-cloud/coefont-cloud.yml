@@ -1,0 +1,15 @@
+name: "CoeFont CLOUD"
+description: "CoeFont turns your speech into natural spoken foreign languages for companies, and provides AI voices in many languages along with voice creation and conversion."
+source_url: "https://coefont.cloud/"
+featured: false
+category:
+  - "voice-translation"
+  - "text-to-speech"
+  - "voice-cloning"
+tags:
+  - "multilingual"
+  - "enterprise"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/coefont.cloud.ico"
+markdown: "## Overview\n\nCoeFont turns your speech into natural spoken foreign languages for companies, and provides AI voices in many languages along with voice creation and conversion.\n\n## Links\n\n- Website: <https://coefont.cloud/>\n\nListed under Voice Translation, Text to Speech, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Ultron AI"
+description: "Ultron AI watches your screen in real time and narrates what it sees by voice, using vision models, local memory and a choice of over 50 language models."
+source_url: "https://metabrixlab.com/"
+featured: false
+category:
+  - "voice-assistants"
+  - "personal-assistants"
+tags:
+  - "local"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/metabrixlab.com.ico"
+markdown: "## Overview\n\nUltron AI watches your screen in real time and narrates what it sees by voice, using vision models, local memory and a choice of over 50 language models.\n\n## Links\n\n- Website: <https://metabrixlab.com/>\n\nListed under Voice Assistants & Voice Agents, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

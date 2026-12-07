@@ -1,0 +1,13 @@
+name: "AI Lawyer"
+description: "AI Lawyer acts as a personal legal assistant, offering practical legal information, document templates and drafting aid for everyday legal questions."
+source_url: "https://ailawyer.pro/"
+featured: false
+category:
+  - "legal"
+  - "research-tools"
+  - "document-assistants"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/ailawyer.pro.ico"
+markdown: "## Overview\n\nAI Lawyer acts as a personal legal assistant, offering practical legal information, document templates and drafting aid for everyday legal questions.\n\n## Links\n\n- Website: <https://ailawyer.pro/>\n\nListed under Legal & Contracts, Research Tools, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

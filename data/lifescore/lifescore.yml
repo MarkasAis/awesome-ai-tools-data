@@ -1,0 +1,11 @@
+name: "LifeScore"
+description: "LifeScore builds a parametric music tool and adaptive platform that produces real-time soundtracks, working with musicians recorded at Abbey Road Studios."
+source_url: "https://www.lifescoremusic.com/"
+featured: false
+category:
+  - "music-generators"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/lifescoremusic.com.ico"
+markdown: "## Overview\n\nLifeScore builds a parametric music tool and adaptive platform that produces real-time soundtracks, working with musicians recorded at Abbey Road Studios.\n\n## Links\n\n- Website: <https://www.lifescoremusic.com/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

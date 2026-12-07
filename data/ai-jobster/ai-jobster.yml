@@ -1,0 +1,11 @@
+name: "AI Jobster"
+description: "AI Jobster pulls AI and technology vacancies from employers' career pages and sends subscribers a daily email of the ones that fit."
+source_url: "https://aijobster.work/"
+featured: false
+category:
+  - "job-search"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/aijobster.work.ico"
+markdown: "## Overview\n\nAI Jobster pulls AI and technology vacancies from employers' career pages and sends subscribers a daily email of the ones that fit.\n\n## Links\n\n- Website: <https://aijobster.work/>\n\nListed under Job Search.\n"
+updated_at: "2026-12-07 19:52"

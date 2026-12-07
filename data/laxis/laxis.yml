@@ -1,0 +1,14 @@
+name: "Laxis"
+description: "Laxis pairs an AI note taker with a voice keyboard and recording hardware, and writes up meetings without a bot joining, in more than 100 languages."
+source_url: "https://laxis.com/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "recorders-note-takers"
+  - "transcription"
+tags:
+  - "multilingual"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/laxis.com.ico"
+markdown: "## Overview\n\nLaxis pairs an AI note taker with a voice keyboard and recording hardware, and writes up meetings without a bot joining, in more than 100 languages.\n\n## Links\n\n- Website: <https://laxis.com/>\n\nListed under Meeting Assistants, Recorders & Note Takers, Transcription.\n"
+updated_at: "2026-12-07 19:52"

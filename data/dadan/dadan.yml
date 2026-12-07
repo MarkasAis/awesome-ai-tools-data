@@ -1,0 +1,15 @@
+name: "dadan"
+description: "Dadan records, edits, hosts and shares videos, adds interactive elements and engagement analytics, and connects to ChatGPT and Claude through an MCP server."
+source_url: "https://dadan.io/"
+featured: false
+category:
+  - "screen-recording"
+  - "video-editors"
+  - "team-collaboration"
+tags:
+  - "free-plan"
+  - "api"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/dadan.io.ico"
+markdown: "## Overview\n\nDadan records, edits, hosts and shares videos, adds interactive elements and engagement analytics, and connects to ChatGPT and Claude through an MCP server.\n\n## Links\n\n- Website: <https://dadan.io/>\n\nListed under Screen & Video Recording, AI Video Editors, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

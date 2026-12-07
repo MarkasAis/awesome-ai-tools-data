@@ -1,0 +1,12 @@
+name: "Build Club"
+description: "Build Club is a global community and learning platform where people build with AI together."
+source_url: "https://buildclub.ai/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/buildclub.ai.ico"
+markdown: "## Overview\n\nBuild Club is a global community and learning platform where people build with AI together.\n\n## Links\n\n- Website: <https://buildclub.ai/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

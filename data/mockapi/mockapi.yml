@@ -1,0 +1,13 @@
+name: "MockAPI"
+description: "Simple tool that lets you quickly mock up APIs, generate custom data, and perform operations using a RESTful interface. Meant to be a prototyping/testing/learning tool. One project/2 resources per project for free."
+source_url: "https://mockapi.io/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/mockapi.io.ico"
+markdown: "## Overview\r\n\r\nMockAPI is a simple tool for quickly mocking up APIs.\r\n\r\n## Features\r\n\r\n- Quickly mock up APIs\r\n- Generate custom data\r\n- Perform operations using a RESTful interface\r\n- Prototyping, testing, and learning tool\r\n- One project with 2 resources per project for free\r\n\r\n## Pricing\r\n\r\nFree tier: one project with 2 resources per project.\n"
+updated_at: "2026-12-07 19:52"

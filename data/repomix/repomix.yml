@@ -1,0 +1,12 @@
+name: "Repomix"
+description: "Repomix bundles a local or remote code repository into one XML, Markdown, JSON or text file that AI models can read, handy for code review and for feeding Claude, ChatGPT or Gemini."
+source_url: "https://repomix.com/"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/repomix.com.ico"
+markdown: "## Overview\n\nRepomix bundles a local or remote code repository into one XML, Markdown, JSON or text file that AI models can read, handy for code review and for feeding Claude, ChatGPT or Gemini.\n\n## Links\n\n- Website: <https://repomix.com/>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

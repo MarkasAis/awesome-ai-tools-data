@@ -1,0 +1,13 @@
+name: "Writefull"
+description: "Writefull checks and improves academic writing with AI, giving researchers language feedback, rewriting help and LaTeX support for papers."
+source_url: "https://writefull.com/"
+featured: false
+category:
+  - "academic-writing"
+  - "grammar-checkers"
+  - "writing-assistants"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/writefull.com.ico"
+markdown: "## Overview\n\nWritefull checks and improves academic writing with AI, giving researchers language feedback, rewriting help and LaTeX support for papers.\n\n## Links\n\n- Website: <https://writefull.com/>\n\nListed under Essay & Academic Writing, Grammar & Spelling Checkers, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Spinach AI"
+description: "Spinach is a meeting assistant that helps run the call, summarizes the discussion and automates follow-up tasks, connecting to your tools and handling 100 languages."
+source_url: "https://spinach.ai/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "recorders-note-takers"
+tags:
+  - "multilingual"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/spinach.ai.ico"
+markdown: "## Overview\n\nSpinach is a meeting assistant that helps run the call, summarizes the discussion and automates follow-up tasks, connecting to your tools and handling 100 languages.\n\n## Links\n\n- Website: <https://spinach.ai/>\n\nListed under Meeting Assistants, Recorders & Note Takers.\n"
+updated_at: "2026-12-07 19:52"

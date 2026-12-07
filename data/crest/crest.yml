@@ -1,0 +1,13 @@
+name: "Crest"
+description: "Crest puts permission requests from Copilot CLI, Codex and Claude Code on the MacBook notch so you can allow, deny or reply with a tap."
+source_url: "https://crestnotch.app/claude-code-notch"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/crestnotch.app.ico"
+markdown: "## Overview\n\nCrest puts permission requests from Copilot CLI, Codex and Claude Code on the MacBook notch so you can allow, deny or reply with a tap.\n\n## Links\n\n- Website: <https://crestnotch.app/claude-code-notch>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

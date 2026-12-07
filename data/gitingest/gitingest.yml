@@ -1,0 +1,11 @@
+name: "Gitingest"
+description: "Gitingest turns a Git repository into a single plain-text summary of its code that you can hand to an LLM."
+source_url: "https://gitingest.com/"
+featured: false
+category:
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/gitingest.com.ico"
+markdown: "## Overview\n\nGitingest turns a Git repository into a single plain-text summary of its code that you can hand to an LLM.\n\n## Links\n\n- Website: <https://gitingest.com/>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

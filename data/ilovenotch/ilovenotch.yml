@@ -1,0 +1,15 @@
+name: "ILoveNotch"
+description: "ILoveNotch is a free, open-source Mac app that fills the MacBook notch with widgets and also shows when your Copilot, Cursor, Codex and Claude limits reset."
+source_url: "https://github.com/niyamvora/ILoveNotch"
+featured: false
+category:
+  - "productivity-tools"
+  - "llmops-observability"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nILoveNotch is a free, open-source Mac app that fills the MacBook notch with widgets and also shows when your Copilot, Cursor, Codex and Claude limits reset.\n\n## Links\n\n- Repository: <https://github.com/niyamvora/ILoveNotch>\n\nLicense: MIT.\n\nListed under Productivity Tools, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

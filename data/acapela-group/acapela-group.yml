@@ -1,0 +1,14 @@
+name: "Acapela Group"
+description: "Acapela Group builds AI voices for services, apps and devices that need to talk, offering more than 30 languages, about 200 stock voices and custom voice creation."
+source_url: "https://www.acapela-group.com/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-cloning"
+tags:
+  - "multilingual"
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/acapela-group.com.ico"
+markdown: "## Overview\n\nAcapela Group builds AI voices for services, apps and devices that need to talk, offering more than 30 languages, about 200 stock voices and custom voice creation.\n\n## Links\n\n- Website: <https://www.acapela-group.com/>\n\nListed under Text to Speech, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

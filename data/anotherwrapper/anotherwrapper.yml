@@ -1,0 +1,12 @@
+name: "AnotherWrapper"
+description: "AnotherWrapper is a Next.js starter kit for AI products, shipping with more than ten demo apps, support for several AI providers and basic SaaS plumbing."
+source_url: "https://anotherwrapper.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "app-builders"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/anotherwrapper.com.ico"
+markdown: "## Overview\n\nAnotherWrapper is a Next.js starter kit for AI products, shipping with more than ten demo apps, support for several AI providers and basic SaaS plumbing.\n\n## Links\n\n- Website: <https://anotherwrapper.com/>\n\nListed under Developer Tools, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

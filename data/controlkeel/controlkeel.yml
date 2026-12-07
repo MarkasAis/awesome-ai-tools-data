@@ -1,0 +1,13 @@
+name: "ControlKeel"
+description: "ControlKeel is a control plane for governing AI coding agents: it validates risky actions, requires approvals, records findings, tracks budgets and builds proof bundles for Claude Code, Codex CLI, Cursor and others."
+source_url: "https://github.com/aryaminus/controlkeel"
+featured: false
+category:
+  - "ai-governance"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nControlKeel is a control plane for governing AI coding agents: it validates risky actions, requires approvals, records findings, tracks budgets and builds proof bundles for Claude Code, Codex CLI, Cursor and others.\n\n## Links\n\n- Repository: <https://github.com/aryaminus/controlkeel>\n\nListed under AI Governance & Safety, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "lakeFS"
+description: "lakeFS is data version control with immutable commits, audit trails and RBAC-compatible governance for vector data lakes. Zero-copy branching and instant rollback make embeddings reproducible."
+source_url: "https://lakefs.io/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/lakefs.io.ico"
+markdown: "## Overview\r\n\r\nlakeFS is a data version control platform that provides a Git-like experience for managing data in object storage. In the context of AI and vector workloads, it enables teams to version embeddings, index manifests, and encoder configurations as immutable commits, ensuring reproducibility and governance.\r\n\r\n## Key Capabilities for Vector Workflows\r\n\r\n- **Version embeddings, index manifests, and encoder configs** as immutable commits for full traceability\r\n- **Rebuild on isolated branches** when models, parameters, or datasets change without impacting production\r\n- **Validate recall and latency in CI/CD** before promoting a new index version\r\n- **Instant rollback** by serving a previous commit or tagged version\r\n- **Zero-copy branching** to mitigate additional storage costs for embeddings and index artifacts\r\n- **Retention and GC policies** for untagged builds to manage storage efficiently\r\n\r\n## Recommended Integration Pattern\r\n\r\n- Use Spark or Ray to generate embeddings\r\n- Use dbt for upstream feature engineering\r\n- Use Airflow or Dagster to orchestrate the branch → build → benchmark → tag → merge cycle\r\n- Exporters publish index files (HNSW/IVF/PQ/ScaNN) or backend apply manifests with a resolver mapping {commit → vector backend URI} for backends like Milvus, pgvector, Weaviate, or Pinecone\r\n\r\n## Engineering Tradeoffs\r\n\r\n**Pros:**\r\n- Reproducibility across environments\r\n- Backend flexibility, works with any vector database\r\n- One-click rollback via versioned commits\r\n- Automation-controlled promotion gates\r\n\r\n**Cons:**\r\n- Additional storage overhead for embeddings and index artifacts (mitigated by zero-copy branching and GC policies)\r\n\r\n## Pricing\r\n\r\nlakeFS offers a free open-source edition and a managed cloud offering with enterprise features.\n"
+updated_at: "2026-12-07 19:52"

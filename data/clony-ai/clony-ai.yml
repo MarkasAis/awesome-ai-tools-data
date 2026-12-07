@@ -1,0 +1,13 @@
+name: "Clony AI"
+description: "Clony AI makes talking photos and AI song covers, using voice cloning and lip sync."
+source_url: "https://clony.app/"
+featured: false
+category:
+  - "voice-cloning"
+  - "lip-sync"
+  - "music-generators"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/clony.app.ico"
+markdown: "## Overview\n\nClony AI makes talking photos and AI song covers, using voice cloning and lip sync.\n\n## Links\n\n- Website: <https://clony.app/>\n\nListed under Voice Cloning, Lip Sync, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

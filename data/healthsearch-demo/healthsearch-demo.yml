@@ -1,0 +1,13 @@
+name: "Healthsearch Demo"
+description: "Healthsearch Demo is an open-source application using Weaviate for semantic vector search over supplement product reviews, with natural-language retrieval and Docker setup. A RAG prototype for e-commerce search."
+source_url: "https://github.com/weaviate/healthsearch-demo"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nHealthsearch Demo shows semantic product search with Weaviate vector DB.\r\n\r\n## Features\r\n\r\n- Semantic search on reviews\r\n- Natural-language queries\r\n- Docker full-stack\r\n- Backend/frontend separation\r\n\r\n## Pricing\r\n\r\nFree open-source.\n"
+updated_at: "2026-12-07 19:52"

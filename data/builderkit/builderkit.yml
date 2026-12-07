@@ -1,0 +1,12 @@
+name: "BuilderKit"
+description: "A Next.js starter kit for AI SaaS products, with 17 ready-made AI apps, modules, Supabase and Stripe integration, so developers can deploy in hours."
+source_url: "https://builderkit.ai/"
+featured: false
+category:
+  - "developer-tools"
+  - "app-builders"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/builderkit.ai.ico"
+markdown: "## Overview\n\nA Next.js starter kit for AI SaaS products, with 17 ready-made AI apps, modules, Supabase and Stripe integration, so developers can deploy in hours.\n\n## Links\n\n- Website: <https://builderkit.ai/>\n\nListed under Developer Tools, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

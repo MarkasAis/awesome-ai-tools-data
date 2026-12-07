@@ -1,0 +1,12 @@
+name: "CAMEL"
+description: "Python framework for researching and building agents, multi-agent"
+source_url: "https://github.com/camel-ai/camel"
+featured: false
+category:
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nCAMEL is a Python framework for researching and building AI agents, multi-agent systems, tasks, and simulated environments.\r\n\r\n## Features\r\n\r\n- Agent research and building\r\n- Multi-agent system support\r\n- Task management\r\n- Simulated environments\r\n\r\n## Deployment\r\n\r\n- Library for self-managed applications\r\n\r\n## License\r\n\r\nApache-2.0\n"
+updated_at: "2026-12-07 19:52"

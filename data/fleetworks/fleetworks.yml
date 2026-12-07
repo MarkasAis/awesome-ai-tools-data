@@ -1,0 +1,12 @@
+name: "FleetWorks"
+description: "FleetWorks uses AI agents to handle communication and price negotiation with carriers for freight brokers and shippers."
+source_url: "https://fleetworks.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "voice-assistants"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/fleetworks.ai.ico"
+markdown: "## Overview\n\nFleetWorks uses AI agents to handle communication and price negotiation with carriers for freight brokers and shippers.\n\n## Links\n\n- Website: <https://fleetworks.ai/>\n\nListed under Workflow Automation, Voice Assistants & Voice Agents.\n"
+updated_at: "2026-12-07 19:52"

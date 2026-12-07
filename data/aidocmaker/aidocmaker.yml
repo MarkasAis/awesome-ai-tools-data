@@ -1,0 +1,15 @@
+name: "Aidocmaker"
+description: "Aidocmaker generates documents, presentations, spreadsheets, PDFs and voiceovers from a prompt, in multiple languages, with a free option."
+source_url: "https://aidocmaker.com/"
+featured: false
+category:
+  - "document-assistants"
+  - "presentations"
+  - "report-writing"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/aidocmaker.com.ico"
+markdown: "## Overview\n\nAidocmaker generates documents, presentations, spreadsheets, PDFs and voiceovers from a prompt, in multiple languages, with a free option.\n\n## Links\n\n- Website: <https://aidocmaker.com/>\n\nListed under Document Assistants, Presentation Makers, Report Writing.\n"
+updated_at: "2026-12-07 19:52"

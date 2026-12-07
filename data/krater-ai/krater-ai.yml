@@ -1,0 +1,13 @@
+name: "Krater.AI"
+description: "Krater is a single workspace giving access to GPT, Claude, Gemini and more than 500 other AI models under one subscription."
+source_url: "https://krater.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "content-generators"
+  - "llms"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/krater.ai.ico"
+markdown: "## Overview\n\nKrater is a single workspace giving access to GPT, Claude, Gemini and more than 500 other AI models under one subscription.\n\n## Links\n\n- Website: <https://krater.ai/>\n\nListed under AI Chatbots, Content Generators, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

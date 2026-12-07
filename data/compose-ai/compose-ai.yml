@@ -1,0 +1,14 @@
+name: "Compose AI"
+description: "Compose AI is a Chrome extension that autocompletes your sentences as you type, to speed up emails and other writing."
+source_url: "https://compose.ai/"
+featured: false
+category:
+  - "writing-assistants"
+  - "email-assistants"
+tags:
+  - "browser-extension"
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/compose.ai.ico"
+markdown: "## Overview\n\nCompose AI is a Chrome extension that autocompletes your sentences as you type, to speed up emails and other writing.\n\n## Links\n\n- Website: <https://compose.ai/>\n\nListed under Writing Assistants, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

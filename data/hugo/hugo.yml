@@ -1,0 +1,12 @@
+name: "Hugo"
+description: "Hugo is a support agent that answers customer requests across channels at any hour, plugs into the existing stack and keeps human staff in charge."
+source_url: "https://hugo.ai/"
+featured: false
+category:
+  - "customer-support"
+  - "ai-chatbots"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/hugo.ai.ico"
+markdown: "## Overview\n\nHugo is a support agent that answers customer requests across channels at any hour, plugs into the existing stack and keeps human staff in charge.\n\n## Links\n\n- Website: <https://hugo.ai/>\n\nListed under Customer Support, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

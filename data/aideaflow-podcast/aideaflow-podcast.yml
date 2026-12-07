@@ -1,0 +1,14 @@
+name: "AIdeaFlow Podcast"
+description: "AIdeaFlow Podcast turns pasted text into a conversation between two hosts, using over 100 ElevenLabs voices in several languages, for students, professionals and creators."
+source_url: "https://aideaflowpodcast.com/"
+featured: false
+category:
+  - "podcast-tools"
+  - "text-to-speech"
+  - "content-generators"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/aideaflowpodcast.com.ico"
+markdown: "## Overview\n\nAIdeaFlow Podcast turns pasted text into a conversation between two hosts, using over 100 ElevenLabs voices in several languages, for students, professionals and creators.\n\n## Links\n\n- Website: <https://aideaflowpodcast.com/>\n\nListed under Podcast Tools, Text to Speech, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

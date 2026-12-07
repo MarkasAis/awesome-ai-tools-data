@@ -1,0 +1,12 @@
+name: "ViralVideo"
+description: "ViralVideo makes social media videos from text, adding realistic voiceovers and moving visuals."
+source_url: "https://viralvideo.app/"
+featured: false
+category:
+  - "text-to-video"
+  - "video-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/viralvideo.app.ico"
+markdown: "## Overview\n\nViralVideo makes social media videos from text, adding realistic voiceovers and moving visuals.\n\n## Links\n\n- Website: <https://viralvideo.app/>\n\nListed under Text to Video, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

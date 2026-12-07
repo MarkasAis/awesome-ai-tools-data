@@ -1,0 +1,13 @@
+name: "Kin AI"
+description: "Kin is a personal AI companion that remembers your life and details, and offers guidance and support when you need it."
+source_url: "https://mykin.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "coaching"
+  - "mental-health"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/mykin.ai.ico"
+markdown: "## Overview\n\nKin is a personal AI companion that remembers your life and details, and offers guidance and support when you need it.\n\n## Links\n\n- Website: <https://mykin.ai/>\n\nListed under Personal Assistants, Coaching, Mental Health & Wellbeing.\n"
+updated_at: "2026-12-07 19:52"

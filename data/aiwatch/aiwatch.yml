@@ -1,0 +1,13 @@
+name: "AIWatch"
+description: "A live status dashboard for dozens of AI services such as Claude, ChatGPT and Gemini, tracking uptime and incidents, with AI analysis of outages."
+source_url: "https://ai-watch.dev/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/ai-watch.dev.ico"
+markdown: "## Overview\n\nA live status dashboard for dozens of AI services such as Claude, ChatGPT and Gemini, tracking uptime and incidents, with AI analysis of outages.\n\n## Links\n\n- Website: <https://ai-watch.dev/>\n\nListed under Monitoring & Logs, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

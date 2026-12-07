@@ -1,0 +1,13 @@
+name: "MagiCrew"
+description: "MagiCrew is an agent platform with open code. You describe the outcome and a crew of agents researches and builds reports, slide decks, dashboards or spreadsheets."
+source_url: "https://magicrew.ai/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "productivity-tools"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/magicrew.ai.ico"
+markdown: "## Overview\n\nMagiCrew is an agent platform with open code. You describe the outcome and a crew of agents researches and builds reports, slide decks, dashboards or spreadsheets.\n\n## Links\n\n- Website: <https://magicrew.ai/>\n\nListed under Autonomous Agents, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

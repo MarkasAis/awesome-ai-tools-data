@@ -1,0 +1,12 @@
+name: "Othor AI"
+description: "Othor is a business intelligence tool that runs read-only overnight, computing and testing each figure so every number can be traced back."
+source_url: "https://othor.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "marketing-analytics"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/othor.ai.ico"
+markdown: "## Overview\n\nOthor is a business intelligence tool that runs read-only overnight, computing and testing each figure so every number can be traced back.\n\n## Links\n\n- Website: <https://othor.ai/>\n\nListed under Data Analysis & BI, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "TeleportHQ"
+description: "An AI website and UI builder that exports code for developers. It supports collaboration and component reuse."
+source_url: "https://teleporthq.io/"
+featured: false
+category:
+  - "no-code-low-code"
+  - "website-builders"
+  - "ui-ux-design"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/teleporthq.io.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://teleporthq.io/>\r\n\r\nLicense: Proprietary.\n"
+updated_at: "2026-12-07 19:52"

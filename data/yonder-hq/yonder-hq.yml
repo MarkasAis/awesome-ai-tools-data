@@ -1,0 +1,12 @@
+name: "Yonder HQ"
+description: "Yonder uses AI to take calls, answer chats, manage reviews and bookings and talk with guests on behalf of tour operators and tourism businesses."
+source_url: "https://yonderhq.com/"
+featured: false
+category:
+  - "customer-support"
+  - "review-management"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/yonderhq.com.ico"
+markdown: "## Overview\n\nYonder uses AI to take calls, answer chats, manage reviews and bookings and talk with guests on behalf of tour operators and tourism businesses.\n\n## Links\n\n- Website: <https://yonderhq.com/>\n\nListed under Customer Support, Review Management.\n"
+updated_at: "2026-12-07 19:52"

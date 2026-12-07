@@ -1,0 +1,13 @@
+name: "Google Code Wiki"
+description: "Code Wiki writes documentation for a codebase automatically and keeps it up to date, covering architecture overviews and API references so developers need not write docs manually."
+source_url: "https://codewiki.google/"
+featured: false
+category:
+  - "api-docs"
+  - "developer-tools"
+  - "knowledge-management"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/codewiki.google.ico"
+markdown: "## Overview\n\nCode Wiki writes documentation for a codebase automatically and keeps it up to date, covering architecture overviews and API references so developers need not write docs manually.\n\n## Links\n\n- Website: <https://codewiki.google/>\n\nListed under API Design & Documentation, Developer Tools, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

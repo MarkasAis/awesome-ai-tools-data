@@ -1,0 +1,17 @@
+name: "Shelly"
+description: "Shelly gives Android phones an AI terminal with an agent runtime, bundling bash, git, Python and Node, a built-in Codex CLI, scheduled agents on the device and local models."
+source_url: "https://github.com/RYOITABASHI/Shelly"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+  - "local-ai"
+tags:
+  - "open-source"
+  - "mobile-app"
+  - "local"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nShelly gives Android phones an AI terminal with an agent runtime, bundling bash, git, Python and Node, a built-in Codex CLI, scheduled agents on the device and local models.\n\n## Links\n\n- Repository: <https://github.com/RYOITABASHI/Shelly>\n\nLicense: GPL-3.0.\n\nListed under Developer Tools, Code Assistants, Local AI.\n"
+updated_at: "2026-12-07 19:52"

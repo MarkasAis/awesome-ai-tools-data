@@ -1,0 +1,12 @@
+name: "Interview Solver"
+description: "Interview Solver is an AI assistant for live coding interviews that stays hidden during screen sharing and generates answers to coding problems instantly."
+source_url: "https://interviewsolver.com/"
+featured: false
+category:
+  - "interview-prep"
+  - "code-assistants"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/interviewsolver.com.ico"
+markdown: "## Overview\n\nInterview Solver is an AI assistant for live coding interviews that stays hidden during screen sharing and generates answers to coding problems instantly.\n\n## Links\n\n- Website: <https://interviewsolver.com/>\n\nListed under Interview Prep, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

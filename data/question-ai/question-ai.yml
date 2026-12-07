@@ -1,0 +1,13 @@
+name: "Question AI"
+description: "Question AI is a free homework helper where students ask an AI for help with their assignments."
+source_url: "https://questionai.io/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/questionai.io.ico"
+markdown: "## Overview\n\nQuestion AI is a free homework helper where students ask an AI for help with their assignments.\n\n## Links\n\n- Website: <https://questionai.io/>\n\nListed under Homework Help, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

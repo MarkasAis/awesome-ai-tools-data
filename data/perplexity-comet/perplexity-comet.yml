@@ -1,0 +1,13 @@
+name: "Perplexity Comet"
+description: "Comet is an AI-powered web browser from Perplexity with built-in search features."
+source_url: "https://www.perplexity.ai/comet"
+featured: false
+category:
+  - "browser-assistants"
+  - "ai-search-engines"
+tags:
+  - "desktop-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/perplexity.ai.ico"
+markdown: "## Overview\n\nComet is an AI-powered web browser from Perplexity with built-in search features.\n\n## Links\n\n- Website: <https://www.perplexity.ai/comet>\n\nListed under Browser Assistants & Extensions, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "AI Game Master"
+description: "AI Game Master is a text role-playing game inspired by D&D, where an AI dungeon master narrates and runs turn-based dice fights. Play alone or with others on iOS and Android."
+source_url: "https://aigamemaster.app/"
+featured: false
+category:
+  - "games-game-dev"
+  - "characters-companions"
+  - "creative-writing"
+tags:
+  - "mobile-app"
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/aigamemaster.app.ico"
+markdown: "## Overview\n\nAI Game Master is a text role-playing game inspired by D&D, where an AI dungeon master narrates and runs turn-based dice fights. Play alone or with others on iOS and Android.\n\n## Links\n\n- Website: <https://aigamemaster.app/>\n\nListed under Games & Game Development, Characters & Companions, Story & Book Writing.\n"
+updated_at: "2026-12-07 19:52"

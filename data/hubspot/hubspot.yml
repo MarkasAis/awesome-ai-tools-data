@@ -1,0 +1,13 @@
+name: "HubSpot"
+description: "HubSpot is a CRM platform joining marketing, sales and customer service in one place, with AI features for content, chatbots and lead scoring."
+source_url: "https://hubspot.com/"
+featured: false
+category:
+  - "crm"
+  - "sales-assistants"
+  - "customer-support"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/hubspot.com.ico"
+markdown: "## Overview\n\nHubSpot is a CRM platform joining marketing, sales and customer service in one place, with AI features for content, chatbots and lead scoring.\n\n## Links\n\n- Website: <https://hubspot.com/>\n\nListed under CRM, Sales Assistants, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

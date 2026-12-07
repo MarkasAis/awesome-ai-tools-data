@@ -1,0 +1,13 @@
+name: "Manto"
+description: "Manto is a workspace for producing videos with AI agents, from character and scene creation to voices, effects and final assembly, for films, ads and social content."
+source_url: "https://frameo.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "video-editors"
+  - "ugc-ad-videos"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/frameo.ai.ico"
+markdown: "## Overview\n\nManto is a workspace for producing videos with AI agents, from character and scene creation to voices, effects and final assembly, for films, ads and social content.\n\n## Links\n\n- Website: <https://frameo.ai/>\n\nListed under AI Video Generators, AI Video Editors, UGC & Ad Videos.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Vidyard"
+description: "Vidyard is a video platform for business that sales and marketing teams use to record and share videos that generate leads and move deals forward."
+source_url: "https://vidyard.com/"
+featured: false
+category:
+  - "sales-assistants"
+  - "video-generators"
+  - "lead-generation"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/vidyard.com.ico"
+markdown: "## Overview\n\nVidyard is a video platform for business that sales and marketing teams use to record and share videos that generate leads and move deals forward.\n\n## Links\n\n- Website: <https://vidyard.com/>\n\nListed under Sales Assistants, AI Video Generators, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

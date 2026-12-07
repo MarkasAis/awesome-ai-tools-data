@@ -1,0 +1,14 @@
+name: "VanChat"
+description: "VanChat is a shopping helper for Shopify stores that handles most customer questions without a person, reads buyer intent and recommends products proactively."
+source_url: "https://vanchat.io/"
+featured: false
+category:
+  - "ecommerce"
+  - "customer-support"
+  - "sales-assistants"
+tags:
+  - "plugin"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/vanchat.io.ico"
+markdown: "## Overview\n\nVanChat is a shopping helper for Shopify stores that handles most customer questions without a person, reads buyer intent and recommends products proactively.\n\n## Links\n\n- Website: <https://vanchat.io/>\n\nListed under E-commerce, Customer Support, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

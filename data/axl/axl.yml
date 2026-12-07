@@ -1,0 +1,13 @@
+name: "AXL"
+description: "AXL runs a sales and marketing stack through conversation: site building, lead tracking, automatic follow-up, client booking and payment collection."
+source_url: "https://axl.tech/"
+featured: false
+category:
+  - "crm"
+  - "website-builders"
+  - "sales-assistants"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/axl.tech.ico"
+markdown: "## Overview\n\nAXL runs a sales and marketing stack through conversation: site building, lead tracking, automatic follow-up, client booking and payment collection.\n\n## Links\n\n- Website: <https://axl.tech/>\n\nListed under CRM, AI Website Builders, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

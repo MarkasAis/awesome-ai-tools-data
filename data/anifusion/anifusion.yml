@@ -1,0 +1,14 @@
+name: "Anifusion"
+description: "Anifusion produces manga and comic pages from your story, supplying page layouts, characters, dialogue balloons and editing tools, so drawing skill is optional. It begins with free credits."
+source_url: "https://anifusion.ai/"
+featured: false
+category:
+  - "anime-comics"
+  - "text-to-image"
+  - "creative-writing"
+tags:
+  - "free-trial"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/anifusion.ai.ico"
+markdown: "## Overview\n\nAnifusion produces manga and comic pages from your story, supplying page layouts, characters, dialogue balloons and editing tools, so drawing skill is optional. It begins with free credits.\n\n## Links\n\n- Website: <https://anifusion.ai/>\n\nListed under Anime & Comics, Text to Image, Story & Book Writing.\n"
+updated_at: "2026-12-07 19:52"

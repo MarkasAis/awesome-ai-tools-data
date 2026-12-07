@@ -1,0 +1,12 @@
+name: "Pykaso AI"
+description: "Pykaso was a platform for creating characters, images and videos with AI. Its site says it closed on 30 September 2026."
+source_url: "https://pykaso.ai/"
+featured: false
+category:
+  - "characters-companions"
+  - "text-to-image"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/pykaso.ai.ico"
+markdown: "## Overview\n\nPykaso was a platform for creating characters, images and videos with AI. Its site says it closed on 30 September 2026.\n\n## Links\n\n- Website: <https://pykaso.ai/>\n\nListed under Characters & Companions, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

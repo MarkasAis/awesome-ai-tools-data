@@ -1,0 +1,14 @@
+name: "Canary Mail"
+description: "The Canary Mail app handles email with AI help and a calendar included, running on Windows, Android, iPhone and Mac and merging every account into one inbox."
+source_url: "https://canarymail.io/"
+featured: false
+category:
+  - "email-assistants"
+  - "writing-assistants"
+tags:
+  - "mobile-app"
+  - "desktop-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/canarymail.io.ico"
+markdown: "## Overview\n\nThe Canary Mail app handles email with AI help and a calendar included, running on Windows, Android, iPhone and Mac and merging every account into one inbox.\n\n## Links\n\n- Website: <https://canarymail.io/>\n\nListed under Email Assistants, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

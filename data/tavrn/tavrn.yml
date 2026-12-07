@@ -1,0 +1,14 @@
+name: "Tavrn"
+description: "Tavrn chases hospitals and clinics across the US for patient files, invoices and scans, and drafts demand letters plus medical case timelines for attorneys."
+source_url: "https://tavrn.ai/"
+featured: false
+category:
+  - "legal"
+  - "document-extraction"
+  - "document-assistants"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/tavrn.ai.ico"
+markdown: "## Overview\n\nTavrn chases hospitals and clinics across the US for patient files, invoices and scans, and drafts demand letters plus medical case timelines for attorneys.\n\n## Links\n\n- Website: <https://tavrn.ai/>\n\nListed under Legal & Contracts, Document Extraction, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Appwrite"
+description: "Appwrite is a backend for developers and agents, offering sign-in, databases, file storage, serverless functions, messaging and site hosting together, with an open source codebase."
+source_url: "https://appwrite.io/"
+featured: false
+category:
+  - "developer-tools"
+  - "app-builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/appwrite.io.ico"
+markdown: "## Overview\n\nAppwrite is a backend for developers and agents, offering sign-in, databases, file storage, serverless functions, messaging and site hosting together, with an open source codebase.\n\n## Links\n\n- Website: <https://appwrite.io/>\n\nListed under Developer Tools, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

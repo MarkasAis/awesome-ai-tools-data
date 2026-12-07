@@ -1,0 +1,14 @@
+name: "OpenAI Agents SDK"
+description: "Python framework for agent and multi-agent workflows with tools,"
+source_url: "https://github.com/openai/openai-agents-python"
+featured: false
+category:
+  - "agent-builders"
+  - "ai-governance"
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nOpenAI Agents SDK is a Python framework for building agent and multi-agent workflows with tools, handoffs, guardrails, sessions, and tracing.\r\n\r\n## Features\r\n\r\n- Agent and multi-agent workflows\r\n- Tool integration\r\n- Handoffs between agents\r\n- Guardrails\r\n- Session management\r\n- Tracing capabilities\r\n\r\n## Deployment\r\n\r\n- Library for self-managed applications\r\n\r\n## License\r\n\r\nMIT License\n"
+updated_at: "2026-12-07 19:52"

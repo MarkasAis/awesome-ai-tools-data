@@ -1,0 +1,14 @@
+name: "AUTOMATER.ai"
+description: "AUTOMATER.ai is a free tray app for Windows, macOS and Linux that keeps a searchable archive of past coding agent sessions, flags agents waiting on you and gathers consumption figures for nine providers in a single view."
+source_url: "https://automater.ai/"
+featured: false
+category:
+  - "developer-tools"
+  - "productivity-tools"
+tags:
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/automater.ai.ico"
+markdown: "## Overview\n\nAUTOMATER.ai is a free tray app for Windows, macOS and Linux that keeps a searchable archive of past coding agent sessions, flags agents waiting on you and gathers consumption figures for nine providers in a single view.\n\n## Links\n\n- Website: <https://automater.ai/>\n\nListed under Developer Tools, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

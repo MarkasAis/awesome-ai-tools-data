@@ -1,0 +1,13 @@
+name: "Whacka"
+description: "Whacka builds a working app from one sentence of description and makes it available to the people you share it with."
+source_url: "https://whacka.app/"
+featured: false
+category:
+  - "app-builders"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/whacka.app.ico"
+markdown: "## Overview\n\nWhacka builds a working app from one sentence of description and makes it available to the people you share it with.\n\n## Links\n\n- Website: <https://whacka.app/>\n\nListed under AI App Builders, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

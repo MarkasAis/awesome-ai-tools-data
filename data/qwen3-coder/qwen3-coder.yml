@@ -1,0 +1,14 @@
+name: "Qwen3-Coder"
+description: "Qwen3-Coder is a coding model family from Alibaba, a variant of Qwen3 that is open source and well suited for coding help on your own servers or machine."
+source_url: "https://github.com/QwenLM/Qwen3-Coder"
+featured: false
+category:
+  - "open-source-models"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nQwen3-Coder is a coding model family from Alibaba, a variant of Qwen3 that is open source and well suited for coding help on your own servers or machine.\n\n## Links\n\n- Repository: <https://github.com/QwenLM/Qwen3-Coder>\n\nListed under Open-Source Models, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

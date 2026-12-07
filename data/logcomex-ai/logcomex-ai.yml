@@ -1,0 +1,12 @@
+name: "Logcomex.ai"
+description: "Logcomex.ai is a Portuguese-language AI agent for foreign trade that analyzes imports and exports, tracks cargo, classifies NCM codes and finds suppliers."
+source_url: "https://logcomex.ai/"
+featured: false
+category:
+  - "data-analysis"
+tags:
+  - "free-trial"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/logcomex.ai.ico"
+markdown: "## Overview\n\nLogcomex.ai is a Portuguese-language AI agent for foreign trade that analyzes imports and exports, tracks cargo, classifies NCM codes and finds suppliers.\n\n## Links\n\n- Website: <https://logcomex.ai/>\n\nListed under Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

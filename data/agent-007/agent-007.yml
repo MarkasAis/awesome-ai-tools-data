@@ -1,0 +1,14 @@
+name: "Agent 007"
+description: "Agent 007 is a self-hosted job board where Claude Code, Codex and further terminal agents work in parallel, each job getting its own git worktree and branch and finishing with a pull request awaiting your review."
+source_url: "https://github.com/bill10/agent-007"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAgent 007 is a self-hosted job board where Claude Code, Codex and further terminal agents work in parallel, each job getting its own git worktree and branch and finishing with a pull request awaiting your review.\n\n## Links\n\n- Repository: <https://github.com/bill10/agent-007>\n\nLicense: MIT.\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

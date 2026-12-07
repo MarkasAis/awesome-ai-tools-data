@@ -1,0 +1,12 @@
+name: "Rootly"
+description: "Rootly handles incidents and on-call rotations for engineering teams, helping them spot, fix and learn from outages quickly, with AI agents working beside people."
+source_url: "https://rootly.com/"
+featured: false
+category:
+  - "devops-cloud"
+  - "monitoring-logs"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/rootly.com.ico"
+markdown: "## Overview\n\nRootly handles incidents and on-call rotations for engineering teams, helping them spot, fix and learn from outages quickly, with AI agents working beside people.\n\n## Links\n\n- Website: <https://rootly.com/>\n\nListed under DevOps & Cloud, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

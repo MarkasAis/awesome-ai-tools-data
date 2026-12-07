@@ -1,0 +1,12 @@
+name: "Plivo"
+description: "Plivo offers voice APIs and SIP trunking for inbound and outbound calling, with global coverage and per-second billing. It targets developers building voice applications. Pay-as-you-go pricing."
+source_url: "https://plivo.com/"
+featured: false
+category:
+  - "voice-assistants"
+tags:
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/plivo.com.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://plivo.com/>\n"
+updated_at: "2026-12-07 19:52"

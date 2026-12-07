@@ -1,0 +1,13 @@
+name: "OpenAI Playground"
+description: "The OpenAI developer platform's testing area, with resources, tutorials, API documentation and live examples for working with its models."
+source_url: "https://platform.openai.com/playground"
+featured: false
+category:
+  - "developer-tools"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/platform.openai.com.ico"
+markdown: "## Overview\n\nThe OpenAI developer platform's testing area, with resources, tutorials, API documentation and live examples for working with its models.\n\n## Links\n\n- Website: <https://platform.openai.com/playground>\n\nListed under Developer Tools, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

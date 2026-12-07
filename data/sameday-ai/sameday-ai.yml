@@ -1,0 +1,13 @@
+name: "Sameday AI"
+description: "Sameday runs the front desk of home service companies with AI, picking up phone calls, scheduling jobs and following up with customers. Plans are billed monthly, from $449."
+source_url: "https://sameday.ai/"
+featured: false
+category:
+  - "voice-assistants"
+  - "sales-assistants"
+  - "calendar-scheduling"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/sameday.ai.ico"
+markdown: "## Overview\n\nSameday runs the front desk of home service companies with AI, picking up phone calls, scheduling jobs and following up with customers. Plans are billed monthly, from $449.\n\n## Links\n\n- Website: <https://sameday.ai/>\n\nListed under Voice Assistants & Voice Agents, Sales Assistants, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

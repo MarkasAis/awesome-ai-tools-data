@@ -1,0 +1,11 @@
+name: "Exa Laboratories"
+description: "Zettascale Computing designs AI chips called XPUs that handle both training and inference of frontier models while drawing much less energy."
+source_url: "https://zscc.ai/"
+featured: false
+category:
+  - "ai-devices-robots"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/zscc.ai.ico"
+markdown: "## Overview\n\nZettascale Computing designs AI chips called XPUs that handle both training and inference of frontier models while drawing much less energy.\n\n## Links\n\n- Website: <https://zscc.ai/>\n\nListed under AI Devices & Robots.\n"
+updated_at: "2026-12-07 19:52"

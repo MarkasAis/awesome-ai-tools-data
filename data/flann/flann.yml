@@ -1,0 +1,12 @@
+name: "FLANN"
+description: "Fast Library for Approximate Nearest Neighbors containing a collection of algorithms optimized for nearest neighbor search in high dimensional spaces with automatic algorithm and parameter selection."
+source_url: "https://github.com/flann-lib/flann"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nFLANN (Fast Library for Approximate Nearest Neighbors) is a library for performing fast approximate nearest neighbor searches in high dimensional spaces. It contains a collection of algorithms found to work best for nearest neighbor search and a system for automatically choosing the best algorithm and optimum parameters depending on the dataset.\r\n\r\n## Programming Language Support\r\n\r\nFLANN is written in C++ and contains bindings for:\r\n- C\r\n- MATLAB\r\n- Python\r\n- Ruby\r\n\r\n## Key Features\r\n\r\n### Automatic Algorithm Selection\r\n\r\nThe library automatically chooses the best algorithm and optimum parameters depending on the dataset characteristics, making it easy to use for various applications.\r\n\r\n### Multiple Algorithms\r\n\r\nContains a collection of algorithms that have been found to work best for nearest neighbor search across different types of high-dimensional data.\r\n\r\n## Use Cases\r\n\r\n- Computer vision applications\r\n- Machine learning workflows\r\n- High-dimensional data analysis\r\n- Image and pattern recognition\r\n\r\n## Documentation\r\n\r\nDocumentation on how to use the library can be found in the doc/manual.pdf file included in the release archives.\r\n\r\n## Pricing\r\n\r\nFree and open-source under LGPL license.\n"
+updated_at: "2026-12-07 19:52"

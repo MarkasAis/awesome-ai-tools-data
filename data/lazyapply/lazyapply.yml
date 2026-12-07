@@ -1,0 +1,13 @@
+name: "LazyApply"
+description: "LazyApply is a Chrome extension that fills in and submits job applications on boards like LinkedIn and Indeed for you, with a single click for the USA and Canada."
+source_url: "https://lazyapply.com/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+tags:
+  - "browser-extension"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/lazyapply.com.ico"
+markdown: "## Overview\n\nLazyApply is a Chrome extension that fills in and submits job applications on boards like LinkedIn and Indeed for you, with a single click for the USA and Canada.\n\n## Links\n\n- Website: <https://lazyapply.com/>\n\nListed under Job Search, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

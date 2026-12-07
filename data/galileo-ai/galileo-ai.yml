@@ -1,0 +1,13 @@
+name: "Galileo AI"
+description: "An AI interface design tool that generates editable UI designs from text descriptions. It outputs designs compatible with Figma."
+source_url: "https://www.splunk.com/en_us/products/agent-observability.html"
+featured: false
+category:
+  - "ui-ux-design"
+  - "llmops-observability"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/splunk.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://www.galileo.ai/>\r\n\r\nLicense: Proprietary.\n"
+updated_at: "2026-12-07 19:52"

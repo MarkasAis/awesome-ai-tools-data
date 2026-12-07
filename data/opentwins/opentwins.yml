@@ -1,0 +1,15 @@
+name: "OpenTwins"
+description: "OpenTwins deploys autonomous agents as your digital twin on ten social platforms, managed from a local CLI and dashboard with scheduling and browser automation."
+source_url: "https://github.com/Open-Twin/opentwins"
+featured: false
+category:
+  - "social-media"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "cli"
+  - "local"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpenTwins deploys autonomous agents as your digital twin on ten social platforms, managed from a local CLI and dashboard with scheduling and browser automation.\n\n## Links\n\n- Repository: <https://github.com/Open-Twin/opentwins>\n\nLicense: MIT.\n\nListed under Social Media Management, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

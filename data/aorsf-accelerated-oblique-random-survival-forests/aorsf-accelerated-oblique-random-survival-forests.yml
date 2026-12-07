@@ -1,0 +1,12 @@
+name: "aorsf: Accelerated Oblique Random Survival Forests"
+description: "An R package for deep learning using metaheuristic optimization algorithms for automated machine learning tasks."
+source_url: "https://cran.r-project.org/web/packages/aorsf/index.html"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cran.r-project.org.ico"
+markdown: "## Overview\r\n\r\nautoml is an R package for deep learning with metaheuristic optimization algorithms for automated machine learning.\r\n\r\n## Features\r\n\r\n- Deep learning\r\n- Metaheuristic optimization\r\n- Automated machine learning\r\n\r\n## Pricing\r\n\r\nFree and open-source via CRAN.\n"
+updated_at: "2026-12-07 19:52"

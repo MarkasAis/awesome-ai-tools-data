@@ -1,0 +1,13 @@
+name: "Fynix"
+description: "Fynix is a coding assistant that plugs into popular IDEs to offer live code suggestions, review changes and automate parts of a developer's routine."
+source_url: "https://fynix.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "code-review"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/fynix.ai.ico"
+markdown: "## Overview\n\nFynix is a coding assistant that plugs into popular IDEs to offer live code suggestions, review changes and automate parts of a developer's routine.\n\n## Links\n\n- Website: <https://fynix.ai/>\n\nListed under Code Assistants, Code Review.\n"
+updated_at: "2026-12-07 19:52"

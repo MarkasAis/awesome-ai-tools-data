@@ -1,0 +1,13 @@
+name: "Cortex"
+description: "Cortex is an MIT-licensed tool that turns API descriptions written in Markdown, OpenRPC, gRPC, GraphQL, AsyncAPI or OpenAPI into MCP servers, typed SDKs and interactive API docs."
+source_url: "https://github.com/cortex-docs/cortex"
+featured: false
+category:
+  - "api-docs"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCortex is an MIT-licensed tool that turns API descriptions written in Markdown, OpenRPC, gRPC, GraphQL, AsyncAPI or OpenAPI into MCP servers, typed SDKs and interactive API docs.\n\n## Links\n\n- Repository: <https://github.com/cortex-docs/cortex>\n\nLicense: MIT.\n\nListed under API Design & Documentation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

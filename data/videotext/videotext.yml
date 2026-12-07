@@ -1,0 +1,12 @@
+name: "VideoText"
+description: "VideoText converts an uploaded video into subtitles, a written transcript and translated versions, with format checks and fixes so the files can go straight to clients."
+source_url: "https://videotext.io/"
+featured: false
+category:
+  - "transcription"
+  - "captions-subtitles"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/videotext.io.ico"
+markdown: "## Overview\n\nVideoText converts an uploaded video into subtitles, a written transcript and translated versions, with format checks and fixes so the files can go straight to clients.\n\n## Links\n\n- Website: <https://videotext.io/>\n\nListed under Transcription, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

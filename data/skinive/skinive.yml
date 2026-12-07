@@ -1,0 +1,12 @@
+name: "Skinive"
+description: "Skinive scans moles and visible skin issues with AI, tracks changes over time and indicates when to see a dermatologist."
+source_url: "https://skinive.com/"
+featured: false
+category:
+  - "health-medicine"
+  - "image-recognition"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/skinive.com.ico"
+markdown: "## Overview\n\nSkinive scans moles and visible skin issues with AI, tracks changes over time and indicates when to see a dermatologist.\n\n## Links\n\n- Website: <https://skinive.com/>\n\nListed under Health & Medicine, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

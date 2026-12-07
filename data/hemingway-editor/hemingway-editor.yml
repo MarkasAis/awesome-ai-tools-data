@@ -1,0 +1,12 @@
+name: "Hemingway Editor"
+description: "Hemingway Editor highlights complex sentences, passive voice, and readability issues in text. It is available as a free web app and a paid desktop application. The tool focuses on improving prose clarity rather than generating content."
+source_url: "https://hemingwayapp.com/"
+featured: false
+category:
+  - "grammar-checkers"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/hemingwayapp.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://hemingwayapp.com/>\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Inbox Zero"
+description: "An open-source AI email assistant that automates replies and sorting, unsubscribes in bulk, blocks cold emails and reports on your inbox, to help you clear it quickly."
+source_url: "https://getinboxzero.com/"
+featured: false
+category:
+  - "email-assistants"
+  - "productivity-tools"
+tags:
+  - "open-source"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/getinboxzero.com.ico"
+markdown: "## Overview\n\nAn open-source AI email assistant that automates replies and sorting, unsubscribes in bulk, blocks cold emails and reports on your inbox, to help you clear it quickly.\n\n## Links\n\n- Website: <https://getinboxzero.com/>\n\nListed under Email Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

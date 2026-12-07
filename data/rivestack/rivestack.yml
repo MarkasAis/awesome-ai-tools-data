@@ -1,0 +1,11 @@
+name: "Rivestack"
+description: "Managed PostgreSQL with pgvector for AI workloads, featuring HNSW indexing and embedding search."
+source_url: "https://rivestack.com/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/rivestack.com.ico"
+markdown: "## Overview\r\n\r\nPostgreSQL as a service with built-in vector search for AI.\r\n\r\n## Features\r\n\r\n- HNSW indexing\r\n- SQL editor with embedding search\r\n- Free tier\r\n\r\n## Pricing\r\n\r\nFree tier available.\n"
+updated_at: "2026-12-07 19:52"

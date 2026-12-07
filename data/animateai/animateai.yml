@@ -1,0 +1,13 @@
+name: "AnimateAI"
+description: "AnimateAI generates animated videos and series with consistent characters from one tool, aimed at creators who want faster, cheaper production."
+source_url: "https://animateai.pro/"
+featured: false
+category:
+  - "animation"
+  - "video-generators"
+  - "text-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/animateai.pro.ico"
+markdown: "## Overview\n\nAnimateAI generates animated videos and series with consistent characters from one tool, aimed at creators who want faster, cheaper production.\n\n## Links\n\n- Website: <https://animateai.pro/>\n\nListed under Animation & Cartoons, AI Video Generators, Text to Video.\n"
+updated_at: "2026-12-07 19:52"

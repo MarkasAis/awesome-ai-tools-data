@@ -1,0 +1,15 @@
+name: "ArtCraft"
+description: "ArtCraft publishes open-source software: seventeen native Crafting Apps for creative and productivity tasks, and ArtCraft Studio for AI image and video making."
+source_url: "https://getartcraft.com/"
+featured: false
+category:
+  - "image-generators"
+  - "video-generators"
+  - "photo-editors"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/getartcraft.com.ico"
+markdown: "## Overview\n\nArtCraft publishes open-source software: seventeen native Crafting Apps for creative and productivity tasks, and ArtCraft Studio for AI image and video making.\n\n## Links\n\n- Website: <https://getartcraft.com/>\n\nListed under AI Image Generators, AI Video Generators, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

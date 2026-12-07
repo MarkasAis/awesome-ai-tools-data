@@ -1,0 +1,12 @@
+name: "Survicate"
+description: "Survicate collects customer feedback through surveys on many channels, automates feedback flows and draws insights from several sources."
+source_url: "https://survicate.com/"
+featured: false
+category:
+  - "forms-surveys"
+  - "marketing-analytics"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/survicate.com.ico"
+markdown: "## Overview\n\nSurvicate collects customer feedback through surveys on many channels, automates feedback flows and draws insights from several sources.\n\n## Links\n\n- Website: <https://survicate.com/>\n\nListed under Forms & Surveys, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "ContentDetector.AI"
+description: "This AI content detector scans text for repetitive, machine-like patterns. The verdict is only a rough guide, can mislabel human writing and cannot prove who wrote something."
+source_url: "https://moxby.com/marketplace/ai-content-detector"
+featured: false
+category:
+  - "ai-detectors"
+  - "plagiarism-checkers"
+tags: []
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/moxby.com.ico"
+markdown: "## Overview\n\nThis AI content detector scans text for repetitive, machine-like patterns. The verdict is only a rough guide, can mislabel human writing and cannot prove who wrote something.\n\n## Links\n\n- Website: <https://moxby.com/marketplace/ai-content-detector>\n\nListed under AI Content Detectors, Plagiarism Checkers.\n"
+updated_at: "2026-12-07 19:52"

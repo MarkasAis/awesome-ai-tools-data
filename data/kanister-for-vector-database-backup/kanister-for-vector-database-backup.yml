@@ -1,0 +1,11 @@
+name: "Kanister for Vector Database Backup"
+description: "Open-source CNCF Sandbox project enabling efficient and secure backup and restore strategies for vector databases on Kubernetes with cloud-native integration."
+source_url: "https://www.cncf.io/blog/2024/10/29/backup-and-recovery-for-vector-databases-on-kubernetes-using-kanister"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cncf.io.ico"
+markdown: "## Overview\r\n\r\nKanister is an open-source CNCF Sandbox project that provides efficient and secure backup and restore strategies for vector databases deployed on Kubernetes, demonstrated at KubeCon + CloudNativeCon 2024.\r\n\r\n## Features\r\n\r\n- Kubernetes-native backup operations\r\n- Vector database-specific strategies\r\n- Cloud storage integration\r\n- Automated backup scheduling\r\n- Point-in-time recovery\r\n- Application-consistent backups\r\n\r\n## Supported Vector Databases\r\n\r\n- Milvus\r\n- Weaviate\r\n- Qdrant\r\n- Other Kubernetes-deployed vector databases\r\n\r\n## Technical Approach\r\n\r\n- Blueprint-based backup strategies\r\n- Kubernetes Custom Resources\r\n- Cloud-native architecture\r\n- Extensible framework\r\n- Integration with storage providers\r\n\r\n## Key Capabilities\r\n\r\n- **Automated Backups**: Schedule regular backup operations\r\n- **Incremental Backups**: Efficient change tracking\r\n- **Cloud Integration**: S3, GCS, Azure Blob support\r\n- **Restoration**: Fast recovery from backup\r\n- **Verification**: Backup validation and testing\r\n\r\n## Use Cases\r\n\r\n- Production vector database protection\r\n- Disaster recovery planning\r\n- Migration between clusters\r\n- Testing and development workflows\r\n- Compliance and data retention\r\n\r\n## Benefits\r\n\r\n- Cloud-native approach\r\n- Kubernetes integration\r\n- Open-source and extensible\r\n- Community-backed (CNCF)\r\n- Production-tested\r\n\r\n## Implementation\r\n\r\n1. Deploy Kanister on Kubernetes\r\n2. Create backup blueprints\r\n3. Configure storage locations\r\n4. Schedule backup operations\r\n5. Test restoration procedures\r\n\r\n## Pricing\r\n\r\nFree and open-source (CNCF Sandbox project)\n"
+updated_at: "2026-12-07 19:52"

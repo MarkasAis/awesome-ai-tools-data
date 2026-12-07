@@ -1,0 +1,12 @@
+name: "Video Background Remover"
+description: "An online tool that removes the background from MP4, MOV and WEBM videos without a green screen. The free tier exports 720p with a light watermark, and a paid plan reaches 4K."
+source_url: "https://videobackgroundremover.org/"
+featured: false
+category:
+  - "video-editors"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/videobackgroundremover.org.ico"
+markdown: "## Overview\n\nAn online tool that removes the background from MP4, MOV and WEBM videos without a green screen. The free tier exports 720p with a light watermark, and a paid plan reaches 4K.\n\n## Links\n\n- Website: <https://videobackgroundremover.org/>\n\nListed under AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

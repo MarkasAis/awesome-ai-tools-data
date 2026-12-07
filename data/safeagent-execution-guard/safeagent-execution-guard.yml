@@ -1,0 +1,12 @@
+name: "SafeAgent Execution Guard"
+description: "SafeAgent Execution Guard is an exactly-once execution guard for AI agents that prevents duplicate payments, emails and trades on retries, using a two-phase claim with crash-safe receipts and an audit trail."
+source_url: "https://github.com/azender1/SafeAgent"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nSafeAgent Execution Guard is an exactly-once execution guard for AI agents that prevents duplicate payments, emails, and trades when agents retry.\r\n\r\n## Features\r\n\r\n- Prevents duplicate payments, emails, and trades on agent retry\r\n- Two-phase PENDING → COMMITTED claim\r\n- Crash-safe receipts\r\n- Audit endpoint and audit trail by agent wallet\r\n- Layer 2 in the DashClaw × SafeAgent × Mycelium Trails execution stack\r\n- $0.001 USDC per claim on Base\r\n- Indexed on Bazaar and agentic.market\r\n\r\n## Pricing\r\n\r\n$0.001 USDC per claim on Base.\r\n\r\n## Deployment\r\n\r\nWeb service and GitHub repository\r\n\r\n## Repository\r\n\r\nhttps://github.com/azender1/SafeAgent\r\n\r\n## Orbis\r\n\r\nhttps://orbisapi.com/proxy/safeagent-execution-guard-bb0b02\r\n\r\n## OpenAPI\r\n\r\nhttps://safeagent-production.up.railway.app/openapi.json\n"
+updated_at: "2026-12-07 19:52"

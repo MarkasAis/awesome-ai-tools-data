@@ -1,0 +1,14 @@
+name: "Sugabots"
+description: "Sugabots is a workspace you host yourself in which teammates and AI agents collaborate in shared conversations and projects."
+source_url: "https://github.com/nitrictech/sugabots"
+featured: false
+category:
+  - "team-collaboration"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSugabots is a workspace you host yourself in which teammates and AI agents collaborate in shared conversations and projects.\n\n## Links\n\n- Repository: <https://github.com/nitrictech/sugabots>\n\nListed under Team Collaboration, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

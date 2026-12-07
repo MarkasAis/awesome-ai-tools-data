@@ -1,0 +1,12 @@
+name: "JobCopilot"
+description: "JobCopilot automatically submits job applications on your behalf to openings at over 500,000 companies worldwide."
+source_url: "https://jobcopilot.com/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/jobcopilot.com.ico"
+markdown: "## Overview\n\nJobCopilot automatically submits job applications on your behalf to openings at over 500,000 companies worldwide.\n\n## Links\n\n- Website: <https://jobcopilot.com/>\n\nListed under Job Search, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

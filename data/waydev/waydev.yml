@@ -1,0 +1,13 @@
+name: "Waydev"
+description: "Waydev gives engineering leaders one view of delivery metrics such as DORA and SPACE, developer experience and the return on AI coding tools."
+source_url: "https://waydev.co/"
+featured: false
+category:
+  - "data-analysis"
+  - "developer-tools"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/waydev.co.ico"
+markdown: "## Overview\n\nWaydev gives engineering leaders one view of delivery metrics such as DORA and SPACE, developer experience and the return on AI coding tools.\n\n## Links\n\n- Website: <https://waydev.co/>\n\nListed under Data Analysis & BI, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

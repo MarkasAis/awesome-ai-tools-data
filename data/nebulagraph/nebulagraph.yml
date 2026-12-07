@@ -1,0 +1,11 @@
+name: "NebulaGraph"
+description: "Open-source distributed graph database designed for super large-scale graphs with billions of vertices and trillions of edges. Outperforms Neo4j on larger datasets while providing graph database capabilities for AI applications."
+source_url: "https://www.nebula-graph.io/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/nebula-graph.io.ico"
+markdown: "## Overview\r\n\r\nNebulaGraph is a high-performance distributed graph database built for extreme scale. While primarily focused on graph workloads, it's increasingly used in AI applications that require both graph relationships and modern data processing capabilities.\r\n\r\n## Features\r\n\r\n- **Distributed Architecture**: Horizontally scalable across multiple nodes\r\n- **Extreme Scale**: Handles billions of vertices and trillions of edges\r\n- **High Performance**: Shows better performance than Neo4j on larger datasets\r\n- **SQL-Like Query Language**: nGQL provides familiar syntax\r\n- **Real-Time Queries**: Low-latency graph traversal and analytics\r\n- **ACID Transactions**: Full transactional support\r\n- **High Availability**: Built-in replication and fault tolerance\r\n\r\n## Performance Comparison\r\n\r\nTencent Cloud Security team tests showed that while Neo4j outperformed NebulaGraph slightly with smaller datasets, NebulaGraph proved significantly faster with larger datasets. For three graph queries, NebulaGraph shows clearly better performance compared to Neo4j and HugeGraph.\r\n\r\n## Use Cases\r\n\r\n- Social network analysis at scale\r\n- Fraud detection networks\r\n- Knowledge graphs for AI\r\n- Recommendation engines\r\n- Real-time analytics on connected data\r\n- Enterprise data lineage tracking\r\n\r\n## AI Integration\r\n\r\nWhile not a traditional vector database, NebulaGraph is used in AI applications requiring graph-based reasoning and can be combined with vector databases for hybrid AI systems.\r\n\r\n## Integration\r\n\r\nProvides clients for multiple languages and integrates with data processing frameworks. Growing ecosystem for AI applications.\r\n\r\n## Pricing\r\n\r\nOpen-source under Apache 2.0 license. NebulaGraph Cloud offers managed service with various pricing tiers.\n"
+updated_at: "2026-12-07 19:52"

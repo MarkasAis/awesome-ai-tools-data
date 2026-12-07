@@ -1,0 +1,11 @@
+name: "RecapioGPT"
+description: "A summarizer that condensed articles, YouTube videos and PDFs into short editable summaries. Its site now states the service has closed."
+source_url: "https://recapiogpt.com/"
+featured: false
+category:
+  - "summarizers"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/recapiogpt.com.ico"
+markdown: "## Overview\n\nA summarizer that condensed articles, YouTube videos and PDFs into short editable summaries. Its site now states the service has closed.\n\n## Links\n\n- Website: <https://recapiogpt.com/>\n\nListed under Summarizers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Salesforce"
+description: "Salesforce is a CRM with AI that unites customer data, apps and agents, helping companies connect with their customers across sales, service and marketing."
+source_url: "https://salesforce.com/"
+featured: false
+category:
+  - "crm"
+  - "sales-assistants"
+  - "customer-support"
+tags:
+  - "enterprise"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/salesforce.com.ico"
+markdown: "## Overview\n\nSalesforce is a CRM with AI that unites customer data, apps and agents, helping companies connect with their customers across sales, service and marketing.\n\n## Links\n\n- Website: <https://salesforce.com/>\n\nListed under CRM, Sales Assistants, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "OpenPrompt"
+description: "OpenPrompt is a site where people create, use and share ChatGPT prompts, with its source code published openly."
+source_url: "https://github.com/timqian/openprompt.co"
+featured: false
+category:
+  - "prompt-tools"
+tags:
+  - "open-source"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpenPrompt is a site where people create, use and share ChatGPT prompts, with its source code published openly.\n\n## Links\n\n- Repository: <https://github.com/timqian/openprompt.co>\n\nLicense: GPL-3.0.\n\nListed under Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

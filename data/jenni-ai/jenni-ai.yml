@@ -1,0 +1,13 @@
+name: "Jenni AI"
+description: "Jenni is an AI writing and research assistant that helps students and academics draft essays and papers and manage citations."
+source_url: "https://jenni.ai/"
+featured: false
+category:
+  - "academic-writing"
+  - "research-tools"
+  - "writing-assistants"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/jenni.ai.ico"
+markdown: "## Overview\n\nJenni is an AI writing and research assistant that helps students and academics draft essays and papers and manage citations.\n\n## Links\n\n- Website: <https://jenni.ai/>\n\nListed under Essay & Academic Writing, Research Tools, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

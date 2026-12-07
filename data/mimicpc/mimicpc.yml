@@ -1,0 +1,13 @@
+name: "MimicPC"
+description: "MimicPC is an AI platform for making images, videos and audio, and for training LoRA models without deploying them yourself."
+source_url: "https://mimicpc.com/"
+featured: false
+category:
+  - "image-generators"
+  - "video-generators"
+tags:
+  - "open-source"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/mimicpc.com.ico"
+markdown: "## Overview\n\nMimicPC is an AI platform for making images, videos and audio, and for training LoRA models without deploying them yourself.\n\n## Links\n\n- Website: <https://mimicpc.com/>\n\nListed under AI Image Generators, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

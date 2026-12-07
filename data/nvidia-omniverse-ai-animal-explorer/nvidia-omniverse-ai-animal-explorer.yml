@@ -1,0 +1,12 @@
+name: "NVIDIA Omniverse AI Animal Explorer"
+description: "Omniverse users get AI Animal Explorer, an extension that helps creators quickly sketch distinctive 3D animal meshes."
+source_url: "https://docs.omniverse.nvidia.com/extensions/latest/ext_animal-explorer.html"
+featured: false
+category:
+  - "3d-generators"
+tags:
+  - "plugin"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.omniverse.nvidia.com.ico"
+markdown: "## Overview\n\nOmniverse users get AI Animal Explorer, an extension that helps creators quickly sketch distinctive 3D animal meshes.\n\n## Links\n\n- Website: <https://docs.omniverse.nvidia.com/extensions/latest/ext_animal-explorer.html>\n\nListed under 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

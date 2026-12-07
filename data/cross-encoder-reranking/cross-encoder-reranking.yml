@@ -1,0 +1,11 @@
+name: "Cross-Encoder Reranking"
+description: "Two-stage retrieval where initial results from bi-encoder vector search are reranked using more expensive cross-encoder models for higher accuracy. Used in Hindsight and other systems."
+source_url: "https://hindsight.ai/oss"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/hindsight.ai.ico"
+markdown: "## Overview\r\n\r\nCross-Encoder Reranking is a two-stage retrieval approach where fast approximate search provides candidates, which are then reranked using slower but more accurate cross-encoder models.\r\n\r\n## Two-Stage Process\r\n\r\n### Stage 1: Candidate Retrieval\r\n- Use bi-encoder for fast similarity search\r\n- Retrieve top-k candidates (e.g., k=100)\r\n- Low cost, high recall\r\n- Millisecond latency\r\n\r\n### Stage 2: Reranking\r\n- Pass query+candidate pairs to cross-encoder\r\n- Model scores each pair jointly\r\n- High accuracy\r\n- Return top-n (e.g., n=10)\r\n\r\n## Why It Works\r\n\r\nBi-encoders encode query and document separately, limiting interaction. Cross-encoders encode them together, capturing fine-grained relationships but at higher computational cost.\r\n\r\n## Implementation in Hindsight\r\n\r\nHindsight uses four parallel retrieval strategies, then applies cross-encoder reranking to combine and refine results, achieving 91.4% on LongMemEval.\r\n\r\n## Popular Cross-Encoders\r\n\r\n- BGE Reranker models\r\n- Cohere Rerank\r\n- Cross-encoder/ms-marco models\r\n- Custom fine-tuned models\r\n\r\n## Performance Trade-offs\r\n\r\n- **Accuracy**: 10-30% improvement over bi-encoder alone\r\n- **Latency**: Adds 50-200ms\r\n- **Cost**: Higher compute requirements\r\n- **Scalability**: Limited by reranking budget\r\n\r\n## Best Practices\r\n\r\n- Limit reranking to top-100 candidates\r\n- Use GPUs for cross-encoder inference\r\n- Batch reranking requests\r\n- Cache results when possible\r\n\r\n## Pricing\r\n\r\nTechnique/pattern, various implementations available.\n"
+updated_at: "2026-12-07 19:52"

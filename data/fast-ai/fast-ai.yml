@@ -1,0 +1,13 @@
+name: "Fast.ai"
+description: "fast.ai teaches deep learning through free online courses and open libraries, with the goal of making neural networks approachable for people without a research background."
+source_url: "https://www.fast.ai/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "ml-platforms"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/fast.ai.ico"
+markdown: "## Overview\n\nfast.ai teaches deep learning through free online courses and open libraries, with the goal of making neural networks approachable for people without a research background.\n\n## Links\n\n- Website: <https://www.fast.ai/>\n\nListed under Courses & Tutorials, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

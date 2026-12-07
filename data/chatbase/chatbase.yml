@@ -1,0 +1,15 @@
+name: "Chatbase"
+description: "Chatbase is a chatbot builder that lets users train custom GPT models on their data and embed AI support widgets on websites or integrate via API."
+source_url: "https://www.chatbase.co/"
+featured: false
+category:
+  - "customer-support"
+  - "agent-builders"
+  - "knowledge-management"
+tags:
+  - "free-plan"
+  - "api"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/chatbase.co.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://www.chatbase.co/>\n"
+updated_at: "2026-12-07 19:52"

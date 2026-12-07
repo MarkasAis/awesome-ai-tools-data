@@ -1,0 +1,13 @@
+name: "OpenRouter"
+description: "OpenRouter is a model router offering a unified API to access hundreds of open and closed-source LLMs with automatic failover, caching, and per-model pricing transparency. It serves developers and applications needing model diversity without managing multiple provider accounts."
+source_url: "https://openrouter.ai/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/openrouter.ai.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://openrouter.ai/>\n"
+updated_at: "2026-12-07 19:52"

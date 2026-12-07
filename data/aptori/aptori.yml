@@ -1,0 +1,13 @@
+name: "Aptori"
+description: "An application security platform that runs continuous vulnerability management and automated penetration testing, then validates, fixes and confirms closure of findings."
+source_url: "https://www.aptori.com/"
+featured: false
+category:
+  - "ai-security"
+  - "testing-qa"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/aptori.com.ico"
+markdown: "## Overview\n\nAn application security platform that runs continuous vulnerability management and automated penetration testing, then validates, fixes and confirms closure of findings.\n\n## Links\n\n- Website: <https://www.aptori.com/>\n\nListed under AI Security, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "CodeWP"
+description: "CodeWP generates custom code for WordPress sites and offers AI help to speed up plugin and theme development."
+source_url: "https://codewp.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+  - "website-builders"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/codewp.ai.ico"
+markdown: "## Overview\n\nCodeWP generates custom code for WordPress sites and offers AI help to speed up plugin and theme development.\n\n## Links\n\n- Website: <https://codewp.ai/>\n\nListed under Code Assistants, Developer Tools, AI Website Builders.\n"
+updated_at: "2026-12-07 19:52"

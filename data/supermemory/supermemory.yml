@@ -1,0 +1,13 @@
+name: "Supermemory"
+description: "State-of-the-art AI agent memory system using ASMR technique that achieved ~99% accuracy on LongMemEval benchmark with multi-agent orchestrated pipeline."
+source_url: "https://supermemory.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "ai-search-engines"
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/supermemory.ai.ico"
+markdown: "## Overview\r\n\r\nSupermemory introduced a breakthrough technique called ASMR (Agentic Search and Memory Retrieval), which achieved approximately 99% on LongMemEval_s, published on March 22, 2026. This result put them ahead of every publicly benchmarked memory system.\r\n\r\n## How ASMR Works\r\n\r\n**Architecture:**\r\nThe system deploys an agent orchestrator utilizing 3 parallel reader (observer) agents powered by Gemini 2.0 Flash, which read through raw sessions concurrently. Their goal is targeted knowledge extraction across six vectors: Personal Information, Preferences, Events, Temporal Data, Updates, and Assistant Info.\r\n\r\n**Retrieval Approach:**\r\nWhen a question arrives, the system does not query a vector database but instead deploys 3 parallel search agents. These agents actively read and reason over stored findings, with specialized focuses: Agent 1 searches for direct facts and explicit statements, while Agent 2 looks for related context, social cues, and implications.\r\n\r\n## Why It Matters\r\n\r\nLongMemEval is designed to simulate real production environments with 115k+ token conversation histories, contradictory information, events spread across multiple sessions, and questions requiring temporal reasoning.\r\n\r\n## Availability\r\n\r\nSupermemory planned to publish and open source everything about this new agent memory system beginning of April 2026.\r\n\r\n## Pricing\r\n\r\nOpen-source project.\n"
+updated_at: "2026-12-07 19:52"

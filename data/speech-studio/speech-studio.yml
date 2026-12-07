@@ -1,0 +1,12 @@
+name: "Speech Studio"
+description: "Speech Studio is Microsoft Azure's web portal for trying out and setting up speech capabilities that belong to its cloud AI services."
+source_url: "https://speech.microsoft.com/portal"
+featured: false
+category:
+  - "text-to-speech"
+  - "speech-to-text"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/speech.microsoft.com.ico"
+markdown: "## Overview\n\nSpeech Studio is Microsoft Azure's web portal for trying out and setting up speech capabilities that belong to its cloud AI services.\n\n## Links\n\n- Website: <https://speech.microsoft.com/portal>\n\nListed under Text to Speech, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

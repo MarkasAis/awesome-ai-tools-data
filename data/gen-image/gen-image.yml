@@ -1,0 +1,14 @@
+name: "Gen-Image"
+description: "Gen-Image creates pictures and videos from your ideas for free, in anything from anime and fantasy looks to photorealistic scenes."
+source_url: "https://gen-image.com/"
+featured: false
+category:
+  - "text-to-image"
+  - "image-generators"
+  - "video-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/gen-image.com.ico"
+markdown: "## Overview\n\nGen-Image creates pictures and videos from your ideas for free, in anything from anime and fantasy looks to photorealistic scenes.\n\n## Links\n\n- Website: <https://gen-image.com/>\n\nListed under Text to Image, AI Image Generators, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

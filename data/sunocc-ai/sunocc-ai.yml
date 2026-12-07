@@ -1,0 +1,12 @@
+name: "SunoCC AI"
+description: "A free web page for making songs from text prompts with a Suno-based generator, with downloads of the finished tracks."
+source_url: "https://sunocc.com/"
+featured: false
+category:
+  - "music-generators"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/sunocc.com.ico"
+markdown: "## Overview\n\nA free web page for making songs from text prompts with a Suno-based generator, with downloads of the finished tracks.\n\n## Links\n\n- Website: <https://sunocc.com/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

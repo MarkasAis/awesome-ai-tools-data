@@ -1,0 +1,12 @@
+name: "Credyt"
+description: "Billing for AI products: it tracks what each user costs you, shows profitability and charges customers in real time under any usage-based pricing model."
+source_url: "https://credyt.ai/"
+featured: false
+category:
+  - "llmops-observability"
+  - "accounting"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/credyt.ai.ico"
+markdown: "## Overview\n\nBilling for AI products: it tracks what each user costs you, shows profitability and charges customers in real time under any usage-based pricing model.\n\n## Links\n\n- Website: <https://credyt.ai/>\n\nListed under LLM Ops & Evaluation, Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

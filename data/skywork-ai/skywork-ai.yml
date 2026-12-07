@@ -1,0 +1,13 @@
+name: "Skywork AI"
+description: "Skywork runs workspace agents that produce docs, slide decks, sheets, podcasts and webpages after some deep research, for analysts writing reports, teachers planning lessons and parents making audiobooks."
+source_url: "https://skywork.ai/"
+featured: false
+category:
+  - "document-assistants"
+  - "presentations"
+  - "report-writing"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/skywork.ai.ico"
+markdown: "## Overview\n\nSkywork runs workspace agents that produce docs, slide decks, sheets, podcasts and webpages after some deep research, for analysts writing reports, teachers planning lessons and parents making audiobooks.\n\n## Links\n\n- Website: <https://skywork.ai/>\n\nListed under Document Assistants, Presentation Makers, Report Writing.\n"
+updated_at: "2026-12-07 19:52"

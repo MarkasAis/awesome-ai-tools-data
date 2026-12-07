@@ -1,0 +1,12 @@
+name: "Monogram"
+description: "Monogram replies to questions with a visual, interactive layout rather than long text, so answers can be browsed and clicked through."
+source_url: "https://monogram.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "ai-search-engines"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/monogram.ai.ico"
+markdown: "## Overview\n\nMonogram replies to questions with a visual, interactive layout rather than long text, so answers can be browsed and clicked through.\n\n## Links\n\n- Website: <https://monogram.ai/>\n\nListed under AI Chatbots, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

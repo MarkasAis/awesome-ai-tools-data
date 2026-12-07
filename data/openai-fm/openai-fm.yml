@@ -1,0 +1,12 @@
+name: "OpenAI.FM"
+description: "OpenAI.FM is an interactive demo of OpenAI's speech models, where you try text-to-speech with adjustable voice styles."
+source_url: "https://openai.fm/"
+featured: false
+category:
+  - "text-to-speech"
+  - "speech-to-text"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/openai.fm.ico"
+markdown: "## Overview\n\nOpenAI.FM is an interactive demo of OpenAI's speech models, where you try text-to-speech with adjustable voice styles.\n\n## Links\n\n- Website: <https://openai.fm/>\n\nListed under Text to Speech, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

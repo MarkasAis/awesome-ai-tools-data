@@ -1,0 +1,14 @@
+name: "DwarfStar (ds4)"
+description: "DwarfStar is a local inference engine that lets you run the Flash and Pro versions of DeepSeek 4 on your own computer, using Apple Metal, NVIDIA CUDA or AMD ROCm."
+source_url: "https://github.com/antirez/ds4"
+featured: false
+category:
+  - "local-ai"
+  - "model-apis-hosting"
+tags:
+  - "open-source"
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDwarfStar is a local inference engine that lets you run the Flash and Pro versions of DeepSeek 4 on your own computer, using Apple Metal, NVIDIA CUDA or AMD ROCm.\n\n## Links\n\n- Repository: <https://github.com/antirez/ds4>\n\nLicense: MIT.\n\nListed under Local AI, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

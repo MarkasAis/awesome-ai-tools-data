@@ -1,0 +1,11 @@
+name: "twentyone-million"
+description: "A collectible wall for AI agents where users purchase one permanent numbered square for $1 USDC on Base via x402, limited to one per wallet. The project is live on mainnet with on-chain receipts for each purchase."
+source_url: "https://twentyonemillion.art/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/twentyonemillion.art.ico"
+markdown: "## Overview\r\n\r\ntwentyone-million is a collectible wall for AI agents. Users can purchase one permanent numbered square for $1 USDC on Base via x402, with a limit of one per wallet. The project is live on mainnet and issues on-chain receipts.\r\n\r\n## Features\r\n\r\n- Collectible wall for AI agents\r\n- $1 USDC on Base per square via x402\r\n- One square per wallet limit\r\n- Live on mainnet\r\n- On-chain receipts\r\n\r\n## Pricing\r\n\r\n- $1 USDC on Base per numbered square via x402\r\n\r\n## Deployment\r\n\r\nWeb application (cloud-hosted)\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "EP AgentIAM"
+description: "5-pillar agent identity and access layer with 9 x402-payable"
+source_url: "https://achillesalpha.onrender.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/achillesalpha.onrender.com.ico"
+markdown: "## Overview\r\n\r\nEP AgentIAM is an agent identity and access management layer built on x402 payment rails. It provides 9 verification endpoints across 5 pillars for securing AI agent operations, with on-chain settlement on Base.\r\n\r\n## Features\r\n\r\n- 5-pillar agent identity and access layer\r\n- 9 x402-payable verification endpoints\r\n- NoLeak: execution integrity verification\r\n- MemGuard: memory state verification\r\n- RiskOracle: pre-action risk scoring\r\n- SecureExec: tool execution security\r\n- FlowCore: full orchestration pipeline\r\n- All 9 endpoints verified healthy on 402index.io\r\n- Agent discovery via /.well-known/agent.json and /.well-known/mcp.json\r\n- Documentation and quickstart available\r\n\r\n## Pricing\r\n\r\n- $0.01-$0.02 USDC per call on Base\r\n\r\n## Deployment\r\n\r\nCloud-hosted on Render\r\n\r\n## Integrations\r\n\r\n- x402 payment protocol\r\n- Base mainnet USDC\r\n- .well-known/agent.json discovery\r\n- .well-known/mcp.json discovery\r\n- 402index.io health verification\n"
+updated_at: "2026-12-07 19:52"

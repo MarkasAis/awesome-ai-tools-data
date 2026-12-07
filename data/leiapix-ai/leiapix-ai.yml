@@ -1,0 +1,12 @@
+name: "LeiaPix AI"
+description: "Converts flat 2D pictures into 3D depth images and short animations using depth mapping."
+source_url: "https://leiapix-ai.com/"
+featured: false
+category:
+  - "image-to-video"
+  - "3d-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/leiapix-ai.com.ico"
+markdown: "## Overview\n\nConverts flat 2D pictures into 3D depth images and short animations using depth mapping.\n\n## Links\n\n- Website: <https://leiapix-ai.com/>\n\nListed under Image to Video, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

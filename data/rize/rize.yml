@@ -1,0 +1,14 @@
+name: "Rize"
+description: "Rize tracks time automatically on Mac and Windows, sorting work by client and project with no timers or timesheets, and keeps the data private."
+source_url: "https://rize.io/"
+featured: false
+category:
+  - "productivity-tools"
+  - "calendar-scheduling"
+tags:
+  - "desktop-app"
+  - "privacy-focused"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/rize.io.ico"
+markdown: "## Overview\n\nRize tracks time automatically on Mac and Windows, sorting work by client and project with no timers or timesheets, and keeps the data private.\n\n## Links\n\n- Website: <https://rize.io/>\n\nListed under Productivity Tools, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

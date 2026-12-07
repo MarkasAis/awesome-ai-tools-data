@@ -1,0 +1,13 @@
+name: "ChatTube"
+description: "ChatTube lets you talk to a YouTube video using AI: pose questions, receive summaries, find key points and translate what is said."
+source_url: "https://chattube.io/"
+featured: false
+category:
+  - "youtube-tools"
+  - "summarizers"
+  - "learning-assistants"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/chattube.io.ico"
+markdown: "## Overview\n\nChatTube lets you talk to a YouTube video using AI: pose questions, receive summaries, find key points and translate what is said.\n\n## Links\n\n- Website: <https://chattube.io/>\n\nListed under YouTube Tools, Summarizers, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

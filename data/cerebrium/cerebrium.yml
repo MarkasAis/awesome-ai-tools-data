@@ -1,0 +1,14 @@
+name: "Cerebrium"
+description: "Serverless GPU platform for AI inference and training with infrastructure-as-code capabilities and fast cold starts for deploying machine learning models."
+source_url: "https://www.cerebrium.ai/"
+featured: false
+category:
+  - "developer-tools"
+  - "llms"
+  - "devops-cloud"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/cerebrium.ai.ico"
+markdown: "## Overview\r\n\r\nCerebrium is a serverless GPU platform for AI inference and training with infrastructure-as-code and fast cold starts.\r\n\r\n## Features\r\n\r\n- Serverless GPU inference and training\r\n- Infrastructure-as-code deployment\r\n- Fast cold starts\r\n- Python SDK for model deployment\r\n\r\n## Pricing\r\n\r\nPaid. Pricing varies by GPU type and usage duration.\n"
+updated_at: "2026-12-07 19:52"

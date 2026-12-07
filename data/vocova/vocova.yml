@@ -1,0 +1,14 @@
+name: "Vocova"
+description: "Vocova transcribes audio and video in over 100 languages, imports from YouTube and cloud drives, labels speakers, and exports to PDF, DOCX or SRT."
+source_url: "https://vocova.app/"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+tags:
+  - "multilingual"
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/vocova.app.ico"
+markdown: "## Overview\n\nVocova transcribes audio and video in over 100 languages, imports from YouTube and cloud drives, labels speakers, and exports to PDF, DOCX or SRT.\n\n## Links\n\n- Website: <https://vocova.app/>\n\nListed under Transcription, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

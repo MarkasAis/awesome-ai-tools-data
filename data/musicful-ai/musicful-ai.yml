@@ -1,0 +1,12 @@
+name: "Musicful AI"
+description: "Musicful makes songs and music videos from text prompts, ideas, your voice or humming, with control over style, lyrics and beats."
+source_url: "https://musicful.ai/"
+featured: false
+category:
+  - "music-generators"
+  - "poetry-lyrics"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/musicful.ai.ico"
+markdown: "## Overview\n\nMusicful makes songs and music videos from text prompts, ideas, your voice or humming, with control over style, lyrics and beats.\n\n## Links\n\n- Website: <https://musicful.ai/>\n\nListed under Music Generators, Poetry & Lyrics.\n"
+updated_at: "2026-12-07 19:52"

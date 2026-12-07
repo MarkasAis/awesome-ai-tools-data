@@ -1,0 +1,13 @@
+name: "Plask"
+description: "Upload a video to Plask and it extracts the performer's movement as a 3D character animation, which you refine and export to Blender or Unreal Engine as FBX, BVH or GLB."
+source_url: "https://plask.ai/"
+featured: false
+category:
+  - "3d-generators"
+  - "animation"
+  - "games-game-dev"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/plask.ai.ico"
+markdown: "## Overview\n\nUpload a video to Plask and it extracts the performer's movement as a 3D character animation, which you refine and export to Blender or Unreal Engine as FBX, BVH or GLB.\n\n## Links\n\n- Website: <https://plask.ai/>\n\nListed under 3D Model Generators, Animation & Cartoons, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

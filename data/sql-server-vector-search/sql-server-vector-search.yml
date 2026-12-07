@@ -1,0 +1,11 @@
+name: "SQL Server Vector Search"
+description: "Native vector search capabilities in SQL Server 2022 and Azure SQL, enabling vector similarity search alongside traditional relational data. Supports storing vectors as varbinary and performing approximate nearest neighbor queries."
+source_url: "https://learn.microsoft.com/en-us/sql/sql-server/ai/vectors"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/learn.microsoft.com.ico"
+markdown: "## Overview\r\n\r\nSQL Server 2022 and Azure SQL introduce native vector search capabilities, allowing vector similarity search within traditional relational databases.\r\n\r\n## Features\r\n\r\n**Vector Storage**:\r\n- VARBINARY columns for vectors\r\n- JSON support for metadata\r\n- Standard SQL operations\r\n\r\n**Search Capabilities**:\r\n- VECTOR_DISTANCE function\r\n- Cosine similarity\r\n- Euclidean distance\r\n- Approximate nearest neighbor\r\n\r\n**Hybrid Search**:\r\n- Combine vector and SQL queries\r\n- Filter by metadata before similarity search\r\n- Join vectors with relational data\r\n\r\n## Use Cases\r\n\r\n- Existing SQL Server applications adding AI\r\n- Hybrid search (SQL + vector)\r\n- Unified data platform\r\n- Enterprise applications with SQL skills\r\n\r\n## Benefits\r\n\r\n- No separate vector database needed\r\n- Leverage existing SQL infrastructure\r\n- ACID transactions for vectors\r\n- Familiar SQL interface\r\n- Enterprise security and compliance\r\n\r\n## RRF Re-Ranking\r\n\r\nReciprocal Rank Fusion for combining:\r\n- Full-text search results\r\n- Vector similarity results\r\n- SQL query results\r\n\r\n## Availability\r\n\r\nSQL Server 2022, Azure SQL Database\n"
+updated_at: "2026-12-07 19:52"

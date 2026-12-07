@@ -1,0 +1,12 @@
+name: "ToolHive"
+description: "Platform that runs each MCP server in an isolated container, enforces identity and access policy per request, and adds observability for MCP in production. Open source under Apache-2.0, implemented in Go."
+source_url: "https://github.com/stacklok/toolhive"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nToolHive is a platform that runs each MCP server in an isolated container, enforces identity and access policy per request, and adds observability for MCP in production.\r\n\r\n## Features\r\n\r\n- Runs each MCP server in an isolated container\r\n- Enforces identity and access policy per request\r\n- Observability for MCP in production\r\n\r\n## License\r\n\r\nApache-2.0\r\n\r\n## Implementation Language\r\n\r\nGo\r\n\r\n## Repository\r\n\r\nhttps://github.com/stacklok/toolhive\n"
+updated_at: "2026-12-07 19:52"

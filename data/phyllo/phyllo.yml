@@ -1,0 +1,13 @@
+name: "Phyllo"
+description: "Phyllo gathers and cleans consumer data from 150-plus platforms such as TikTok, YouTube, Amazon and ChatGPT, then delivers it to products, teams and AI agents."
+source_url: "https://getphyllo.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "web-scraping"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/getphyllo.com.ico"
+markdown: "## Overview\n\nPhyllo gathers and cleans consumer data from 150-plus platforms such as TikTok, YouTube, Amazon and ChatGPT, then delivers it to products, teams and AI agents.\n\n## Links\n\n- Website: <https://getphyllo.com/>\n\nListed under Developer Tools, Web Scraping & Data Extraction.\n"
+updated_at: "2026-12-07 19:52"

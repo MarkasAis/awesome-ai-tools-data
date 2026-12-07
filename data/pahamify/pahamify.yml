@@ -1,0 +1,13 @@
+name: "Pahamify"
+description: "Pahamify is an Indonesian online learning app with engaging video lessons and study tips, aimed at students preparing for exams such as UTBK."
+source_url: "https://pahamify.com/"
+featured: false
+category:
+  - "learning-assistants"
+  - "courses-tutorials"
+tags:
+  - "mobile-app"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/pahamify.com.ico"
+markdown: "## Overview\n\nPahamify is an Indonesian online learning app with engaging video lessons and study tips, aimed at students preparing for exams such as UTBK.\n\n## Links\n\n- Website: <https://pahamify.com/>\n\nListed under Learning Assistants, Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

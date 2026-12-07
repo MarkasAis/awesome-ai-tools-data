@@ -1,0 +1,13 @@
+name: "ValidMind"
+description: "ValidMind is an AI governance platform that provides centralized governance, policies, workflows, and responsible AI controls for managing AI systems and compliance obligations."
+source_url: "https://validmind.com/"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "enterprise"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/validmind.com.ico"
+markdown: "## Overview\r\n\r\nValidMind is an AI governance platform designed to help organizations manage AI systems, policies, workflows, and responsible AI controls in a centralized manner.\r\n\r\n## Features\r\n\r\n- Centralized AI governance\r\n- Policy management\r\n- Workflow automation\r\n- Responsible AI controls\r\n- Compliance management\r\n\r\n## Pricing\r\n\r\nPricing information is not publicly disclosed; contact ValidMind for enterprise pricing details.\n"
+updated_at: "2026-12-07 19:52"

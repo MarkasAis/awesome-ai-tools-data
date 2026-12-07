@@ -1,0 +1,13 @@
+name: "Stable Diffusion Concepts Library"
+description: "A community library of objects and styles taught to Stable Diffusion with textual inversion, which you can browse and use in your own prompts."
+source_url: "https://huggingface.co/sd-concepts-library"
+featured: false
+category:
+  - "text-to-image"
+  - "prompt-tools"
+tags:
+  - "open-source"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nA community library of objects and styles taught to Stable Diffusion with textual inversion, which you can browse and use in your own prompts.\n\n## Links\n\n- Website: <https://huggingface.co/sd-concepts-library>\n\nListed under Text to Image, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

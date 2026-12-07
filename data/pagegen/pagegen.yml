@@ -1,0 +1,12 @@
+name: "PageGen"
+description: "PageGen is a free page generator: type one sentence describing the page and its own trained model produces a responsive, self-contained HTML file. No sign-up is required."
+source_url: "https://pagegen.ai/"
+featured: false
+category:
+  - "website-builders"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/pagegen.ai.ico"
+markdown: "## Overview\n\nPageGen is a free page generator: type one sentence describing the page and its own trained model produces a responsive, self-contained HTML file. No sign-up is required.\n\n## Links\n\n- Website: <https://pagegen.ai/>\n\nListed under AI Website Builders.\n"
+updated_at: "2026-12-07 19:52"

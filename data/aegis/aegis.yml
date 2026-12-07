@@ -1,0 +1,14 @@
+name: "AEGIS"
+description: "AEGIS is a network forensics and adversarial verification service for AI agents on Base mainnet. It runs pre-transaction checks such as TLS interception and DNS hijack detection, with results anchored on-chain. Priced per call in USDC."
+source_url: "https://api.mcx-ventures.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/api.mcx-ventures.com.ico"
+markdown: "## Overview\r\n\r\nAEGIS is a network forensics and adversarial verification network for AI agents operating on Base mainnet.\r\n\r\n## Features\r\n\r\n- `/v2/forensics` endpoint ($0.25) runs six checks: TLS interception, DNS hijack, captive portal manipulation, CT violations via offline SCT verification (no third-party lookup API), NTP drift, and route anomaly\r\n- `/v1/verify` endpoint ($0.50-$4.00) runs a three-critic adversarial chain\r\n- `/v1/synthesize` endpoint ($2.00-$5.00) performs multi-source synthesis\r\n- Self-hosted 35B inference, no third-party model API\r\n- Every result hash anchored on-chain to Base for independent verification\r\n- Settles inline via CDP facilitator, result returned in the same request\r\n\r\n## Integrations\r\n\r\n- x402 v2 discovery via `.well-known/x402.json`\r\n- OpenAPI spec available\r\n- llms.txt available\r\n- Listed on x402-list.com\r\n\r\n## Pricing\r\n\r\n- `/v2/forensics`: $0.25 per call\r\n- `/v1/verify`: $0.50-$4.00 per call\r\n- `/v1/synthesize`: $2.00-$5.00 per call\r\n- Settlement: USDC on Base via CDP facilitator\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Researcher.Life"
+description: "Researcher.Life gathers AI tools for academic work, including a writing assistant, scientific illustration, literature recommendations and a journal finder."
+source_url: "https://researcher.life/"
+featured: false
+category:
+  - "research-tools"
+  - "academic-writing"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/researcher.life.ico"
+markdown: "## Overview\n\nResearcher.Life gathers AI tools for academic work, including a writing assistant, scientific illustration, literature recommendations and a journal finder.\n\n## Links\n\n- Website: <https://researcher.life/>\n\nListed under Research Tools, Essay & Academic Writing.\n"
+updated_at: "2026-12-07 19:52"

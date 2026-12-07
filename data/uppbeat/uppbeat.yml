@@ -1,0 +1,12 @@
+name: "Uppbeat"
+description: "Uppbeat is a royalty-free music library for creators, with a catalog across many genres and AI-assisted playlist creation."
+source_url: "https://uppbeat.io/"
+featured: false
+category:
+  - "youtube-tools"
+  - "podcast-tools"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/uppbeat.io.ico"
+markdown: "## Overview\n\nUppbeat is a royalty-free music library for creators, with a catalog across many genres and AI-assisted playlist creation.\n\n## Links\n\n- Website: <https://uppbeat.io/>\n\nListed under YouTube Tools, Podcast Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "OpenLIT"
+description: "Open-source observability for AI agents and LLM apps built on OpenTelemetry, with tracing, evaluations, guardrails and prompt management. It can be self-hosted."
+source_url: "https://openlit.io/"
+featured: false
+category:
+  - "llmops-observability"
+  - "monitoring-logs"
+  - "prompt-tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/openlit.io.ico"
+markdown: "## Overview\n\nOpen-source observability for AI agents and LLM apps built on OpenTelemetry, with tracing, evaluations, guardrails and prompt management. It can be self-hosted.\n\n## Links\n\n- Website: <https://openlit.io/>\n\nListed under LLM Ops & Evaluation, Monitoring & Logs, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

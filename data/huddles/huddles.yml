@@ -1,0 +1,13 @@
+name: "Huddles"
+description: "Zest tracks how engineering teams use AI coding agents, breaking down models, tokens, spend and skills for every session and tying the work to the pull requests it produced. The service is hosted and closed source."
+source_url: "https://huddles.app/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "team-collaboration"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/huddles.app.ico"
+markdown: "## Overview\n\nZest tracks how engineering teams use AI coding agents, breaking down models, tokens, spend and skills for every session and tying the work to the pull requests it produced. The service is hosted and closed source.\n\n## Links\n\n- Website: <https://huddles.app/>\n\nListed under Meeting Assistants, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

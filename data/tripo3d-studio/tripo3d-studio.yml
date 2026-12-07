@@ -1,0 +1,12 @@
+name: "Tripo3D Studio"
+description: "Tripo3D Studio is a single platform for making 3D models, generating textures, retopology, rigging and animating them."
+source_url: "https://studio.tripo3d.ai/"
+featured: false
+category:
+  - "3d-generators"
+  - "games-game-dev"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/studio.tripo3d.ai.ico"
+markdown: "## Overview\n\nTripo3D Studio is a single platform for making 3D models, generating textures, retopology, rigging and animating them.\n\n## Links\n\n- Website: <https://studio.tripo3d.ai/>\n\nListed under 3D Model Generators, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

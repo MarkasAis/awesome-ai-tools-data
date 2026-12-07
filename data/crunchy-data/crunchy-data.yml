@@ -1,0 +1,12 @@
+name: "Crunchy Data"
+description: "Managed PostgreSQL service with pgvector integration for hybrid SQL+vector search on existing Postgres infrastructure. Provides ACID transactions and enterprise features, offering cost-effective alternative to dedicated vector databases."
+source_url: "https://www.crunchydata.com/"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crunchydata.com.ico"
+markdown: "## Overview\r\n\r\nCrunchy Data is a PostgreSQL-focused company that provides enterprise-grade managed PostgreSQL services for production workloads. In June 2025, Snowflake acquired Crunchy Data for an estimated $250M, signaling a broader trend of hyperscalers investing in PostgreSQL-first infrastructure for AI and analytics workflows.\r\n\r\n## Features\r\n\r\n- Managed PostgreSQL services optimized for production environments\r\n- pgvector integration enabling vector storage and similarity search within PostgreSQL\r\n- Enterprise-grade tooling and support for mission-critical database deployments\r\n- Open-source PostgreSQL distributions with additional enterprise features\r\n- Compliance-ready configurations for regulated industries\r\n\r\n## Comparisons\r\n\r\nLeverages existing Postgres infra vs deploying separate VDBs; ACID compliance included.\r\n\r\n## Pricing\r\n\r\nConsult Snowflake pricing post-acquisition.\n"
+updated_at: "2026-12-07 19:52"

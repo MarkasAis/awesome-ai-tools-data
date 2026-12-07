@@ -1,0 +1,12 @@
+name: "PromptHero Academy"
+description: "A paid course on AI art generation by PromptHero, centered on prompt engineering."
+source_url: "https://prompthero.com/academy"
+featured: false
+category:
+  - "courses-tutorials"
+  - "prompt-tools"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/prompthero.com.ico"
+markdown: "## Overview\n\nA paid course on AI art generation by PromptHero, centered on prompt engineering.\n\n## Links\n\n- Website: <https://prompthero.com/academy>\n\nListed under Courses & Tutorials, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "WeatherXu"
+description: "Global weather data including current conditions, hourly and daily forecasts, and weather alerts via our API. Integrating AI models and ML systems to analyze and combine multiple weather models to deliver improved forecast accuracy. Free tier includes 10,000 API calls/month."
+source_url: "https://weatherxu.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/weatherxu.com.ico"
+markdown: "## Overview\r\n\r\nWeatherXu provides global weather data via API.\r\n\r\n## Features\r\n\r\n- Current conditions, hourly and daily forecasts\r\n- Weather alerts\r\n- AI models and ML systems for forecast accuracy\r\n- Free tier: 10,000 API calls/month\r\n\r\n## Pricing\r\n\r\nFree tier includes 10,000 API calls/month.\n"
+updated_at: "2026-12-07 19:52"

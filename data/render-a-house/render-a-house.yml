@@ -1,0 +1,12 @@
+name: "Render a House"
+description: "Architects and designers upload sketches, floor plans, photos or 3D models and receive photorealistic renders back in roughly 30 to 60 seconds."
+source_url: "https://renderahouse.com/"
+featured: false
+category:
+  - "interior-architecture"
+  - "image-to-image"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/renderahouse.com.ico"
+markdown: "## Overview\n\nArchitects and designers upload sketches, floor plans, photos or 3D models and receive photorealistic renders back in roughly 30 to 60 seconds.\n\n## Links\n\n- Website: <https://renderahouse.com/>\n\nListed under Interior & Architecture, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

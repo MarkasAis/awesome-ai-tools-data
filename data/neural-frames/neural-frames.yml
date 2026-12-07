@@ -1,0 +1,13 @@
+name: "Neural Frames"
+description: "Neural Frames generates audio-reactive music videos: upload a track, get visuals synced to it, and refine every frame."
+source_url: "https://neuralframes.com/"
+featured: false
+category:
+  - "text-to-video"
+  - "video-generators"
+  - "music-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/neuralframes.com.ico"
+markdown: "## Overview\n\nNeural Frames generates audio-reactive music videos: upload a track, get visuals synced to it, and refine every frame.\n\n## Links\n\n- Website: <https://neuralframes.com/>\n\nListed under Text to Video, AI Video Generators, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

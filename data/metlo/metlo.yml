@@ -1,0 +1,14 @@
+name: "Metlo"
+description: "Metlo is an open-source API security tool that discovers your endpoints, tests them and protects sensitive data as requests happen."
+source_url: "https://metlo.com/"
+featured: false
+category:
+  - "ai-security"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/metlo.com.ico"
+markdown: "## Overview\n\nMetlo is an open-source API security tool that discovers your endpoints, tests them and protects sensitive data as requests happen.\n\n## Links\n\n- Website: <https://metlo.com/>\n\nListed under AI Security, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

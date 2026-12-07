@@ -1,0 +1,13 @@
+name: "Block Blast Cheat"
+description: "Block Blast Cheat is a free online solver that reads a screenshot of your Block Blast board and suggests the moves that give the highest score."
+source_url: "https://blockblastcheat.com/"
+featured: false
+category:
+  - "games-game-dev"
+  - "image-recognition"
+tags:
+  - "free-plan"
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/blockblastcheat.com.ico"
+markdown: "## Overview\n\nBlock Blast Cheat is a free online solver that reads a screenshot of your Block Blast board and suggests the moves that give the highest score.\n\n## Links\n\n- Website: <https://blockblastcheat.com/>\n\nListed under Games & Game Development, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

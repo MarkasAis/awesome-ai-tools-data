@@ -1,0 +1,14 @@
+name: "SpreadSimple"
+description: "SpreadSimple builds a website straight from a Google Sheet without code, keeping the site in sync with the data and supporting simple online store features."
+source_url: "https://spreadsimple.com/"
+featured: false
+category:
+  - "website-builders"
+  - "no-code-low-code"
+  - "spreadsheets"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/spreadsimple.com.ico"
+markdown: "## Overview\n\nSpreadSimple builds a website straight from a Google Sheet without code, keeping the site in sync with the data and supporting simple online store features.\n\n## Links\n\n- Website: <https://spreadsimple.com/>\n\nListed under AI Website Builders, No-Code & Low-Code, Spreadsheets.\n"
+updated_at: "2026-12-07 19:52"

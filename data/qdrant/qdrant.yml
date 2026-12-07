@@ -1,0 +1,13 @@
+name: "Qdrant"
+description: "Qdrant is a vector similarity search engine with Rust-based core for high performance, supporting filtered search, payloads, and binary quantization. It features NGT/HNSW indexing and multi-modal support. Suited for real-time AI apps and edge; compares to Milvus by being lighter/more embeddable."
+source_url: "https://qdrant.tech/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "knowledge-management"
+  - "agent-builders"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/qdrant.tech.ico"
+markdown: "## Features\r\n\r\n- Filtered ANN (HNSW)\r\n- Payload filtering\r\n- Multi-modal support\r\n- Disk-persistent storage\r\n- Cloud/edge/self-hosted\r\n- High QPS\r\n\r\n## Use Cases\r\n\r\n- Real-time recommendations\r\n- Semantic search\r\n\r\n## Comparisons\r\n\r\n- Lighter, Rust perf vs Weaviate\r\n- Open-source alt vs Pinecone\r\n\r\n## Pricing\r\n\r\nFree open-source (Apache 2.0).\n"
+updated_at: "2026-12-07 19:52"

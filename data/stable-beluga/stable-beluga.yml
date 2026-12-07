@@ -1,0 +1,13 @@
+name: "Stable Beluga"
+description: "Stable Beluga is a 65-billion-parameter text generation model from Stability AI, fine-tuned from a LLaMA base and hosted on Hugging Face."
+source_url: "https://huggingface.co/stabilityai/StableBeluga1-Delta"
+featured: false
+category:
+  - "open-source-models"
+  - "llms"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nStable Beluga is a 65-billion-parameter text generation model from Stability AI, fine-tuned from a LLaMA base and hosted on Hugging Face.\n\n## Links\n\n- Website: <https://huggingface.co/stabilityai/StableBeluga1-Delta>\n\nListed under Open-Source Models, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Builder.io"
+description: "A visual development platform that connects designs to code using AI. It supports headless CMS and e-commerce integrations."
+source_url: "https://www.builder.io/"
+featured: false
+category:
+  - "website-builders"
+  - "no-code-low-code"
+  - "ui-ux-design"
+tags:
+  - "free-plan"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/builder.io.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://www.builder.io/>\r\n\r\nLicense: Proprietary.\n"
+updated_at: "2026-12-07 19:52"

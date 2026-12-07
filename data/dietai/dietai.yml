@@ -1,0 +1,14 @@
+name: "DietAI"
+description: "DietAI tracks calories and macros by analyzing photos of your meals and builds personalized diet plans, acting like a personal AI chef."
+source_url: "https://dietapp.ai/"
+featured: false
+category:
+  - "health-medicine"
+  - "sports-fitness"
+  - "cooking-recipes"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/dietapp.ai.ico"
+markdown: "## Overview\n\nDietAI tracks calories and macros by analyzing photos of your meals and builds personalized diet plans, acting like a personal AI chef.\n\n## Links\n\n- Website: <https://dietapp.ai/>\n\nListed under Health & Medicine, Sports & Fitness, Cooking & Recipes.\n"
+updated_at: "2026-12-07 19:52"

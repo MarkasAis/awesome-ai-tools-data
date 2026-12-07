@@ -1,0 +1,14 @@
+name: "Openship"
+description: "Openship is an open-source tool for deploying apps, databases and workflows to its own cloud or your servers, with HTTPS set up automatically and quick rollbacks."
+source_url: "https://openship.io/"
+featured: false
+category:
+  - "devops-cloud"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/openship.io.ico"
+markdown: "## Overview\n\nOpenship is an open-source tool for deploying apps, databases and workflows to its own cloud or your servers, with HTTPS set up automatically and quick rollbacks.\n\n## Links\n\n- Website: <https://openship.io/>\n\nListed under DevOps & Cloud, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

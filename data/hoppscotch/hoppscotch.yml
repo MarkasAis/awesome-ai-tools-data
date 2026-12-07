@@ -1,0 +1,14 @@
+name: "Hoppscotch"
+description: "Free, fast, and beautiful API request builder for designing and testing APIs."
+source_url: "https://hoppscotch.io/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/hoppscotch.io.ico"
+markdown: "## Overview\r\n\r\nHoppscotch is a free, fast, and beautiful API request builder for designing and testing APIs.\r\n\r\n## Features\r\n\r\n- Free API request builder\r\n- Fast and beautiful interface\r\n- API design and testing\r\n- Open source\r\n\r\n## Pricing\r\n\r\nFree.\n"
+updated_at: "2026-12-07 19:52"

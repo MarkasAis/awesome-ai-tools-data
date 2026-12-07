@@ -1,0 +1,12 @@
+name: "Replit Ghostwriter"
+description: "Replit's AI coding agent lets you describe an app in chat, then writes, tests, fixes and publishes it, all in the browser."
+source_url: "https://replit.com/site/ghostwriter"
+featured: false
+category:
+  - "app-builders"
+  - "code-assistants"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/replit.com.ico"
+markdown: "## Overview\n\nReplit's AI coding agent lets you describe an app in chat, then writes, tests, fixes and publishes it, all in the browser.\n\n## Links\n\n- Website: <https://replit.com/site/ghostwriter>\n\nListed under AI App Builders, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Trupeer"
+description: "Trupeer records enterprise workflows and converts them into videos and documentation, helping companies train staff and roll out software."
+source_url: "https://trupeer.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "courses-tutorials"
+  - "document-assistants"
+tags:
+  - "enterprise"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/trupeer.ai.ico"
+markdown: "## Overview\n\nTrupeer records enterprise workflows and converts them into videos and documentation, helping companies train staff and roll out software.\n\n## Links\n\n- Website: <https://trupeer.ai/>\n\nListed under AI Video Generators, Courses & Tutorials, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

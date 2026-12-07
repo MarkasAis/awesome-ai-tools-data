@@ -1,0 +1,14 @@
+name: "Vidby"
+description: "Vidby translates, dubs and subtitles videos and documents in more than 70 languages, for businesses reaching audiences abroad."
+source_url: "https://vidby.com/"
+featured: false
+category:
+  - "video-translation-dubbing"
+  - "captions-subtitles"
+  - "voice-cloning"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/vidby.com.ico"
+markdown: "## Overview\n\nVidby translates, dubs and subtitles videos and documents in more than 70 languages, for businesses reaching audiences abroad.\n\n## Links\n\n- Website: <https://vidby.com/>\n\nListed under Video Translation & Dubbing, Captions & Subtitles, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

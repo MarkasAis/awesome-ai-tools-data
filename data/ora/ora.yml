@@ -1,0 +1,11 @@
+name: "Ora"
+description: "Ora investigates the way AI agents deal with the outside world, and develops standards and infrastructure so that products work as well for agents as for people."
+source_url: "https://ora.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ora.ai.ico"
+markdown: "## Overview\n\nOra investigates the way AI agents deal with the outside world, and develops standards and infrastructure so that products work as well for agents as for people.\n\n## Links\n\n- Website: <https://ora.ai/>\n\nListed under Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

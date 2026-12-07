@@ -1,0 +1,11 @@
+name: "Rude Karma"
+description: "An astrology app that serves daily horoscopes in a blunt, joking tone, with a toggle between a nice and a rude version."
+source_url: "https://rude-karma.com/"
+featured: false
+category:
+  - "fun-tools"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/rude-karma.com.ico"
+markdown: "## Overview\n\nAn astrology app that serves daily horoscopes in a blunt, joking tone, with a toggle between a nice and a rude version.\n\n## Links\n\n- Website: <https://rude-karma.com/>\n\nListed under Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

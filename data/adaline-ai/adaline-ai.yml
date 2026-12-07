@@ -1,0 +1,12 @@
+name: "Adaline.ai"
+description: "Adaline monitors and evaluates AI agents, using production traces to produce evals, synthetic data and improvements that a team reviews before release."
+source_url: "https://adaline.ai/"
+featured: false
+category:
+  - "llmops-observability"
+  - "prompt-tools"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/adaline.ai.ico"
+markdown: "## Overview\n\nAdaline monitors and evaluates AI agents, using production traces to produce evals, synthetic data and improvements that a team reviews before release.\n\n## Links\n\n- Website: <https://adaline.ai/>\n\nListed under LLM Ops & Evaluation, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Secta Labs"
+description: "Secta Labs creates professional and fun AI headshots from your own photos, delivering a large batch of customizable portraits in under an hour."
+source_url: "https://secta.ai/"
+featured: false
+category:
+  - "avatar-generators"
+  - "image-generators"
+  - "photo-editors"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/secta.ai.ico"
+markdown: "## Overview\n\nSecta Labs creates professional and fun AI headshots from your own photos, delivering a large batch of customizable portraits in under an hour.\n\n## Links\n\n- Website: <https://secta.ai/>\n\nListed under Avatars & Headshots, AI Image Generators, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

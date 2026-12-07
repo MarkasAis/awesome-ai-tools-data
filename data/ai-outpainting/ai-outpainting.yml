@@ -1,0 +1,13 @@
+name: "AI Outpainting"
+description: "AI Outpainting is a free online tool that extends an image past its edges, generating more scene while keeping the look of the original."
+source_url: "https://ai-outpainting.com/"
+featured: false
+category:
+  - "photo-editors"
+  - "image-to-image"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/ai-outpainting.com.ico"
+markdown: "## Overview\n\nAI Outpainting is a free online tool that extends an image past its edges, generating more scene while keeping the look of the original.\n\n## Links\n\n- Website: <https://ai-outpainting.com/>\n\nListed under AI Photo Editors, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

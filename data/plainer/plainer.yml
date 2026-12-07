@@ -1,0 +1,13 @@
+name: "Plainer"
+description: "Plainer offers timeboxing, a planner view and an AI helper whose edits you can reverse, in a workspace for your files, notes and documents; a free account syncs across devices."
+source_url: "https://plainer.app/"
+featured: false
+category:
+  - "note-taking"
+  - "productivity-tools"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/plainer.app.ico"
+markdown: "## Overview\n\nPlainer offers timeboxing, a planner view and an AI helper whose edits you can reverse, in a workspace for your files, notes and documents; a free account syncs across devices.\n\n## Links\n\n- Website: <https://plainer.app/>\n\nListed under Notes, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

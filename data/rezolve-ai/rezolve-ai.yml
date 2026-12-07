@@ -1,0 +1,13 @@
+name: "Rezolve.ai"
+description: "Rezolve.ai runs a service desk in which AI agents deal with IT, HR and finance tickets on their own, under governance and audit controls for enterprises."
+source_url: "https://rezolve.ai/"
+featured: false
+category:
+  - "customer-support"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/rezolve.ai.ico"
+markdown: "## Overview\n\nRezolve.ai runs a service desk in which AI agents deal with IT, HR and finance tickets on their own, under governance and audit controls for enterprises.\n\n## Links\n\n- Website: <https://rezolve.ai/>\n\nListed under Customer Support, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

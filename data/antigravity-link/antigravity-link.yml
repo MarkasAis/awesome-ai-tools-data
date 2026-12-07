@@ -1,0 +1,15 @@
+name: "Antigravity Link"
+description: "Antigravity Link is a VS Code extension that mirrors Google Antigravity chats to your phone, where you can send messages, attach files, halt generation and automate through MCP tools."
+source_url: "https://github.com/cafeTechne/antigravity-link-extension"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "plugin"
+  - "mobile-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAntigravity Link is a VS Code extension that mirrors Google Antigravity chats to your phone, where you can send messages, attach files, halt generation and automate through MCP tools.\n\n## Links\n\n- Repository: <https://github.com/cafeTechne/antigravity-link-extension>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

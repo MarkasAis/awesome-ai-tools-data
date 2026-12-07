@@ -1,0 +1,14 @@
+name: "StudyFox"
+description: "StudyFox gives students smart flashcards, quiz solving and mind mapping powered by AI, and you can start for free."
+source_url: "https://studyfox.pro/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "homework-help"
+  - "mind-maps"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/studyfox.pro.ico"
+markdown: "## Overview\n\nStudyFox gives students smart flashcards, quiz solving and mind mapping powered by AI, and you can start for free.\n\n## Links\n\n- Website: <https://studyfox.pro/>\n\nListed under Quizzes & Flashcards, Homework Help, Mind Maps.\n"
+updated_at: "2026-12-07 19:52"

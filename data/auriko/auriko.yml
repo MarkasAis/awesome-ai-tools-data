@@ -1,0 +1,13 @@
+name: "Auriko"
+description: "Auriko is a control layer for LLM inference with a gateway, cost-aware routing, observability and spend tracking across more than 200 models through one API."
+source_url: "https://auriko.ai/"
+featured: false
+category:
+  - "llm-gateways"
+  - "llmops-observability"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/auriko.ai.ico"
+markdown: "## Overview\n\nAuriko is a control layer for LLM inference with a gateway, cost-aware routing, observability and spend tracking across more than 200 models through one API.\n\n## Links\n\n- Website: <https://auriko.ai/>\n\nListed under LLM Gateways & Routers, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

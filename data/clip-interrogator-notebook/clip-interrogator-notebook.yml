@@ -1,0 +1,12 @@
+name: "CLIP Interrogator Notebook"
+description: "A Colab notebook that converts an image into descriptive text you can reuse as a prompt for image generators."
+source_url: "https://colab.research.google.com/github/pharmapsychotic/clip-interrogator/blob/main/clip_interrogator.ipynb"
+featured: false
+category:
+  - "image-to-prompt"
+  - "prompt-tools"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/colab.research.google.com.ico"
+markdown: "## Overview\n\nA Colab notebook that converts an image into descriptive text you can reuse as a prompt for image generators.\n\n## Links\n\n- Website: <https://colab.research.google.com/github/pharmapsychotic/clip-interrogator/blob/main/clip_interrogator.ipynb>\n\nListed under Image to Prompt, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

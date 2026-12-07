@@ -1,0 +1,11 @@
+name: "Mintive"
+description: "MCP gateway and LLM gateway, formerly MintMCP, that gives each agent its own identity and governs access to models and tools by role. Proprietary commercial product."
+source_url: "https://www.mintive.com/"
+featured: false
+category:
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/mintive.com.ico"
+markdown: "## Overview\r\n\r\nMintive is an MCP gateway and LLM gateway, formerly MintMCP, that gives each agent its own identity and governs access to models and tools by role.\r\n\r\n## Features\r\n\r\n- MCP gateway\r\n- LLM gateway\r\n- Agent identity\r\n- Role-based access to models and tools\r\n\r\n## Pricing Model\r\n\r\nCommercial pricing.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://www.mintive.com/\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "JotBot AI"
+description: "JotBot is an AI writing helper that copies your own style and adds live note-taking, citation sourcing and editing tools for essays and research."
+source_url: "https://myjotbot.com/"
+featured: false
+category:
+  - "writing-assistants"
+  - "academic-writing"
+  - "rewriting-paraphrasing"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/myjotbot.com.ico"
+markdown: "## Overview\n\nJotBot is an AI writing helper that copies your own style and adds live note-taking, citation sourcing and editing tools for essays and research.\n\n## Links\n\n- Website: <https://myjotbot.com/>\n\nListed under Writing Assistants, Essay & Academic Writing, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

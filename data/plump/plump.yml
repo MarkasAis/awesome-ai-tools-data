@@ -1,0 +1,11 @@
+name: "Plump"
+description: "Plump helps job seekers reach roles through their own network, surfacing people they could enjoy working with."
+source_url: "https://plump.ai/"
+featured: false
+category:
+  - "job-search"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/plump.ai.ico"
+markdown: "## Overview\n\nPlump helps job seekers reach roles through their own network, surfacing people they could enjoy working with.\n\n## Links\n\n- Website: <https://plump.ai/>\n\nListed under Job Search.\n"
+updated_at: "2026-12-07 19:52"

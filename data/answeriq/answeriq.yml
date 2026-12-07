@@ -1,0 +1,11 @@
+name: "AnswerIQ"
+description: "AnswerIQ applies AI to customer service, routing tickets, suggesting replies and automating support processes to help agents resolve requests more quickly."
+source_url: "https://answeriq.com/"
+featured: false
+category:
+  - "customer-support"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/answeriq.com.ico"
+markdown: "## Overview\n\nAnswerIQ applies AI to customer service, routing tickets, suggesting replies and automating support processes to help agents resolve requests more quickly.\n\n## Links\n\n- Website: <https://answeriq.com/>\n\nListed under Customer Support.\n"
+updated_at: "2026-12-07 19:52"

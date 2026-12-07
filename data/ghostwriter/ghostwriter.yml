@@ -1,0 +1,11 @@
+name: "Ghostwriter"
+description: "Ghostwriter is Replit's AI pair programmer that completes code and helps you write software inside the Replit environment."
+source_url: "https://blog.replit.com/ai"
+featured: false
+category:
+  - "code-assistants"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/blog.replit.com.ico"
+markdown: "## Overview\n\nGhostwriter is Replit's AI pair programmer that completes code and helps you write software inside the Replit environment.\n\n## Links\n\n- Website: <https://blog.replit.com/ai>\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

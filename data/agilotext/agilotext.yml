@@ -1,0 +1,16 @@
+name: "Agilotext"
+description: "French meeting notes and transcription service that uses Mistral models to produce structured reports without a bot joining the call. Complies with GDPR and offers a free trial."
+source_url: "https://agilotext.com/"
+featured: false
+category:
+  - "transcription"
+  - "meeting-assistants"
+  - "recorders-note-takers"
+tags:
+  - "free-trial"
+  - "privacy-focused"
+  - "enterprise"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/agilotext.com.ico"
+markdown: "## Overview\n\nFrench meeting notes and transcription service that uses Mistral models to produce structured reports without a bot joining the call. Complies with GDPR and offers a free trial.\n\n## Links\n\n- Website: <https://agilotext.com/>\n\nListed under Transcription, Meeting Assistants, Recorders & Note Takers.\n"
+updated_at: "2026-12-07 19:52"

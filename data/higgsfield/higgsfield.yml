@@ -1,0 +1,14 @@
+name: "Higgsfield"
+description: "Higgsfield is a creative suite that generates images, video and voice content from prompts or references, with editing, upscaling and an agent for creative workflows."
+source_url: "https://higgsfield.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "image-generators"
+  - "ugc-ad-videos"
+tags:
+  - "mobile-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/higgsfield.ai.ico"
+markdown: "## Overview\n\nHiggsfield is a creative suite that generates images, video and voice content from prompts or references, with editing, upscaling and an agent for creative workflows.\n\n## Links\n\n- Website: <https://higgsfield.ai/>\n\nListed under AI Video Generators, AI Image Generators, UGC & Ad Videos.\n"
+updated_at: "2026-12-07 19:52"

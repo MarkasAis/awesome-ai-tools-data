@@ -1,0 +1,11 @@
+name: "Data Breach"
+description: "A consumer-facing service for checking data breach exposure and personal information security."
+source_url: "https://databreach.com/"
+featured: false
+category:
+  - "ai-security"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/databreach.com.ico"
+markdown: "## Overview\r\n\r\nData Breach is a consumer-facing service for checking data breach exposure.\r\n\r\n## Features\r\n\r\n- Data breach checking\r\n- Personal information security\r\n\r\n## Pricing\r\n\r\nPricing information not available.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "zai-org/GLM-4.5"
+description: "A foundational model built on a MoE architecture with 335B total parameters, specifically designed for AI agent applications with extensive optimization for tool use, web browsing, and software development."
+source_url: "https://github.com/zai-org/GLM-4.5"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\nGLM-4.5 is a foundational model specifically designed for AI agent applications, built on a MoE architecture with 335B total parameters and 131K context length. It has been extensively optimized for tool use, web browsing, software development, and front-end development, enabling seamless integration with coding agents such as Claude Code and Roo Code.\r\n\r\n## Capabilities\r\n- **AI Agent Optimization**: Purpose-built for AI agent applications and workflows.\r\n- **Hybrid Reasoning**: Employs a hybrid reasoning approach, allowing it to adapt effectively to a wide range of application scenarios from complex reasoning tasks to everyday use cases.\r\n- **Tool Integration**: Seamless integration with popular coding agents.\r\n- **Context Length**: 131K context length.\r\n\r\n## Pros\r\n- Purpose-built for AI agent applications and workflows.\r\n- Seamless integration with popular coding agents.\r\n- Hybrid reasoning adapts to various enterprise scenarios.\r\n\r\n## Cons\r\n- Highest pricing among the top three recommendations.\r\n- Specialized focus may be overkill for simple chat applications.\r\n\r\n## Pricing\r\n$2.00/M tokens (output)\n"
+updated_at: "2026-12-07 19:52"

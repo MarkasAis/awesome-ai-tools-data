@@ -1,0 +1,13 @@
+name: "Context Data"
+description: "Context Data is a research group creating open-source tooling so AI systems can act on real data safely, stressing controlled access, testing and an audit trail. InterLock is the first release."
+source_url: "https://contextdata.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "ml-platforms"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/contextdata.ai.ico"
+markdown: "## Overview\n\nContext Data is a research group creating open-source tooling so AI systems can act on real data safely, stressing controlled access, testing and an audit trail. InterLock is the first release.\n\n## Links\n\n- Website: <https://contextdata.ai/>\n\nListed under Agent Infrastructure, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

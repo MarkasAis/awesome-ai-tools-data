@@ -1,0 +1,12 @@
+name: "Solo Enterprise for agentgateway"
+description: "Commercial agentgateway offering from Solo.io for LLM, MCP, and inference traffic, with centralized provider key storage, enterprise IAM integration, and token-based rate limits. Proprietary commercial product."
+source_url: "https://www.solo.io/products/agentgateway"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/solo.io.ico"
+markdown: "## Overview\r\n\r\nSolo Enterprise for agentgateway is a commercial agentgateway offering from Solo.io for LLM, MCP, and inference traffic. It provides centralized provider key storage, enterprise IAM integration, and token-based rate limits.\r\n\r\n## Features\r\n\r\n- LLM, MCP, and inference traffic\r\n- Centralized provider key storage\r\n- Enterprise IAM integration\r\n- Token-based rate limits\r\n\r\n## Pricing Model\r\n\r\nCommercial/Enterprise pricing.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://www.solo.io/products/agentgateway\n"
+updated_at: "2026-12-07 19:52"

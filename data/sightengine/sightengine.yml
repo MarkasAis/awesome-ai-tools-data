@@ -1,0 +1,13 @@
+name: "Sightengine"
+description: "APIs that review photos, videos and text to flag nudity, violence and offensive content, as an automated alternative to human moderators."
+source_url: "https://sightengine.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/sightengine.com.ico"
+markdown: "## Overview\n\nAPIs that review photos, videos and text to flag nudity, violence and offensive content, as an automated alternative to human moderators.\n\n## Links\n\n- Website: <https://sightengine.com/>\n\nListed under Image Recognition & Vision, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

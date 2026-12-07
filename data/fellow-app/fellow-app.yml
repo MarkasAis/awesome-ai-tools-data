@@ -1,0 +1,14 @@
+name: "Fellow.app"
+description: "Fellow.app is a meeting management platform with AI-generated agendas, transcripts, and action items. It helps teams organize collaborative meeting notes and track decisions. Offers free and paid plans for small and large teams."
+source_url: "https://fellow.ai/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "recorders-note-takers"
+  - "team-collaboration"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/fellow.ai.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://fellow.app/>\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Ishi"
+description: "Ishi is a local, privacy-first desktop interface for agentic workforces that organizes files on your device and deploys workflows, sold with a one-time license."
+source_url: "https://ishi.so/"
+featured: false
+category:
+  - "workflow-automation"
+  - "personal-assistants"
+tags:
+  - "local"
+  - "desktop-app"
+  - "privacy-focused"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/ishi.so.ico"
+markdown: "## Overview\n\nIshi is a local, privacy-first desktop interface for agentic workforces that organizes files on your device and deploys workflows, sold with a one-time license.\n\n## Links\n\n- Website: <https://ishi.so/>\n\nListed under Workflow Automation, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

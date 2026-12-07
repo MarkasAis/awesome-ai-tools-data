@@ -1,0 +1,13 @@
+name: "AI Book Generator"
+description: "AI Book Generator writes an entire ebook with chapters and cover art in minutes, in various genres and languages, so you can sell it on Amazon or Kobo."
+source_url: "https://aibookgenerator.net/"
+featured: false
+category:
+  - "creative-writing"
+  - "content-generators"
+tags:
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/aibookgenerator.net.ico"
+markdown: "## Overview\n\nAI Book Generator writes an entire ebook with chapters and cover art in minutes, in various genres and languages, so you can sell it on Amazon or Kobo.\n\n## Links\n\n- Website: <https://aibookgenerator.net/>\n\nListed under Story & Book Writing, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

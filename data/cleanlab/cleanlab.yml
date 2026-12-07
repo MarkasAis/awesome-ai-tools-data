@@ -1,0 +1,15 @@
+name: "Cleanlab"
+description: "Cleanlab detects and scores hallucinations in LLM outputs and fixes wrong answers before they reach users, helping teams ship safer AI agents."
+source_url: "https://cleanlab.ai/"
+featured: false
+category:
+  - "llmops-observability"
+  - "ai-governance"
+  - "developer-tools"
+tags:
+  - "api"
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cleanlab.ai.ico"
+markdown: "## Overview\n\nCleanlab detects and scores hallucinations in LLM outputs and fixes wrong answers before they reach users, helping teams ship safer AI agents.\n\n## Links\n\n- Website: <https://cleanlab.ai/>\n\nListed under LLM Ops & Evaluation, AI Governance & Safety, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

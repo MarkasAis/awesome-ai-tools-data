@@ -1,0 +1,11 @@
+name: "Jobed"
+description: "A recruitment platform that writes job descriptions and screens candidates automatically, aiming for faster and fairer hiring."
+source_url: "https://jobed.ai/"
+featured: false
+category:
+  - "recruiting-hr"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/jobed.ai.ico"
+markdown: "## Overview\n\nA recruitment platform that writes job descriptions and screens candidates automatically, aiming for faster and fairer hiring.\n\n## Links\n\n- Website: <https://jobed.ai/>\n\nListed under Recruiting & HR.\n"
+updated_at: "2026-12-07 19:52"

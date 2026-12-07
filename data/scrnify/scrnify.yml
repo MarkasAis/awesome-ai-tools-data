@@ -1,0 +1,14 @@
+name: "Scrnify"
+description: "Scrnify is a capture API and CLI that gives developers and AI agents screenshots and videos of any web page, as PNG, JPEG, WebP, MP4, WebM or GIF, billed pay-per-use."
+source_url: "https://scrnify.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "web-scraping"
+tags:
+  - "api"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/scrnify.com.ico"
+markdown: "## Overview\n\nScrnify is a capture API and CLI that gives developers and AI agents screenshots and videos of any web page, as PNG, JPEG, WebP, MP4, WebM or GIF, billed pay-per-use.\n\n## Links\n\n- Website: <https://scrnify.com/>\n\nListed under Developer Tools, Web Scraping & Data Extraction.\n"
+updated_at: "2026-12-07 19:52"

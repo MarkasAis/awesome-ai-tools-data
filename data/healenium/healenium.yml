@@ -1,0 +1,12 @@
+name: "Healenium"
+description: "Self-healing library for Selenium, Appium, and Playwright. Replaces broken selectors at runtime."
+source_url: "https://github.com/healenium/healenium"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Healenium\r\n\r\n## Overview\r\n\r\nHealenium is a self-healing library for Selenium, Appium, and Playwright that replaces broken selectors at runtime.\r\n\r\n## Features\r\n\r\n- Self-healing for broken test locators\r\n- Support for Selenium, Appium, and Playwright\r\n- Runtime selector replacement\r\n- Open source\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

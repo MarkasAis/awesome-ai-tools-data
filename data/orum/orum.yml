@@ -1,0 +1,13 @@
+name: "Orum"
+description: "Orum uses agentic AI to find phone numbers, dial prospects and coach sales reps during calls."
+source_url: "https://orum.com/"
+featured: false
+category:
+  - "sales-assistants"
+  - "voice-assistants"
+  - "lead-generation"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/orum.com.ico"
+markdown: "## Overview\n\nOrum uses agentic AI to find phone numbers, dial prospects and coach sales reps during calls.\n\n## Links\n\n- Website: <https://orum.com/>\n\nListed under Sales Assistants, Voice Assistants & Voice Agents, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

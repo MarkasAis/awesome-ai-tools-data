@@ -1,0 +1,13 @@
+name: "GPT for Science"
+description: "GPT for Science offers tools for scientists: turn images into PowerPoint slides, run literature reviews using GPT and put presentations inside a browser page."
+source_url: "https://gptsci.com/"
+featured: false
+category:
+  - "presentations"
+  - "research-tools"
+  - "ocr"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/gptsci.com.ico"
+markdown: "## Overview\n\nGPT for Science offers tools for scientists: turn images into PowerPoint slides, run literature reviews using GPT and put presentations inside a browser page.\n\n## Links\n\n- Website: <https://gptsci.com/>\n\nListed under Presentation Makers, Research Tools, OCR.\n"
+updated_at: "2026-12-07 19:52"

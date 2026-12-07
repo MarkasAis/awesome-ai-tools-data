@@ -1,0 +1,12 @@
+name: "MOOL"
+description: "Mool is an investment research service that follows companies continuously, connects to your portfolio and can be offered to a firm's clients and funds."
+source_url: "https://mool.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "investing-trading"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/mool.ai.ico"
+markdown: "## Overview\n\nMool is an investment research service that follows companies continuously, connects to your portfolio and can be offered to a firm's clients and funds.\n\n## Links\n\n- Website: <https://mool.ai/>\n\nListed under Research Tools, Investing & Trading.\n"
+updated_at: "2026-12-07 19:52"

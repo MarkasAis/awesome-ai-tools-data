@@ -1,0 +1,13 @@
+name: "Asseter.ai"
+description: "Scout by Asseter.ai lets 3D artists search stock marketplaces for models and assets by uploading a picture instead of typing keywords."
+source_url: "https://asseter.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "ai-search-engines"
+  - "3d-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/asseter.ai.ico"
+markdown: "## Overview\n\nScout by Asseter.ai lets 3D artists search stock marketplaces for models and assets by uploading a picture instead of typing keywords.\n\n## Links\n\n- Website: <https://asseter.ai/>\n\nListed under Image Recognition & Vision, AI Search Engines, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

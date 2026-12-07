@@ -1,0 +1,12 @@
+name: "Navarch"
+description: "Navarch coordinates coding agents over your repositories on GitHub using a kanban-style board, live sessions, spending limits, review passes and CI repairs, leaving the merge decision to your team."
+source_url: "https://sagentlab.com/navarch"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/sagentlab.com.ico"
+markdown: "## Overview\n\nNavarch coordinates coding agents over your repositories on GitHub using a kanban-style board, live sessions, spending limits, review passes and CI repairs, leaving the merge decision to your team.\n\n## Links\n\n- Website: <https://sagentlab.com/navarch>\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "TextMine"
+description: "TextMine pulls data out of business-critical documents and helps teams manage and analyze it, for contracts and similar records across industries."
+source_url: "https://textmine.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "legal"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/textmine.com.ico"
+markdown: "## Overview\n\nTextMine pulls data out of business-critical documents and helps teams manage and analyze it, for contracts and similar records across industries.\n\n## Links\n\n- Website: <https://textmine.com/>\n\nListed under Document Extraction, Legal & Contracts.\n"
+updated_at: "2026-12-07 19:52"

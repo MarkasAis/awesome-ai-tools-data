@@ -1,0 +1,13 @@
+name: "Impeccable"
+description: "Impeccable adds design know-how to your coding agent. It strips out sloppy output, improves existing work, builds new interfaces and checks the result."
+source_url: "https://impeccable.style/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "code-assistants"
+tags:
+  - "plugin"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/impeccable.style.ico"
+markdown: "## Overview\n\nImpeccable adds design know-how to your coding agent. It strips out sloppy output, improves existing work, builds new interfaces and checks the result.\n\n## Links\n\n- Website: <https://impeccable.style/>\n\nListed under UI & UX Design, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

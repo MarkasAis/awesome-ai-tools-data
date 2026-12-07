@@ -1,0 +1,16 @@
+name: "5dive"
+description: "5dive lets you hire a squad of AI workers for your business and manage it from your phone, with a free 7-day trial. A coding-agent edition runs on your own server and offers an org chart plus shared backlog."
+source_url: "https://5dive.ai/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-trial"
+  - "mobile-app"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/5dive.ai.ico"
+markdown: "## Overview\n\n5dive lets you hire a squad of AI workers for your business and manage it from your phone, with a free 7-day trial. A coding-agent edition runs on your own server and offers an org chart plus shared backlog.\n\n## Links\n\n- Website: <https://5dive.ai/>\n\nListed under Autonomous Agents, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

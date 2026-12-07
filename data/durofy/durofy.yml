@@ -1,0 +1,13 @@
+name: "Durofy"
+description: "Durofy is a free AI generator that turns your pictures into lifelike magazine covers using one of 10 art-directed styles, with three free generations and no signup or watermark."
+source_url: "https://durofy.com/"
+featured: false
+category:
+  - "image-generators"
+  - "posters-banners"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/durofy.com.ico"
+markdown: "## Overview\n\nDurofy is a free AI generator that turns your pictures into lifelike magazine covers using one of 10 art-directed styles, with three free generations and no signup or watermark.\n\n## Links\n\n- Website: <https://durofy.com/>\n\nListed under AI Image Generators, Posters, Banners & Covers.\n"
+updated_at: "2026-12-07 19:52"

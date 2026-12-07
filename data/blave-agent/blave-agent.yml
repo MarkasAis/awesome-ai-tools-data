@@ -1,0 +1,14 @@
+name: "Blave Agent"
+description: "Blave Agent lets Claude Code or Codex develop trading strategies, backtest them and run them live, from a no-cost desktop app for macOS and Windows that is open source."
+source_url: "https://github.com/Blave-TW/blave-agent"
+featured: false
+category:
+  - "investing-trading"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nBlave Agent lets Claude Code or Codex develop trading strategies, backtest them and run them live, from a no-cost desktop app for macOS and Windows that is open source.\n\n## Links\n\n- Repository: <https://github.com/Blave-TW/blave-agent>\n\nLicense: Apache-2.0.\n\nListed under Investing & Trading.\n"
+updated_at: "2026-12-07 19:52"

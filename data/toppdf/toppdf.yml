@@ -1,0 +1,12 @@
+name: "TopPDF"
+description: "TopPDF is a set of AI-based PDF tools meant to save time on routine document work."
+source_url: "https://toppdf.co/"
+featured: false
+category:
+  - "pdf-tools"
+  - "document-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/toppdf.co.ico"
+markdown: "## Overview\n\nTopPDF is a set of AI-based PDF tools meant to save time on routine document work.\n\n## Links\n\n- Website: <https://toppdf.co/>\n\nListed under PDF Tools, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

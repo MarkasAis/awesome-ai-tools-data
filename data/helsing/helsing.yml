@@ -1,0 +1,13 @@
+name: "Helsing"
+description: "Helsing builds AI software for defense, combining live data from many sources with autonomous decision support and adaptive electronic warfare capabilities."
+source_url: "https://helsing.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "autonomous-agents"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/helsing.ai.ico"
+markdown: "## Overview\n\nHelsing builds AI software for defense, combining live data from many sources with autonomous decision support and adaptive electronic warfare capabilities.\n\n## Links\n\n- Website: <https://helsing.ai/>\n\nListed under Data Analysis & BI, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

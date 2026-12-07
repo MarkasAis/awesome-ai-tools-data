@@ -1,0 +1,11 @@
+name: "Live the World"
+description: "Live the World helps travelers build trips around local, lesser-known experiences with tips and an interactive map, and offers AI trip planning."
+source_url: "https://livetheworld.com/"
+featured: false
+category:
+  - "travel-planning"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/livetheworld.com.ico"
+markdown: "## Overview\n\nLive the World helps travelers build trips around local, lesser-known experiences with tips and an interactive map, and offers AI trip planning.\n\n## Links\n\n- Website: <https://livetheworld.com/>\n\nListed under Travel Planning.\n"
+updated_at: "2026-12-07 19:52"

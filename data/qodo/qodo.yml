@@ -1,0 +1,14 @@
+name: "Qodo"
+description: "Qodo (formerly CodiumAI) is an AI code integrity platform that generates unit tests, suggests code improvements, and helps developers verify behavior. It offers IDE plugins and a free tier for individual developers."
+source_url: "https://qodo.ai/"
+featured: false
+category:
+  - "code-review"
+  - "code-assistants"
+  - "testing-qa"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/qodo.ai.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://qodo.ai/>\n"
+updated_at: "2026-12-07 19:52"

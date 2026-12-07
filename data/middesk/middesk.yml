@@ -1,0 +1,13 @@
+name: "Middesk"
+description: "Middesk is a business verification service that runs risk checks, uses AI agents for investigations and keeps monitoring companies, so onboarding needs less manual work."
+source_url: "https://middesk.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "workflow-automation"
+tags:
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/middesk.com.ico"
+markdown: "## Overview\n\nMiddesk is a business verification service that runs risk checks, uses AI agents for investigations and keeps monitoring companies, so onboarding needs less manual work.\n\n## Links\n\n- Website: <https://middesk.com/>\n\nListed under Document Extraction, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

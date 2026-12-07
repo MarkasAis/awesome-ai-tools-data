@@ -1,0 +1,15 @@
+name: "CaptionCreator"
+description: "CaptionCreator automatically creates subtitles for videos in 76 languages, can transcribe or translate them, and exports the result as subtitle files or plain text."
+source_url: "https://captioncreator.cc/"
+featured: false
+category:
+  - "captions-subtitles"
+  - "transcription"
+  - "translation"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/captioncreator.cc.ico"
+markdown: "## Overview\n\nCaptionCreator automatically creates subtitles for videos in 76 languages, can transcribe or translate them, and exports the result as subtitle files or plain text.\n\n## Links\n\n- Website: <https://captioncreator.cc/>\n\nListed under Captions & Subtitles, Transcription, Translation.\n"
+updated_at: "2026-12-07 19:52"

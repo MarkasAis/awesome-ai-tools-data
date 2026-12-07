@@ -1,0 +1,13 @@
+name: "Agent LLM Router"
+description: "Agent LLM Router sends requests to OpenAI, Anthropic, Gemini, Groq and others through one compatible endpoint, with response caching and automatic retries, and needs no signup."
+source_url: "https://api-catalog-three.vercel.app/blog/free-llm-api"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "api"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/api-catalog-three.vercel.app.ico"
+markdown: "## Overview\n\nAgent LLM Router sends requests to OpenAI, Anthropic, Gemini, Groq and others through one compatible endpoint, with response caching and automatic retries, and needs no signup.\n\n## Links\n\n- Website: <https://api-catalog-three.vercel.app/blog/free-llm-api>\n\nListed under LLM Gateways & Routers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "CostGoat"
+description: "CostGoat is a privacy-focused menubar desktop app that follows AI agent quotas, LLM API spend, cloud costs and SaaS subscriptions live, so surprise bills do not catch you off guard."
+source_url: "https://costgoat.com/"
+featured: false
+category:
+  - "llmops-observability"
+  - "productivity-tools"
+tags:
+  - "desktop-app"
+  - "privacy-focused"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/costgoat.com.ico"
+markdown: "## Overview\n\nCostGoat is a privacy-focused menubar desktop app that follows AI agent quotas, LLM API spend, cloud costs and SaaS subscriptions live, so surprise bills do not catch you off guard.\n\n## Links\n\n- Website: <https://costgoat.com/>\n\nListed under LLM Ops & Evaluation, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Style3D"
+description: "Style3D uses AI to produce fashion designs, 3D garment images, sewing patterns and try-on photos for ecommerce teams, brands and designers."
+source_url: "https://style3d.ai/"
+featured: false
+category:
+  - "fashion-try-on"
+  - "3d-generators"
+  - "design-assistants"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/style3d.ai.ico"
+markdown: "## Overview\n\nStyle3D uses AI to produce fashion designs, 3D garment images, sewing patterns and try-on photos for ecommerce teams, brands and designers.\n\n## Links\n\n- Website: <https://style3d.ai/>\n\nListed under Fashion & Virtual Try-On, 3D Model Generators, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

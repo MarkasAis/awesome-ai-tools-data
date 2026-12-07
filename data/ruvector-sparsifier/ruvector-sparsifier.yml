@@ -1,0 +1,11 @@
+name: "ruvector-sparsifier"
+description: "Incremental graph sparsifier that compresses large graphs into a 'shadow graph' preserving key properties like connectivity, cuts, and flow. Uses random walks for importance scoring, spectral sampling, union-find backbone, and periodic auditing to maintain accuracy without full rebuilds."
+source_url: "https://crates.io/crates/ruvector-sparsifier"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nMaintains a small graph behaving like the large one for efficient queries.\r\n\r\n## Components\r\n\r\n| Component | What it does |\r\n|-|-|\r\n| Backbone | Spanning forest guaranteeing connectivity |\r\n| Importance scorer | Random walks for edge importance |\r\n| Spectral sampler | Proportional edge keeping, reweighting |\r\n| Auditor | Verifies approximation quality |\r\n\r\n49 tests, benchmarks, WASM bindings.\r\n\r\n## Installation\r\n\r\n```sh\r\ncargo add ruvector-sparsifier\r\n```\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

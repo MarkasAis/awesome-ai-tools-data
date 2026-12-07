@@ -1,0 +1,12 @@
+name: "SlidesWizard"
+description: "SlidesWizard uses AI to build PowerPoint and Google Slides decks on any subject, and the service is free."
+source_url: "https://slideswizard.io/"
+featured: false
+category:
+  - "presentations"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/slideswizard.io.ico"
+markdown: "## Overview\n\nSlidesWizard uses AI to build PowerPoint and Google Slides decks on any subject, and the service is free.\n\n## Links\n\n- Website: <https://slideswizard.io/>\n\nListed under Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Bytebot"
+description: "Bytebot starts a clean sandboxed computer for each task and operates it like a person, reading the screen, clicking and typing across apps, with hundreds of agents able to run in parallel."
+source_url: "https://bytebot.ai/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "agent-infrastructure"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/bytebot.ai.ico"
+markdown: "## Overview\n\nBytebot starts a clean sandboxed computer for each task and operates it like a person, reading the screen, clicking and typing across apps, with hundreds of agents able to run in parallel.\n\n## Links\n\n- Website: <https://bytebot.ai/>\n\nListed under Autonomous Agents, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

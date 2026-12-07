@@ -1,0 +1,15 @@
+name: "Promptfoo"
+description: "Promptfoo is an open-source testing and red-teaming tool for LLM applications. It evaluates prompts, models, and RAG pipelines with automated assertions and CI/CD integration."
+source_url: "https://promptfoo.dev/"
+featured: false
+category:
+  - "llmops-observability"
+  - "vector-databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "cli"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/promptfoo.dev.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://promptfoo.dev/>\r\n- Repository: <https://github.com/promptfoo/promptfoo>\r\n\r\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 19:52"

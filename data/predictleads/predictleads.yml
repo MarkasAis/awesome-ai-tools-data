@@ -1,0 +1,13 @@
+name: "PredictLeads"
+description: "PredictLeads supplies company data, including job postings, technology stacks, news coverage and customer relationships, through APIs, files, webhooks and MCP, for AI use."
+source_url: "https://predictleads.com/"
+featured: false
+category:
+  - "lead-generation"
+  - "sales-assistants"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/predictleads.com.ico"
+markdown: "## Overview\n\nPredictLeads supplies company data, including job postings, technology stacks, news coverage and customer relationships, through APIs, files, webhooks and MCP, for AI use.\n\n## Links\n\n- Website: <https://predictleads.com/>\n\nListed under Lead Generation, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

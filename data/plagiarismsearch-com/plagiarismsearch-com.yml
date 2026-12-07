@@ -1,0 +1,12 @@
+name: "PlagiarismSearch.com"
+description: "PlagiarismSearch scans pasted text against online sources and produces a report showing matching passages, similarity levels, citations and source context."
+source_url: "https://plagiarismsearch.com/"
+featured: false
+category:
+  - "plagiarism-checkers"
+  - "essay-checkers"
+tags: []
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/plagiarismsearch.com.ico"
+markdown: "## Overview\n\nPlagiarismSearch scans pasted text against online sources and produces a report showing matching passages, similarity levels, citations and source context.\n\n## Links\n\n- Website: <https://plagiarismsearch.com/>\n\nListed under Plagiarism Checkers, Essay Graders & Feedback.\n"
+updated_at: "2026-12-07 19:52"

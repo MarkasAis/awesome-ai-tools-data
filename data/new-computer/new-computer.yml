@@ -1,0 +1,11 @@
+name: "New Computer"
+description: "New Computer, the company behind Dot, now shows a notice on its site announcing that the company and Dot are winding down."
+source_url: "https://new.computer/"
+featured: false
+category:
+  - "personal-assistants"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/new.computer.ico"
+markdown: "## Overview\n\nNew Computer, the company behind Dot, now shows a notice on its site announcing that the company and Dot are winding down.\n\n## Links\n\n- Website: <https://new.computer/>\n\nListed under Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

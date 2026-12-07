@@ -1,0 +1,12 @@
+name: "Photonium"
+description: "Photonium teams experienced optics engineers with AI that operates Zemax and CODE V plus its own optimizer, carrying a lens design from requirements through tolerancing. It also offers consulting."
+source_url: "https://photonium.ai/"
+featured: false
+category:
+  - "design-assistants"
+  - "developer-tools"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/photonium.ai.ico"
+markdown: "## Overview\n\nPhotonium teams experienced optics engineers with AI that operates Zemax and CODE V plus its own optimizer, carrying a lens design from requirements through tolerancing. It also offers consulting.\n\n## Links\n\n- Website: <https://photonium.ai/>\n\nListed under Design Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

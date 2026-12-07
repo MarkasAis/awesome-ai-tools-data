@@ -1,0 +1,15 @@
+name: "Presenton"
+description: "Presenton creates slide decks you can edit, exported as PowerPoint or PDF, from a prompt or a document. Choose the hosted app, install the open-source code yourself, or connect via API."
+source_url: "https://presenton.ai/"
+featured: false
+category:
+  - "presentations"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/presenton.ai.ico"
+markdown: "## Overview\n\nPresenton creates slide decks you can edit, exported as PowerPoint or PDF, from a prompt or a document. Choose the hosted app, install the open-source code yourself, or connect via API.\n\n## Links\n\n- Website: <https://presenton.ai/>\n\nListed under Presentation Makers, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

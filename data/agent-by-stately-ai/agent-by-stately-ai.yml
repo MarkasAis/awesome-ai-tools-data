@@ -1,0 +1,12 @@
+name: "Agent by Stately AI"
+description: "A library for building LLM agents modeled as XState state machines, so chat messages and events drive predictable transitions between states."
+source_url: "https://github.com/statelyai/agent"
+featured: false
+category:
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA library for building LLM agents modeled as XState state machines, so chat messages and events drive predictable transitions between states.\n\n## Links\n\n- Repository: <https://github.com/statelyai/agent>\n\nLicense: MIT.\n\nListed under Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

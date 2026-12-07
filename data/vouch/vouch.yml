@@ -1,0 +1,11 @@
+name: "Vouch"
+description: "Counterparty trust/risk scoring for x402 payments; explainable score, risk band, and reasons. $0.001 USDC on Base Sepolia (testnet)."
+source_url: "https://vouch.futuronoti.workers.dev/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/vouch.futuronoti.workers.dev.ico"
+markdown: "## Overview\r\n\r\nVouch is a counterparty trust/risk scoring service for x402 payments.\r\n\r\n## Features\r\n\r\n- Explainable trust score\r\n- Risk band classification\r\n- Reason codes for risk assessment\r\n- $0.001 USDC on Base Sepolia (testnet)\r\n\r\n## Pricing\r\n\r\n$0.001 USDC per scoring on Base Sepolia testnet.\r\n\r\n## Deployment\r\n\r\nWeb service at vouch.futuronoti.workers.dev\r\n\r\n## Source Code\r\n\r\nhttps://github.com/notifuturo/vouch\r\n\r\n## x402 Discovery\r\n\r\nhttps://vouch.futuronoti.workers.dev/.well-known/x402\n"
+updated_at: "2026-12-07 19:52"

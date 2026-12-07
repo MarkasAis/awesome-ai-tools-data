@@ -1,0 +1,16 @@
+name: "Mistral AI"
+description: "Mistral AI builds open-weight frontier models that customers own. They can be customized with Forge, used to build agents in Studio, and run on-prem, in a VPC or on a European sovereign cloud."
+source_url: "https://mistral.ai/"
+featured: false
+category:
+  - "open-source-models"
+  - "llms"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/mistral.ai.ico"
+markdown: "## Overview\n\nMistral AI builds open-weight frontier models that customers own. They can be customized with Forge, used to build agents in Studio, and run on-prem, in a VPC or on a European sovereign cloud.\n\n## Links\n\n- Website: <https://mistral.ai/>\n\nListed under Open-Source Models, Large Language Models, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

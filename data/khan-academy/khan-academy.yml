@@ -1,0 +1,12 @@
+name: "Khan Academy"
+description: "Khan Academy is a learning platform that includes Khanmigo, an AI tutor running on GPT-4 to guide students through their studies."
+source_url: "https://www.khanacademy.org/"
+featured: false
+category:
+  - "learning-assistants"
+  - "courses-tutorials"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/khanacademy.org.ico"
+markdown: "## Overview\n\nKhan Academy is a learning platform that includes Khanmigo, an AI tutor running on GPT-4 to guide students through their studies.\n\n## Links\n\n- Website: <https://www.khanacademy.org/>\n\nListed under Learning Assistants, Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

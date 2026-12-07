@@ -1,0 +1,11 @@
+name: "Shofo"
+description: "Shofo licenses proprietary multimodal training data to AI labs, including computer-use captures, talking-head clips, audio and speech, gameplay footage and recordings of expert work."
+source_url: "https://shofo.ai/"
+featured: false
+category:
+  - "ml-platforms"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/shofo.ai.ico"
+markdown: "## Overview\n\nShofo licenses proprietary multimodal training data to AI labs, including computer-use captures, talking-head clips, audio and speech, gameplay footage and recordings of expert work.\n\n## Links\n\n- Website: <https://shofo.ai/>\n\nListed under ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

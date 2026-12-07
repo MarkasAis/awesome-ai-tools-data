@@ -1,0 +1,16 @@
+name: "GoLess"
+description: "GoLess is a Chrome tool for building no-code automations that scrape pages, fill out forms and handle repeat chores in the browser."
+source_url: "https://goless.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "web-scraping"
+  - "no-code-low-code"
+tags:
+  - "browser-extension"
+  - "no-code"
+  - "free-trial"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/goless.com.ico"
+markdown: "## Overview\n\nGoLess is a Chrome tool for building no-code automations that scrape pages, fill out forms and handle repeat chores in the browser.\n\n## Links\n\n- Website: <https://goless.com/>\n\nListed under Workflow Automation, Web Scraping & Data Extraction, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

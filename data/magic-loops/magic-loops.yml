@@ -1,0 +1,13 @@
+name: "Magic Loops"
+description: "Magic Loops lets people create simple automations and apps by combining language models with code, written from plain text instructions."
+source_url: "https://magicloops.dev/"
+featured: false
+category:
+  - "workflow-automation"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/magicloops.dev.ico"
+markdown: "## Overview\n\nMagic Loops lets people create simple automations and apps by combining language models with code, written from plain text instructions.\n\n## Links\n\n- Website: <https://magicloops.dev/>\n\nListed under Workflow Automation, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

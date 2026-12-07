@@ -1,0 +1,13 @@
+name: "Designify"
+description: "Designify automates photo editing for product and design images, handling background removal, color enhancement and shadow adjustment, with batch processing."
+source_url: "https://www.canva.com/features/ai-photo-editing"
+featured: false
+category:
+  - "background-removers"
+  - "photo-editors"
+  - "image-enhancers"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/canva.com.ico"
+markdown: "## Overview\n\nDesignify automates photo editing for product and design images, handling background removal, color enhancement and shadow adjustment, with batch processing.\n\n## Links\n\n- Website: <https://www.canva.com/features/ai-photo-editing>\n\nListed under Background Removers, AI Photo Editors, Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

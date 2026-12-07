@@ -1,0 +1,14 @@
+name: "Deepnote"
+description: "A new data science notebook. Jupyter is compatible with real-time collaboration and running in the cloud. The free tier includes unlimited personal projects, unlimited basic machines with 5GB RAM and 2vCPU, and teams with up to 3 editors."
+source_url: "https://deepnote.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "code-assistants"
+  - "sql-database"
+tags:
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/deepnote.com.ico"
+markdown: "## Overview\r\n\r\nDeepnote is a data science notebook compatible with Jupyter.\r\n\r\n## Features\r\n\r\n- Data science notebook\r\n- Jupyter compatible\r\n- Real-time collaboration\r\n- Runs in the cloud\r\n- Free tier: unlimited personal projects, unlimited basic machines (5GB RAM, 2vCPU), teams up to 3 editors\r\n\r\n## Pricing\r\n\r\nFree tier includes unlimited personal projects, unlimited basic machines with 5GB RAM and 2vCPU, and teams with up to 3 editors.\n"
+updated_at: "2026-12-07 19:52"

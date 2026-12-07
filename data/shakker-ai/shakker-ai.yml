@@ -1,0 +1,13 @@
+name: "Shakker AI"
+description: "Shakker is a creative platform for generating images that brings together many models, WebUI, ComfyUI and a training tool, suited to creators at any skill level."
+source_url: "https://shakker.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "text-to-image"
+  - "ml-platforms"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/shakker.ai.ico"
+markdown: "## Overview\n\nShakker is a creative platform for generating images that brings together many models, WebUI, ComfyUI and a training tool, suited to creators at any skill level.\n\n## Links\n\n- Website: <https://shakker.ai/>\n\nListed under AI Image Generators, Text to Image, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Better Analyst"
+description: "Better Analyst, previously Formula Bot, acts as your AI analyst: bring spreadsheets or link a data source, ask in everyday English, and get reports, dashboards and charts. A free plan exists."
+source_url: "https://betteranalyst.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "spreadsheets"
+tags:
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/betteranalyst.com.ico"
+markdown: "## Overview\n\nBetter Analyst, previously Formula Bot, acts as your AI analyst: bring spreadsheets or link a data source, ask in everyday English, and get reports, dashboards and charts. A free plan exists.\n\n## Links\n\n- Website: <https://betteranalyst.com/>\n\nListed under Data Analysis & BI, Spreadsheets.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "OpenBB"
+description: "OpenBB is a workspace where investment teams combine their own data, workflows and AI for research and analysis, with the team keeping control."
+source_url: "https://openbb.co/"
+featured: false
+category:
+  - "investing-trading"
+  - "research-tools"
+  - "data-analysis"
+tags:
+  - "open-source"
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/openbb.co.ico"
+markdown: "## Overview\n\nOpenBB is a workspace where investment teams combine their own data, workflows and AI for research and analysis, with the team keeping control.\n\n## Links\n\n- Website: <https://openbb.co/>\n\nListed under Investing & Trading, Research Tools, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

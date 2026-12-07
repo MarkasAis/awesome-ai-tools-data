@@ -1,0 +1,13 @@
+name: "Fanout"
+description: "Fanout offers study roadmaps, practical labs and daily paper write-ups for people learning how modern AI systems are researched and built."
+source_url: "https://fanout.sh/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+  - "research-tools"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/fanout.sh.ico"
+markdown: "## Overview\n\nFanout offers study roadmaps, practical labs and daily paper write-ups for people learning how modern AI systems are researched and built.\n\n## Links\n\n- Website: <https://fanout.sh/>\n\nListed under Courses & Tutorials, Learning Assistants, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

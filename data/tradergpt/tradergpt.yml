@@ -1,0 +1,13 @@
+name: "TraderGPT"
+description: "TraderGPT is a trading bot where users build, backtest and deploy strategies across multiple asset types without writing code."
+source_url: "https://tradergpt.co/"
+featured: false
+category:
+  - "investing-trading"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/tradergpt.co.ico"
+markdown: "## Overview\n\nTraderGPT is a trading bot where users build, backtest and deploy strategies across multiple asset types without writing code.\n\n## Links\n\n- Website: <https://tradergpt.co/>\n\nListed under Investing & Trading, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "Buddy"
+description: "Buddy is a CI/CD tool with a visual pipeline editor for building, testing and shipping software to clouds, VPS or bare metal, plus a copilot aimed at platform engineers."
+source_url: "https://buddy.works/"
+featured: false
+category:
+  - "devops-cloud"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/buddy.works.ico"
+markdown: "## Overview\n\nBuddy is a CI/CD tool with a visual pipeline editor for building, testing and shipping software to clouds, VPS or bare metal, plus a copilot aimed at platform engineers.\n\n## Links\n\n- Website: <https://buddy.works/>\n\nListed under DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

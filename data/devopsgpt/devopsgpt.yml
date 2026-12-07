@@ -1,0 +1,13 @@
+name: "DevOpsGPT"
+description: "DevOpsGPT pairs LLMs with DevOps tooling so a team can describe features in plain words and get working code, in any programming language, extending existing code."
+source_url: "https://github.com/kuafuai/DevOpsGPT"
+featured: false
+category:
+  - "code-assistants"
+  - "app-builders"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDevOpsGPT pairs LLMs with DevOps tooling so a team can describe features in plain words and get working code, in any programming language, extending existing code.\n\n## Links\n\n- Repository: <https://github.com/kuafuai/DevOpsGPT>\n\nListed under Code Assistants, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

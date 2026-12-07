@@ -1,0 +1,12 @@
+name: "Gigster"
+description: "Gigster matches businesses with on-demand experts for custom software, AI projects and digital experiences."
+source_url: "https://gigster.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "project-management"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/gigster.com.ico"
+markdown: "## Overview\n\nGigster matches businesses with on-demand experts for custom software, AI projects and digital experiences.\n\n## Links\n\n- Website: <https://gigster.com/>\n\nListed under Developer Tools, Project Management.\n"
+updated_at: "2026-12-07 19:52"

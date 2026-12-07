@@ -1,0 +1,11 @@
+name: "Amazon Aurora Machine Learning"
+description: "Amazon Aurora Machine Learning adds managed vector storage and search to Aurora PostgreSQL for AI workloads on AWS. It calls ML models directly from SQL for embeddings and integrates with Bedrock and SageMaker, for RAG pipelines."
+source_url: "https://aws.amazon.com/rds/aurora/machine-learning"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Amazon Aurora Machine Learning\r\n\r\nAmazon Aurora Machine Learning is a feature of Amazon Aurora that integrates machine learning capabilities directly into the database. It allows users to invoke ML models, such as Amazon Bedrock or Amazon SageMaker, by using SQL functions.\r\n\r\n### Features\r\n\r\n*   **SQL-driven ML Model Calls:** Enables making direct calls to external machine learning models like Amazon Bedrock and Amazon SageMaker through SQL functions.\r\n*   **Direct Embedding Generation:** Supports the generation of embeddings directly within the database environment.\r\n*   **Vectorization Abstraction:** Simplifies the process of working with vector data by abstracting the complexities of vectorization.\r\n\r\n### Pricing\r\n\r\nPricing information for Amazon Aurora Machine Learning is not detailed in the provided content.\n"
+updated_at: "2026-12-07 19:52"

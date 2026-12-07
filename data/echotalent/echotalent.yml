@@ -1,0 +1,13 @@
+name: "EchoTalent"
+description: "EchoTalent is a career platform that writes tailored resumes and cover letters and maps out personalized career paths for job seekers."
+source_url: "https://echotalent.net/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+  - "coaching"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/echotalent.net.ico"
+markdown: "## Overview\n\nEchoTalent is a career platform that writes tailored resumes and cover letters and maps out personalized career paths for job seekers.\n\n## Links\n\n- Website: <https://echotalent.net/>\n\nListed under Resumes & Cover Letters, Job Search, Coaching.\n"
+updated_at: "2026-12-07 19:52"

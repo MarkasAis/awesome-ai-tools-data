@@ -1,0 +1,15 @@
+name: "L2Cache Token Tax Calculator"
+description: "L2Cache Token Tax Calculator is a free in-browser tool that reads Claude Code session files and reports the money and usage limit lost to cold cache resumes, as a card you can share. Nothing is uploaded."
+source_url: "https://l2cache.app/en/tools/claude-code-cache-tax"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "free-plan"
+  - "local"
+  - "privacy-focused"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/l2cache.app.ico"
+markdown: "## Overview\n\nL2Cache Token Tax Calculator is a free in-browser tool that reads Claude Code session files and reports the money and usage limit lost to cold cache resumes, as a card you can share. Nothing is uploaded.\n\n## Links\n\n- Website: <https://l2cache.app/en/tools/claude-code-cache-tax>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

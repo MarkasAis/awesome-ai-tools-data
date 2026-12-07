@@ -1,0 +1,12 @@
+name: "Codebuddy"
+description: "Codebuddy is a VS Code and JetBrains plugin that plans edits across multiple files, presents them in one diff, and writes only the files you accept. It also indexes your repo and takes voice input."
+source_url: "https://www.codebuddy.ca/"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/codebuddy.ca.ico"
+markdown: "## Overview\n\nCodebuddy is a VS Code and JetBrains plugin that plans edits across multiple files, presents them in one diff, and writes only the files you accept. It also indexes your repo and takes voice input.\n\n## Links\n\n- Website: <https://www.codebuddy.ca/>\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

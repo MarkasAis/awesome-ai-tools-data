@@ -1,0 +1,12 @@
+name: "Reason"
+description: "Reason is an AI teammate for jobs that take hours or days. Hand over a task, and it operates inside your existing tools and returns completed work."
+source_url: "https://reason.bot/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "workflow-automation"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/reason.bot.ico"
+markdown: "## Overview\n\nReason is an AI teammate for jobs that take hours or days. Hand over a task, and it operates inside your existing tools and returns completed work.\n\n## Links\n\n- Website: <https://reason.bot/>\n\nListed under Autonomous Agents, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

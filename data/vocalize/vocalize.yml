@@ -1,0 +1,13 @@
+name: "Vocalize"
+description: "Vocalize produces AI-made song covers and spoken audio from text, drawing on a big catalog of synthetic voices that includes cloned ones."
+source_url: "https://vocalize.fm/"
+featured: false
+category:
+  - "voice-changers"
+  - "voice-cloning"
+  - "music-generators"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/vocalize.fm.ico"
+markdown: "## Overview\n\nVocalize produces AI-made song covers and spoken audio from text, drawing on a big catalog of synthetic voices that includes cloned ones.\n\n## Links\n\n- Website: <https://vocalize.fm/>\n\nListed under Voice Changers, Voice Cloning, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

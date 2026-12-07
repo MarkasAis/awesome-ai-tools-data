@@ -1,0 +1,13 @@
+name: "Quash"
+description: "Quash lets QA teams write mobile tests in plain language and run them on real devices, with backend checks and no brittle scripts."
+source_url: "https://quashbugs.com/"
+featured: false
+category:
+  - "testing-qa"
+  - "developer-tools"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/quashbugs.com.ico"
+markdown: "## Overview\n\nQuash lets QA teams write mobile tests in plain language and run them on real devices, with backend checks and no brittle scripts.\n\n## Links\n\n- Website: <https://quashbugs.com/>\n\nListed under Testing & QA, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

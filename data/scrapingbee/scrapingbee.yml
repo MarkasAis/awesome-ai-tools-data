@@ -1,0 +1,13 @@
+name: "ScrapingBee"
+description: "ScrapingBee is a scraping API that deals with proxy rotation and headless browsers, plus AI data extraction, so developers can pull data from protected sites."
+source_url: "https://scrapingbee.com/"
+featured: false
+category:
+  - "web-scraping"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/scrapingbee.com.ico"
+markdown: "## Overview\n\nScrapingBee is a scraping API that deals with proxy rotation and headless browsers, plus AI data extraction, so developers can pull data from protected sites.\n\n## Links\n\n- Website: <https://scrapingbee.com/>\n\nListed under Web Scraping & Data Extraction, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

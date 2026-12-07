@@ -1,0 +1,15 @@
+name: "LiveKit Agents"
+description: "LiveKit Agents is an open-source framework for building real-time voice AI agents that run on LiveKit's WebRTC infrastructure. It supports Python and Node.js, enabling developers to create server-side voice agents. The framework is free and open-source under Apache-2.0."
+source_url: "https://livekit.com/agents"
+featured: false
+category:
+  - "voice-assistants"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/livekit.com.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://livekit.io/agents>\r\n- Repository: <https://github.com/livekit/agents>\r\n\r\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 19:52"

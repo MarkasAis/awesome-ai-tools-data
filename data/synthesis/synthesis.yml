@@ -1,0 +1,14 @@
+name: "Synthesis"
+description: "Synthesis Tutor is a math tutor for elementary-age children that adapts to each learner, built with ideas from the SpaceX school, on iPad and desktop."
+source_url: "https://www.synthesis.com/"
+featured: false
+category:
+  - "learning-assistants"
+  - "homework-help"
+tags:
+  - "mobile-app"
+  - "desktop-app"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/synthesis.com.ico"
+markdown: "## Overview\n\nSynthesis Tutor is a math tutor for elementary-age children that adapts to each learner, built with ideas from the SpaceX school, on iPad and desktop.\n\n## Links\n\n- Website: <https://www.synthesis.com/>\n\nListed under Learning Assistants, Homework Help.\n"
+updated_at: "2026-12-07 19:52"

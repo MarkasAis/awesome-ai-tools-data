@@ -1,0 +1,14 @@
+name: "Copyleaks"
+description: "Copyleaks detects plagiarism and AI-written content and helps with writing, in many languages and for source code as well."
+source_url: "https://copyleaks.com/"
+featured: false
+category:
+  - "plagiarism-checkers"
+  - "ai-detectors"
+  - "grammar-checkers"
+tags:
+  - "multilingual"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/copyleaks.com.ico"
+markdown: "## Overview\n\nCopyleaks detects plagiarism and AI-written content and helps with writing, in many languages and for source code as well.\n\n## Links\n\n- Website: <https://copyleaks.com/>\n\nListed under Plagiarism Checkers, AI Content Detectors, Grammar & Spelling Checkers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Oishi Kenko"
+description: "Oishi Kenko is a Japanese service that suggests recipes and menus tailored to health goals, including managing and preventing disease."
+source_url: "https://oishi-kenko.com/"
+featured: false
+category:
+  - "cooking-recipes"
+  - "health-medicine"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/oishi-kenko.com.ico"
+markdown: "## Overview\n\nOishi Kenko is a Japanese service that suggests recipes and menus tailored to health goals, including managing and preventing disease.\n\n## Links\n\n- Website: <https://oishi-kenko.com/>\n\nListed under Cooking & Recipes, Health & Medicine.\n"
+updated_at: "2026-12-07 19:52"

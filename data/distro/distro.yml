@@ -1,0 +1,13 @@
+name: "Distro"
+description: "Distro is a marketing agent that retains what it knows about your company, interviews your team, and drafts content in a voice that reads like yours."
+source_url: "https://youdistro.com/"
+featured: false
+category:
+  - "content-generators"
+  - "social-media"
+  - "marketing-content"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/youdistro.com.ico"
+markdown: "## Overview\n\nDistro is a marketing agent that retains what it knows about your company, interviews your team, and drafts content in a voice that reads like yours.\n\n## Links\n\n- Website: <https://youdistro.com/>\n\nListed under Content Generators, Social Media Management, Marketing Content & Plans.\n"
+updated_at: "2026-12-07 19:52"

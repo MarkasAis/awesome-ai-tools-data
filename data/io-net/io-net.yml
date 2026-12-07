@@ -1,0 +1,12 @@
+name: "io.net"
+description: "Decentralized GPU network aggregating compute for AI and machine learning. Offers on-demand clusters via a marketplace model. Pricing is paid."
+source_url: "https://io.net/"
+featured: false
+category:
+  - "gpu-cloud"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/io.net.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://io.net/>\n"
+updated_at: "2026-12-07 19:52"

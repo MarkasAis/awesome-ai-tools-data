@@ -1,0 +1,12 @@
+name: "Rivet"
+description: "Open-source visual AI programming environment from Ironclad for building complex AI agents and prompt chains using node-based drag-and-drop interface with real-time debugging capabilities."
+source_url: "https://rivet.ironcladapp.com/"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "no-code"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/rivet.ironcladapp.com.ico"
+markdown: "## Overview\r\n\r\nRivet is an open-source visual programming environment for building AI agents with LLMs. Developed by Ironclad, it's a desktop application for creating complex AI agents and prompt chaining with visual workflows.\r\n\r\n## Key Features\r\n\r\n- **Visual Node-Based Interface**: Drag-and-drop canvas for building AI workflows by connecting nodes\r\n- **Real-Time Debugging**: View input/output of every node and AI responses in real-time\r\n- **Open Source**: Available on GitHub with both desktop application and TypeScript libraries\r\n- **Integration**: Can be embedded in applications for bidirectional communication between Rivet and application code\r\n- **Export to Code**: Prototype visually, then export to TypeScript for production\r\n\r\n## How It Works\r\n\r\nCreate complex AI agent chains and prompt chains by connecting nodes visually. The node-based editor enables configuration and debugging of AI workflows without extensive coding.\r\n\r\n## Real-World Usage\r\n\r\nIronclad uses Rivet to power their own Contract AI assistant. Adopted by companies including:\r\n- Willow Servicing (mortgage servicing platform)\r\n- Attentive\r\n- Sourcegraph\r\n\r\n## Use Cases\r\n\r\n- Rapid prototyping of AI agents\r\n- Visual debugging of prompt chains\r\n- Building conversational AI systems\r\n- Creating multi-step reasoning workflows\r\n- Team collaboration on AI development\r\n\r\n## Target Audience\r\n\r\nDesigned for teams looking to rapidly prototype, debug, and collaborate on AI agents without writing extensive code, while maintaining ability to export for production deployment.\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

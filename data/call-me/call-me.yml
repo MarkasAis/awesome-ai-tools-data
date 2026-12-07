@@ -1,0 +1,14 @@
+name: "call-me"
+description: "call-me lets a coding agent phone you when it needs input and hear your spoken reply, and it can also send push notifications."
+source_url: "https://github.com/radres/call-me"
+featured: false
+category:
+  - "voice-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ncall-me lets a coding agent phone you when it needs input and hear your spoken reply, and it can also send push notifications.\n\n## Links\n\n- Repository: <https://github.com/radres/call-me>\n\nLicense: MIT.\n\nListed under Voice Assistants & Voice Agents, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

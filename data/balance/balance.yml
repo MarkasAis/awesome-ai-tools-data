@@ -1,0 +1,12 @@
+name: "balance"
+description: "A Python package for balancing biased data samples, helping to address dataset bias in AI/ML workflows. Created by META and currently active."
+source_url: "https://import-balance.org/"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/import-balance.org.ico"
+markdown: "## Overview\r\n\r\nbalance is a Python package for balancing biased data samples.\r\n\r\n## Features\r\n\r\n- Bias balancing for data samples\r\n- Python implementation\r\n\r\n## Deployment\r\n\r\nPython package installable via standard package managers.\r\n\r\n## Status\r\n\r\nActive\n"
+updated_at: "2026-12-07 19:52"

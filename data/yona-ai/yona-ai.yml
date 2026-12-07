@@ -1,0 +1,12 @@
+name: "Yona.ai"
+description: "Yona.ai curates web content around your own interests and aims, cutting through information overload so your time online goes toward growth and well-being."
+source_url: "https://yona.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "productivity-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/yona.ai.ico"
+markdown: "## Overview\n\nYona.ai curates web content around your own interests and aims, cutting through information overload so your time online goes toward growth and well-being.\n\n## Links\n\n- Website: <https://yona.ai/>\n\nListed under Personal Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

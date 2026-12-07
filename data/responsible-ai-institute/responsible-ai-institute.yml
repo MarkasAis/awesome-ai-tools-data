@@ -1,0 +1,11 @@
+name: "Responsible AI Institute"
+description: "The Responsible AI Institute is a nonprofit giving organizations practical frameworks and assurance for governing AI, including agentic systems, with a member community."
+source_url: "https://responsible.ai/"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/responsible.ai.ico"
+markdown: "## Overview\n\nThe Responsible AI Institute is a nonprofit giving organizations practical frameworks and assurance for governing AI, including agentic systems, with a member community.\n\n## Links\n\n- Website: <https://responsible.ai/>\n\nListed under AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

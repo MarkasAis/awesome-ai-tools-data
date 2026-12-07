@@ -1,0 +1,13 @@
+name: "MAP & GO!"
+description: "MAP & GO! plans your day on a map, placing tasks and events at their locations with weather on each pin and an AI assistant a tap away."
+source_url: "https://mapgo.app/"
+featured: false
+category:
+  - "personal-assistants"
+  - "productivity-tools"
+  - "calendar-scheduling"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/mapgo.app.ico"
+markdown: "## Overview\n\nMAP & GO! plans your day on a map, placing tasks and events at their locations with weather on each pin and an AI assistant a tap away.\n\n## Links\n\n- Website: <https://mapgo.app/>\n\nListed under Personal Assistants, Productivity Tools, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

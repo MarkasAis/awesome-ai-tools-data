@@ -1,0 +1,12 @@
+name: "OpenClacky"
+description: "OpenClacky is an open-source lightweight AI coding agent built to use few tokens, letting you bring your own model while keeping API costs low."
+source_url: "https://openclacky.com/"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/openclacky.com.ico"
+markdown: "## Overview\n\nOpenClacky is an open-source lightweight AI coding agent built to use few tokens, letting you bring your own model while keeping API costs low.\n\n## Links\n\n- Website: <https://openclacky.com/>\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

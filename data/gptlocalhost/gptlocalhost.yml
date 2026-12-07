@@ -1,0 +1,15 @@
+name: "GPTLocalhost"
+description: "GPTLocalhost is a Word add-in that lets Microsoft Word talk to LLM servers running on your own machine, as a fully local substitute for Copilot in Word."
+source_url: "https://gptlocalhost.com/demo"
+featured: false
+category:
+  - "writing-assistants"
+  - "local-ai"
+tags:
+  - "plugin"
+  - "local"
+  - "privacy-focused"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/gptlocalhost.com.ico"
+markdown: "## Overview\n\nGPTLocalhost is a Word add-in that lets Microsoft Word talk to LLM servers running on your own machine, as a fully local substitute for Copilot in Word.\n\n## Links\n\n- Website: <https://gptlocalhost.com/demo>\n\nListed under Writing Assistants, Local AI.\n"
+updated_at: "2026-12-07 19:52"

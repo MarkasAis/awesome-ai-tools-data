@@ -1,0 +1,13 @@
+name: "Lofty AI"
+description: "An investing app for buying shares of U.S. rental properties starting at small amounts, earning daily rent and selling at any time."
+source_url: "https://lofty.ai/"
+featured: false
+category:
+  - "investing-trading"
+  - "real-estate"
+tags:
+  - "mobile-app"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/lofty.ai.ico"
+markdown: "## Overview\n\nAn investing app for buying shares of U.S. rental properties starting at small amounts, earning daily rent and selling at any time.\n\n## Links\n\n- Website: <https://lofty.ai/>\n\nListed under Investing & Trading, Real Estate.\n"
+updated_at: "2026-12-07 19:52"

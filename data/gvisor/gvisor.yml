@@ -1,0 +1,13 @@
+name: "gVisor"
+description: "User-space kernel for containers that provides an additional layer of isolation between application code and the host operating system. Used to sandbox untrusted workloads in container environments."
+source_url: "https://gvisor.dev/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/gvisor.dev.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://gvisor.dev/>\r\n- Repository: <https://github.com/google/gvisor>\r\n\r\nLicense: Apache 2.0.\n"
+updated_at: "2026-12-07 19:52"

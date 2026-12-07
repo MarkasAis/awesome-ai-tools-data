@@ -1,0 +1,13 @@
+name: "Formas"
+description: "Formas is an AI studio for architecture, interior and spatial design, with separate tools for freeform work and editable 3D modeling."
+source_url: "https://formas.ai/"
+featured: false
+category:
+  - "interior-architecture"
+  - "3d-generators"
+  - "design-assistants"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/formas.ai.ico"
+markdown: "## Overview\n\nFormas is an AI studio for architecture, interior and spatial design, with separate tools for freeform work and editable 3D modeling.\n\n## Links\n\n- Website: <https://formas.ai/>\n\nListed under Interior & Architecture, 3D Model Generators, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

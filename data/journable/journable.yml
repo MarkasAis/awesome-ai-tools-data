@@ -1,0 +1,14 @@
+name: "Journable"
+description: "Journable is a calorie counter where you log meals and workouts by chatting, texting or sending photos, and AI does the tracking."
+source_url: "https://journable.com/"
+featured: false
+category:
+  - "sports-fitness"
+  - "health-medicine"
+  - "image-recognition"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/journable.com.ico"
+markdown: "## Overview\n\nJournable is a calorie counter where you log meals and workouts by chatting, texting or sending photos, and AI does the tracking.\n\n## Links\n\n- Website: <https://journable.com/>\n\nListed under Sports & Fitness, Health & Medicine, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

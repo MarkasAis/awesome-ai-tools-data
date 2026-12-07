@@ -1,0 +1,12 @@
+name: "Cald.ai"
+description: "Cald.ai provides AI calling agents that make outbound calls and answer inbound ones."
+source_url: "https://cald.ai/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/cald.ai.ico"
+markdown: "## Overview\n\nCald.ai provides AI calling agents that make outbound calls and answer inbound ones.\n\n## Links\n\n- Website: <https://cald.ai/>\n\nListed under Voice Assistants & Voice Agents, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

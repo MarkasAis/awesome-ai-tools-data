@@ -1,0 +1,13 @@
+name: "Fast.io"
+description: "Fast.io turns files in cloud storage into prepared workspaces limited to the relevant content, helping AI assistants and custom agents respond more quickly and cheaply."
+source_url: "https://fast.io/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "document-assistants"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/fast.io.ico"
+markdown: "## Overview\n\nFast.io turns files in cloud storage into prepared workspaces limited to the relevant content, helping AI assistants and custom agents respond more quickly and cheaply.\n\n## Links\n\n- Website: <https://fast.io/>\n\nListed under Agent Infrastructure, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "NotePlan"
+description: "NotePlan merges project notes and tasks into one daily note and links to Apple's Calendar and Reminders, so a day can be planned from a single page."
+source_url: "https://noteplan.co/"
+featured: false
+category:
+  - "note-taking"
+  - "productivity-tools"
+  - "calendar-scheduling"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/noteplan.co.ico"
+markdown: "## Overview\n\nNotePlan merges project notes and tasks into one daily note and links to Apple's Calendar and Reminders, so a day can be planned from a single page.\n\n## Links\n\n- Website: <https://noteplan.co/>\n\nListed under Notes, Productivity Tools, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

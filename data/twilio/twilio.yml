@@ -1,0 +1,14 @@
+name: "Twilio"
+description: "Twilio is a developer platform for sending texts, rich messages, calls and emails programmatically, with a conversational AI layer and identity verification for customer communication."
+source_url: "https://twilio.com/"
+featured: false
+category:
+  - "customer-support"
+  - "voice-assistants"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/twilio.com.ico"
+markdown: "## Overview\n\nTwilio is a developer platform for sending texts, rich messages, calls and emails programmatically, with a conversational AI layer and identity verification for customer communication.\n\n## Links\n\n- Website: <https://twilio.com/>\n\nListed under Customer Support, Voice Assistants & Voice Agents, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

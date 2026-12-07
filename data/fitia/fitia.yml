@@ -1,0 +1,12 @@
+name: "Fitia"
+description: "Fitia is a nutrition app that builds personalized meal plans, tracks calories and suggests recipes using AI."
+source_url: "https://fitia.app/"
+featured: false
+category:
+  - "sports-fitness"
+  - "cooking-recipes"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/fitia.app.ico"
+markdown: "## Overview\n\nFitia is a nutrition app that builds personalized meal plans, tracks calories and suggests recipes using AI.\n\n## Links\n\n- Website: <https://fitia.app/>\n\nListed under Sports & Fitness, Cooking & Recipes.\n"
+updated_at: "2026-12-07 19:52"

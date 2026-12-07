@@ -1,0 +1,14 @@
+name: "Maximem"
+description: "Maximem supplies agents with lasting structured memory and managed context, making replies more accurate and personal while spending fewer tokens, across 23 frameworks."
+source_url: "https://maximem.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+tags:
+  - "api"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/maximem.ai.ico"
+markdown: "## Overview\n\nMaximem supplies agents with lasting structured memory and managed context, making replies more accurate and personal while spending fewer tokens, across 23 frameworks.\n\n## Links\n\n- Website: <https://maximem.ai/>\n\nListed under Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

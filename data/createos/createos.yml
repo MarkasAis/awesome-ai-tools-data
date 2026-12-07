@@ -1,0 +1,13 @@
+name: "CreateOS"
+description: "CreateOS gathers building, launching and scaling apps into one workspace, adding AI help, ready-made templates to buy or sell, and single-click publishing with no ops team needed."
+source_url: "https://createos.nodeops.network/"
+featured: false
+category:
+  - "devops-cloud"
+  - "app-builders"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/createos.nodeops.network.ico"
+markdown: "## Overview\n\nCreateOS gathers building, launching and scaling apps into one workspace, adding AI help, ready-made templates to buy or sell, and single-click publishing with no ops team needed.\n\n## Links\n\n- Website: <https://createos.nodeops.network/>\n\nListed under DevOps & Cloud, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

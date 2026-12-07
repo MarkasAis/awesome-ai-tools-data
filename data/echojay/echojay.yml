@@ -1,0 +1,12 @@
+name: "EchoJay"
+description: "EchoJay gives producers mix feedback from loudness, true peak, stereo and EQ measurements, with comparison to reference tracks and stem analysis in browser or DAW."
+source_url: "https://echojay.ai/"
+featured: false
+category:
+  - "audio-editing"
+tags:
+  - "plugin"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/echojay.ai.ico"
+markdown: "## Overview\n\nEchoJay gives producers mix feedback from loudness, true peak, stereo and EQ measurements, with comparison to reference tracks and stem analysis in browser or DAW.\n\n## Links\n\n- Website: <https://echojay.ai/>\n\nListed under Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

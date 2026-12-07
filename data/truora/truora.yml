@@ -1,0 +1,13 @@
+name: "Truora"
+description: "Truora is a Latin American trust platform offering user identity checks, background screening, e-signatures and AI chatbots on WhatsApp for safer business operations."
+source_url: "https://truora.com/"
+featured: false
+category:
+  - "customer-support"
+  - "legal"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/truora.com.ico"
+markdown: "## Overview\n\nTruora is a Latin American trust platform offering user identity checks, background screening, e-signatures and AI chatbots on WhatsApp for safer business operations.\n\n## Links\n\n- Website: <https://truora.com/>\n\nListed under Customer Support, Legal & Contracts.\n"
+updated_at: "2026-12-07 19:52"

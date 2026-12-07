@@ -1,0 +1,13 @@
+name: "LibreChat"
+description: "Multi-model AI workspace with agents, tools, memory, code"
+source_url: "https://github.com/LibreChat-AI/LibreChat"
+featured: false
+category:
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nLibreChat is a multi-model AI workspace that provides agents, tools, memory, code execution, and shared access controls for teams.\r\n\r\n## Features\r\n\r\n- Multi-model AI support\r\n- Agent integration\r\n- Tool and function calling\r\n- Memory management\r\n- Code execution environment\r\n- Shared access controls\r\n\r\n## Deployment\r\n\r\n- Self-hosted\r\n\r\n## License\r\n\r\nMIT License\n"
+updated_at: "2026-12-07 19:52"

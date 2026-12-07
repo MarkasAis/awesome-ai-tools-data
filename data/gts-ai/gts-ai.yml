@@ -1,0 +1,11 @@
+name: "GTS.ai"
+description: "GTS.ai supplies datasets and annotation services across data types for teams training machine learning models."
+source_url: "https://gts.ai/"
+featured: false
+category:
+  - "ml-platforms"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/gts.ai.ico"
+markdown: "## Overview\n\nGTS.ai supplies datasets and annotation services across data types for teams training machine learning models.\n\n## Links\n\n- Website: <https://gts.ai/>\n\nListed under ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

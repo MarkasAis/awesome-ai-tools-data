@@ -1,0 +1,13 @@
+name: "Black Forest Labs"
+description: "Black Forest Labs builds FLUX image models that generate and edit pictures with multiple reference images, pose control and high resolution, through an API."
+source_url: "https://bfl.ai/"
+featured: false
+category:
+  - "text-to-image"
+  - "image-generators"
+tags:
+  - "api"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/bfl.ai.ico"
+markdown: "## Overview\n\nBlack Forest Labs builds FLUX image models that generate and edit pictures with multiple reference images, pose control and high resolution, through an API.\n\n## Links\n\n- Website: <https://bfl.ai/>\n\nListed under Text to Image, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

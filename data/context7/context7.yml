@@ -1,0 +1,13 @@
+name: "Context7"
+description: "Context7 supplies Cursor, Codex, Claude and other AI agents with current, version-specific documentation plus code samples for any library, delivered through an MCP server."
+source_url: "https://context7.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/context7.com.ico"
+markdown: "## Overview\n\nContext7 supplies Cursor, Codex, Claude and other AI agents with current, version-specific documentation plus code samples for any library, delivered through an MCP server.\n\n## Links\n\n- Website: <https://context7.com/>\n\nListed under Developer Tools, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Glue"
+description: "A team chat platform with built-in AI that helps groups turn conversations into actions, using connected models and tools."
+source_url: "https://glue.ai/"
+featured: false
+category:
+  - "team-collaboration"
+  - "project-management"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/glue.ai.ico"
+markdown: "## Overview\n\nA team chat platform with built-in AI that helps groups turn conversations into actions, using connected models and tools.\n\n## Links\n\n- Website: <https://glue.ai/>\n\nListed under Team Collaboration, Project Management.\n"
+updated_at: "2026-12-07 19:52"

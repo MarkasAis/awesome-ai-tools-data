@@ -1,0 +1,12 @@
+name: "Manifest"
+description: "Manifest is an open-source router between AI agents and model providers that chooses an economical model for each call, enforces usage limits and can benchmark models."
+source_url: "https://manifest.build/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/manifest.build.ico"
+markdown: "## Overview\n\nManifest is an open-source router between AI agents and model providers that chooses an economical model for each call, enforces usage limits and can benchmark models.\n\n## Links\n\n- Website: <https://manifest.build/>\n\nListed under LLM Gateways & Routers.\n"
+updated_at: "2026-12-07 19:52"

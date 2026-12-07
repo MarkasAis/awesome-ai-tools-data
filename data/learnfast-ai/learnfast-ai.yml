@@ -1,0 +1,13 @@
+name: "LearnFast AI"
+description: "A free homework helper that gives worked, step-by-step solutions for math, physics and other science problems."
+source_url: "https://learnfast.ai/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/learnfast.ai.ico"
+markdown: "## Overview\n\nA free homework helper that gives worked, step-by-step solutions for math, physics and other science problems.\n\n## Links\n\n- Website: <https://learnfast.ai/>\n\nListed under Homework Help, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

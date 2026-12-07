@@ -1,0 +1,17 @@
+name: "Typebot"
+description: "Typebot is an open-source conversational app builder for creating chatbots and lead forms, offering self-hosting and a cloud SaaS version."
+source_url: "https://typebot.com/"
+featured: false
+category:
+  - "forms-surveys"
+  - "lead-generation"
+  - "no-code-low-code"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/typebot.com.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://typebot.io/>\r\n- Repository: <https://github.com/baptisteArno/typebot.io>\r\n\r\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 19:52"

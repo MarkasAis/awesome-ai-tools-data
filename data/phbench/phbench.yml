@@ -1,0 +1,13 @@
+name: "PHBench"
+description: "An open benchmark built on Product Hunt launch data that forecasts which products later raise a Series A, plus weekly forecasts, hunter histories and launch statistics."
+source_url: "https://phbench.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "investing-trading"
+tags:
+  - "open-source"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/phbench.com.ico"
+markdown: "## Overview\n\nAn open benchmark built on Product Hunt launch data that forecasts which products later raise a Series A, plus weekly forecasts, hunter histories and launch statistics.\n\n## Links\n\n- Website: <https://phbench.com/>\n\nListed under Data Analysis & BI, Investing & Trading.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "VQLite"
+description: "Lightweight and simple vector similarity search engine based on Google ScaNN. Provides a simple RESTful API for building vector similarity search services without the operational overhead of larger vector database solutions."
+source_url: "https://github.com/VQLite/VQLite"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nVQLite is a lightweight and simple vector similarity search engine based on Google ScaNN. VQLite provides a simple RESTful API for building vector similarity search services.\r\n\r\n## Motivation\r\n\r\nThe reason for creating this project is that there is currently no solution that meets lightweight deployment needs. Vector search engines available on the market are often too heavy, requiring Kubernetes clusters with multiple replicas for deployment.\r\n\r\n## Key Features\r\n\r\n### Document-Oriented Approach\r\nVQLite processes data based on documents as dimensions, which differs from common vector similarity search engines like Milvus, Qdrant, and Vearch that manage data by vector dimensions.\r\n\r\n### Performance\r\nVQLite uses Google's ScaNN at the core of the system since it may currently be the fastest public vector similarity search method available.\r\n\r\n### Simple Deployment\r\n- RESTful API for easy integration\r\n- Deployment options through both source compilation and Docker\r\n- Designed for developers who need efficient vector search without operational overhead\r\n\r\n## Use Cases\r\n\r\n- Developers needing vector search capabilities without complex infrastructure\r\n- Small to medium-scale deployments\r\n- Applications requiring fast vector similarity search with minimal setup\r\n- Services where ScaNN's performance characteristics are beneficial\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

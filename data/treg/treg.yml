@@ -1,0 +1,14 @@
+name: "treg"
+description: "treg gives AI agents one MCP server and one key to reach over 4,300 tools from more than 140 providers, with pay-per-call pricing for SEO, enrichment, ads and scraping data."
+source_url: "https://treg.to/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "llm-gateways"
+  - "agent-builders"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/treg.to.ico"
+markdown: "## Overview\n\ntreg gives AI agents one MCP server and one key to reach over 4,300 tools from more than 140 providers, with pay-per-call pricing for SEO, enrichment, ads and scraping data.\n\n## Links\n\n- Website: <https://treg.to/>\n\nListed under Agent Infrastructure, LLM Gateways & Routers, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

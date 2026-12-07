@@ -1,0 +1,16 @@
+name: "Speech to Note"
+description: "Speech to Note captures your voice and writes it up as notes, so ideas, meetings and passing thoughts get organized without typing. Available on Mac, iOS, Android and the web."
+source_url: "https://speechtonote.com/"
+featured: false
+category:
+  - "speech-to-text"
+  - "recorders-note-takers"
+  - "transcription"
+tags:
+  - "mobile-app"
+  - "desktop-app"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/speechtonote.com.ico"
+markdown: "## Overview\n\nSpeech to Note captures your voice and writes it up as notes, so ideas, meetings and passing thoughts get organized without typing. Available on Mac, iOS, Android and the web.\n\n## Links\n\n- Website: <https://speechtonote.com/>\n\nListed under Speech to Text, Recorders & Note Takers, Transcription.\n"
+updated_at: "2026-12-07 19:52"

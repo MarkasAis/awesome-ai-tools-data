@@ -1,0 +1,13 @@
+name: "KYC Hub"
+description: "KYC Hub combines identity verification, sanctions screening, transaction monitoring, fraud prevention and regulatory reporting for businesses in one compliance platform."
+source_url: "https://kychub.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "ai-governance"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/kychub.com.ico"
+markdown: "## Overview\n\nKYC Hub combines identity verification, sanctions screening, transaction monitoring, fraud prevention and regulatory reporting for businesses in one compliance platform.\n\n## Links\n\n- Website: <https://kychub.com/>\n\nListed under Document Extraction, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

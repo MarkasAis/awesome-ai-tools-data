@@ -1,0 +1,12 @@
+name: "Veena"
+description: "An AI-native music production studio in the browser whose CoProducer creates audio and MIDI one layer at a time, so musicians direct and choose each part instead of prompting a whole song."
+source_url: "https://veena.studio/"
+featured: false
+category:
+  - "music-generators"
+  - "audio-editing"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/veena.studio.ico"
+markdown: "## Overview\n\nAn AI-native music production studio in the browser whose CoProducer creates audio and MIDI one layer at a time, so musicians direct and choose each part instead of prompting a whole song.\n\n## Links\n\n- Website: <https://veena.studio/>\n\nListed under Music Generators, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

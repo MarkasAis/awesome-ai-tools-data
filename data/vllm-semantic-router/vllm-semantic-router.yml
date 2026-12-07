@@ -1,0 +1,12 @@
+name: "vLLM Semantic Router"
+description: "Policy-driven router from the vLLM project that selects or combines models for each call across local, private, and cloud backends. Open source under Apache-2.0, implemented in Go."
+source_url: "https://github.com/vllm-project/semantic-router"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nvLLM Semantic Router is a policy-driven router from the vLLM project that selects or combines models for each call across local, private, and cloud backends.\r\n\r\n## Features\r\n\r\n- Policy-driven routing\r\n- Selects or combines models for each call\r\n- Local, private, and cloud backends\r\n- vLLM project\r\n\r\n## License\r\n\r\nApache-2.0\r\n\r\n## Implementation Language\r\n\r\nGo\r\n\r\n## Repository\r\n\r\nhttps://github.com/vllm-project/semantic-router\n"
+updated_at: "2026-12-07 19:52"

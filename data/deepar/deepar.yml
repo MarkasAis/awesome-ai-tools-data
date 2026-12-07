@@ -1,0 +1,12 @@
+name: "DeepAR"
+description: "Augmented reality face filters for any platform with one SDK. The free plan provides up to 10 monthly active users (MAU) and tracks up to 4 faces."
+source_url: "https://deepar.ai/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/deepar.ai.ico"
+markdown: "## Overview\r\n\r\nDeepAR provides augmented reality face filters for any platform.\r\n\r\n## Features\r\n\r\n- Augmented reality face filters\r\n- One SDK for any platform\r\n- Free plan: up to 10 MAU and tracks up to 4 faces\r\n\r\n## Pricing\r\n\r\nFree plan provides up to 10 monthly active users (MAU) and tracks up to 4 faces.\n"
+updated_at: "2026-12-07 19:52"

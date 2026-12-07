@@ -1,0 +1,14 @@
+name: "OpenCode Mobile"
+description: "OpenCode Mobile is an open source Android app for the OpenCode agent, letting you start coding sessions on your phone against a server of your own, reached through Tailscale."
+source_url: "https://github.com/dzianisv/opencode-mobile"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "mobile-app"
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpenCode Mobile is an open source Android app for the OpenCode agent, letting you start coding sessions on your phone against a server of your own, reached through Tailscale.\n\n## Links\n\n- Repository: <https://github.com/dzianisv/opencode-mobile>\n\nLicense: MIT.\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

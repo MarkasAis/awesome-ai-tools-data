@@ -1,0 +1,13 @@
+name: "Remeshy"
+description: "Remeshy offers a library of free STL files for 3D printing and a generator that makes print-ready models from text or images, repairing meshes automatically with no CAD skills needed."
+source_url: "https://remeshy.com/"
+featured: false
+category:
+  - "3d-generators"
+tags:
+  - "free-plan"
+  - "no-code"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/remeshy.com.ico"
+markdown: "## Overview\n\nRemeshy offers a library of free STL files for 3D printing and a generator that makes print-ready models from text or images, repairing meshes automatically with no CAD skills needed.\n\n## Links\n\n- Website: <https://remeshy.com/>\n\nListed under 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

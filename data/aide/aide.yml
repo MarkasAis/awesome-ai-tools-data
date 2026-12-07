@@ -1,0 +1,13 @@
+name: "Aide"
+description: "Aide is an open-source IDE built on VS Code, with proactive AI agents that assist software engineering."
+source_url: "https://aide.dev/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/aide.dev.ico"
+markdown: "## Overview\n\nAide is an open-source IDE built on VS Code, with proactive AI agents that assist software engineering.\n\n## Links\n\n- Website: <https://aide.dev/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

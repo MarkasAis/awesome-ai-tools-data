@@ -1,0 +1,12 @@
+name: "RPGGO"
+description: "RPGGO is a place to play text-based AI role-playing games with AI-driven characters, and to build your own games with its engine."
+source_url: "https://rpggo.ai/"
+featured: false
+category:
+  - "games-game-dev"
+  - "characters-companions"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/rpggo.ai.ico"
+markdown: "## Overview\n\nRPGGO is a place to play text-based AI role-playing games with AI-driven characters, and to build your own games with its engine.\n\n## Links\n\n- Website: <https://rpggo.ai/>\n\nListed under Games & Game Development, Characters & Companions.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Polymet"
+description: "A design assistant that turns an idea into a production-quality interface prototype and its frontend code in seconds."
+source_url: "https://polymet.ai/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "code-assistants"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/polymet.ai.ico"
+markdown: "## Overview\n\nA design assistant that turns an idea into a production-quality interface prototype and its frontend code in seconds.\n\n## Links\n\n- Website: <https://polymet.ai/>\n\nListed under UI & UX Design, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

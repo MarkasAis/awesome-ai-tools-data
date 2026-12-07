@@ -1,0 +1,14 @@
+name: "Recall.ai"
+description: "Recall.ai is a meeting bot API that lets developers send bots to video meetings to capture audio and video streams. It supports platforms like Zoom, Teams, and Google Meet for custom recording and transcription pipelines. Pricing is usage-based paid API access."
+source_url: "https://recall.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "summarizers"
+  - "research-tools"
+tags:
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/recall.ai.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://recall.ai/>\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Epiphany"
+description: "Epiphany records ideas by voice while you are out and forwards them with a single tap to an assistant, an AI agent or a running list."
+source_url: "https://epiphanyvoice.io/"
+featured: false
+category:
+  - "voice-assistants"
+  - "productivity-tools"
+  - "note-taking"
+tags:
+  - "mobile-app"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/epiphanyvoice.io.ico"
+markdown: "## Overview\n\nEpiphany records ideas by voice while you are out and forwards them with a single tap to an assistant, an AI agent or a running list.\n\n## Links\n\n- Website: <https://epiphanyvoice.io/>\n\nListed under Voice Assistants & Voice Agents, Productivity Tools, Notes.\n"
+updated_at: "2026-12-07 19:52"

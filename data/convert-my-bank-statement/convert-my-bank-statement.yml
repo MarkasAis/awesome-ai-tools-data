@@ -1,0 +1,13 @@
+name: "Convert My Bank Statement"
+description: "Convert My Bank Statement turns PDF statements from any bank into Excel or CSV files. Accountants and tax professionals use it, and new accounts start with a few free credits."
+source_url: "https://convertmybankstatement.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "accounting"
+tags:
+  - "free-trial"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/convertmybankstatement.com.ico"
+markdown: "## Overview\n\nConvert My Bank Statement turns PDF statements from any bank into Excel or CSV files. Accountants and tax professionals use it, and new accounts start with a few free credits.\n\n## Links\n\n- Website: <https://convertmybankstatement.com/>\n\nListed under Document Extraction, Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Explainpaper"
+description: "Upload a research paper, highlight the passages that confuse you, and get a plain explanation of each."
+source_url: "https://explainpaper.com/"
+featured: false
+category:
+  - "research-tools"
+  - "pdf-tools"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/explainpaper.com.ico"
+markdown: "## Overview\n\nUpload a research paper, highlight the passages that confuse you, and get a plain explanation of each.\n\n## Links\n\n- Website: <https://explainpaper.com/>\n\nListed under Research Tools, PDF Tools, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

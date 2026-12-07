@@ -1,0 +1,12 @@
+name: "FastText"
+description: "FastText is an open-source library by Facebook for efficient learning of word representations and text classification. It generates high-dimensional vector embeddings used in vector databases for tasks like semantic search and document clustering."
+source_url: "https://fasttext.cc/"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/fasttext.cc.ico"
+markdown: "# FastText\r\n\r\n[FastText](https://fasttext.cc/) is an open-source, free, and lightweight library developed by Facebook for efficient learning of word representations and text classification. It is designed to work on standard, generic hardware and supports model size reduction for deployment on mobile devices.\r\n\r\n## Features\r\n- **Text Representation Learning:** Learns high-quality word embeddings (vector representations) from raw text data.\r\n- **Text Classification:** Provides tools for fast and efficient text classification.\r\n- **Pre-trained Word Vectors:** Offers English word vectors pre-trained on web crawl and Wikipedia data.\r\n- **Multi-lingual Support:** Pre-trained models available for 157 different languages.\r\n- **Model Compression:** Models can be reduced in size to fit on resource-constrained devices.\r\n- **Subword Information:** Enriches word vectors with subword information for improved handling of rare and out-of-vocabulary words.\r\n- **Efficient on Generic Hardware:** Designed to run efficiently on standard hardware without requiring GPUs.\r\n- **API and Tutorials:** Provides a command-line API and comprehensive tutorials for ease of use.\r\n\r\n## Category\r\n- SDKs & Libraries\r\n\r\n## Tags\r\nopen-source, vector-embeddings, semantic-search, machine-learning\r\n\r\n## Pricing\r\n- **Free and open-source**\n"
+updated_at: "2026-12-07 19:52"

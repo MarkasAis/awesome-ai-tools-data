@@ -1,0 +1,11 @@
+name: "PromptFolder"
+description: "PromptFolder is a prompt manager for saving, organizing and finding prompts to use with ChatGPT, Midjourney and other AI tools."
+source_url: "https://promptfolder.com/"
+featured: false
+category:
+  - "prompt-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/promptfolder.com.ico"
+markdown: "## Overview\n\nPromptFolder is a prompt manager for saving, organizing and finding prompts to use with ChatGPT, Midjourney and other AI tools.\n\n## Links\n\n- Website: <https://promptfolder.com/>\n\nListed under Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

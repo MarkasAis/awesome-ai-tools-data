@@ -1,0 +1,14 @@
+name: "PopPop AI"
+description: "PopPop AI offers free tools for working with sound, video and 3D, including text-to-speech, vocal removal and 3D asset generation."
+source_url: "https://poppop.ai/"
+featured: false
+category:
+  - "text-to-speech"
+  - "audio-editing"
+  - "3d-generators"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/poppop.ai.ico"
+markdown: "## Overview\n\nPopPop AI offers free tools for working with sound, video and 3D, including text-to-speech, vocal removal and 3D asset generation.\n\n## Links\n\n- Website: <https://poppop.ai/>\n\nListed under Text to Speech, Audio Editing & Enhancement, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

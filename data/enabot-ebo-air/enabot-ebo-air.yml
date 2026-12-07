@@ -1,0 +1,12 @@
+name: "Enabot EBO AIR"
+description: "Enabot makes smart home robots such as EBO and ROLA that move around the house so you can check on family and pets remotely."
+source_url: "https://enabot.com/"
+featured: false
+category:
+  - "ai-devices-robots"
+  - "pets"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/enabot.com.ico"
+markdown: "## Overview\n\nEnabot makes smart home robots such as EBO and ROLA that move around the house so you can check on family and pets remotely.\n\n## Links\n\n- Website: <https://enabot.com/>\n\nListed under AI Devices & Robots, Pets.\n"
+updated_at: "2026-12-07 19:52"

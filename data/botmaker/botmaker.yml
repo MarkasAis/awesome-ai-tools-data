@@ -1,0 +1,13 @@
+name: "Botmaker"
+description: "Botmaker is a platform for creating AI agents that talk to customers through WhatsApp, Messenger, voice and more than 20 other channels."
+source_url: "https://botmaker.com/"
+featured: false
+category:
+  - "chatbot-builders"
+  - "customer-support"
+  - "agent-builders"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/botmaker.com.ico"
+markdown: "## Overview\n\nBotmaker is a platform for creating AI agents that talk to customers through WhatsApp, Messenger, voice and more than 20 other channels.\n\n## Links\n\n- Website: <https://botmaker.com/>\n\nListed under Chatbot Builders, Customer Support, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

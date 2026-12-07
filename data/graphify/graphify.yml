@@ -1,0 +1,14 @@
+name: "Graphify"
+description: "Graphify gives AI coding agents and developers one shared picture of a codebase, so Codex, Cursor and Claude Code can see what a change will break, via MCP or its open-source CLI."
+source_url: "https://graphify.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/graphify.com.ico"
+markdown: "## Overview\n\nGraphify gives AI coding agents and developers one shared picture of a codebase, so Codex, Cursor and Claude Code can see what a change will break, via MCP or its open-source CLI.\n\n## Links\n\n- Website: <https://graphify.com/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

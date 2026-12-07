@@ -1,0 +1,12 @@
+name: "Confetto"
+description: "Confetto runs AI mock interviews for medical school, residency and MMI applicants, asking realistic follow-up questions and giving personalized feedback."
+source_url: "https://confetto.ai/"
+featured: false
+category:
+  - "interview-prep"
+  - "coaching"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/confetto.ai.ico"
+markdown: "## Overview\n\nConfetto runs AI mock interviews for medical school, residency and MMI applicants, asking realistic follow-up questions and giving personalized feedback.\n\n## Links\n\n- Website: <https://confetto.ai/>\n\nListed under Interview Prep, Coaching.\n"
+updated_at: "2026-12-07 19:52"

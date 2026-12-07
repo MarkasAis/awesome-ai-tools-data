@@ -1,0 +1,12 @@
+name: "Mustango"
+description: "Mustango is a text-to-music model with controllable output, offered as a Hugging Face Space from declare-lab."
+source_url: "https://huggingface.co/spaces/declare-lab/mustango"
+featured: false
+category:
+  - "music-generators"
+tags:
+  - "open-source"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nMustango is a text-to-music model with controllable output, offered as a Hugging Face Space from declare-lab.\n\n## Links\n\n- Website: <https://huggingface.co/spaces/declare-lab/mustango>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

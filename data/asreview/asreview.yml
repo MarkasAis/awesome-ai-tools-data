@@ -1,0 +1,12 @@
+name: "ASReview"
+description: "ASReview uses open-source machine learning to help researchers screen large piles of literature in systematic reviews, including crowd screening options."
+source_url: "https://asreview.nl/"
+featured: false
+category:
+  - "research-tools"
+tags:
+  - "open-source"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/asreview.nl.ico"
+markdown: "## Overview\n\nASReview uses open-source machine learning to help researchers screen large piles of literature in systematic reviews, including crowd screening options.\n\n## Links\n\n- Website: <https://asreview.nl/>\n\nListed under Research Tools.\n"
+updated_at: "2026-12-07 19:52"

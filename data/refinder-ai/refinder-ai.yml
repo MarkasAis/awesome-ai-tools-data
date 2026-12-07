@@ -1,0 +1,12 @@
+name: "Refinder AI"
+description: "Refinder AI is an AI assistant and search tool for the workplace, meant to find information from one place across the apps people use."
+source_url: "https://refinder.ai/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "knowledge-management"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/refinder.ai.ico"
+markdown: "## Overview\n\nRefinder AI is an AI assistant and search tool for the workplace, meant to find information from one place across the apps people use.\n\n## Links\n\n- Website: <https://refinder.ai/>\n\nListed under AI Search Engines, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

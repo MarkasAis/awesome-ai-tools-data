@@ -1,0 +1,13 @@
+name: "Invantive Cloud"
+description: "Invantive Cloud gives access to over 70 cloud platforms such as Exact Online, Twinfield and Visma through Invantive SQL or OData4, for example from Power BI. Includes data replication, with a free developer plan."
+source_url: "https://cloud.invantive.eu/en"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/cloud.invantive.eu.ico"
+markdown: "## Overview\r\n\r\nInvantive Cloud provides access to cloud platforms using Invantive SQL or OData4.\r\n\r\n## Features\r\n\r\n- Access over 70 cloud platforms\r\n- Invantive SQL or OData4\r\n- Power BI or Power Query integration\r\n- Data replication and exchange\r\n- Free plan for developers and implementation consultants\r\n\r\n## Pricing\r\n\r\nFree plan for developers and implementation consultants.\n"
+updated_at: "2026-12-07 19:52"

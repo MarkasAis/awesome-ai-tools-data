@@ -1,0 +1,12 @@
+name: "Memories.ai"
+description: "Memories.ai gives AI a visual memory for video, supporting analysis, indexing and retrieval across large amounts of footage."
+source_url: "https://memories.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "data-analysis"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/memories.ai.ico"
+markdown: "## Overview\n\nMemories.ai gives AI a visual memory for video, supporting analysis, indexing and retrieval across large amounts of footage.\n\n## Links\n\n- Website: <https://memories.ai/>\n\nListed under Image Recognition & Vision, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

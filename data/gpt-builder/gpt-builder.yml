@@ -1,0 +1,13 @@
+name: "GPT Builder"
+description: "GPT Builder is the ChatGPT assistant that helps you create your own custom GPT-based assistants through conversation."
+source_url: "https://chatgpt.com/gpts/editor"
+featured: false
+category:
+  - "chatbot-builders"
+  - "ai-chatbots"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/chatgpt.com.ico"
+markdown: "## Overview\n\nGPT Builder is the ChatGPT assistant that helps you create your own custom GPT-based assistants through conversation.\n\n## Links\n\n- Website: <https://chatgpt.com/gpts/editor>\n\nListed under Chatbot Builders, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

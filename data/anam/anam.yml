@@ -1,0 +1,14 @@
+name: "Anam"
+description: "Anam is an API for building interactive AI avatars that talk in real time, streaming conversational video with synchronized voice in many languages."
+source_url: "https://anam.ai/"
+featured: false
+category:
+  - "ai-avatars-video"
+  - "customer-support"
+tags:
+  - "api"
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/anam.ai.ico"
+markdown: "## Overview\n\nAnam is an API for building interactive AI avatars that talk in real time, streaming conversational video with synchronized voice in many languages.\n\n## Links\n\n- Website: <https://anam.ai/>\n\nListed under AI Avatars & Talking Heads, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

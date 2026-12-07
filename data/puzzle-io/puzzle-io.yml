@@ -1,0 +1,12 @@
+name: "Puzzle.io"
+description: "Puzzle offers accounting software designed around AI to run your books. A human bookkeeper can be added to check the work or manage the whole close."
+source_url: "https://puzzle.io/"
+featured: false
+category:
+  - "accounting"
+  - "data-analysis"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/puzzle.io.ico"
+markdown: "## Overview\n\nPuzzle offers accounting software designed around AI to run your books. A human bookkeeper can be added to check the work or manage the whole close.\n\n## Links\n\n- Website: <https://puzzle.io/>\n\nListed under Accounting & Bookkeeping, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "MoltGuard"
+description: "MoltGuard is a trust and integrity API for the x402 agent economy. It offers agent trust scores, Sybil detection, Polymarket integrity checks and signed Verifiable Credentials, with 7 MCP tools."
+source_url: "https://api.moltrust.ch/guard"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/api.moltrust.ch.ico"
+markdown: "## Overview\r\n\r\nMoltGuard is an all-in-one trust and integrity API for the x402 agent economy. It provides agent trust scoring, Sybil detection, Polymarket integrity checks, and Verifiable Credentials, built on Base mainnet.\r\n\r\n## Features\r\n\r\n- Agent trust scoring (0–100)\r\n- Sybil detection with funding cluster analysis\r\n- Polymarket integrity checks\r\n- Ed25519-signed Verifiable Credentials\r\n- Built on Base mainnet with Blockscout\r\n- ERC-8004 integration\r\n- MolTrust DID integration\r\n- $0.005–$0.05 USDC\r\n- 7 MCP tools available\r\n- Open source on GitHub\r\n\r\n## Pricing\r\n\r\n- $0.005–$0.05 USDC per call\r\n\r\n## License\r\n\r\nOpen source (see GitHub)\r\n\r\n## Deployment\r\n\r\nAPI at api.moltrust.ch/guard/\r\n- MCP at api.moltrust.ch/mcp\r\n\r\n## Integrations\r\n\r\n- x402 payment protocol\r\n- Base mainnet USDC\r\n- Blockscout\r\n- ERC-8004\r\n- MolTrust DID\r\n- MCP server\r\n- GitHub repository: github.com/moltrust/moltguard\n"
+updated_at: "2026-12-07 19:52"

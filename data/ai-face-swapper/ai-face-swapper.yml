@@ -1,0 +1,14 @@
+name: "AI Face Swapper"
+description: "AI Face Swapper is a free online tool that places a face from one picture onto another photo, with no watermark and no sign-up."
+source_url: "https://aifaceswapper.io/"
+featured: false
+category:
+  - "photo-editors"
+  - "fun-tools"
+  - "image-to-image"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/aifaceswapper.io.ico"
+markdown: "## Overview\n\nAI Face Swapper is a free online tool that places a face from one picture onto another photo, with no watermark and no sign-up.\n\n## Links\n\n- Website: <https://aifaceswapper.io/>\n\nListed under AI Photo Editors, Fun Tools, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

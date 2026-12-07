@@ -1,0 +1,14 @@
+name: "Helium AI"
+description: "Helium AI is a team workspace for AI, where knowledge is shared, prompts are reusable, and permissions and administrator controls keep use in order."
+source_url: "https://he2.ai/"
+featured: false
+category:
+  - "team-collaboration"
+  - "knowledge-management"
+  - "prompt-tools"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/he2.ai.ico"
+markdown: "## Overview\n\nHelium AI is a team workspace for AI, where knowledge is shared, prompts are reusable, and permissions and administrator controls keep use in order.\n\n## Links\n\n- Website: <https://he2.ai/>\n\nListed under Team Collaboration, Knowledge Bases, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

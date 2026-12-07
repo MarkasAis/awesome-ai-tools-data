@@ -1,0 +1,12 @@
+name: "Serif"
+description: "Serif lets teams build AI workers that carry out operations over email and existing tools, handling intake, gathering documents, support and follow-up messages."
+source_url: "https://serif.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "email-assistants"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/serif.ai.ico"
+markdown: "## Overview\n\nSerif lets teams build AI workers that carry out operations over email and existing tools, handling intake, gathering documents, support and follow-up messages.\n\n## Links\n\n- Website: <https://serif.ai/>\n\nListed under Workflow Automation, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

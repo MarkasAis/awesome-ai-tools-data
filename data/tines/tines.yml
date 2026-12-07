@@ -1,0 +1,15 @@
+name: "Tines"
+description: "Tines is a secure no-code workspace where IT, security and operations teams assemble apps, agents and automations for enterprise use."
+source_url: "https://tines.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "agent-builders"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/tines.com.ico"
+markdown: "## Overview\n\nTines is a secure no-code workspace where IT, security and operations teams assemble apps, agents and automations for enterprise use.\n\n## Links\n\n- Website: <https://tines.com/>\n\nListed under Workflow Automation, Agent Builders & Frameworks, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "InOtherWord"
+description: "InOtherWord translates PDFs, Word, PowerPoint, EPUB and scanned files while keeping the original layout, tables and images intact."
+source_url: "https://inotherword.ai/"
+featured: false
+category:
+  - "translation"
+  - "ocr"
+  - "document-assistants"
+tags:
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/inotherword.ai.ico"
+markdown: "## Overview\n\nInOtherWord translates PDFs, Word, PowerPoint, EPUB and scanned files while keeping the original layout, tables and images intact.\n\n## Links\n\n- Website: <https://inotherword.ai/>\n\nListed under Translation, OCR, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

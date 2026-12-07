@@ -1,0 +1,14 @@
+name: "Brave Search API"
+description: "Brave Search API provides programmatic access to Brave's independent web search index. It is suited for AI agents and applications requiring privacy-focused search results without relying on Google or Bing. Paid plans with a free trial tier."
+source_url: "https://brave.com/search/api"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/brave.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://brave.com/search/api>\n"
+updated_at: "2026-12-07 19:52"

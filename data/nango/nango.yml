@@ -1,0 +1,14 @@
+name: "Nango"
+description: "Nango lets developers connect their product and AI agents to more than 1,600 APIs, building and maintaining integrations in code with AI help."
+source_url: "https://nango.dev/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-infrastructure"
+  - "workflow-automation"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/nango.dev.ico"
+markdown: "## Overview\n\nNango lets developers connect their product and AI agents to more than 1,600 APIs, building and maintaining integrations in code with AI help.\n\n## Links\n\n- Website: <https://nango.dev/>\n\nListed under Developer Tools, Agent Infrastructure, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

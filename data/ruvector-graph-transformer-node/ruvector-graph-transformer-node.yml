@@ -1,0 +1,12 @@
+name: "ruvector-graph-transformer-node"
+description: "Node.js NAPI-RS bindings for ruvector-graph-transformer with 22+ methods and 20 tests."
+source_url: "https://www.npmjs.com/package/@ruvector/graph-transformer"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/npmjs.com.ico"
+markdown: "## Overview\r\n\r\nNode.js bindings for graph transformer.\r\n\r\n## Features\r\n\r\n- 22+ methods\r\n- Proof-gated ops\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "AI Song Maker"
+description: "AI Song Maker produces royalty-free tracks from prompts, lyrics or instrumentals for anyone who needs original music."
+source_url: "https://aisongmaker.io/"
+featured: false
+category:
+  - "music-generators"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/aisongmaker.io.ico"
+markdown: "## Overview\n\nAI Song Maker produces royalty-free tracks from prompts, lyrics or instrumentals for anyone who needs original music.\n\n## Links\n\n- Website: <https://aisongmaker.io/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

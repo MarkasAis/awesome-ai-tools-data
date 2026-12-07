@@ -1,0 +1,12 @@
+name: "OPT (Open Pre-trained Transformer)"
+description: "Meta's family of open-source models designed to replicate GPT-3 with similar decoder-only architecture. Released to promote reproducibility and research in large language models."
+source_url: "https://huggingface.co/facebook/opt-66b"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nOpen Pre-trained Transformer Language Models (OPT) is a family of open-source models from Meta AI designed to replicate GPT-3 with similar decoder-only architecture. Released to promote reproducibility and democratize access to large language models.\r\n\r\n## Model Variants\r\n\r\nOPT includes models at multiple scales:\r\n- **125M parameters**\r\n- **350M parameters**\r\n- **1.3B parameters**\r\n- **2.7B parameters**\r\n- **6.7B parameters**\r\n- **13B parameters**\r\n- **30B parameters**\r\n- **66B parameters**\r\n- **175B parameters** (OPT-175B, comparable to GPT-3)\r\n\r\n## Architecture\r\n\r\n- **Architecture**: Decoder-only transformer (similar to GPT-3)\r\n- **Training**: Causal language modeling\r\n- **Design Goal**: Reproducible GPT-3 alternative\r\n\r\n## Historical Context\r\n\r\nOPT was one of the early efforts by major tech companies to open-source large language models. While it has since been superseded by models such as LLaMA, GPT-J, and Pythia, it represented an important step in democratizing access.\r\n\r\n## Key Features\r\n\r\n- **Multiple Scales**: Wide range of model sizes\r\n- **Research Focus**: Designed to enable research\r\n- **Open Weights**: Model weights freely available\r\n- **GPT-3 Architecture**: Similar design to GPT-3\r\n- **Reproducibility**: Documentation and training details provided\r\n\r\n## Use Cases\r\n\r\n- Research in large language models\r\n- Studying scaling laws\r\n- Educational purposes\r\n- Base models for fine-tuning\r\n- Comparison studies with other architectures\r\n\r\n## Limitations\r\n\r\nOPT has been largely superseded by newer models like LLaMA, Mistral, and others that offer better performance and efficiency.\r\n\r\n## Licensing\r\n\r\nReleased under Meta's OPT license for research and non-commercial use.\r\n\r\n## Pricing\r\n\r\nFree and open-source for research purposes.\n"
+updated_at: "2026-12-07 19:52"

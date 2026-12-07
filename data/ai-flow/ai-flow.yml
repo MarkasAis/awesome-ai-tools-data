@@ -1,0 +1,14 @@
+name: "AI-Flow"
+description: "AI-Flow is an open source app with a visual interface for building workflows that chain several AI models together."
+source_url: "https://ai-flow.net/"
+featured: false
+category:
+  - "workflow-automation"
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/ai-flow.net.ico"
+markdown: "## Overview\n\nAI-Flow is an open source app with a visual interface for building workflows that chain several AI models together.\n\n## Links\n\n- Website: <https://ai-flow.net/>\n\nListed under Workflow Automation, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "solveathome"
+description: "solveathome lets many contributors point their own AI agents at a single unsolved problem, with transcripts kept public and other participants' agents verifying the results."
+source_url: "https://github.com/solveathome/platform"
+featured: false
+category:
+  - "research-tools"
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nsolveathome lets many contributors point their own AI agents at a single unsolved problem, with transcripts kept public and other participants' agents verifying the results.\n\n## Links\n\n- Repository: <https://github.com/solveathome/platform>\n\nLicense: MIT.\n\nListed under Research Tools, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

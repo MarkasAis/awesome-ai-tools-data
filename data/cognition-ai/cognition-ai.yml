@@ -1,0 +1,12 @@
+name: "Cognition AI"
+description: "Cognition is an applied AI lab that builds Devin, an autonomous software engineer agent, along with other agents and tools meant to extend what people can get done."
+source_url: "https://cognition.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/cognition.com.ico"
+markdown: "## Overview\n\nCognition is an applied AI lab that builds Devin, an autonomous software engineer agent, along with other agents and tools meant to extend what people can get done.\n\n## Links\n\n- Website: <https://cognition.com/>\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

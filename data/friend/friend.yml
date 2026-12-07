@@ -1,0 +1,12 @@
+name: "Friend"
+description: "A wearable pendant that acts as an AI companion, offering real-time conversation and encouragement without a subscription."
+source_url: "https://friend.com/"
+featured: false
+category:
+  - "ai-devices-robots"
+  - "characters-companions"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/friend.com.ico"
+markdown: "## Overview\n\nA wearable pendant that acts as an AI companion, offering real-time conversation and encouragement without a subscription.\n\n## Links\n\n- Website: <https://friend.com/>\n\nListed under AI Devices & Robots, Characters & Companions.\n"
+updated_at: "2026-12-07 19:52"

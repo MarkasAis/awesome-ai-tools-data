@@ -1,0 +1,12 @@
+name: "AgentProbe"
+description: "Python fault-injection testing for tool-using LLM agents that wraps tools with deterministic failures (timeouts, rate limits, API errors) or substituted responses, records call evidence, and fails tests when required scenarios are unexercised or user-defined assertions fail."
+source_url: "https://github.com/chhayankjain/agentprobe-toolkit"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# AgentProbe\r\n\r\n## Overview\r\n\r\nAgentProbe is a Python fault-injection testing tool for tool-using LLM agents that wraps tools with deterministic failures (timeouts, rate limits, API errors) or substituted responses, records call evidence, and fails tests when required scenarios are unexercised or user-defined assertions fail.\r\n\r\n## Features\r\n\r\n- Fault injection testing\r\n- Tool-using LLM agent testing\r\n- Deterministic failures (timeouts, rate limits, API errors)\r\n- Substituted responses\r\n- Call evidence recording\r\n- Test failure on unexercised scenarios\r\n- Open source\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

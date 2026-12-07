@@ -1,0 +1,11 @@
+name: "Hybrid Search Techniques"
+description: "Best practices for combining vector and keyword search using RRF and weighted fusion for improved retrieval accuracy in RAG systems."
+source_url: "https://www.assembled.com/blog/better-rag-results-with-reciprocal-rank-fusion-and-hybrid-search"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/assembled.com.ico"
+markdown: "## Overview\r\n\r\nHybrid search combines vector and keyword search for better accuracy than either alone.\r\n\r\n## Fusion Methods\r\n\r\n- Reciprocal Rank Fusion (RRF)\r\n- Weighted combination\r\n- Reranking\r\n\r\n## Best Practices\r\n\r\n- Start with RRF\r\n- 60-40 vector-keyword weight\r\n- Apply reranking\r\n\r\n## Performance\r\n\r\n10-30% recall improvement\n"
+updated_at: "2026-12-07 19:52"

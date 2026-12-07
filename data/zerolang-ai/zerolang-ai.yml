@@ -1,0 +1,12 @@
+name: "Zero"
+description: "Zero is an experimental programming language built around a graph, so AI agents work with a program's semantic structure rather than raw source text."
+source_url: "https://zerolang.ai/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-builders"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/zerolang.ai.ico"
+markdown: "## Overview\n\nZero is an experimental programming language built around a graph, so AI agents work with a program's semantic structure rather than raw source text.\n\n## Links\n\n- Website: <https://zerolang.ai/>\n\nListed under Developer Tools, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

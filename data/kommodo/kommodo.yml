@@ -1,0 +1,13 @@
+name: "Kommodo"
+description: "Kommodo records your screen, transcribes the audio and writes step-by-step guides from the recording, useful for tutorials, handoffs and process documentation."
+source_url: "https://kommodo.ai/"
+featured: false
+category:
+  - "screen-recording"
+  - "transcription"
+  - "courses-tutorials"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/kommodo.ai.ico"
+markdown: "## Overview\n\nKommodo records your screen, transcribes the audio and writes step-by-step guides from the recording, useful for tutorials, handoffs and process documentation.\n\n## Links\n\n- Website: <https://kommodo.ai/>\n\nListed under Screen & Video Recording, Transcription, Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

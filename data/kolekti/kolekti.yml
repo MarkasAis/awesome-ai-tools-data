@@ -1,0 +1,13 @@
+name: "Kolekti"
+description: "Kolekti, which also offers Mosaic for Confluence, helps teams polish and improve the pages they write inside Confluence with AI."
+source_url: "https://www.kolekti.com/"
+featured: false
+category:
+  - "writing-assistants"
+  - "team-collaboration"
+tags:
+  - "plugin"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/kolekti.com.ico"
+markdown: "## Overview\n\nKolekti, which also offers Mosaic for Confluence, helps teams polish and improve the pages they write inside Confluence with AI.\n\n## Links\n\n- Website: <https://www.kolekti.com/>\n\nListed under Writing Assistants, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

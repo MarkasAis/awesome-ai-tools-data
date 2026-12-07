@@ -1,0 +1,12 @@
+name: "StoryRoute"
+description: "An audio tour guide that uses your location to tell AI-generated stories about the history of landmarks as you walk around a city."
+source_url: "https://storyroute.netlify.app/"
+featured: false
+category:
+  - "travel-planning"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/storyroute.netlify.app.ico"
+markdown: "## Overview\n\nAn audio tour guide that uses your location to tell AI-generated stories about the history of landmarks as you walk around a city.\n\n## Links\n\n- Website: <https://storyroute.netlify.app/>\n\nListed under Travel Planning.\n"
+updated_at: "2026-12-07 19:52"

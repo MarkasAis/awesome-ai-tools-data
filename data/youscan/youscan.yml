@@ -1,0 +1,13 @@
+name: "YouScan"
+description: "A social listening platform that analyzes posts, pictures and audience information from social networks to give brands consumer insight."
+source_url: "https://youscan.io/"
+featured: false
+category:
+  - "marketing-analytics"
+  - "social-media"
+tags:
+  - "enterprise"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/youscan.io.ico"
+markdown: "## Overview\n\nA social listening platform that analyzes posts, pictures and audience information from social networks to give brands consumer insight.\n\n## Links\n\n- Website: <https://youscan.io/>\n\nListed under Marketing Analytics, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

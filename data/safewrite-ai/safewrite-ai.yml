@@ -1,0 +1,13 @@
+name: "SafeWrite AI"
+description: "SafeWrite builds a personal humanizer model from your own writing style to make AI-generated text read like a person wrote it. A free trial is available."
+source_url: "https://safewrite.ai/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "rewriting-paraphrasing"
+tags:
+  - "free-trial"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/safewrite.ai.ico"
+markdown: "## Overview\n\nSafeWrite builds a personal humanizer model from your own writing style to make AI-generated text read like a person wrote it. A free trial is available.\n\n## Links\n\n- Website: <https://safewrite.ai/>\n\nListed under AI Humanizers, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

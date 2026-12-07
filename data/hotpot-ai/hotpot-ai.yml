@@ -1,0 +1,13 @@
+name: "Hotpot.ai"
+description: "Hotpot.ai turns short prompts into pictures and clips, animates existing images, produces AI headshots, and handles photo upscaling, colorizing, restoration and editing."
+source_url: "https://hotpot.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "avatar-generators"
+  - "photo-editors"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/hotpot.ai.ico"
+markdown: "## Overview\n\nHotpot.ai turns short prompts into pictures and clips, animates existing images, produces AI headshots, and handles photo upscaling, colorizing, restoration and editing.\n\n## Links\n\n- Website: <https://hotpot.ai/>\n\nListed under AI Image Generators, Avatars & Headshots, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

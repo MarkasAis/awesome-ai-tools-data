@@ -1,0 +1,14 @@
+name: "Hugging Face"
+description: "AI platform offering serverless GPU inference endpoints and training infrastructure. Hosts models and datasets with managed deployment options. Pricing is freemium with paid compute plans."
+source_url: "https://huggingface.co/"
+featured: false
+category:
+  - "llmops-observability"
+  - "gpu-cloud"
+tags:
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://huggingface.co/>\n"
+updated_at: "2026-12-07 19:52"

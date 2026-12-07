@@ -1,0 +1,13 @@
+name: "AI Image Generator"
+description: "A free online art generator that creates images from text and image prompts with models like Flux and Stable Diffusion, and offers drawing and inpainting."
+source_url: "https://www.aiimagegenerator.org/"
+featured: false
+category:
+  - "image-generators"
+  - "text-to-image"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/aiimagegenerator.org.ico"
+markdown: "## Overview\n\nA free online art generator that creates images from text and image prompts with models like Flux and Stable Diffusion, and offers drawing and inpainting.\n\n## Links\n\n- Website: <https://www.aiimagegenerator.org/>\n\nListed under AI Image Generators, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

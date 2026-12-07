@@ -1,0 +1,12 @@
+name: "AI Meal Planner"
+description: "AI Meal Planner produces a full week of meals in about a minute, with recipes, macro counts and a grocery list, covering more than 30 diets such as keto and vegan."
+source_url: "https://ai-mealplan.com/"
+featured: false
+category:
+  - "cooking-recipes"
+  - "sports-fitness"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/ai-mealplan.com.ico"
+markdown: "## Overview\n\nAI Meal Planner produces a full week of meals in about a minute, with recipes, macro counts and a grocery list, covering more than 30 diets such as keto and vegan.\n\n## Links\n\n- Website: <https://ai-mealplan.com/>\n\nListed under Cooking & Recipes, Sports & Fitness.\n"
+updated_at: "2026-12-07 19:52"

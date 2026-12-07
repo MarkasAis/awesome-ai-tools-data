@@ -1,0 +1,13 @@
+name: "Forge Cascade"
+description: "Experimental institutional memory and knowledge graph platform exposing x402 discovery metadata, payment OpenAPI docs, MCP, and A2A surfaces for Base USDC agent-commerce workflows."
+source_url: "https://froggit.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/froggit.ai.ico"
+markdown: "## Overview\r\n\r\nForge Cascade is an experimental institutional memory and knowledge graph platform exposing x402 discovery metadata, payment OpenAPI docs, MCP, and A2A surfaces for Base USDC agent-commerce workflows.\r\n\r\n## Features\r\n\r\n- x402 discovery metadata\r\n- Payment OpenAPI docs\r\n- MCP (Model Context Protocol) support\r\n- A2A (Agent-to-Agent) surfaces\r\n- Base USDC agent-commerce workflows\r\n\r\n## Pricing\r\n\r\nNot specified - experimental platform.\r\n\r\n## Integrations\r\n\r\n- x402 discovery: `https://forgecascade.org/.well-known/x402`\r\n- Payment OpenAPI: `https://forgecascade.org/openapi.payments.json`\r\n- Agent card: `https://forgecascade.org/.well-known/agent-card.json`\n"
+updated_at: "2026-12-07 19:52"

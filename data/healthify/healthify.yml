@@ -1,0 +1,14 @@
+name: "Healthify"
+description: "Healthify offers meal plans from nutritionists and workout plans from fitness coaches, plus tracking for calories, weight, water, sleep and steps."
+source_url: "https://healthifyme.com/"
+featured: false
+category:
+  - "sports-fitness"
+  - "health-medicine"
+  - "coaching"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/healthifyme.com.ico"
+markdown: "## Overview\n\nHealthify offers meal plans from nutritionists and workout plans from fitness coaches, plus tracking for calories, weight, water, sleep and steps.\n\n## Links\n\n- Website: <https://healthifyme.com/>\n\nListed under Sports & Fitness, Health & Medicine, Coaching.\n"
+updated_at: "2026-12-07 19:52"

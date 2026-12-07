@@ -1,0 +1,13 @@
+name: "MindSpore"
+description: "MindSpore is Huawei's deep learning framework, released as open code, with automatic differentiation and distributed training, running on devices, edge and cloud for vision and language work."
+source_url: "https://mindspore.cn/"
+featured: false
+category:
+  - "ml-platforms"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/mindspore.cn.ico"
+markdown: "## Overview\n\nMindSpore is Huawei's deep learning framework, released as open code, with automatic differentiation and distributed training, running on devices, edge and cloud for vision and language work.\n\n## Links\n\n- Website: <https://mindspore.cn/>\n\nListed under ML Platforms & Training, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

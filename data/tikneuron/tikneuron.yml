@@ -1,0 +1,13 @@
+name: "TikNeuron"
+description: "TikNeuron adds AI tools for TikTok videos, including summaries, transcripts, identifying who speaks and pulling out recipes."
+source_url: "https://tikneuron.com/"
+featured: false
+category:
+  - "summarizers"
+  - "transcription"
+  - "social-media"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/tikneuron.com.ico"
+markdown: "## Overview\n\nTikNeuron adds AI tools for TikTok videos, including summaries, transcripts, identifying who speaks and pulling out recipes.\n\n## Links\n\n- Website: <https://tikneuron.com/>\n\nListed under Summarizers, Transcription, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

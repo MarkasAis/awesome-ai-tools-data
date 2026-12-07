@@ -1,0 +1,14 @@
+name: "ComputeFirst"
+description: "ComputeFirst is a free hosted MCP server with 885 reproducible tools your agent can call for checks like ID validation, date math, CSV and JSON conversion, unit changes and statistics, with no key or signup."
+source_url: "https://computefirst.net/docs"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+tags:
+  - "api"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/computefirst.net.ico"
+markdown: "## Overview\n\nComputeFirst is a free hosted MCP server with 885 reproducible tools your agent can call for checks like ID validation, date math, CSV and JSON conversion, unit changes and statistics, with no key or signup.\n\n## Links\n\n- Website: <https://computefirst.net/docs>\n\nListed under Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

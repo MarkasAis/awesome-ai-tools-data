@@ -1,0 +1,13 @@
+name: "Walter Writes AI"
+description: "Walter Writes AI helps writers, students and marketers rewrite AI text in a personal voice and check what reads as AI. A free trial is offered."
+source_url: "https://walterwrites.ai/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "ai-detectors"
+tags:
+  - "free-trial"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/walterwrites.ai.ico"
+markdown: "## Overview\n\nWalter Writes AI helps writers, students and marketers rewrite AI text in a personal voice and check what reads as AI. A free trial is offered.\n\n## Links\n\n- Website: <https://walterwrites.ai/>\n\nListed under AI Humanizers, AI Content Detectors.\n"
+updated_at: "2026-12-07 19:52"

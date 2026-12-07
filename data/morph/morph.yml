@@ -1,0 +1,14 @@
+name: "Morph"
+description: "Morph hosts a model with a million-token context tuned for coding agents, with extra tools for code search, quick edits and context compaction, all via one OpenAI-compatible API."
+source_url: "https://morphllm.com/"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/morphllm.com.ico"
+markdown: "## Overview\n\nMorph hosts a model with a million-token context tuned for coding agents, with extra tools for code search, quick edits and context compaction, all via one OpenAI-compatible API.\n\n## Links\n\n- Website: <https://morphllm.com/>\n\nListed under Model APIs & Hosting, Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

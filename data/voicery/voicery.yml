@@ -1,0 +1,13 @@
+name: "Voicery"
+description: "Voicery develops lifelike text-to-speech engines and bespoke brand voices for companies, built on deep learning that is adapted to each client's needs and systems."
+source_url: "https://www.voicery.com/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-cloning"
+tags:
+  - "enterprise"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/voicery.com.ico"
+markdown: "## Overview\n\nVoicery develops lifelike text-to-speech engines and bespoke brand voices for companies, built on deep learning that is adapted to each client's needs and systems.\n\n## Links\n\n- Website: <https://www.voicery.com/>\n\nListed under Text to Speech, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

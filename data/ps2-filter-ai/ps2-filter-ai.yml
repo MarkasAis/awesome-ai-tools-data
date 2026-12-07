@@ -1,0 +1,14 @@
+name: "PS2 Filter AI"
+description: "Upload a photo and get back a character styled like an early PlayStation 2 game figure. It runs online and is offered free to try."
+source_url: "https://ps2filter.net/"
+featured: false
+category:
+  - "image-to-image"
+  - "avatar-generators"
+  - "photo-editors"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/ps2filter.net.ico"
+markdown: "## Overview\n\nUpload a photo and get back a character styled like an early PlayStation 2 game figure. It runs online and is offered free to try.\n\n## Links\n\n- Website: <https://ps2filter.net/>\n\nListed under Image to Image, Avatars & Headshots, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

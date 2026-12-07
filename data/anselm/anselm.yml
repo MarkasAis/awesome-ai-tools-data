@@ -1,0 +1,15 @@
+name: "Anselm"
+description: "Anselm is a local-first desktop app where you describe what you need and it builds and schedules functions, agents and workflows that run on your own machine."
+source_url: "https://github.com/Cookiezisg/Anselm"
+featured: false
+category:
+  - "workflow-automation"
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "local"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAnselm is a local-first desktop app where you describe what you need and it builds and schedules functions, agents and workflows that run on your own machine.\n\n## Links\n\n- Repository: <https://github.com/Cookiezisg/Anselm>\n\nLicense: Apache-2.0.\n\nListed under Workflow Automation, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "BoodleBox"
+description: "BoodleBox is a shared AI workspace for schools, companies and individuals, combining top-tier models, group chats and custom bots. You can start free."
+source_url: "https://boodlebox.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "team-collaboration"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+  - "enterprise"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/boodlebox.ai.ico"
+markdown: "## Overview\n\nBoodleBox is a shared AI workspace for schools, companies and individuals, combining top-tier models, group chats and custom bots. You can start free.\n\n## Links\n\n- Website: <https://boodlebox.ai/>\n\nListed under AI Chatbots, Team Collaboration, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

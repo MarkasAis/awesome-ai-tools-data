@@ -1,0 +1,12 @@
+name: "GitHub Copilot"
+description: "GitHub Copilot is an AI coding agent that helps with a task from an issue through to a merged pull request, in your editor, terminal, desktop app and on GitHub."
+source_url: "https://copilot.github.com/"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/copilot.github.com.ico"
+markdown: "## Overview\n\nGitHub Copilot is an AI coding agent that helps with a task from an issue through to a merged pull request, in your editor, terminal, desktop app and on GitHub.\n\n## Links\n\n- Website: <https://copilot.github.com/>\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

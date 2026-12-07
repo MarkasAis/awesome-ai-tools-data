@@ -1,0 +1,11 @@
+name: "Ramp"
+description: "Ramp is a platform for company finances that combines corporate cards, travel, expense tracking and bill payment so firms can automate their finance operations."
+source_url: "https://ramp.com/"
+featured: false
+category:
+  - "accounting"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/ramp.com.ico"
+markdown: "## Overview\n\nRamp is a platform for company finances that combines corporate cards, travel, expense tracking and bill payment so firms can automate their finance operations.\n\n## Links\n\n- Website: <https://ramp.com/>\n\nListed under Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

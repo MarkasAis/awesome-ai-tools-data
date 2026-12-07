@@ -1,0 +1,14 @@
+name: "TextWorld"
+description: "Text-based game environments for RL agents, developed by Microsoft Research for reinforcement learning agent testing in text-based games."
+source_url: "https://www.microsoft.com/en-us/research/project/textworld"
+featured: false
+category:
+  - "llmops-observability"
+  - "open-source-models"
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/microsoft.com.ico"
+markdown: "## Overview\r\n\r\nTextWorld is a text-based game environment platform for reinforcement learning agents, developed by Microsoft Research.\r\n\r\n## Features\r\n\r\n- Text-based game environments\r\n- Reinforcement learning agent testing\r\n- Microsoft Research project\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

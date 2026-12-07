@@ -1,0 +1,13 @@
+name: "ChatGBot"
+description: "One membership giving a single chat interface to OpenAI GPT, Claude Sonnet and open models like GLM and Qwen, plus image creation, PDF chat and web search."
+source_url: "https://chatgbot.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "image-generators"
+  - "research-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/chatgbot.ai.ico"
+markdown: "## Overview\n\nOne membership giving a single chat interface to OpenAI GPT, Claude Sonnet and open models like GLM and Qwen, plus image creation, PDF chat and web search.\n\n## Links\n\n- Website: <https://chatgbot.ai/>\n\nListed under AI Chatbots, AI Image Generators, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

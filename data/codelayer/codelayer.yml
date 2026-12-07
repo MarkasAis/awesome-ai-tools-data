@@ -1,0 +1,14 @@
+name: "CodeLayer"
+description: "A multiplayer workspace for coding agents where a team brings agent sessions, plans and code diffs together to collaborate, with open-source IDE tooling for parallel agents."
+source_url: "https://humanlayer.dev/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/humanlayer.dev.ico"
+markdown: "## Overview\n\nA multiplayer workspace for coding agents where a team brings agent sessions, plans and code diffs together to collaborate, with open-source IDE tooling for parallel agents.\n\n## Links\n\n- Website: <https://humanlayer.dev/>\n\nListed under Code Assistants, Developer Tools, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,16 @@
+name: "Marvis (马维斯)"
+description: "Marvis is Tencent's assistant built into the operating system, searching local documents and images, launching apps by voice or text, and working across PC, phone and WeChat."
+source_url: "https://marvis.qq.com/"
+featured: false
+category:
+  - "personal-assistants"
+  - "document-assistants"
+tags:
+  - "local"
+  - "privacy-focused"
+  - "mobile-app"
+  - "desktop-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/marvis.qq.com.ico"
+markdown: "## Overview\n\nMarvis is Tencent's assistant built into the operating system, searching local documents and images, launching apps by voice or text, and working across PC, phone and WeChat.\n\n## Links\n\n- Website: <https://marvis.qq.com/>\n\nListed under Personal Assistants, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

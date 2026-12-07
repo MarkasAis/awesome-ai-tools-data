@@ -1,0 +1,13 @@
+name: "PaveAI"
+description: "PaveAI reads your analytics data and writes it up as plain insights and reports, so marketers see what to act on without digging through dashboards."
+source_url: "https://paveai.com/"
+featured: false
+category:
+  - "marketing-analytics"
+  - "data-analysis"
+  - "report-writing"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/paveai.com.ico"
+markdown: "## Overview\n\nPaveAI reads your analytics data and writes it up as plain insights and reports, so marketers see what to act on without digging through dashboards.\n\n## Links\n\n- Website: <https://paveai.com/>\n\nListed under Marketing Analytics, Data Analysis & BI, Report Writing.\n"
+updated_at: "2026-12-07 19:52"

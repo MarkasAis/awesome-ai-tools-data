@@ -1,0 +1,12 @@
+name: "Nerd"
+description: "Nerd is an AI platform that builds fast, optimized websites and web apps automatically for any kind of business or project, in a matter of minutes."
+source_url: "https://nerdapp.ai/"
+featured: false
+category:
+  - "website-builders"
+  - "app-builders"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/nerdapp.ai.ico"
+markdown: "## Overview\n\nNerd is an AI platform that builds fast, optimized websites and web apps automatically for any kind of business or project, in a matter of minutes.\n\n## Links\n\n- Website: <https://nerdapp.ai/>\n\nListed under AI Website Builders, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

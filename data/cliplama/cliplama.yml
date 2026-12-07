@@ -1,0 +1,13 @@
+name: "Cliplama"
+description: "Describe a video in text and Cliplama assembles it from pictures, animated GIFs, music, transitions and subtitles, keeping faceless social channels running on autopilot."
+source_url: "https://cliplama.com/"
+featured: false
+category:
+  - "text-to-video"
+  - "video-generators"
+  - "social-media"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/cliplama.com.ico"
+markdown: "## Overview\n\nDescribe a video in text and Cliplama assembles it from pictures, animated GIFs, music, transitions and subtitles, keeping faceless social channels running on autopilot.\n\n## Links\n\n- Website: <https://cliplama.com/>\n\nListed under Text to Video, AI Video Generators, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

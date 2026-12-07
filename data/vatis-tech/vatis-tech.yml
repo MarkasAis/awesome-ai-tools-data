@@ -1,0 +1,16 @@
+name: "Vatis Tech"
+description: "Vatis Tech provides real-time and batch APIs that convert speech into text for Romanian and 50+ other languages, with on-premise and GDPR-compliant options."
+source_url: "https://vatis.tech/"
+featured: false
+category:
+  - "speech-to-text"
+  - "transcription"
+  - "captions-subtitles"
+tags:
+  - "api"
+  - "multilingual"
+  - "enterprise"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/vatis.tech.ico"
+markdown: "## Overview\n\nVatis Tech provides real-time and batch APIs that convert speech into text for Romanian and 50+ other languages, with on-premise and GDPR-compliant options.\n\n## Links\n\n- Website: <https://vatis.tech/>\n\nListed under Speech to Text, Transcription, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

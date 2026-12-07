@@ -1,0 +1,12 @@
+name: "Metabob"
+description: "Metabob analyzes code as you write, alongside AI coding tools, to spot problems and support automated code reviews for development teams."
+source_url: "https://metabob.com/"
+featured: false
+category:
+  - "code-review"
+  - "code-assistants"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/metabob.com.ico"
+markdown: "## Overview\n\nMetabob analyzes code as you write, alongside AI coding tools, to spot problems and support automated code reviews for development teams.\n\n## Links\n\n- Website: <https://metabob.com/>\n\nListed under Code Review, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

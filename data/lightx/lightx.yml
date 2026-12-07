@@ -1,0 +1,14 @@
+name: "LightX"
+description: "LightX edits photos, designs and videos with AI, offering text, effects, filters, retouching, background removal and image generation."
+source_url: "https://lightxeditor.com/"
+featured: false
+category:
+  - "photo-editors"
+  - "video-editors"
+  - "graphic-design"
+tags:
+  - "free-trial"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/lightxeditor.com.ico"
+markdown: "## Overview\n\nLightX edits photos, designs and videos with AI, offering text, effects, filters, retouching, background removal and image generation.\n\n## Links\n\n- Website: <https://lightxeditor.com/>\n\nListed under AI Photo Editors, AI Video Editors, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "BigModel"
+description: "Zhipu's open platform in China for its language and multimodal vision models, with APIs and enterprise solutions for building AI applications."
+source_url: "https://bigmodel.cn/"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "llms"
+tags:
+  - "api"
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/bigmodel.cn.ico"
+markdown: "## Overview\n\nZhipu's open platform in China for its language and multimodal vision models, with APIs and enterprise solutions for building AI applications.\n\n## Links\n\n- Website: <https://bigmodel.cn/>\n\nListed under Model APIs & Hosting, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

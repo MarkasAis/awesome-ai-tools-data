@@ -1,0 +1,15 @@
+name: "GitDiagram"
+description: "GitDiagram converts a GitHub repo into an interactive diagram of its architecture with a written explanation and Mermaid or PNG export, and also provides a remote MCP server at no cost."
+source_url: "https://gitdiagram.com/"
+featured: false
+category:
+  - "diagrams-flowcharts"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/gitdiagram.com.ico"
+markdown: "## Overview\n\nGitDiagram converts a GitHub repo into an interactive diagram of its architecture with a written explanation and Mermaid or PNG export, and also provides a remote MCP server at no cost.\n\n## Links\n\n- Website: <https://gitdiagram.com/>\n\nListed under Diagrams & Flowcharts, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

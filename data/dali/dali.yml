@@ -1,0 +1,13 @@
+name: "DALI"
+description: "DALI is a big dataset pairing audio with time-aligned lyrics and vocal note annotations, built for music and singing research."
+source_url: "https://github.com/gabolsgabs/DALI"
+featured: false
+category:
+  - "ml-platforms"
+  - "music-generators"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDALI is a big dataset pairing audio with time-aligned lyrics and vocal note annotations, built for music and singing research.\n\n## Links\n\n- Repository: <https://github.com/gabolsgabs/DALI>\n\nListed under ML Platforms & Training, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "nix-openclaw"
+description: "Packages the OpenClaw agent for the Nix package manager so it can be installed in a reproducible way."
+source_url: "https://github.com/openclaw/nix-openclaw"
+featured: false
+category:
+  - "developer-tools"
+  - "devops-cloud"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPackages the OpenClaw agent for the Nix package manager so it can be installed in a reproducible way.\n\n## Links\n\n- Repository: <https://github.com/openclaw/nix-openclaw>\n\nListed under Developer Tools, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

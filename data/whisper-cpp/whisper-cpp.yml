@@ -1,0 +1,14 @@
+name: "Whisper.cpp"
+description: "Whisper.cpp is a C++ port of OpenAI's Whisper model optimized for CPU inference on local devices. It enables offline, self-hosted speech-to-text for meeting recordings and audio files. Open-source and free to use."
+source_url: "https://github.com/ggml-org/whisper.cpp"
+featured: false
+category:
+  - "meeting-assistants"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "local"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://github.com/ggerganov/whisper.cpp>\r\n\r\nLicense: MIT.\n"
+updated_at: "2026-12-07 19:52"

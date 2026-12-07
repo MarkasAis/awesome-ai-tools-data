@@ -1,0 +1,13 @@
+name: "BotCity"
+description: "BotCity helps enterprises monitor, orchestrate and secure Python automation and AI at scale, with insights and compliance controls."
+source_url: "https://botcity.dev/"
+featured: false
+category:
+  - "workflow-automation"
+  - "ai-governance"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/botcity.dev.ico"
+markdown: "## Overview\n\nBotCity helps enterprises monitor, orchestrate and secure Python automation and AI at scale, with insights and compliance controls.\n\n## Links\n\n- Website: <https://botcity.dev/>\n\nListed under Workflow Automation, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

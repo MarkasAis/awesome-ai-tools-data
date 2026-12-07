@@ -1,0 +1,14 @@
+name: "闪电说"
+description: "Shandianshuo is a voice input method that keeps data on your device, typing about four times faster than a keyboard with very low latency."
+source_url: "https://shandianshuo.cn/"
+featured: false
+category:
+  - "speech-to-text"
+  - "productivity-tools"
+tags:
+  - "local"
+  - "privacy-focused"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/shandianshuo.cn.ico"
+markdown: "## Overview\n\nShandianshuo is a voice input method that keeps data on your device, typing about four times faster than a keyboard with very low latency.\n\n## Links\n\n- Website: <https://shandianshuo.cn/>\n\nListed under Speech to Text, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

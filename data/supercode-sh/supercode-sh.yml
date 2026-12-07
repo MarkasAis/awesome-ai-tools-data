@@ -1,0 +1,13 @@
+name: "Supercode.sh"
+description: "Supercode.sh equips Cursor, Codex and Claude with optimized token use, plus skills, workflows you can reuse and project context, and its Cursor extension adds an architect mode and voice input."
+source_url: "https://supercode.sh/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/supercode.sh.ico"
+markdown: "## Overview\n\nSupercode.sh equips Cursor, Codex and Claude with optimized token use, plus skills, workflows you can reuse and project context, and its Cursor extension adds an architect mode and voice input.\n\n## Links\n\n- Website: <https://supercode.sh/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

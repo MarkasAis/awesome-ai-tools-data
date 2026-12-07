@@ -1,0 +1,13 @@
+name: "Filterly"
+description: "Filterly lets you test hairstyles, headshots and other looks on a photo of yourself, then save the results that suit you."
+source_url: "https://filterly.app/"
+featured: false
+category:
+  - "photo-editors"
+  - "avatar-generators"
+tags:
+  - "mobile-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/filterly.app.ico"
+markdown: "## Overview\n\nFilterly lets you test hairstyles, headshots and other looks on a photo of yourself, then save the results that suit you.\n\n## Links\n\n- Website: <https://filterly.app/>\n\nListed under AI Photo Editors, Avatars & Headshots.\n"
+updated_at: "2026-12-07 19:52"

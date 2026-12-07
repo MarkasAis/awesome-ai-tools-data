@@ -1,0 +1,13 @@
+name: "Emdash"
+description: "Emdash lets a whole team run coding agents like Claude Code and Codex on their own servers, in its cloud or locally, using AI subscriptions they already pay for."
+source_url: "https://emdash.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/emdash.com.ico"
+markdown: "## Overview\n\nEmdash lets a whole team run coding agents like Claude Code and Codex on their own servers, in its cloud or locally, using AI subscriptions they already pay for.\n\n## Links\n\n- Website: <https://emdash.com/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

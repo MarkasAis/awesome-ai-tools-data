@@ -1,0 +1,13 @@
+name: "Google Cloud Natural Language"
+description: "Google Cloud Natural Language is a pre-trained API that analyzes text to pull out entities, gauge sentiment and more."
+source_url: "https://cloud.google.com/natural-language"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cloud.google.com.ico"
+markdown: "## Overview\n\nGoogle Cloud Natural Language is a pre-trained API that analyzes text to pull out entities, gauge sentiment and more.\n\n## Links\n\n- Website: <https://cloud.google.com/natural-language>\n\nListed under Model APIs & Hosting, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

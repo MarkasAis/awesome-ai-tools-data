@@ -1,0 +1,12 @@
+name: "Axur"
+description: "Axur is a digital risk protection platform that uses AI to detect threats outside the corporate network and automate takedowns."
+source_url: "https://axur.com/"
+featured: false
+category:
+  - "ai-security"
+  - "monitoring-logs"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/axur.com.ico"
+markdown: "## Overview\n\nAxur is a digital risk protection platform that uses AI to detect threats outside the corporate network and automate takedowns.\n\n## Links\n\n- Website: <https://axur.com/>\n\nListed under AI Security, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

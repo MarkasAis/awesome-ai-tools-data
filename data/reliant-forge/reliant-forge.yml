@@ -1,0 +1,14 @@
+name: "Reliant Forge"
+description: "Reliant Forge gives coding-agent projects a Go and React starting point with scaffolding, linters aimed at mistakes agents often make, an MCP server and deployment that needs no account. Open source, with a CLI."
+source_url: "https://github.com/reliant-labs/forge"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nReliant Forge gives coding-agent projects a Go and React starting point with scaffolding, linters aimed at mistakes agents often make, an MCP server and deployment that needs no account. Open source, with a CLI.\n\n## Links\n\n- Repository: <https://github.com/reliant-labs/forge>\n\nLicense: Apache-2.0.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

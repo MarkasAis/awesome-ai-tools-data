@@ -1,0 +1,13 @@
+name: "BHuman"
+description: "BHuman records a video once and makes thousands of realistic personalized versions, so businesses can address each customer by name at scale."
+source_url: "https://bhuman.ai/"
+featured: false
+category:
+  - "ugc-ad-videos"
+  - "video-generators"
+  - "voice-cloning"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/bhuman.ai.ico"
+markdown: "## Overview\n\nBHuman records a video once and makes thousands of realistic personalized versions, so businesses can address each customer by name at scale.\n\n## Links\n\n- Website: <https://bhuman.ai/>\n\nListed under UGC & Ad Videos, AI Video Generators, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Artisan"
+description: "AI sales assistant platform featuring autonomous AI agents for outbound prospecting and email outreach. Targets B2B revenue teams looking to automate repetitive sales development tasks. Paid subscription."
+source_url: "https://www.artisan.co/"
+featured: false
+category:
+  - "lead-generation"
+  - "sales-assistants"
+  - "email-assistants"
+tags:
+  - "enterprise"
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/artisan.co.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://www.artisan.co/>\n"
+updated_at: "2026-12-07 19:52"

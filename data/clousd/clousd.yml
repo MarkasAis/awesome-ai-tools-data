@@ -1,0 +1,14 @@
+name: "Clousd"
+description: "Clousd offers cloud Android phones, from Android 12 to 17, that you run in the browser, through a REST API or MCP, so AI agents and QA teams can test apps. A free plan needs no card."
+source_url: "https://clousd.com/"
+featured: false
+category:
+  - "testing-qa"
+  - "agent-infrastructure"
+tags:
+  - "free-plan"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/clousd.com.ico"
+markdown: "## Overview\n\nClousd offers cloud Android phones, from Android 12 to 17, that you run in the browser, through a REST API or MCP, so AI agents and QA teams can test apps. A free plan needs no card.\n\n## Links\n\n- Website: <https://clousd.com/>\n\nListed under Testing & QA, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

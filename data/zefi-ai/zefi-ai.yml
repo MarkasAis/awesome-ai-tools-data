@@ -1,0 +1,13 @@
+name: "Zefi AI"
+description: "Zefi gathers customer feedback from many sources, sorts it automatically and ranks what matters, so product and support teams know what to build next."
+source_url: "https://zefi.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "customer-support"
+  - "review-management"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/zefi.ai.ico"
+markdown: "## Overview\n\nZefi gathers customer feedback from many sources, sorts it automatically and ranks what matters, so product and support teams know what to build next.\n\n## Links\n\n- Website: <https://zefi.ai/>\n\nListed under Data Analysis & BI, Customer Support, Review Management.\n"
+updated_at: "2026-12-07 19:52"

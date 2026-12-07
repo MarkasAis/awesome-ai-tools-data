@@ -1,0 +1,13 @@
+name: "ttsMP3.com"
+description: "ttsMP3 turns text into speech using 74 Amazon Polly voices across 41 languages and accents, with MP3 downloads and no account needed. Commercial use is allowed."
+source_url: "https://ttsmp3.com/"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/ttsmp3.com.ico"
+markdown: "## Overview\n\nttsMP3 turns text into speech using 74 Amazon Polly voices across 41 languages and accents, with MP3 downloads and no account needed. Commercial use is allowed.\n\n## Links\n\n- Website: <https://ttsmp3.com/>\n\nListed under Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

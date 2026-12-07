@@ -1,0 +1,12 @@
+name: "Mangaka.app"
+description: "Converts a written script into finished manga pages, aimed at both hobbyists and professional comic creators."
+source_url: "https://mangaka.app/"
+featured: false
+category:
+  - "anime-comics"
+  - "illustration"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/mangaka.app.ico"
+markdown: "## Overview\n\nConverts a written script into finished manga pages, aimed at both hobbyists and professional comic creators.\n\n## Links\n\n- Website: <https://mangaka.app/>\n\nListed under Anime & Comics, Illustration Generators.\n"
+updated_at: "2026-12-07 19:52"

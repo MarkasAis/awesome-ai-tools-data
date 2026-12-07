@@ -1,0 +1,11 @@
+name: "GenRank"
+description: "GenRank provides timeline visualization and competitor benchmarking for AI visibility trends. It helps track how brands perform across AI search platforms over time."
+source_url: "https://genrank.io/"
+featured: false
+category:
+  - "ai-search-visibility"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/genrank.io.ico"
+markdown: "## Overview\r\n\r\nGenRank is an AI visibility tracking platform focused on timeline visualization and competitor benchmarking.\r\n\r\n## Features\r\n\r\n- Timeline visualization of AI visibility trends\r\n- Competitor benchmarking across AI search platforms\r\n\r\n## Pricing\r\n\r\nPaid platform.\n"
+updated_at: "2026-12-07 19:52"

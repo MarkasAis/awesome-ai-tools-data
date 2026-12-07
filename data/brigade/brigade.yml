@@ -1,0 +1,15 @@
+name: "Brigade"
+description: "Brigade is a local-first CLI that holds a single reviewed copy of the tools, skills and memory that coding agents share via MCP, then writes it into every tool's own configuration."
+source_url: "https://github.com/escoffier-labs/brigadestack"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "cli"
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nBrigade is a local-first CLI that holds a single reviewed copy of the tools, skills and memory that coding agents share via MCP, then writes it into every tool's own configuration.\n\n## Links\n\n- Repository: <https://github.com/escoffier-labs/brigadestack>\n\nLicense: MIT.\n\nListed under Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "CocoIndex Code"
+description: "This lightweight embedded CLI and MCP server builds a syntax-tree index of your code and returns compact snippets, so a coding agent spends less of its context window on search results."
+source_url: "https://github.com/cocoindex-io/cocoindex-code"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThis lightweight embedded CLI and MCP server builds a syntax-tree index of your code and returns compact snippets, so a coding agent spends less of its context window on search results.\n\n## Links\n\n- Repository: <https://github.com/cocoindex-io/cocoindex-code>\n\nLicense: Apache-2.0.\n\nListed under Developer Tools, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

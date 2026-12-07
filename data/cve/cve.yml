@@ -1,0 +1,11 @@
+name: "CVE"
+description: "CVE (Common Vulnerabilities and Exposures) is a list of publicly disclosed cybersecurity vulnerabilities, including those affecting AI and ML systems."
+source_url: "https://www.cve.org/"
+featured: false
+category:
+  - "ai-security"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/cve.org.ico"
+markdown: "## Overview\r\n\r\nCVE (Common Vulnerabilities and Exposures) is a list of publicly disclosed cybersecurity vulnerabilities, including those affecting AI and ML systems.\r\n\r\n## Features\r\n\r\n- Publicly disclosed vulnerability catalog\r\n- Cybersecurity vulnerability tracking\r\n- AI and ML system vulnerability coverage\r\n\r\n## Pricing\r\n\r\nFree access.\n"
+updated_at: "2026-12-07 19:52"

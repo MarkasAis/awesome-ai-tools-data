@@ -1,0 +1,13 @@
+name: "Peridot"
+description: "Peridot is an augmented reality game from Niantic where players raise unique AI-driven pets called Dots, encouraging walking and outdoor play."
+source_url: "https://playperidot.com/"
+featured: false
+category:
+  - "games-game-dev"
+  - "characters-companions"
+tags:
+  - "mobile-app"
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/playperidot.com.ico"
+markdown: "## Overview\n\nPeridot is an augmented reality game from Niantic where players raise unique AI-driven pets called Dots, encouraging walking and outdoor play.\n\n## Links\n\n- Website: <https://playperidot.com/>\n\nListed under Games & Game Development, Characters & Companions.\n"
+updated_at: "2026-12-07 19:52"

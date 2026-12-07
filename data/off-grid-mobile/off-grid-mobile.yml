@@ -1,0 +1,16 @@
+name: "off-grid-mobile"
+description: "off-grid-mobile is an open-source React Native app that runs language, vision, speech-to-text and image models on a phone or Mac without internet, needing no account or API key."
+source_url: "https://github.com/off-grid-ai/OGAM"
+featured: false
+category:
+  - "local-ai"
+  - "ai-chatbots"
+tags:
+  - "open-source"
+  - "mobile-app"
+  - "local"
+  - "privacy-focused"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\noff-grid-mobile is an open-source React Native app that runs language, vision, speech-to-text and image models on a phone or Mac without internet, needing no account or API key.\n\n## Links\n\n- Repository: <https://github.com/off-grid-ai/OGAM>\n\nLicense: MIT.\n\nListed under Local AI, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

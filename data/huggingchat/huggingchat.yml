@@ -1,0 +1,14 @@
+name: "HuggingChat"
+description: "HuggingChat is a free chat interface from Hugging Face for talking to open-source AI models."
+source_url: "https://huggingface.co/chat"
+featured: false
+category:
+  - "ai-chatbots"
+  - "open-source-models"
+tags:
+  - "open-source"
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nHuggingChat is a free chat interface from Hugging Face for talking to open-source AI models.\n\n## Links\n\n- Website: <https://huggingface.co/chat>\n\nListed under AI Chatbots, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "OpenAPI3 Designer"
+description: "Visually create Open API 3 definitions for free."
+source_url: "https://api-designer.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/api-designer.com.ico"
+markdown: "## Overview\r\n\r\nOpenAPI3 Designer is a visual tool for creating OpenAPI 3 definitions.\r\n\r\n## Features\r\n\r\n- Visually create Open API 3 definitions\r\n- Free to use\r\n\r\n## Pricing\r\n\r\nFree.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "ZoomMate"
+description: "ZoomMate is an agentic AI teammate within Zoom that studies your conversations and acts on them, helping with meeting preparation, notes and calendar planning."
+source_url: "https://www.zoom.com/en/products/ai-assistant"
+featured: false
+category:
+  - "meeting-assistants"
+  - "personal-assistants"
+  - "calendar-scheduling"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/zoom.com.ico"
+markdown: "## Overview\n\nZoomMate is an agentic AI teammate within Zoom that studies your conversations and acts on them, helping with meeting preparation, notes and calendar planning.\n\n## Links\n\n- Website: <https://www.zoom.com/en/products/ai-assistant>\n\nListed under Meeting Assistants, Personal Assistants, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

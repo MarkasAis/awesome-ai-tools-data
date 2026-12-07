@@ -1,0 +1,12 @@
+name: "Outpaint"
+description: "Outpaint extends any video to a new aspect ratio such as vertical, square, IMAX, dome or 360 degrees while keeping the original footage untouched."
+source_url: "https://outpaint.com/"
+featured: false
+category:
+  - "video-to-video"
+  - "video-editors"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/outpaint.com.ico"
+markdown: "## Overview\n\nOutpaint extends any video to a new aspect ratio such as vertical, square, IMAX, dome or 360 degrees while keeping the original footage untouched.\n\n## Links\n\n- Website: <https://outpaint.com/>\n\nListed under Video to Video, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

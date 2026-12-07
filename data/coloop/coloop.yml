@@ -1,0 +1,14 @@
+name: "CoLoop"
+description: "Researchers record, transcribe, translate and analyze qualitative material such as interviews, and synthesize it into insights faster."
+source_url: "https://coloop.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "transcription"
+  - "data-analysis"
+tags:
+  - "multilingual"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/coloop.ai.ico"
+markdown: "## Overview\n\nResearchers record, transcribe, translate and analyze qualitative material such as interviews, and synthesize it into insights faster.\n\n## Links\n\n- Website: <https://coloop.ai/>\n\nListed under Research Tools, Transcription, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

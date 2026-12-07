@@ -1,0 +1,14 @@
+name: "Lanta AI"
+description: "Lanta AI makes videos from images, prompts or existing clips, for social posts, ads, stories and music videos, and offers a free online tier."
+source_url: "https://lantaai.com/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+  - "image-to-video"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/lantaai.com.ico"
+markdown: "## Overview\n\nLanta AI makes videos from images, prompts or existing clips, for social posts, ads, stories and music videos, and offers a free online tier.\n\n## Links\n\n- Website: <https://lantaai.com/>\n\nListed under AI Video Generators, Text to Video, Image to Video.\n"
+updated_at: "2026-12-07 19:52"

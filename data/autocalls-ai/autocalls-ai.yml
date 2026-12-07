@@ -1,0 +1,14 @@
+name: "Autocalls AI"
+description: "Autocalls puts AI voice agents on the phone to place and receive calls independently, using ElevenLabs voices, over 300 integrations and white-label branding."
+source_url: "https://autocalls.ai/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+  - "lead-generation"
+tags:
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/autocalls.ai.ico"
+markdown: "## Overview\n\nAutocalls puts AI voice agents on the phone to place and receive calls independently, using ElevenLabs voices, over 300 integrations and white-label branding.\n\n## Links\n\n- Website: <https://autocalls.ai/>\n\nListed under Voice Assistants & Voice Agents, Customer Support, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

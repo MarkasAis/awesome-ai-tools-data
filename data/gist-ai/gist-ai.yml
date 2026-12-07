@@ -1,0 +1,14 @@
+name: "Gist AI"
+description: "Gist AI is a no-cost Chrome add-on powered by ChatGPT that condenses web pages, YouTube videos and PDFs, whether online or stored locally."
+source_url: "https://gistai.tech/"
+featured: false
+category:
+  - "summarizers"
+  - "browser-assistants"
+tags:
+  - "browser-extension"
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/gistai.tech.ico"
+markdown: "## Overview\n\nGist AI is a no-cost Chrome add-on powered by ChatGPT that condenses web pages, YouTube videos and PDFs, whether online or stored locally.\n\n## Links\n\n- Website: <https://gistai.tech/>\n\nListed under Summarizers, Browser Assistants & Extensions.\n"
+updated_at: "2026-12-07 19:52"

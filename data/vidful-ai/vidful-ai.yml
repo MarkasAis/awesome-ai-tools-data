@@ -1,0 +1,14 @@
+name: "Vidful.ai"
+description: "Vidful.ai makes short videos from text prompts or still images in the browser, running on third-party video models such as Kling and Luma Dream Machine."
+source_url: "https://vidful.ai/"
+featured: false
+category:
+  - "text-to-video"
+  - "image-to-video"
+  - "video-generators"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/vidful.ai.ico"
+markdown: "## Overview\n\nVidful.ai makes short videos from text prompts or still images in the browser, running on third-party video models such as Kling and Luma Dream Machine.\n\n## Links\n\n- Website: <https://vidful.ai/>\n\nListed under Text to Video, Image to Video, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

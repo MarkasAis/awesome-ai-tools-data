@@ -1,0 +1,13 @@
+name: "Slashy"
+description: "Slashy writes email responses in your own voice, books meetings and takes care of follow-ups, and connects to apps such as Gmail, Slack and Notion."
+source_url: "https://slashy.com/"
+featured: false
+category:
+  - "email-assistants"
+  - "workflow-automation"
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/slashy.com.ico"
+markdown: "## Overview\n\nSlashy writes email responses in your own voice, books meetings and takes care of follow-ups, and connects to apps such as Gmail, Slack and Notion.\n\n## Links\n\n- Website: <https://slashy.com/>\n\nListed under Email Assistants, Workflow Automation, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

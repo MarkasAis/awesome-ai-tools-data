@@ -1,0 +1,12 @@
+name: "OpenWork"
+description: "Desktop workspace for using and sharing agent workflows across"
+source_url: "https://github.com/different-ai/openwork"
+featured: false
+category:
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nOpenWork is a desktop workspace for using and sharing agent workflows across files and connected services.\r\n\r\n## Features\r\n\r\n- Agent workflow usage and sharing\r\n- File integration\r\n- Connected service integration\r\n- Desktop workspace environment\r\n\r\n## Deployment\r\n\r\n- Local desktop\r\n- Organization-managed\r\n\r\n## License\r\n\r\nMixed, open-source and separately licensed portions\n"
+updated_at: "2026-12-07 19:52"

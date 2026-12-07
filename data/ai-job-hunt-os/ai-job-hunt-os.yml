@@ -1,0 +1,14 @@
+name: "AI Job Hunt OS"
+description: "Six Claude skills for job seekers: decode job postings, research employers, tailor resumes, draft outreach, practice interviews and prepare offer negotiations."
+source_url: "https://github.com/landedjobs/ai-job-hunt-os"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+  - "interview-prep"
+tags:
+  - "open-source"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSix Claude skills for job seekers: decode job postings, research employers, tailor resumes, draft outreach, practice interviews and prepare offer negotiations.\n\n## Links\n\n- Repository: <https://github.com/landedjobs/ai-job-hunt-os>\n\nLicense: MIT.\n\nListed under Job Search, Resumes & Cover Letters, Interview Prep.\n"
+updated_at: "2026-12-07 19:52"

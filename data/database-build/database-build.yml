@@ -1,0 +1,12 @@
+name: "database.build"
+description: "database.build is a Postgres sandbox that runs in your browser with AI assistance for building and querying databases."
+source_url: "https://database.build/"
+featured: false
+category:
+  - "sql-database"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/database.build.ico"
+markdown: "## Overview\n\ndatabase.build is a Postgres sandbox that runs in your browser with AI assistance for building and querying databases.\n\n## Links\n\n- Website: <https://database.build/>\n\nListed under SQL & Database Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

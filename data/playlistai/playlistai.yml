@@ -1,0 +1,13 @@
+name: "PlaylistAI"
+description: "PlaylistAI creates a playlist from the mood or moment you describe. It is free, supporting Apple Music and Spotify on iPhone, and Spotify within ChatGPT."
+source_url: "https://playlistai.app/"
+featured: false
+category:
+  - "music-generators"
+tags:
+  - "free-plan"
+  - "mobile-app"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/playlistai.app.ico"
+markdown: "## Overview\n\nPlaylistAI creates a playlist from the mood or moment you describe. It is free, supporting Apple Music and Spotify on iPhone, and Spotify within ChatGPT.\n\n## Links\n\n- Website: <https://playlistai.app/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

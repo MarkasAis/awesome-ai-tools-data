@@ -1,0 +1,11 @@
+name: "Aurora PostgreSQL-Compatible"
+description: "An AWS database service compatible with PostgreSQL, identified as a great choice for vector database needs."
+source_url: "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraPostgreSQLReleaseNotes/AuroraPostgreSQL.Updates.html"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.aws.amazon.com.ico"
+markdown: "### Aurora PostgreSQL-Compatible\r\n\r\nAurora PostgreSQL-Compatible is an AWS database service that provides updates and compatibility with various PostgreSQL engine versions. This includes information on available versions, extensions, and release policies.\r\n\r\n#### Supported PostgreSQL Versions\r\n\r\nAurora PostgreSQL supports a range of PostgreSQL versions, including:\r\n*   PostgreSQL 17\r\n*   PostgreSQL 16\r\n*   PostgreSQL 15\r\n*   PostgreSQL 14\r\n*   PostgreSQL 13\r\n*   PostgreSQL 12\r\n*   PostgreSQL 11\r\n*   PostgreSQL 10 (Deprecated)\r\n*   PostgreSQL 9.6 (Deprecated)\r\n\r\n#### Features\r\n\r\n**PostgreSQL 17.4.2 (Critical Priority Enhancements):**\r\n*   Fixed stuck scaling for serverless DB instances with ZeroETL enabled.\r\n*   Fixed an issue that could cause the database to become unresponsive when performing actions with Aurora storage.\r\n\r\n**PostgreSQL 17.4 (New Features):**\r\n*   **Aurora Optimized Reads:** Enables users to resize the allocated space for Optimized Reads-enabled temporary objects on Aurora I/O-Optimized clusters using the dynamic parameter `aurora_temp_space_size`.\r\n*   **Subquery Transformation:** Added support for converting correlated subqueries into derived tables to improve execution efficiency.\r\n\r\n#### Availability\r\n\r\nUsers can determine which Aurora PostgreSQL DB engine versions are available in an AWS Region by using the `describe-db-engine-versions` AWS CLI command.\n"
+updated_at: "2026-12-07 19:52"

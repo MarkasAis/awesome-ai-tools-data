@@ -1,0 +1,12 @@
+name: "Glaze"
+description: "A tool from the University of Chicago that protects artists' styles from being mimicked by AI image generation models by adding perturbations to artwork."
+source_url: "https://glaze.cs.uchicago.edu/"
+featured: false
+category:
+  - "ai-security"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/glaze.cs.uchicago.edu.ico"
+markdown: "## Overview\r\n\r\nGlaze is a tool from the University of Chicago that protects artists' styles from AI image generation models.\r\n\r\n## Features\r\n\r\n- Style protection\r\n- Artwork perturbation\r\n- AI mimicry prevention\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

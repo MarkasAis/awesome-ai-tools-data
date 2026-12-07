@@ -1,0 +1,12 @@
+name: "Acely"
+description: "Acely is a SAT and ACT prep trainer that builds a personalized study plan and offers thousands of questions and dozens of practice tests."
+source_url: "https://acely.com/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/acely.com.ico"
+markdown: "## Overview\n\nAcely is a SAT and ACT prep trainer that builds a personalized study plan and offers thousands of questions and dozens of practice tests.\n\n## Links\n\n- Website: <https://acely.com/>\n\nListed under Quizzes & Flashcards, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

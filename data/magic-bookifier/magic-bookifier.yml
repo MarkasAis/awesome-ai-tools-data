@@ -1,0 +1,13 @@
+name: "Magic Bookifier"
+description: "Magic Bookifier turns audio recordings and text into structured ebooks and books with little manual work."
+source_url: "https://magicbookifier.ai/"
+featured: false
+category:
+  - "creative-writing"
+  - "content-generators"
+  - "transcription"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/magicbookifier.ai.ico"
+markdown: "## Overview\n\nMagic Bookifier turns audio recordings and text into structured ebooks and books with little manual work.\n\n## Links\n\n- Website: <https://magicbookifier.ai/>\n\nListed under Story & Book Writing, Content Generators, Transcription.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Promptmetheus"
+description: "Promptmetheus is an IDE for writing prompts, where developers compose, test and refine them for LLM apps and agents across more than 100 models, with versioning and automatic evaluations."
+source_url: "https://promptmetheus.com/"
+featured: false
+category:
+  - "prompt-tools"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/promptmetheus.com.ico"
+markdown: "## Overview\n\nPromptmetheus is an IDE for writing prompts, where developers compose, test and refine them for LLM apps and agents across more than 100 models, with versioning and automatic evaluations.\n\n## Links\n\n- Website: <https://promptmetheus.com/>\n\nListed under Prompt Tools, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

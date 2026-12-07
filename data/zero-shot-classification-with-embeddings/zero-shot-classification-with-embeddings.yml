@@ -1,0 +1,11 @@
+name: "Zero-Shot Classification with Embeddings"
+description: "Using vector embeddings to classify items into categories without training data for those specific categories. Leverages semantic similarity between text and category descriptions for instant classification."
+source_url: "https://huggingface.co/tasks/zero-shot-classification"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nZero-shot classification uses embeddings to categorize items without category-specific training examples. Works by computing similarity between item and category descriptions.\r\n\r\n## How It Works\r\n\r\n1. Embed category descriptions\r\n2. Embed item to classify\r\n3. Find most similar category\r\n4. Return classification\r\n\r\n## Example\r\n\r\n```python\r\ncategories = [\r\n    \"product complaint\",\r\n    \"shipping inquiry\",\r\n    \"billing question\"\r\n]\r\n\r\n# Embed categories\r\ncat_embeddings = [model.encode(c) for c in categories]\r\n\r\n# Classify new message\r\nmessage = \"Where is my package?\"\r\nmsg_embedding = model.encode(message)\r\n\r\n# Find closest category\r\nsimilarities = [cosine_similarity(msg_embedding, c) for c in cat_embeddings]\r\ncategory = categories[np.argmax(similarities)]  # \"shipping inquiry\"\r\n```\r\n\r\n## Advantages\r\n\r\n- No training data needed\r\n- Instant deployment\r\n- Easy to add new categories\r\n- Works across domains\r\n\r\n## Use Cases\r\n\r\n- Customer support routing\r\n- Content moderation\r\n- Document classification\r\n- Intent detection\r\n- Product categorization\r\n\r\n## Pricing\r\n\r\nDepends on embedding model used.\n"
+updated_at: "2026-12-07 19:52"

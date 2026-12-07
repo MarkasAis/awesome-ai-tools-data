@@ -1,0 +1,15 @@
+name: "AIQuotaBar"
+description: "AIQuotaBar sits in the macOS menu bar and displays how much of your Copilot, Cursor, ChatGPT and Claude allowance is left, with countdowns and pace warnings, and needs no API keys."
+source_url: "https://github.com/yagcioglutoprak/AIQuotaBar"
+featured: false
+category:
+  - "llmops-observability"
+  - "productivity-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAIQuotaBar sits in the macOS menu bar and displays how much of your Copilot, Cursor, ChatGPT and Claude allowance is left, with countdowns and pace warnings, and needs no API keys.\n\n## Links\n\n- Repository: <https://github.com/yagcioglutoprak/AIQuotaBar>\n\nLicense: MIT.\n\nListed under LLM Ops & Evaluation, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

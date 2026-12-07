@@ -1,0 +1,11 @@
+name: "USD Code NIM"
+description: "NVIDIA NIM microservice that answers OpenUSD questions and automatically generates OpenUSD-Python code from text prompts for 3D workflow automation."
+source_url: "https://nvidianews.nvidia.com/news/nvidia-announces-generative-ai-models-and-nim-microservices-for-openusd"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/nvidianews.nvidia.com.ico"
+markdown: "## Overview\r\n\r\nUSD Code NIM is an NVIDIA NIM microservice announced in January 2026 that answers general knowledge OpenUSD questions and automatically generates OpenUSD-Python code based on text prompts.\r\n\r\n## Capabilities\r\n\r\n- Answers OpenUSD technical questions\r\n- Generates OpenUSD Python code from natural language\r\n- Assists with 3D workflow automation\r\n- Integrates with digital twin development pipelines\r\n\r\n## Use Cases\r\n\r\n- Accelerating 3D asset creation\r\n- Automating OpenUSD workflows\r\n- Digital twin development\r\n- Industrial metaverse applications\r\n- 3D content generation\r\n\r\n## Technical Details\r\n\r\nThe microservice is optimized for NVIDIA GPUs and provides:\r\n- Low-latency inference\r\n- High-quality code generation\r\n- OpenUSD best practices\r\n- Integration with NVIDIA Omniverse\r\n\r\n## Industry Adoption\r\n\r\nFoxconn and other manufacturing leaders are using NVIDIA's USD-focused NIM microservices for factory digital twins and operational optimization.\r\n\r\n## Pricing\r\n\r\nEnterprise licensing through NVIDIA NIM.\n"
+updated_at: "2026-12-07 19:52"

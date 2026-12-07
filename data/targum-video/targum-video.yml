@@ -1,0 +1,13 @@
+name: "Targum Video"
+description: "Targum Video translates videos between languages in seconds with AI, supporting more than 99 languages and sharing straight to social media."
+source_url: "https://targum.video/"
+featured: false
+category:
+  - "video-translation-dubbing"
+  - "captions-subtitles"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/targum.video.ico"
+markdown: "## Overview\n\nTargum Video translates videos between languages in seconds with AI, supporting more than 99 languages and sharing straight to social media.\n\n## Links\n\n- Website: <https://targum.video/>\n\nListed under Video Translation & Dubbing, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

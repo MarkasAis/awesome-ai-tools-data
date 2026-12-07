@@ -1,0 +1,12 @@
+name: "Fo by Wajo"
+description: "Fo is an AI assistant that phones businesses, books services, chases refunds and pays bills for you, checking with you before spending anything."
+source_url: "https://wajo.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "calendar-scheduling"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/wajo.ai.ico"
+markdown: "## Overview\n\nFo is an AI assistant that phones businesses, books services, chases refunds and pays bills for you, checking with you before spending anything.\n\n## Links\n\n- Website: <https://wajo.ai/>\n\nListed under Personal Assistants, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

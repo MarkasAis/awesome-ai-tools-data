@@ -1,0 +1,11 @@
+name: "Milvus Connectors"
+description: "Milvus Connectors, such as the Spark-Milvus Connector, enable seamless integration of Milvus vector databases with third-party tools like Apache Spark for machine learning and data processing workflows."
+source_url: "https://github.com/zilliztech/spark-milvus"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Milvus Connectors\r\n\r\nMilvus Connectors, such as the Spark-Milvus Connector, enable integration between Milvus vector databases and third-party tools like Apache Spark for enhanced machine learning and data processing workflows.\r\n\r\n**Source:** [https://github.com/zilliztech/spark-milvus](https://github.com/zilliztech/spark-milvus)\r\n\r\n## Features\r\n- **Seamless Integration:** Connects Apache Spark with Milvus, combining Spark's data processing with Milvus's vector storage and query capabilities.\r\n- **Data Formats:**\r\n  - `milvus`: Write Spark DataFrame data into Milvus collections, with automatic collection creation based on the DataFrame schema.\r\n  - `milvusbinlog`: Read Milvus's built-in binlog data (parquet-based, not compatible with standard parquet readers).\r\n  - `mjson`: Generates JSON data in the format required by Milvus's bulk insert feature, improving write performance.\r\n- **Milvus Options:** Configurable connection and management options for Milvus within Spark jobs.\r\n- **MilvusUtils (Scala):** Utility functions to simplify code, including:\r\n  - `readMilvusCollection`: Loads an entire Milvus collection into a Spark DataFrame by wrapping necessary SDK calls and logic.\r\n  - `bulkInsertFromSpark`: Imports Spark output files into Milvus using bulk insert operations.\r\n- **Multi-language Support:** Examples and utilities are available for both Python and Scala.\r\n- **Databricks Integration:** Demos and usage examples for Databricks notebooks.\r\n- **Open Source:** Licensed under the Apache License 2.0.\r\n\r\n## Pricing\r\n- The Spark-Milvus Connector is open source and free to use under the Apache License 2.0.\r\n\r\n## Category\r\n- Data Integration & Migration\r\n\r\n## Tags\r\n- milvus, integration, machine-learning, apache-spark\n"
+updated_at: "2026-12-07 19:52"

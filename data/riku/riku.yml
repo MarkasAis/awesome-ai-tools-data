@@ -1,0 +1,13 @@
+name: "Riku"
+description: "Riku lets you upload your own documents, such as a pricing sheet or training material, and publishes a chatbot from them that handles questions from customers or students."
+source_url: "https://riku.ai/"
+featured: false
+category:
+  - "chatbot-builders"
+  - "knowledge-management"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/riku.ai.ico"
+markdown: "## Overview\n\nRiku lets you upload your own documents, such as a pricing sheet or training material, and publishes a chatbot from them that handles questions from customers or students.\n\n## Links\n\n- Website: <https://riku.ai/>\n\nListed under Chatbot Builders, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Levity"
+description: "Levity is a hub for building AI automations in logistics operations, covering data entry, rate lookups and drafted email replies without leaving the inbox."
+source_url: "https://levity.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "email-assistants"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/levity.ai.ico"
+markdown: "## Overview\n\nLevity is a hub for building AI automations in logistics operations, covering data entry, rate lookups and drafted email replies without leaving the inbox.\n\n## Links\n\n- Website: <https://levity.ai/>\n\nListed under Workflow Automation, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

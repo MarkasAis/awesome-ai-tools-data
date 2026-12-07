@@ -1,0 +1,13 @@
+name: "Pen2txt"
+description: "Pen2txt reads handwritten notes and converts them into searchable, editable digital text, using OCR combined with AI, for students and professionals."
+source_url: "https://pen2txt.com/"
+featured: false
+category:
+  - "ocr"
+  - "note-taking"
+  - "document-extraction"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/pen2txt.com.ico"
+markdown: "## Overview\n\nPen2txt reads handwritten notes and converts them into searchable, editable digital text, using OCR combined with AI, for students and professionals.\n\n## Links\n\n- Website: <https://pen2txt.com/>\n\nListed under OCR, Notes, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

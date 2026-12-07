@@ -1,0 +1,14 @@
+name: "Perchance"
+description: "Perchance lets people build, publish and use random generators for names, stories and ideas, a help against creative blocks."
+source_url: "https://perchance.org/"
+featured: false
+category:
+  - "fun-tools"
+  - "creative-writing"
+  - "content-generators"
+tags:
+  - "open-source"
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/perchance.org.ico"
+markdown: "## Overview\n\nPerchance lets people build, publish and use random generators for names, stories and ideas, a help against creative blocks.\n\n## Links\n\n- Website: <https://perchance.org/>\n\nListed under Fun Tools, Story & Book Writing, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "ExtendImage AI"
+description: "ExtendImage AI widens a picture past its borders by generating matching new content while keeping the original quality."
+source_url: "https://extendimage.ai/"
+featured: false
+category:
+  - "photo-editors"
+  - "image-to-image"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/extendimage.ai.ico"
+markdown: "## Overview\n\nExtendImage AI widens a picture past its borders by generating matching new content while keeping the original quality.\n\n## Links\n\n- Website: <https://extendimage.ai/>\n\nListed under AI Photo Editors, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

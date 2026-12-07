@@ -1,0 +1,11 @@
+name: "Opper"
+description: "Hosted gateway and router for 700+ models through one EU-hosted, OpenAI-compatible API, with automatic failover, spend limits, model allowlists, zero data retention, and ISO 27001 certification. Proprietary commercial product."
+source_url: "https://opper.ai/"
+featured: false
+category:
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/opper.ai.ico"
+markdown: "## Overview\r\n\r\nOpper is a hosted gateway and router for 700+ models through one EU-hosted, OpenAI-compatible API, with automatic failover, spend limits, model allowlists, zero data retention, and ISO 27001 certification.\r\n\r\n## Features\r\n\r\n- 700+ models\r\n- EU-hosted\r\n- OpenAI-compatible API\r\n- Automatic failover\r\n- Spend limits\r\n- Model allowlists\r\n- Zero data retention\r\n- ISO 27001 certification\r\n\r\n## Pricing Model\r\n\r\nCommercial pricing.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://opper.ai\n"
+updated_at: "2026-12-07 19:52"

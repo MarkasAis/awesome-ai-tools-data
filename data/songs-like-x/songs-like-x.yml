@@ -1,0 +1,12 @@
+name: "Songs Like X"
+description: "Songs Like X is an AI tool for building Spotify playlists from songs you already like."
+source_url: "https://songslikex.com/plans"
+featured: false
+category:
+  - "music-generators"
+  - "fun-tools"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/songslikex.com.ico"
+markdown: "## Overview\n\nSongs Like X is an AI tool for building Spotify playlists from songs you already like.\n\n## Links\n\n- Website: <https://songslikex.com/plans>\n\nListed under Music Generators, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

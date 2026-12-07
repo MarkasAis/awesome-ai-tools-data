@@ -1,0 +1,13 @@
+name: "Mocko.dev"
+description: "Proxy your API, choose which endpoints to mock in the cloud and inspect traffic, for free. Speed up your development and integration tests."
+source_url: "https://mocko.dev/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/mocko.dev.ico"
+markdown: "## Overview\r\n\r\nMocko.dev is a tool for proxying APIs and mocking endpoints in the cloud.\r\n\r\n## Features\r\n\r\n- Proxy your API\r\n- Choose which endpoints to mock in the cloud\r\n- Inspect traffic\r\n- Free for development and integration tests\r\n\r\n## Pricing\r\n\r\nFree.\n"
+updated_at: "2026-12-07 19:52"

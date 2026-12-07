@@ -1,0 +1,13 @@
+name: "GPT-Code UI"
+description: "GPT-Code UI is an open-source take on ChatGPT's code interpreter, letting you ask in chat for code that is run for you."
+source_url: "https://github.com/ricklamers/gpt-code-ui"
+featured: false
+category:
+  - "code-assistants"
+  - "data-analysis"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGPT-Code UI is an open-source take on ChatGPT's code interpreter, letting you ask in chat for code that is run for you.\n\n## Links\n\n- Repository: <https://github.com/ricklamers/gpt-code-ui>\n\nLicense: MIT.\n\nListed under Code Assistants, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

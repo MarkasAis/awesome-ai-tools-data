@@ -1,0 +1,15 @@
+name: "Swytchcode"
+description: "Layer between agents and production APIs that supplies missing implementation knowledge and enforces policy on each action, through one CLI covering 2000+ APIs."
+source_url: "https://swytchcode.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-infrastructure"
+  - "api-docs"
+tags:
+  - "cli"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/swytchcode.com.ico"
+markdown: "## Overview\n\nLayer between agents and production APIs that supplies missing implementation knowledge and enforces policy on each action, through one CLI covering 2000+ APIs.\n\n## Links\n\n- Website: <https://swytchcode.com/>\n\nListed under Developer Tools, Agent Infrastructure, API Design & Documentation.\n"
+updated_at: "2026-12-07 19:52"

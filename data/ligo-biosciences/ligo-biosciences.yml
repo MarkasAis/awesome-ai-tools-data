@@ -1,0 +1,12 @@
+name: "Ligo Biosciences"
+description: "Ligo Biosciences applies AI to protein design, building new enzymes meant to make chemical manufacturing cleaner and more efficient, and publishes its research notes."
+source_url: "https://ligo.bio/"
+featured: false
+category:
+  - "research-tools"
+  - "health-medicine"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/ligo.bio.ico"
+markdown: "## Overview\n\nLigo Biosciences applies AI to protein design, building new enzymes meant to make chemical manufacturing cleaner and more efficient, and publishes its research notes.\n\n## Links\n\n- Website: <https://ligo.bio/>\n\nListed under Research Tools, Health & Medicine.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "stable-diffusion-wip"
+description: "A development branch of Stable Diffusion focused on inpainting, runnable through Replicate's API."
+source_url: "https://replicate.com/andreasjansson/stable-diffusion-wip"
+featured: false
+category:
+  - "photo-editors"
+  - "text-to-image"
+tags:
+  - "api"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/replicate.com.ico"
+markdown: "## Overview\n\nA development branch of Stable Diffusion focused on inpainting, runnable through Replicate's API.\n\n## Links\n\n- Website: <https://replicate.com/andreasjansson/stable-diffusion-wip>\n\nListed under AI Photo Editors, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

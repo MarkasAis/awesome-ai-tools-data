@@ -1,0 +1,14 @@
+name: "Celebrity Look Alike"
+description: "Celebrity Look Alike compares a user's face against celebrities across many facial features, and runs in the browser so photos stay on the device."
+source_url: "https://celeblookalike.org/"
+featured: false
+category:
+  - "image-recognition"
+  - "fun-tools"
+tags:
+  - "privacy-focused"
+  - "local"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/celeblookalike.org.ico"
+markdown: "## Overview\n\nCelebrity Look Alike compares a user's face against celebrities across many facial features, and runs in the browser so photos stay on the device.\n\n## Links\n\n- Website: <https://celeblookalike.org/>\n\nListed under Image Recognition & Vision, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

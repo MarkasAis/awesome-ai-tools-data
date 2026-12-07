@@ -1,0 +1,12 @@
+name: "DeepSeek-V3.2 / DeepSeek-R1"
+description: "DeepSeek’s open source LLM family includes two complementary"
+source_url: "https://github.com/deepseek-ai"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nDeepSeek’s open source LLM family includes two complementary approaches: DeepSeek-V3 as a high-performance general-purpose model and DeepSeek-R1 as a reasoning-focused model.\r\n\r\n## Features\r\n\r\n- Mixture-of-experts architecture: Uses large total parameters with selective activation (e.g., 671B total, 37B active) to improve efficiency and scalability\r\n- Reinforcement learning-driven reasoning: DeepSeek-R1 develops advanced reasoning behaviors such as chain-of-thought, self-reflection, and verification through RL\r\n- Multi-stage training pipeline: Combines pretraining, supervised fine-tuning, and reinforcement learning to improve both general and reasoning capabilities\r\n- Distillation into smaller models: Transfers reasoning capabilities from large models into smaller, more efficient variants\r\n- Extended context support: Handles long inputs with context windows up to 128K tokens\r\n- Efficient training and inference design: Includes innovations such as multi-token prediction and optimized training strategies to reduce compute cost\r\n\r\n## Pricing\r\n\r\nFree and open-source under the Apache 2.0 license.\n"
+updated_at: "2026-12-07 19:52"

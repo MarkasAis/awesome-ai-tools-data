@@ -1,0 +1,13 @@
+name: "Podwise AI"
+description: "Podwise converts podcast episodes into digests, transcripts, mind maps and takeaways to revisit later, and syncs with note-taking apps."
+source_url: "https://podwise.ai/"
+featured: false
+category:
+  - "summarizers"
+  - "transcription"
+  - "knowledge-management"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/podwise.ai.ico"
+markdown: "## Overview\n\nPodwise converts podcast episodes into digests, transcripts, mind maps and takeaways to revisit later, and syncs with note-taking apps.\n\n## Links\n\n- Website: <https://podwise.ai/>\n\nListed under Summarizers, Transcription, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

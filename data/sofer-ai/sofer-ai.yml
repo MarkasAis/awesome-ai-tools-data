@@ -1,0 +1,14 @@
+name: "Sofer.AI"
+description: "Sofer.AI makes recordings of Torah classes searchable and editable, handling English mixed with Hebrew, with playback synced to each word, topic summaries, scanning of text, and translation."
+source_url: "https://sofer.ai/"
+featured: false
+category:
+  - "transcription"
+  - "religion-spirituality"
+  - "ocr"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/sofer.ai.ico"
+markdown: "## Overview\n\nSofer.AI makes recordings of Torah classes searchable and editable, handling English mixed with Hebrew, with playback synced to each word, topic summaries, scanning of text, and translation.\n\n## Links\n\n- Website: <https://sofer.ai/>\n\nListed under Transcription, Religion & Spirituality, OCR.\n"
+updated_at: "2026-12-07 19:52"

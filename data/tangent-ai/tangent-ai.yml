@@ -1,0 +1,13 @@
+name: "Tangent AI"
+description: "Tangent AI provides agents for beauty brands that analyze selfies, capture emails and recommend products, syncing the results with common CRMs."
+source_url: "https://tangent.ai/"
+featured: false
+category:
+  - "ecommerce"
+  - "crm"
+  - "image-recognition"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/tangent.ai.ico"
+markdown: "## Overview\n\nTangent AI provides agents for beauty brands that analyze selfies, capture emails and recommend products, syncing the results with common CRMs.\n\n## Links\n\n- Website: <https://tangent.ai/>\n\nListed under E-commerce, CRM, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

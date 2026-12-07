@@ -1,0 +1,14 @@
+name: "codesight"
+description: "codesight generates a compact picture of your codebase as context for AI tools like Claude Code, Cursor, Copilot and Codex, so conversations use fewer tokens."
+source_url: "https://github.com/Houseofmvps/codesight"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ncodesight generates a compact picture of your codebase as context for AI tools like Claude Code, Cursor, Copilot and Codex, so conversations use fewer tokens.\n\n## Links\n\n- Repository: <https://github.com/Houseofmvps/codesight>\n\nLicense: MIT.\n\nListed under Developer Tools, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

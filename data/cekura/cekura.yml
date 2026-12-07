@@ -1,0 +1,13 @@
+name: "Cekura"
+description: "Cekura tests voice agents before launch, monitors live calls and compares voice models, with evaluations, benchmarks and reinforcement learning environments."
+source_url: "https://cekura.ai/"
+featured: false
+category:
+  - "llmops-observability"
+  - "testing-qa"
+  - "voice-assistants"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cekura.ai.ico"
+markdown: "## Overview\n\nCekura tests voice agents before launch, monitors live calls and compares voice models, with evaluations, benchmarks and reinforcement learning environments.\n\n## Links\n\n- Website: <https://cekura.ai/>\n\nListed under LLM Ops & Evaluation, Testing & QA, Voice Assistants & Voice Agents.\n"
+updated_at: "2026-12-07 19:52"

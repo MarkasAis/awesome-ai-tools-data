@@ -1,0 +1,12 @@
+name: "BenchGen"
+description: "BenchGen evaluates AI agents in interactive environments, scoring accuracy of tool calls, how often goals are reached and skill coverage, then exports filtered trajectories you can use for fine-tuning."
+source_url: "https://benchgen.com/"
+featured: false
+category:
+  - "llmops-observability"
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/benchgen.com.ico"
+markdown: "## Overview\n\nBenchGen evaluates AI agents in interactive environments, scoring accuracy of tool calls, how often goals are reached and skill coverage, then exports filtered trajectories you can use for fine-tuning.\n\n## Links\n\n- Website: <https://benchgen.com/>\n\nListed under LLM Ops & Evaluation, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Parsio"
+description: "Parsio extracts structured data from incoming emails, PDFs, invoices, receipts and scanned files with no templates, then forwards it to spreadsheets, accounting tools and thousands of apps."
+source_url: "https://parsio.io/"
+featured: false
+category:
+  - "document-extraction"
+  - "ocr"
+  - "pdf-tools"
+tags:
+  - "free-trial"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/parsio.io.ico"
+markdown: "## Overview\n\nParsio extracts structured data from incoming emails, PDFs, invoices, receipts and scanned files with no templates, then forwards it to spreadsheets, accounting tools and thousands of apps.\n\n## Links\n\n- Website: <https://parsio.io/>\n\nListed under Document Extraction, OCR, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

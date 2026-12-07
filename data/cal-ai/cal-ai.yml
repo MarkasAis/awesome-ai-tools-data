@@ -1,0 +1,12 @@
+name: "Cal AI"
+description: "Cal AI tracks calories from a photo of a meal, so people can log food by taking a picture instead of typing it in."
+source_url: "https://calai.app/"
+featured: false
+category:
+  - "image-recognition"
+  - "sports-fitness"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/calai.app.ico"
+markdown: "## Overview\n\nCal AI tracks calories from a photo of a meal, so people can log food by taking a picture instead of typing it in.\n\n## Links\n\n- Website: <https://calai.app/>\n\nListed under Image Recognition & Vision, Sports & Fitness.\n"
+updated_at: "2026-12-07 19:52"

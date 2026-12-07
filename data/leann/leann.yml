@@ -1,0 +1,12 @@
+name: "LEANN"
+description: "LEANN is a lightweight RAG-focused vector search library for personal devices, using compression and quantization for large storage savings. Written in Rust and Python, for embedded apps and private prototyping."
+source_url: "https://github.com/search?q=LEANN+RAG&type=repositories"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nLEANN enables RAG on everything with significant storage savings.\r\n\r\n## Features\r\n\r\n- 97% storage savings\r\n- Fast and accurate RAG\r\n- 100% private on device\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

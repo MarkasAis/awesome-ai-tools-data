@@ -1,0 +1,13 @@
+name: "Verihubs"
+description: "Automated identity verification for Indonesian businesses, using ID checks, OCR, face recognition and deepfake detection to curb fraud and speed up onboarding."
+source_url: "https://verihubs.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "document-extraction"
+tags:
+  - "enterprise"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/verihubs.com.ico"
+markdown: "## Overview\n\nAutomated identity verification for Indonesian businesses, using ID checks, OCR, face recognition and deepfake detection to curb fraud and speed up onboarding.\n\n## Links\n\n- Website: <https://verihubs.com/>\n\nListed under Image Recognition & Vision, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

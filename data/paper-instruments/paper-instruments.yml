@@ -1,0 +1,13 @@
+name: "Paper Instruments"
+description: "A San Francisco lab training open-source models for office work. It offers Ultramarine 1 Flash plus Ultramarine Work, a workplace assistant."
+source_url: "https://paperinstruments.com/"
+featured: false
+category:
+  - "open-source-models"
+  - "document-assistants"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/paperinstruments.com.ico"
+markdown: "## Overview\n\nA San Francisco lab training open-source models for office work. It offers Ultramarine 1 Flash plus Ultramarine Work, a workplace assistant.\n\n## Links\n\n- Website: <https://paperinstruments.com/>\n\nListed under Open-Source Models, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

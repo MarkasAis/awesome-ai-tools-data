@@ -1,0 +1,12 @@
+name: "LeetGPU"
+description: "LeetGPU is a platform for learning GPU programming, with practice problems and competitions."
+source_url: "https://www.leetgpu.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "developer-tools"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/leetgpu.com.ico"
+markdown: "## Overview\n\nLeetGPU is a platform for learning GPU programming, with practice problems and competitions.\n\n## Links\n\n- Website: <https://www.leetgpu.com/>\n\nListed under Courses & Tutorials, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

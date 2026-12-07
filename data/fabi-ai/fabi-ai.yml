@@ -1,0 +1,12 @@
+name: "Fabi.ai"
+description: "A data analysis workspace mixing SQL, Python and AI so analysts and business users can ask questions of their data and get answers faster."
+source_url: "https://fabi.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "sql-database"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/fabi.ai.ico"
+markdown: "## Overview\n\nA data analysis workspace mixing SQL, Python and AI so analysts and business users can ask questions of their data and get answers faster.\n\n## Links\n\n- Website: <https://fabi.ai/>\n\nListed under Data Analysis & BI, SQL & Database Assistants.\n"
+updated_at: "2026-12-07 19:52"

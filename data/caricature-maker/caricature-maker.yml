@@ -1,0 +1,12 @@
+name: "Caricature Maker"
+description: "Caricature Maker turns an uploaded photo into a humorous caricature in seconds. The sharp output suits avatars, gifts and social posts, and no subscription is needed."
+source_url: "https://caricaturemaker.net/"
+featured: false
+category:
+  - "image-to-image"
+  - "fun-tools"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/caricaturemaker.net.ico"
+markdown: "## Overview\n\nCaricature Maker turns an uploaded photo into a humorous caricature in seconds. The sharp output suits avatars, gifts and social posts, and no subscription is needed.\n\n## Links\n\n- Website: <https://caricaturemaker.net/>\n\nListed under Image to Image, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

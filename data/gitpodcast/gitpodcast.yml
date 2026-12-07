@@ -1,0 +1,13 @@
+name: "GitPodcast"
+description: "GitPodcast reads a GitHub repository and produces a spoken podcast episode about it, a fast way for developers to get the gist of an unfamiliar project."
+source_url: "https://gitpodcast.com/"
+featured: false
+category:
+  - "podcast-tools"
+  - "developer-tools"
+  - "text-to-speech"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/gitpodcast.com.ico"
+markdown: "## Overview\n\nGitPodcast reads a GitHub repository and produces a spoken podcast episode about it, a fast way for developers to get the gist of an unfamiliar project.\n\n## Links\n\n- Website: <https://gitpodcast.com/>\n\nListed under Podcast Tools, Developer Tools, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

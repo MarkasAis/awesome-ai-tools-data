@@ -1,0 +1,13 @@
+name: "VEGA AI"
+description: "VEGA is an education platform for SAT, AP and ACT prep institutes, and increasingly corporate training, to build, run and personalize learning programs."
+source_url: "https://myvega.ai/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags:
+  - "enterprise"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/myvega.ai.ico"
+markdown: "## Overview\n\nVEGA is an education platform for SAT, AP and ACT prep institutes, and increasingly corporate training, to build, run and personalize learning programs.\n\n## Links\n\n- Website: <https://myvega.ai/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

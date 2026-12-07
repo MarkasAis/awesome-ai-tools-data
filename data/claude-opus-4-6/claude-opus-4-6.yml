@@ -1,0 +1,12 @@
+name: "Claude Opus 4.6"
+description: "Anthropic's most capable language model with adaptive thinking across four effort levels, Agent Teams for parallel sub-task orchestration, and the lowest misalignment score of any Claude model. Leads all frontier models on Humanity's Last Exam."
+source_url: "https://www.anthropic.com/claude/opus"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/anthropic.com.ico"
+markdown: "## Overview\r\n\r\nClaude Opus 4.6 is Anthropic's current flagship and most capable model, representing the pinnacle of the Claude 4 family.\r\n\r\n## Specifications\r\n\r\n| Attribute | Value |\r\n|---|---|\r\n| Parameters | Not disclosed |\r\n| Context Window | 200K tokens standard, 1M tokens (beta) |\r\n| Max Output | 128,000 tokens |\r\n| Knowledge Cutoff | Mar 2025 |\r\n\r\n## Benchmarks\r\n\r\n- 80.8% SWE-bench Verified\r\n- 65.4% Terminal-Bench 2.0\r\n- 68.8% ARC-AGI-2\r\n- Leads all frontier models on Humanity's Last Exam\r\n- Lowest misalignment score of any Claude model\r\n\r\n## Features\r\n\r\n- Adaptive thinking with four effort levels (low/medium/high/max)\r\n- Agent Teams for parallel sub-task orchestration\r\n- Multimodal (text + image)\r\n- Available via API, claude.ai (Pro, Max, Team, Enterprise), Amazon Bedrock, Google Cloud Vertex AI, and Microsoft Foundry\r\n\r\n## Pricing\r\n\r\n$5.00 per M input tokens / $25.00 per M output tokens.\n"
+updated_at: "2026-12-07 19:52"

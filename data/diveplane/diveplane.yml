@@ -1,0 +1,13 @@
+name: "Diveplane"
+description: "Diveplane builds privacy-enhancing technology that creates a synthetic twin of a company's data, keeping its value without exposing personal details."
+source_url: "https://diveplane.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "ai-governance"
+tags:
+  - "privacy-focused"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/diveplane.com.ico"
+markdown: "## Overview\n\nDiveplane builds privacy-enhancing technology that creates a synthetic twin of a company's data, keeping its value without exposing personal details.\n\n## Links\n\n- Website: <https://diveplane.com/>\n\nListed under Data Analysis & BI, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

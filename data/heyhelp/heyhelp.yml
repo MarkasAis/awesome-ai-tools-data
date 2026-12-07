@@ -1,0 +1,12 @@
+name: "HeyHelp"
+description: "HeyHelp works as an executive assistant inside Gmail, drafting replies and sorting your inbox while learning how you like to write."
+source_url: "https://heyhelp.ai/"
+featured: false
+category:
+  - "email-assistants"
+  - "writing-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/heyhelp.ai.ico"
+markdown: "## Overview\n\nHeyHelp works as an executive assistant inside Gmail, drafting replies and sorting your inbox while learning how you like to write.\n\n## Links\n\n- Website: <https://heyhelp.ai/>\n\nListed under Email Assistants, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

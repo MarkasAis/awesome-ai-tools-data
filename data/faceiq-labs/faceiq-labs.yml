@@ -1,0 +1,12 @@
+name: "FaceIQ Labs"
+description: "FaceIQ Labs scores your face on 100-plus measurements, creates a custom plan for improving your looks and follows your progress as time passes."
+source_url: "https://faceiqlabs.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "coaching"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/faceiqlabs.com.ico"
+markdown: "## Overview\n\nFaceIQ Labs scores your face on 100-plus measurements, creates a custom plan for improving your looks and follows your progress as time passes.\n\n## Links\n\n- Website: <https://faceiqlabs.com/>\n\nListed under Image Recognition & Vision, Coaching.\n"
+updated_at: "2026-12-07 19:52"

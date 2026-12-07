@@ -1,0 +1,13 @@
+name: "ComicsMaker.ai"
+description: "ComicsMaker.ai generates manga, webtoons and comic strips with AI, built on Stable Diffusion with text-to-image, image-to-image, inpainting and ControlNet options."
+source_url: "https://www.comicsmaker.ai/"
+featured: false
+category:
+  - "anime-comics"
+  - "image-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/comicsmaker.ai.ico"
+markdown: "## Overview\n\nComicsMaker.ai generates manga, webtoons and comic strips with AI, built on Stable Diffusion with text-to-image, image-to-image, inpainting and ControlNet options.\n\n## Links\n\n- Website: <https://www.comicsmaker.ai/>\n\nListed under Anime & Comics, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

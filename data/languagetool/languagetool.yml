@@ -1,0 +1,16 @@
+name: "LanguageTool"
+description: "LanguageTool is a multilingual grammar, style, and spell checker with open-source core. It supports self-hosting and offers API access for integrations. A free web version exists, with premium desktop and enterprise options."
+source_url: "https://languagetool.org/"
+featured: false
+category:
+  - "grammar-checkers"
+  - "writing-assistants"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/languagetool.org.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://languagetool.org/>\r\n- Repository: <https://github.com/languagetool-org/languagetool>\r\n\r\nLicense: LGPL-2.1.\n"
+updated_at: "2026-12-07 19:52"

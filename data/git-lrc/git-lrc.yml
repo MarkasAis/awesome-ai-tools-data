@@ -1,0 +1,14 @@
+name: "git-lrc"
+description: "git-lrc is a free tool that runs a quick AI code review every time you make a Git commit."
+source_url: "https://github.com/HexmosTech/git-lrc"
+featured: false
+category:
+  - "code-review"
+tags:
+  - "open-source"
+  - "cli"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ngit-lrc is a free tool that runs a quick AI code review every time you make a Git commit.\n\n## Links\n\n- Repository: <https://github.com/HexmosTech/git-lrc>\n\nListed under Code Review.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Leapility"
+description: "Leapility is a marketplace and workflow tool where experts package their know-how as repeatable playbooks and agents that automate routine knowledge tasks."
+source_url: "https://leapility.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "agent-builders"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/leapility.com.ico"
+markdown: "## Overview\n\nLeapility is a marketplace and workflow tool where experts package their know-how as repeatable playbooks and agents that automate routine knowledge tasks.\n\n## Links\n\n- Website: <https://leapility.com/>\n\nListed under Workflow Automation, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "GLM-Z1-9B-0414"
+description: "Compact 9B parameter reasoning model from the GLM series that excels in mathematical reasoning and general tasks despite its smaller scale. Features deep thinking capabilities and long context support through YaRN technology, delivering leading performance among open-source models of similar size."
+source_url: "https://huggingface.co/THUDM/glm-z1-9b-0414"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nGLM-Z1-9B-0414 is a small-sized model in the GLM series with only 9 billion parameters that maintains the open-source tradition while showcasing surprising capabilities. Despite its smaller scale, it exhibits excellent performance in mathematical reasoning and general tasks, achieving leading results among open-source models of the same size.\r\n\r\n## Architecture\r\n\r\n- 9 billion parameters\r\n- Deep thinking capabilities\r\n- YaRN technology for long context handling\r\n- Trained using the same series of techniques applied to larger models in the GLM family\r\n\r\n## Core Strengths\r\n\r\n- Outstanding mathematical reasoning for its size\r\n- Deep thinking capabilities for complex problem solving\r\n- Excellent balance between efficiency and effectiveness in resource-constrained scenarios\r\n- Lightweight deployment suitable for edge computing\r\n- Handles long contexts through YaRN technology\r\n\r\n## Pricing\r\n\r\n- $0.086/M output tokens on SiliconFlow\r\n\r\n## Use Cases\r\n\r\n- Applications requiring mathematical reasoning abilities with limited computational resources\r\n- Edge deployment scenarios\r\n- Resource-constrained environments\r\n- Lightweight mathematical problem solving and step-by-step explanations\n"
+updated_at: "2026-12-07 19:52"

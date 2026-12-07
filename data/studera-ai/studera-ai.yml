@@ -1,0 +1,14 @@
+name: "Studera.ai"
+description: "Studera.ai is a Swedish platform with AI tools that let teachers and students create quizzes, exams, lessons, podcasts, flashcards and assessments automatically."
+source_url: "https://studera.ai/"
+featured: false
+category:
+  - "learning-assistants"
+  - "quizzes-flashcards"
+  - "courses-tutorials"
+tags:
+  - "multilingual"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/studera.ai.ico"
+markdown: "## Overview\n\nStudera.ai is a Swedish platform with AI tools that let teachers and students create quizzes, exams, lessons, podcasts, flashcards and assessments automatically.\n\n## Links\n\n- Website: <https://studera.ai/>\n\nListed under Learning Assistants, Quizzes & Flashcards, Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

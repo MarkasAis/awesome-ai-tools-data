@@ -1,0 +1,13 @@
+name: "DreamShootAI"
+description: "DreamShootAI turns selfies into realistic couple photos. New users get two free generations at signup and need no credit card."
+source_url: "https://dreamshootai.com/"
+featured: false
+category:
+  - "image-generators"
+  - "avatar-generators"
+tags:
+  - "free-trial"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/dreamshootai.com.ico"
+markdown: "## Overview\n\nDreamShootAI turns selfies into realistic couple photos. New users get two free generations at signup and need no credit card.\n\n## Links\n\n- Website: <https://dreamshootai.com/>\n\nListed under AI Image Generators, Avatars & Headshots.\n"
+updated_at: "2026-12-07 19:52"

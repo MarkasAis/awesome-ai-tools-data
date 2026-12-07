@@ -1,0 +1,17 @@
+name: "Langflow"
+description: "Langflow is an open-source visual framework for building AI agents and multi-agent systems. It provides a Python-based interface for rapid prototyping of LLM applications. It can be self-hosted or run in the cloud."
+source_url: "https://langflow.org/"
+featured: false
+category:
+  - "agent-builders"
+  - "no-code-low-code"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/langflow.org.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://langflow.org/>\r\n- Repository: <https://github.com/langflow-ai/langflow>\r\n\r\nLicense: MIT.\n"
+updated_at: "2026-12-07 19:52"

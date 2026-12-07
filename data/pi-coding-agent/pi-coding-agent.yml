@@ -1,0 +1,14 @@
+name: "Pi Coding Agent"
+description: "Pi is a coding agent that lives in the terminal. Developers shape it to their own workflow by writing TypeScript extensions and sharing them as packages."
+source_url: "https://pi.dev/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+  - "agent-builders"
+tags:
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/pi.dev.ico"
+markdown: "## Overview\n\nPi is a coding agent that lives in the terminal. Developers shape it to their own workflow by writing TypeScript extensions and sharing them as packages.\n\n## Links\n\n- Website: <https://pi.dev/>\n\nListed under Code Assistants, Developer Tools, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

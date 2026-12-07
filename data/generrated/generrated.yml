@@ -1,0 +1,11 @@
+name: "Generrated"
+description: "Generrated is a platform where people browse AI-generated artworks made by others and create new pieces of their own."
+source_url: "https://generrated.com/"
+featured: false
+category:
+  - "art-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/generrated.com.ico"
+markdown: "## Overview\n\nGenerrated is a platform where people browse AI-generated artworks made by others and create new pieces of their own.\n\n## Links\n\n- Website: <https://generrated.com/>\n\nListed under AI Art Generators.\n"
+updated_at: "2026-12-07 19:52"

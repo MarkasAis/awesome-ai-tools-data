@@ -1,0 +1,15 @@
+name: "Sesori"
+description: "Sesori sends a notification when a coding agent halts to ask a question or request permission, so you can reply from a phone through its desktop, iOS and Android apps."
+source_url: "https://github.com/sesori-ai/sesori_apps_monorepo"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "mobile-app"
+  - "desktop-app"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSesori sends a notification when a coding agent halts to ask a question or request permission, so you can reply from a phone through its desktop, iOS and Android apps.\n\n## Links\n\n- Repository: <https://github.com/sesori-ai/sesori_apps_monorepo>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

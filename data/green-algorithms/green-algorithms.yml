@@ -1,0 +1,11 @@
+name: "Green Algorithms"
+description: "A web platform for estimating the carbon footprint of algorithms and computational workloads, promoting sustainable computing practices."
+source_url: "https://www.green-algorithms.org/"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/green-algorithms.org.ico"
+markdown: "## Overview\r\n\r\nGreen Algorithms is a web platform for estimating the carbon footprint of algorithms and computational workloads.\r\n\r\n## Features\r\n\r\n- Carbon footprint estimation\r\n- Algorithm analysis\r\n- Sustainable computing practices\r\n\r\n## Pricing\r\n\r\nPricing information not available.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Vida"
+description: "Vida is an AI partner that learns your working style, helps move large projects ahead without being asked, and follows you between web and desktop."
+source_url: "https://vida.app/"
+featured: false
+category:
+  - "personal-assistants"
+  - "productivity-tools"
+tags:
+  - "desktop-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/vida.app.ico"
+markdown: "## Overview\n\nVida is an AI partner that learns your working style, helps move large projects ahead without being asked, and follows you between web and desktop.\n\n## Links\n\n- Website: <https://vida.app/>\n\nListed under Personal Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

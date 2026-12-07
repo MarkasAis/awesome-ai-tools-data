@@ -1,0 +1,12 @@
+name: "AudioBot"
+description: "AudioBot turns text into natural Spanish speech with AI and lets you download the MP3, with voices from Mexico, Spain, Colombia and Argentina."
+source_url: "https://audio-bot.com/"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/audio-bot.com.ico"
+markdown: "## Overview\n\nAudioBot turns text into natural Spanish speech with AI and lets you download the MP3, with voices from Mexico, Spain, Colombia and Argentina.\n\n## Links\n\n- Website: <https://audio-bot.com/>\n\nListed under Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

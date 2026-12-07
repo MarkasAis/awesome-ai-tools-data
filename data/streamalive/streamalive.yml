@@ -1,0 +1,13 @@
+name: "StreamAlive"
+description: "StreamAlive lets attendees of Zoom or Teams meetings reply in the chat, then converts those replies into maps, quizzes, word clouds and live polls, with nothing extra to scan or install."
+source_url: "https://streamalive.com/"
+featured: false
+category:
+  - "forms-surveys"
+  - "meeting-assistants"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/streamalive.com.ico"
+markdown: "## Overview\n\nStreamAlive lets attendees of Zoom or Teams meetings reply in the chat, then converts those replies into maps, quizzes, word clouds and live polls, with nothing extra to scan or install.\n\n## Links\n\n- Website: <https://streamalive.com/>\n\nListed under Forms & Surveys, Meeting Assistants.\n"
+updated_at: "2026-12-07 19:52"

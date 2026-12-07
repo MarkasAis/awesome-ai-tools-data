@@ -1,0 +1,14 @@
+name: "北极九章"
+description: "Beiji Jiuzhang is an enterprise agent workbench with an offline sandbox and server-side permission checks, linked to its DataSeek data foundation so controlled AI can join core business workflows."
+source_url: "https://datarc.cn/"
+featured: false
+category:
+  - "data-analysis"
+  - "agent-builders"
+  - "sql-database"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/datarc.cn.ico"
+markdown: "## Overview\n\nBeiji Jiuzhang is an enterprise agent workbench with an offline sandbox and server-side permission checks, linked to its DataSeek data foundation so controlled AI can join core business workflows.\n\n## Links\n\n- Website: <https://datarc.cn/>\n\nListed under Data Analysis & BI, Agent Builders & Frameworks, SQL & Database Assistants.\n"
+updated_at: "2026-12-07 19:52"

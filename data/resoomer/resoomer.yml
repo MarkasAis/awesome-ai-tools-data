@@ -1,0 +1,14 @@
+name: "Resoomer"
+description: "Resoomer is a free French-language study studio that summarizes documents and text without a character limit or account, in several languages."
+source_url: "https://resoomer.com/"
+featured: false
+category:
+  - "summarizers"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/resoomer.com.ico"
+markdown: "## Overview\n\nResoomer is a free French-language study studio that summarizes documents and text without a character limit or account, in several languages.\n\n## Links\n\n- Website: <https://resoomer.com/>\n\nListed under Summarizers, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

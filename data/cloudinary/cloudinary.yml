@@ -1,0 +1,14 @@
+name: "Cloudinary"
+description: "Cloudinary manages images and video for websites and apps, automatically optimizing and delivering them, with APIs and AI tools for developers."
+source_url: "https://cloudinary.com/"
+featured: false
+category:
+  - "photo-editors"
+  - "video-editors"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/cloudinary.com.ico"
+markdown: "## Overview\n\nCloudinary manages images and video for websites and apps, automatically optimizing and delivering them, with APIs and AI tools for developers.\n\n## Links\n\n- Website: <https://cloudinary.com/>\n\nListed under AI Photo Editors, AI Video Editors, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Kerox"
+description: "Kerox, formerly AI Face Studio, generates images and videos with several models and offers an LLM API, billed per use with no subscription."
+source_url: "https://kerox.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "video-generators"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/kerox.ai.ico"
+markdown: "## Overview\n\nKerox, formerly AI Face Studio, generates images and videos with several models and offers an LLM API, billed per use with no subscription.\n\n## Links\n\n- Website: <https://kerox.ai/>\n\nListed under AI Image Generators, AI Video Generators, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

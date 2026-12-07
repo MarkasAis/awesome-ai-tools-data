@@ -1,0 +1,12 @@
+name: "rvf-launch"
+description: "QEMU microVM launcher for low-latency RVF cognitive containers in RuVector stack, enabling secure on-device vector processing for edge AI environments."
+source_url: "https://crates.io/crates/rvf-launch"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\nrvf-launch supports edge vector workloads via microVMs.\r\n\r\n## Features\r\n- QEMU microVMs\r\n- Secure isolation\r\n\r\n## Use Cases\r\n- IoT secure AI\r\n- Edge CV containers\r\n\r\n## Comparisons\r\n- Lightweight edge virtualization\r\n\r\n## Pricing\r\nFree open-source.\n"
+updated_at: "2026-12-07 19:52"

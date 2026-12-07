@@ -1,0 +1,16 @@
+name: "Agent Cat"
+description: "Agent Cat is a free menu-bar app for Mac and Windows that shows how much of your Claude Code, Codex and other agent usage limits remain, and when they reset."
+source_url: "https://agentcat.app/"
+featured: false
+category:
+  - "llmops-observability"
+  - "productivity-tools"
+tags:
+  - "desktop-app"
+  - "mobile-app"
+  - "free-plan"
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/agentcat.app.ico"
+markdown: "## Overview\n\nAgent Cat is a free menu-bar app for Mac and Windows that shows how much of your Claude Code, Codex and other agent usage limits remain, and when they reset.\n\n## Links\n\n- Website: <https://agentcat.app/>\n\nListed under LLM Ops & Evaluation, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

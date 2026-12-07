@@ -1,0 +1,12 @@
+name: "Resolve AI"
+description: "Resolve AI acts as an AI site reliability engineer that takes on-call duty, detects incidents, finds root causes and resolves them autonomously in production."
+source_url: "https://resolve.ai/"
+featured: false
+category:
+  - "devops-cloud"
+  - "monitoring-logs"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/resolve.ai.ico"
+markdown: "## Overview\n\nResolve AI acts as an AI site reliability engineer that takes on-call duty, detects incidents, finds root causes and resolves them autonomously in production.\n\n## Links\n\n- Website: <https://resolve.ai/>\n\nListed under DevOps & Cloud, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

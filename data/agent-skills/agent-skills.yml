@@ -1,0 +1,13 @@
+name: "Agent Skills"
+description: "Agent Skills is an open specification plus SDK for bundling reusable know-how that AI agents can load, giving them new capabilities in a standard way."
+source_url: "https://agentskills.io/"
+featured: false
+category:
+  - "agent-builders"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/agentskills.io.ico"
+markdown: "## Overview\n\nAgent Skills is an open specification plus SDK for bundling reusable know-how that AI agents can load, giving them new capabilities in a standard way.\n\n## Links\n\n- Website: <https://agentskills.io/>\n\nListed under Agent Builders & Frameworks, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

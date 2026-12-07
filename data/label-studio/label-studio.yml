@@ -1,0 +1,13 @@
+name: "Label Studio"
+description: "Label Studio is an open-source platform for labeling and annotating data across text, images, audio and documents, and for evaluating AI outputs."
+source_url: "https://labelstud.io/"
+featured: false
+category:
+  - "ml-platforms"
+  - "data-analysis"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/labelstud.io.ico"
+markdown: "## Overview\n\nLabel Studio is an open-source platform for labeling and annotating data across text, images, audio and documents, and for evaluating AI outputs.\n\n## Links\n\n- Website: <https://labelstud.io/>\n\nListed under ML Platforms & Training, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

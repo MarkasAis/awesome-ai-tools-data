@@ -1,0 +1,13 @@
+name: "Prompt Optimizer"
+description: "Prompt Optimizer is a Python library that cuts the number of tokens in prompts, which lowers API costs and compute for LLM applications."
+source_url: "https://github.com/vaibkumr/prompt-optimizer"
+featured: false
+category:
+  - "prompt-tools"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPrompt Optimizer is a Python library that cuts the number of tokens in prompts, which lowers API costs and compute for LLM applications.\n\n## Links\n\n- Repository: <https://github.com/vaibkumr/prompt-optimizer>\n\nLicense: MIT.\n\nListed under Prompt Tools, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

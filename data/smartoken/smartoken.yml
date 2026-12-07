@@ -1,0 +1,11 @@
+name: "SmarToken"
+description: "Hosted OpenAI-compatible text chat API for selected Chinese models, with a prepaid USD balance, API key budgets, streaming, and request logs. Proprietary commercial product."
+source_url: "https://thesmartoken.com/docs"
+featured: false
+category:
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/thesmartoken.com.ico"
+markdown: "## Overview\r\n\r\nSmarToken is a hosted OpenAI-compatible text chat API for selected Chinese models, with a prepaid USD balance, API key budgets, streaming, and request logs.\r\n\r\n## Features\r\n\r\n- OpenAI-compatible text chat API\r\n- Selected Chinese models\r\n- Prepaid USD balance\r\n- API key budgets\r\n- Streaming\r\n- Request logs\r\n\r\n## Pricing Model\r\n\r\nPrepaid USD balance.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://thesmartoken.com/docs\n"
+updated_at: "2026-12-07 19:52"

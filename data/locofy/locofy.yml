@@ -1,0 +1,14 @@
+name: "Locofy"
+description: "A tool that converts Figma and Adobe XD designs into frontend code. It uses AI to accelerate the design-to-development process."
+source_url: "https://www.locofy.ai/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "app-builders"
+  - "no-code-low-code"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/locofy.ai.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://www.locofy.ai/>\r\n\r\nLicense: Proprietary.\n"
+updated_at: "2026-12-07 19:52"

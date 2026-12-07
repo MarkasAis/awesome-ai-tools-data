@@ -1,0 +1,12 @@
+name: "Punch Needle Generator"
+description: "The Punch Needle Generator designs embroidery patterns with yarn maps color-coded by shade, from a written prompt or an uploaded picture, and downloads them as PDF, PNG or SVG."
+source_url: "https://www.punchneedle.co.il/en"
+featured: false
+category:
+  - "image-generators"
+  - "illustration"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/punchneedle.co.il.ico"
+markdown: "## Overview\n\nThe Punch Needle Generator designs embroidery patterns with yarn maps color-coded by shade, from a written prompt or an uploaded picture, and downloads them as PDF, PNG or SVG.\n\n## Links\n\n- Website: <https://www.punchneedle.co.il/en>\n\nListed under AI Image Generators, Illustration Generators.\n"
+updated_at: "2026-12-07 19:52"

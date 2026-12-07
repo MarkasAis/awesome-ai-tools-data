@@ -1,0 +1,11 @@
+name: "Privacera AI Governance (PAIG)"
+description: "Privacera AI Governance (PAIG) is a solution designed to secure and govern AI data, including safeguarding vector databases and embeddings, ensuring data privacy and compliance for AI applications."
+source_url: "https://trust3.ai/resources/privacera-ai-governance-paig"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/trust3.ai.ico"
+markdown: "# Privacera AI Governance (PAIG)\r\n\r\n## Overview\r\nPrivacera AI Governance (PAIG) is a solution designed to secure and govern AI data. It aims to safeguard vector databases and embeddings, ensuring data privacy and compliance for AI applications. PAIG addresses the security and privacy challenges and inherent risks associated with generative AI technologies, enabling enterprises to securely and responsibly utilize AI.\r\n\r\n## Features\r\n*   Secure and govern AI data\r\n*   Safeguard vector databases and embeddings\r\n*   Ensure data privacy and compliance for AI applications\r\n*   New Access Control functionality\r\n*   Data Filtering functionality for Vector DB/RAG\r\n\r\n## Pricing\r\nPricing information is not available in the provided content.\n"
+updated_at: "2026-12-07 19:52"

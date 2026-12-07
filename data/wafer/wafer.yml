@@ -1,0 +1,11 @@
+name: "Wafer"
+description: "Wafer studies how a workload behaves and keeps tuning the serving stack to improve the speed, reliability and efficiency of model inference."
+source_url: "https://wafer.ai/"
+featured: false
+category:
+  - "model-apis-hosting"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/wafer.ai.ico"
+markdown: "## Overview\n\nWafer studies how a workload behaves and keeps tuning the serving stack to improve the speed, reliability and efficiency of model inference.\n\n## Links\n\n- Website: <https://wafer.ai/>\n\nListed under Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

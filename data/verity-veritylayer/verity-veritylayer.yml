@@ -1,0 +1,11 @@
+name: "Verity (VerityLayer)"
+description: "Fail-closed verify-before-you-act trust gate for AI agents."
+source_url: "https://veritylayer.dev/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/veritylayer.dev.ico"
+markdown: "## Overview\r\n\r\nVerity (VerityLayer) is a fail-closed verify-before-you-act trust gate for AI agents.\r\n\r\n## Features\r\n\r\n- Returns verdict (supported/unsupported/uncertain) plus calibrated 0–1 confidence and evidence\r\n- Abstains rather than guesses\r\n- Keyless, pay-per-call in USDC on Base (eip155:8453)\r\n- Three tiers:\r\n  - /verify/quick: $0.02 (Haiku pre-filter)\r\n  - /verify: $0.25 (Sonnet, grounded with live citations)\r\n  - /verify/pro: $0.35 (Opus)\r\n- Ships an MCP server (io.github.meloliva14/verity-mcp)\r\n\r\n## Pricing\r\n\r\n- $0.02–$0.35 USDC per call\r\n\r\n## Deployment\r\n\r\nCloud API\n"
+updated_at: "2026-12-07 19:52"

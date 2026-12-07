@@ -1,0 +1,13 @@
+name: "Quaso"
+description: "Quaso converts instructions written in everyday English into web automations. You can watch it browse live, schedule recurring functions and link your apps, no code needed."
+source_url: "https://quaso.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "web-scraping"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/quaso.ai.ico"
+markdown: "## Overview\n\nQuaso converts instructions written in everyday English into web automations. You can watch it browse live, schedule recurring functions and link your apps, no code needed.\n\n## Links\n\n- Website: <https://quaso.ai/>\n\nListed under Workflow Automation, Web Scraping & Data Extraction.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Lightly"
+description: "Lightly is a data platform for computer vision teams that selects the most valuable images from large sets and supports pretraining models on your own data."
+source_url: "https://lightly.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "ml-platforms"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/lightly.ai.ico"
+markdown: "## Overview\n\nLightly is a data platform for computer vision teams that selects the most valuable images from large sets and supports pretraining models on your own data.\n\n## Links\n\n- Website: <https://lightly.ai/>\n\nListed under Data Analysis & BI, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

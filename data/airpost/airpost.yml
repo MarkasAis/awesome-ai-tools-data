@@ -1,0 +1,13 @@
+name: "Airpost"
+description: "A marketing system that shows which ads run where and produces both real and AI-made ads across platforms, including UGC-style video, leaving taste and judgment to the team."
+source_url: "https://airpost.ai/"
+featured: false
+category:
+  - "ugc-ad-videos"
+  - "advertising"
+  - "marketing-analytics"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/airpost.ai.ico"
+markdown: "## Overview\n\nA marketing system that shows which ads run where and produces both real and AI-made ads across platforms, including UGC-style video, leaving taste and judgment to the team.\n\n## Links\n\n- Website: <https://airpost.ai/>\n\nListed under UGC & Ad Videos, Advertising, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

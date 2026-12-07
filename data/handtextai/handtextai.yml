@@ -1,0 +1,12 @@
+name: "HandtextAI"
+description: "Turns typed text into pages that look handwritten, with a choice of handwriting styles and paper backdrops. Previewing costs nothing; downloads draw on page credits."
+source_url: "https://handtextai.com/"
+featured: false
+category:
+  - "handwriting"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/handtextai.com.ico"
+markdown: "## Overview\n\nTurns typed text into pages that look handwritten, with a choice of handwriting styles and paper backdrops. Previewing costs nothing; downloads draw on page credits.\n\n## Links\n\n- Website: <https://handtextai.com/>\n\nListed under Handwriting Generators.\n"
+updated_at: "2026-12-07 19:52"

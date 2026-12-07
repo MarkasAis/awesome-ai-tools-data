@@ -1,0 +1,12 @@
+name: "Notte"
+description: "Web agent framework for building fast, cost-efficient AI agents that automate web interactions using natural language instructions, with browser session management, structured data extraction, and anti-detection support."
+source_url: "https://github.com/nottelabs/notte"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Notte\r\n\r\n## Overview\r\n\r\nNotte is a web agent framework for building fast, cost-efficient AI agents that automate web interactions using natural language instructions, with browser session management, structured data extraction, and anti-detection support.\r\n\r\n## Features\r\n\r\n- Web agent framework\r\n- Natural language instructions\r\n- Browser session management\r\n- Structured data extraction\r\n- Anti-detection support\r\n- Open source\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

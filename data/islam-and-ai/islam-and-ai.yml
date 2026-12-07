@@ -1,0 +1,12 @@
+name: "Islam&AI"
+description: "Ask about Islam and get researched answers grounded in the Quran, verified hadith collections and history, where each claim points to its source."
+source_url: "https://islamandai.com/"
+featured: false
+category:
+  - "religion-spirituality"
+  - "learning-assistants"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/islamandai.com.ico"
+markdown: "## Overview\n\nAsk about Islam and get researched answers grounded in the Quran, verified hadith collections and history, where each claim points to its source.\n\n## Links\n\n- Website: <https://islamandai.com/>\n\nListed under Religion & Spirituality, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

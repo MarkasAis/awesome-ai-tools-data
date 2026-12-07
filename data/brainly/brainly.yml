@@ -1,0 +1,12 @@
+name: "Brainly"
+description: "Brainly is a homework help community that offers AI explanations alongside answers written by experts."
+source_url: "https://brainly.com/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/brainly.com.ico"
+markdown: "## Overview\n\nBrainly is a homework help community that offers AI explanations alongside answers written by experts.\n\n## Links\n\n- Website: <https://brainly.com/>\n\nListed under Homework Help, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

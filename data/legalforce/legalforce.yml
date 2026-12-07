@@ -1,0 +1,13 @@
+name: "LegalForce"
+description: "LegalForce is a Japanese contract review service that combines AI with lawyers' knowledge to flag risks in contracts and support research, revisions and case tracking."
+source_url: "https://www.legalontech.com/jp/legalforce"
+featured: false
+category:
+  - "legal"
+  - "document-extraction"
+tags:
+  - "multilingual"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/legalontech.com.ico"
+markdown: "## Overview\n\nLegalForce is a Japanese contract review service that combines AI with lawyers' knowledge to flag risks in contracts and support research, revisions and case tracking.\n\n## Links\n\n- Website: <https://www.legalontech.com/jp/legalforce>\n\nListed under Legal & Contracts, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

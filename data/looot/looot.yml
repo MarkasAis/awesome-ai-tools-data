@@ -1,0 +1,12 @@
+name: "looot"
+description: "looot is a model-agnostic API launched in September 2026 that returns structured results to any LLM through a remote MCP server and REST API: web search, SERP, news, URL-to-text and company lookups. Prepaid, failed calls free."
+source_url: "https://looot.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/looot.ai.ico"
+markdown: "## Overview\r\n\r\nlooot is a model-agnostic API service that provides structured web search, SERP, news, and extraction results to any LLM, with pricing transparency and free failed calls.\r\n\r\n## Features\r\n\r\n- Model-agnostic (returns structured results to any LLM)\r\n- Remote MCP server (https://api.looot.ai/mcp)\r\n- REST API\r\n- Web search, Google SERP, news, URL-to-text\r\n- Company, people and email lookups\r\n- Price shown before each call\r\n- Failed calls are free\r\n\r\n## Pricing\r\n\r\n- Not token-based\r\n- Pay per call from a prepaid balance\r\n- Top up from $5\r\n- No subscription\r\n- Failed calls are free\r\n\r\n## Launch Date\r\n\r\nSeptember 25, 2026\n"
+updated_at: "2026-12-07 19:52"

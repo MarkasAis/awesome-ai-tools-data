@@ -1,0 +1,12 @@
+name: "HVTracker"
+description: "HVTracker is an open trust registry that scores agents and servers in the MCP ecosystem from public evidence, with side-by-side comparisons, score history and embeddable badges."
+source_url: "https://github.com/YugantM/hvtracker"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nHVTracker is an open trust registry that scores agents and servers in the MCP ecosystem from public evidence, with side-by-side comparisons, score history and embeddable badges.\n\n## Links\n\n- Repository: <https://github.com/YugantM/hvtracker>\n\nLicense: MIT.\n\nListed under AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "PlanetScale Vectors"
+description: "Native vector search in MySQL-compatible PlanetScale using SPANN indexing for hybrid SQL+vector with ACID txns on existing relational infra. High perf even when index >6x RAM; avoids dedicated VDB sync."
+source_url: "https://planetscale.com/docs/vectors/overview"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/planetscale.com.ico"
+markdown: "## Overview\r\n\r\nNative MySQL vector search GA in 2025.\r\n\r\n## Features\r\n\r\n- SPANN/SPFresh indexes\r\n- ACID txns, JOINs\r\n- Up to 16k dims, quantization\r\n\r\n## Use Cases\r\n\r\n- RAG on MySQL data\r\n\r\n## Comparisons\r\n\r\n2x perf, 8x mem eff vs beta; unified vs VDBs.\r\n\r\n## Pricing\r\n\r\nUsage-based.\n"
+updated_at: "2026-12-07 19:52"

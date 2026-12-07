@@ -1,0 +1,15 @@
+name: "Focus Bear"
+description: "Focus Bear is a productivity app made for people with ADHD that builds daily routines, blocks distractions on all devices and nudges users back to their tasks."
+source_url: "https://focusbear.io/"
+featured: false
+category:
+  - "productivity-tools"
+  - "coaching"
+  - "mental-health"
+tags:
+  - "desktop-app"
+  - "mobile-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/focusbear.io.ico"
+markdown: "## Overview\n\nFocus Bear is a productivity app made for people with ADHD that builds daily routines, blocks distractions on all devices and nudges users back to their tasks.\n\n## Links\n\n- Website: <https://focusbear.io/>\n\nListed under Productivity Tools, Coaching, Mental Health & Wellbeing.\n"
+updated_at: "2026-12-07 19:52"

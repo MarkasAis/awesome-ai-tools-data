@@ -1,0 +1,14 @@
+name: "Filo Mail"
+description: "Filo Mail combines email and a to-do list for people with several accounts, picking out tasks, sending reminders, summarizing threads and speeding up replies on phone or desktop."
+source_url: "https://filomail.com/"
+featured: false
+category:
+  - "email-assistants"
+  - "productivity-tools"
+tags:
+  - "mobile-app"
+  - "desktop-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/filomail.com.ico"
+markdown: "## Overview\n\nFilo Mail combines email and a to-do list for people with several accounts, picking out tasks, sending reminders, summarizing threads and speeding up replies on phone or desktop.\n\n## Links\n\n- Website: <https://filomail.com/>\n\nListed under Email Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

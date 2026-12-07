@@ -1,0 +1,12 @@
+name: "Flim"
+description: "Flim is an AI search engine for stills from films and series, letting designers and filmmakers find visual references by era, mood or colour."
+source_url: "https://flim.ai/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "design-assistants"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/flim.ai.ico"
+markdown: "## Overview\n\nFlim is an AI search engine for stills from films and series, letting designers and filmmakers find visual references by era, mood or colour.\n\n## Links\n\n- Website: <https://flim.ai/>\n\nListed under AI Search Engines, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

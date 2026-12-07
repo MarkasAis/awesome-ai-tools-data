@@ -1,0 +1,14 @@
+name: "PhotoGrid"
+description: "PhotoGrid is a collage maker with over 20,000 templates, plus AI photo editing and AI image and video generation. Free on web and mobile."
+source_url: "https://photogrid.app/"
+featured: false
+category:
+  - "photo-editors"
+  - "graphic-design"
+tags:
+  - "free-plan"
+  - "mobile-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/photogrid.app.ico"
+markdown: "## Overview\n\nPhotoGrid is a collage maker with over 20,000 templates, plus AI photo editing and AI image and video generation. Free on web and mobile.\n\n## Links\n\n- Website: <https://photogrid.app/>\n\nListed under AI Photo Editors, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

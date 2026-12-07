@@ -1,0 +1,14 @@
+name: "Kolbo AI"
+description: "Kolbo AI collects more than 100 models, including Veo, Kling, Seedance and Suno, in a single connected space for making clips, pictures, songs and voices."
+source_url: "https://kolbo.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "image-generators"
+  - "music-generators"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/kolbo.ai.ico"
+markdown: "## Overview\n\nKolbo AI collects more than 100 models, including Veo, Kling, Seedance and Suno, in a single connected space for making clips, pictures, songs and voices.\n\n## Links\n\n- Website: <https://kolbo.ai/>\n\nListed under AI Video Generators, AI Image Generators, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

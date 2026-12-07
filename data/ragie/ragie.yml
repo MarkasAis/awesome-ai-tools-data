@@ -1,0 +1,15 @@
+name: "Ragie"
+description: "Ragie is a managed retrieval-augmented generation service giving agents and apps real-time indexing, cited retrieval and multimodal support, with a free developer tier."
+source_url: "https://ragie.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "agent-infrastructure"
+  - "vector-databases"
+tags:
+  - "api"
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/ragie.ai.ico"
+markdown: "## Overview\n\nRagie is a managed retrieval-augmented generation service giving agents and apps real-time indexing, cited retrieval and multimodal support, with a free developer tier.\n\n## Links\n\n- Website: <https://ragie.ai/>\n\nListed under Knowledge Bases, Agent Infrastructure, Vector Databases & Search.\n"
+updated_at: "2026-12-07 19:52"

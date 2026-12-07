@@ -1,0 +1,12 @@
+name: "eapy"
+description: "eapy helps musicians build artist profiles and electronic press kits quickly, for pitching to people in the music industry."
+source_url: "https://home.eapy.io/"
+featured: false
+category:
+  - "presentations"
+  - "music-generators"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/home.eapy.io.ico"
+markdown: "## Overview\n\neapy helps musicians build artist profiles and electronic press kits quickly, for pitching to people in the music industry.\n\n## Links\n\n- Website: <https://home.eapy.io/>\n\nListed under Presentation Makers, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

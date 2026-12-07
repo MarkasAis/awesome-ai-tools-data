@@ -1,0 +1,13 @@
+name: "Whizz"
+description: "An enterprise conversational platform that converts varied company data into usable knowledge and automates workflows and customer dialogue."
+source_url: "https://whizz.com/"
+featured: false
+category:
+  - "customer-support"
+  - "knowledge-management"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/whizz.com.ico"
+markdown: "## Overview\n\nAn enterprise conversational platform that converts varied company data into usable knowledge and automates workflows and customer dialogue.\n\n## Links\n\n- Website: <https://whizz.com/>\n\nListed under Customer Support, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

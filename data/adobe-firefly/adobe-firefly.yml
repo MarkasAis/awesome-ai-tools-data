@@ -1,0 +1,13 @@
+name: "Adobe Firefly"
+description: "Adobe's generative AI model for creating images, vectors, and text effects. It integrates with Creative Cloud applications."
+source_url: "https://firefly.adobe.com/"
+featured: false
+category:
+  - "graphic-design"
+tags:
+  - "free-plan"
+  - "api"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/firefly.adobe.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://firefly.adobe.com/>\r\n\r\nLicense: Proprietary.\n"
+updated_at: "2026-12-07 19:52"

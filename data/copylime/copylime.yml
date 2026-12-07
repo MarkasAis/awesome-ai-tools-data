@@ -1,0 +1,12 @@
+name: "Copylime"
+description: "Copylime is a writing assistant that quickly drafts a variety of copy for marketing, blogs and everyday business use."
+source_url: "https://copylime.com/"
+featured: false
+category:
+  - "content-generators"
+  - "copywriting"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/copylime.com.ico"
+markdown: "## Overview\n\nCopylime is a writing assistant that quickly drafts a variety of copy for marketing, blogs and everyday business use.\n\n## Links\n\n- Website: <https://copylime.com/>\n\nListed under Content Generators, Copywriting.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Kolosal AI"
+description: "An open-source, lightweight tool for running and tailoring language models on your own device so data stays private; its site also describes a layer that prepares multimodal data for AI."
+source_url: "https://kolosal.ai/"
+featured: false
+category:
+  - "local-ai"
+  - "llms"
+tags:
+  - "open-source"
+  - "local"
+  - "privacy-focused"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/kolosal.ai.ico"
+markdown: "## Overview\n\nAn open-source, lightweight tool for running and tailoring language models on your own device so data stays private; its site also describes a layer that prepares multimodal data for AI.\n\n## Links\n\n- Website: <https://kolosal.ai/>\n\nListed under Local AI, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

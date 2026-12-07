@@ -1,0 +1,13 @@
+name: "Ello"
+description: "Ello is a reading and math app for children aged 5 to 9 that uses AI to adapt lessons to each child."
+source_url: "https://ello.com/"
+featured: false
+category:
+  - "learning-assistants"
+  - "language-learning"
+tags:
+  - "mobile-app"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/ello.com.ico"
+markdown: "## Overview\n\nEllo is a reading and math app for children aged 5 to 9 that uses AI to adapt lessons to each child.\n\n## Links\n\n- Website: <https://ello.com/>\n\nListed under Learning Assistants, Language Learning.\n"
+updated_at: "2026-12-07 19:52"

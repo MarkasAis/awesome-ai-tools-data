@@ -1,0 +1,14 @@
+name: "Liner AI"
+description: "deja-vu is a command-line tool and MCP server that indexes the session logs 53 coding agents already save on disk, giving them private local memory and fast search with no cloud."
+source_url: "https://liner.ai/"
+featured: false
+category:
+  - "no-code-low-code"
+  - "ml-platforms"
+tags:
+  - "free-plan"
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/liner.ai.ico"
+markdown: "## Overview\n\ndeja-vu is a command-line tool and MCP server that indexes the session logs 53 coding agents already save on disk, giving them private local memory and fast search with no cloud.\n\n## Links\n\n- Website: <https://liner.ai/>\n\nListed under No-Code & Low-Code, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

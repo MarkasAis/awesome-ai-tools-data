@@ -1,0 +1,13 @@
+name: "ETok AI"
+description: "ETok publishes hands-on tutorials on programming with AI models, covering OpenAI, Claude, Gemini and command-line coding tools such as Claude Code and Codex."
+source_url: "https://etok.ai/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags:
+  - "cli"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/etok.ai.ico"
+markdown: "## Overview\n\nETok publishes hands-on tutorials on programming with AI models, covering OpenAI, Claude, Gemini and command-line coding tools such as Claude Code and Codex.\n\n## Links\n\n- Website: <https://etok.ai/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

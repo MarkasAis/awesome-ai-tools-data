@@ -1,0 +1,13 @@
+name: "Featherless AI"
+description: "Serverless hosting for open models: a huge catalog from Hugging Face reachable with one API key and no servers to run."
+source_url: "https://featherless.ai/"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "open-source-models"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/featherless.ai.ico"
+markdown: "## Overview\n\nServerless hosting for open models: a huge catalog from Hugging Face reachable with one API key and no servers to run.\n\n## Links\n\n- Website: <https://featherless.ai/>\n\nListed under Model APIs & Hosting, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

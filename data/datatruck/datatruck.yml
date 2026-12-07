@@ -1,0 +1,12 @@
+name: "Datatruck"
+description: "Datatruck is a cloud transportation management system for trucking companies, with AI features and financial insights in one place."
+source_url: "https://datatruck.io/"
+featured: false
+category:
+  - "data-analysis"
+  - "project-management"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/datatruck.io.ico"
+markdown: "## Overview\n\nDatatruck is a cloud transportation management system for trucking companies, with AI features and financial insights in one place.\n\n## Links\n\n- Website: <https://datatruck.io/>\n\nListed under Data Analysis & BI, Project Management.\n"
+updated_at: "2026-12-07 19:52"

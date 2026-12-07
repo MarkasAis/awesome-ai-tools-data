@@ -1,0 +1,13 @@
+name: "Wix Studio"
+description: "A web design platform for agencies with AI features for layout and content generation. It includes prototyping and development tools."
+source_url: "https://www.wix.com/studio"
+featured: false
+category:
+  - "website-builders"
+  - "ui-ux-design"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/wix.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://www.wix.com/studio>\r\n\r\nLicense: Proprietary.\n"
+updated_at: "2026-12-07 19:52"

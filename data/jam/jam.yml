@@ -1,0 +1,14 @@
+name: "Jam"
+description: "Jam is a browser extension that lets software teams record bug reports with a screen capture and the technical data developers need, such as console output, network calls and device information."
+source_url: "https://jam.dev/"
+featured: false
+category:
+  - "testing-qa"
+  - "developer-tools"
+  - "screen-recording"
+tags:
+  - "browser-extension"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/jam.dev.ico"
+markdown: "## Overview\n\nJam is a browser extension that lets software teams record bug reports with a screen capture and the technical data developers need, such as console output, network calls and device information.\n\n## Links\n\n- Website: <https://jam.dev/>\n\nListed under Testing & QA, Developer Tools, Screen & Video Recording.\n"
+updated_at: "2026-12-07 19:52"

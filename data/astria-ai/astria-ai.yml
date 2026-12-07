@@ -1,0 +1,14 @@
+name: "Astria AI"
+description: "Astria creates AI product photoshoots and fashion lookbooks for online brands, and exposes an API to tune image models on your own products, models and style."
+source_url: "https://astria.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "ecommerce"
+  - "fashion-try-on"
+tags:
+  - "api"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/astria.ai.ico"
+markdown: "## Overview\n\nAstria creates AI product photoshoots and fashion lookbooks for online brands, and exposes an API to tune image models on your own products, models and style.\n\n## Links\n\n- Website: <https://astria.ai/>\n\nListed under AI Image Generators, E-commerce, Fashion & Virtual Try-On.\n"
+updated_at: "2026-12-07 19:52"

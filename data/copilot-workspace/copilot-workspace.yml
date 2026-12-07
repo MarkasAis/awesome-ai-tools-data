@@ -1,0 +1,12 @@
+name: "Copilot Workspace"
+description: "A GitHub agentic development environment that takes an issue and produces a plan, a spec and the code changes to carry it out, for everyday programming tasks."
+source_url: "https://githubnext.com/projects/copilot-workspace"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/githubnext.com.ico"
+markdown: "## Overview\n\nA GitHub agentic development environment that takes an issue and produces a plan, a spec and the code changes to carry it out, for everyday programming tasks.\n\n## Links\n\n- Website: <https://githubnext.com/projects/copilot-workspace>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

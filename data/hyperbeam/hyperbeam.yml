@@ -1,0 +1,14 @@
+name: "Hyperbeam"
+description: "Hyperbeam is an API for embedding shared virtual computers and browsers in web apps, so several people can open any site together with synced audio and video."
+source_url: "https://hyperbeam.com/"
+featured: false
+category:
+  - "team-collaboration"
+  - "developer-tools"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/hyperbeam.com.ico"
+markdown: "## Overview\n\nHyperbeam is an API for embedding shared virtual computers and browsers in web apps, so several people can open any site together with synced audio and video.\n\n## Links\n\n- Website: <https://hyperbeam.com/>\n\nListed under Team Collaboration, Developer Tools, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

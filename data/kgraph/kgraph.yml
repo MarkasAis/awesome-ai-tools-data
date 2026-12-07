@@ -1,0 +1,12 @@
+name: "KGraph"
+description: "KGraph is an open-source library for fast approximate nearest neighbor search in high-dimensional vector spaces, applicable to vector database solutions."
+source_url: "https://github.com/aaalgo/kgraph"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# KGraph\r\n\r\nKGraph is an open-source library for fast approximate nearest neighbor (ANN) search in high-dimensional vector spaces, with applications in vector database solutions and similarity search.\r\n\r\n## Features\r\n- **k-NN Graph Construction:** Builds k-nearest neighbor graphs for datasets.\r\n- **Online k-NN Search:** Supports fast approximate search using the constructed k-NN graph as an index.\r\n- **Heuristic Algorithms:** Implements generic and fast heuristic algorithms for ANN search.\r\n- **C++ API:** Main API is in C++, providing maximum flexibility and performance. Users define custom similarity functions via oracles (callback classes).\r\n- **Python Wrapper:** Provides a Python API (`kgraph`), supporting Euclidean and Angular distances on rows of NumPy matrices.\r\n- **Parameter Tuning:** Both index construction and search support various optional parameters to tune performance.\r\n- **Efficient Oracle Implementations:** Includes oracle implementations for common similarity measures.\r\n- **No Assumptions on Similarity Properties:** Algorithms do not assume properties like the triangle inequality.\r\n- **Installation:** Can be built using CMake or a provided Makefile; Python API installable with `python setup.py install`.\r\n- **Open Source:** Source code available on GitHub under an open-source license.\r\n\r\n## Pricing\r\nKGraph is open-source and free to use.\r\n\r\n## Links\r\n- [GitHub Repository](https://github.com/aaalgo/kgraph)\r\n- [Doxygen Documentation](http://aaalgo.github.io/kgraph/doc/html/annotated.html)\n"
+updated_at: "2026-12-07 19:52"

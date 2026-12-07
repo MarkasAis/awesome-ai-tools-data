@@ -1,0 +1,12 @@
+name: "ModernMT"
+description: "ModernMT is an adaptive machine translation service that gives context-aware real-time output and keeps improving from user corrections. It is now evolving into Lara."
+source_url: "https://modernmt.com/"
+featured: false
+category:
+  - "translation"
+tags:
+  - "api"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/modernmt.com.ico"
+markdown: "## Overview\n\nModernMT is an adaptive machine translation service that gives context-aware real-time output and keeps improving from user corrections. It is now evolving into Lara.\n\n## Links\n\n- Website: <https://modernmt.com/>\n\nListed under Translation.\n"
+updated_at: "2026-12-07 19:52"

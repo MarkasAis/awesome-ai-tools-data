@@ -1,0 +1,14 @@
+name: "Moshi"
+description: "Moshi is a phone terminal for iOS and Android that links to remote machines over SSH or Mosh, so developers can watch and steer coding agents away from their desk."
+source_url: "https://getmoshi.app/"
+featured: false
+category:
+  - "developer-tools"
+  - "devops-cloud"
+tags:
+  - "mobile-app"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/getmoshi.app.ico"
+markdown: "## Overview\n\nMoshi is a phone terminal for iOS and Android that links to remote machines over SSH or Mosh, so developers can watch and steer coding agents away from their desk.\n\n## Links\n\n- Website: <https://getmoshi.app/>\n\nListed under Developer Tools, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "OpenALPR"
+description: "OpenALPR, from Rekor, adds automatic license plate and vehicle recognition to IP, traffic and security cameras, for organizations that need to identify cars on video."
+source_url: "https://openalpr.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "ocr"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/openalpr.com.ico"
+markdown: "## Overview\n\nOpenALPR, from Rekor, adds automatic license plate and vehicle recognition to IP, traffic and security cameras, for organizations that need to identify cars on video.\n\n## Links\n\n- Website: <https://openalpr.com/>\n\nListed under Image Recognition & Vision, OCR.\n"
+updated_at: "2026-12-07 19:52"

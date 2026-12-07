@@ -1,0 +1,13 @@
+name: "halo-record"
+description: "halo-record keeps a hash-chained, tamper-evident log of what an agent did: tools used, models queried and data touched, with reports anyone can verify and policy checks."
+source_url: "https://github.com/bkuan001/halo-record"
+featured: false
+category:
+  - "ai-governance"
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nhalo-record keeps a hash-chained, tamper-evident log of what an agent did: tools used, models queried and data touched, with reports anyone can verify and policy checks.\n\n## Links\n\n- Repository: <https://github.com/bkuan001/halo-record>\n\nLicense: Apache-2.0.\n\nListed under AI Governance & Safety, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

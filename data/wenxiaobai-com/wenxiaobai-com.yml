@@ -1,0 +1,14 @@
+name: "问小白"
+description: "Wenxiaobai is a Chinese AI assistant with free access to top models including DeepSeek, offering web and academic search, deep research, image creation and editing, and companion agents."
+source_url: "https://wenxiaobai.com/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "ai-search-engines"
+  - "research-tools"
+tags:
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/wenxiaobai.com.ico"
+markdown: "## Overview\n\nWenxiaobai is a Chinese AI assistant with free access to top models including DeepSeek, offering web and academic search, deep research, image creation and editing, and companion agents.\n\n## Links\n\n- Website: <https://wenxiaobai.com/>\n\nListed under AI Chatbots, AI Search Engines, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

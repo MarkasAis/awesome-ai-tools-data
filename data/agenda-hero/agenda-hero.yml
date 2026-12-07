@@ -1,0 +1,12 @@
+name: "Agenda Hero"
+description: "AI Usage Menu is a free open-source Mac app that tracks session and weekly consumption for Claude Code and Codex in the menu bar and Dock, with reset times, reading local logs so no sign-in is needed."
+source_url: "https://agendahero.com/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "document-extraction"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/agendahero.com.ico"
+markdown: "## Overview\n\nAI Usage Menu is a free open-source Mac app that tracks session and weekly consumption for Claude Code and Codex in the menu bar and Dock, with reset times, reading local logs so no sign-in is needed.\n\n## Links\n\n- Website: <https://agendahero.com/>\n\nListed under Calendar & Scheduling, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

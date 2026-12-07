@@ -1,0 +1,14 @@
+name: "Wordvice AI"
+description: "Wordvice AI is a free writing helper with a text editor, reviser, translator and paraphraser, designed for academic and professional authors."
+source_url: "https://wordvice.ai/"
+featured: false
+category:
+  - "grammar-checkers"
+  - "rewriting-paraphrasing"
+  - "academic-writing"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/wordvice.ai.ico"
+markdown: "## Overview\n\nWordvice AI is a free writing helper with a text editor, reviser, translator and paraphraser, designed for academic and professional authors.\n\n## Links\n\n- Website: <https://wordvice.ai/>\n\nListed under Grammar & Spelling Checkers, Rewriting & Paraphrasing, Essay & Academic Writing.\n"
+updated_at: "2026-12-07 19:52"

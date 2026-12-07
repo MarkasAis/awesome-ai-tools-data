@@ -1,0 +1,14 @@
+name: "FaceSwapper.ai"
+description: "FaceSwapper is a free online AI face swap for photos and videos that needs no sign-up and has no credit limits."
+source_url: "https://faceswapper.ai/"
+featured: false
+category:
+  - "photo-editors"
+  - "video-editors"
+  - "fun-tools"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/faceswapper.ai.ico"
+markdown: "## Overview\n\nFaceSwapper is a free online AI face swap for photos and videos that needs no sign-up and has no credit limits.\n\n## Links\n\n- Website: <https://faceswapper.ai/>\n\nListed under AI Photo Editors, AI Video Editors, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "True Harmony AI"
+description: "Analyzes a face photo for harmony and delivers a personalized report with suggestions and visualizations of an improved look."
+source_url: "https://trueharmony.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "image-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/trueharmony.ai.ico"
+markdown: "## Overview\n\nAnalyzes a face photo for harmony and delivers a personalized report with suggestions and visualizations of an improved look.\n\n## Links\n\n- Website: <https://trueharmony.ai/>\n\nListed under Image Recognition & Vision, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

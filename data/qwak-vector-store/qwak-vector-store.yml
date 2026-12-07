@@ -1,0 +1,11 @@
+name: "Qwak Vector Store"
+description: "Qwak provides a vector store solution engineered for optimized storage and querying of vector embeddings, offering efficient search capabilities, high performance, scalability, and data retrieval by identifying similarities among data points."
+source_url: "https://jfrog.com/jfrog-ml"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/jfrog.com.ico"
+markdown: "**Qwak Vector Store**\r\n\r\nQwak provides a vector store solution engineered for optimized storage and querying of vector embeddings, offering efficient search capabilities, high performance, scalability, and data retrieval by identifying similarities among data points.\r\n\r\n**Features**\r\n\r\n*   Optimized storage of vector embeddings\r\n*   Efficient querying of vector embeddings\r\n*   High-performance search capabilities\r\n*   Scalability\r\n*   Data retrieval by identifying similarities among data points\r\n\r\n**Pricing**\r\n\r\nPricing information is not available in the provided content.\n"
+updated_at: "2026-12-07 19:52"

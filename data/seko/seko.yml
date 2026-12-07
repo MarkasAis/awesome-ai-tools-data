@@ -1,0 +1,13 @@
+name: "Seko"
+description: "SenseTime's AI video platform where plain-language input produces the script, storyboard and finished video, taking a story from idea to picture."
+source_url: "https://seko.sensetime.com/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+  - "script-writing"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/seko.sensetime.com.ico"
+markdown: "## Overview\n\nSenseTime's AI video platform where plain-language input produces the script, storyboard and finished video, taking a story from idea to picture.\n\n## Links\n\n- Website: <https://seko.sensetime.com/>\n\nListed under AI Video Generators, Text to Video, Script Writing.\n"
+updated_at: "2026-12-07 19:52"

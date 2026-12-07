@@ -1,0 +1,13 @@
+name: "MusicGPT"
+description: "MusicGPT generates songs, beats, instrumentals and sound effects from prompts, and also edits music, splits stems, swaps voices and cleans up audio."
+source_url: "https://musicgpt.com/"
+featured: false
+category:
+  - "music-generators"
+  - "voice-changers"
+  - "audio-editing"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/musicgpt.com.ico"
+markdown: "## Overview\n\nMusicGPT generates songs, beats, instrumentals and sound effects from prompts, and also edits music, splits stems, swaps voices and cleans up audio.\n\n## Links\n\n- Website: <https://musicgpt.com/>\n\nListed under Music Generators, Voice Changers, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Clerk Chat"
+description: "Clerk Chat adds texting, WhatsApp, fax and calling to Microsoft Teams numbers, and can deploy AI voice and messaging agents for business communication."
+source_url: "https://clerk.chat/"
+featured: false
+category:
+  - "customer-support"
+  - "ai-chatbots"
+  - "voice-assistants"
+tags:
+  - "plugin"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/clerk.chat.ico"
+markdown: "## Overview\n\nClerk Chat adds texting, WhatsApp, fax and calling to Microsoft Teams numbers, and can deploy AI voice and messaging agents for business communication.\n\n## Links\n\n- Website: <https://clerk.chat/>\n\nListed under Customer Support, AI Chatbots, Voice Assistants & Voice Agents.\n"
+updated_at: "2026-12-07 19:52"

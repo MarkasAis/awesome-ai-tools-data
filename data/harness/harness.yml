@@ -1,0 +1,12 @@
+name: "Harness"
+description: "Harness is an AI software delivery platform where purpose-built agents handle the development lifecycle, including CI/CD pipelines that deploy with smart checks and roll back on their own."
+source_url: "https://harness.io/"
+featured: false
+category:
+  - "devops-cloud"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/harness.io.ico"
+markdown: "## Overview\n\nHarness is an AI software delivery platform where purpose-built agents handle the development lifecycle, including CI/CD pipelines that deploy with smart checks and roll back on their own.\n\n## Links\n\n- Website: <https://harness.io/>\n\nListed under DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

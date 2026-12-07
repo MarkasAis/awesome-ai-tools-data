@@ -1,0 +1,13 @@
+name: "法行宝"
+description: "Baidu's Faxingbao is a free AI lawyer that answers legal questions in Chinese, with help on documents and case analysis."
+source_url: "https://ailegal.baidu.com/"
+featured: false
+category:
+  - "legal"
+  - "document-assistants"
+tags:
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/ailegal.baidu.com.ico"
+markdown: "## Overview\n\nBaidu's Faxingbao is a free AI lawyer that answers legal questions in Chinese, with help on documents and case analysis.\n\n## Links\n\n- Website: <https://ailegal.baidu.com/>\n\nListed under Legal & Contracts, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

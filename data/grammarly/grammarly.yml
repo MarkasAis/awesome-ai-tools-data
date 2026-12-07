@@ -1,0 +1,16 @@
+name: "Grammarly"
+description: "Grammarly is an AI-powered writing assistant that checks grammar, spelling, punctuation, and style. It offers browser extensions, desktop apps, and integrations with popular platforms. A free plan is available, with premium and business tiers for advanced features."
+source_url: "https://www.grammarly.com/"
+featured: false
+category:
+  - "grammar-checkers"
+  - "writing-assistants"
+  - "rewriting-paraphrasing"
+tags:
+  - "free-plan"
+  - "api"
+  - "enterprise"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/grammarly.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://www.grammarly.com/>\n"
+updated_at: "2026-12-07 19:52"

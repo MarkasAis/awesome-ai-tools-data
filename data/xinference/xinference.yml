@@ -1,0 +1,11 @@
+name: "Xinference"
+description: "Open-source platform for serving LLMs, embedding models, and multimodal models with OpenAI-compatible APIs, distributed deployment, and automatic batching for scalable AI model inference."
+source_url: "https://inference.readthedocs.io/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/inference.readthedocs.io.ico"
+markdown: "## Overview\r\n\r\nXinference (Xorbits Inference) is a powerful platform designed to serve language, speech recognition, and multimodal models. It enables running inference using any open-source LLMs, embedding models, and multimodal models either in the cloud or on-premises.\r\n\r\n## Key Features for Vector Embeddings\r\n\r\n- **Embedding Support**: Creates text embeddings for vector search applications\r\n- **LangChain Integration**: XinferenceEmbeddings class for seamless integration\r\n- **Multiple Models**: Supports various embedding models for different use cases\r\n\r\n## Inference Capabilities\r\n\r\n- **OpenAI-Compatible API**: RESTful API including Function Calling\r\n- **Multiple Interfaces**: RPC, CLI, and WebUI for model management\r\n- **Distributed Deployment**: Seamless distribution across multiple devices or machines\r\n- **Automatic Batching**: Concurrent requests automatically batched for higher throughput\r\n\r\n## Architecture\r\n\r\nXorbitsAI builds production-ready infrastructure for:\r\n- Model Inference at scale\r\n- AI Agent orchestration\r\n- Intelligent system deployment\r\n\r\n## Platform Support\r\n\r\n- Cloud deployment\r\n- On-premises installation\r\n- Edge computing scenarios\r\n\r\n## Use Cases\r\n\r\n- Large-scale embedding generation\r\n- Multi-model AI applications\r\n- Enterprise LLM deployment\r\n- Vector search pipelines\r\n- Distributed AI inference\n"
+updated_at: "2026-12-07 19:52"

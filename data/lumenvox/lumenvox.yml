@@ -1,0 +1,12 @@
+name: "LumenVox"
+description: "LumenVox is a proprietary text-to-speech system first released in 2011, with 57 voices across 20+ languages including Danish, Dutch, English, French, German, Icelandic, Spanish and Welsh."
+source_url: "https://capacity.com/conversational-ai-software/?company=lumenvox.com"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "enterprise"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/capacity.com.ico"
+markdown: "## Overview\r\n\r\nLumenVox is a proprietary text-to-speech system developed by LumenVox.\r\n\r\n## Technical Details\r\n\r\n- **First public release date**: 2011\r\n- **Latest stable version**: 2019\r\n- **License**: Proprietary\r\n- **Available languages**: Danish, Dutch, English (Australian), English (US), English (UK), English (Welsh), English (Indian), French, French (Canadian), German, Icelandic, Italian, Polish, Portuguese, Portuguese (Brazilian), Romanian, Russian, Spanish (North American), Spanish (Latin American), Spanish (Castilian), Swedish, Turkish, Welsh, Welsh English\r\n- **Available voices**: 57\r\n- **Programming language**: C/C++\r\n- **Operating system(s)**: Windows, Linux\r\n\r\n## Technical Voice Details\r\n\r\n- SSML support: Yes\r\n- SAPI version: 5.x\r\n- WS support: Yes\r\n- PLS support: Yes\r\n- CLI support: Yes\n"
+updated_at: "2026-12-07 19:52"

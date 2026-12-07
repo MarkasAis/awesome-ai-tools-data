@@ -1,0 +1,14 @@
+name: "Dust"
+description: "Dust lets teams build and share custom AI agents that draw on company data and tools, choosing a different model per task while people stay in control."
+source_url: "https://dust.tt/"
+featured: false
+category:
+  - "agent-builders"
+  - "knowledge-management"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/dust.tt.ico"
+markdown: "## Overview\n\nDust lets teams build and share custom AI agents that draw on company data and tools, choosing a different model per task while people stay in control.\n\n## Links\n\n- Website: <https://dust.tt/>\n\nListed under Agent Builders & Frameworks, Knowledge Bases, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

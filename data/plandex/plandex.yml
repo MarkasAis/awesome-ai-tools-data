@@ -1,0 +1,14 @@
+name: "Plandex"
+description: "Plandex is a terminal-based open-source coding agent for large projects, planning and generating code for complex tasks from text prompts."
+source_url: "https://github.com/plandex-ai/plandex"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPlandex is a terminal-based open-source coding agent for large projects, planning and generating code for complex tasks from text prompts.\n\n## Links\n\n- Repository: <https://github.com/plandex-ai/plandex>\n\nLicense: MIT.\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

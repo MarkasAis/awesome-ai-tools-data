@@ -1,0 +1,14 @@
+name: "OpenPaw"
+description: "OpenPaw is a setup wizard (npx pawmode) that equips Claude Code with skills for mail, calendars and smart home, adding persistent memory and Telegram access."
+source_url: "https://github.com/daxaur/openpaw"
+featured: false
+category:
+  - "personal-assistants"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpenPaw is a setup wizard (npx pawmode) that equips Claude Code with skills for mail, calendars and smart home, adding persistent memory and Telegram access.\n\n## Links\n\n- Repository: <https://github.com/daxaur/openpaw>\n\nLicense: MIT.\n\nListed under Personal Assistants, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

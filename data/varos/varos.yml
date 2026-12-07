@@ -1,0 +1,12 @@
+name: "Varos"
+description: "Varos uses AI agents that run quick micro-interviews with employees to surface knowledge that would otherwise stay hidden, doing business analyst work faster and more cheaply."
+source_url: "https://varos.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "research-tools"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/varos.com.ico"
+markdown: "## Overview\n\nVaros uses AI agents that run quick micro-interviews with employees to surface knowledge that would otherwise stay hidden, doing business analyst work faster and more cheaply.\n\n## Links\n\n- Website: <https://varos.com/>\n\nListed under Data Analysis & BI, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

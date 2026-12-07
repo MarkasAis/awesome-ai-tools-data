@@ -1,0 +1,13 @@
+name: "Thesify"
+description: "Thesify gives researchers two AI tools: Coauthor for academic writing and Reviewer, which simulates how journal reviewers would judge a paper before submission."
+source_url: "https://thesify.ai/"
+featured: false
+category:
+  - "academic-writing"
+  - "essay-checkers"
+  - "research-tools"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/thesify.ai.ico"
+markdown: "## Overview\n\nThesify gives researchers two AI tools: Coauthor for academic writing and Reviewer, which simulates how journal reviewers would judge a paper before submission.\n\n## Links\n\n- Website: <https://thesify.ai/>\n\nListed under Essay & Academic Writing, Essay Graders & Feedback, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Doforu"
+description: "Doforu is a local-first desktop tool that takes a goal, plans it, divides the work into subtasks, runs sub-agents in parallel on 15 or more models, and returns the outcome."
+source_url: "https://doforu.ai/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "local-ai"
+tags:
+  - "desktop-app"
+  - "local"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/doforu.ai.ico"
+markdown: "## Overview\n\nDoforu is a local-first desktop tool that takes a goal, plans it, divides the work into subtasks, runs sub-agents in parallel on 15 or more models, and returns the outcome.\n\n## Links\n\n- Website: <https://doforu.ai/>\n\nListed under Autonomous Agents, Local AI.\n"
+updated_at: "2026-12-07 19:52"

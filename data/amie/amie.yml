@@ -1,0 +1,12 @@
+name: "Amie"
+description: "Amie is a calendar app with an AI assistant that schedules, takes meeting notes and turns them into summaries and to-dos."
+source_url: "https://amie.so/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "meeting-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/amie.so.ico"
+markdown: "## Overview\n\nAmie is a calendar app with an AI assistant that schedules, takes meeting notes and turns them into summaries and to-dos.\n\n## Links\n\n- Website: <https://amie.so/>\n\nListed under Calendar & Scheduling, Meeting Assistants.\n"
+updated_at: "2026-12-07 19:52"

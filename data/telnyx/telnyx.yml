@@ -1,0 +1,14 @@
+name: "Telnyx"
+description: "Telnyx delivers voice APIs, SIP trunking, and a global private network for real-time communications. It offers per-second billing and programmable voice features. Pay-as-you-go."
+source_url: "https://telnyx.com/"
+featured: false
+category:
+  - "customer-support"
+  - "speech-to-text"
+  - "text-to-speech"
+tags:
+  - "api"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/telnyx.com.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://telnyx.com/>\n"
+updated_at: "2026-12-07 19:52"

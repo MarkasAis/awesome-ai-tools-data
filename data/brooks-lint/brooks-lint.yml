@@ -1,0 +1,13 @@
+name: "brooks-lint"
+description: "This Claude Code plugin and agent skill set audits a codebase using twelve classic engineering books, names the source behind each finding and rates overall codebase health on a scale of zero to 100."
+source_url: "https://github.com/hyhmrright/brooks-lint"
+featured: false
+category:
+  - "code-review"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThis Claude Code plugin and agent skill set audits a codebase using twelve classic engineering books, names the source behind each finding and rates overall codebase health on a scale of zero to 100.\n\n## Links\n\n- Repository: <https://github.com/hyhmrright/brooks-lint>\n\nLicense: MIT.\n\nListed under Code Review.\n"
+updated_at: "2026-12-07 19:52"

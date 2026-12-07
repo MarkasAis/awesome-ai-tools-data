@@ -1,0 +1,13 @@
+name: "Peech"
+description: "Peech reads books, articles and documents you give it and produces natural audio matched to the material, for people whose reading pile outgrows their free time."
+source_url: "https://getpeech.com/"
+featured: false
+category:
+  - "text-to-speech"
+  - "document-assistants"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/getpeech.com.ico"
+markdown: "## Overview\n\nPeech reads books, articles and documents you give it and produces natural audio matched to the material, for people whose reading pile outgrows their free time.\n\n## Links\n\n- Website: <https://getpeech.com/>\n\nListed under Text to Speech, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

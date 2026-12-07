@@ -1,0 +1,13 @@
+name: "Olovka AI"
+description: "Olovka helps students write essays faster and then converts them into interactive quizzes for revision. You can start for free."
+source_url: "https://olovka.ai/"
+featured: false
+category:
+  - "academic-writing"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/olovka.ai.ico"
+markdown: "## Overview\n\nOlovka helps students write essays faster and then converts them into interactive quizzes for revision. You can start for free.\n\n## Links\n\n- Website: <https://olovka.ai/>\n\nListed under Essay & Academic Writing, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "NeoApps.AI"
+description: "NeoApps.AI generates a business web app, with logins, permissions by role and AI agents that pause for your approval, from a workflow you describe inside Claude, ChatGPT, Gemini or Codex."
+source_url: "https://neoapps.ai/"
+featured: false
+category:
+  - "app-builders"
+  - "no-code-low-code"
+  - "workflow-automation"
+tags:
+  - "no-code"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/neoapps.ai.ico"
+markdown: "## Overview\n\nNeoApps.AI generates a business web app, with logins, permissions by role and AI agents that pause for your approval, from a workflow you describe inside Claude, ChatGPT, Gemini or Codex.\n\n## Links\n\n- Website: <https://neoapps.ai/>\n\nListed under AI App Builders, No-Code & Low-Code, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

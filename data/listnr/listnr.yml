@@ -1,0 +1,14 @@
+name: "Listnr"
+description: "Listnr turns text into natural-sounding speech with AI, offering cloned voices and expressive audio across 140+ languages and accents."
+source_url: "https://listnr.ai/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-cloning"
+  - "podcast-tools"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/listnr.ai.ico"
+markdown: "## Overview\n\nListnr turns text into natural-sounding speech with AI, offering cloned voices and expressive audio across 140+ languages and accents.\n\n## Links\n\n- Website: <https://listnr.ai/>\n\nListed under Text to Speech, Voice Cloning, Podcast Tools.\n"
+updated_at: "2026-12-07 19:52"

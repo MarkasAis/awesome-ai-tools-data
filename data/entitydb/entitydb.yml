@@ -1,0 +1,11 @@
+name: "EntityDB"
+description: "JavaScript SDK for browser-based vector DB using IndexedDB and Transformers.js (WASM), with batch insert/query via async promises, cosine similarity. For JS app integration, LangChain browser agents; fully client-side vs server APIs."
+source_url: "https://github.com/babycommando/entity-db"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nEntityDB is a powerful, lightweight in-browser database designed for storing and querying vectors. It integrates seamlessly with IndexedDB for persistent storage and Transformers.js to generate embeddings from text, allowing you to build fast and efficient search systems with state-of-the-art models.\r\n\r\n## Key Features\r\n\r\n- **Browser-Native**: Runs entirely in the browser using IndexedDB for local storage\r\n- **Transformers.js Integration**: Seamlessly generate text embeddings with Hugging Face models via Transformers.js\r\n- **Cosine Similarity Search**: Efficient querying based on cosine similarity between vectors\r\n- **Flexible**: Supports both automatic embedding generation and manual insertion of pre-computed embeddings\r\n- **No Server Required**: No need for a server-side component or complex setup\r\n- **WebAssembly SIMD**: Leverages WebAssembly SIMD for performance optimization\r\n\r\n## Use Cases\r\n\r\n- Build search engines\r\n- Recommendation systems\r\n- AI memory applications\r\n- Any app requiring vector similarity search\r\n- Fully decentralized IPFS intelligent entities\r\n\r\n## Installation\r\n\r\nInstall via npm as `@babycommando/entity-db`.\r\n\r\n## Resources\r\n\r\n- GitHub: https://github.com/babycommando/entity-db\r\n- Landing Page: https://entity-db-landing.vercel.app/\n"
+updated_at: "2026-12-07 19:52"

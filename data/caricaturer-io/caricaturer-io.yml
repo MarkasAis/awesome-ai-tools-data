@@ -1,0 +1,13 @@
+name: "Caricaturer.io"
+description: "Upload a photo, pick a drawing style and describe which features to exaggerate, and Caricaturer makes a caricature portrait you can download."
+source_url: "https://caricaturer.io/"
+featured: false
+category:
+  - "avatar-generators"
+  - "image-to-image"
+  - "fun-tools"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/caricaturer.io.ico"
+markdown: "## Overview\n\nUpload a photo, pick a drawing style and describe which features to exaggerate, and Caricaturer makes a caricature portrait you can download.\n\n## Links\n\n- Website: <https://caricaturer.io/>\n\nListed under Avatars & Headshots, Image to Image, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

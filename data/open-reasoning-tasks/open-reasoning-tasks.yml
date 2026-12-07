@@ -1,0 +1,12 @@
+name: "Open Reasoning Tasks"
+description: "Nous Research's comprehensive repository of reasoning tasks for LLMs. Provides benchmark suite and methodology for developing reasoning-focused language models."
+source_url: "https://github.com/NousResearch/Open-Reasoning-Tasks"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nOpen Reasoning Tasks is a comprehensive open-source repository maintained by Nous Research, providing standardized reasoning tasks and benchmarks for evaluating language models.\r\n\r\n## Purpose\r\n\r\n- Benchmark reasoning capabilities\r\n- Train reasoning models\r\n- Evaluate model performance\r\n- Share methodology\r\n- Advance reasoning research\r\n\r\n## Components\r\n\r\n- Diverse reasoning task collection\r\n- Standardized evaluation metrics\r\n- Training methodology\r\n- Reproducible benchmarks\r\n- Community contributions\r\n\r\n## Methodology\r\n\r\n- Solving phase: Workers attempt problems\r\n- Self-assessment: Evaluate own solutions\r\n- Finalization: Choose best submission\r\n- Standardized metrics: Consistent evaluation\r\n\r\n## Use Cases\r\n\r\n- Model development\r\n- Reasoning research\r\n- Benchmark evaluation\r\n- Task creation\r\n- Methodology study\r\n\r\n## Licensing\r\n\r\nApache 2.0 license for open use and modification.\r\n\r\n## Community\r\n\r\nOpen for contributions and collaboration in advancing reasoning capabilities of LLMs.\n"
+updated_at: "2026-12-07 19:52"

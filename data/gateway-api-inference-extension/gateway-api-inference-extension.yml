@@ -1,0 +1,12 @@
+name: "Gateway API Inference Extension"
+description: "Kubernetes SIG project that uses Envoy external processing to turn a compatible Gateway API implementation into an inference gateway for self-hosted models. Open source under Apache-2.0, implemented in Go."
+source_url: "https://github.com/kubernetes-sigs/gateway-api-inference-extension"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nGateway API Inference Extension is a Kubernetes SIG project that uses Envoy external processing to turn a compatible Gateway API implementation into an inference gateway for self-hosted models.\r\n\r\n## Features\r\n\r\n- Uses Envoy external processing\r\n- Turns Gateway API implementation into an inference gateway\r\n- For self-hosted models\r\n- Kubernetes SIG project\r\n\r\n## License\r\n\r\nApache-2.0\r\n\r\n## Implementation Language\r\n\r\nGo\r\n\r\n## Repository\r\n\r\nhttps://github.com/kubernetes-sigs/gateway-api-inference-extension\n"
+updated_at: "2026-12-07 19:52"

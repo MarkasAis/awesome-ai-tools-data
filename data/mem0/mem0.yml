@@ -1,0 +1,12 @@
+name: "Mem0"
+description: "Knowledge engine for AI agent memory and memory layer for AI agents. Replaces complex RAG pipelines with serverless, single-file memory supporting instant retrieval and long-term memory."
+source_url: "https://github.com/mem0ai/mem0"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nMem0 provides a memory layer for AI agents in Python and Rust.\r\n\r\n## Features\r\n\r\n- Instant retrieval and long-term memory\r\n- Serverless, single-file implementation\r\n- Replaces complex RAG pipelines\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

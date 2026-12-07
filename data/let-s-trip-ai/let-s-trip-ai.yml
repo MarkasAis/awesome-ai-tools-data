@@ -1,0 +1,11 @@
+name: "Let's Trip AI"
+description: "Trip planner that builds a personalized, editable itinerary and keeps watching hotel and flight prices so travelers get alerts."
+source_url: "https://letstrip.ai/"
+featured: false
+category:
+  - "travel-planning"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/letstrip.ai.ico"
+markdown: "## Overview\n\nTrip planner that builds a personalized, editable itinerary and keeps watching hotel and flight prices so travelers get alerts.\n\n## Links\n\n- Website: <https://letstrip.ai/>\n\nListed under Travel Planning.\n"
+updated_at: "2026-12-07 19:52"

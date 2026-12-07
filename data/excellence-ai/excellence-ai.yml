@@ -1,0 +1,12 @@
+name: "Excellence AI"
+description: "Excellence helps French students from middle school to prep classes work through maths and physics-chemistry problems themselves, following their teacher's expectations rather than handing out answers."
+source_url: "https://excellence-ai.com/"
+featured: false
+category:
+  - "learning-assistants"
+  - "homework-help"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/excellence-ai.com.ico"
+markdown: "## Overview\n\nExcellence helps French students from middle school to prep classes work through maths and physics-chemistry problems themselves, following their teacher's expectations rather than handing out answers.\n\n## Links\n\n- Website: <https://excellence-ai.com/>\n\nListed under Learning Assistants, Homework Help.\n"
+updated_at: "2026-12-07 19:52"

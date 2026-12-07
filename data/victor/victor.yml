@@ -1,0 +1,12 @@
+name: "Victor"
+description: "Web-optimized Rust vector DB for low-latency on-device storage/search via WASM, with efficient formats and PCA compression for browsers/edge. Supports JS/Rust APIs; compact vs cloud Qdrant."
+source_url: "https://github.com/not-pizza/victor"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\nVictor enables low-latency vector ops in web/edge envs.\r\n\r\n## Features\r\n- WASM browser support\r\n- Efficient storage (1.5KB/1536d)\r\n- PCA compression\r\n- JS/Rust APIs\r\n\r\n## Use Cases\r\n- Browser IoT AI\r\n- Edge semantic search\r\n- Real-time CV web\r\n\r\n## Comparisons\r\n- Web/edge vs cloud Qdrant\r\n- Much smaller footprint\r\n\r\n## Pricing\r\nFree open-source.\n"
+updated_at: "2026-12-07 19:52"

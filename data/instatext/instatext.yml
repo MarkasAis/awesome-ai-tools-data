@@ -1,0 +1,13 @@
+name: "InstaText"
+description: "InstaText is an editing assistant that improves clarity and readability, shows each change it makes and leaves you to accept or reject every one."
+source_url: "https://instatext.io/"
+featured: false
+category:
+  - "writing-assistants"
+  - "grammar-checkers"
+  - "rewriting-paraphrasing"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/instatext.io.ico"
+markdown: "## Overview\n\nInstaText is an editing assistant that improves clarity and readability, shows each change it makes and leaves you to accept or reject every one.\n\n## Links\n\n- Website: <https://instatext.io/>\n\nListed under Writing Assistants, Grammar & Spelling Checkers, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

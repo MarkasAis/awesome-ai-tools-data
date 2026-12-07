@@ -1,0 +1,15 @@
+name: "Periscope"
+description: "Periscope agents operate other software through its screen, each on a separate computer, so tools lacking an API can still be called by sending JSON or through Claude and Cursor via MCP."
+source_url: "https://getperiscope.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+  - "agent-infrastructure"
+tags:
+  - "api"
+  - "free-plan"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/getperiscope.ai.ico"
+markdown: "## Overview\n\nPeriscope agents operate other software through its screen, each on a separate computer, so tools lacking an API can still be called by sending JSON or through Claude and Cursor via MCP.\n\n## Links\n\n- Website: <https://getperiscope.ai/>\n\nListed under Agent Builders & Frameworks, Workflow Automation, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

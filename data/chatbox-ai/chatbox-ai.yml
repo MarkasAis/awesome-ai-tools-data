@@ -1,0 +1,14 @@
+name: "Chatbox AI"
+description: "Chatbox AI lets you talk to DeepSeek, Grok, Gemini, Claude, GPT and other models in one place, with a focus on privacy and API keys you supply."
+source_url: "https://chatboxai.app/"
+featured: false
+category:
+  - "ai-chatbots"
+tags:
+  - "privacy-focused"
+  - "free-plan"
+  - "api"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/chatboxai.app.ico"
+markdown: "## Overview\n\nChatbox AI lets you talk to DeepSeek, Grok, Gemini, Claude, GPT and other models in one place, with a focus on privacy and API keys you supply.\n\n## Links\n\n- Website: <https://chatboxai.app/>\n\nListed under AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

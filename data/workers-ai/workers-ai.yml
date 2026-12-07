@@ -1,0 +1,14 @@
+name: "Workers AI"
+description: "Workers AI is Cloudflare's service for running AI models, priced per model with a free allowance. The page shown describes Clef, a multimodal decision model with 27B parameters."
+source_url: "https://developers.cloudflare.com/workers-ai/models/clef"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "llms"
+tags:
+  - "api"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/developers.cloudflare.com.ico"
+markdown: "## Overview\n\nWorkers AI is Cloudflare's service for running AI models, priced per model with a free allowance. The page shown describes Clef, a multimodal decision model with 27B parameters.\n\n## Links\n\n- Website: <https://developers.cloudflare.com/workers-ai/models/clef>\n\nListed under Model APIs & Hosting, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

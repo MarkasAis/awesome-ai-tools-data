@@ -1,0 +1,14 @@
+name: "Mindflow"
+description: "Mindflow coordinates AI agents and automated workflows for IT, security and operations teams, drawing on over 5,000 integrations."
+source_url: "https://mindflow.io/"
+featured: false
+category:
+  - "workflow-automation"
+  - "no-code-low-code"
+  - "devops-cloud"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/mindflow.io.ico"
+markdown: "## Overview\n\nMindflow coordinates AI agents and automated workflows for IT, security and operations teams, drawing on over 5,000 integrations.\n\n## Links\n\n- Website: <https://mindflow.io/>\n\nListed under Workflow Automation, No-Code & Low-Code, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

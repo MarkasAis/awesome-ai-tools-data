@@ -1,0 +1,15 @@
+name: "OmniRoute"
+description: "OmniRoute is a self-hostable AI gateway that gives one OpenAI-compatible endpoint across hundreds of providers, with fallback routing, caching and encrypted key storage."
+source_url: "https://github.com/cheaper-inference/OmniRoute"
+featured: false
+category:
+  - "llm-gateways"
+  - "model-apis-hosting"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOmniRoute is a self-hostable AI gateway that gives one OpenAI-compatible endpoint across hundreds of providers, with fallback routing, caching and encrypted key storage.\n\n## Links\n\n- Repository: <https://github.com/cheaper-inference/OmniRoute>\n\nLicense: MIT.\n\nListed under LLM Gateways & Routers, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

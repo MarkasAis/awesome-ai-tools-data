@@ -1,0 +1,13 @@
+name: "Scale Spellbook"
+description: "Scale's generative AI platform for enterprises to build, compare and deploy LLM apps customized with their own data."
+source_url: "https://scale.com/genai-platform"
+featured: false
+category:
+  - "agent-builders"
+  - "llmops-observability"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/scale.com.ico"
+markdown: "## Overview\n\nScale's generative AI platform for enterprises to build, compare and deploy LLM apps customized with their own data.\n\n## Links\n\n- Website: <https://scale.com/genai-platform>\n\nListed under Agent Builders & Frameworks, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

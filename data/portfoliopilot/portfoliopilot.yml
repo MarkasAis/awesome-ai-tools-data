@@ -1,0 +1,13 @@
+name: "PortfolioPilot"
+description: "Self-directed investors track holdings, optimize taxes and receive financial guidance that mixes AI with human-built methods. Free to start."
+source_url: "https://portfoliopilot.com/"
+featured: false
+category:
+  - "investing-trading"
+  - "tax"
+tags:
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/portfoliopilot.com.ico"
+markdown: "## Overview\n\nSelf-directed investors track holdings, optimize taxes and receive financial guidance that mixes AI with human-built methods. Free to start.\n\n## Links\n\n- Website: <https://portfoliopilot.com/>\n\nListed under Investing & Trading, Tax.\n"
+updated_at: "2026-12-07 19:52"

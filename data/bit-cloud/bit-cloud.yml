@@ -1,0 +1,13 @@
+name: "Bit Cloud"
+description: "Bit Cloud ties people, AI agents and repositories into one graph of reusable software components, so each change only reaches the parts that depend on it."
+source_url: "https://bit.cloud/"
+featured: false
+category:
+  - "developer-tools"
+  - "team-collaboration"
+  - "agent-infrastructure"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/bit.cloud.ico"
+markdown: "## Overview\n\nBit Cloud ties people, AI agents and repositories into one graph of reusable software components, so each change only reaches the parts that depend on it.\n\n## Links\n\n- Website: <https://bit.cloud/>\n\nListed under Developer Tools, Team Collaboration, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Bonsai"
+description: "Bonsai combines client handling, project delivery and finances for service businesses in a single suite."
+source_url: "https://hellobonsai.com/"
+featured: false
+category:
+  - "crm"
+  - "project-management"
+  - "accounting"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/hellobonsai.com.ico"
+markdown: "## Overview\n\nBonsai combines client handling, project delivery and finances for service businesses in a single suite.\n\n## Links\n\n- Website: <https://hellobonsai.com/>\n\nListed under CRM, Project Management, Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

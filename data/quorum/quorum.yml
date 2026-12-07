@@ -1,0 +1,14 @@
+name: "Quorum"
+description: "Quorum runs structured debates between different LLMs and agent command-line tools, using critique and synthesis, from a terminal UI, MCP or a web version."
+source_url: "https://github.com/Detrol/quorum-cli"
+featured: false
+category:
+  - "ai-chatbots"
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "cli"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nQuorum runs structured debates between different LLMs and agent command-line tools, using critique and synthesis, from a terminal UI, MCP or a web version.\n\n## Links\n\n- Repository: <https://github.com/Detrol/quorum-cli>\n\nListed under AI Chatbots, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

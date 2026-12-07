@@ -1,0 +1,12 @@
+name: "Embedchain"
+description: "Open Source RAG Framework designed to be 'Conventional but Configurable', streamlining the creation of RAG applications with efficient data management, embeddings generation, and vector storage."
+source_url: "https://github.com/joaomdmoura/embedchain"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nEmbedchain is an Open Source RAG Framework that makes it easy to create and deploy AI apps, following the design principle of being \"Conventional but Configurable\" to serve both software engineers and machine learning engineers.\r\n\r\n## Key Features\r\n\r\nEmbedchain streamlines the creation of Retrieval-Augmented Generation (RAG) applications, offering a seamless process for managing various types of unstructured data. It efficiently:\r\n- Segments data into manageable chunks\r\n- Generates relevant embeddings\r\n- Stores them in a vector database for optimized retrieval\r\n\r\n## APIs and Capabilities\r\n\r\nWith a suite of diverse APIs, it enables users to:\r\n- Extract contextual information\r\n- Find precise answers\r\n- Engage in interactive chat conversations tailored to their own data\r\n\r\n## Customization Options\r\n\r\nUsers can tailor the system to meet specific needs, whether for simple projects or complex AI applications. The framework accepts a yaml_path parameter for configuration - if not provided, a default configuration is used. Browse the documentation to review various customization options.\r\n\r\n## Integrations\r\n\r\n- Can be used as a retriever integrated with LangChain\r\n- Supports integration with OpenAI API\r\n- Flask-based chatbot implementations\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

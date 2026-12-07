@@ -1,0 +1,12 @@
+name: "PageANN"
+description: "Disk-based approximate nearest neighbor search framework with page-aligned graph structure. Achieves 1.85x-10.83x higher throughput than state-of-the-art methods through optimized SSD utilization."
+source_url: "https://github.com/Dingyi-Kang/PageANN"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nPageANN is a disk-based approximate nearest neighbor search (ANNS) framework designed for high performance and scalability. The framework enables efficient large-scale ANN search under various memory budgets while maintaining high recall accuracy.\r\n\r\n## Key Innovation\r\n\r\nPageANN introduces a page-node graph structure that aligns logical graph nodes with physical SSD pages, where similar vectors are clustered into page nodes. This mapping ensures that each visited graph node corresponds to a single SSD page read.\r\n\r\n## Technical Approach\r\n\r\n- Co-designed disk data layout leverages page-node structure\r\n- Merging technique stores only representative vectors and topology information\r\n- Avoids unnecessary reads through intelligent data organization\r\n- Memory management strategy combines lightweight indexing with coordinated memory-disk allocation\r\n\r\n## Performance Results\r\n\r\nExperimental results demonstrate significant advantages:\r\n- 1.85x-10.83x higher throughput vs. state-of-the-art disk-based ANNS methods\r\n- 51.7%-91.9% lower latency across different datasets and memory budgets\r\n- Maintains comparable high recall accuracy\r\n- Reduces random I/O through page-level graph organization\r\n- Improves SSD utilization during vector search\r\n\r\n## Research\r\n\r\nPublished on arXiv (2509.25487) in late 2025. PageANN extends Microsoft's DiskANN with page-level graph organization.\r\n\r\n## Availability\r\n\r\nSource code available on GitHub.\n"
+updated_at: "2026-12-07 19:52"

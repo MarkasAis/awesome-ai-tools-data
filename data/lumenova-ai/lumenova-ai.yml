@@ -1,0 +1,13 @@
+name: "Lumenova AI"
+description: "Lumenova AI provides responsible AI governance with automated fairness assessments and governance workflows designed for non-technical staff, supporting AI compliance and risk management."
+source_url: "https://www.lumenova.ai/platform"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "enterprise"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/lumenova.ai.ico"
+markdown: "## Overview\r\n\r\nLumenova AI is a responsible AI governance platform offering automated fairness assessments and governance workflows accessible to non-technical staff.\r\n\r\n## Features\r\n\r\n- Automated fairness assessments\r\n- Governance workflows\r\n- Responsible AI controls\r\n- Non-technical user interface\r\n- AI compliance support\r\n\r\n## Pricing\r\n\r\nPricing information is not publicly disclosed; contact Lumenova AI for details.\n"
+updated_at: "2026-12-07 19:52"

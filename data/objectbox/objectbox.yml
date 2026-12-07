@@ -1,0 +1,11 @@
+name: "ObjectBox"
+description: "A high-performance embedded database for edge devices and mobile, offering vector search capabilities for AI applications."
+source_url: "https://objectbox.io/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/objectbox.io.ico"
+markdown: "## ObjectBox: High-Performance Embedded Database\r\n\r\nObjectBox is a high-performance embedded database designed for edge devices and mobile applications, offering vector search capabilities for AI applications. It enables applications to own their data and AI, providing offline-first capabilities for data access with or without internet connectivity. ObjectBox securely stores data privately on-device and supports seamless synchronization with millions of devices on-premise, with optional cloud integration.\r\n\r\n### Features\r\n\r\n*   **High Performance & Resource Efficiency:** Designed for high speed, low battery, CPU, memory, and bandwidth consumption, suitable for resource-constrained environments like edge devices, mobile, and ECUs.\r\n*   **Offline-First & Cloud-Optional:** Ensures data persistence and application functionality even without internet connectivity, with the option to sync data to the cloud.\r\n*   **On-Device Data Persistence & AI:** Supports direct data storage and AI processing on the device.\r\n*   **Scalability:** Grows effortlessly with application needs.\r\n*   **Data Privacy:** Allows users to own their data and AI, ensuring privacy.\r\n*   **Transactional Safety:** Guarantees 100% transactional safety for data operations.\r\n*   **Broad Language & Platform Support:** Compatible with all major programming languages and platforms.\r\n*   **Agile APIs:** Provides APIs for swift feature addition.\r\n*   **VSS-support:** Specific support for automotive applications (Vehicle Signal Specification).\r\n\r\n### Pricing\r\n\r\nNo pricing information is available in the provided content.\n"
+updated_at: "2026-12-07 19:52"

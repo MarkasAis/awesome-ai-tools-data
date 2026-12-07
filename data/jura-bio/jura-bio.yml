@@ -1,0 +1,11 @@
+name: "JURA Bio"
+description: "JURA Bio trains AI models on data they gather themselves in its lab, and develops cell therapies aimed at autoimmune disease."
+source_url: "https://www.jurabio.com/"
+featured: false
+category:
+  - "health-medicine"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/jurabio.com.ico"
+markdown: "## Overview\n\nJURA Bio trains AI models on data they gather themselves in its lab, and develops cell therapies aimed at autoimmune disease.\n\n## Links\n\n- Website: <https://www.jurabio.com/>\n\nListed under Health & Medicine.\n"
+updated_at: "2026-12-07 19:52"

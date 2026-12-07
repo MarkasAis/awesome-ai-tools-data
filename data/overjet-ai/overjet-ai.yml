@@ -1,0 +1,13 @@
+name: "Overjet AI"
+description: "Overjet is dental AI that reads X-rays to improve diagnosis, patient education and claims handling, serving dentists, DSOs, insurers and health plans."
+source_url: "https://www.overjet.com/"
+featured: false
+category:
+  - "health-medicine"
+  - "image-recognition"
+tags:
+  - "enterprise"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/overjet.com.ico"
+markdown: "## Overview\n\nOverjet is dental AI that reads X-rays to improve diagnosis, patient education and claims handling, serving dentists, DSOs, insurers and health plans.\n\n## Links\n\n- Website: <https://www.overjet.com/>\n\nListed under Health & Medicine, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

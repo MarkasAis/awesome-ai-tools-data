@@ -1,0 +1,15 @@
+name: "Hubzoid"
+description: "Hubzoid hosts internal AI agents for a team: its knowledge, rules and tools are set up once and reused across chat, workflows and AI assistants, and you can self-host it."
+source_url: "https://github.com/hubzoid/hubzoid"
+featured: false
+category:
+  - "agent-builders"
+  - "knowledge-management"
+  - "team-collaboration"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nHubzoid hosts internal AI agents for a team: its knowledge, rules and tools are set up once and reused across chat, workflows and AI assistants, and you can self-host it.\n\n## Links\n\n- Repository: <https://github.com/hubzoid/hubzoid>\n\nLicense: Apache-2.0.\n\nListed under Agent Builders & Frameworks, Knowledge Bases, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

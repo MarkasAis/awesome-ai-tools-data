@@ -1,0 +1,13 @@
+name: "Core ML"
+description: "Core ML is Apple's framework for running trained machine learning models inside iPhone, iPad and Mac apps, aimed at app developers."
+source_url: "https://developer.apple.com/documentation/coreml"
+featured: false
+category:
+  - "developer-tools"
+  - "local-ai"
+tags:
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/developer.apple.com.ico"
+markdown: "## Overview\n\nCore ML is Apple's framework for running trained machine learning models inside iPhone, iPad and Mac apps, aimed at app developers.\n\n## Links\n\n- Website: <https://developer.apple.com/documentation/coreml>\n\nListed under Developer Tools, Local AI.\n"
+updated_at: "2026-12-07 19:52"

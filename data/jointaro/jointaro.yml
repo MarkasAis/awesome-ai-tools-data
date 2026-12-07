@@ -1,0 +1,13 @@
+name: "Jointaro"
+description: "Jointaro is a community for software engineers that offers curated courses, discussions with experts and AI-assisted learning aids for career growth."
+source_url: "https://jointaro.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "coaching"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/jointaro.com.ico"
+markdown: "## Overview\n\nJointaro is a community for software engineers that offers curated courses, discussions with experts and AI-assisted learning aids for career growth.\n\n## Links\n\n- Website: <https://jointaro.com/>\n\nListed under Courses & Tutorials, Coaching, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

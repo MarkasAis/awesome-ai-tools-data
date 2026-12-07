@@ -1,0 +1,12 @@
+name: "Milvus CLI"
+description: "Milvus CLI is a command-line interface for managing and interacting with Milvus vector databases, allowing users to perform database operations and manage collections efficiently."
+source_url: "https://community.ibm.com/community/user/blogs/prabhu-nair/2025/04/17/connecting-to-milvus-service-via-milvus-cli"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "cli"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/community.ibm.com.ico"
+markdown: "# Milvus CLI\r\n\r\nMilvus CLI is a command-line interface tool designed for managing and interacting with Milvus vector databases. It allows users to perform a variety of database operations and manage collections efficiently through a set of supported commands.\r\n\r\n## Features\r\n- **Connect to Milvus Service:** Supports connecting to Milvus services via URI and authentication details. Allows connection with self-signed certificates for Cloud Pak for Data instances.\r\n- **Database Operations:**\r\n  - Create databases\r\n  - Use/select databases\r\n  - List all databases\r\n- **Collection Management:**\r\n  - Create collections with customizable schema and automatic ID generation\r\n  - Show collection details\r\n  - Delete collections\r\n  - Release collections (unload from memory)\r\n- **Partition Management:**\r\n  - Create partitions within collections\r\n  - Delete partitions\r\n- **Index Management:**\r\n  - Create indexes on fields with support for various index types (e.g., FLAT, IVF_FLAT, IVF_SQ8, HNSW, ANNOY, etc.) and metric types (L2, IP, COSINE, etc.)\r\n  - Show indexes\r\n- **Data Operations:**\r\n  - Insert data into collections (with CSV file support)\r\n  - Load collections (make them available for search/query)\r\n  - Search vectors (vector similarity search and hybrid search with file input)\r\n  - Query collections with expressions\r\n- **Environment:**\r\n  - Runs in a Python environment (requires Python >= 3.8.5)\r\n  - Depends on pymilvus (>=2.5.0) and milvus_cli (>=1.0.2)\r\n- **Command-line Interface:**\r\n  - Interactive CLI with clear command syntax for all supported operations\r\n\r\n## Pricing\r\nNo pricing information is provided in the available content.\r\n\r\n## Source\r\n[Connecting to Milvus Service via Milvus CLI](https://community.ibm.com/community/user/blogs/prabhu-nair/2025/04/17/connecting-to-milvus-service-via-milvus-cli)\n"
+updated_at: "2026-12-07 19:52"

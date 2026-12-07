@@ -1,0 +1,13 @@
+name: "Anara"
+description: "Anara, previously Unriddle, is a research workspace with AI that searches your documents and the web, then drafts text in which each claim links back to its source."
+source_url: "https://anara.com/"
+featured: false
+category:
+  - "research-tools"
+  - "document-assistants"
+  - "summarizers"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/anara.com.ico"
+markdown: "## Overview\n\nAnara, previously Unriddle, is a research workspace with AI that searches your documents and the web, then drafts text in which each claim links back to its source.\n\n## Links\n\n- Website: <https://anara.com/>\n\nListed under Research Tools, Document Assistants, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

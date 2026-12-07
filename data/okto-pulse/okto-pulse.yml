@@ -1,0 +1,13 @@
+name: "Okto Pulse"
+description: "Local-first, spec-driven SDLC workbench enforcing independent validation and blocking evidence gates at the permission level, with a knowledge graph that catches drift from recorded decisions."
+source_url: "https://github.com/OktoLabsAI/okto-pulse"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nOkto Pulse is a local-first, spec-driven SDLC workbench.\r\n\r\n## Features\r\n\r\n- Independent validation\r\n- Blocking evidence gates at permission level\r\n- Knowledge graph for drift detection\r\n- Spec-driven\r\n\r\n## Deployment\r\n\r\nLocal-first (self-hosted)\r\n\r\n## License\r\n\r\nNot specified\n"
+updated_at: "2026-12-07 19:52"

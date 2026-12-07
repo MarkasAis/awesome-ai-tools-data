@@ -1,0 +1,14 @@
+name: "Wefaceswap"
+description: "Wefaceswap is a free cloud service for swapping faces in pictures, clips and GIFs with realistic results and just a few clicks."
+source_url: "https://wefaceswap.com/"
+featured: false
+category:
+  - "video-editors"
+  - "photo-editors"
+  - "video-to-video"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/wefaceswap.com.ico"
+markdown: "## Overview\n\nWefaceswap is a free cloud service for swapping faces in pictures, clips and GIFs with realistic results and just a few clicks.\n\n## Links\n\n- Website: <https://wefaceswap.com/>\n\nListed under AI Video Editors, AI Photo Editors, Video to Video.\n"
+updated_at: "2026-12-07 19:52"

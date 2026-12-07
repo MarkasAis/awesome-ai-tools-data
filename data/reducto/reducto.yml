@@ -1,0 +1,15 @@
+name: "Reducto"
+description: "Turn any unstructured documents (PDF, XLSX, JPG, PPTX, etc.) into structured JSON data. Parse, extract data, and edit PDF forms. Free tier with 15k free credits and pay-as-you-go."
+source_url: "https://reducto.ai/"
+featured: false
+category:
+  - "document-extraction"
+  - "ocr"
+  - "knowledge-management"
+tags:
+  - "api"
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/reducto.ai.ico"
+markdown: "## Overview\r\n\r\nReducto turns unstructured documents into structured JSON data.\r\n\r\n## Features\r\n\r\n- Turn unstructured documents into structured JSON\r\n- Parse and extract data\r\n- Edit PDF forms\r\n- Support for PDF, XLSX, JPG, PPTX\r\n- Free tier: 15k free credits\r\n- Pay-as-you-go\r\n\r\n## Pricing\r\n\r\nFree tier with 15k free credits and pay-as-you-go.\n"
+updated_at: "2026-12-07 19:52"

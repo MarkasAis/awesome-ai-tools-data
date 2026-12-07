@@ -1,0 +1,14 @@
+name: "Consensus"
+description: "AI search engine for academic and scientific research that searches, summarizes, and cites academic papers, displaying scientific consensus clearly. Offers a free plan with 15 Pro searches per month, with Pro plans starting at $10/month for unlimited Pro searches."
+source_url: "https://consensus.app/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "research-tools"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/consensus.app.ico"
+markdown: "## Overview\r\n\r\nConsensus is an AI search engine designed for academic and scientific research. Users enter a scientific question and the engine combs through academic literature to present a summary of the current scientific consensus.\r\n\r\n## Features\r\n\r\n- Searches, summarizes, and cites academic papers\r\n- Clearly displays scientific consensus around different issues\r\n- Three levels of analysis: Quick (top 10 papers), Pro (top 20 papers), and Deep (top 50 papers)\r\n- Evaluates and displays key findings from each paper used\r\n- Provides citations for all sources\r\n- Supports follow-up questions\r\n\r\n## Pricing\r\n\r\n- Free plan: 15 Pro searches per month\r\n- Pro plan: from $10/month for unlimited Pro searches and more features\r\n\r\n## Deployment\r\n\r\nCloud-hosted web application.\r\n\r\n## Integrations\r\n\r\nWeb-based platform accessible via browser.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Relay"
+description: "Relay stores lasting memory for AI coding agents, recording what was built, what failed and what comes next, so work continues from one session to the next."
+source_url: "https://github.com/momobits/Relay"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nRelay stores lasting memory for AI coding agents, recording what was built, what failed and what comes next, so work continues from one session to the next.\n\n## Links\n\n- Repository: <https://github.com/momobits/Relay>\n\nLicense: MIT.\n\nListed under Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Tutor LMS"
+description: "Tutor LMS is a WordPress plugin for building and selling online courses, with quizzes, a learning management system and some AI integration."
+source_url: "https://tutorlms.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "quizzes-flashcards"
+tags:
+  - "plugin"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/tutorlms.com.ico"
+markdown: "## Overview\n\nTutor LMS is a WordPress plugin for building and selling online courses, with quizzes, a learning management system and some AI integration.\n\n## Links\n\n- Website: <https://tutorlms.com/>\n\nListed under Courses & Tutorials, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

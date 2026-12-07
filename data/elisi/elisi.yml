@@ -1,0 +1,15 @@
+name: "Elisi"
+description: "Elisi is a planner app where AI converts ideas into tasks, and where you organize each day, follow habits and move toward goals."
+source_url: "https://elisiapp.com/"
+featured: false
+category:
+  - "productivity-tools"
+  - "project-management"
+  - "personal-assistants"
+tags:
+  - "free-trial"
+  - "mobile-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/elisiapp.com.ico"
+markdown: "## Overview\n\nElisi is a planner app where AI converts ideas into tasks, and where you organize each day, follow habits and move toward goals.\n\n## Links\n\n- Website: <https://elisiapp.com/>\n\nListed under Productivity Tools, Project Management, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

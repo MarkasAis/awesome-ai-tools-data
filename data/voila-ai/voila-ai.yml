@@ -1,0 +1,14 @@
+name: "Voilà AI"
+description: "Voilà AI is a chat-based assistant for writing, brainstorming, research and task automation that works within the browser and other apps."
+source_url: "https://getvoila.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "writing-assistants"
+  - "browser-assistants"
+tags:
+  - "browser-extension"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/getvoila.ai.ico"
+markdown: "## Overview\n\nVoilà AI is a chat-based assistant for writing, brainstorming, research and task automation that works within the browser and other apps.\n\n## Links\n\n- Website: <https://getvoila.ai/>\n\nListed under AI Chatbots, Writing Assistants, Browser Assistants & Extensions.\n"
+updated_at: "2026-12-07 19:52"

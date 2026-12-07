@@ -1,0 +1,14 @@
+name: "iSpeech"
+description: "iSpeech converts text into spoken audio and recognizes speech, with a wide choice of languages and voices for corporate applications."
+source_url: "https://www.ispeech.org/"
+featured: false
+category:
+  - "text-to-speech"
+  - "speech-to-text"
+tags:
+  - "api"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/ispeech.org.ico"
+markdown: "## Overview\n\niSpeech converts text into spoken audio and recognizes speech, with a wide choice of languages and voices for corporate applications.\n\n## Links\n\n- Website: <https://www.ispeech.org/>\n\nListed under Text to Speech, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

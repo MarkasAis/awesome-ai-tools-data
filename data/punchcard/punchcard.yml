@@ -1,0 +1,12 @@
+name: "Punchcard"
+description: "An audit workspace that organizes client requests and tasks, while CoAudit drafts source-linked workpapers with citations for auditors to review."
+source_url: "https://www.punchcard.com/"
+featured: false
+category:
+  - "accounting"
+  - "document-extraction"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/punchcard.com.ico"
+markdown: "## Overview\n\nAn audit workspace that organizes client requests and tasks, while CoAudit drafts source-linked workpapers with citations for auditors to review.\n\n## Links\n\n- Website: <https://www.punchcard.com/>\n\nListed under Accounting & Bookkeeping, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

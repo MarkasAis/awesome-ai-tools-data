@@ -1,0 +1,13 @@
+name: "Sloyd AI"
+description: "Sloyd generates 3D models from a text prompt or a picture, then lets you adjust, texture, rig and export them for games or 3D printing. A free tier exists."
+source_url: "https://sloyd.ai/"
+featured: false
+category:
+  - "3d-generators"
+  - "games-game-dev"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/sloyd.ai.ico"
+markdown: "## Overview\n\nSloyd generates 3D models from a text prompt or a picture, then lets you adjust, texture, rig and export them for games or 3D printing. A free tier exists.\n\n## Links\n\n- Website: <https://sloyd.ai/>\n\nListed under 3D Model Generators, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

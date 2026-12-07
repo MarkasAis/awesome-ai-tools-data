@@ -1,0 +1,13 @@
+name: "NewArc.ai"
+description: "NewArc.ai helps designers preview concepts by rendering rough sketches as lifelike pictures and 3D views, which shortens the design iteration loop."
+source_url: "https://newarc.ai/"
+featured: false
+category:
+  - "3d-generators"
+  - "image-to-image"
+  - "interior-architecture"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/newarc.ai.ico"
+markdown: "## Overview\n\nNewArc.ai helps designers preview concepts by rendering rough sketches as lifelike pictures and 3D views, which shortens the design iteration loop.\n\n## Links\n\n- Website: <https://newarc.ai/>\n\nListed under 3D Model Generators, Image to Image, Interior & Architecture.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Email Marketing Bible"
+description: "Email Marketing Bible is an agent skill that plans, writes and audits email campaigns, with approval gates before anything is sent."
+source_url: "https://github.com/CosmoBlk/email-marketing-bible"
+featured: false
+category:
+  - "email-assistants"
+  - "marketing-content"
+tags:
+  - "open-source"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nEmail Marketing Bible is an agent skill that plans, writes and audits email campaigns, with approval gates before anything is sent.\n\n## Links\n\n- Repository: <https://github.com/CosmoBlk/email-marketing-bible>\n\nLicense: MIT.\n\nListed under Email Assistants, Marketing Content & Plans.\n"
+updated_at: "2026-12-07 19:52"

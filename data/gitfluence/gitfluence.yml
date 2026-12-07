@@ -1,0 +1,12 @@
+name: "GitFluence"
+description: "GitFluence turns a plain description of what you want into the matching Git command, saving developers a trip to the manual."
+source_url: "https://gitfluence.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/gitfluence.com.ico"
+markdown: "## Overview\n\nGitFluence turns a plain description of what you want into the matching Git command, saving developers a trip to the manual.\n\n## Links\n\n- Website: <https://gitfluence.com/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

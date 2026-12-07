@@ -1,0 +1,12 @@
+name: "Docalysis"
+description: "Upload PDF, TXT, CSV or DOCX files and ask questions about them in a chat to get answers drawn from the document."
+source_url: "https://docalysis.com/"
+featured: false
+category:
+  - "pdf-tools"
+  - "document-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/docalysis.com.ico"
+markdown: "## Overview\n\nUpload PDF, TXT, CSV or DOCX files and ask questions about them in a chat to get answers drawn from the document.\n\n## Links\n\n- Website: <https://docalysis.com/>\n\nListed under PDF Tools, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

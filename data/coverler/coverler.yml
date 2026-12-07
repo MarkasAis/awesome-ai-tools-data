@@ -1,0 +1,12 @@
+name: "Coverler"
+description: "Coverler writes cover letters with AI, personalized to a job seeker's experience and goals for each application."
+source_url: "https://coverler.com/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/coverler.com.ico"
+markdown: "## Overview\n\nCoverler writes cover letters with AI, personalized to a job seeker's experience and goals for each application.\n\n## Links\n\n- Website: <https://coverler.com/>\n\nListed under Resumes & Cover Letters, Job Search.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Cartoonize.net"
+description: "Cartoonize.net converts a photo into a cartoon, sketch or piece of artwork in one click, and can also produce avatar characters, free of charge."
+source_url: "https://cartoonize.net/"
+featured: false
+category:
+  - "photo-editors"
+  - "anime-comics"
+  - "avatar-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/cartoonize.net.ico"
+markdown: "## Overview\n\nCartoonize.net converts a photo into a cartoon, sketch or piece of artwork in one click, and can also produce avatar characters, free of charge.\n\n## Links\n\n- Website: <https://cartoonize.net/>\n\nListed under AI Photo Editors, Anime & Comics, Avatars & Headshots.\n"
+updated_at: "2026-12-07 19:52"

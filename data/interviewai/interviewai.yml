@@ -1,0 +1,12 @@
+name: "InterviewAI"
+description: "InterviewAI offers practice interviews with realistic scenarios, including technical questions, plus instant feedback and cover letter generation."
+source_url: "https://interviewai.me/"
+featured: false
+category:
+  - "interview-prep"
+  - "resumes-cover-letters"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/interviewai.me.ico"
+markdown: "## Overview\n\nInterviewAI offers practice interviews with realistic scenarios, including technical questions, plus instant feedback and cover letter generation.\n\n## Links\n\n- Website: <https://interviewai.me/>\n\nListed under Interview Prep, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

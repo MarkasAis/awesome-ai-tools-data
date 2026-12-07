@@ -1,0 +1,13 @@
+name: "DocTranslator"
+description: "DocTranslator translates PDF, Word, Excel and PowerPoint files into 108 languages, with AI translation or certified human translation, keeping the original file layout."
+source_url: "https://doctranslator.com/"
+featured: false
+category:
+  - "translation"
+  - "document-assistants"
+tags:
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/doctranslator.com.ico"
+markdown: "## Overview\n\nDocTranslator translates PDF, Word, Excel and PowerPoint files into 108 languages, with AI translation or certified human translation, keeping the original file layout.\n\n## Links\n\n- Website: <https://doctranslator.com/>\n\nListed under Translation, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "SadCaptcha"
+description: "An API and browser extensions that solve TikTok's rotate, puzzle and 3D shape captchas automatically, for developers who automate work on the platform with little code."
+source_url: "https://sadcaptcha.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "web-scraping"
+  - "image-recognition"
+tags:
+  - "api"
+  - "browser-extension"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/sadcaptcha.com.ico"
+markdown: "## Overview\n\nAn API and browser extensions that solve TikTok's rotate, puzzle and 3D shape captchas automatically, for developers who automate work on the platform with little code.\n\n## Links\n\n- Website: <https://sadcaptcha.com/>\n\nListed under Developer Tools, Web Scraping & Data Extraction, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

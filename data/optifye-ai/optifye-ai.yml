@@ -1,0 +1,14 @@
+name: "Optifye.ai"
+description: "Optifye puts AI cameras on manual factory work, tracking cycle times, operator efficiency and procedure adherence for manufacturers."
+source_url: "https://optifye.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "monitoring-logs"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/optifye.ai.ico"
+markdown: "## Overview\n\nOptifye puts AI cameras on manual factory work, tracking cycle times, operator efficiency and procedure adherence for manufacturers.\n\n## Links\n\n- Website: <https://optifye.ai/>\n\nListed under Image Recognition & Vision, Monitoring & Logs, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

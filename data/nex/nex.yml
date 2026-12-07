@@ -1,0 +1,13 @@
+name: "Nex"
+description: "Deploys AI agents for revenue work like prospecting, qualification, CRM cleanup, forecasting and lead routing, running on autopilot."
+source_url: "https://nex.ai/"
+featured: false
+category:
+  - "sales-assistants"
+  - "crm"
+  - "agent-builders"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/nex.ai.ico"
+markdown: "## Overview\n\nDeploys AI agents for revenue work like prospecting, qualification, CRM cleanup, forecasting and lead routing, running on autopilot.\n\n## Links\n\n- Website: <https://nex.ai/>\n\nListed under Sales Assistants, CRM, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

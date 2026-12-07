@@ -1,0 +1,13 @@
+name: "Hurree"
+description: "Hurree is a reporting dashboard that puts a company's numbers in one place, using AI to keep reports running, no technical skills needed."
+source_url: "https://hurree.co/"
+featured: false
+category:
+  - "data-analysis"
+  - "marketing-analytics"
+tags:
+  - "free-trial"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/hurree.co.ico"
+markdown: "## Overview\n\nHurree is a reporting dashboard that puts a company's numbers in one place, using AI to keep reports running, no technical skills needed.\n\n## Links\n\n- Website: <https://hurree.co/>\n\nListed under Data Analysis & BI, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

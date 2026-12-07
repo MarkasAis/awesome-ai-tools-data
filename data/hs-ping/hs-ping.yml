@@ -1,0 +1,13 @@
+name: "HS Ping"
+description: "A multi-country HS (Harmonized System) and HTS (Harmonized Tariff System) code lookup API, with a free plan offering 100 lookups/day."
+source_url: "https://hsping.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/hsping.com.ico"
+markdown: "## Overview\r\n\r\nHS Ping is a multi-country HS and HTS code lookup API.\r\n\r\n## Features\r\n\r\n- HS (Harmonized System) code lookup\r\n- HTS (Harmonized Tariff System) code lookup\r\n- Multi-country support\r\n- Free plan: 100 lookups/day\r\n\r\n## Pricing\r\n\r\nFree plan offering 100 lookups/day.\n"
+updated_at: "2026-12-07 19:52"

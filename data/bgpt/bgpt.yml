@@ -1,0 +1,13 @@
+name: "BGPT"
+description: "BGPT is an MCP server and API that searches scientific papers and returns structured results from full-text studies, such as methods, sample sizes and quality scores."
+source_url: "https://bgpt.pro/"
+featured: false
+category:
+  - "research-tools"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/bgpt.pro.ico"
+markdown: "## Overview\n\nBGPT is an MCP server and API that searches scientific papers and returns structured results from full-text studies, such as methods, sample sizes and quality scores.\n\n## Links\n\n- Website: <https://bgpt.pro/>\n\nListed under Research Tools, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

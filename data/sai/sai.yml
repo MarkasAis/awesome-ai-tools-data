@@ -1,0 +1,12 @@
+name: "Sai"
+description: "Sai is a robosecretary: an AI agent directing a fleet of autonomous computers that complete real work in browsers, desktop programs and other apps for you."
+source_url: "https://sai.work/"
+featured: false
+category:
+  - "personal-assistants"
+  - "autonomous-agents"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/sai.work.ico"
+markdown: "## Overview\n\nSai is a robosecretary: an AI agent directing a fleet of autonomous computers that complete real work in browsers, desktop programs and other apps for you.\n\n## Links\n\n- Website: <https://sai.work/>\n\nListed under Personal Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

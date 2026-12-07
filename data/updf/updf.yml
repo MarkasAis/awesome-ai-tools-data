@@ -1,0 +1,14 @@
+name: "UPDF"
+description: "UPDF is a PDF editor for creating, annotating, converting, translating and signing files, with AI to help you grasp documents faster on desktop, mobile and web."
+source_url: "https://updf.com/"
+featured: false
+category:
+  - "pdf-tools"
+  - "document-assistants"
+tags:
+  - "desktop-app"
+  - "mobile-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/updf.com.ico"
+markdown: "## Overview\n\nUPDF is a PDF editor for creating, annotating, converting, translating and signing files, with AI to help you grasp documents faster on desktop, mobile and web.\n\n## Links\n\n- Website: <https://updf.com/>\n\nListed under PDF Tools, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

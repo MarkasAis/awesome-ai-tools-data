@@ -1,0 +1,12 @@
+name: "Gemini Omni Prompts"
+description: "Gemini Omni Prompts is a free library of prompts for Google's video model Gemini Omni, each linked to its source, and you can copy them without signing up."
+source_url: "https://geminiomniprompts.org/"
+featured: false
+category:
+  - "prompt-tools"
+tags:
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/geminiomniprompts.org.ico"
+markdown: "## Overview\n\nGemini Omni Prompts is a free library of prompts for Google's video model Gemini Omni, each linked to its source, and you can copy them without signing up.\n\n## Links\n\n- Website: <https://geminiomniprompts.org/>\n\nListed under Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

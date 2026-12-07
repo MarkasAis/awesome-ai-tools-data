@@ -1,0 +1,12 @@
+name: "Akamai Cloud GPU"
+description: "Akamai Cloud GPU instances and managed Kubernetes (LKE) nodes with NVIDIA RTX PRO 6000 Blackwell and L40S GPUs for AI and graphics workloads."
+source_url: "https://www.akamai.com/products/gpu"
+featured: false
+category:
+  - "gpu-cloud"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/akamai.com.ico"
+markdown: "## Overview\r\n\r\nAkamai Cloud GPU provides GPU-accelerated instances and managed Kubernetes nodes for AI, ML, and graphics workloads on the Akamai cloud platform.\r\n\r\n## GPU Options\r\n\r\n- NVIDIA RTX PRO 6000 Blackwell\r\n- NVIDIA L40S\r\n\r\n## Features\r\n\r\n- GPU instances and managed Kubernetes (LKE) nodes\r\n- Akamai's global edge network\r\n- AI and graphics workloads\r\n\r\n## Pricing\r\n\r\nPaid. Pricing varies by GPU type, instance configuration, and region.\n"
+updated_at: "2026-12-07 19:52"

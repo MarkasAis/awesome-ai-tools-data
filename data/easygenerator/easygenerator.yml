@@ -1,0 +1,15 @@
+name: "Easygenerator"
+description: "Easygenerator is a cloud e-learning authoring tool where teams build company-specific training courses together, with AI-generated content and multiple languages."
+source_url: "https://easygenerator.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "quizzes-flashcards"
+  - "content-generators"
+tags:
+  - "multilingual"
+  - "enterprise"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/easygenerator.com.ico"
+markdown: "## Overview\n\nEasygenerator is a cloud e-learning authoring tool where teams build company-specific training courses together, with AI-generated content and multiple languages.\n\n## Links\n\n- Website: <https://easygenerator.com/>\n\nListed under Courses & Tutorials, Quizzes & Flashcards, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

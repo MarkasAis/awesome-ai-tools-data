@@ -1,0 +1,13 @@
+name: "SingleStore"
+description: "Analytics and vector database supporting real-time analytics combined with vector search. Handles high-performance queries on large-scale datasets."
+source_url: "https://www.singlestore.com/"
+featured: false
+category:
+  - "sql-database"
+  - "marketing-analytics"
+  - "data-analysis"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/singlestore.com.ico"
+markdown: "## Overview\r\n\r\nSingleStore provides real-time analytics with integrated vector search.\r\n\r\n## Key Features\r\n\r\n- Analytics + vectors\r\n- Real-time processing\r\n\r\n## Pricing\r\n\r\nEnterprise, contact sales.\n"
+updated_at: "2026-12-07 19:52"

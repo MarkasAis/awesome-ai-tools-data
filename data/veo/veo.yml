@@ -1,0 +1,13 @@
+name: "Veo"
+description: "Veo makes a sports camera that films matches automatically, streams them live and analyzes the game, built for teams at every level."
+source_url: "https://www.veo.com/"
+featured: false
+category:
+  - "screen-recording"
+  - "sports-fitness"
+  - "image-recognition"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/veo.com.ico"
+markdown: "## Overview\n\nVeo makes a sports camera that films matches automatically, streams them live and analyzes the game, built for teams at every level.\n\n## Links\n\n- Website: <https://www.veo.com/>\n\nListed under Screen & Video Recording, Sports & Fitness, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

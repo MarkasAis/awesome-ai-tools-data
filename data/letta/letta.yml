@@ -1,0 +1,13 @@
+name: "Letta"
+description: "Platform for building stateful AI agents with advanced memory that can learn and self-improve over time. Uses OS-inspired approach with main context as RAM and external storage as disk."
+source_url: "https://www.letta.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "code-assistants"
+  - "knowledge-management"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/letta.com.ico"
+markdown: "## Overview\r\n\r\nLetta (originally known as MemGPT) is the platform for building stateful agents: AI with advanced memory that can learn and self-improve over time. Letta emerged from stealth with $10M in funding to build AI agents with advanced memory.\r\n\r\n## Core Architecture\r\n\r\nLetta takes an OS-inspired approach where main context acts as RAM (fast, limited) and external storage as disk (slow, unlimited), with the agent deciding when to page information in and out.\r\n\r\nIn Letta, all state, including memories, user messages, reasoning, and tool calls, are persisted in a database so they are never lost, even once evicted from the context window.\r\n\r\n## Key Features in 2026\r\n\r\n1. **Memory Management**: Agents control their own memory through function calls - reading, writing, searching, and archiving information explicitly, enabling effectively unlimited memory despite fixed context window constraints.\r\n\r\n2. **Model Agnostic**: Letta is fully model-agnostic, though they recommend Opus 4.5 and GPT-5.2 for best performance.\r\n\r\n3. **Persistent State**: Unlike basic agents that forget when their context window fills up, Letta agents maintain memories across sessions and continuously improve, even while they sleep.\r\n\r\n4. **Memory Blocks**: Memory blocks are pieces of context (strings) that are editable by agents via memory tools. Memory blocks that are attached to an agent are in-context (pinned to the system prompt).\r\n\r\n## 2026 Market Position\r\n\r\nFor developers in 2026, pick Letta for long-running agents that need unlimited memory. Recent comparisons place Letta among the top AI agent memory frameworks alongside Mem0, Zep, Cognee, LangChain Memory, and LlamaIndex Memory.\r\n\r\n## Pricing\r\n\r\nContact for enterprise pricing.\n"
+updated_at: "2026-12-07 19:52"

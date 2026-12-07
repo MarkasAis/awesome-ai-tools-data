@@ -1,0 +1,12 @@
+name: "Butterfish"
+description: "Butterfish adds natural-language help to your shell, bringing LLM features to the command line so you can ask for commands and work faster in the terminal."
+source_url: "https://butterfi.sh/"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/butterfi.sh.ico"
+markdown: "## Overview\n\nButterfish adds natural-language help to your shell, bringing LLM features to the command line so you can ask for commands and work faster in the terminal.\n\n## Links\n\n- Website: <https://butterfi.sh/>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

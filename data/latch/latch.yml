@@ -1,0 +1,13 @@
+name: "Latch"
+description: "Latch records how teams actually work, builds a context layer rated for completeness and readiness to automate, then runs the automations or exposes the context to your tools via MCP."
+source_url: "https://latch.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "knowledge-management"
+tags:
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/latch.ai.ico"
+markdown: "## Overview\n\nLatch records how teams actually work, builds a context layer rated for completeness and readiness to automate, then runs the automations or exposes the context to your tools via MCP.\n\n## Links\n\n- Website: <https://latch.ai/>\n\nListed under Workflow Automation, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

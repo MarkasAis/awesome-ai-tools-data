@@ -1,0 +1,14 @@
+name: "Loopa"
+description: "Loopa is an agent workspace that makes presentations, analyzes PDFs, produces videos, automates emails and runs multi-agent workflows."
+source_url: "https://loopa.im/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "workflow-automation"
+  - "productivity-tools"
+tags:
+  - "free-plan"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/loopa.im.ico"
+markdown: "## Overview\n\nLoopa is an agent workspace that makes presentations, analyzes PDFs, produces videos, automates emails and runs multi-agent workflows.\n\n## Links\n\n- Website: <https://loopa.im/>\n\nListed under Autonomous Agents, Workflow Automation, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

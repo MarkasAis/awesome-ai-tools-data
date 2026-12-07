@@ -1,0 +1,11 @@
+name: "Scrivener"
+description: "Scrivener is a content-generation tool for composing and structuring long-form documents, providing organizational tools, research integration, and a distraction-free writing mode. It is a paid desktop application with customizable workspaces."
+source_url: "https://www.literatureandlatte.com/"
+featured: false
+category:
+  - "seo-writing"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/literatureandlatte.com.ico"
+markdown: "## Overview\r\n\r\nScrivener is a content-generation tool designed for composing and structuring documents, widely used by authors and researchers working on long-form projects.\r\n\r\n## Key Features\r\n\r\n- Comprehensive organizational tools\r\n- Distraction-free writing mode\r\n- Research integration\r\n- Customizable workspaces\r\n\r\n## Pricing\r\n\r\nPaid software (one-time license model per platform).\n"
+updated_at: "2026-12-07 19:52"

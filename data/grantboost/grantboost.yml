@@ -1,0 +1,12 @@
+name: "Grantboost"
+description: "Grantboost searches for grants that suit your organization's mission and writes proposal drafts in your voice, for nonprofits, agencies and freelance grant writers."
+source_url: "https://grantboost.io/"
+featured: false
+category:
+  - "content-generators"
+  - "report-writing"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/grantboost.io.ico"
+markdown: "## Overview\n\nGrantboost searches for grants that suit your organization's mission and writes proposal drafts in your voice, for nonprofits, agencies and freelance grant writers.\n\n## Links\n\n- Website: <https://grantboost.io/>\n\nListed under Content Generators, Report Writing.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Humbot AI"
+description: "Humbot is a study and writing suite whose main tool rewrites AI text into human-sounding copy that can get past detectors."
+source_url: "https://humbot.ai/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "rewriting-paraphrasing"
+  - "academic-writing"
+tags: []
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/humbot.ai.ico"
+markdown: "## Overview\n\nHumbot is a study and writing suite whose main tool rewrites AI text into human-sounding copy that can get past detectors.\n\n## Links\n\n- Website: <https://humbot.ai/>\n\nListed under AI Humanizers, Rewriting & Paraphrasing, Essay & Academic Writing.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "sipi.bot"
+description: "sipi.bot is a pre-spend firewall for autonomous AI agents. One call before a payment returns APPROVED, BLOCKED or FLAGGED against spending limits and rules, with an approval queue and audit log. Open-source core."
+source_url: "https://sipi.bot/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/sipi.bot.ico"
+markdown: "## Overview\r\n\r\nsipi.bot is a pre-spend firewall for autonomous AI agents that enforces spending policies before payments are made.\r\n\r\n## Features\r\n\r\n- One call before payment returns APPROVED, BLOCKED, or FLAGGED\r\n- Per-transaction caps\r\n- Daily totals enforcement\r\n- Velocity limits (runaway-loop protection)\r\n- Merchant allow/block lists\r\n- Category rules\r\n- Time windows\r\n- Human-in-the-loop approval queue\r\n- Tamper-evident audit log\r\n- Rail-agnostic: governs x402, AP2, and AgentKit payments\r\n- MCP + HTTP + CLI interfaces\r\n- Open-source core (MIT)\r\n- Free to self-host\r\n\r\n## Pricing\r\n\r\nOpen source, free to self-host.\r\n\r\n## License\r\n\r\nMIT\r\n\r\n## Repository\r\n\r\nhttps://github.com/kindrat86/sipi-bot\n"
+updated_at: "2026-12-07 19:52"

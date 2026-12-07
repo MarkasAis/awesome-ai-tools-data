@@ -1,0 +1,12 @@
+name: "SHIFT AI"
+description: "SHIFT AI is a Japanese learning community and school for generative AI, with more than a hundred courses, study materials and daily webinars."
+source_url: "https://shift-ai.co.jp/"
+featured: false
+category:
+  - "learning-assistants"
+  - "courses-tutorials"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/shift-ai.co.jp.ico"
+markdown: "## Overview\n\nSHIFT AI is a Japanese learning community and school for generative AI, with more than a hundred courses, study materials and daily webinars.\n\n## Links\n\n- Website: <https://shift-ai.co.jp/>\n\nListed under Learning Assistants, Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

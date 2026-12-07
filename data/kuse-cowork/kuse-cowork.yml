@@ -1,0 +1,12 @@
+name: "Kuse Cowork"
+description: "Local-first desktop coworker that works across documents and tasks"
+source_url: "https://github.com/kuse-ai/kuse_cowork"
+featured: false
+category:
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nKuse Cowork is a local-first desktop AI coworker that works across documents and tasks, allowing users to select their own models.\r\n\r\n## Features\r\n\r\n- Local-first desktop operation\r\n- Document and task integration\r\n- User-selected AI models\r\n- Cross-application task management\r\n\r\n## Deployment\r\n\r\n- Local desktop application\r\n- Optional Docker isolation\r\n\r\n## License\r\n\r\nMIT License\n"
+updated_at: "2026-12-07 19:52"

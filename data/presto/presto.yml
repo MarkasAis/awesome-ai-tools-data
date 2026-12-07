@@ -1,0 +1,13 @@
+name: "Presto"
+description: "Presto provides AI voice automation for restaurant drive-thrus, taking orders by speech to speed up service and improve the customer experience."
+source_url: "https://presto.com/"
+featured: false
+category:
+  - "voice-assistants"
+  - "speech-to-text"
+tags:
+  - "enterprise"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/presto.com.ico"
+markdown: "## Overview\n\nPresto provides AI voice automation for restaurant drive-thrus, taking orders by speech to speed up service and improve the customer experience.\n\n## Links\n\n- Website: <https://presto.com/>\n\nListed under Voice Assistants & Voice Agents, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

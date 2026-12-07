@@ -1,0 +1,12 @@
+name: "Reg-Suit"
+description: "Visual regression testing workflow with publish/notify integrations for CI."
+source_url: "https://github.com/reg-viz/reg-suit"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Reg-Suit\r\n\r\n## Overview\r\n\r\nReg-Suit is a visual regression testing workflow with publish/notify integrations for CI.\r\n\r\n## Features\r\n\r\n- Visual regression testing\r\n- Publish/notify integrations\r\n- CI integration\r\n- Open source\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

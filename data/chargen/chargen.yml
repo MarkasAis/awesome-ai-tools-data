@@ -1,0 +1,14 @@
+name: "CharGen"
+description: "CharGen helps tabletop RPG players and game masters create heroes, side characters, beasts and inns for free, and adds maps for fights, session logs and campaign aids."
+source_url: "https://char-gen.com/"
+featured: false
+category:
+  - "characters-companions"
+  - "games-game-dev"
+  - "art-generators"
+tags:
+  - "free-plan"
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/char-gen.com.ico"
+markdown: "## Overview\n\nCharGen helps tabletop RPG players and game masters create heroes, side characters, beasts and inns for free, and adds maps for fights, session logs and campaign aids.\n\n## Links\n\n- Website: <https://char-gen.com/>\n\nListed under Characters & Companions, Games & Game Development, AI Art Generators.\n"
+updated_at: "2026-12-07 19:52"

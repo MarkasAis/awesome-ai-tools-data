@@ -1,0 +1,13 @@
+name: "GPTeam"
+description: "GPTeam is an open source simulation where several GPT-4 agents collaborate toward predefined goals."
+source_url: "https://github.com/101dotxyz/GPTeam"
+featured: false
+category:
+  - "autonomous-agents"
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGPTeam is an open source simulation where several GPT-4 agents collaborate toward predefined goals.\n\n## Links\n\n- Repository: <https://github.com/101dotxyz/GPTeam>\n\nLicense: MIT.\n\nListed under Autonomous Agents, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

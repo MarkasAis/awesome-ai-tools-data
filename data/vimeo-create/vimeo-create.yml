@@ -1,0 +1,13 @@
+name: "Vimeo Create"
+description: "Vimeo Create offers a free online video maker with customizable templates, so people can make and edit videos quickly with AI-driven help."
+source_url: "https://vimeo.com/create"
+featured: false
+category:
+  - "video-generators"
+  - "video-editors"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/vimeo.com.ico"
+markdown: "## Overview\n\nVimeo Create offers a free online video maker with customizable templates, so people can make and edit videos quickly with AI-driven help.\n\n## Links\n\n- Website: <https://vimeo.com/create>\n\nListed under AI Video Generators, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

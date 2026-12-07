@@ -1,0 +1,12 @@
+name: "IntelliCode"
+description: "IntelliCode is Microsoft's AI-assisted code completion inside Visual Studio, an experimental group of features meant to make developers faster."
+source_url: "https://visualstudio.microsoft.com/services/intellicode"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/visualstudio.microsoft.com.ico"
+markdown: "## Overview\n\nIntelliCode is Microsoft's AI-assisted code completion inside Visual Studio, an experimental group of features meant to make developers faster.\n\n## Links\n\n- Website: <https://visualstudio.microsoft.com/services/intellicode>\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

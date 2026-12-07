@@ -1,0 +1,13 @@
+name: "Coworker AI"
+description: "Coworker AI is a layer of context graphs that respect permissions, built for enterprises so their AI agents are more accurate, dependable and cheaper to run."
+source_url: "https://coworker.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "agent-builders"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/coworker.ai.ico"
+markdown: "## Overview\n\nCoworker AI is a layer of context graphs that respect permissions, built for enterprises so their AI agents are more accurate, dependable and cheaper to run.\n\n## Links\n\n- Website: <https://coworker.ai/>\n\nListed under Knowledge Bases, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

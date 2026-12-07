@@ -1,0 +1,14 @@
+name: "Caimera"
+description: "A platform for fashion teams that creates AI models, converts flat-lay shots into catalog images worn by models, and produces editorials, video and manufacturing tech packs. A free try is offered."
+source_url: "https://caimera.ai/"
+featured: false
+category:
+  - "fashion-try-on"
+  - "ecommerce"
+  - "image-generators"
+tags:
+  - "free-trial"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/caimera.ai.ico"
+markdown: "## Overview\n\nA platform for fashion teams that creates AI models, converts flat-lay shots into catalog images worn by models, and produces editorials, video and manufacturing tech packs. A free try is offered.\n\n## Links\n\n- Website: <https://caimera.ai/>\n\nListed under Fashion & Virtual Try-On, E-commerce, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

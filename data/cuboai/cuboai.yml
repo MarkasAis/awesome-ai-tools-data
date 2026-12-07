@@ -1,0 +1,13 @@
+name: "CuboAi"
+description: "CuboAi is a smart baby monitor for parents that uses AI for face recognition, danger zone alerts and cry detection, with sleep and safety tracking."
+source_url: "https://getcubo.com/"
+featured: false
+category:
+  - "ai-devices-robots"
+  - "image-recognition"
+tags:
+  - "mobile-app"
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/getcubo.com.ico"
+markdown: "## Overview\n\nCuboAi is a smart baby monitor for parents that uses AI for face recognition, danger zone alerts and cry detection, with sleep and safety tracking.\n\n## Links\n\n- Website: <https://getcubo.com/>\n\nListed under AI Devices & Robots, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

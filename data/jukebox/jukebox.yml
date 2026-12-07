@@ -1,0 +1,12 @@
+name: "Jukebox"
+description: "Jukebox is an OpenAI neural network that produces raw-audio songs with simple vocals across many genres and artist styles. Model weights, code and a sample explorer are available."
+source_url: "https://openai.com/blog/jukebox"
+featured: false
+category:
+  - "music-generators"
+tags:
+  - "open-source"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/openai.com.ico"
+markdown: "## Overview\n\nJukebox is an OpenAI neural network that produces raw-audio songs with simple vocals across many genres and artist styles. Model weights, code and a sample explorer are available.\n\n## Links\n\n- Website: <https://openai.com/blog/jukebox>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

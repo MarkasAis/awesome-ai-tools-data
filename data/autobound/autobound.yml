@@ -1,0 +1,13 @@
+name: "Autobound"
+description: "Autobound supplies sales teams and data platforms with buying signals such as news and job changes, and uses them to personalize outreach emails."
+source_url: "https://www.autobound.ai/"
+featured: false
+category:
+  - "sales-assistants"
+  - "lead-generation"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/autobound.ai.ico"
+markdown: "## Overview\n\nAutobound supplies sales teams and data platforms with buying signals such as news and job changes, and uses them to personalize outreach emails.\n\n## Links\n\n- Website: <https://www.autobound.ai/>\n\nListed under Sales Assistants, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

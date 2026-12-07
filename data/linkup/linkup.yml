@@ -1,0 +1,14 @@
+name: "Linkup"
+description: "Linkup is a web search API built for AI agents and LLMs, returning sourced results from the internet quickly."
+source_url: "https://linkup.so/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "agent-infrastructure"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/linkup.so.ico"
+markdown: "## Overview\n\nLinkup is a web search API built for AI agents and LLMs, returning sourced results from the internet quickly.\n\n## Links\n\n- Website: <https://linkup.so/>\n\nListed under AI Search Engines, Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

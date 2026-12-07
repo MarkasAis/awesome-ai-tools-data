@@ -1,0 +1,13 @@
+name: "InstantAPI.ai"
+description: "InstantAPI.ai turns any website into a customizable API for developers, handling proxies and CAPTCHAs so data can be pulled without writing a scraper."
+source_url: "https://instantapi.ai/"
+featured: false
+category:
+  - "web-scraping"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/instantapi.ai.ico"
+markdown: "## Overview\n\nInstantAPI.ai turns any website into a customizable API for developers, handling proxies and CAPTCHAs so data can be pulled without writing a scraper.\n\n## Links\n\n- Website: <https://instantapi.ai/>\n\nListed under Web Scraping & Data Extraction, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

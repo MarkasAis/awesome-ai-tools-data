@@ -1,0 +1,14 @@
+name: "Mailchimp"
+description: "Mailchimp is a marketing platform for email and SMS campaigns, with automation, audience management and AI content help. A 14-day free trial is offered."
+source_url: "https://mailchimp.com/"
+featured: false
+category:
+  - "email-assistants"
+  - "marketing-analytics"
+  - "newsletters"
+tags:
+  - "free-trial"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/mailchimp.com.ico"
+markdown: "## Overview\n\nMailchimp is a marketing platform for email and SMS campaigns, with automation, audience management and AI content help. A 14-day free trial is offered.\n\n## Links\n\n- Website: <https://mailchimp.com/>\n\nListed under Email Assistants, Marketing Analytics, Newsletter Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "F5-TTS-Vietnamese-ViVoice"
+description: "F5-TTS-Vietnamese-ViVoice is an open-source Vietnamese text-to-speech model by hynt, hosted on Hugging Face. It is a F5-TTS-based model fine-tuned for Vietnamese speech synthesis."
+source_url: "https://huggingface.co/hynt/F5-TTS-Vietnamese-ViVoice"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "open-source"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nF5-TTS-Vietnamese-ViVoice is an open-source text-to-speech model developed by hynt and hosted on Hugging Face.\r\n\r\n## Details\r\n\r\n- Task: Text-to-Speech\r\n- Platform: Hugging Face Hub\r\n- Updated: 4 days ago\r\n- Downloads: 79.7k\r\n- Likes: 73\r\n\r\n## License\r\n\r\nLicense information is available on the Hugging Face model page.\r\n\r\n## Repository\r\n\r\nhttps://huggingface.co/hynt/F5-TTS-Vietnamese-ViVoice\n"
+updated_at: "2026-12-07 19:52"

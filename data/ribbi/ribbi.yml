@@ -1,0 +1,13 @@
+name: "Ribbi"
+description: "Ribbi is a creative agent that builds images, videos, audio and posts from conversations or links, then handles publishing to social media."
+source_url: "https://ribbi.ai/"
+featured: false
+category:
+  - "social-media"
+  - "content-generators"
+  - "video-generators"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/ribbi.ai.ico"
+markdown: "## Overview\n\nRibbi is a creative agent that builds images, videos, audio and posts from conversations or links, then handles publishing to social media.\n\n## Links\n\n- Website: <https://ribbi.ai/>\n\nListed under Social Media Management, Content Generators, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

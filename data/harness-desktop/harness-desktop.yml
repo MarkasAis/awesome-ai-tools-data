@@ -1,0 +1,14 @@
+name: "Harness Desktop"
+description: "Harness Desktop is a Windows app that wraps the DeepSeek Harness web interface, offering a Chinese installer, a portable build, themes, plugins and verified updates."
+source_url: "https://github.com/baiyuscc13724-max/deepseek-harness-desktop"
+featured: false
+category:
+  - "ai-chatbots"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nHarness Desktop is a Windows app that wraps the DeepSeek Harness web interface, offering a Chinese installer, a portable build, themes, plugins and verified updates.\n\n## Links\n\n- Repository: <https://github.com/baiyuscc13724-max/deepseek-harness-desktop>\n\nLicense: MIT.\n\nListed under AI Chatbots, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

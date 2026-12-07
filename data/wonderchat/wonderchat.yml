@@ -1,0 +1,13 @@
+name: "Wonderchat"
+description: "Wonderchat lets businesses build GPT-powered chatbots without code and put them on websites and messaging apps to handle support."
+source_url: "https://wonderchat.io/"
+featured: false
+category:
+  - "chatbot-builders"
+  - "customer-support"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/wonderchat.io.ico"
+markdown: "## Overview\n\nWonderchat lets businesses build GPT-powered chatbots without code and put them on websites and messaging apps to handle support.\n\n## Links\n\n- Website: <https://wonderchat.io/>\n\nListed under Chatbot Builders, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

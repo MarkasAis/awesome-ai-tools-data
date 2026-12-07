@@ -1,0 +1,13 @@
+name: "LoopFlow"
+description: "LoopFlow lets you describe repeated coding work such as PR review, tests and API checks in plain English as loops that keep running until the result is verified."
+source_url: "https://loopflow.live/"
+featured: false
+category:
+  - "code-assistants"
+  - "workflow-automation"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/loopflow.live.ico"
+markdown: "## Overview\n\nLoopFlow lets you describe repeated coding work such as PR review, tests and API checks in plain English as loops that keep running until the result is verified.\n\n## Links\n\n- Website: <https://loopflow.live/>\n\nListed under Code Assistants, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

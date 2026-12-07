@@ -1,0 +1,11 @@
+name: "Postiz"
+description: "Postiz is a scheduling tool for social media that agents like Claude, ChatGPT or Cursor can operate, planning and publishing to 30+ networks from one shared calendar."
+source_url: "https://postiz.com/"
+featured: false
+category:
+  - "social-media"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/postiz.com.ico"
+markdown: "## Overview\n\nPostiz is a scheduling tool for social media that agents like Claude, ChatGPT or Cursor can operate, planning and publishing to 30+ networks from one shared calendar.\n\n## Links\n\n- Website: <https://postiz.com/>\n\nListed under Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

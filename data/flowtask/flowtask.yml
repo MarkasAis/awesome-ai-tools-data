@@ -1,0 +1,12 @@
+name: "FlowTask"
+description: "FlowTask is a workspace that builds structured projects, tasks and documents out of one written prompt."
+source_url: "https://flowtask.work/"
+featured: false
+category:
+  - "project-management"
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/flowtask.work.ico"
+markdown: "## Overview\n\nFlowTask is a workspace that builds structured projects, tasks and documents out of one written prompt.\n\n## Links\n\n- Website: <https://flowtask.work/>\n\nListed under Project Management, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

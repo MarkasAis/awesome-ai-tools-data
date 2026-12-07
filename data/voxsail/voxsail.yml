@@ -1,0 +1,14 @@
+name: "VoxSail"
+description: "VoxSail translates, dubs, subtitles and localizes video and audio into other languages, with voice cloning and an editor for subtitles in the browser."
+source_url: "https://voxsail.com/en"
+featured: false
+category:
+  - "video-translation-dubbing"
+  - "captions-subtitles"
+  - "voice-cloning"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/voxsail.com.ico"
+markdown: "## Overview\n\nVoxSail translates, dubs, subtitles and localizes video and audio into other languages, with voice cloning and an editor for subtitles in the browser.\n\n## Links\n\n- Website: <https://voxsail.com/en>\n\nListed under Video Translation & Dubbing, Captions & Subtitles, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

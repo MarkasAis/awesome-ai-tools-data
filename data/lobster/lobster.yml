@@ -1,0 +1,14 @@
+name: "Lobster"
+description: "A local-first workflow shell for OpenClaw that chains skills and tools into reusable pipelines and safe automations, callable in one step."
+source_url: "https://github.com/openclaw/lobster"
+featured: false
+category:
+  - "workflow-automation"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "local"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA local-first workflow shell for OpenClaw that chains skills and tools into reusable pipelines and safe automations, callable in one step.\n\n## Links\n\n- Repository: <https://github.com/openclaw/lobster>\n\nLicense: MIT.\n\nListed under Workflow Automation, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

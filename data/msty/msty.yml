@@ -1,0 +1,13 @@
+name: "Msty"
+description: "Msty is a private AI workspace that brings local and online models, agents and knowledge together for individuals and teams."
+source_url: "https://msty.ai/"
+featured: false
+category:
+  - "local-ai"
+  - "ai-chatbots"
+tags:
+  - "privacy-focused"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/msty.ai.ico"
+markdown: "## Overview\n\nMsty is a private AI workspace that brings local and online models, agents and knowledge together for individuals and teams.\n\n## Links\n\n- Website: <https://msty.ai/>\n\nListed under Local AI, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

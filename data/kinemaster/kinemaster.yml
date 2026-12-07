@@ -1,0 +1,14 @@
+name: "KineMaster"
+description: "KineMaster is a phone video editor with layered editing, 4K export, an AI Magic Remover and a big library of assets, and it can be used free on iOS and Android."
+source_url: "https://kinemaster.com/"
+featured: false
+category:
+  - "video-editors"
+  - "background-removers"
+tags:
+  - "mobile-app"
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/kinemaster.com.ico"
+markdown: "## Overview\n\nKineMaster is a phone video editor with layered editing, 4K export, an AI Magic Remover and a big library of assets, and it can be used free on iOS and Android.\n\n## Links\n\n- Website: <https://kinemaster.com/>\n\nListed under AI Video Editors, Background Removers.\n"
+updated_at: "2026-12-07 19:52"

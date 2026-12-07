@@ -1,0 +1,15 @@
+name: "EzReply"
+description: "EzReply is a Chrome add-on for X, LinkedIn and Reddit. Press once and it drafts a reply, DM or comment that sounds like you. A free tier exists."
+source_url: "https://ezreply.co/"
+featured: false
+category:
+  - "writing-assistants"
+  - "social-media"
+  - "linkedin-tools"
+tags:
+  - "browser-extension"
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/ezreply.co.ico"
+markdown: "## Overview\n\nEzReply is a Chrome add-on for X, LinkedIn and Reddit. Press once and it drafts a reply, DM or comment that sounds like you. A free tier exists.\n\n## Links\n\n- Website: <https://ezreply.co/>\n\nListed under Writing Assistants, Social Media Management, LinkedIn Tools.\n"
+updated_at: "2026-12-07 19:52"

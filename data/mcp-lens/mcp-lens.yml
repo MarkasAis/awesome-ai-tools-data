@@ -1,0 +1,14 @@
+name: "MCP Lens"
+description: "MCP Lens is a plugin for DeepSeek Harness, plus a GitHub Action, open source, letting a model find roughly a thousand MCP tools via two interfaces and load an exact schema only on demand."
+source_url: "https://github.com/labmimors/dsh-mcp-lens"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMCP Lens is a plugin for DeepSeek Harness, plus a GitHub Action, open source, letting a model find roughly a thousand MCP tools via two interfaces and load an exact schema only on demand.\n\n## Links\n\n- Repository: <https://github.com/labmimors/dsh-mcp-lens>\n\nLicense: MIT.\n\nListed under Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

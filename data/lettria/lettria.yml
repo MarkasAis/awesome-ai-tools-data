@@ -1,0 +1,14 @@
+name: "Lettria"
+description: "Lettria structures complicated text into connected knowledge graphs, requiring no code, so teams get answers that can be checked against their sources."
+source_url: "https://lettria.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "document-extraction"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/lettria.com.ico"
+markdown: "## Overview\n\nLettria structures complicated text into connected knowledge graphs, requiring no code, so teams get answers that can be checked against their sources.\n\n## Links\n\n- Website: <https://lettria.com/>\n\nListed under Knowledge Bases, Document Extraction, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

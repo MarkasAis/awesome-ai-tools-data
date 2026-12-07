@@ -1,0 +1,15 @@
+name: "Go.AI"
+description: "Go.AI sells on-premises AI systems for banks, insurers, credit unions and healthcare providers that need private deployments able to pass audits."
+source_url: "https://go.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "customer-support"
+tags:
+  - "enterprise"
+  - "self-hosted"
+  - "privacy-focused"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/go.ai.ico"
+markdown: "## Overview\n\nGo.AI sells on-premises AI systems for banks, insurers, credit unions and healthcare providers that need private deployments able to pass audits.\n\n## Links\n\n- Website: <https://go.ai/>\n\nListed under Knowledge Bases, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

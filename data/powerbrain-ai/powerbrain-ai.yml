@@ -1,0 +1,13 @@
+name: "PowerBrain AI"
+description: "PowerBrain AI is a multimodal assistant that chats, creates content, automates tasks and recognizes what is in images."
+source_url: "https://powerbrainai.com/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "personal-assistants"
+  - "image-recognition"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/powerbrainai.com.ico"
+markdown: "## Overview\n\nPowerBrain AI is a multimodal assistant that chats, creates content, automates tasks and recognizes what is in images.\n\n## Links\n\n- Website: <https://powerbrainai.com/>\n\nListed under AI Chatbots, Personal Assistants, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

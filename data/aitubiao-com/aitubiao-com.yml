@@ -1,0 +1,11 @@
+name: "爱图表"
+description: "A Chinese AI platform for creating visual content, with a chart agent whose results can be deeply edited after generation."
+source_url: "https://aitubiao.com/"
+featured: false
+category:
+  - "charts-infographics"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/aitubiao.com.ico"
+markdown: "## Overview\n\nA Chinese AI platform for creating visual content, with a chart agent whose results can be deeply edited after generation.\n\n## Links\n\n- Website: <https://aitubiao.com/>\n\nListed under Charts & Infographics.\n"
+updated_at: "2026-12-07 19:52"

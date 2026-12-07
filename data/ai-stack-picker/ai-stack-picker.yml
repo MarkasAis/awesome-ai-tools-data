@@ -1,0 +1,12 @@
+name: "AI Stack Picker"
+description: "AI Stack Picker is a short quiz about your project type, spending limit and experience that suggests one AI tool for each layer, with a monthly cost estimate."
+source_url: "https://aibuildersuse.com/stack-picker"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/aibuildersuse.com.ico"
+markdown: "## Overview\n\nAI Stack Picker is a short quiz about your project type, spending limit and experience that suggests one AI tool for each layer, with a monthly cost estimate.\n\n## Links\n\n- Website: <https://aibuildersuse.com/stack-picker>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Hearify"
+description: "Hearify turns text, PDFs or video into quizzes, surveys and interactive material, where teachers and trainers can edit questions and follow results."
+source_url: "https://hearify.org/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "forms-surveys"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/hearify.org.ico"
+markdown: "## Overview\n\nHearify turns text, PDFs or video into quizzes, surveys and interactive material, where teachers and trainers can edit questions and follow results.\n\n## Links\n\n- Website: <https://hearify.org/>\n\nListed under Quizzes & Flashcards, Forms & Surveys.\n"
+updated_at: "2026-12-07 19:52"

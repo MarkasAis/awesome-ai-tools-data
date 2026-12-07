@@ -1,0 +1,14 @@
+name: "Lunabot.AI"
+description: "Lunabot.AI is an assistant for browsers and Telegram that helps with reading and writing on any webpage, with no ChatGPT account or OpenAI key required."
+source_url: "https://lunabot.ai/"
+featured: false
+category:
+  - "browser-assistants"
+  - "ai-chatbots"
+  - "writing-assistants"
+tags:
+  - "browser-extension"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/lunabot.ai.ico"
+markdown: "## Overview\n\nLunabot.AI is an assistant for browsers and Telegram that helps with reading and writing on any webpage, with no ChatGPT account or OpenAI key required.\n\n## Links\n\n- Website: <https://lunabot.ai/>\n\nListed under Browser Assistants & Extensions, AI Chatbots, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Darrow AI"
+description: "Darrow uses AI to comb public data for concealed legal violations, converts them into cases and matches them with plaintiffs' attorneys."
+source_url: "https://darrow.ai/"
+featured: false
+category:
+  - "legal"
+  - "data-analysis"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/darrow.ai.ico"
+markdown: "## Overview\n\nDarrow uses AI to comb public data for concealed legal violations, converts them into cases and matches them with plaintiffs' attorneys.\n\n## Links\n\n- Website: <https://darrow.ai/>\n\nListed under Legal & Contracts, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

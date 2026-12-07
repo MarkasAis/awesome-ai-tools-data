@@ -1,0 +1,14 @@
+name: "VideoFaceSwap.io"
+description: "VideoFaceSwap is a free online tool that swaps faces in videos with AI, with fast processing and no usage cap."
+source_url: "https://videofaceswap.io/"
+featured: false
+category:
+  - "video-editors"
+  - "fun-tools"
+  - "video-to-video"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/videofaceswap.io.ico"
+markdown: "## Overview\n\nVideoFaceSwap is a free online tool that swaps faces in videos with AI, with fast processing and no usage cap.\n\n## Links\n\n- Website: <https://videofaceswap.io/>\n\nListed under AI Video Editors, Fun Tools, Video to Video.\n"
+updated_at: "2026-12-07 19:52"

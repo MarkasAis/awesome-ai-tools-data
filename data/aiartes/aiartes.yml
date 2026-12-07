@@ -1,0 +1,12 @@
+name: "Aiartes"
+description: "A platform for browsing AI-generated art, with an art style reference that helps people pick styles for their prompts."
+source_url: "https://aiartes.com/reference"
+featured: false
+category:
+  - "prompt-tools"
+  - "art-generators"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/aiartes.com.ico"
+markdown: "## Overview\n\nA platform for browsing AI-generated art, with an art style reference that helps people pick styles for their prompts.\n\n## Links\n\n- Website: <https://aiartes.com/reference>\n\nListed under Prompt Tools, AI Art Generators.\n"
+updated_at: "2026-12-07 19:52"

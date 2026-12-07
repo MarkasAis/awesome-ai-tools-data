@@ -1,0 +1,13 @@
+name: "GPTZero"
+description: "GPTZero checks pasted text and gives an overall AI score plus sentence by sentence detection, to show whether ChatGPT or similar tools wrote it."
+source_url: "https://gptzero.me/"
+featured: false
+category:
+  - "ai-detectors"
+  - "plagiarism-checkers"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/gptzero.me.ico"
+markdown: "## Overview\n\nGPTZero checks pasted text and gives an overall AI score plus sentence by sentence detection, to show whether ChatGPT or similar tools wrote it.\n\n## Links\n\n- Website: <https://gptzero.me/>\n\nListed under AI Content Detectors, Plagiarism Checkers.\n"
+updated_at: "2026-12-07 19:52"

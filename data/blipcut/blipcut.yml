@@ -1,0 +1,13 @@
+name: "BlipCut"
+description: "BlipCut localizes videos at scale with AI voiceovers, subtitles and dubbing, for creators, educators and marketers who want a global audience."
+source_url: "https://blipcut.com/"
+featured: false
+category:
+  - "video-translation-dubbing"
+  - "captions-subtitles"
+  - "text-to-speech"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/blipcut.com.ico"
+markdown: "## Overview\n\nBlipCut localizes videos at scale with AI voiceovers, subtitles and dubbing, for creators, educators and marketers who want a global audience.\n\n## Links\n\n- Website: <https://blipcut.com/>\n\nListed under Video Translation & Dubbing, Captions & Subtitles, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

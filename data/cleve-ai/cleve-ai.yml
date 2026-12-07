@@ -1,0 +1,13 @@
+name: "Cleve AI"
+description: "Cleve keeps a running memory of your ideas, documents and context, so the AI helping you write or think already knows your material."
+source_url: "https://cleve.ai/"
+featured: false
+category:
+  - "writing-assistants"
+  - "knowledge-management"
+  - "social-media"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/cleve.ai.ico"
+markdown: "## Overview\n\nCleve keeps a running memory of your ideas, documents and context, so the AI helping you write or think already knows your material.\n\n## Links\n\n- Website: <https://cleve.ai/>\n\nListed under Writing Assistants, Knowledge Bases, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

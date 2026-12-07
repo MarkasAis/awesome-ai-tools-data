@@ -1,0 +1,13 @@
+name: "MobileGPT"
+description: "MobileGPT is an AI agent inside WhatsApp that chats, reads images, makes documents and pictures, and talks to your files. Its agents can also send email, handle your schedule and set alerts, with web access."
+source_url: "https://mobile-gpt.io/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "personal-assistants"
+tags:
+  - "mobile-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/mobile-gpt.io.ico"
+markdown: "## Overview\n\nMobileGPT is an AI agent inside WhatsApp that chats, reads images, makes documents and pictures, and talks to your files. Its agents can also send email, handle your schedule and set alerts, with web access.\n\n## Links\n\n- Website: <https://mobile-gpt.io/>\n\nListed under AI Chatbots, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

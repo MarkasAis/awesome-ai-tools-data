@@ -1,0 +1,13 @@
+name: "Saner.AI"
+description: "Saner.AI is a personal assistant built with ADHD in mind, chatting to search notes, handle email and schedule tasks while planning your day proactively."
+source_url: "https://saner.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "note-taking"
+  - "productivity-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/saner.ai.ico"
+markdown: "## Overview\n\nSaner.AI is a personal assistant built with ADHD in mind, chatting to search notes, handle email and schedule tasks while planning your day proactively.\n\n## Links\n\n- Website: <https://saner.ai/>\n\nListed under Personal Assistants, Notes, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

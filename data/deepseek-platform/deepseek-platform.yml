@@ -1,0 +1,12 @@
+name: "DeepSeek Platform"
+description: "DeepSeek Platform is the developer console where teams get API access to DeepSeek's language models and try them in a playground."
+source_url: "https://platform.deepseek.com/"
+featured: false
+category:
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/platform.deepseek.com.ico"
+markdown: "## Overview\n\nDeepSeek Platform is the developer console where teams get API access to DeepSeek's language models and try them in a playground.\n\n## Links\n\n- Website: <https://platform.deepseek.com/>\n\nListed under Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

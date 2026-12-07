@@ -1,0 +1,11 @@
+name: "Brief News"
+description: "Brief gives you a daily personalized news digest on subjects you choose, with short balanced summaries from many sources."
+source_url: "https://brief.news/"
+featured: false
+category:
+  - "summarizers"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/brief.news.ico"
+markdown: "## Overview\n\nBrief gives you a daily personalized news digest on subjects you choose, with short balanced summaries from many sources.\n\n## Links\n\n- Website: <https://brief.news/>\n\nListed under Summarizers.\n"
+updated_at: "2026-12-07 19:52"

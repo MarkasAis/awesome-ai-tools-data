@@ -1,0 +1,12 @@
+name: "Transcript"
+description: "Transcript is a study platform that gives students instant answers and step-by-step explanations across subjects, with tools for personalized learning."
+source_url: "https://transcript.study/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/transcript.study.ico"
+markdown: "## Overview\n\nTranscript is a study platform that gives students instant answers and step-by-step explanations across subjects, with tools for personalized learning.\n\n## Links\n\n- Website: <https://transcript.study/>\n\nListed under Homework Help, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

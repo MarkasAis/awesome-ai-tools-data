@@ -1,0 +1,14 @@
+name: "Callin.io"
+description: "Callin.io supplies AI phone assistants that handle inbound and outbound calls, packaged so agencies can resell them under their own name, domain and pricing."
+source_url: "https://callin.io/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+  - "sales-assistants"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/callin.io.ico"
+markdown: "## Overview\n\nCallin.io supplies AI phone assistants that handle inbound and outbound calls, packaged so agencies can resell them under their own name, domain and pricing.\n\n## Links\n\n- Website: <https://callin.io/>\n\nListed under Voice Assistants & Voice Agents, Customer Support, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "TouchRetouch"
+description: "TouchRetouch is an app for deleting unwanted objects from photos."
+source_url: "https://www.adva-soft.com/touchretouch"
+featured: false
+category:
+  - "photo-editors"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/adva-soft.com.ico"
+markdown: "## Overview\n\nTouchRetouch is an app for deleting unwanted objects from photos.\n\n## Links\n\n- Website: <https://www.adva-soft.com/touchretouch>\n\nListed under AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

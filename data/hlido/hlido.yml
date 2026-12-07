@@ -1,0 +1,12 @@
+name: "Hlido"
+description: "Hlido is a Czech startup based in Prague that provides satellite Earth-observation services to infrastructure, insurance and banking clients, and also does AI and automation work."
+source_url: "https://hlido.eu/"
+featured: false
+category:
+  - "data-analysis"
+  - "image-recognition"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/hlido.eu.ico"
+markdown: "## Overview\n\nHlido is a Czech startup based in Prague that provides satellite Earth-observation services to infrastructure, insurance and banking clients, and also does AI and automation work.\n\n## Links\n\n- Website: <https://hlido.eu/>\n\nListed under Data Analysis & BI, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

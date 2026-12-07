@@ -1,0 +1,11 @@
+name: "Qdrant's Vector Database Benchmarks"
+description: "A set of benchmarks provided by Qdrant for evaluating vector databases, focusing on speed, scalability, and accuracy of vector search operations."
+source_url: "https://usefulai.com/tools/vector-databases"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/usefulai.com.ico"
+markdown: "# Qdrant's Vector Database Benchmarks\r\n\r\nA set of benchmarks provided by Qdrant for evaluating vector databases, focusing on speed, scalability, and accuracy of vector search operations.\r\n\r\n- **Category:** Benchmarks & Evaluation\r\n- **Tags:** benchmark, vector-databases, performance, scalability\r\n- **Source:** [usefulai.com/tools/vector-databases](https://usefulai.com/tools/vector-databases)\r\n\r\n## Features\r\n- Provides standardized benchmarks for vector databases\r\n- Evaluates speed, scalability, and accuracy of vector search\r\n- Useful for comparing different vector database solutions\r\n- Focuses on real-world AI/ML application scenarios (such as semantic search and similarity search)\r\n\r\n## Pricing\r\n- No pricing information provided.\r\n\r\n---\r\n\r\n**Note:** This summary is based on the provided description and available content. For more details or updates, visit the [source link](https://usefulai.com/tools/vector-databases).\n"
+updated_at: "2026-12-07 19:52"

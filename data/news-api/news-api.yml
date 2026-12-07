@@ -1,0 +1,13 @@
+name: "News API"
+description: "Search news on the web with code, and get JSON results. Developers get 100 queries free each day. Articles have a 24 hour delay."
+source_url: "https://newsapi.org/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/newsapi.org.ico"
+markdown: "## Overview\r\n\r\nNews API allows searching news on the web with code.\r\n\r\n## Features\r\n\r\n- Search news on the web\r\n- JSON results\r\n- 100 queries free each day\r\n- Articles have 24 hour delay\r\n\r\n## Pricing\r\n\r\nDevelopers get 100 queries free each day.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "OutSystems Agent Workbench"
+description: "OutSystems is a low-code platform where large companies replace aging systems and create custom applications and AI agents, with regulatory and customer requirements in mind."
+source_url: "https://www.outsystems.com/"
+featured: false
+category:
+  - "no-code-low-code"
+  - "agent-builders"
+  - "app-builders"
+tags:
+  - "enterprise"
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/outsystems.com.ico"
+markdown: "## Overview\n\nOutSystems is a low-code platform where large companies replace aging systems and create custom applications and AI agents, with regulatory and customer requirements in mind.\n\n## Links\n\n- Website: <https://www.outsystems.com/>\n\nListed under No-Code & Low-Code, Agent Builders & Frameworks, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

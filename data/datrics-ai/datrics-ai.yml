@@ -1,0 +1,13 @@
+name: "Datrics AI"
+description: "Datrics offers enterprises an AI platform for medical coding, claim adjudication, auditing and compliance in healthcare."
+source_url: "https://datrics.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "data-analysis"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/datrics.ai.ico"
+markdown: "## Overview\n\nDatrics offers enterprises an AI platform for medical coding, claim adjudication, auditing and compliance in healthcare.\n\n## Links\n\n- Website: <https://datrics.ai/>\n\nListed under Workflow Automation, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

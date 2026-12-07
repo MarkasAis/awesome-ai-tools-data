@@ -1,0 +1,15 @@
+name: "Mydentify AI Model Cost Calculator"
+description: "A free calculator with no signup that estimates monthly spend on AI model APIs from request volume, token sizes, cached input and fixed per-request fees, and runs locally in your browser."
+source_url: "https://mydentify.com/tools/ai-model-cost-calculator"
+featured: false
+category:
+  - "llmops-observability"
+  - "model-apis-hosting"
+tags:
+  - "free-plan"
+  - "local"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/mydentify.com.ico"
+markdown: "## Overview\n\nA free calculator with no signup that estimates monthly spend on AI model APIs from request volume, token sizes, cached input and fixed per-request fees, and runs locally in your browser.\n\n## Links\n\n- Website: <https://mydentify.com/tools/ai-model-cost-calculator>\n\nListed under LLM Ops & Evaluation, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

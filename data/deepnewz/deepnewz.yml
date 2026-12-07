@@ -1,0 +1,12 @@
+name: "DeepNewz"
+description: "DeepNewz writes original news stories in real time with AI, drawing on more than 20,000 sources, and is positioned as an unbiased news service."
+source_url: "https://deepnewz.com/"
+featured: false
+category:
+  - "content-generators"
+  - "research-tools"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/deepnewz.com.ico"
+markdown: "## Overview\n\nDeepNewz writes original news stories in real time with AI, drawing on more than 20,000 sources, and is positioned as an unbiased news service.\n\n## Links\n\n- Website: <https://deepnewz.com/>\n\nListed under Content Generators, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Chat2DB"
+description: "An SQL client that turns plain-language questions into queries and works with MySQL, Redis, MongoDB and others, with BI features for analysis."
+source_url: "https://chat2db.ai/"
+featured: false
+category:
+  - "sql-database"
+  - "data-analysis"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/chat2db.ai.ico"
+markdown: "## Overview\n\nAn SQL client that turns plain-language questions into queries and works with MySQL, Redis, MongoDB and others, with BI features for analysis.\n\n## Links\n\n- Website: <https://chat2db.ai/>\n\nListed under SQL & Database Assistants, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

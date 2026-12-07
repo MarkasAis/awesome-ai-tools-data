@@ -1,0 +1,13 @@
+name: "Transluce"
+description: "Transluce is a nonprofit lab doing research so that the public can understand and keep watch over AI, and it builds open tooling for that goal."
+source_url: "https://transluce.org/"
+featured: false
+category:
+  - "research-tools"
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/transluce.org.ico"
+markdown: "## Overview\n\nTransluce is a nonprofit lab doing research so that the public can understand and keep watch over AI, and it builds open tooling for that goal.\n\n## Links\n\n- Website: <https://transluce.org/>\n\nListed under Research Tools, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

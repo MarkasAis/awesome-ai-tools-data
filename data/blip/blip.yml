@@ -1,0 +1,12 @@
+name: "BLIP"
+description: "A Hugging Face Space from Salesforce that turns an uploaded image into a written description using the BLIP model."
+source_url: "https://huggingface.co/spaces/Salesforce/BLIP"
+featured: false
+category:
+  - "image-to-prompt"
+  - "image-recognition"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nA Hugging Face Space from Salesforce that turns an uploaded image into a written description using the BLIP model.\n\n## Links\n\n- Website: <https://huggingface.co/spaces/Salesforce/BLIP>\n\nListed under Image to Prompt, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "OpenMail"
+description: "OpenMail provides AI agents with their own email addresses, created through an API or command line, with real-time send and receive and parsed attachments."
+source_url: "https://openmail.sh/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "email-assistants"
+tags:
+  - "api"
+  - "cli"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/openmail.sh.ico"
+markdown: "## Overview\n\nOpenMail provides AI agents with their own email addresses, created through an API or command line, with real-time send and receive and parsed attachments.\n\n## Links\n\n- Website: <https://openmail.sh/>\n\nListed under Agent Infrastructure, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

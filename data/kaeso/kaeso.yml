@@ -1,0 +1,15 @@
+name: "Kaeso"
+description: "Kaeso is a Rust gateway you host yourself: apps call one API compatible with OpenAI and Anthropic, and it validates the key, model and limits before forwarding to your own provider accounts."
+source_url: "https://kaeso.app/"
+featured: false
+category:
+  - "llm-gateways"
+  - "model-apis-hosting"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/kaeso.app.ico"
+markdown: "## Overview\n\nKaeso is a Rust gateway you host yourself: apps call one API compatible with OpenAI and Anthropic, and it validates the key, model and limits before forwarding to your own provider accounts.\n\n## Links\n\n- Website: <https://kaeso.app/>\n\nListed under LLM Gateways & Routers, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

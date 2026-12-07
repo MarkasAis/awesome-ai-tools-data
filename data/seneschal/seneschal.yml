@@ -1,0 +1,12 @@
+name: "Seneschal"
+description: "Monero & Zcash payment watching for AI agents: hand over a view"
+source_url: "https://seneschal.space/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/seneschal.space.ico"
+markdown: "## Overview\r\n\r\nSeneschal provides Monero & Zcash payment watching for AI agents using read-only view keys and webhook notifications.\r\n\r\n## Features\r\n\r\n- Monero & Zcash payment watching via view key (read-only)\r\n- HMAC-signed POST webhook for every inbound XMR/ZEC payment\r\n- Watches run on operator's own full nodes\r\n- Credit-metered: $0.02/day + $0.005/event\r\n- Top up via x402 USDC or natively in XMR/ZEC\r\n- Historical note scans\r\n- Free Zcash UFVK derivation\r\n- Live XMR/ZEC chain facts from $0.001\r\n- DeFi liquidation telemetry (Aave, Morpho, Spark, Compound at-risk borrowers)\r\n- Ethereum builder bid distributions\r\n- Settles via Coinbase CDP with Bazaar discovery on every route\r\n- REST + MCP, no API keys\r\n\r\n## Pricing\r\n\r\n- $0.02/day + $0.005/event\r\n- Top up via x402 USDC or natively in XMR/ZEC\r\n\r\n## Deployment\r\n\r\nCloud-hosted with full nodes, settlement via Coinbase CDP x402 payment rail.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "CodeGPT"
+description: "CodeGPT is a coding agent that plugs into VS Code, JetBrains IDEs and Visual Studio. You supply your own model key for code generation, refactoring and debugging, keeping full control of data."
+source_url: "https://codegpt.co/"
+featured: false
+category:
+  - "code-assistants"
+  - "code-review"
+  - "developer-tools"
+tags:
+  - "plugin"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/codegpt.co.ico"
+markdown: "## Overview\n\nCodeGPT is a coding agent that plugs into VS Code, JetBrains IDEs and Visual Studio. You supply your own model key for code generation, refactoring and debugging, keeping full control of data.\n\n## Links\n\n- Website: <https://codegpt.co/>\n\nListed under Code Assistants, Code Review, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

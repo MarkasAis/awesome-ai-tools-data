@@ -1,0 +1,12 @@
+name: "Kalibrr"
+description: "Kalibrr is a job search platform that uses AI-powered search to match candidates with openings, including roles abroad."
+source_url: "https://kalibrr.com/"
+featured: false
+category:
+  - "job-search"
+  - "recruiting-hr"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/kalibrr.com.ico"
+markdown: "## Overview\n\nKalibrr is a job search platform that uses AI-powered search to match candidates with openings, including roles abroad.\n\n## Links\n\n- Website: <https://kalibrr.com/>\n\nListed under Job Search, Recruiting & HR.\n"
+updated_at: "2026-12-07 19:52"

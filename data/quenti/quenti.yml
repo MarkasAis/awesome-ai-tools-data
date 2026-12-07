@@ -1,0 +1,13 @@
+name: "Quenti"
+description: "An ad-free study platform with flashcards, games and AI grading, built so students can learn any subject without interruptions."
+source_url: "https://quenti.io/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+tags:
+  - "open-source"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/quenti.io.ico"
+markdown: "## Overview\n\nAn ad-free study platform with flashcards, games and AI grading, built so students can learn any subject without interruptions.\n\n## Links\n\n- Website: <https://quenti.io/>\n\nListed under Quizzes & Flashcards, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

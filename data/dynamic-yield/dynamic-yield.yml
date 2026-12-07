@@ -1,0 +1,11 @@
+name: "Dynamic Yield"
+description: "Dynamic Yield is a cloud-hosted personalization and recommendation platform using vector-based techniques, with auto-scaling and AWS and Azure integrations. Used for real-time targeting and e-commerce search."
+source_url: "https://www.mastercard.com/us/en/business/consumer-acquisition-and-engagement/personalization/dynamic-yield.html"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/mastercard.com.ico"
+markdown: "## Overview\r\n\r\nDynamic Yield (a Mastercard company) is an experience optimization suite that provides recommendations, targeting, and testing without requiring teams to wire up a vector database. It solves for personalization and experimentation at the application level rather than infrastructure level.\r\n\r\n## Features\r\n\r\n- **Recommendations**: automated product and content recommendations\r\n- **Targeting**: audience segmentation and personalization rules\r\n- **Testing & experimentation**: A/B testing and multivariate testing\r\n- **Minimal engineering**: turnkey personalization requiring minimal setup\r\n- **Application-level optimization**: focuses on user experience rather than infra plumbing\r\n\r\n## Best For\r\n\r\nMarketing and growth teams that want turnkey personalization with minimal engineering overhead.\r\n\r\n## Pricing\r\n\r\nEnterprise pricing; contact sales for details.\n"
+updated_at: "2026-12-07 19:52"

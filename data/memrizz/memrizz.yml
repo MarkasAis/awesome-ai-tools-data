@@ -1,0 +1,12 @@
+name: "Memrizz"
+description: "Memrizz converts lecture notes into compact flashcards with AI, helping students review material more efficiently."
+source_url: "https://memrizz.com/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/memrizz.com.ico"
+markdown: "## Overview\n\nMemrizz converts lecture notes into compact flashcards with AI, helping students review material more efficiently.\n\n## Links\n\n- Website: <https://memrizz.com/>\n\nListed under Quizzes & Flashcards, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

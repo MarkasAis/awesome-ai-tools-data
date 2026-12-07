@@ -1,0 +1,12 @@
+name: "GraphicInfo"
+description: "GraphicInfo produces infographics you can edit, starting from a prompt. Chat with it, attach references, tweak each element and export the images."
+source_url: "https://graphicinfo.cc/"
+featured: false
+category:
+  - "charts-infographics"
+  - "graphic-design"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/graphicinfo.cc.ico"
+markdown: "## Overview\n\nGraphicInfo produces infographics you can edit, starting from a prompt. Chat with it, attach references, tweak each element and export the images.\n\n## Links\n\n- Website: <https://graphicinfo.cc/>\n\nListed under Charts & Infographics, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

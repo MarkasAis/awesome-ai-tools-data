@@ -1,0 +1,14 @@
+name: "World Monitor"
+description: "World Monitor is an open-source live dashboard on geopolitics and world risk: it follows wars, ports and sea lanes, financial markets and country-level threats, and offers a REST API plus an MCP server."
+source_url: "https://github.com/koala73/worldmonitor"
+featured: false
+category:
+  - "data-analysis"
+  - "research-tools"
+tags:
+  - "open-source"
+  - "api"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nWorld Monitor is an open-source live dashboard on geopolitics and world risk: it follows wars, ports and sea lanes, financial markets and country-level threats, and offers a REST API plus an MCP server.\n\n## Links\n\n- Repository: <https://github.com/koala73/worldmonitor>\n\nLicense: AGPL-3.0.\n\nListed under Data Analysis & BI, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

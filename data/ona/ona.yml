@@ -1,0 +1,14 @@
+name: "Ona"
+description: "Ona lets enterprises deploy a squad of AI developers that work in the cloud, with orchestration, governance and kernel-level security around sandboxed environments."
+source_url: "https://ona.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+  - "devops-cloud"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/ona.com.ico"
+markdown: "## Overview\n\nOna lets enterprises deploy a squad of AI developers that work in the cloud, with orchestration, governance and kernel-level security around sandboxed environments.\n\n## Links\n\n- Website: <https://ona.com/>\n\nListed under Code Assistants, Autonomous Agents, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

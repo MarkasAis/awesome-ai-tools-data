@@ -1,0 +1,14 @@
+name: "ChatPDF"
+description: "Upload a PDF and ask it questions, get summaries or analysis in a chat. There is a free tier."
+source_url: "https://chatpdf.com/"
+featured: false
+category:
+  - "pdf-tools"
+  - "document-assistants"
+  - "research-tools"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/chatpdf.com.ico"
+markdown: "## Overview\n\nUpload a PDF and ask it questions, get summaries or analysis in a chat. There is a free tier.\n\n## Links\n\n- Website: <https://chatpdf.com/>\n\nListed under PDF Tools, Document Assistants, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

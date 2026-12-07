@@ -1,0 +1,15 @@
+name: "Whisperit AI"
+description: "Whisperit is a Swiss-hosted legal workspace where lawyers dictate, write contracts, research legislation and handle cases, with client data staying on servers in Switzerland."
+source_url: "https://whisperit.ai/"
+featured: false
+category:
+  - "legal"
+  - "transcription"
+  - "document-assistants"
+tags:
+  - "privacy-focused"
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/whisperit.ai.ico"
+markdown: "## Overview\n\nWhisperit is a Swiss-hosted legal workspace where lawyers dictate, write contracts, research legislation and handle cases, with client data staying on servers in Switzerland.\n\n## Links\n\n- Website: <https://whisperit.ai/>\n\nListed under Legal & Contracts, Transcription, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Tatship"
+description: "A free online tattoo simulator that previews designs on your own photo in 3D, so you can test size, placement and style before visiting an artist."
+source_url: "https://tatship.com/"
+featured: false
+category:
+  - "tattoo-design"
+  - "art-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/tatship.com.ico"
+markdown: "## Overview\n\nA free online tattoo simulator that previews designs on your own photo in 3D, so you can test size, placement and style before visiting an artist.\n\n## Links\n\n- Website: <https://tatship.com/>\n\nListed under Tattoo Design, AI Art Generators.\n"
+updated_at: "2026-12-07 19:52"

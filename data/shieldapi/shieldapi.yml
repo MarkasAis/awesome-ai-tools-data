@@ -1,0 +1,13 @@
+name: "ShieldAPI"
+description: "Security intelligence for AI agents: password breach checks (900M+"
+source_url: "https://shield.vainplex.dev/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/shield.vainplex.dev.ico"
+markdown: "## Overview\r\n\r\nShieldAPI provides security intelligence for AI agents, including breach checks, reputation lookups, URL safety scanning, and prompt injection detection. It uses x402 USDC micropayments on Base with no account or API key required.\r\n\r\n## Features\r\n\r\n- Password breach checks (900M+ HIBP hashes)\r\n- Email breach lookup\r\n- Domain/IP reputation\r\n- URL safety scanning\r\n- Prompt injection detection\r\n- Skill security analysis\r\n- Pay-per-request via x402 USDC micropayments\r\n- $0.001–$0.02 on Base\r\n- No account, no API key\r\n- Free demo mode on all endpoints\r\n- MCP server available on npm\r\n- CLI available on npm\r\n- Open source on GitHub\r\n\r\n## Pricing\r\n\r\n- $0.001–$0.02 USDC per request on Base\r\n\r\n## License\r\n\r\nOpen source (see GitHub)\r\n\r\n## Deployment\r\n\r\nCloud-hosted at shield.vainplex.dev\r\n\r\n## Integrations\r\n\r\n- x402 payment protocol\r\n- Base mainnet USDC\r\n- MCP server via shieldapi-mcp npm package\r\n- CLI via @vainplex/shieldapi-cli npm package\r\n- GitHub repository: github.com/alberthild/shieldapi-mcp\n"
+updated_at: "2026-12-07 19:52"

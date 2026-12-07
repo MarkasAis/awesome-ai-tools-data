@@ -1,0 +1,13 @@
+name: "Framia"
+description: "Framia is a creative workspace with specialized agents that you chat with to produce videos, designs and other multimedia content."
+source_url: "https://framia.converge.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "graphic-design"
+  - "advertising"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/framia.converge.ai.ico"
+markdown: "## Overview\n\nFramia is a creative workspace with specialized agents that you chat with to produce videos, designs and other multimedia content.\n\n## Links\n\n- Website: <https://framia.converge.ai/>\n\nListed under AI Video Generators, Graphic Design, Advertising.\n"
+updated_at: "2026-12-07 19:52"

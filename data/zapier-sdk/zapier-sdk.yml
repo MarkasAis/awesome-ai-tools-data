@@ -1,0 +1,15 @@
+name: "Zapier SDK"
+description: "Zapier's SDK is a TypeScript toolkit with a CLI that lets developers and coding agents build tools and integrations reaching Zapier's catalog of apps, with agent-readable docs and examples."
+source_url: "https://github.com/zapier/sdk"
+featured: false
+category:
+  - "developer-tools"
+  - "workflow-automation"
+tags:
+  - "open-source"
+  - "cli"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nZapier's SDK is a TypeScript toolkit with a CLI that lets developers and coding agents build tools and integrations reaching Zapier's catalog of apps, with agent-readable docs and examples.\n\n## Links\n\n- Repository: <https://github.com/zapier/sdk>\n\nLicense: MIT.\n\nListed under Developer Tools, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

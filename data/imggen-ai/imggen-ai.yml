@@ -1,0 +1,12 @@
+name: "ImgGen AI"
+description: "ImgGen AI is a web-based image generator that turns written prompts into pictures, aimed at getting just the result you had in mind."
+source_url: "https://ai-img-gen.com/"
+featured: false
+category:
+  - "image-generators"
+  - "text-to-image"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/ai-img-gen.com.ico"
+markdown: "## Overview\n\nImgGen AI is a web-based image generator that turns written prompts into pictures, aimed at getting just the result you had in mind.\n\n## Links\n\n- Website: <https://ai-img-gen.com/>\n\nListed under AI Image Generators, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

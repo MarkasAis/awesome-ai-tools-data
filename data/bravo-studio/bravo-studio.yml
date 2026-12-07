@@ -1,0 +1,15 @@
+name: "Bravo Studio"
+description: "Bravo Studio turns Figma designs into native iOS and Android apps without code, keeping full design control and a choice of backend."
+source_url: "https://bravostudio.app/"
+featured: false
+category:
+  - "no-code-low-code"
+  - "app-builders"
+  - "ui-ux-design"
+tags:
+  - "no-code"
+  - "mobile-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/bravostudio.app.ico"
+markdown: "## Overview\n\nBravo Studio turns Figma designs into native iOS and Android apps without code, keeping full design control and a choice of backend.\n\n## Links\n\n- Website: <https://bravostudio.app/>\n\nListed under No-Code & Low-Code, AI App Builders, UI & UX Design.\n"
+updated_at: "2026-12-07 19:52"

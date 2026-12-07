@@ -1,0 +1,11 @@
+name: "Wonderslide"
+description: "Wonderslide redesigns an uploaded deck while keeping the wording as written, or builds a designed presentation from a short description of the task."
+source_url: "https://wonderslide.com/"
+featured: false
+category:
+  - "presentations"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/wonderslide.com.ico"
+markdown: "## Overview\n\nWonderslide redesigns an uploaded deck while keeping the wording as written, or builds a designed presentation from a short description of the task.\n\n## Links\n\n- Website: <https://wonderslide.com/>\n\nListed under Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

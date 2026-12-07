@@ -1,0 +1,14 @@
+name: "Smodin"
+description: "Smodin gathers an AI text detector, an AI humanizer and a plagiarism checker in one place, with multilingual writing help such as rewriting, citations and homework support."
+source_url: "https://smodin.io/"
+featured: false
+category:
+  - "writing-assistants"
+  - "ai-detectors"
+  - "plagiarism-checkers"
+tags:
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/smodin.io.ico"
+markdown: "## Overview\n\nSmodin gathers an AI text detector, an AI humanizer and a plagiarism checker in one place, with multilingual writing help such as rewriting, citations and homework support.\n\n## Links\n\n- Website: <https://smodin.io/>\n\nListed under Writing Assistants, AI Content Detectors, Plagiarism Checkers.\n"
+updated_at: "2026-12-07 19:52"

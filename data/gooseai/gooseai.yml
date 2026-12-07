@@ -1,0 +1,13 @@
+name: "GooseAI"
+description: "GooseAI is a fully managed service that serves GPT-style language models through an API, with room for customization and fast responses."
+source_url: "https://goose.ai/"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "llms"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/goose.ai.ico"
+markdown: "## Overview\n\nGooseAI is a fully managed service that serves GPT-style language models through an API, with room for customization and fast responses.\n\n## Links\n\n- Website: <https://goose.ai/>\n\nListed under Model APIs & Hosting, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

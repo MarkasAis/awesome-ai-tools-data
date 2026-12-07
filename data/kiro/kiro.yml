@@ -1,0 +1,13 @@
+name: "Kiro"
+description: "Kiro is an AWS coding environment built around specs, where agents draft plans, write code, review and check engineering tasks on your machine or hosted remotely, via IDE, web, mobile or CLI."
+source_url: "https://kiro.dev/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/kiro.dev.ico"
+markdown: "## Overview\n\nKiro is an AWS coding environment built around specs, where agents draft plans, write code, review and check engineering tasks on your machine or hosted remotely, via IDE, web, mobile or CLI.\n\n## Links\n\n- Website: <https://kiro.dev/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

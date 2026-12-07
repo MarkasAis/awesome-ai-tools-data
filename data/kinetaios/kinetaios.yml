@@ -1,0 +1,14 @@
+name: "KinetAios"
+description: "KinetAios is a local-first dashboard that runs Claude Code, Codex and a built-in ReAct agent in one window, with MCP support, skills and long-term memory."
+source_url: "https://github.com/phinn/KinetAios"
+featured: false
+category:
+  - "code-assistants"
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nKinetAios is a local-first dashboard that runs Claude Code, Codex and a built-in ReAct agent in one window, with MCP support, skills and long-term memory.\n\n## Links\n\n- Repository: <https://github.com/phinn/KinetAios>\n\nLicense: GPL-3.0.\n\nListed under Code Assistants, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

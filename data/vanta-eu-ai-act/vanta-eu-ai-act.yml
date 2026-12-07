@@ -1,0 +1,13 @@
+name: "Vanta EU AI Act"
+description: "Vanta EU AI Act is a compliance automation platform that supports risk classification, evidence reuse from NIST AI RMF and ISO 42001, and continuous monitoring for EU AI Act obligations."
+source_url: "https://www.vanta.com/products/eu-ai-act"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "enterprise"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/vanta.com.ico"
+markdown: "## Overview\r\n\r\nVanta EU AI Act is a compliance automation module within the Vanta trust management platform, focused on EU AI Act compliance automation with risk classification and continuous monitoring.\r\n\r\n## Features\r\n\r\n- Risk classification\r\n- Evidence reuse from NIST AI RMF\r\n- Evidence reuse from ISO 42001\r\n- Continuous monitoring\r\n- Compliance automation\r\n\r\n## Pricing\r\n\r\nPricing information is not publicly disclosed; contact Vanta for enterprise pricing details.\n"
+updated_at: "2026-12-07 19:52"

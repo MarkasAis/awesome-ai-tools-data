@@ -1,0 +1,11 @@
+name: "Llama 3.3 70B"
+description: "Meta's latest 70B parameter instruction-tuned model offering similar performance to the Llama 3.1 405B. Features 128K context window with improved reasoning, coding, math, and instruction-following capabilities compared to Llama 3.1 70B."
+source_url: "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nMeta's Llama 3.3 is an instruction-tuned generative language model representing the latest advancement in the Llama series. At 70B parameters, it achieves remarkable performance comparable to its much larger 405B predecessor.\r\n\r\n## Technical Architecture\r\n\r\n- Auto-regressive language model using optimized transformer architecture\r\n- Grouped-Query Attention (GQA) for improved inference scalability\r\n- Supports code interpretation capabilities\r\n- 128,000 token context window (same as Llama 3.1)\r\n\r\n## Training & Alignment\r\n\r\n- Supervised Fine-Tuning (SFT) for instruction following\r\n- Reinforcement Learning with Human Feedback (RLHF) for safety and helpfulness\r\n- Aligned with human preferences for helpful and safe responses\r\n\r\n## Language Support\r\n\r\nMultilingual capabilities with supported languages including:\r\nEnglish, German, French, Italian, Portuguese, Hindi, Spanish, and Thai\r\n\r\n## Performance Improvements\r\n\r\nCompared to Llama 3.1 70B:\r\n- Improved reasoning capabilities\r\n- Enhanced coding performance\r\n- Better mathematical problem-solving\r\n- Superior instruction-following\r\n\r\n## Release Information\r\n\r\nReleased on December 6, 2024, Llama 3.3 demonstrates that a well-trained 70B model can match the performance of much larger models through optimized architecture and training techniques.\r\n\r\n## Input/Output\r\n\r\nText-only inputs and outputs, making it suitable for a wide range of applications.\n"
+updated_at: "2026-12-07 19:52"

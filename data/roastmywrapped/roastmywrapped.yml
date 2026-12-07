@@ -1,0 +1,11 @@
+name: "RoastMyWrapped"
+description: "RoastMyWrapped takes your yearly Spotify or Apple Music listening recap and returns a brutal, witty roast of your musical habits."
+source_url: "https://roastmywrapped.com/"
+featured: false
+category:
+  - "fun-tools"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/roastmywrapped.com.ico"
+markdown: "## Overview\n\nRoastMyWrapped takes your yearly Spotify or Apple Music listening recap and returns a brutal, witty roast of your musical habits.\n\n## Links\n\n- Website: <https://roastmywrapped.com/>\n\nListed under Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

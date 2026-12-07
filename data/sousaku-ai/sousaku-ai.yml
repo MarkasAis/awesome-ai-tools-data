@@ -1,0 +1,13 @@
+name: "Sousaku AI"
+description: "Sousaku AI is a Japanese all-in-one creation platform that generates images and videos from text or pictures, and offers a free way to try it."
+source_url: "https://sousaku.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "image-generators"
+tags:
+  - "free-trial"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/sousaku.ai.ico"
+markdown: "## Overview\n\nSousaku AI is a Japanese all-in-one creation platform that generates images and videos from text or pictures, and offers a free way to try it.\n\n## Links\n\n- Website: <https://sousaku.ai/>\n\nListed under AI Video Generators, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

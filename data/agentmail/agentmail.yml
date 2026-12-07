@@ -1,0 +1,12 @@
+name: "agentmail"
+description: "agentmail screens a counterparty wallet, name or country against the OFAC SDN list before an agent pays, and returns an allow, review or decline decision. It works with x402, AP2 and AgentKit, with a free tier and no API key."
+source_url: "https://sanctionsai.dev/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/sanctionsai.dev.ico"
+markdown: "## Overview\r\n\r\nagentmail provides OFAC sanctions screening, transaction risk scoring, and Know-Your-Agent verification before an agent pays.\r\n\r\n## Features\r\n\r\n- Screen counterparty wallet, name, or country against OFAC SDN list (782 crypto wallets, 19,086 SDN entries, 16 embargoed jurisdictions)\r\n- Returns allow/review/decline decision\r\n- Compatible with x402, AP2, and AgentKit\r\n- Free tier, no API key\r\n- MCP + HTTP + CLI interfaces\r\n- MIT license\r\n\r\n## Pricing\r\n\r\nFree tier available; paid tiers not specified.\r\n\r\n## License\r\n\r\nMIT\r\n\r\n## Repository\r\n\r\nhttps://github.com/kindrat86/agentmail\r\n\r\n## Agent Card\r\n\r\nhttps://sanctionsai.dev/.well-known/agent-card.json\n"
+updated_at: "2026-12-07 19:52"

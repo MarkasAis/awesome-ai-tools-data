@@ -1,0 +1,15 @@
+name: "Wandesk"
+description: "Wandesk is a local, open-source AI desktop where you describe an app and get it built, with shared context and memory, using Claude Code, Codex, DeepSeek or any OpenAI-compatible model."
+source_url: "https://wandesk.ai/"
+featured: false
+category:
+  - "app-builders"
+  - "local-ai"
+tags:
+  - "open-source"
+  - "local"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/wandesk.ai.ico"
+markdown: "## Overview\n\nWandesk is a local, open-source AI desktop where you describe an app and get it built, with shared context and memory, using Claude Code, Codex, DeepSeek or any OpenAI-compatible model.\n\n## Links\n\n- Website: <https://wandesk.ai/>\n\nListed under AI App Builders, Local AI.\n"
+updated_at: "2026-12-07 19:52"

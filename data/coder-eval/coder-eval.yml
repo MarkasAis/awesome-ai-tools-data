@@ -1,0 +1,12 @@
+name: "Coder Eval"
+description: "Coder Eval is a framework for testing AI coding agents and their skills in a sandbox against declarative YAML tasks. It grades results with weighted criteria and LLM-judged rubrics, and fails CI on regressions."
+source_url: "https://github.com/UiPath/coder_eval"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Coder Eval\r\n\r\n## Overview\r\n\r\nCoder Eval is a framework for testing AI coding agents (Claude Code, Codex, Gemini) and their skills by running them in a sandbox against declarative YAML tasks. It grades resulting files and commands with weighted criteria, LLM- and agent-judged rubrics, and skill-activation precision/recall gates, then fails CI on regressions.\r\n\r\n## Features\r\n\r\n- AI coding agent testing\r\n- Sandbox execution\r\n- Declarative YAML tasks\r\n- Weighted criteria grading\r\n- LLM- and agent-judged rubrics\r\n- Skill-activation precision/recall gates\r\n- CI regression failure\r\n- Open source\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

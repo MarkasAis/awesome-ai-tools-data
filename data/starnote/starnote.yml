@@ -1,0 +1,14 @@
+name: "StarNote"
+description: "StarNote is a note-taking and annotation app for Android tablets that imports EPUB, PDF and Word files for highlighting, tagging and study."
+source_url: "https://starnote.ai/"
+featured: false
+category:
+  - "note-taking"
+  - "pdf-tools"
+  - "knowledge-management"
+tags:
+  - "mobile-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/starnote.ai.ico"
+markdown: "## Overview\n\nStarNote is a note-taking and annotation app for Android tablets that imports EPUB, PDF and Word files for highlighting, tagging and study.\n\n## Links\n\n- Website: <https://starnote.ai/>\n\nListed under Notes, PDF Tools, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

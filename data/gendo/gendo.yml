@@ -1,0 +1,13 @@
+name: "Gendo"
+description: "Gendo is a shared design canvas where architects and studios turn sketches, drawings or prompts into photorealistic renders within minutes."
+source_url: "https://gendo.ai/"
+featured: false
+category:
+  - "interior-architecture"
+  - "image-to-image"
+  - "text-to-image"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/gendo.ai.ico"
+markdown: "## Overview\n\nGendo is a shared design canvas where architects and studios turn sketches, drawings or prompts into photorealistic renders within minutes.\n\n## Links\n\n- Website: <https://gendo.ai/>\n\nListed under Interior & Architecture, Image to Image, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

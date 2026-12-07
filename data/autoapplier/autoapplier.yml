@@ -1,0 +1,14 @@
+name: "AutoApplier"
+description: "AutoApplier speeds up job hunting with a LinkedIn browser extension that applies for you, plus AI generators for tailored application documents."
+source_url: "https://autoapplier.com/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+  - "linkedin-tools"
+tags:
+  - "browser-extension"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/autoapplier.com.ico"
+markdown: "## Overview\n\nAutoApplier speeds up job hunting with a LinkedIn browser extension that applies for you, plus AI generators for tailored application documents.\n\n## Links\n\n- Website: <https://autoapplier.com/>\n\nListed under Job Search, Resumes & Cover Letters, LinkedIn Tools.\n"
+updated_at: "2026-12-07 19:52"

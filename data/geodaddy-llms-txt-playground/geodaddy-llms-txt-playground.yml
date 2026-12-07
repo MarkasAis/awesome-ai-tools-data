@@ -1,0 +1,12 @@
+name: "Geodaddy llms.txt Playground"
+description: "Free online tool that crawls any website and generates a spec-compliant llms.txt markdown index for ingestion by AI crawlers such as ChatGPT, Claude, and Perplexity. Requires no signup or API key."
+source_url: "https://geodaddy.dev/playground/llms-txt"
+featured: false
+category:
+  - "ai-search-visibility"
+tags:
+  - "free-plan"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/geodaddy.dev.ico"
+markdown: "## Overview\r\n\r\nGeodaddy llms.txt Playground is a free web-based generator that crawls a target site's URLs and emits a markdown llms.txt file optimized for large language model crawlers.\r\n\r\n## Key Features\r\n\r\n- Crawls website URLs to build an index\r\n- Generates spec-compliant llms.txt markdown\r\n- Output readable by ChatGPT, Claude, and Perplexity\r\n- No signup required\r\n- No API key required\r\n\r\n## Pricing Model\r\n\r\nFree.\r\n\r\n## Deployment\r\n\r\nCloud-hosted web tool.\n"
+updated_at: "2026-12-07 19:52"

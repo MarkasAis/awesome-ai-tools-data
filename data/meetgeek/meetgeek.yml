@@ -1,0 +1,14 @@
+name: "MeetGeek"
+description: "MeetGeek is an AI meeting assistant that adds voice agents able to talk back during calls to help run meetings or handle recurring conversations, plus automated actions from meeting content. Free and paid plans."
+source_url: "https://meetgeek.ai/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "recorders-note-takers"
+  - "team-collaboration"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/meetgeek.ai.ico"
+markdown: "## Overview\r\n\r\nMeetGeek is an AI meeting assistant that leads the trend of bots that talk back on command, allowing users to ask them for help running meetings, structuring interactions, or handling recurring conversations. It works across all video conferencing platforms.\r\n\r\n## Key Features\r\n\r\n- **AI Voice Agents**: Custom agents with name and system instructions that define behavior, tasks, topics covered, and objectives\r\n- Agent templates: AI recruiter (structured questions for applicants), AI SDR (pitch products/services), AI Scrum Master (run standup meetings), and more\r\n- Automate actions based on meeting content\r\n- Wide feature set beyond AI voice agents\r\n- Works with all video conferencing platforms\r\n\r\n## Pricing\r\n\r\n- Free plan available\r\n- Paid plans start at $9.99/user/month (billed annually)\r\n\r\n## Deployment\r\n\r\nCloud-hosted SaaS platform with web, iOS, Android, and Mac clients.\n"
+updated_at: "2026-12-07 19:52"

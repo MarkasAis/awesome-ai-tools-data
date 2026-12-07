@@ -1,0 +1,12 @@
+name: "Prog.AI"
+description: "Prog.AI helps recruiters find software engineers by analyzing public code on GitHub, with developers scored across tens of thousands of skills."
+source_url: "https://getprog.ai/"
+featured: false
+category:
+  - "recruiting-hr"
+  - "lead-generation"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/getprog.ai.ico"
+markdown: "## Overview\n\nProg.AI helps recruiters find software engineers by analyzing public code on GitHub, with developers scored across tens of thousands of skills.\n\n## Links\n\n- Website: <https://getprog.ai/>\n\nListed under Recruiting & HR, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

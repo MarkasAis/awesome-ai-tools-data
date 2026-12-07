@@ -1,0 +1,13 @@
+name: "Tyk AI Gateway"
+description: "Tyk's enterprise API gateway with AI capabilities for LLM traffic management, including routing, rate limiting, caching, and developer portal integration. Available as self-hosted and cloud options."
+source_url: "https://tyk.io/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "enterprise"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/tyk.io.ico"
+markdown: "## Overview\r\n\r\nTyk AI Gateway extends Tyk's enterprise API gateway platform with AI-specific capabilities for managing LLM traffic. It provides routing, rate limiting, caching, and developer portal integration for AI workloads.\r\n\r\n## Features\r\n\r\n- Enterprise API gateway\r\n- LLM traffic routing and management\r\n- Rate limiting and throttling\r\n- Response caching\r\n- Developer portal\r\n- Self-hosted and cloud deployment options\r\n- Plugin ecosystem\r\n\r\n## Pricing\r\n\r\nFreemium model with open-source core (Tyk Open Source) and paid enterprise/self-managed and cloud tiers.\r\n\r\n## Deployment\r\n\r\nSelf-hosted and cloud-hosted\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "reor"
+description: "reor is an open-source vector database solution focused on fast and scalable storage of high-dimensional vectors for AI and ML applications."
+source_url: "https://press.ai/best-vector-databases"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/press.ai.ico"
+markdown: "# reor\r\n\r\nreor is an open-source vector database solution focused on fast and scalable storage of high-dimensional vectors for AI and ML applications.\r\n\r\n## Features\r\n- Open-source vector database\r\n- Designed for fast storage and retrieval of high-dimensional vectors\r\n- Scalable architecture for handling large datasets\r\n- Suitable for AI and machine learning applications\r\n\r\n## Pricing\r\n- Open-source (free to use)\r\n\r\n## Links\r\n- [Source & More Information](https://press.ai/best-vector-databases/)\r\n\r\n## Tags\r\nopen-source, vector-database, scalable, ai\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "truelens"
+description: "A Python library for model evaluation and interpretability, created by Truera."
+source_url: "https://pypi.org/project/trulens"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/pypi.org.ico"
+markdown: "## Overview\r\n\r\ntruelens is a Python library for model evaluation and interpretability. Part of the Interpretability/Explicability subsection.\r\n\r\n## Language\r\n\r\nPython\r\n\r\n## Package\r\n\r\nPyPI: https://pypi.org/project/trulens/\r\n\r\n## Creator\r\n\r\nTruera\n"
+updated_at: "2026-12-07 19:52"

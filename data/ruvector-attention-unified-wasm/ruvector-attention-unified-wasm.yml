@@ -1,0 +1,12 @@
+name: "ruvector-attention-unified-wasm"
+description: "Unified WASM bindings for 18+ attention mechanisms including neural, DAG, and Mamba SSM, optimized for vector search and processing."
+source_url: "https://crates.io/crates/ruvector-attention-unified-wasm"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nUnified attention mechanisms in WASM.\r\n\r\n## Features\r\n\r\n- 18+ mechanisms: Neural, DAG, Mamba SSM\r\n- For vector similarity\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

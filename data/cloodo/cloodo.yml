@@ -1,0 +1,12 @@
+name: "Cloodo"
+description: "Cloodo is an AI-assisted business workplace for launching projects, hiring vetted service providers, publishing a company profile and running the work in its WorkSuite."
+source_url: "https://cloodo.com/"
+featured: false
+category:
+  - "project-management"
+  - "team-collaboration"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/cloodo.com.ico"
+markdown: "## Overview\n\nCloodo is an AI-assisted business workplace for launching projects, hiring vetted service providers, publishing a company profile and running the work in its WorkSuite.\n\n## Links\n\n- Website: <https://cloodo.com/>\n\nListed under Project Management, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

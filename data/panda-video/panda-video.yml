@@ -1,0 +1,13 @@
+name: "Panda Video"
+description: "Panda Video is a Brazilian video hosting and streaming service for course creators, universities and companies, with watermarking, DRM-style protection and AI features."
+source_url: "https://www.pandavideo.com/br"
+featured: false
+category:
+  - "courses-tutorials"
+  - "captions-subtitles"
+tags:
+  - "enterprise"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/pandavideo.com.ico"
+markdown: "## Overview\n\nPanda Video is a Brazilian video hosting and streaming service for course creators, universities and companies, with watermarking, DRM-style protection and AI features.\n\n## Links\n\n- Website: <https://www.pandavideo.com/br>\n\nListed under Courses & Tutorials, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

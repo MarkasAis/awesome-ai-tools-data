@@ -1,0 +1,12 @@
+name: "PettingZoo"
+description: "Multi-agent reinforcement learning environments library, providing a collection of multi-agent environments for RL research."
+source_url: "https://pettingzoo.farama.org/"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/pettingzoo.farama.org.ico"
+markdown: "## Overview\r\n\r\nPettingZoo is a library of multi-agent reinforcement learning environments, providing a collection of multi-agent environments for RL research.\r\n\r\n## Features\r\n\r\n- Multi-agent RL environments\r\n- RL research platform\r\n- Open source\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Atris"
+description: "Atris is a workspace where teams of agents share project context and memory, covering software, research and business operations."
+source_url: "https://github.com/atrislabs/atris"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "team-collaboration"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAtris is a workspace where teams of agents share project context and memory, covering software, research and business operations.\n\n## Links\n\n- Repository: <https://github.com/atrislabs/atris>\n\nLicense: MIT.\n\nListed under Agent Infrastructure, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

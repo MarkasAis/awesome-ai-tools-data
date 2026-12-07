@@ -1,0 +1,13 @@
+name: "Matterport"
+description: "Matterport pairs 3D cameras with software that digitizes buildings into virtual tours, floor plans, photos and point clouds."
+source_url: "https://matterport.com/"
+featured: false
+category:
+  - "3d-generators"
+  - "interior-architecture"
+  - "real-estate"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/matterport.com.ico"
+markdown: "## Overview\n\nMatterport pairs 3D cameras with software that digitizes buildings into virtual tours, floor plans, photos and point clouds.\n\n## Links\n\n- Website: <https://matterport.com/>\n\nListed under 3D Model Generators, Interior & Architecture, Real Estate.\n"
+updated_at: "2026-12-07 19:52"

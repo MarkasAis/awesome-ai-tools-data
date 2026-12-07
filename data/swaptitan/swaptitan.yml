@@ -1,0 +1,11 @@
+name: "SwapTitan"
+description: "No-KYC cross-chain crypto swap API for AI agents, 1288+ assets aggregated across 3 providers (ChangeNOW, SimpleSwap, Heleket). H2H Privacy Routing automatically pipes any-to-any swaps through Monero so source and destination chains stay unlinkable on-chain. 10 MCP tools available."
+source_url: "https://swaptitan.net/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/swaptitan.net.ico"
+markdown: "## Overview\r\n\r\nSwapTitan is a no-KYC cross-chain crypto swap API for AI agents.\r\n\r\n## Features\r\n\r\n- 1288+ assets aggregated across 3 providers (ChangeNOW, SimpleSwap, Heleket)\r\n- H2H Privacy Routing, pipes swaps through Monero for unlinkable source/destination chains\r\n- 10 MCP tools: swap_quote, swap_create, swap_status, get_prices, get_assets, ai_chat (Llama 3.3 70B), check_portfolio, rug_check, create_wallet, set_price_alert\r\n- On-chain x402 verification with 10-min TX freshness + KV replay protection\r\n\r\n## Pricing\r\n\r\n- $0.02 USDC on Base per MCP call (2 free/day per IP)\r\n- $0.05 per swap_create\r\n- €49.99/mo Agent Tier for unlimited via X-License-Key header\r\n\r\n## Deployment\r\n\r\nCloud API\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "General Input"
+description: "Web application that turns everyday business processes into"
+source_url: "https://www.generalinput.com/"
+featured: false
+category:
+  - "agent-builders"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/generalinput.com.ico"
+markdown: "## Overview\r\n\r\nGeneral Input is a web application that converts everyday business processes into AI-powered systems that teams can understand, monitor, and share.\r\n\r\n## Features\r\n\r\n- Business process transformation into AI systems\r\n- Team understanding and monitoring\r\n- Process sharing capabilities\r\n\r\n## Deployment\r\n\r\n- Vendor-hosted\r\n- Managed on-prem deployment available\r\n\r\n## License\r\n\r\nProprietary\n"
+updated_at: "2026-12-07 19:52"

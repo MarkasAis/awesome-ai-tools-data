@@ -1,0 +1,12 @@
+name: "NameHassle"
+description: "A free generator that suggests domain names, along with names for apps, brands and businesses, and checks which domains are available."
+source_url: "https://namehassle.com/"
+featured: false
+category:
+  - "naming-domains"
+tags:
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/namehassle.com.ico"
+markdown: "## Overview\n\nA free generator that suggests domain names, along with names for apps, brands and businesses, and checks which domains are available.\n\n## Links\n\n- Website: <https://namehassle.com/>\n\nListed under Naming & Domains.\n"
+updated_at: "2026-12-07 19:52"

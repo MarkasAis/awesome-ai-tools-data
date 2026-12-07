@@ -1,0 +1,12 @@
+name: "Adobe Express"
+description: "An AI-powered graphic design tool for creating social media graphics, flyers, and videos. It includes templates and generative features."
+source_url: "https://www.adobe.com/express"
+featured: false
+category:
+  - "graphic-design"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/adobe.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://www.adobe.com/express>\r\n\r\nLicense: Proprietary.\n"
+updated_at: "2026-12-07 19:52"

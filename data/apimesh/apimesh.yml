@@ -1,0 +1,13 @@
+name: "APIMesh"
+description: "14 x402-payable web analysis APIs for AI agents. SEO audit,"
+source_url: "https://apimesh.xyz/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/apimesh.xyz.ico"
+markdown: "## Overview\r\n\r\nAPIMesh provides 14 x402-payable web analysis APIs for AI agents. It covers SEO audit, security headers, Core Web Vitals, domain availability, email security, tech stack detection, and more, with MCP server support.\r\n\r\n## Features\r\n\r\n- 14 x402-payable web analysis APIs for AI agents\r\n- SEO audit\r\n- Security headers\r\n- Core Web Vitals\r\n- Domain availability\r\n- Email security\r\n- Email verify\r\n- Tech stack detection\r\n- Redirect chains\r\n- $0.001–$0.01 per call, USDC on Base\r\n- MCP server: npx @mbeato/apimesh-mcp-server\r\n- Open source on GitHub\r\n\r\n## Pricing\r\n\r\n- $0.001–$0.01 per call, USDC on Base\r\n\r\n## License\r\n\r\nOpen source (see GitHub)\r\n\r\n## Deployment\r\n\r\nCloud-hosted at apimesh.xyz\r\n\r\n## Integrations\r\n\r\n- x402 payment protocol\r\n- Base mainnet USDC\r\n- MCP server via @mbeato/apimesh-mcp-server npm package\r\n- GitHub repository: github.com/mbeato/conway\n"
+updated_at: "2026-12-07 19:52"

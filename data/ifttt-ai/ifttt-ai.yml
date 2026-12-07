@@ -1,0 +1,14 @@
+name: "IFTTT.ai"
+description: "A no-code automation service linking over a thousand apps such as Google, Slack, Discord and Telegram, free to use and set up in minutes."
+source_url: "https://ifttt.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+  - "free-plan"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/ifttt.ai.ico"
+markdown: "## Overview\n\nA no-code automation service linking over a thousand apps such as Google, Slack, Discord and Telegram, free to use and set up in minutes.\n\n## Links\n\n- Website: <https://ifttt.ai/>\n\nListed under Workflow Automation, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

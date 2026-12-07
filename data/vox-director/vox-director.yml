@@ -1,0 +1,14 @@
+name: "Vox Director"
+description: "Vox Director is an agent skill that produces a finished paper-collage explainer or ad video from a single topic, handling script, art, motion, narration, music and captions via ffmpeg."
+source_url: "https://github.com/Alisa0808/vox-director"
+featured: false
+category:
+  - "video-generators"
+  - "ugc-ad-videos"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nVox Director is an agent skill that produces a finished paper-collage explainer or ad video from a single topic, handling script, art, motion, narration, music and captions via ffmpeg.\n\n## Links\n\n- Repository: <https://github.com/Alisa0808/vox-director>\n\nLicense: MIT.\n\nListed under AI Video Generators, UGC & Ad Videos.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "TripleTen"
+description: "TripleTen is an online bootcamp with tech and AI career programs for beginners and professionals, covering software engineering, data and cybersecurity."
+source_url: "https://tripleten.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "coaching"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/tripleten.com.ico"
+markdown: "## Overview\n\nTripleTen is an online bootcamp with tech and AI career programs for beginners and professionals, covering software engineering, data and cybersecurity.\n\n## Links\n\n- Website: <https://tripleten.com/>\n\nListed under Courses & Tutorials, Coaching.\n"
+updated_at: "2026-12-07 19:52"

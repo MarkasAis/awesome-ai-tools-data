@@ -1,0 +1,13 @@
+name: "LimeChat"
+description: "LimeChat deploys WhatsApp chat and voice AI agents for enterprises in banking, direct-to-consumer, automotive and real estate."
+source_url: "https://limechat.ai/"
+featured: false
+category:
+  - "customer-support"
+  - "chatbot-builders"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/limechat.ai.ico"
+markdown: "## Overview\n\nLimeChat deploys WhatsApp chat and voice AI agents for enterprises in banking, direct-to-consumer, automotive and real estate.\n\n## Links\n\n- Website: <https://limechat.ai/>\n\nListed under Customer Support, Chatbot Builders.\n"
+updated_at: "2026-12-07 19:52"

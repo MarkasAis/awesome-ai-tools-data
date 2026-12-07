@@ -1,0 +1,13 @@
+name: "JobStep"
+description: "JobStep helps applicants build and check a resume, adapt it to specific job postings and draft cover letters that fit, with a free way to begin."
+source_url: "https://jobstep.io/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/jobstep.io.ico"
+markdown: "## Overview\n\nJobStep helps applicants build and check a resume, adapt it to specific job postings and draft cover letters that fit, with a free way to begin.\n\n## Links\n\n- Website: <https://jobstep.io/>\n\nListed under Resumes & Cover Letters, Job Search.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Hoop.dev"
+description: "Hoop.dev controls what AI agents can do with data at runtime: a sidecar sits beside your databases, clusters or agent sandboxes and applies approvals, guardrails and masking to traffic as it flows, with no code changes."
+source_url: "https://hoop.dev/"
+featured: false
+category:
+  - "ai-security"
+  - "agent-infrastructure"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/hoop.dev.ico"
+markdown: "## Overview\n\nHoop.dev controls what AI agents can do with data at runtime: a sidecar sits beside your databases, clusters or agent sandboxes and applies approvals, guardrails and masking to traffic as it flows, with no code changes.\n\n## Links\n\n- Website: <https://hoop.dev/>\n\nListed under AI Security, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "skill-optimizer"
+description: "skill-optimizer benchmarks SKILL.md guidance across several LLMs, verifies that models pick the correct tools and arguments, then repeatedly rewrites the document until the checks pass."
+source_url: "https://github.com/fastxyz/skill-optimizer"
+featured: false
+category:
+  - "llmops-observability"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "cli"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nskill-optimizer benchmarks SKILL.md guidance across several LLMs, verifies that models pick the correct tools and arguments, then repeatedly rewrites the document until the checks pass.\n\n## Links\n\n- Repository: <https://github.com/fastxyz/skill-optimizer>\n\nLicense: MIT.\n\nListed under LLM Ops & Evaluation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

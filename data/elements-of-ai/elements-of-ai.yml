@@ -1,0 +1,13 @@
+name: "Elements of AI"
+description: "A free online course in German that teaches the basics of AI to anyone, with no math or programming background required."
+source_url: "https://elementsofai.de/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/elementsofai.de.ico"
+markdown: "## Overview\n\nA free online course in German that teaches the basics of AI to anyone, with no math or programming background required.\n\n## Links\n\n- Website: <https://elementsofai.de/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

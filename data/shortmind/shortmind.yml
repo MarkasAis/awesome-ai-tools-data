@@ -1,0 +1,13 @@
+name: "ShortMind"
+description: "ShortMind slices long videos into many short clips by detecting highlights, then captions and reframes them and posts directly to networks like TikTok and YouTube Shorts."
+source_url: "https://shortmind.ai/"
+featured: false
+category:
+  - "short-clips"
+  - "captions-subtitles"
+  - "social-media"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/shortmind.ai.ico"
+markdown: "## Overview\n\nShortMind slices long videos into many short clips by detecting highlights, then captions and reframes them and posts directly to networks like TikTok and YouTube Shorts.\n\n## Links\n\n- Website: <https://shortmind.ai/>\n\nListed under Short Clips & Repurposing, Captions & Subtitles, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

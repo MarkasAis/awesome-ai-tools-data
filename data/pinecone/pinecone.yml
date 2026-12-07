@@ -1,0 +1,13 @@
+name: "Pinecone"
+description: "Pinecone is a managed, serverless vector database optimized for"
+source_url: "https://www.pinecone.io/"
+featured: false
+category:
+  - "knowledge-management"
+  - "ai-search-engines"
+  - "vector-databases"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/pinecone.io.ico"
+markdown: "## Overview\r\n\r\nPinecone: serverless vector DB for AI-scale search.\r\n\r\n## Features\r\n\r\n- Pay-per-query/serverless billing\r\n- Auto-scaling indexes\r\n- Hybrid search (sparse-dense)\r\n- Python/JS/Go SDKs (REST/gRPC)\r\n- Metadata filtering\r\n- Multi-region replication\r\n\r\n## Use Cases\r\n\r\n- Production RAG\r\n- Semantic search\r\n- Recommendations\r\n\r\n## Comparisons\r\n\r\n- Managed no-ops vs. self-hosted OSS DBs\r\n\r\n## Pricing\r\n\r\nPredictable usage-based; starter tiers available.\n"
+updated_at: "2026-12-07 19:52"

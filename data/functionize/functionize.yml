@@ -1,0 +1,12 @@
+name: "Functionize"
+description: "Functionize is an AI-driven test automation platform that creates functional tests using natural language processing and self-healing capabilities. It serves enterprise teams needing scalable functional and regression testing."
+source_url: "https://www.functionize.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/functionize.com.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://www.functionize.com/>\n"
+updated_at: "2026-12-07 19:52"

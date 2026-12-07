@@ -1,0 +1,13 @@
+name: "Noteey"
+description: "Noteey is a visual notes app built around a canvas where you can think, build and publish ideas, with an offline-first design."
+source_url: "https://noteey.com/"
+featured: false
+category:
+  - "note-taking"
+  - "mind-maps"
+  - "knowledge-management"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/noteey.com.ico"
+markdown: "## Overview\n\nNoteey is a visual notes app built around a canvas where you can think, build and publish ideas, with an offline-first design.\n\n## Links\n\n- Website: <https://noteey.com/>\n\nListed under Notes, Mind Maps, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Huddle01"
+description: "Huddle01 runs a decentralized communications network for video meetings, audio rooms and live streams, and presents itself as a communications cloud for AI agents."
+source_url: "https://huddle01.com/"
+featured: false
+category:
+  - "team-collaboration"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/huddle01.com.ico"
+markdown: "## Overview\n\nHuddle01 runs a decentralized communications network for video meetings, audio rooms and live streams, and presents itself as a communications cloud for AI agents.\n\n## Links\n\n- Website: <https://huddle01.com/>\n\nListed under Team Collaboration, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

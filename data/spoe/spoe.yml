@@ -1,0 +1,15 @@
+name: "SPOE"
+description: "SPOE writes full-stack apps on Next.js with Fastify and Postgres from your description, has a second model check every change, and signs each export so it starts with docker compose. A free tier exists."
+source_url: "https://spoe.ai/"
+featured: false
+category:
+  - "app-builders"
+  - "no-code-low-code"
+tags:
+  - "free-plan"
+  - "no-code"
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/spoe.ai.ico"
+markdown: "## Overview\n\nSPOE writes full-stack apps on Next.js with Fastify and Postgres from your description, has a second model check every change, and signs each export so it starts with docker compose. A free tier exists.\n\n## Links\n\n- Website: <https://spoe.ai/>\n\nListed under AI App Builders, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Pinery"
+description: "Pinery is a native Mac app for authors who write, lay out and export a book, with an AI editor whose changes appear as diffs to accept or reject."
+source_url: "https://pinery.app/"
+featured: false
+category:
+  - "creative-writing"
+  - "writing-assistants"
+tags:
+  - "desktop-app"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/pinery.app.ico"
+markdown: "## Overview\n\nPinery is a native Mac app for authors who write, lay out and export a book, with an AI editor whose changes appear as diffs to accept or reject.\n\n## Links\n\n- Website: <https://pinery.app/>\n\nListed under Story & Book Writing, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

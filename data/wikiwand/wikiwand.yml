@@ -1,0 +1,13 @@
+name: "Wikiwand"
+description: "Wikiwand presents Wikipedia in a cleaner, AI-assisted reading view that makes articles easier to read and navigate."
+source_url: "https://wikiwand.com/"
+featured: false
+category:
+  - "summarizers"
+  - "research-tools"
+  - "knowledge-management"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/wikiwand.com.ico"
+markdown: "## Overview\n\nWikiwand presents Wikipedia in a cleaner, AI-assisted reading view that makes articles easier to read and navigate.\n\n## Links\n\n- Website: <https://wikiwand.com/>\n\nListed under Summarizers, Research Tools, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

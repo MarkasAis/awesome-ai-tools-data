@@ -1,0 +1,12 @@
+name: "Squibler"
+description: "Squibler is an AI writing assistant that walks authors through producing a novel or book, from an empty page to a printed copy."
+source_url: "https://squibler.io/"
+featured: false
+category:
+  - "creative-writing"
+  - "script-writing"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/squibler.io.ico"
+markdown: "## Overview\n\nSquibler is an AI writing assistant that walks authors through producing a novel or book, from an empty page to a printed copy.\n\n## Links\n\n- Website: <https://squibler.io/>\n\nListed under Story & Book Writing, Script Writing.\n"
+updated_at: "2026-12-07 19:52"

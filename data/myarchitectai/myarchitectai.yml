@@ -1,0 +1,14 @@
+name: "MyArchitectAI"
+description: "Architects upload a Sketchup or Archicad design and get a photorealistic AI render back in seconds. The first ten renders are free."
+source_url: "https://myarchitectai.com/"
+featured: false
+category:
+  - "interior-architecture"
+  - "image-to-image"
+  - "design-assistants"
+tags:
+  - "free-trial"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/myarchitectai.com.ico"
+markdown: "## Overview\n\nArchitects upload a Sketchup or Archicad design and get a photorealistic AI render back in seconds. The first ten renders are free.\n\n## Links\n\n- Website: <https://myarchitectai.com/>\n\nListed under Interior & Architecture, Image to Image, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

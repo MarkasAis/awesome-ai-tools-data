@@ -1,0 +1,11 @@
+name: "OpenSearch Vector Search"
+description: "k-NN vector plugin for OpenSearch (Lucene-based), supporting"
+source_url: "https://docs.opensearch.org/latest/vector-search"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.opensearch.org.ico"
+markdown: "## Overview\r\n\r\nOpenSearch Vector Search provides vector similarity and AI search within the OpenSearch engine, storing/searching embeddings alongside indexed data for semantic/RAG apps.\r\n\r\n## Features\r\n\r\n- Raw/hybrid/multimodal/neural sparse search\r\n- k-NN/ANN indexes\r\n- Automatic embedding generation via ML Commons\r\n- Ingest pipelines for vectors\r\n\r\n## Use Cases\r\n\r\n- Semantic search\r\n- RAG pipelines\r\n- Recommendations\r\n- Conversational search\r\n\r\n## Pricing\r\n\r\nOpen-source; hosting costs vary.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Mercura AI"
+description: "Mercura converts emails, bills of quantities, tenders and orders into quotes and sales orders ready for an ERP, for distributors and manufacturers."
+source_url: "https://mercura.ai/"
+featured: false
+category:
+  - "sales-assistants"
+  - "document-extraction"
+tags:
+  - "enterprise"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/mercura.ai.ico"
+markdown: "## Overview\n\nMercura converts emails, bills of quantities, tenders and orders into quotes and sales orders ready for an ERP, for distributors and manufacturers.\n\n## Links\n\n- Website: <https://mercura.ai/>\n\nListed under Sales Assistants, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

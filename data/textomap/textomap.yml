@@ -1,0 +1,12 @@
+name: "Textomap"
+description: "Textomap produces interactive maps from text, pictures, prompts, questions, CSV files or URLs, in seconds and without mapping expertise."
+source_url: "https://textomap.com/"
+featured: false
+category:
+  - "travel-planning"
+  - "charts-infographics"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/textomap.com.ico"
+markdown: "## Overview\n\nTextomap produces interactive maps from text, pictures, prompts, questions, CSV files or URLs, in seconds and without mapping expertise.\n\n## Links\n\n- Website: <https://textomap.com/>\n\nListed under Travel Planning, Charts & Infographics.\n"
+updated_at: "2026-12-07 19:52"

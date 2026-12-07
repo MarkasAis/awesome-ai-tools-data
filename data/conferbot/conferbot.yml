@@ -1,0 +1,13 @@
+name: "Conferbot"
+description: "Conferbot lets you build AI chatbots with a drag-and-drop editor and 250+ templates, using OpenAI, Claude or Gemini, and deploy them to a website and eight chat channels."
+source_url: "https://conferbot.com/"
+featured: false
+category:
+  - "chatbot-builders"
+  - "customer-support"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/conferbot.com.ico"
+markdown: "## Overview\n\nConferbot lets you build AI chatbots with a drag-and-drop editor and 250+ templates, using OpenAI, Claude or Gemini, and deploy them to a website and eight chat channels.\n\n## Links\n\n- Website: <https://conferbot.com/>\n\nListed under Chatbot Builders, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

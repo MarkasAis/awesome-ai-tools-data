@@ -1,0 +1,12 @@
+name: "Emu Video"
+description: "Emu Video is Meta's text-to-video research model that first generates an image from the prompt and then conditions the video on it."
+source_url: "https://emu-video.metademolab.com/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/emu-video.metademolab.com.ico"
+markdown: "## Overview\n\nEmu Video is Meta's text-to-video research model that first generates an image from the prompt and then conditions the video on it.\n\n## Links\n\n- Website: <https://emu-video.metademolab.com/>\n\nListed under AI Video Generators, Text to Video.\n"
+updated_at: "2026-12-07 19:52"

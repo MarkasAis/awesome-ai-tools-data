@@ -1,0 +1,12 @@
+name: "pgvector-node"
+description: "JavaScript/TypeScript SDK/client (Node.js/Deno/Bun) for pgvector PostgreSQL extension, enabling async vector storage and similarity queries. Supports REST-like ops via pg driver, Prisma integration. For JS app integration in RAG/semantic search; official bindings vs. direct SQL or other SDKs."
+source_url: "https://github.com/pgvector/pgvector-node"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\npgvector-node provides JS/TS bindings for pgvector in Postgres, compatible with Node.js, Deno, Bun.\r\n\r\n## SDK Features\r\n\r\n- Async vector operations\r\n- TypeScript definitions\r\n- Prisma integration\r\n- Similarity search (L2, cosine, etc.)\r\n- Embeddings storage/query\r\n\r\n## Use Cases\r\n\r\n- Serverless JS RAG apps\r\n- Semantic search backends\r\n- App embedding integration\r\n\r\n## Comparisons\r\n\r\n- Official JS SDK vs. Python/.NET/Crystal or raw SQL\r\n\r\n## Pricing\r\n\r\nFree open-source (MIT).\n"
+updated_at: "2026-12-07 19:52"

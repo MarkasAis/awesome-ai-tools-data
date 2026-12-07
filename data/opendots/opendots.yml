@@ -1,0 +1,14 @@
+name: "OpenDots"
+description: "OpenDots offers AI coworkers that are on call around the clock and reachable by text message, phone call and Slack, and it is open source under the MIT license."
+source_url: "https://github.com/CopilotKit/OpenDots"
+featured: false
+category:
+  - "team-collaboration"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpenDots offers AI coworkers that are on call around the clock and reachable by text message, phone call and Slack, and it is open source under the MIT license.\n\n## Links\n\n- Repository: <https://github.com/CopilotKit/OpenDots>\n\nLicense: MIT.\n\nListed under Team Collaboration, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

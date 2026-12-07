@@ -1,0 +1,11 @@
+name: "MongoDB Atlas Vector Search"
+description: "Native vector search in MongoDB Atlas enabling semantic search alongside document data with HNSW indexing and filtering capabilities."
+source_url: "https://www.mongodb.com/products/platform/atlas-vector-search"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/mongodb.com.ico"
+markdown: "## Overview\r\n\r\nMongoDB Atlas Vector Search provides native vector similarity search within MongoDB.\r\n\r\n## Features\r\n\r\n- Store vectors with documents\r\n- HNSW indexing\r\n- Filtered search\r\n- LangChain/LlamaIndex integration\r\n\r\n## Use Cases\r\n\r\n- RAG with MongoDB backend\r\n- Product semantic search\r\n- Content recommendations\r\n\r\n## Availability\r\n\r\nMongoDB Atlas\n"
+updated_at: "2026-12-07 19:52"

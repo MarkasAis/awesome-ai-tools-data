@@ -1,0 +1,12 @@
+name: "Dr. Gupta AI"
+description: "Dr. Gupta is a chatbot playing a physician that offers tailored health information and suggestions."
+source_url: "https://drgupta.ai/"
+featured: false
+category:
+  - "health-medicine"
+  - "ai-chatbots"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/drgupta.ai.ico"
+markdown: "## Overview\n\nDr. Gupta is a chatbot playing a physician that offers tailored health information and suggestions.\n\n## Links\n\n- Website: <https://drgupta.ai/>\n\nListed under Health & Medicine, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

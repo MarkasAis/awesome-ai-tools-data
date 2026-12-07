@@ -1,0 +1,12 @@
+name: "Aurcue"
+description: "Aurcue studies one photo of you plus your wardrobe and tastes, then guides decisions about colors, outfits, hairstyles, eyewear and purchases."
+source_url: "https://www.aurcue.com/"
+featured: false
+category:
+  - "fashion-try-on"
+  - "personal-assistants"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/aurcue.com.ico"
+markdown: "## Overview\n\nAurcue studies one photo of you plus your wardrobe and tastes, then guides decisions about colors, outfits, hairstyles, eyewear and purchases.\n\n## Links\n\n- Website: <https://www.aurcue.com/>\n\nListed under Fashion & Virtual Try-On, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

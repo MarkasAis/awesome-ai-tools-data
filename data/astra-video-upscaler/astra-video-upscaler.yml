@@ -1,0 +1,11 @@
+name: "Astra Video Upscaler"
+description: "Astra, from Topaz Labs, sharpens and enlarges video online, either restoring it faithfully or enhancing it creatively; the page notes it is now part of Topaz for Web."
+source_url: "https://astra.app/"
+featured: false
+category:
+  - "video-enhancers"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/astra.app.ico"
+markdown: "## Overview\n\nAstra, from Topaz Labs, sharpens and enlarges video online, either restoring it faithfully or enhancing it creatively; the page notes it is now part of Topaz for Web.\n\n## Links\n\n- Website: <https://astra.app/>\n\nListed under Video Enhancers.\n"
+updated_at: "2026-12-07 19:52"

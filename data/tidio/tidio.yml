@@ -1,0 +1,15 @@
+name: "Tidio"
+description: "Tidio is a customer service platform offering live chat and AI chatbots for small and mid-sized businesses, with a free plan and paid tiers."
+source_url: "https://www.tidio.com/"
+featured: false
+category:
+  - "customer-support"
+  - "ecommerce"
+  - "ai-chatbots"
+tags:
+  - "free-plan"
+  - "api"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/tidio.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://www.tidio.com/>\n"
+updated_at: "2026-12-07 19:52"

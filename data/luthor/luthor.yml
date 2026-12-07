@@ -1,0 +1,13 @@
+name: "Luthor"
+description: "Luthor helps large companies review marketing content against regulations and their own policies before publishing, keeping clear evidence behind each approval decision."
+source_url: "https://luthor.ai/"
+featured: false
+category:
+  - "marketing-content"
+  - "legal"
+tags:
+  - "enterprise"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/luthor.ai.ico"
+markdown: "## Overview\n\nLuthor helps large companies review marketing content against regulations and their own policies before publishing, keeping clear evidence behind each approval decision.\n\n## Links\n\n- Website: <https://luthor.ai/>\n\nListed under Marketing Content & Plans, Legal & Contracts.\n"
+updated_at: "2026-12-07 19:52"

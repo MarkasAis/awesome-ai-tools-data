@@ -1,0 +1,13 @@
+name: "AI Humanizer"
+description: "AI Humanizer rewrites machine-generated text so it sounds more natural and slips past popular AI detectors. It works free and needs no sign-up."
+source_url: "https://aihumanizer.ai/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "ai-detectors"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/aihumanizer.ai.ico"
+markdown: "## Overview\n\nAI Humanizer rewrites machine-generated text so it sounds more natural and slips past popular AI detectors. It works free and needs no sign-up.\n\n## Links\n\n- Website: <https://aihumanizer.ai/>\n\nListed under AI Humanizers, AI Content Detectors.\n"
+updated_at: "2026-12-07 19:52"

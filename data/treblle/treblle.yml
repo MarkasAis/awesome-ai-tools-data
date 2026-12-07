@@ -1,0 +1,15 @@
+name: "Treblle"
+description: "Treblle helps teams build, ship, and govern APIs. With advanced API log aggregation, observability, docs, and debugging. You get all features for free, but there is a limit of up to 250k requests per month on the free tier."
+source_url: "https://treblle.com/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "api-docs"
+  - "devops-cloud"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/treblle.com.ico"
+markdown: "## Overview\r\n\r\nTreblle helps teams build, ship, and govern APIs.\r\n\r\n## Features\r\n\r\n- API log aggregation\r\n- Observability\r\n- API documentation\r\n- Debugging\r\n- API governance\r\n- Free tier: up to 250k requests per month\r\n\r\n## Pricing\r\n\r\nFree tier up to 250k requests per month.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "AIMusic.so"
+description: "AIMusic creates songs from written descriptions or lyrics you supply, choosing vocals or an instrumental version; free daily credits are included, while paid plans add privacy for your songs."
+source_url: "https://aimusic.so/"
+featured: false
+category:
+  - "music-generators"
+  - "poetry-lyrics"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/aimusic.so.ico"
+markdown: "## Overview\n\nAIMusic creates songs from written descriptions or lyrics you supply, choosing vocals or an instrumental version; free daily credits are included, while paid plans add privacy for your songs.\n\n## Links\n\n- Website: <https://aimusic.so/>\n\nListed under Music Generators, Poetry & Lyrics.\n"
+updated_at: "2026-12-07 19:52"

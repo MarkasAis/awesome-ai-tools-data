@@ -1,0 +1,14 @@
+name: "LearnlyAI"
+description: "LearnlyAI helps students at universities and schools by recording and translating lectures, bringing in courses from Moodle or Canvas and supplying past papers for revision."
+source_url: "https://learnlyai.co.uk/"
+featured: false
+category:
+  - "learning-assistants"
+  - "note-taking"
+  - "homework-help"
+tags:
+  - "multilingual"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/learnlyai.co.uk.ico"
+markdown: "## Overview\n\nLearnlyAI helps students at universities and schools by recording and translating lectures, bringing in courses from Moodle or Canvas and supplying past papers for revision.\n\n## Links\n\n- Website: <https://learnlyai.co.uk/>\n\nListed under Learning Assistants, Notes, Homework Help.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Yutori"
+description: "Yutori offers web agents, available through an API, that browse sites on their own, carry out browser workflows at scale and keep watch on online content for enterprise teams."
+source_url: "https://yutori.com/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "web-scraping"
+  - "agent-infrastructure"
+tags:
+  - "api"
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/yutori.com.ico"
+markdown: "## Overview\n\nYutori offers web agents, available through an API, that browse sites on their own, carry out browser workflows at scale and keep watch on online content for enterprise teams.\n\n## Links\n\n- Website: <https://yutori.com/>\n\nListed under Autonomous Agents, Web Scraping & Data Extraction, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

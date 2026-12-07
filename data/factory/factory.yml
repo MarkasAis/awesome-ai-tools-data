@@ -1,0 +1,14 @@
+name: "Factory"
+description: "gas is a free, open-source utility for the Mac menu bar, with a floating panel, tracking session and weekly allowance for Claude, Codex and Grok and warning before you reach the cap."
+source_url: "https://factory.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "agent-builders"
+  - "developer-tools"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/factory.com.ico"
+markdown: "## Overview\n\ngas is a free, open-source utility for the Mac menu bar, with a floating panel, tracking session and weekly allowance for Claude, Codex and Grok and warning before you reach the cap.\n\n## Links\n\n- Website: <https://factory.com/>\n\nListed under Code Assistants, Agent Builders & Frameworks, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

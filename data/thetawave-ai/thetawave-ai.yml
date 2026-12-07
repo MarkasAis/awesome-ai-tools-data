@@ -1,0 +1,14 @@
+name: "ThetaWave AI"
+description: "ThetaWave converts live lectures into notes, mind maps, quizzes and flashcards for college students. Free to try."
+source_url: "https://thetawave.ai/"
+featured: false
+category:
+  - "note-taking"
+  - "learning-assistants"
+  - "quizzes-flashcards"
+tags:
+  - "free-trial"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/thetawave.ai.ico"
+markdown: "## Overview\n\nThetaWave converts live lectures into notes, mind maps, quizzes and flashcards for college students. Free to try.\n\n## Links\n\n- Website: <https://thetawave.ai/>\n\nListed under Notes, Learning Assistants, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

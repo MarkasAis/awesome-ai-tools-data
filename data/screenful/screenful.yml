@@ -1,0 +1,13 @@
+name: "Screenful"
+description: "Screenful draws charts and sends scheduled reports from the task data in GitLab, GitHub, Jira, Trello, Asana and monday.com, so teams can see how work is progressing."
+source_url: "https://screenful.com/"
+featured: false
+category:
+  - "project-management"
+  - "charts-infographics"
+  - "data-analysis"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/screenful.com.ico"
+markdown: "## Overview\n\nScreenful draws charts and sends scheduled reports from the task data in GitLab, GitHub, Jira, Trello, Asana and monday.com, so teams can see how work is progressing.\n\n## Links\n\n- Website: <https://screenful.com/>\n\nListed under Project Management, Charts & Infographics, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

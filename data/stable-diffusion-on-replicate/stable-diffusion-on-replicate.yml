@@ -1,0 +1,13 @@
+name: "Stable Diffusion on Replicate"
+description: "Stable Diffusion, a latent diffusion model that paints lifelike pictures from prompts, is available on Replicate through an API, in the 2.1 release or the older 1.5 one's API."
+source_url: "https://replicate.com/stability-ai/stable-diffusion"
+featured: false
+category:
+  - "text-to-image"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/replicate.com.ico"
+markdown: "## Overview\n\nStable Diffusion, a latent diffusion model that paints lifelike pictures from prompts, is available on Replicate through an API, in the 2.1 release or the older 1.5 one's API.\n\n## Links\n\n- Website: <https://replicate.com/stability-ai/stable-diffusion>\n\nListed under Text to Image, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

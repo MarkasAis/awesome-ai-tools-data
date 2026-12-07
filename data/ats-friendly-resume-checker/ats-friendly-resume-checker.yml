@@ -1,0 +1,13 @@
+name: "ATS Friendly Resume Checker"
+description: "Upload your resume with a job description and this free checker scans it to see whether applicant tracking systems can read it."
+source_url: "https://atsfriendly.com/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/atsfriendly.com.ico"
+markdown: "## Overview\n\nUpload your resume with a job description and this free checker scans it to see whether applicant tracking systems can read it.\n\n## Links\n\n- Website: <https://atsfriendly.com/>\n\nListed under Resumes & Cover Letters, Job Search.\n"
+updated_at: "2026-12-07 19:52"

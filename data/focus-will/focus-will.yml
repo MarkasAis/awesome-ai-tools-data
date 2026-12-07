@@ -1,0 +1,12 @@
+name: "Focus@Will"
+description: "Focus@Will plays tailored background music designed to keep people concentrated while they work, with playlists matched to each listener."
+source_url: "https://www.focusatwill.com/"
+featured: false
+category:
+  - "productivity-tools"
+  - "music-generators"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/focusatwill.com.ico"
+markdown: "## Overview\n\nFocus@Will plays tailored background music designed to keep people concentrated while they work, with playlists matched to each listener.\n\n## Links\n\n- Website: <https://www.focusatwill.com/>\n\nListed under Productivity Tools, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

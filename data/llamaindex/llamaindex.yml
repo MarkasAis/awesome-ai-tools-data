@@ -1,0 +1,14 @@
+name: "LlamaIndex"
+description: "LlamaIndex is a Python data framework for vector search and embedding retrieval, integrating ANN indexes such as HNSW and FAISS without a full database. Supports multi-modal embeddings and query engines, for LLM app prototypes."
+source_url: "https://www.llamaindex.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "developer-tools"
+  - "document-assistants"
+tags:
+  - "open-source"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/llamaindex.ai.ico"
+markdown: "## Overview\r\n\r\nLlamaIndex provides tools for connecting LLMs with data sources using vector embeddings and retrieval.\r\n\r\n## Features\r\n\r\n- Multiple vector store integrations\r\n- Data connectors\r\n- Query engines for RAG\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

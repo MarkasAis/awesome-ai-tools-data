@@ -1,0 +1,13 @@
+name: "Tradytics"
+description: "Tradytics is a market data platform covering prediction markets, dark pools, options flow, company research and stock quotes, usable in its app or through REST and MCP, and free to start."
+source_url: "https://tradytics.com/"
+featured: false
+category:
+  - "investing-trading"
+tags:
+  - "api"
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/tradytics.com.ico"
+markdown: "## Overview\n\nTradytics is a market data platform covering prediction markets, dark pools, options flow, company research and stock quotes, usable in its app or through REST and MCP, and free to start.\n\n## Links\n\n- Website: <https://tradytics.com/>\n\nListed under Investing & Trading.\n"
+updated_at: "2026-12-07 19:52"

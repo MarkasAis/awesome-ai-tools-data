@@ -1,0 +1,14 @@
+name: "VideoCome"
+description: "VideoCome is an online video toolkit for editing, converting and compressing clips, translating subtitles, removing objects and watermarks and improving sound, with free local tools."
+source_url: "https://videocome.com/"
+featured: false
+category:
+  - "video-editors"
+  - "video-translation-dubbing"
+  - "captions-subtitles"
+tags:
+  - "local"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/videocome.com.ico"
+markdown: "## Overview\n\nVideoCome is an online video toolkit for editing, converting and compressing clips, translating subtitles, removing objects and watermarks and improving sound, with free local tools.\n\n## Links\n\n- Website: <https://videocome.com/>\n\nListed under AI Video Editors, Video Translation & Dubbing, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

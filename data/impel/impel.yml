@@ -1,0 +1,13 @@
+name: "Impel"
+description: "An AI platform for car dealerships that manages the customer lifecycle, from lead engagement and sales follow-up to service, with personalized messaging."
+source_url: "https://impel.ai/"
+featured: false
+category:
+  - "customer-support"
+  - "sales-assistants"
+  - "crm"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/impel.ai.ico"
+markdown: "## Overview\n\nAn AI platform for car dealerships that manages the customer lifecycle, from lead engagement and sales follow-up to service, with personalized messaging.\n\n## Links\n\n- Website: <https://impel.ai/>\n\nListed under Customer Support, Sales Assistants, CRM.\n"
+updated_at: "2026-12-07 19:52"

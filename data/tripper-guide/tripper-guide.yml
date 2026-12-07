@@ -1,0 +1,11 @@
+name: "Tripper Guide"
+description: "Tripper Guide helps travelers pick destinations and build a trip, with personalized suggestions and local tips, for planning a journey anywhere."
+source_url: "https://tripper.guide/"
+featured: false
+category:
+  - "travel-planning"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/tripper.guide.ico"
+markdown: "## Overview\n\nTripper Guide helps travelers pick destinations and build a trip, with personalized suggestions and local tips, for planning a journey anywhere.\n\n## Links\n\n- Website: <https://tripper.guide/>\n\nListed under Travel Planning.\n"
+updated_at: "2026-12-07 19:52"

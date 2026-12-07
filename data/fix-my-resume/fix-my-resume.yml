@@ -1,0 +1,13 @@
+name: "Fix My Resume"
+description: "Fix My Resume is a free tool that reviews a resume with AI, gives an immediate ATS score, points out absent keywords and adapts the text to a particular job."
+source_url: "https://fixmyresume.xyz/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/fixmyresume.xyz.ico"
+markdown: "## Overview\n\nFix My Resume is a free tool that reviews a resume with AI, gives an immediate ATS score, points out absent keywords and adapts the text to a particular job.\n\n## Links\n\n- Website: <https://fixmyresume.xyz/>\n\nListed under Resumes & Cover Letters, Job Search.\n"
+updated_at: "2026-12-07 19:52"

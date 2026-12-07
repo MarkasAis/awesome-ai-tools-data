@@ -1,0 +1,11 @@
+name: "Feder"
+description: "Visualization tool for ANNS (Approximate Nearest Neighbor Search) algorithms enabling users to observe index structures, parameter configurations, and the complete vector similarity search process."
+source_url: "https://github.com/zilliztech/feder"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nFeder is a tool for visualizing ANNS (Approximate Nearest Neighbor Search) algorithms. It enables users to observe how different indexes are structured and how parameter configuration influences indexing structure.\r\n\r\n## Key Features\r\n\r\n### Index Visualization\r\n\r\nHelps visualize the whole process of vector similarity search with detailed data access records, allowing developers and researchers to understand how different ANNS algorithms work internally.\r\n\r\n### Parameter Configuration\r\n\r\nEnables users to observe how parameter configuration influences indexing structure, helping optimize vector search performance.\r\n\r\n## Current Support\r\n\r\nCurrently only supports HNSW from hnswlib, with more indexes coming soon.\r\n\r\n## Use Cases\r\n\r\n- Understanding ANNS algorithm behavior\r\n- Optimizing index parameters\r\n- Educational purposes for learning vector search\r\n- Debugging vector search implementations\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

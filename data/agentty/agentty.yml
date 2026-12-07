@@ -1,0 +1,13 @@
+name: "agentty"
+description: "agentty is a terminal pair-programming agent in a single static binary with very fast startup, sandboxed by default, working with Claude, OpenAI, Groq, OpenRouter and Ollama models."
+source_url: "https://github.com/agentty-org/agentty"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nagentty is a terminal pair-programming agent in a single static binary with very fast startup, sandboxed by default, working with Claude, OpenAI, Groq, OpenRouter and Ollama models.\n\n## Links\n\n- Repository: <https://github.com/agentty-org/agentty>\n\nLicense: MIT.\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

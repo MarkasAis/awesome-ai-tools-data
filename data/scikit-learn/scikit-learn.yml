@@ -1,0 +1,12 @@
+name: "scikit-learn"
+description: "A Python library of machine learning algorithms for classification, regression and clustering, with documentation and examples for practitioners."
+source_url: "https://scikit-learn.org/stable/documentation.html"
+featured: false
+category:
+  - "ml-platforms"
+  - "developer-tools"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/scikit-learn.org.ico"
+markdown: "## Overview\n\nA Python library of machine learning algorithms for classification, regression and clustering, with documentation and examples for practitioners.\n\n## Links\n\n- Website: <https://scikit-learn.org/stable/documentation.html>\n\nListed under ML Platforms & Training, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

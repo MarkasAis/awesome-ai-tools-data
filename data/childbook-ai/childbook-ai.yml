@@ -1,0 +1,12 @@
+name: "Childbook.ai"
+description: "Childbook.ai produces personalized picture books for kids with recurring characters, illustrates each page, allows layout edits and exports a PDF or a print order."
+source_url: "https://childbook.ai/"
+featured: false
+category:
+  - "creative-writing"
+  - "illustration"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/childbook.ai.ico"
+markdown: "## Overview\n\nChildbook.ai produces personalized picture books for kids with recurring characters, illustrates each page, allows layout edits and exports a PDF or a print order.\n\n## Links\n\n- Website: <https://childbook.ai/>\n\nListed under Story & Book Writing, Illustration Generators.\n"
+updated_at: "2026-12-07 19:52"

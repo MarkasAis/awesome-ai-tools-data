@@ -1,0 +1,13 @@
+name: "X-Personality"
+description: "A free online personality test based on the MBTI model with 16 types, returning a detailed report and career suggestions."
+source_url: "https://x-personality.com/"
+featured: false
+category:
+  - "coaching"
+  - "quizzes-flashcards"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/x-personality.com.ico"
+markdown: "## Overview\n\nA free online personality test based on the MBTI model with 16 types, returning a detailed report and career suggestions.\n\n## Links\n\n- Website: <https://x-personality.com/>\n\nListed under Coaching, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

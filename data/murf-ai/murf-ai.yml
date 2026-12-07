@@ -1,0 +1,13 @@
+name: "Murf AI"
+description: "AI voiceover and dubbing studio for creating voiceovers, presentations, and translated content with a library of voices and editing tools. Freemium and paid plans."
+source_url: "https://murf.ai/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-cloning"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/murf.ai.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://murf.ai/>\n"
+updated_at: "2026-12-07 19:52"

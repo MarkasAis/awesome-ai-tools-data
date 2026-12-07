@@ -1,0 +1,14 @@
+name: "Eyeware Tech"
+description: "Eyeware offers software that tracks a person's eyes and head using an ordinary webcam or 3D sensor, for gaming, research and natural interaction with devices."
+source_url: "https://eyeware.tech/"
+featured: false
+category:
+  - "image-recognition"
+  - "games-game-dev"
+  - "research-tools"
+tags:
+  - "desktop-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/eyeware.tech.ico"
+markdown: "## Overview\n\nEyeware offers software that tracks a person's eyes and head using an ordinary webcam or 3D sensor, for gaming, research and natural interaction with devices.\n\n## Links\n\n- Website: <https://eyeware.tech/>\n\nListed under Image Recognition & Vision, Games & Game Development, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

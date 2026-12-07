@@ -1,0 +1,14 @@
+name: "Zyft"
+description: "Zyft is an AI price comparison tool for Australian shoppers, showing live prices and stock from over fifty thousand retailers in an app and Chrome extension."
+source_url: "https://zyft.com/"
+featured: false
+category:
+  - "ecommerce"
+  - "browser-assistants"
+tags:
+  - "mobile-app"
+  - "browser-extension"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/zyft.com.ico"
+markdown: "## Overview\n\nZyft is an AI price comparison tool for Australian shoppers, showing live prices and stock from over fifty thousand retailers in an app and Chrome extension.\n\n## Links\n\n- Website: <https://zyft.com/>\n\nListed under E-commerce, Browser Assistants & Extensions.\n"
+updated_at: "2026-12-07 19:52"

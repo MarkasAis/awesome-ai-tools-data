@@ -1,0 +1,14 @@
+name: "Renderforest"
+description: "Renderforest lets you create videos, images, logos and sites with AI from a catalog of 1,200+ templates. A free plan is listed, no card needed."
+source_url: "https://renderforest.com/"
+featured: false
+category:
+  - "video-generators"
+  - "logo-icon-makers"
+  - "website-builders"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/renderforest.com.ico"
+markdown: "## Overview\n\nRenderforest lets you create videos, images, logos and sites with AI from a catalog of 1,200+ templates. A free plan is listed, no card needed.\n\n## Links\n\n- Website: <https://renderforest.com/>\n\nListed under AI Video Generators, Logo & Icon Makers, AI Website Builders.\n"
+updated_at: "2026-12-07 19:52"

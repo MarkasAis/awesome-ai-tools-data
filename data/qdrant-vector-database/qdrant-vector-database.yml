@@ -1,0 +1,12 @@
+name: "Qdrant Vector Database"
+description: "Qdrant is an open-source vector database for similarity search in RAG, recommendations, semantic search and AI agents, with filtering, hybrid search and scalable storage of embeddings."
+source_url: "https://qdrant.tech/qdrant-vector-database"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/qdrant.tech.ico"
+markdown: "# Qdrant Vector Database\r\n\r\n**Website:** https://qdrant.tech/qdrant-vector-database/\r\n\r\nQdrant is an open‑source vector database designed for high‑performance similarity search and AI applications such as retrieval‑augmented generation (RAG), recommendation systems, advanced semantic search, anomaly detection, and AI agents. It focuses on scalable storage and retrieval of vector embeddings with production‑ready APIs.\r\n\r\n---\r\n\r\n## Features\r\n\r\n- **Open‑source vector database** focused on high‑performance similarity search.\r\n- **Scalable vector storage and retrieval** for large‑scale embedding‑based applications.\r\n- **Filtering support** to combine semantic similarity with structured constraints.\r\n- **Hybrid search** capabilities (vector search combined with other search modalities).\r\n- **Production‑grade APIs** for integrating with machine learning and AI workloads.\r\n- **Supports AI/ML use cases** including:\r\n  - Retrieval‑augmented generation (RAG)\r\n  - Recommendation systems\r\n  - Advanced semantic search\r\n  - Data analysis and anomaly detection\r\n  - AI agents\r\n- **Ecosystem & integrations** (via documentation and GitHub) for developer workflows.\r\n\r\n---\r\n\r\n## Use Cases\r\n\r\n- RAG and large language model applications\r\n- Personalized recommendation engines\r\n- Semantic and advanced search over unstructured data\r\n- Anomaly detection and data analysis pipelines\r\n- AI agents and autonomous systems requiring fast vector retrieval\r\n\r\n---\r\n\r\n## Pricing\r\n\r\nA dedicated pricing page is available but detailed plan information is not present in the provided content.\r\n\r\nMore information: https://qdrant.tech/pricing/\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Scholarcy"
+description: "Scholarcy summarizes research papers and long documents into interactive flashcards so you can analyze and organize reading faster."
+source_url: "https://scholarcy.com/"
+featured: false
+category:
+  - "summarizers"
+  - "research-tools"
+  - "pdf-tools"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/scholarcy.com.ico"
+markdown: "## Overview\n\nScholarcy summarizes research papers and long documents into interactive flashcards so you can analyze and organize reading faster.\n\n## Links\n\n- Website: <https://scholarcy.com/>\n\nListed under Summarizers, Research Tools, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

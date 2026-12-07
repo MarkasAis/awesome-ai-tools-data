@@ -1,0 +1,14 @@
+name: "CHARL-E"
+description: "CHARL-E packages Stable Diffusion as a one-click Mac app, so people with an M1 Mac can make AI art locally."
+source_url: "https://www.charl-e.com/"
+featured: false
+category:
+  - "image-generators"
+  - "text-to-image"
+tags:
+  - "desktop-app"
+  - "local"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/charl-e.com.ico"
+markdown: "## Overview\n\nCHARL-E packages Stable Diffusion as a one-click Mac app, so people with an M1 Mac can make AI art locally.\n\n## Links\n\n- Website: <https://www.charl-e.com/>\n\nListed under AI Image Generators, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

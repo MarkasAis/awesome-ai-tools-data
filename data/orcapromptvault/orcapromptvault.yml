@@ -1,0 +1,13 @@
+name: "OrcaPromptVault"
+description: "An open, versioned archive that lets anyone verify the developer instructions, system prompts, tool definitions and agent harnesses used by today's AI products."
+source_url: "https://github.com/Continuum-AI-Corp/OrcaPromptVault"
+featured: false
+category:
+  - "prompt-tools"
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAn open, versioned archive that lets anyone verify the developer instructions, system prompts, tool definitions and agent harnesses used by today's AI products.\n\n## Links\n\n- Repository: <https://github.com/Continuum-AI-Corp/OrcaPromptVault>\n\nLicense: AGPL-3.0.\n\nListed under Prompt Tools, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

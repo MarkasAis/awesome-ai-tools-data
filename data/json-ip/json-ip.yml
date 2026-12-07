@@ -1,0 +1,13 @@
+name: "JSON IP"
+description: "Returns the Public IP address of the client it is requested from. No registration is required for the free tier. Using CORS, data can be requested using client-side JS directly from the browser. Useful for services monitoring change in client and server IPs. Unlimited Requests."
+source_url: "https://jsonip.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/jsonip.com.ico"
+markdown: "## Overview\r\n\r\nJSON IP returns the public IP address of the client.\r\n\r\n## Features\r\n\r\n- Returns public IP address\r\n- No registration required\r\n- CORS support for client-side JS\r\n- Unlimited requests\r\n\r\n## Pricing\r\n\r\nUnlimited requests, free tier.\n"
+updated_at: "2026-12-07 19:52"

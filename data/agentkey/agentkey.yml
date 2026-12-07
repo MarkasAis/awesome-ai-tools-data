@@ -1,0 +1,14 @@
+name: "AgentKey"
+description: "AgentKey provides one MCP install that gives coding agents live web search, Reddit, YouTube and X feeds plus market data, for Cursor, Windsurf and Claude Code, billed as a single subscription."
+source_url: "https://agentkey.app/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "web-scraping"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/agentkey.app.ico"
+markdown: "## Overview\n\nAgentKey provides one MCP install that gives coding agents live web search, Reddit, YouTube and X feeds plus market data, for Cursor, Windsurf and Claude Code, billed as a single subscription.\n\n## Links\n\n- Website: <https://agentkey.app/>\n\nListed under Agent Infrastructure, Web Scraping & Data Extraction, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

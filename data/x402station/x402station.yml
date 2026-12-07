@@ -1,0 +1,11 @@
+name: "x402station"
+description: "Independent risk-signal layer for x402 agentic commerce: probes"
+source_url: "https://x402station.io/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/x402station.io.ico"
+markdown: "## Overview\r\n\r\nx402station.io is an independent risk-signal layer for x402 agentic commerce.\r\n\r\n## Features\r\n\r\n- Probes x402 endpoints (decoy / zombie / price-trap / never-paid)\r\n- Returns endpoint evidence before an agent authorizes payment\r\n- MCP + REST interfaces\r\n- Open x402-signals specification\r\n\r\n## Integrations\r\n\r\n- GitHub: https://github.com/sF1nX/x402station-mcp\r\n- npm: https://www.npmjs.com/package/x402station-mcp\r\n- x402-signals spec: https://github.com/sF1nX/x402-signals\r\n\r\n## Pricing\r\n\r\nOpen source specification; MCP and REST endpoints available.\n"
+updated_at: "2026-12-07 19:52"

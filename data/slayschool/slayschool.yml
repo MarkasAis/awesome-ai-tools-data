@@ -1,0 +1,13 @@
+name: "SlaySchool"
+description: "SlaySchool records lectures and converts PDFs, videos and notes into flashcards and multiple-choice questions, with Anki export and essay writing help."
+source_url: "https://slayschool.com/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+  - "note-taking"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/slayschool.com.ico"
+markdown: "## Overview\n\nSlaySchool records lectures and converts PDFs, videos and notes into flashcards and multiple-choice questions, with Anki export and essay writing help.\n\n## Links\n\n- Website: <https://slayschool.com/>\n\nListed under Quizzes & Flashcards, Learning Assistants, Notes.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Falconer"
+description: "Falconer is an AI company brain that keeps engineering documentation correct, searchable and fresh through connections to GitHub, Slack, Linear and your other systems."
+source_url: "https://falconer.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "api-docs"
+  - "team-collaboration"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/falconer.com.ico"
+markdown: "## Overview\n\nFalconer is an AI company brain that keeps engineering documentation correct, searchable and fresh through connections to GitHub, Slack, Linear and your other systems.\n\n## Links\n\n- Website: <https://falconer.com/>\n\nListed under Knowledge Bases, API Design & Documentation, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "魔搭社区"
+description: "ModelScope is a Chinese open-source model community offering models, datasets and online demos in one place."
+source_url: "https://modelscope.cn/"
+featured: false
+category:
+  - "open-source-models"
+  - "ml-platforms"
+  - "research-tools"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/modelscope.cn.ico"
+markdown: "## Overview\n\nModelScope is a Chinese open-source model community offering models, datasets and online demos in one place.\n\n## Links\n\n- Website: <https://modelscope.cn/>\n\nListed under Open-Source Models, ML Platforms & Training, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

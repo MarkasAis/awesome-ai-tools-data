@@ -1,0 +1,12 @@
+name: "Zoom"
+description: "Zoom bundles video meetings, team chat, a business phone system, webinars, whiteboards, contact center and events into one work platform."
+source_url: "https://zoom.com/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "team-collaboration"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/zoom.com.ico"
+markdown: "## Overview\n\nZoom bundles video meetings, team chat, a business phone system, webinars, whiteboards, contact center and events into one work platform.\n\n## Links\n\n- Website: <https://zoom.com/>\n\nListed under Meeting Assistants, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

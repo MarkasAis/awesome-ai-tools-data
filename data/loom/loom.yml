@@ -1,0 +1,14 @@
+name: "Loom"
+description: "Loom records your screen, camera and voice, adds editing, stores the video and gives a link to share, so teams can talk asynchronously. A free option exists."
+source_url: "https://loom.com/"
+featured: false
+category:
+  - "screen-recording"
+  - "team-collaboration"
+  - "video-editors"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/loom.com.ico"
+markdown: "## Overview\n\nLoom records your screen, camera and voice, adds editing, stores the video and gives a link to share, so teams can talk asynchronously. A free option exists.\n\n## Links\n\n- Website: <https://loom.com/>\n\nListed under Screen & Video Recording, Team Collaboration, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

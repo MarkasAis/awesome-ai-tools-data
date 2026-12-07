@@ -1,0 +1,12 @@
+name: "pymilvus"
+description: "pymilvus is the official Python SDK for the Milvus vector database. It supports programmatic access, reranking, and, in the pymilvus[model] variant, generating embeddings from text with built-in models."
+source_url: "https://github.com/milvus-io/pymilvus"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\npymilvus is the official Python SDK for Milvus, allowing developers to interact programmatically with the Milvus vector database. It provides utilities for converting unstructured data into vector embeddings and supports advanced features such as reranking for optimized search results. The pymilvus[model] variant includes utilities for generating vector embeddings from text using built-in models.\n\n## Links\n\n- Repository: <https://github.com/milvus-io/pymilvus>\n\nLicense: Apache-2.0.\n\nListed under Vector Databases & Search.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Elementary Data"
+description: "Elementary monitors the trustworthiness of data and AI pipelines, combining observability, quality checks, governance and discovery, with code workflows for engineers and AI validation for business users."
+source_url: "https://elementary-data.com/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "data-analysis"
+  - "llmops-observability"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/elementary-data.com.ico"
+markdown: "## Overview\n\nElementary monitors the trustworthiness of data and AI pipelines, combining observability, quality checks, governance and discovery, with code workflows for engineers and AI validation for business users.\n\n## Links\n\n- Website: <https://elementary-data.com/>\n\nListed under Monitoring & Logs, Data Analysis & BI, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

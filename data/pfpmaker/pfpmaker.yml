@@ -1,0 +1,14 @@
+name: "PFPMaker"
+description: "PFPMaker turns a photo into a profile picture with AI editing tools, and its free background remover handles avatars for social media."
+source_url: "https://pfpmaker.com/"
+featured: false
+category:
+  - "avatar-generators"
+  - "background-removers"
+  - "photo-editors"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/pfpmaker.com.ico"
+markdown: "## Overview\n\nPFPMaker turns a photo into a profile picture with AI editing tools, and its free background remover handles avatars for social media.\n\n## Links\n\n- Website: <https://pfpmaker.com/>\n\nListed under Avatars & Headshots, Background Removers, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

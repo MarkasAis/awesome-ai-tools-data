@@ -1,0 +1,12 @@
+name: "OpenBeat AI"
+description: "OpenBeat is a music making hub mixing AI generation, VST plugins and an open community, for everyone from hobbyists to working producers."
+source_url: "https://openbeat.ai/"
+featured: false
+category:
+  - "music-generators"
+tags:
+  - "plugin"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/openbeat.ai.ico"
+markdown: "## Overview\n\nOpenBeat is a music making hub mixing AI generation, VST plugins and an open community, for everyone from hobbyists to working producers.\n\n## Links\n\n- Website: <https://openbeat.ai/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

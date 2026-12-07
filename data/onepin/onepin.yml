@@ -1,0 +1,13 @@
+name: "Onepin"
+description: "Onepin is a voice production agent that generates speech and checks it, fixing names, numbers and pronunciation in many languages before the audio goes out."
+source_url: "https://onepin.ai/"
+featured: false
+category:
+  - "text-to-speech"
+  - "audio-editing"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/onepin.ai.ico"
+markdown: "## Overview\n\nOnepin is a voice production agent that generates speech and checks it, fixing names, numbers and pronunciation in many languages before the audio goes out.\n\n## Links\n\n- Website: <https://onepin.ai/>\n\nListed under Text to Speech, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

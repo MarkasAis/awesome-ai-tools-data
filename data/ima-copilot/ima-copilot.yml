@@ -1,0 +1,13 @@
+name: "ima.copilot"
+description: "ima is Tencent's knowledge assistant built on your own knowledge base, covering searching, reading and writing in a single workspace."
+source_url: "https://ima.qq.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "ai-search-engines"
+  - "research-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/ima.qq.com.ico"
+markdown: "## Overview\n\nima is Tencent's knowledge assistant built on your own knowledge base, covering searching, reading and writing in a single workspace.\n\n## Links\n\n- Website: <https://ima.qq.com/>\n\nListed under Knowledge Bases, AI Search Engines, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

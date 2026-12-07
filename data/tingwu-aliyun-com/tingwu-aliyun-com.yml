@@ -1,0 +1,13 @@
+name: "通义听悟"
+description: "通义听悟 is Alibaba Cloud's assistant for audio and video, recording and organizing content into notes and meeting minutes using a large model."
+source_url: "https://tingwu.aliyun.com/"
+featured: false
+category:
+  - "transcription"
+  - "meeting-assistants"
+  - "recorders-note-takers"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/tingwu.aliyun.com.ico"
+markdown: "## Overview\n\n通义听悟 is Alibaba Cloud's assistant for audio and video, recording and organizing content into notes and meeting minutes using a large model.\n\n## Links\n\n- Website: <https://tingwu.aliyun.com/>\n\nListed under Transcription, Meeting Assistants, Recorders & Note Takers.\n"
+updated_at: "2026-12-07 19:52"

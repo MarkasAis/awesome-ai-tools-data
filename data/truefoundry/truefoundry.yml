@@ -1,0 +1,16 @@
+name: "TrueFoundry"
+description: "TrueFoundry provides an ML control plane with an LLM gateway for deploying, monitoring, and optimizing models across clouds. It offers unified APIs, auto-scaling, cost controls, and guardrails for enterprise teams operationalizing LLMs at scale."
+source_url: "https://www.truefoundry.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "devops-cloud"
+  - "monitoring-logs"
+tags:
+  - "free-plan"
+  - "enterprise"
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/truefoundry.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://www.truefoundry.com/>\n"
+updated_at: "2026-12-07 19:52"

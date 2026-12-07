@@ -1,0 +1,12 @@
+name: "Treblo"
+description: "Treblo makes complete songs from prompts, lyrics or melodies in any style, aimed at creators who want finished tracks quickly."
+source_url: "https://treblo.com/"
+featured: false
+category:
+  - "music-generators"
+  - "poetry-lyrics"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/treblo.com.ico"
+markdown: "## Overview\n\nTreblo makes complete songs from prompts, lyrics or melodies in any style, aimed at creators who want finished tracks quickly.\n\n## Links\n\n- Website: <https://treblo.com/>\n\nListed under Music Generators, Poetry & Lyrics.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "StatementSheet"
+description: "StatementSheet converts PDF bank statements to Excel and CSV files accurately, with support for banks around the world."
+source_url: "https://statementsheet.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "accounting"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/statementsheet.com.ico"
+markdown: "## Overview\n\nStatementSheet converts PDF bank statements to Excel and CSV files accurately, with support for banks around the world.\n\n## Links\n\n- Website: <https://statementsheet.com/>\n\nListed under Document Extraction, Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

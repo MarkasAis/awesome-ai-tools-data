@@ -1,0 +1,13 @@
+name: "Heuristica"
+description: "Heuristica helps people learn with concept maps, flashcards, quizzes, study notes and AI chat, and it can summarize YouTube videos into study material."
+source_url: "https://heuristi.ca/"
+featured: false
+category:
+  - "learning-assistants"
+  - "mind-maps"
+  - "quizzes-flashcards"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/heuristi.ca.ico"
+markdown: "## Overview\n\nHeuristica helps people learn with concept maps, flashcards, quizzes, study notes and AI chat, and it can summarize YouTube videos into study material.\n\n## Links\n\n- Website: <https://heuristi.ca/>\n\nListed under Learning Assistants, Mind Maps, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

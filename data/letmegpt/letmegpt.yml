@@ -1,0 +1,12 @@
+name: "LetMeGPT"
+description: "LetMeGPT is a playful tool for sending a friend a link that runs their question through GPT, a nudge for people who ask instead of searching themselves."
+source_url: "https://letmegpt.com/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "fun-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/letmegpt.com.ico"
+markdown: "## Overview\n\nLetMeGPT is a playful tool for sending a friend a link that runs their question through GPT, a nudge for people who ask instead of searching themselves.\n\n## Links\n\n- Website: <https://letmegpt.com/>\n\nListed under AI Search Engines, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

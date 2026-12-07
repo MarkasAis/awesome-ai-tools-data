@@ -1,0 +1,12 @@
+name: "HelpCenter.io"
+description: "HelpCenter.io lets a business publish a branded knowledge base, with AI answers drawn from its own articles and a widget that suggests relevant help while customers browse."
+source_url: "https://helpcenter.io/"
+featured: false
+category:
+  - "knowledge-management"
+  - "customer-support"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/helpcenter.io.ico"
+markdown: "## Overview\n\nHelpCenter.io lets a business publish a branded knowledge base, with AI answers drawn from its own articles and a widget that suggests relevant help while customers browse.\n\n## Links\n\n- Website: <https://helpcenter.io/>\n\nListed under Knowledge Bases, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

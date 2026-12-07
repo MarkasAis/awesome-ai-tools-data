@@ -1,0 +1,13 @@
+name: "GPUFindr"
+description: "Live price comparison across CoreWeave, Lambda, RunPod, Vast.ai, and other GPU clouds with a free API and MCP server for finding the best GPU deals."
+source_url: "https://gpufindr.com/"
+featured: false
+category:
+  - "gpu-cloud"
+tags:
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/gpufindr.com.ico"
+markdown: "## Overview\r\n\r\nGPUFindr is a live price comparison tool for GPU cloud providers, aggregating pricing from CoreWeave, Lambda, RunPod, Vast.ai, and other GPU clouds.\r\n\r\n## Features\r\n\r\n- Live price comparison across multiple GPU clouds\r\n- Free API for programmatic access\r\n- MCP server integration\r\n- Coverage of CoreWeave, Lambda, RunPod, Vast.ai, and more\r\n\r\n## Pricing\r\n\r\nFree. Offers a free API and MCP server for price comparison.\n"
+updated_at: "2026-12-07 19:52"

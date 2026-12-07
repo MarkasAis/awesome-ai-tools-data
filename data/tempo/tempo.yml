@@ -1,0 +1,13 @@
+name: "Tempo"
+description: "Tempo is a design surface wired into your real codebase, supporting Astro, Svelte, Vue and React, closing the gap between mockups and shipped code."
+source_url: "https://tempo.new/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "app-builders"
+  - "developer-tools"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/tempo.new.ico"
+markdown: "## Overview\n\nTempo is a design surface wired into your real codebase, supporting Astro, Svelte, Vue and React, closing the gap between mockups and shipped code.\n\n## Links\n\n- Website: <https://tempo.new/>\n\nListed under UI & UX Design, AI App Builders, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

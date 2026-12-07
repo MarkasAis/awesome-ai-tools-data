@@ -1,0 +1,12 @@
+name: "ruvector-graph-transformer"
+description: "Unified graph transformer with proof-gated mutation substrate for verified graph-vector operations, featuring 8 modules and 186 tests."
+source_url: "https://crates.io/crates/ruvector-graph-transformer"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nGraph transformer with proof-gated mutations.\r\n\r\n## Features\r\n\r\n- Proof-gated mutation\r\n- Sublinear attention\r\n- Physics-informed, biological, self-organizing modules\r\n- Verified training\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

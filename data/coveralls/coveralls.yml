@@ -1,0 +1,13 @@
+name: "Coveralls"
+description: "Display test coverage reports, free for Open Source. Provides test coverage reporting and analytics for software projects."
+source_url: "https://coveralls.io/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/coveralls.io.ico"
+markdown: "## Overview\r\n\r\nCoveralls is a test coverage reporting tool that displays test coverage reports for software projects.\r\n\r\n## Features\r\n\r\n- Test coverage reports\r\n- Coverage analytics\r\n- Free for Open Source projects\r\n- CI/CD integration\r\n- Multiple language support\r\n\r\n## Pricing\r\n\r\nFree for Open Source projects.\n"
+updated_at: "2026-12-07 19:52"

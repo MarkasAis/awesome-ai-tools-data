@@ -1,0 +1,12 @@
+name: "pgvecto.rs"
+description: "pgvecto.rs is a Rust-based PostgreSQL extension for vector similarity search, with HNSW and DiskANN indexes, FP16, INT8 and binary vectors, and hybrid SQL queries on embeddings."
+source_url: "https://github.com/tensorchord/pgvecto.rs"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\npgvecto.rs delivers blazing-fast vector search in PostgreSQL via Rust, outperforming pgvector significantly.\r\n\r\n## Features\r\n\r\n- **Indexes**: Diskless HNSW (20x pgvector speed), DiskANN\r\n- **Distances**: L2, cosine, inner product\r\n- **Hybrid SQL**: Vectors + relational ops (filters, joins, aggs)\r\n- **Quantization**: FP16/INT8/binary for efficiency\r\n- **ACID/WAL**: Full Postgres guarantees\r\n\r\n## Use Cases\r\n\r\n- **RAG Pipelines**: Low-latency retrieval in app DB\r\n- **Analytics**: Embeddings clustering, recommendations\r\n- **Real-time**: High QPS semantic search\r\n\r\n## Comparisons\r\n\r\n**vs pgvector**: 20x faster HNSW, better concurrency.\r\n**vs Weaviate**: No data sync, native SQL vs gRPC; Postgres scales via Citus.\r\n\r\n## Pricing\r\n\r\nFree open-source (PostgreSQL License).\n"
+updated_at: "2026-12-07 19:52"

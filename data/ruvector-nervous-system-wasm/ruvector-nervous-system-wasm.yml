@@ -1,0 +1,12 @@
+name: "ruvector-nervous-system-wasm"
+description: "WASM bindings for ruvector-nervous-system, enabling browser and edge deployment of spiking neural networks with BTSP and EWC for vector similarity tasks. Supports neuromorphic learning in web environments for AI vector applications."
+source_url: "https://crates.io/crates/ruvector-nervous-system-wasm"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nWebAssembly bindings for neuromorphic spiking neural networks.\r\n\r\n## Features\r\n\r\n- WASM-compatible SNNs with BTSP and EWC\r\n- Browser/edge deployment for vector ops\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

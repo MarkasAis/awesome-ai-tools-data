@@ -1,0 +1,13 @@
+name: "MyMap.AI"
+description: "MyMap.AI lets you describe an idea in chat and get back a mind map, flowchart or presentation."
+source_url: "https://mymap.ai/"
+featured: false
+category:
+  - "mind-maps"
+  - "diagrams-flowcharts"
+  - "presentations"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/mymap.ai.ico"
+markdown: "## Overview\n\nMyMap.AI lets you describe an idea in chat and get back a mind map, flowchart or presentation.\n\n## Links\n\n- Website: <https://mymap.ai/>\n\nListed under Mind Maps, Diagrams & Flowcharts, Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

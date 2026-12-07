@@ -1,0 +1,13 @@
+name: "TestDriver"
+description: "TestDriver is a place for teams to evaluate AI agents, MCP servers and plugins running in actual desktop apps and operating systems, checking results and spotting regressions."
+source_url: "https://testdriver.ai/"
+featured: false
+category:
+  - "testing-qa"
+  - "llmops-observability"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/testdriver.ai.ico"
+markdown: "## Overview\n\nTestDriver is a place for teams to evaluate AI agents, MCP servers and plugins running in actual desktop apps and operating systems, checking results and spotting regressions.\n\n## Links\n\n- Website: <https://testdriver.ai/>\n\nListed under Testing & QA, LLM Ops & Evaluation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

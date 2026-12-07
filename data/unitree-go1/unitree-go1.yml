@@ -1,0 +1,11 @@
+name: "Unitree Go1"
+description: "Go1 is a quadruped robot dog built for agile movement and obstacle avoidance, aimed at hobbyists, schools and light security work."
+source_url: "https://www.unitree.com/products/go1"
+featured: false
+category:
+  - "ai-devices-robots"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/unitree.com.ico"
+markdown: "## Overview\n\nGo1 is a quadruped robot dog built for agile movement and obstacle avoidance, aimed at hobbyists, schools and light security work.\n\n## Links\n\n- Website: <https://www.unitree.com/products/go1>\n\nListed under AI Devices & Robots.\n"
+updated_at: "2026-12-07 19:52"

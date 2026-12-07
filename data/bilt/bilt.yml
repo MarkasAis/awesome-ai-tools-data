@@ -1,0 +1,14 @@
+name: "Bilt"
+description: "Bilt builds a mobile app from your idea description. You preview it on your phone and publish it to the App Store or Play Store when ready."
+source_url: "https://bilt.me/"
+featured: false
+category:
+  - "app-builders"
+  - "no-code-low-code"
+tags:
+  - "mobile-app"
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/bilt.me.ico"
+markdown: "## Overview\n\nBilt builds a mobile app from your idea description. You preview it on your phone and publish it to the App Store or Play Store when ready.\n\n## Links\n\n- Website: <https://bilt.me/>\n\nListed under AI App Builders, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

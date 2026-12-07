@@ -1,0 +1,15 @@
+name: "Renovate AI"
+description: "Renovate AI previews a redesigned home after you upload a picture, covering interiors, exterior paint, kitchens, bathrooms and landscaping. Try it on web, iOS or Android."
+source_url: "https://renovateai.app/"
+featured: false
+category:
+  - "interior-architecture"
+  - "image-to-image"
+  - "design-assistants"
+tags:
+  - "free-trial"
+  - "mobile-app"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/renovateai.app.ico"
+markdown: "## Overview\n\nRenovate AI previews a redesigned home after you upload a picture, covering interiors, exterior paint, kitchens, bathrooms and landscaping. Try it on web, iOS or Android.\n\n## Links\n\n- Website: <https://renovateai.app/>\n\nListed under Interior & Architecture, Image to Image, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

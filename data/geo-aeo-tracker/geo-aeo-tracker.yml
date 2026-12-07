@@ -1,0 +1,14 @@
+name: "GEO/AEO Tracker"
+description: "GEO/AEO Tracker is an open-source, local-first AI visibility dashboard that tracks brand mentions across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Grok. It is BYOK (bring your own key), self-hosted, $0/month, with visibility scoring, citation analysis, and competitor battlecards."
+source_url: "https://github.com/danishashko/geo-aeo-tracker"
+featured: false
+category:
+  - "ai-search-visibility"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nGEO/AEO Tracker is an open-source, local-first AI visibility dashboard for tracking brand mentions across AI search platforms.\r\n\r\n## Features\r\n\r\n- Brand mention tracking across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Grok\r\n- Visibility scoring\r\n- Citation analysis\r\n- Competitor battlecards\r\n- BYOK (bring your own key)\r\n- Self-hosted\r\n\r\n## Pricing\r\n\r\nFree, open-source, self-hosted ($0/month).\n"
+updated_at: "2026-12-07 19:52"

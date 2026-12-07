@@ -1,0 +1,13 @@
+name: "NodeHawk"
+description: "Price aggregator scanning 50+ clouds to surface the cheapest GPU deals across multiple providers."
+source_url: "https://nodehawk.polsia.app/"
+featured: false
+category:
+  - "gpu-cloud"
+tags:
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/nodehawk.polsia.app.ico"
+markdown: "## Overview\r\n\r\nNodeHawk is a price aggregator that scans 50+ cloud providers to surface the cheapest GPU deals.\r\n\r\n## Features\r\n\r\n- Price aggregation across 50+ cloud providers\r\n- Surfaces cheapest GPU deals\r\n- Multi-provider GPU price comparison\r\n\r\n## Pricing\r\n\r\nFree. Price aggregation service for finding GPU deals.\n"
+updated_at: "2026-12-07 19:52"

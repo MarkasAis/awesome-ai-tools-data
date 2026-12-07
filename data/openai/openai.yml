@@ -1,0 +1,14 @@
+name: "OpenAI"
+description: "OpenAI is an AI research and deployment company whose products include ChatGPT, DALL-E, Sora and Codex, working toward general intelligence."
+source_url: "https://openai.com/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "llms"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/openai.com.ico"
+markdown: "## Overview\n\nOpenAI is an AI research and deployment company whose products include ChatGPT, DALL-E, Sora and Codex, working toward general intelligence.\n\n## Links\n\n- Website: <https://openai.com/>\n\nListed under AI Chatbots, Large Language Models, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Buildots"
+description: "Buildots uses 360-degree cameras and computer vision on construction sites to check progress against plans and give predictive insight that cuts delays."
+source_url: "https://buildots.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "project-management"
+tags:
+  - "enterprise"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/buildots.com.ico"
+markdown: "## Overview\n\nBuildots uses 360-degree cameras and computer vision on construction sites to check progress against plans and give predictive insight that cuts delays.\n\n## Links\n\n- Website: <https://buildots.com/>\n\nListed under Image Recognition & Vision, Project Management.\n"
+updated_at: "2026-12-07 19:52"

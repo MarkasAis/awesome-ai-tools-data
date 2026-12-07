@@ -1,0 +1,15 @@
+name: "TicNote Cloud"
+description: "TicNote Cloud is an AI note taker that transcribes meetings live, writes summaries in several languages and turns recordings into shareable insights."
+source_url: "https://ticnote.com/"
+featured: false
+category:
+  - "recorders-note-takers"
+  - "meeting-assistants"
+  - "note-taking"
+tags:
+  - "free-trial"
+  - "multilingual"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/ticnote.com.ico"
+markdown: "## Overview\n\nTicNote Cloud is an AI note taker that transcribes meetings live, writes summaries in several languages and turns recordings into shareable insights.\n\n## Links\n\n- Website: <https://ticnote.com/>\n\nListed under Recorders & Note Takers, Meeting Assistants, Notes.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "WADeck"
+description: "WADeck is a CRM for teams that work in WhatsApp and Telegram, offering a shared inbox, lead tracking, sales automation, message scheduling and AI translation."
+source_url: "https://wadeck.ai/"
+featured: false
+category:
+  - "crm"
+  - "customer-support"
+  - "sales-assistants"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/wadeck.ai.ico"
+markdown: "## Overview\n\nWADeck is a CRM for teams that work in WhatsApp and Telegram, offering a shared inbox, lead tracking, sales automation, message scheduling and AI translation.\n\n## Links\n\n- Website: <https://wadeck.ai/>\n\nListed under CRM, Customer Support, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "text.ai"
+description: "text.ai offers Alfi, an assistant that joins your group chat to book restaurants, make images with friends and take over the planning."
+source_url: "https://text.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "ai-chatbots"
+  - "team-collaboration"
+tags:
+  - "mobile-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/text.ai.ico"
+markdown: "## Overview\n\ntext.ai offers Alfi, an assistant that joins your group chat to book restaurants, make images with friends and take over the planning.\n\n## Links\n\n- Website: <https://text.ai/>\n\nListed under Personal Assistants, AI Chatbots, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

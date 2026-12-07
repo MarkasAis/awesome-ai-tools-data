@@ -1,0 +1,14 @@
+name: "Tuya"
+description: "Tuya.AI is a personal assistant that controls lights, cameras and appliances by voice or text, and also makes images, videos and presentations and automates routines."
+source_url: "https://tuya.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "ai-devices-robots"
+  - "voice-assistants"
+tags:
+  - "free-trial"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/tuya.ai.ico"
+markdown: "## Overview\n\nTuya.AI is a personal assistant that controls lights, cameras and appliances by voice or text, and also makes images, videos and presentations and automates routines.\n\n## Links\n\n- Website: <https://tuya.ai/>\n\nListed under Personal Assistants, AI Devices & Robots, Voice Assistants & Voice Agents.\n"
+updated_at: "2026-12-07 19:52"

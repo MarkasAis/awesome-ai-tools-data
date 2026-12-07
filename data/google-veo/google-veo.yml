@@ -1,0 +1,12 @@
+name: "Google Veo"
+description: "Veo is Google DeepMind's video generation model, which can build clips from reference ingredients and produces native audio along with the picture."
+source_url: "https://deepmind.google/technologies/veo"
+featured: false
+category:
+  - "text-to-video"
+  - "video-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/deepmind.google.ico"
+markdown: "## Overview\n\nVeo is Google DeepMind's video generation model, which can build clips from reference ingredients and produces native audio along with the picture.\n\n## Links\n\n- Website: <https://deepmind.google/technologies/veo>\n\nListed under Text to Video, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

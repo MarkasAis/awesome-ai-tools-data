@@ -1,0 +1,12 @@
+name: "Edexia"
+description: "Edexia is a teaching assistant for schools that marks student work and gives feedback against a teacher's own rubric, including IB and several Australian curricula."
+source_url: "https://edexia.ai/"
+featured: false
+category:
+  - "essay-checkers"
+  - "learning-assistants"
+tags: []
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/edexia.ai.ico"
+markdown: "## Overview\n\nEdexia is a teaching assistant for schools that marks student work and gives feedback against a teacher's own rubric, including IB and several Australian curricula.\n\n## Links\n\n- Website: <https://edexia.ai/>\n\nListed under Essay Graders & Feedback, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Mini Course Generator"
+description: "Mini Course Generator creates a course from a video, a PDF or a subject, with quizzes and activities, and each page remains editable. It also runs inside ChatGPT and Claude, and a two-week trial is offered."
+source_url: "https://minicoursegenerator.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags:
+  - "free-trial"
+  - "plugin"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/minicoursegenerator.com.ico"
+markdown: "## Overview\n\nMini Course Generator creates a course from a video, a PDF or a subject, with quizzes and activities, and each page remains editable. It also runs inside ChatGPT and Claude, and a two-week trial is offered.\n\n## Links\n\n- Website: <https://minicoursegenerator.com/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

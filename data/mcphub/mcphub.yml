@@ -1,0 +1,13 @@
+name: "MCPHub"
+description: "Self-hosted MCP gateway and control plane that connects local and remote MCP servers once and serves them through stable endpoints with authentication and scoped credentials. Open source under Apache-2.0, implemented in TypeScript."
+source_url: "https://github.com/samanhappy/mcphub"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nMCPHub is a self-hosted MCP gateway and control plane that connects local and remote MCP servers once and serves them through stable endpoints with authentication and scoped credentials.\r\n\r\n## Features\r\n\r\n- Connects local and remote MCP servers once\r\n- Serves through stable endpoints\r\n- Authentication\r\n- Scoped credentials\r\n- Control plane\r\n\r\n## License\r\n\r\nApache-2.0\r\n\r\n## Implementation Language\r\n\r\nTypeScript\r\n\r\n## Repository\r\n\r\nhttps://github.com/samanhappy/mcphub\n"
+updated_at: "2026-12-07 19:52"

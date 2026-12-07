@@ -1,0 +1,12 @@
+name: "Renamify"
+description: "Renamify proposes names for many files at once using AI, which helps organize photos, documents and media folders in bulk."
+source_url: "https://renamify.co/"
+featured: false
+category:
+  - "document-assistants"
+  - "image-recognition"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/renamify.co.ico"
+markdown: "## Overview\n\nRenamify proposes names for many files at once using AI, which helps organize photos, documents and media folders in bulk.\n\n## Links\n\n- Website: <https://renamify.co/>\n\nListed under Document Assistants, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

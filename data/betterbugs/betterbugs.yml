@@ -1,0 +1,12 @@
+name: "BetterBugs"
+description: "BetterBugs helps teams file detailed bug reports by capturing screenshots, screen recordings or the previous two minutes of activity, with developer logs attached and AI help for debugging."
+source_url: "https://betterbugs.io/"
+featured: false
+category:
+  - "testing-qa"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/betterbugs.io.ico"
+markdown: "## Overview\n\nBetterBugs helps teams file detailed bug reports by capturing screenshots, screen recordings or the previous two minutes of activity, with developer logs attached and AI help for debugging.\n\n## Links\n\n- Website: <https://betterbugs.io/>\n\nListed under Testing & QA, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

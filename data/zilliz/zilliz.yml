@@ -1,0 +1,13 @@
+name: "Zilliz"
+description: "A curated collection of papers and technical blogs focused on vector databases, semantic-based vector search, and approximate nearest neighbor search (ANN Search). These resources are essential for understanding and building large-scale information retrieval systems and vector databases."
+source_url: "https://zilliz.com/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "knowledge-management"
+  - "vector-databases"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/zilliz.com.ico"
+markdown: "# Awesome papers and technical blogs on vector DB\r\n\r\nA curated collection of papers and technical blogs focused on vector databases, semantic-based vector search, and approximate nearest neighbor (ANN) search. These resources are essential for understanding and building large-scale information retrieval systems and vector databases.\r\n\r\n**Category:** Curated Resource Lists  \r\n**Tags:** vector-databases, research, blogs, ann, semantic-search  \r\n**Source:** [Zilliz Blog](https://zilliz.com/blog)\r\n\r\n---\r\n\r\n## Features\r\n- Curated collection of technical blogs and research papers on vector databases.\r\n- Covers topics such as:\r\n  - Vector databases fundamentals and architecture\r\n  - Semantic-based vector search\r\n  - Approximate nearest neighbor (ANN) search algorithms\r\n  - Retrieval Augmented Generation (RAG) and its applications\r\n  - Integration of vector search with AI and machine learning workflows\r\n  - Real-world use cases and case studies in industries like legal tech, audio processing, and sustainable fashion\r\n  - Benchmarks, best practices, and technical deep-dives\r\n- Includes guides, analyst reports, webinars, and tutorials related to vector search and database technology.\r\n- Highlights open-source projects such as Milvus and their integration in various scenarios.\r\n- Community-driven content, including discussions on ETL for unstructured data and multimodal AI advancements.\r\n\r\n---\r\n\r\n## Use Cases\r\n- Building and scaling large-scale information retrieval systems\r\n- Integrating semantic and vector search into AI applications\r\n- Enhancing document analysis, contract review, and legal research\r\n- Developing multimodal AI solutions bridging text, audio, and vector data\r\n- Benchmarking and comparing vector database solutions and tools\r\n\r\n---\r\n\r\n## Pricing\r\nNot applicable (resource list; access to blog and resources is free).\r\n\r\n---\r\n\r\nFor more information and to access the full collection, visit the [Zilliz Blog](https://zilliz.com/blog).\n"
+updated_at: "2026-12-07 19:52"

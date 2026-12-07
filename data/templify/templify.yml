@@ -1,0 +1,14 @@
+name: "Templify"
+description: "Templify is an editing app for photos and videos built on customizable templates, with edits synced to the beat, captions and social carousels."
+source_url: "https://templify.ai/"
+featured: false
+category:
+  - "video-editors"
+  - "photo-editors"
+  - "social-media"
+tags:
+  - "mobile-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/templify.ai.ico"
+markdown: "## Overview\n\nTemplify is an editing app for photos and videos built on customizable templates, with edits synced to the beat, captions and social carousels.\n\n## Links\n\n- Website: <https://templify.ai/>\n\nListed under AI Video Editors, AI Photo Editors, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

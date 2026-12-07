@@ -1,0 +1,11 @@
+name: "Spark-Milvus Connector"
+description: "The Spark-Milvus Connector is an integration that allows Apache Spark jobs to read from and write to Milvus, enabling scalable ETL and analytics workflows for vector data."
+source_url: "https://data-intelligence.hashnode.dev/ai-architecture-vector-db-comparison-ibm-data-prep"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/data-intelligence.hashnode.dev.ico"
+markdown: "# Spark-Milvus Connector\r\n\r\nThe Spark-Milvus Connector is an integration that allows Apache Spark jobs to read from and write to Milvus, enabling scalable ETL and analytics workflows for vector data.\r\n\r\n[https://data-intelligence.hashnode.dev/ai-architecture-vector-db-comparison-ibm-data-prep](https://data-intelligence.hashnode.dev/ai-architecture-vector-db-comparison-ibm-data-prep)\n"
+updated_at: "2026-12-07 19:52"

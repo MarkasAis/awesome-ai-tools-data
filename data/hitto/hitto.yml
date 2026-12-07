@@ -1,0 +1,12 @@
+name: "Hitto"
+description: "Hitto generates full songs with vocals and matching music videos from one prompt, through a conversational interface."
+source_url: "https://hitto.ai/"
+featured: false
+category:
+  - "music-generators"
+  - "video-generators"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/hitto.ai.ico"
+markdown: "## Overview\n\nHitto generates full songs with vocals and matching music videos from one prompt, through a conversational interface.\n\n## Links\n\n- Website: <https://hitto.ai/>\n\nListed under Music Generators, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

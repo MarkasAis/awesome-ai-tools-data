@@ -1,0 +1,13 @@
+name: "Dot"
+description: "Dot is an AI data analyst you can message through Slack, Teams or email, replying with the figure, a chart and an explanation of how it got there."
+source_url: "https://getdot.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "marketing-analytics"
+tags:
+  - "plugin"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/getdot.ai.ico"
+markdown: "## Overview\n\nDot is an AI data analyst you can message through Slack, Teams or email, replying with the figure, a chart and an explanation of how it got there.\n\n## Links\n\n- Website: <https://getdot.ai/>\n\nListed under Data Analysis & BI, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

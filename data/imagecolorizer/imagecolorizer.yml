@@ -1,0 +1,12 @@
+name: "ImageColorizer"
+description: "ImageColorizer adds color to black and white photos online and restores old pictures by fixing scratches, sharpening blurry faces and retouching portraits."
+source_url: "https://imagecolorizer.com/"
+featured: false
+category:
+  - "photo-restoration"
+  - "image-enhancers"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/imagecolorizer.com.ico"
+markdown: "## Overview\n\nImageColorizer adds color to black and white photos online and restores old pictures by fixing scratches, sharpening blurry faces and retouching portraits.\n\n## Links\n\n- Website: <https://imagecolorizer.com/>\n\nListed under Photo Restoration, Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

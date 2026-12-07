@@ -1,0 +1,13 @@
+name: "last30days-skill"
+description: "An agent skill that gathers what people have been saying lately about any subject, pulling from Reddit, X, YouTube, TikTok, Hacker News, Polymarket and over a dozen further sources."
+source_url: "https://github.com/mvanhorn/last30days-skill"
+featured: false
+category:
+  - "research-tools"
+  - "ai-search-engines"
+tags:
+  - "open-source"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAn agent skill that gathers what people have been saying lately about any subject, pulling from Reddit, X, YouTube, TikTok, Hacker News, Polymarket and over a dozen further sources.\n\n## Links\n\n- Repository: <https://github.com/mvanhorn/last30days-skill>\n\nLicense: MIT.\n\nListed under Research Tools, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

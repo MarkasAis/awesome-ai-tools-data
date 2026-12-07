@@ -1,0 +1,14 @@
+name: "Effie"
+description: "Effie is writing software for thinkers, covering serious writing, quick notes and turning logic into mind maps."
+source_url: "https://effie.co/"
+featured: false
+category:
+  - "note-taking"
+  - "mind-maps"
+  - "writing-assistants"
+tags:
+  - "desktop-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/effie.co.ico"
+markdown: "## Overview\n\nEffie is writing software for thinkers, covering serious writing, quick notes and turning logic into mind maps.\n\n## Links\n\n- Website: <https://effie.co/>\n\nListed under Notes, Mind Maps, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

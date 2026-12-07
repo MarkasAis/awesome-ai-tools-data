@@ -1,0 +1,13 @@
+name: "AI Kissing"
+description: "AI Kissing turns a still photo into a short ten-second video of two people kissing, using a free browser-based generator."
+source_url: "https://aikissing.com/"
+featured: false
+category:
+  - "image-to-video"
+  - "video-generators"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/aikissing.com.ico"
+markdown: "## Overview\n\nAI Kissing turns a still photo into a short ten-second video of two people kissing, using a free browser-based generator.\n\n## Links\n\n- Website: <https://aikissing.com/>\n\nListed under Image to Video, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

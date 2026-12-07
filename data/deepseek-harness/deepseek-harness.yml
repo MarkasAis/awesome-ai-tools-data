@@ -1,0 +1,14 @@
+name: "DeepSeek Harness"
+description: "DeepSeek Harness is DeepSeek's agent harness, built so that every capability is added as a plugin."
+source_url: "https://github.com/deepseek-ai/deepseek-harness"
+featured: false
+category:
+  - "code-assistants"
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDeepSeek Harness is DeepSeek's agent harness, built so that every capability is added as a plugin.\n\n## Links\n\n- Repository: <https://github.com/deepseek-ai/deepseek-harness>\n\nLicense: MIT.\n\nListed under Code Assistants, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

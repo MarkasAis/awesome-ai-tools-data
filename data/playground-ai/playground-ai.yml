@@ -1,0 +1,13 @@
+name: "Playground AI"
+description: "Playground is an online design tool for making graphics, logos, t-shirts and social media posts from prompts, with a free tier."
+source_url: "https://playgroundai.com/"
+featured: false
+category:
+  - "image-generators"
+  - "graphic-design"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/playgroundai.com.ico"
+markdown: "## Overview\n\nPlayground is an online design tool for making graphics, logos, t-shirts and social media posts from prompts, with a free tier.\n\n## Links\n\n- Website: <https://playgroundai.com/>\n\nListed under AI Image Generators, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

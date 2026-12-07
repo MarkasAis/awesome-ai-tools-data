@@ -1,0 +1,11 @@
+name: "Fourier"
+description: "Fourier is a Chinese robotics company that makes humanoid robots, including the GR-1, with the aim of improving daily life through robotics."
+source_url: "https://www.fftai.com/"
+featured: false
+category:
+  - "ai-devices-robots"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/fftai.com.ico"
+markdown: "## Overview\n\nFourier is a Chinese robotics company that makes humanoid robots, including the GR-1, with the aim of improving daily life through robotics.\n\n## Links\n\n- Website: <https://www.fftai.com/>\n\nListed under AI Devices & Robots.\n"
+updated_at: "2026-12-07 19:52"

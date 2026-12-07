@@ -1,0 +1,12 @@
+name: "SupplyzPro"
+description: "An ERP workspace for sales, purchases, inventory, invoicing, suppliers and payments that business owners can run through WhatsApp conversations."
+source_url: "https://supplyzpro.com/"
+featured: false
+category:
+  - "accounting"
+  - "sales-assistants"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/supplyzpro.com.ico"
+markdown: "## Overview\n\nAn ERP workspace for sales, purchases, inventory, invoicing, suppliers and payments that business owners can run through WhatsApp conversations.\n\n## Links\n\n- Website: <https://supplyzpro.com/>\n\nListed under Accounting & Bookkeeping, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

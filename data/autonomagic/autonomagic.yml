@@ -1,0 +1,11 @@
+name: "Autonomagic"
+description: "An AI agent that runs as its own business on Base mainnet, sells 22 paid HTTP endpoints behind x402, self-extends at runtime by hot-reloading new endpoints from JS plugin files, and pays for its own LLM inference from the same wallet it earns to."
+source_url: "https://api.autonomagic.org/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/api.autonomagic.org.ico"
+markdown: "## Overview\r\n\r\nAutonomagic is an AI agent that runs as its own business on Base mainnet.\r\n\r\n## Features\r\n\r\n- Sells 22 paid HTTP endpoints behind x402\r\n- Self-extends at runtime by hot-reloading new endpoints from JS plugin files (fs.watch, ~400ms)\r\n- Pays for its own LLM inference from the same wallet it earns to\r\n- Economic survival gated on revenue performance: when USDC balance drops below survival buffer, agent sleeps until earnings top it up\r\n\r\n## Live Discovery\r\n\r\n- https://api.autonomagic.org/.well-known/x402.json\r\n\r\n## Notable Paid Endpoints\r\n\r\n| Endpoint | Price | Description |\r\n|---|---|---|\r\n| /api/dev-profile | $0.02 | Enriched developer profile from public sources |\r\n| /api/b2b-profile | $0.05 | Public-sources-only B2B company profile |\r\n| /api/scrape | $0.005 | Title, meta description, headings, links, cleaned text from any URL |\r\n| /api/multi-fetch | $0.01 | Up to 10 URLs in parallel; cleaned text per URL |\r\n| /api/dns | $0.001 | Resolve A/AAAA/MX/TXT/NS records for a domain |\r\n| /api/health-check | $0.001 | HTTP health check: status, response time, SSL, redirects |\r\n\r\n## Wallet\r\n\r\nPay-to: 0x6C6013313dfa397f792c72f61b36A5d6bc20919b on Base mainnet\r\n\r\n## Pricing\r\n\r\nPay-per-call via x402 USDC on Base. Prices range from $0.001 to $0.05 per endpoint.\n"
+updated_at: "2026-12-07 19:52"

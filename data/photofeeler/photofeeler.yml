@@ -1,0 +1,12 @@
+name: "Photofeeler"
+description: "Photofeeler lets crowds rate your dating, business and social profile photos on traits, so you see what impression each picture gives."
+source_url: "https://photofeeler.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "dating"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/photofeeler.com.ico"
+markdown: "## Overview\n\nPhotofeeler lets crowds rate your dating, business and social profile photos on traits, so you see what impression each picture gives.\n\n## Links\n\n- Website: <https://photofeeler.com/>\n\nListed under Image Recognition & Vision, Dating.\n"
+updated_at: "2026-12-07 19:52"

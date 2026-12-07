@@ -1,0 +1,13 @@
+name: "Transcope"
+description: "Transcope is a Japanese SEO writing tool built on GPT that studies competitors' pages for a target keyword and drafts search-friendly articles."
+source_url: "https://transcope.io/"
+featured: false
+category:
+  - "seo-writing"
+  - "content-generators"
+  - "blog-writing"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/transcope.io.ico"
+markdown: "## Overview\n\nTranscope is a Japanese SEO writing tool built on GPT that studies competitors' pages for a target keyword and drafts search-friendly articles.\n\n## Links\n\n- Website: <https://transcope.io/>\n\nListed under SEO Writing, Content Generators, Blog Writing.\n"
+updated_at: "2026-12-07 19:52"

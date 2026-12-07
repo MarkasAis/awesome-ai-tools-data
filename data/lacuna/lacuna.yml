@@ -1,0 +1,13 @@
+name: "Lacuna"
+description: "Lacuna is a studio in the browser for making songs and instrumentals, with tools for lyrics, stem separation, MIDI and track polishing."
+source_url: "https://lacuna.fm/"
+featured: false
+category:
+  - "music-generators"
+  - "audio-editing"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/lacuna.fm.ico"
+markdown: "## Overview\n\nLacuna is a studio in the browser for making songs and instrumentals, with tools for lyrics, stem separation, MIDI and track polishing.\n\n## Links\n\n- Website: <https://lacuna.fm/>\n\nListed under Music Generators, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Haystack"
+description: "Haystack is a Python library for building vector search and embedding-based retrieval pipelines, integrating ANN indexes such as HNSW and FAISS without a full database. Suited to prototyping RAG systems."
+source_url: "https://haystack.deepset.ai/"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/haystack.deepset.ai.ico"
+markdown: "## Overview\r\n\r\nHaystack is an open-source framework for building AI applications focused on semantic search and LLM workflows.\r\n\r\n## Features\r\n\r\n- Semantic search capabilities\r\n- LLM orchestration\r\n- Language model workflow management\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

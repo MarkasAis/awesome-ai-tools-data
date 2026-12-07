@@ -1,0 +1,12 @@
+name: "GreatFrontEnd"
+description: "GreatFrontEnd is a preparation site for front-end developer interviews, with hundreds of practice questions, a coding workspace in the browser and worked solutions from experienced interviewers."
+source_url: "https://greatfrontend.com/"
+featured: false
+category:
+  - "interview-prep"
+  - "courses-tutorials"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/greatfrontend.com.ico"
+markdown: "## Overview\n\nGreatFrontEnd is a preparation site for front-end developer interviews, with hundreds of practice questions, a coding workspace in the browser and worked solutions from experienced interviewers.\n\n## Links\n\n- Website: <https://greatfrontend.com/>\n\nListed under Interview Prep, Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

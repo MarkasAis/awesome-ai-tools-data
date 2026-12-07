@@ -1,0 +1,13 @@
+name: "SuperCraft"
+description: "SuperCraft lets you design and preview physical products by describing them in everyday language, using AI sketching and rendering tools."
+source_url: "https://supercraft.ai/"
+featured: false
+category:
+  - "design-assistants"
+  - "3d-generators"
+  - "text-to-image"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/supercraft.ai.ico"
+markdown: "## Overview\n\nSuperCraft lets you design and preview physical products by describing them in everyday language, using AI sketching and rendering tools.\n\n## Links\n\n- Website: <https://supercraft.ai/>\n\nListed under Design Assistants, 3D Model Generators, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

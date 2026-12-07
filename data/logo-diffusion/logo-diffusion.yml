@@ -1,0 +1,13 @@
+name: "Logo Diffusion"
+description: "Logo Diffusion generates logos from typed prompts, sketches or photos, lets people refine them by typing, and exports layered SVG files and mockups."
+source_url: "https://logodiffusion.com/"
+featured: false
+category:
+  - "logo-icon-makers"
+  - "graphic-design"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/logodiffusion.com.ico"
+markdown: "## Overview\n\nLogo Diffusion generates logos from typed prompts, sketches or photos, lets people refine them by typing, and exports layered SVG files and mockups.\n\n## Links\n\n- Website: <https://logodiffusion.com/>\n\nListed under Logo & Icon Makers, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "CapGen AI"
+description: "Upload a photo and receive eight captions, each matched to a different social network, in over 100 languages. It needs no card."
+source_url: "https://capgen.ai/"
+featured: false
+category:
+  - "social-media"
+  - "captions-subtitles"
+tags:
+  - "multilingual"
+  - "free-plan"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/capgen.ai.ico"
+markdown: "## Overview\n\nUpload a photo and receive eight captions, each matched to a different social network, in over 100 languages. It needs no card.\n\n## Links\n\n- Website: <https://capgen.ai/>\n\nListed under Social Media Management, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

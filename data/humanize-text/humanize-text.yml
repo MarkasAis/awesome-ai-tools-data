@@ -1,0 +1,15 @@
+name: "Humanize-Text"
+description: "Humanize-Text rewrites AI-drafted text into natural prose using LLM rewriting and multi-engine translation, shows each step, and runs as a Python CLI or in Docker and n8n."
+source_url: "https://github.com/lynote-ai/humanize-text"
+featured: false
+category:
+  - "ai-humanizers"
+  - "rewriting-paraphrasing"
+tags:
+  - "open-source"
+  - "cli"
+  - "multilingual"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nHumanize-Text rewrites AI-drafted text into natural prose using LLM rewriting and multi-engine translation, shows each step, and runs as a Python CLI or in Docker and n8n.\n\n## Links\n\n- Repository: <https://github.com/lynote-ai/humanize-text>\n\nLicense: MIT.\n\nListed under AI Humanizers, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

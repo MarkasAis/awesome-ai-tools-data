@@ -1,0 +1,12 @@
+name: "Qwen3 Embedding"
+description: "Multilingual embedding model supporting over 100 languages and"
+source_url: "https://github.com/QwenLM/Qwen3-Embedding"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nThe Qwen3 Embedding series represents a significant advancement over its predecessor, the GTE-Qwen series, in text embedding and reranking capabilities, built upon the Qwen3 foundation models.\r\n\r\n## Key Features\r\n\r\n- Support for over 100 languages including various programming languages\r\n- Reliable multilingual, cross-lingual, and code retrieval capabilities\r\n- Full spectrum of sizes from 0.6B to 8B for both embedding and reranking models\r\n- Flexible vector definitions across all dimensions\r\n- User-defined instructions to enhance performance for specific tasks, languages, or scenarios\r\n\r\n## Performance\r\n\r\n- 8B size embedding model ranks #1 in MTEB multilingual leaderboard (as of June 5, 2025, score 70.58)\r\n- Reranking model excels in various text retrieval scenarios\r\n- Superior performance in multilingual and cross-lingual tasks\r\n\r\n## Model Variants\r\n\r\n- Qwen3-Embedding-8B (text)\r\n- Qwen3-VL-Embedding (multimodal - supports text, images, screenshots, and video)\r\n- Multiple size options for different efficiency/effectiveness trade-offs\r\n\r\n## License\r\n\r\nOpen-sourced under Apache 2.0 license\r\n\r\n## Availability\r\n\r\nAvailable on Hugging Face, ModelScope, and GitHub with published technical report and code.\n"
+updated_at: "2026-12-07 19:52"

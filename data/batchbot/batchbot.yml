@@ -1,0 +1,13 @@
+name: "BatchBot"
+description: "BatchBot creates TikTok-ready videos, slideshows and ads from your product images, with tools to generate, edit and produce them in volume."
+source_url: "https://batchbot.io/"
+featured: false
+category:
+  - "ugc-ad-videos"
+  - "video-generators"
+  - "ecommerce"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/batchbot.io.ico"
+markdown: "## Overview\n\nBatchBot creates TikTok-ready videos, slideshows and ads from your product images, with tools to generate, edit and produce them in volume.\n\n## Links\n\n- Website: <https://batchbot.io/>\n\nListed under UGC & Ad Videos, AI Video Generators, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

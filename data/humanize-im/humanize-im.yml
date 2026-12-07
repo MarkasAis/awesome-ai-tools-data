@@ -1,0 +1,13 @@
+name: "Humanize.im"
+description: "Humanize.im is a free online tool that rewrites ChatGPT and other AI-generated text so it reads like a person wrote it and is less likely to be flagged by detectors."
+source_url: "https://humanize.im/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "rewriting-paraphrasing"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/humanize.im.ico"
+markdown: "## Overview\n\nHumanize.im is a free online tool that rewrites ChatGPT and other AI-generated text so it reads like a person wrote it and is less likely to be flagged by detectors.\n\n## Links\n\n- Website: <https://humanize.im/>\n\nListed under AI Humanizers, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

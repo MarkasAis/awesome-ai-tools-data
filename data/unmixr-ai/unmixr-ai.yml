@@ -1,0 +1,14 @@
+name: "Unmixr AI"
+description: "Unmixr turns slide decks and written scripts into training videos with narration, using synthetic voices across 100+ languages, plus dubbing, subtitles, written transcripts and SCORM export."
+source_url: "https://unmixr.com/"
+featured: false
+category:
+  - "text-to-speech"
+  - "video-translation-dubbing"
+  - "courses-tutorials"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/unmixr.com.ico"
+markdown: "## Overview\n\nUnmixr turns slide decks and written scripts into training videos with narration, using synthetic voices across 100+ languages, plus dubbing, subtitles, written transcripts and SCORM export.\n\n## Links\n\n- Website: <https://unmixr.com/>\n\nListed under Text to Speech, Video Translation & Dubbing, Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Format Magic"
+description: "Format Magic turns plain text into a polished, professionally formatted document in one click, saving hours of manual styling. It can be tried without signing up."
+source_url: "https://formatmagic.ai/"
+featured: false
+category:
+  - "document-assistants"
+  - "report-writing"
+tags:
+  - "free-trial"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/formatmagic.ai.ico"
+markdown: "## Overview\n\nFormat Magic turns plain text into a polished, professionally formatted document in one click, saving hours of manual styling. It can be tried without signing up.\n\n## Links\n\n- Website: <https://formatmagic.ai/>\n\nListed under Document Assistants, Report Writing.\n"
+updated_at: "2026-12-07 19:52"

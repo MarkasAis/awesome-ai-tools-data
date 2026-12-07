@@ -1,0 +1,13 @@
+name: "LibTV"
+description: "LibTV is a video creation tool for people and software agents that joins scriptwriting, infinite-canvas storyboards and top generation models in a single place."
+source_url: "https://liblib.tv/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+  - "script-writing"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/liblib.tv.ico"
+markdown: "## Overview\n\nLibTV is a video creation tool for people and software agents that joins scriptwriting, infinite-canvas storyboards and top generation models in a single place.\n\n## Links\n\n- Website: <https://liblib.tv/>\n\nListed under AI Video Generators, Text to Video, Script Writing.\n"
+updated_at: "2026-12-07 19:52"

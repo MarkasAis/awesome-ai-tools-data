@@ -1,0 +1,14 @@
+name: "Tesseract"
+description: "Tesseract is a free desktop app on Mac, Windows and Linux where you describe what you want and it produces slides, sites, logos or video, and it also hosts coding agent command-line tools."
+source_url: "https://tesseract.dev/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "code-assistants"
+tags:
+  - "desktop-app"
+  - "free-plan"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/tesseract.dev.ico"
+markdown: "## Overview\n\nTesseract is a free desktop app on Mac, Windows and Linux where you describe what you want and it produces slides, sites, logos or video, and it also hosts coding agent command-line tools.\n\n## Links\n\n- Website: <https://tesseract.dev/>\n\nListed under Autonomous Agents, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

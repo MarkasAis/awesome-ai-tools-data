@@ -1,0 +1,15 @@
+name: "CodeMate AI"
+description: "CodeMate AI is an AI pair programmer that offers private, self-hosted code completion, automated code review, debugging help and terminal workflows for development teams."
+source_url: "https://codemate.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "code-review"
+  - "developer-tools"
+tags:
+  - "self-hosted"
+  - "privacy-focused"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/codemate.ai.ico"
+markdown: "## Overview\n\nCodeMate AI is an AI pair programmer that offers private, self-hosted code completion, automated code review, debugging help and terminal workflows for development teams.\n\n## Links\n\n- Website: <https://codemate.ai/>\n\nListed under Code Assistants, Code Review, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Hailuo AI"
+description: "Hailuo is an AI video generator and prompt tool that creates short videos from a written description, with a Chinese-language site."
+source_url: "https://hailuoai.com/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+  - "image-to-video"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/hailuoai.com.ico"
+markdown: "## Overview\n\nHailuo is an AI video generator and prompt tool that creates short videos from a written description, with a Chinese-language site.\n\n## Links\n\n- Website: <https://hailuoai.com/>\n\nListed under AI Video Generators, Text to Video, Image to Video.\n"
+updated_at: "2026-12-07 19:52"

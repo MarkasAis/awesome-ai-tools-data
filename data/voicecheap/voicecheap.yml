@@ -1,0 +1,14 @@
+name: "VoiceCheap"
+description: "VoiceCheap dubs and translates videos into over 70 languages, with cloned voices and lip sync, aimed at creators, educators and businesses."
+source_url: "https://voicecheap.ai/"
+featured: false
+category:
+  - "video-translation-dubbing"
+  - "lip-sync"
+  - "voice-cloning"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/voicecheap.ai.ico"
+markdown: "## Overview\n\nVoiceCheap dubs and translates videos into over 70 languages, with cloned voices and lip sync, aimed at creators, educators and businesses.\n\n## Links\n\n- Website: <https://voicecheap.ai/>\n\nListed under Video Translation & Dubbing, Lip Sync, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Harvey"
+description: "Harvey is an AI assistant for law firms and in-house legal teams that automates legal workflows such as contract review, due diligence, compliance work and litigation support."
+source_url: "https://harvey.ai/"
+featured: false
+category:
+  - "legal"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/harvey.ai.ico"
+markdown: "## Overview\n\nHarvey is an AI assistant for law firms and in-house legal teams that automates legal workflows such as contract review, due diligence, compliance work and litigation support.\n\n## Links\n\n- Website: <https://harvey.ai/>\n\nListed under Legal & Contracts, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

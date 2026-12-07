@@ -1,0 +1,13 @@
+name: "音虫"
+description: "SoundBug is a Chinese program for arranging and recording music, bundling virtual instruments so hobbyists can enjoy composing and pick up musical skills."
+source_url: "https://soundbug.com/"
+featured: false
+category:
+  - "music-generators"
+  - "learning-assistants"
+tags:
+  - "desktop-app"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/soundbug.com.ico"
+markdown: "## Overview\n\nSoundBug is a Chinese program for arranging and recording music, bundling virtual instruments so hobbyists can enjoy composing and pick up musical skills.\n\n## Links\n\n- Website: <https://soundbug.com/>\n\nListed under Music Generators, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

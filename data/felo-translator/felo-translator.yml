@@ -1,0 +1,15 @@
+name: "Felo Translator"
+description: "Felo Translator is an app that translates and transcribes speech live, for meetings, interviews, classes and travel. It can be started for free."
+source_url: "https://felo.me/"
+featured: false
+category:
+  - "voice-translation"
+  - "speech-to-text"
+  - "language-learning"
+tags:
+  - "mobile-app"
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/felo.me.ico"
+markdown: "## Overview\n\nFelo Translator is an app that translates and transcribes speech live, for meetings, interviews, classes and travel. It can be started for free.\n\n## Links\n\n- Website: <https://felo.me/>\n\nListed under Voice Translation, Speech to Text, Language Learning.\n"
+updated_at: "2026-12-07 19:52"

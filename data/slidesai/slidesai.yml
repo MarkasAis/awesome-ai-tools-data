@@ -1,0 +1,13 @@
+name: "SlidesAI"
+description: "SlidesAI builds presentations from prompts, notes, documents and PDFs, and works from inside Google Slides and PowerPoint."
+source_url: "https://slidesai.io/"
+featured: false
+category:
+  - "presentations"
+  - "content-generators"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/slidesai.io.ico"
+markdown: "## Overview\n\nSlidesAI builds presentations from prompts, notes, documents and PDFs, and works from inside Google Slides and PowerPoint.\n\n## Links\n\n- Website: <https://slidesai.io/>\n\nListed under Presentation Makers, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

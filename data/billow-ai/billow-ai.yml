@@ -1,0 +1,11 @@
+name: "Billow AI"
+description: "Billow is an AI-driven accounting practice. Its agents close the books each month, reconcile accounts and post accruals inside Dynamics 365, NetSuite or QuickBooks, with CPAs overseeing the results."
+source_url: "https://thebillow.ai/"
+featured: false
+category:
+  - "accounting"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/thebillow.ai.ico"
+markdown: "## Overview\n\nBillow is an AI-driven accounting practice. Its agents close the books each month, reconcile accounts and post accruals inside Dynamics 365, NetSuite or QuickBooks, with CPAs overseeing the results.\n\n## Links\n\n- Website: <https://thebillow.ai/>\n\nListed under Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

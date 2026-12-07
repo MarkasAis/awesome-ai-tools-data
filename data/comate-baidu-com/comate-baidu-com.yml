@@ -1,0 +1,12 @@
+name: "文心快码"
+description: "Wenxin Kuaima is Baidu's coding assistant that generates, completes and improves code in over 100 programming languages."
+source_url: "https://comate.baidu.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/comate.baidu.com.ico"
+markdown: "## Overview\n\nWenxin Kuaima is Baidu's coding assistant that generates, completes and improves code in over 100 programming languages.\n\n## Links\n\n- Website: <https://comate.baidu.com/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

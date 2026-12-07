@@ -1,0 +1,12 @@
+name: "QuotaBurn"
+description: "QuotaBurn compares what coding agents such as Claude Code, Cursor, Codex and Copilot cost, listing plan tiers, caps on usage and token prices, plus links to sources and a calculator for monthly spend."
+source_url: "https://quotaburn.com/"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/quotaburn.com.ico"
+markdown: "## Overview\n\nQuotaBurn compares what coding agents such as Claude Code, Cursor, Codex and Copilot cost, listing plan tiers, caps on usage and token prices, plus links to sources and a calculator for monthly spend.\n\n## Links\n\n- Website: <https://quotaburn.com/>\n\nListed under LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

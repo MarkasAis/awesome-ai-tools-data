@@ -1,0 +1,14 @@
+name: "DVC"
+description: "DVC is data version control for machine learning projects, with experiment tracking to keep datasets and models reproducible."
+source_url: "https://dvc.org/"
+featured: false
+category:
+  - "ml-platforms"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "cli"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/dvc.org.ico"
+markdown: "## Overview\n\nDVC is data version control for machine learning projects, with experiment tracking to keep datasets and models reproducible.\n\n## Links\n\n- Website: <https://dvc.org/>\n\nListed under ML Platforms & Training, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

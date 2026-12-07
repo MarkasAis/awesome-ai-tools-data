@@ -1,0 +1,13 @@
+name: "Cognee"
+description: "Cognee is open source and turns your data into knowledge graphs that serve as long-lasting memory for AI agents."
+source_url: "https://github.com/topoteretes/cognee"
+featured: false
+category:
+  - "knowledge-management"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCognee is open source and turns your data into knowledge graphs that serve as long-lasting memory for AI agents.\n\n## Links\n\n- Repository: <https://github.com/topoteretes/cognee>\n\nLicense: Apache-2.0.\n\nListed under Knowledge Bases, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

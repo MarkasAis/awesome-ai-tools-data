@@ -1,0 +1,11 @@
+name: "Transformers.js"
+description: "JavaScript library from Hugging Face for running transformer models directly in the browser with no server required, providing embeddings, classification, and multimodal capabilities using ONNX Runtime."
+source_url: "https://huggingface.co/docs/transformers.js"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nTransformers.js is a JavaScript library for running 🤗 Transformers directly in your browser with no server required. Designed to be functionally equivalent to the original Python library with a similar API.\r\n\r\n## Key Features\r\n\r\n- **No Server Required**: Run models entirely in the browser or Node.js\r\n- **ONNX Runtime**: Uses ONNX Runtime for efficient model execution\r\n- **Python API Parity**: Similar API to Python Transformers library\r\n- **Multimodal Support**: Text, image, and audio tasks\r\n\r\n## Capabilities\r\n\r\n- **Text Embeddings**: Generate vector embeddings for semantic search\r\n- **Zero-Shot Classification**: Classify text, images, and audio without training\r\n- **Object Detection**: Detect objects in images\r\n- **Text Generation**: Generate text with various models\r\n- **Question Answering**: Extract answers from context\r\n\r\n## Common Use Cases\r\n\r\n**Vector Embeddings in Browser**: Popular model all-MiniLM-L6-v2 produces 384-dimension vectors from text, running entirely client-side\r\n\r\n**Related Content**: Build semantic related posts or document similarity without backend infrastructure\r\n\r\n**Privacy-Focused Applications**: All processing happens locally, ensuring user data privacy\r\n\r\n## Installation\r\n\r\n```javascript\r\nimport { pipeline } from \"@huggingface/transformers\";\r\n```\r\n\r\n## Example Applications\r\n\r\n- Text embeddings in Bun, Deno, and Node.js\r\n- Browser-based semantic search\r\n- Client-side content recommendations\r\n- Offline-capable AI features\r\n\r\n## Platform Support\r\n\r\nWorks in:\r\n- Modern browsers\r\n- Node.js (ESM and CJS)\r\n- Bun\r\n- Deno\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

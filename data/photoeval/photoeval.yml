@@ -1,0 +1,13 @@
+name: "Photoeval"
+description: "Photoeval scores your photo from one to ten using AI, then shows candid ratings from actual people of your chosen gender, to help you pick your best dating picture."
+source_url: "https://photoeval.com/"
+featured: false
+category:
+  - "dating"
+  - "image-recognition"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/photoeval.com.ico"
+markdown: "## Overview\n\nPhotoeval scores your photo from one to ten using AI, then shows candid ratings from actual people of your chosen gender, to help you pick your best dating picture.\n\n## Links\n\n- Website: <https://photoeval.com/>\n\nListed under Dating, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "IPTrace"
+description: "An embarrassingly simple API that provides your business with reliable and helpful IP geolocation data with 50,000 free lookups per month."
+source_url: "https://iptrace.io/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/iptrace.io.ico"
+markdown: "## Overview\r\n\r\nIPTrace is a simple API for IP geolocation data.\r\n\r\n## Features\r\n\r\n- IP geolocation data\r\n- Simple API\r\n- 50,000 free lookups per month\r\n\r\n## Pricing\r\n\r\n50,000 free lookups per month.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "SlideAI"
+description: "SlideAI generates an editable PowerPoint presentation from a topic or notes. Choose how many slides, generate, adjust and export, with free credits each day."
+source_url: "https://slideai.net/"
+featured: false
+category:
+  - "presentations"
+  - "content-generators"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/slideai.net.ico"
+markdown: "## Overview\n\nSlideAI generates an editable PowerPoint presentation from a topic or notes. Choose how many slides, generate, adjust and export, with free credits each day.\n\n## Links\n\n- Website: <https://slideai.net/>\n\nListed under Presentation Makers, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

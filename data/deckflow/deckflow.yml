@@ -1,0 +1,13 @@
+name: "DeckFlow"
+description: "DeckFlow translates PowerPoint and PDF slide decks into other languages without breaking the layout, and uses AI to speed up other deck tasks."
+source_url: "https://deckflow.com/"
+featured: false
+category:
+  - "translation"
+  - "presentations"
+tags:
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/deckflow.com.ico"
+markdown: "## Overview\n\nDeckFlow translates PowerPoint and PDF slide decks into other languages without breaking the layout, and uses AI to speed up other deck tasks.\n\n## Links\n\n- Website: <https://deckflow.com/>\n\nListed under Translation, Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

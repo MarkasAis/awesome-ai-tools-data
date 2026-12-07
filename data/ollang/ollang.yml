@@ -1,0 +1,13 @@
+name: "Ollang"
+description: "Ollang is a language layer for companies that localizes video, sound, pictures, documents and product copy into 240+ languages, with human reviewers in the loop."
+source_url: "https://ollang.com/"
+featured: false
+category:
+  - "video-translation-dubbing"
+  - "translation"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/ollang.com.ico"
+markdown: "## Overview\n\nOllang is a language layer for companies that localizes video, sound, pictures, documents and product copy into 240+ languages, with human reviewers in the loop.\n\n## Links\n\n- Website: <https://ollang.com/>\n\nListed under Video Translation & Dubbing, Translation.\n"
+updated_at: "2026-12-07 19:52"

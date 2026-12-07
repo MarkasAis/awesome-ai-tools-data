@@ -1,0 +1,13 @@
+name: "Infracost"
+description: "Infracost estimates cloud costs for Terraform and Pulumi changes inside pull requests, helping teams catch cloud and AI waste before it ships, with agents handling follow-up."
+source_url: "https://www.infracost.io/"
+featured: false
+category:
+  - "devops-cloud"
+  - "developer-tools"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/infracost.io.ico"
+markdown: "## Overview\n\nInfracost estimates cloud costs for Terraform and Pulumi changes inside pull requests, helping teams catch cloud and AI waste before it ships, with agents handling follow-up.\n\n## Links\n\n- Website: <https://www.infracost.io/>\n\nListed under DevOps & Cloud, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

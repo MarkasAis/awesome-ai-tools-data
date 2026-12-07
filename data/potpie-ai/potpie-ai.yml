@@ -1,0 +1,16 @@
+name: "Potpie AI"
+description: "Potpie turns an organization's real engineering workflow into a context graph and runs agents against it within your own VPC, for large engineering teams."
+source_url: "https://potpie.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "agent-builders"
+  - "knowledge-management"
+tags:
+  - "open-source"
+  - "enterprise"
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/potpie.ai.ico"
+markdown: "## Overview\n\nPotpie turns an organization's real engineering workflow into a context graph and runs agents against it within your own VPC, for large engineering teams.\n\n## Links\n\n- Website: <https://potpie.ai/>\n\nListed under Code Assistants, Agent Builders & Frameworks, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

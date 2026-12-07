@@ -1,0 +1,12 @@
+name: "Microsoft Designer"
+description: "An AI graphic design app for creating social media posts, invitations, and marketing materials. It integrates with Microsoft 365."
+source_url: "https://designer.microsoft.com/"
+featured: false
+category:
+  - "graphic-design"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/designer.microsoft.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://designer.microsoft.com/>\r\n\r\nLicense: Proprietary.\n"
+updated_at: "2026-12-07 19:52"

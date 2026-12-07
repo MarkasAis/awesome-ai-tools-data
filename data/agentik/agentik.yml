@@ -1,0 +1,11 @@
+name: "Agentik"
+description: "Tool gateway that connects Claude, ChatGPT, Codex, and Cursor to third-party tools through one MCP connection, with API keys that carry spending limits per hour, per day, in total, and per tool. Proprietary commercial product."
+source_url: "https://www.agentik.cc/"
+featured: false
+category:
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/agentik.cc.ico"
+markdown: "## Overview\r\n\r\nAgentik is a tool gateway that connects Claude, ChatGPT, Codex, and Cursor to third-party tools through one MCP connection. It provides API keys that carry spending limits per hour, per day, in total, and per tool.\r\n\r\n## Features\r\n\r\n- Connects Claude, ChatGPT, Codex, and Cursor to third-party tools\r\n- One MCP connection\r\n- API keys with spending limits per hour, per day, in total, and per tool\r\n\r\n## Pricing Model\r\n\r\nCommercial pricing.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://www.agentik.cc\n"
+updated_at: "2026-12-07 19:52"

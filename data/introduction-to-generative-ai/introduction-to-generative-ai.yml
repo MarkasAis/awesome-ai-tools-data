@@ -1,0 +1,12 @@
+name: "Introduction to Generative AI"
+description: "A short beginner course from Google that covers what generative AI is, what it is used for, how it compares with older machine learning, and Google's tools for building apps."
+source_url: "https://www.skills.google/course_templates/536"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/skills.google.ico"
+markdown: "## Overview\n\nA short beginner course from Google that covers what generative AI is, what it is used for, how it compares with older machine learning, and Google's tools for building apps.\n\n## Links\n\n- Website: <https://www.skills.google/course_templates/536>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

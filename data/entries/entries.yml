@@ -1,0 +1,12 @@
+name: "Entries"
+description: "Entries is a journaling app where AI reads what you write and responds, pointing out patterns and asking questions that help you reconsider your thoughts and feelings."
+source_url: "https://myentries.ai/"
+featured: false
+category:
+  - "mental-health"
+  - "note-taking"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/myentries.ai.ico"
+markdown: "## Overview\n\nEntries is a journaling app where AI reads what you write and responds, pointing out patterns and asking questions that help you reconsider your thoughts and feelings.\n\n## Links\n\n- Website: <https://myentries.ai/>\n\nListed under Mental Health & Wellbeing, Notes.\n"
+updated_at: "2026-12-07 19:52"

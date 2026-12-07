@@ -1,0 +1,14 @@
+name: "ManualMode"
+description: "ManualMode keeps developers who rely on AI sharp by offering browser exercises and small tasks from their own repository to build skill at reading code, debugging and testing. There is a free tier."
+source_url: "https://manualmode.dev/"
+featured: false
+category:
+  - "learning-assistants"
+  - "developer-tools"
+tags:
+  - "free-plan"
+  - "api"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/manualmode.dev.ico"
+markdown: "## Overview\n\nManualMode keeps developers who rely on AI sharp by offering browser exercises and small tasks from their own repository to build skill at reading code, debugging and testing. There is a free tier.\n\n## Links\n\n- Website: <https://manualmode.dev/>\n\nListed under Learning Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

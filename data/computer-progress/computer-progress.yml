@@ -1,0 +1,11 @@
+name: "Computer Progress"
+description: "A web platform for tracking AI and computing progress, providing metrics on AI development and environmental impact."
+source_url: "https://www.computerprogress.com/"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/computerprogress.com.ico"
+markdown: "## Overview\r\n\r\nComputer Progress is a web platform for tracking AI and computing progress.\r\n\r\n## Features\r\n\r\n- AI progress tracking\r\n- Computing metrics\r\n- Development monitoring\r\n\r\n## Pricing\r\n\r\nPricing information not available.\n"
+updated_at: "2026-12-07 19:52"

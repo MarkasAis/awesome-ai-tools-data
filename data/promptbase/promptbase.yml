@@ -1,0 +1,11 @@
+name: "PromptBase"
+description: "PromptBase is a marketplace where you buy prompts for image and text models from other creators, or sell your own."
+source_url: "https://promptbase.com/"
+featured: false
+category:
+  - "prompt-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/promptbase.com.ico"
+markdown: "## Overview\n\nPromptBase is a marketplace where you buy prompts for image and text models from other creators, or sell your own.\n\n## Links\n\n- Website: <https://promptbase.com/>\n\nListed under Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

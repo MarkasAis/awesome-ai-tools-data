@@ -1,0 +1,12 @@
+name: "Kuraplan"
+description: "An assistant for teachers that quickly drafts worksheets, unit plans, lesson plans and classroom images matched to a curriculum."
+source_url: "https://kuraplan.com/"
+featured: false
+category:
+  - "learning-assistants"
+  - "courses-tutorials"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/kuraplan.com.ico"
+markdown: "## Overview\n\nAn assistant for teachers that quickly drafts worksheets, unit plans, lesson plans and classroom images matched to a curriculum.\n\n## Links\n\n- Website: <https://kuraplan.com/>\n\nListed under Learning Assistants, Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

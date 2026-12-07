@@ -1,0 +1,14 @@
+name: "Ilus AI"
+description: "Ilus AI generates illustrations in a consistent brand style, using a premade style or one you train, and exports them as SVG or PNG."
+source_url: "https://ilus.ai/"
+featured: false
+category:
+  - "illustration"
+  - "graphic-design"
+  - "text-to-image"
+tags:
+  - "free-trial"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/ilus.ai.ico"
+markdown: "## Overview\n\nIlus AI generates illustrations in a consistent brand style, using a premade style or one you train, and exports them as SVG or PNG.\n\n## Links\n\n- Website: <https://ilus.ai/>\n\nListed under Illustration Generators, Graphic Design, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

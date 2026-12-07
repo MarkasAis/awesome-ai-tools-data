@@ -1,0 +1,13 @@
+name: "Anuma"
+description: "Anuma Nearby learns your interests and suggests people close by who you might get along with, so meeting face to face is easy."
+source_url: "https://anuma.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "fun-tools"
+tags:
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/anuma.ai.ico"
+markdown: "## Overview\n\nAnuma Nearby learns your interests and suggests people close by who you might get along with, so meeting face to face is easy.\n\n## Links\n\n- Website: <https://anuma.ai/>\n\nListed under AI Chatbots, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "FlexClip"
+description: "FlexClip is an online video editor and maker using editable templates, editing tools and AI so beginners can produce videos quickly."
+source_url: "https://flexclip.com/"
+featured: false
+category:
+  - "video-editors"
+  - "video-generators"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/flexclip.com.ico"
+markdown: "## Overview\n\nFlexClip is an online video editor and maker using editable templates, editing tools and AI so beginners can produce videos quickly.\n\n## Links\n\n- Website: <https://flexclip.com/>\n\nListed under AI Video Editors, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

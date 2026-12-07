@@ -1,0 +1,12 @@
+name: "txtai"
+description: "Open-source embeddings database for semantic search, workflows, and AI applications with vector storage and retrieval capabilities."
+source_url: "https://github.com/neuml/txtai"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nAll-in-one open-source embeddings database for semantic search, LLM orchestration, and language model workflows.\r\n\r\n## Features\r\n\r\n- Semantic search and similarity\r\n- Workflows for RAG and agentic systems\r\n- REST API and Python/SQL APIs\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

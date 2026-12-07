@@ -1,0 +1,13 @@
+name: "Kliv"
+description: "Kliv is an agentic platform that builds hosted web apps from a chat, with a database, sign-in, payments, agents and email built in. Apps are rehearsed in a sandbox before launch."
+source_url: "https://kliv.dev/"
+featured: false
+category:
+  - "app-builders"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/kliv.dev.ico"
+markdown: "## Overview\n\nKliv is an agentic platform that builds hosted web apps from a chat, with a database, sign-in, payments, agents and email built in. Apps are rehearsed in a sandbox before launch.\n\n## Links\n\n- Website: <https://kliv.dev/>\n\nListed under AI App Builders, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

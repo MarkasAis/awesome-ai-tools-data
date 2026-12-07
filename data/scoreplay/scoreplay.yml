@@ -1,0 +1,13 @@
+name: "ScorePlay"
+description: "ScorePlay manages digital and media assets for sports and broadcasting organizations, using AI to tag content and automate production workflows."
+source_url: "https://scoreplay.io/"
+featured: false
+category:
+  - "image-recognition"
+  - "document-assistants"
+  - "workflow-automation"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/scoreplay.io.ico"
+markdown: "## Overview\n\nScorePlay manages digital and media assets for sports and broadcasting organizations, using AI to tag content and automate production workflows.\n\n## Links\n\n- Website: <https://scoreplay.io/>\n\nListed under Image Recognition & Vision, Document Assistants, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

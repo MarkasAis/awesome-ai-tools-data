@@ -1,0 +1,12 @@
+name: "LobeChat"
+description: "Multi-model agent workspace with knowledge bases, plugins, and"
+source_url: "https://github.com/lobehub/lobehub"
+featured: false
+category:
+  - "agent-builders"
+tags:
+  - "self-hosted"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nLobeChat is a multi-model agent workspace with knowledge bases, plugins, and flexible deployment options.\r\n\r\n## Features\r\n\r\n- Multi-model AI support\r\n- Knowledge base integration\r\n- Plugin system\r\n- Agent workspace\r\n\r\n## Deployment\r\n\r\n- Self-hosted\r\n- Vendor-hosted\r\n- One-click deployment\r\n- Docker deployment\r\n\r\n## License\r\n\r\nLobeHub Community License (source-available)\n"
+updated_at: "2026-12-07 19:52"

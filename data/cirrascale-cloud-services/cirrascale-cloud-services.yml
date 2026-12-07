@@ -1,0 +1,13 @@
+name: "Cirrascale Cloud Services"
+description: "Cirrascale rents private cloud infrastructure for AI training and inference on NVIDIA, AMD and Qualcomm hardware, with fast networking, managed services and no egress charges."
+source_url: "https://cirrascale.com/"
+featured: false
+category:
+  - "gpu-cloud"
+  - "devops-cloud"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cirrascale.com.ico"
+markdown: "## Overview\n\nCirrascale rents private cloud infrastructure for AI training and inference on NVIDIA, AMD and Qualcomm hardware, with fast networking, managed services and no egress charges.\n\n## Links\n\n- Website: <https://cirrascale.com/>\n\nListed under GPU Cloud, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

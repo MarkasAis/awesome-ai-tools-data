@@ -1,0 +1,12 @@
+name: "Unblocked"
+description: "Unblocked collects context from code, chats, tickets, documentation and production systems so AI agents can finish their work correctly."
+source_url: "https://getunblocked.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "knowledge-management"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/getunblocked.com.ico"
+markdown: "## Overview\n\nUnblocked collects context from code, chats, tickets, documentation and production systems so AI agents can finish their work correctly.\n\n## Links\n\n- Website: <https://getunblocked.com/>\n\nListed under Code Assistants, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

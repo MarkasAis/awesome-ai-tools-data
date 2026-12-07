@@ -1,0 +1,14 @@
+name: "AutoPod"
+description: "AutoPod bundles plug-ins for Adobe Premiere Pro aimed at video podcast editors, handling multi-camera cuts automatically, making social clips and trimming quiet stretches."
+source_url: "https://autopod.fm/"
+featured: false
+category:
+  - "video-editors"
+  - "podcast-tools"
+  - "short-clips"
+tags:
+  - "plugin"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/autopod.fm.ico"
+markdown: "## Overview\n\nAutoPod bundles plug-ins for Adobe Premiere Pro aimed at video podcast editors, handling multi-camera cuts automatically, making social clips and trimming quiet stretches.\n\n## Links\n\n- Website: <https://autopod.fm/>\n\nListed under AI Video Editors, Podcast Tools, Short Clips & Repurposing.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "X Twitter Scraper"
+description: "An API, MCP server and agent skill for X: search tweets, look up users, export followers, download media and trigger webhooks."
+source_url: "https://github.com/Xquik-dev/x-twitter-scraper"
+featured: false
+category:
+  - "web-scraping"
+  - "social-media"
+tags:
+  - "open-source"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAn API, MCP server and agent skill for X: search tweets, look up users, export followers, download media and trigger webhooks.\n\n## Links\n\n- Repository: <https://github.com/Xquik-dev/x-twitter-scraper>\n\nLicense: MIT.\n\nListed under Web Scraping & Data Extraction, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

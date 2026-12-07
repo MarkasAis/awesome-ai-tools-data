@@ -1,0 +1,14 @@
+name: "Deciphr AI"
+description: "Deciphr turns podcast episodes into transcripts, summaries, show notes and short audio and video reels, and offers a free way to start."
+source_url: "https://deciphr.ai/"
+featured: false
+category:
+  - "podcast-tools"
+  - "transcription"
+  - "summarizers"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/deciphr.ai.ico"
+markdown: "## Overview\n\nDeciphr turns podcast episodes into transcripts, summaries, show notes and short audio and video reels, and offers a free way to start.\n\n## Links\n\n- Website: <https://deciphr.ai/>\n\nListed under Podcast Tools, Transcription, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

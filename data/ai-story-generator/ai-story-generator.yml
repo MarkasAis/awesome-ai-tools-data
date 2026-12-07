@@ -1,0 +1,13 @@
+name: "AI Story Generator"
+description: "AI Story Generator is a free web tool that composes short stories with inventive plots, including random ones, whenever you ask."
+source_url: "https://www.aistorygenerator.org/"
+featured: false
+category:
+  - "creative-writing"
+  - "content-generators"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/aistorygenerator.org.ico"
+markdown: "## Overview\n\nAI Story Generator is a free web tool that composes short stories with inventive plots, including random ones, whenever you ask.\n\n## Links\n\n- Website: <https://www.aistorygenerator.org/>\n\nListed under Story & Book Writing, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

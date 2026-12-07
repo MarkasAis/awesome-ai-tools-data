@@ -1,0 +1,12 @@
+name: "Sauce Labs"
+description: "Sauce Labs runs automated tests on emulators, browsers and physical devices, and its AURA agent writes, runs and repairs them."
+source_url: "https://saucelabs.com/"
+featured: false
+category:
+  - "testing-qa"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/saucelabs.com.ico"
+markdown: "## Overview\n\nSauce Labs runs automated tests on emulators, browsers and physical devices, and its AURA agent writes, runs and repairs them.\n\n## Links\n\n- Website: <https://saucelabs.com/>\n\nListed under Testing & QA, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

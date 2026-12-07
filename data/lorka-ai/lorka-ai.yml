@@ -1,0 +1,12 @@
+name: "Lorka AI"
+description: "Lorka AI gathers several chat models such as GPT, Gemini and DeepSeek under one subscription, for writing, research and image work."
+source_url: "https://lorka.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "research-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/lorka.ai.ico"
+markdown: "## Overview\n\nLorka AI gathers several chat models such as GPT, Gemini and DeepSeek under one subscription, for writing, research and image work.\n\n## Links\n\n- Website: <https://lorka.ai/>\n\nListed under AI Chatbots, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

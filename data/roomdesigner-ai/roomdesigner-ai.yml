@@ -1,0 +1,12 @@
+name: "RoomDesigner.AI"
+description: "RoomDesigner.AI redesigns a room from a photo, showing instant interior design ideas and virtual staging in high definition."
+source_url: "https://roomdesigner.ai/"
+featured: false
+category:
+  - "interior-architecture"
+  - "image-to-image"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/roomdesigner.ai.ico"
+markdown: "## Overview\n\nRoomDesigner.AI redesigns a room from a photo, showing instant interior design ideas and virtual staging in high definition.\n\n## Links\n\n- Website: <https://roomdesigner.ai/>\n\nListed under Interior & Architecture, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

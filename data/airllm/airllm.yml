@@ -1,0 +1,14 @@
+name: "AirLLM"
+description: "AirLLM runs very large language models on small hardware, claiming inference of a 2.8-trillion-parameter model on a single 4GB GPU."
+source_url: "https://github.com/lyogavin/airllm"
+featured: false
+category:
+  - "local-ai"
+  - "model-apis-hosting"
+tags:
+  - "open-source"
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAirLLM runs very large language models on small hardware, claiming inference of a 2.8-trillion-parameter model on a single 4GB GPU.\n\n## Links\n\n- Repository: <https://github.com/lyogavin/airllm>\n\nLicense: Apache-2.0.\n\nListed under Local AI, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

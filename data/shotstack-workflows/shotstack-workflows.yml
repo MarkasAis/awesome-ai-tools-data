@@ -1,0 +1,13 @@
+name: "Shotstack Workflows"
+description: "Shotstack Workflows is a visual builder with no code needed for automating the production of video and imagery, mixing generative AI with other companies' media and marketing tools."
+source_url: "https://shotstack.io/product/workflows"
+featured: false
+category:
+  - "workflow-automation"
+  - "video-generators"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/shotstack.io.ico"
+markdown: "## Overview\n\nShotstack Workflows is a visual builder with no code needed for automating the production of video and imagery, mixing generative AI with other companies' media and marketing tools.\n\n## Links\n\n- Website: <https://shotstack.io/product/workflows>\n\nListed under Workflow Automation, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

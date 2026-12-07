@@ -1,0 +1,12 @@
+name: "SolSigs ProofGuard"
+description: "Post-payment trust and refund-evidence layer for AI agents using x402 endpoints. The /proofguard/evaluate endpoint returns decision flags, receipt fields, trust scoring, and evidence links for Solana x402 calls. Settles at $0.003 USDC on Solana."
+source_url: "https://solsigs.com/proofguard"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/solsigs.com.ico"
+markdown: "## Overview\r\n\r\nSolSigs ProofGuard is a post-payment trust and refund-evidence layer for AI agents using x402 endpoints on Solana.\r\n\r\n## Features\r\n\r\n- /proofguard/evaluate returns decision flags, receipt fields, trust scoring, and evidence links\r\n- Designed for Solana x402 calls\r\n- Post-payment trust layer\r\n- Refund evidence collection\r\n\r\n## Pricing\r\n\r\n- $0.003 USDC per call on Solana\r\n\r\n## Deployment\r\n\r\nCloud-hosted, settlement via Solana mainnet via x402 payment rail.\n"
+updated_at: "2026-12-07 19:52"

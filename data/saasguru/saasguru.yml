@@ -1,0 +1,12 @@
+name: "saasguru"
+description: "A learning platform for Salesforce and cloud careers offering tailored courses, certification prep and AI-supported study tools."
+source_url: "https://saasguru.co/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/saasguru.co.ico"
+markdown: "## Overview\n\nA learning platform for Salesforce and cloud careers offering tailored courses, certification prep and AI-supported study tools.\n\n## Links\n\n- Website: <https://saasguru.co/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "ESP32 iPhone Agent"
+description: "This hardware setup lets an AI model operate a real iPhone, using a cheap ESP32 board for screen viewing over AirPlay and USB keyboard-style input, with no jailbreak."
+source_url: "https://github.com/onehumanbeing/esp32-iphone-agent"
+featured: false
+category:
+  - "ai-devices-robots"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThis hardware setup lets an AI model operate a real iPhone, using a cheap ESP32 board for screen viewing over AirPlay and USB keyboard-style input, with no jailbreak.\n\n## Links\n\n- Repository: <https://github.com/onehumanbeing/esp32-iphone-agent>\n\nLicense: MIT.\n\nListed under AI Devices & Robots, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

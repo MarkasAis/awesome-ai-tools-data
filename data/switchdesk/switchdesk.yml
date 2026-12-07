@@ -1,0 +1,15 @@
+name: "Switchdesk"
+description: "Switchdesk launches Cursor, Gemini, Copilot, Codex and Claude Code from a desktop editor through each tool's own CLI, signed in with your existing plans and keys. It is free and open source."
+source_url: "https://switchdesk.dev/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/switchdesk.dev.ico"
+markdown: "## Overview\n\nSwitchdesk launches Cursor, Gemini, Copilot, Codex and Claude Code from a desktop editor through each tool's own CLI, signed in with your existing plans and keys. It is free and open source.\n\n## Links\n\n- Website: <https://switchdesk.dev/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

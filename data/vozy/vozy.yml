@@ -1,0 +1,13 @@
+name: "Vozy"
+description: "Vozy offers conversational AI agents for voice and chat that large consumer-facing companies use for collections, customer service and lead qualification."
+source_url: "https://www.vozy.ai/es"
+featured: false
+category:
+  - "customer-support"
+  - "voice-assistants"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/vozy.ai.ico"
+markdown: "## Overview\n\nVozy offers conversational AI agents for voice and chat that large consumer-facing companies use for collections, customer service and lead qualification.\n\n## Links\n\n- Website: <https://www.vozy.ai/es>\n\nListed under Customer Support, Voice Assistants & Voice Agents.\n"
+updated_at: "2026-12-07 19:52"

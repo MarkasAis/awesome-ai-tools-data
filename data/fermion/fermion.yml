@@ -1,0 +1,13 @@
+name: "Fermion"
+description: "A white-label platform for ed-tech businesses that combines live classes, coding labs and proctored exams, going beyond a typical learning management system."
+source_url: "https://fermion.app/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags:
+  - "enterprise"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/fermion.app.ico"
+markdown: "## Overview\n\nA white-label platform for ed-tech businesses that combines live classes, coding labs and proctored exams, going beyond a typical learning management system.\n\n## Links\n\n- Website: <https://fermion.app/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Devin"
+description: "Autonomous AI software engineer that runs end-to-end issue-to-PR loops with minimal human guidance. Designed for long-horizon tasks where users check in periodically rather than driving every step."
+source_url: "https://devin.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "agent-builders"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/devin.ai.ico"
+markdown: "## Overview\r\n\r\nDevin is an autonomous AI coding agent from Cognition AI that handles long-horizon tasks: browsing codebases, implementing features, running tests, iterating, and keeping going with minimal supervision. It trades tight steering for persistence.\r\n\r\n## Use Cases\r\n\r\n- End-to-end issue to PR workflows\r\n- Larger feature implementations\r\n- Background development tasks\r\n- Long-horizon agentic work\r\n\r\n## Features\r\n\r\n- Autonomous exploration and implementation\r\n- Integrated test execution\r\n- Persistent loops across multiple steps\r\n- Periodic checkpoint and review\r\n- Hands-off delegation mode\r\n\r\n## Strengths\r\n\r\n- Reduces constant back-and-forth coding\r\n- Handles larger tasks with occasional supervision\r\n- Built-in persistence and iteration\r\n- Great for delegation over pair-programming\r\n\r\n## Weaknesses\r\n\r\n- Requires checkpoint reviews to prevent big diffs\r\n- Can accumulate cleanup debt without supervision\r\n- Not ideal for tasks requiring tight real-time control\r\n- Better suited for longer, batched work sessions\n"
+updated_at: "2026-12-07 19:52"

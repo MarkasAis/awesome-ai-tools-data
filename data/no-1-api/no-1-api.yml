@@ -1,0 +1,12 @@
+name: "No.1-API"
+description: "A China/Asia AI API relay station operating as an aggregator type platform. Offers one-stop aggregation and relay services with Alipay and WeChat payment. Active status verified as of 2026-05-26."
+source_url: "https://api.rcouyi.com/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/api.rcouyi.com.ico"
+markdown: "## Overview\r\n\r\nNo.1-API is an aggregator-type AI API relay station serving the China/Asia region. It provides one-stop aggregation and relay platform services for multiple LLM providers.\r\n\r\n## Features\r\n\r\n- Aggregator-type relay station\r\n- One-stop aggregation and relay platform\r\n- Alipay and WeChat payment support\r\n- Active status verified as of 2026-05-26\r\n\r\n## Pricing\r\n\r\nPaid service with local payment methods (Alipay/WeChat). Prices change frequently; verify on-site.\r\n\r\n## Deployment\r\n\r\nCloud-hosted relay service.\n"
+updated_at: "2026-12-07 19:52"

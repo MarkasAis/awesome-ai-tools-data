@@ -1,0 +1,13 @@
+name: "Figr"
+description: "Figr is an AI agent for product design teams. It learns an existing product and its design system, then produces UX flows and screens ready to use in Figma."
+source_url: "https://figr.design/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "design-assistants"
+tags:
+  - "plugin"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/figr.design.ico"
+markdown: "## Overview\n\nFigr is an AI agent for product design teams. It learns an existing product and its design system, then produces UX flows and screens ready to use in Figma.\n\n## Links\n\n- Website: <https://figr.design/>\n\nListed under UI & UX Design, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

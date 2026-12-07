@@ -1,0 +1,14 @@
+name: "Zaro"
+description: "Zaro builds a single, traceable account of how a business runs, kept current by the work itself, and unites knowledge, agents and custom apps on a platform the company owns."
+source_url: "https://zaro.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "agent-builders"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/zaro.ai.ico"
+markdown: "## Overview\n\nZaro builds a single, traceable account of how a business runs, kept current by the work itself, and unites knowledge, agents and custom apps on a platform the company owns.\n\n## Links\n\n- Website: <https://zaro.ai/>\n\nListed under Knowledge Bases, Agent Builders & Frameworks, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

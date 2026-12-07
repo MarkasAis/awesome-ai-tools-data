@@ -1,0 +1,12 @@
+name: "Addy AI"
+description: "Addy AI speeds up mortgage origination by handling borrower messages, reviewing documents and preparing loan files, so lenders close in hours rather than weeks."
+source_url: "https://addy.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "crm"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/addy.com.ico"
+markdown: "## Overview\n\nAddy AI speeds up mortgage origination by handling borrower messages, reviewing documents and preparing loan files, so lenders close in hours rather than weeks.\n\n## Links\n\n- Website: <https://addy.com/>\n\nListed under Document Extraction, CRM.\n"
+updated_at: "2026-12-07 19:52"

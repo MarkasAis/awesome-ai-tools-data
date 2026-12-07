@@ -1,0 +1,14 @@
+name: "UnleashX"
+description: "UnleashX lets enterprises hire ready-made AI specialists or assemble their own, wired into company systems with operating rules that keep people in charge."
+source_url: "https://unleashx.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "customer-support"
+  - "sales-assistants"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/unleashx.ai.ico"
+markdown: "## Overview\n\nUnleashX lets enterprises hire ready-made AI specialists or assemble their own, wired into company systems with operating rules that keep people in charge.\n\n## Links\n\n- Website: <https://unleashx.ai/>\n\nListed under Agent Builders & Frameworks, Customer Support, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Clicks Protocol"
+description: "Autonomous yield layer for AI agents on Base. Auto-splits USDC"
+source_url: "https://clicksprotocol.xyz/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/clicksprotocol.xyz.ico"
+markdown: "## Overview\r\n\r\nClicks Protocol is an autonomous yield layer for AI agents on Base blockchain.\r\n\r\n## Features\r\n\r\n- Auto-splits USDC deposits 80/20: 80% liquid, 20% earning\r\n- Yield via Morpho (~13% APY) or Aave V3\r\n- No lockup\r\n- 2% fee on yield only\r\n- SDK available\r\n- MCP Server (9 tools)\r\n- HTTP API\r\n\r\n## Pricing\r\n\r\n2% fee on yield only.\r\n\r\n## Integrations\r\n\r\n- GitHub: https://github.com/clicks-protocol/clicks-protocol\r\n- npm SDK: https://www.npmjs.com/package/@clicks-protocol/sdk\r\n- MCP Server: https://www.npmjs.com/package/@clicks-protocol/mcp-server\r\n- x402 payment protocol on Base (eip155:8453)\n"
+updated_at: "2026-12-07 19:52"

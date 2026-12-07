@@ -1,0 +1,11 @@
+name: "Endee"
+description: "High-performance vector database designed to handle up to 1B vectors on a single node with optimized indexing and execution. Also available as a managed cloud service."
+source_url: "https://endee.io/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/endee.io.ico"
+markdown: "## Overview\r\n\r\nEndee is a high-performance vector database capable of managing up to 1 billion vectors on a single node.\r\n\r\n## Features\r\n\r\n- Optimized indexing and execution engine for superior performance\r\n- Self-hosted and cloud deployment options\r\n\r\n## Pricing\r\n\r\nPricing details available on the official website.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Ladder"
+description: "Ladder is a free macOS app for supervising coding agents over many repositories at once, showing approvals, git worktrees and subscription limits together in one view."
+source_url: "https://itsladder.dev/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/itsladder.dev.ico"
+markdown: "## Overview\n\nLadder is a free macOS app for supervising coding agents over many repositories at once, showing approvals, git worktrees and subscription limits together in one view.\n\n## Links\n\n- Website: <https://itsladder.dev/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

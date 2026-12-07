@@ -1,0 +1,12 @@
+name: "Lumen5"
+description: "Lumen5 makes branded videos from written material such as posts, articles and files, for marketing, internal communications and training."
+source_url: "https://lumen5.com/"
+featured: false
+category:
+  - "text-to-video"
+  - "video-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/lumen5.com.ico"
+markdown: "## Overview\n\nLumen5 makes branded videos from written material such as posts, articles and files, for marketing, internal communications and training.\n\n## Links\n\n- Website: <https://lumen5.com/>\n\nListed under Text to Video, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

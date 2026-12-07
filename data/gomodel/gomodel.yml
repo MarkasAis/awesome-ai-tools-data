@@ -1,0 +1,12 @@
+name: "GoModel"
+description: "Lightweight gateway with OpenAI-compatible and Anthropic-compatible APIs across providers, response caching, spend tracking, and a dashboard for adding providers. Open source under MIT, implemented in Go."
+source_url: "https://github.com/ENTERPILOT/GoModel"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nGoModel is a lightweight gateway with OpenAI-compatible and Anthropic-compatible APIs across providers. It includes response caching, spend tracking, and a dashboard for adding providers.\r\n\r\n## Features\r\n\r\n- OpenAI-compatible API\r\n- Anthropic-compatible API\r\n- Response caching\r\n- Spend tracking\r\n- Dashboard for adding providers\r\n\r\n## License\r\n\r\nMIT\r\n\r\n## Implementation Language\r\n\r\nGo\r\n\r\n## Repository\r\n\r\nhttps://github.com/ENTERPILOT/GoModel\n"
+updated_at: "2026-12-07 19:52"

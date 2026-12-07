@@ -1,0 +1,14 @@
+name: "Aevral"
+description: "Aevral is a GitHub App that inspects pull requests for security weaknesses like access control, injection, XSS and SSRF, explaining each in plain words through inline comments with suggested fixes."
+source_url: "https://aevral.com/"
+featured: false
+category:
+  - "ai-security"
+  - "code-review"
+tags:
+  - "free-plan"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/aevral.com.ico"
+markdown: "## Overview\n\nAevral is a GitHub App that inspects pull requests for security weaknesses like access control, injection, XSS and SSRF, explaining each in plain words through inline comments with suggested fixes.\n\n## Links\n\n- Website: <https://aevral.com/>\n\nListed under AI Security, Code Review.\n"
+updated_at: "2026-12-07 19:52"

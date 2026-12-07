@@ -1,0 +1,15 @@
+name: "Trophy"
+description: "Trophy is the gamification layer for consumer apps. Use pre-built APIs and open-source UI components to ship achievements, streaks, points, leaderboards and more. Free for up to 1,000 monthly active users."
+source_url: "https://trophy.so/"
+featured: false
+category:
+  - "crm"
+  - "marketing-content"
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/trophy.so.ico"
+markdown: "## Overview\r\n\r\nTrophy is a gamification layer for consumer apps.\r\n\r\n## Features\r\n\r\n- Pre-built APIs for gamification\r\n- Open-source UI components\r\n- Achievements, streaks, points, leaderboards\r\n- Free for up to 1,000 monthly active users\r\n\r\n## Pricing\r\n\r\nFree for up to 1,000 monthly active users.\n"
+updated_at: "2026-12-07 19:52"

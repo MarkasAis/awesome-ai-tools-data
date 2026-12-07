@@ -1,0 +1,14 @@
+name: "Archcore"
+description: "Archcore stores specs, decision records, rules and plans inside Git, then hands them to Cursor, Codex, Copilot and Claude Code via a CLI and an MCP server."
+source_url: "https://github.com/archcore-ai/archcore"
+featured: false
+category:
+  - "developer-tools"
+  - "knowledge-management"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nArchcore stores specs, decision records, rules and plans inside Git, then hands them to Cursor, Codex, Copilot and Claude Code via a CLI and an MCP server.\n\n## Links\n\n- Repository: <https://github.com/archcore-ai/archcore>\n\nLicense: Apache-2.0.\n\nListed under Developer Tools, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

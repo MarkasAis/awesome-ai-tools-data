@@ -1,0 +1,14 @@
+name: "DeepSource"
+description: "DeepSource continuously analyzes source code changes, finding and fixing issues categorized under security, performance, anti-patterns, bug-risks, documentation, and style. Native integration with GitHub, GitLab, and Bitbucket."
+source_url: "https://deepsource.com/"
+featured: false
+category:
+  - "code-review"
+  - "developer-tools"
+  - "devops-cloud"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/deepsource.com.ico"
+markdown: "## Overview\r\n\r\nDeepSource continuously analyzes source code changes to find and fix issues across security, performance, anti-patterns, bug-risks, documentation, and style categories.\r\n\r\n## Features\r\n\r\n- Continuous source code analysis\r\n- Issue detection and fixing\r\n- Categories: security, performance, anti-patterns, bug-risks, documentation, style\r\n- Native integration with GitHub, GitLab, and Bitbucket\r\n- Automated code review\r\n\r\n## Pricing\r\n\r\nFree tier available.\n"
+updated_at: "2026-12-07 19:52"

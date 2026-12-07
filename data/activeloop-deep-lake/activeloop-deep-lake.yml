@@ -1,0 +1,13 @@
+name: "Activeloop Deep Lake"
+description: "Multi-modal tensor DB for vectors/images/texts/videos with hybrid embedding + metadata/tensor search. Supports multimodal RAG datasets with versioning. Data lake scale vs pure vector stores like Qdrant."
+source_url: "https://www.activeloop.ai/"
+featured: false
+category:
+  - "developer-tools"
+  - "web-scraping"
+  - "vector-databases"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/activeloop.ai.ico"
+markdown: "## Overview\r\n\r\nDeep Lake is Activeloop's open-source database designed for complex, unstructured data. It combines the benefits of a traditional data lake with modern vector database capabilities and tensor storage.\r\n\r\n## Hybrid Capabilities\r\n\r\n- Embeddings search + metadata/tensor filtering.\r\n\r\n## Features\r\n\r\n- **Multi-Modal Tensor Storage**: Images, audio, video, annotations, tables stored as tensors\r\n- **Columnar Storage**: Chunked compressed arrays for rapid streaming\r\n- **Time Travel**: Git-like versioning - see changes, roll back, branch off\r\n- **ACID Transactions**: Full transactional support\r\n- **Terabyte Visualization**: Visualize massive datasets\r\n- **Multi-Cloud Support**: S3, Azure, GCP, local, or Activeloop cloud\r\n- **ML Framework Integration**: Built-in dataloaders for PyTorch and TensorFlow\r\n- **Hybrid Search**: Embeddings and metadata search\r\n\r\n## Managed Tensor Database (2026)\r\n\r\nServerless managed service that eliminates self-hosting complexity and substantially lowers costs. Specify `runtime = {\"tensor_db\": True}` when creating Vector Store.\r\n\r\n## Use Cases\r\n\r\n- Multimodal RAG data pipelines.\r\n- Deep learning with multimodal data\r\n- Computer vision applications\r\n- Audio/video processing\r\n- Scientific data management\r\n- Large-scale ML training pipelines\r\n- Versioned dataset management\r\n\r\n## Comparisons vs Pure Vector DBs (e.g., Qdrant)\r\n\r\nData lake for multimodal vs vector index.\r\n\r\n## Integration\r\n\r\nWorks with LangChain, LlamaIndex, and major ML frameworks. Compatible with any S3-compatible storage including MinIO.\r\n\r\n## Pricing\r\n\r\nOpen-source for self-hosting. Managed Tensor Database offers serverless pricing with usage-based costs.\n"
+updated_at: "2026-12-07 19:52"

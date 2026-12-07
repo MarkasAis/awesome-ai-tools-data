@@ -1,0 +1,13 @@
+name: "DeepSeek-V4"
+description: "A Hugging Face collection from deepseek-ai grouping the DeepSeek-V4 models, published openly for download."
+source_url: "https://huggingface.co/collections/deepseek-ai/deepseek-v4"
+featured: false
+category:
+  - "open-source-models"
+  - "llms"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nA Hugging Face collection from deepseek-ai grouping the DeepSeek-V4 models, published openly for download.\n\n## Links\n\n- Website: <https://huggingface.co/collections/deepseek-ai/deepseek-v4>\n\nListed under Open-Source Models, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

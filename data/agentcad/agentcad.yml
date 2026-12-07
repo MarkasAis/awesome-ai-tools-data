@@ -1,0 +1,14 @@
+name: "AgentCAD"
+description: "AgentCAD is an MCP server and command-line tool, open source, that lets coding agents produce real CAD designs using build123d by default, with version diffs, validation, previews and STEP, STL or GLB export."
+source_url: "https://agentcad.dev/"
+featured: false
+category:
+  - "developer-tools"
+  - "3d-generators"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/agentcad.dev.ico"
+markdown: "## Overview\n\nAgentCAD is an MCP server and command-line tool, open source, that lets coding agents produce real CAD designs using build123d by default, with version diffs, validation, previews and STEP, STL or GLB export.\n\n## Links\n\n- Website: <https://agentcad.dev/>\n\nListed under Developer Tools, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

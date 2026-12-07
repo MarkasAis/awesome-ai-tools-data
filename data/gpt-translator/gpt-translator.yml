@@ -1,0 +1,13 @@
+name: "GPT Translator"
+description: "Translate documents, emails, subtitles and plain text into over 100 languages quickly, with the original formatting kept."
+source_url: "https://gpttranslator.co/"
+featured: false
+category:
+  - "translation"
+  - "document-assistants"
+tags:
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/gpttranslator.co.ico"
+markdown: "## Overview\n\nTranslate documents, emails, subtitles and plain text into over 100 languages quickly, with the original formatting kept.\n\n## Links\n\n- Website: <https://gpttranslator.co/>\n\nListed under Translation, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

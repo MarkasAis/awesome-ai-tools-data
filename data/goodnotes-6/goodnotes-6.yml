@@ -1,0 +1,13 @@
+name: "Goodnotes 6"
+description: "Goodnotes is a digital notebook for handwriting and typed notes where groups share whiteboards and documents live, with AI built in to aid writing and study."
+source_url: "https://goodnotes.com/"
+featured: false
+category:
+  - "note-taking"
+  - "learning-assistants"
+tags:
+  - "mobile-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/goodnotes.com.ico"
+markdown: "## Overview\n\nGoodnotes is a digital notebook for handwriting and typed notes where groups share whiteboards and documents live, with AI built in to aid writing and study.\n\n## Links\n\n- Website: <https://goodnotes.com/>\n\nListed under Notes, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

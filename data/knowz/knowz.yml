@@ -1,0 +1,14 @@
+name: "Knowz"
+description: "Knowz lets employees search company knowledge with AI, and also helps create, verify and automate that knowledge, with answers grounded in more than 100 connected tools."
+source_url: "https://knowz.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "ai-search-engines"
+  - "team-collaboration"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/knowz.com.ico"
+markdown: "## Overview\n\nKnowz lets employees search company knowledge with AI, and also helps create, verify and automate that knowledge, with answers grounded in more than 100 connected tools.\n\n## Links\n\n- Website: <https://knowz.com/>\n\nListed under Knowledge Bases, AI Search Engines, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

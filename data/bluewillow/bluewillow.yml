@@ -1,0 +1,14 @@
+name: "BlueWillow"
+description: "BlueWillow is an AI art generator, free to use, that converts text prompts into images, offered as a no-cost alternative to Midjourney."
+source_url: "https://bluewillow.ai/"
+featured: false
+category:
+  - "text-to-image"
+  - "image-generators"
+  - "art-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/bluewillow.ai.ico"
+markdown: "## Overview\n\nBlueWillow is an AI art generator, free to use, that converts text prompts into images, offered as a no-cost alternative to Midjourney.\n\n## Links\n\n- Website: <https://bluewillow.ai/>\n\nListed under Text to Image, AI Image Generators, AI Art Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Typewise"
+description: "Typewise is an AI platform for customer experience that settles support requests fully across all channels and in any language, with your team supervising."
+source_url: "https://typewise.app/"
+featured: false
+category:
+  - "customer-support"
+  - "writing-assistants"
+tags:
+  - "multilingual"
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/typewise.app.ico"
+markdown: "## Overview\n\nTypewise is an AI platform for customer experience that settles support requests fully across all channels and in any language, with your team supervising.\n\n## Links\n\n- Website: <https://typewise.app/>\n\nListed under Customer Support, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "AskYourDatabase"
+description: "Ask plain-English questions of your Snowflake, BigQuery, MySQL, PostgreSQL or SQL Server data and get queries, charts and answers back. A chatbot can also be embedded in your own product."
+source_url: "https://askyourdatabase.com/"
+featured: false
+category:
+  - "sql-database"
+  - "data-analysis"
+  - "charts-infographics"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/askyourdatabase.com.ico"
+markdown: "## Overview\n\nAsk plain-English questions of your Snowflake, BigQuery, MySQL, PostgreSQL or SQL Server data and get queries, charts and answers back. A chatbot can also be embedded in your own product.\n\n## Links\n\n- Website: <https://askyourdatabase.com/>\n\nListed under SQL & Database Assistants, Data Analysis & BI, Charts & Infographics.\n"
+updated_at: "2026-12-07 19:52"

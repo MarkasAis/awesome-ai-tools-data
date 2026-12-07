@@ -1,0 +1,13 @@
+name: "Hautech AI"
+description: "Hautech AI gives commerce teams virtual try-on and product photography, turning apparel images into model photos with chosen virtual models and backgrounds."
+source_url: "https://hautech.ai/"
+featured: false
+category:
+  - "fashion-try-on"
+  - "ecommerce"
+  - "background-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/hautech.ai.ico"
+markdown: "## Overview\n\nHautech AI gives commerce teams virtual try-on and product photography, turning apparel images into model photos with chosen virtual models and backgrounds.\n\n## Links\n\n- Website: <https://hautech.ai/>\n\nListed under Fashion & Virtual Try-On, E-commerce, Background Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "NBot"
+description: "NBot lets you set up AI trackers that watch the web for topics you care about, filter out the noise and surface the items worth reading."
+source_url: "https://nbot.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "ai-search-engines"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/nbot.ai.ico"
+markdown: "## Overview\n\nNBot lets you set up AI trackers that watch the web for topics you care about, filter out the noise and surface the items worth reading.\n\n## Links\n\n- Website: <https://nbot.ai/>\n\nListed under Research Tools, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

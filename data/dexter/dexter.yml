@@ -1,0 +1,13 @@
+name: "Dexter"
+description: "Dexter is an autonomous agent that performs deep financial research for analysts and investors."
+source_url: "https://github.com/virattt/dexter"
+featured: false
+category:
+  - "investing-trading"
+  - "research-tools"
+  - "autonomous-agents"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDexter is an autonomous agent that performs deep financial research for analysts and investors.\n\n## Links\n\n- Repository: <https://github.com/virattt/dexter>\n\nListed under Investing & Trading, Research Tools, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

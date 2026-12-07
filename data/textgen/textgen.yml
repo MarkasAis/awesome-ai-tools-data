@@ -1,0 +1,13 @@
+name: "TextGen"
+description: "TextGen is an Obsidian add-on that brings AI text generation into your notes."
+source_url: "https://text-gen.com/"
+featured: false
+category:
+  - "note-taking"
+  - "content-generators"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/text-gen.com.ico"
+markdown: "## Overview\n\nTextGen is an Obsidian add-on that brings AI text generation into your notes.\n\n## Links\n\n- Website: <https://text-gen.com/>\n\nListed under Notes, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

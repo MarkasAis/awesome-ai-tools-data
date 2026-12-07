@@ -1,0 +1,11 @@
+name: "GraphRAG-Bench"
+description: "GraphRAG-Bench benchmarks vector-database-enhanced GraphRAG against vanilla RAG on multi-hop queries across domains, comparing graph and vector retrieval to help choose a hybrid setup."
+source_url: "https://graphrag-bench.github.io/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/graphrag-bench.github.io.ico"
+markdown: "## Overview\r\n\r\nGraphRAG-Bench is a rigorous evaluation framework benchmarking GraphRAG against vanilla RAG across reasoning tasks, multi-hop queries, and domain challenges.\r\n\r\n## Key Features\r\n\r\n- Standardized metrics for graph-enhanced retrieval\r\n- Multi-hop query evaluation\r\n- Domain-specific challenges\r\n- Comparison with traditional vector RAG\r\n\r\n## Use Cases\r\n\r\n- Hybrid retrieval system selection\r\n- GraphRAG vs vector DB performance\r\n- Production RAG optimization\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

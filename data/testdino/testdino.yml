@@ -1,0 +1,12 @@
+name: "TestDino"
+description: "TestDino collects Playwright test results from CI, offering shared debugging views, detection of unreliable tests and analytics for both teams and AI agents."
+source_url: "https://testdino.com/"
+featured: false
+category:
+  - "testing-qa"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/testdino.com.ico"
+markdown: "## Overview\n\nTestDino collects Playwright test results from CI, offering shared debugging views, detection of unreliable tests and analytics for both teams and AI agents.\n\n## Links\n\n- Website: <https://testdino.com/>\n\nListed under Testing & QA, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

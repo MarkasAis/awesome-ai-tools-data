@@ -1,0 +1,11 @@
+name: "NVIDIA cuVS"
+description: "NVIDIA cuVS is a GPU-accelerated approximate nearest neighbor search library using CUDA, with CAGRA, HNSW and IVF-PQ indexes for billion-scale similarity search and real-time recommendations."
+source_url: "https://developer.nvidia.com/topics/ai/generative-ai/cuvs"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/developer.nvidia.com.ico"
+markdown: "## Overview\r\n\r\ncuVS is a GPU-accelerated library for vector search and clustering from NVIDIA RAPIDS. Enables databases to scale up and out for massive-scale vector search workloads, delivering unmatched speed through GPU acceleration.\r\n\r\n## Performance Benefits\r\n\r\n### Index Building\r\n- **12x faster** index building on GPU at 95% recall (vs. CPU)\r\n- Massive speedups for large datasets\r\n- Parallel processing on GPU architecture\r\n\r\n### Query Performance\r\n- **8x lower** search latencies at 95% recall\r\n- Higher throughput at all recall levels\r\n- Better latency characteristics\r\n\r\n## Supported Algorithms\r\n\r\n- **IVF-PQ**: Inverted File with Product Quantization\r\n- **IVF-Flat**: Inverted File with flat vectors\r\n- **CAGRA**: CUDA-Accelerated Graph-based ANN\r\n- **HNSW**: Hierarchical Navigable Small World\r\n- **Brute Force**: Exact search option\r\n\r\n## Pricing\r\n\r\nFree and open-source under Apache 2.0 license.\n"
+updated_at: "2026-12-07 19:52"

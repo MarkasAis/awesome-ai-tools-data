@@ -1,0 +1,12 @@
+name: "AgentBox"
+description: "AgentBox rents a dedicated Mac or PC to your AI agent, set up with network access, persistent files and settings, and remote connection, in the US, Australia or Ireland."
+source_url: "https://agentbox.id/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "agent-builders"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/agentbox.id.ico"
+markdown: "## Overview\n\nAgentBox rents a dedicated Mac or PC to your AI agent, set up with network access, persistent files and settings, and remote connection, in the US, Australia or Ireland.\n\n## Links\n\n- Website: <https://agentbox.id/>\n\nListed under Agent Infrastructure, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

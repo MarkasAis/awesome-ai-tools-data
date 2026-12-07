@@ -1,0 +1,13 @@
+name: "Snazo"
+description: "Snazo takes a YouTube link and returns ten short, captioned vertical clips ready to post on TikTok, Reels and Shorts."
+source_url: "https://snazo.app/"
+featured: false
+category:
+  - "short-clips"
+  - "video-editors"
+  - "youtube-tools"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/snazo.app.ico"
+markdown: "## Overview\n\nSnazo takes a YouTube link and returns ten short, captioned vertical clips ready to post on TikTok, Reels and Shorts.\n\n## Links\n\n- Website: <https://snazo.app/>\n\nListed under Short Clips & Repurposing, AI Video Editors, YouTube Tools.\n"
+updated_at: "2026-12-07 19:52"

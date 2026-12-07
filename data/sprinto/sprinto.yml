@@ -1,0 +1,13 @@
+name: "Sprinto"
+description: "Sprinto automates security compliance work and GRC programs for tech companies that grow quickly and run in the cloud."
+source_url: "https://sprinto.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "ai-governance"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/sprinto.com.ico"
+markdown: "## Overview\n\nSprinto automates security compliance work and GRC programs for tech companies that grow quickly and run in the cloud.\n\n## Links\n\n- Website: <https://sprinto.com/>\n\nListed under Workflow Automation, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

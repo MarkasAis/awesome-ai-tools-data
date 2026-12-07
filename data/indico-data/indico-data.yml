@@ -1,0 +1,13 @@
+name: "Indico Data"
+description: "Indico Data automates underwriting for commercial insurers, preparing submissions, screening risk appetite and routing work so underwriters quote faster."
+source_url: "https://indicodata.ai/"
+featured: false
+category:
+  - "document-extraction"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/indicodata.ai.ico"
+markdown: "## Overview\n\nIndico Data automates underwriting for commercial insurers, preparing submissions, screening risk appetite and routing work so underwriters quote faster.\n\n## Links\n\n- Website: <https://indicodata.ai/>\n\nListed under Document Extraction, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

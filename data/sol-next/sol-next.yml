@@ -1,0 +1,15 @@
+name: "Sol Next"
+description: "Sol Next turns an Android phone into an autonomous agent that handles recurring and one-off jobs across apps, using four virtual background phones, a Rust core and your own model keys."
+source_url: "https://github.com/chongyangzhang92-hub/Sol-Next"
+featured: false
+category:
+  - "personal-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "mobile-app"
+  - "multilingual"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSol Next turns an Android phone into an autonomous agent that handles recurring and one-off jobs across apps, using four virtual background phones, a Rust core and your own model keys.\n\n## Links\n\n- Repository: <https://github.com/chongyangzhang92-hub/Sol-Next>\n\nListed under Personal Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

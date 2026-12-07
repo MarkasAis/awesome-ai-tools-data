@@ -1,0 +1,12 @@
+name: "Sora AI"
+description: "OpenAI's text-to-video generation platform, which makes videos from written prompts; a directory note marks it as discontinued."
+source_url: "https://sora.com/"
+featured: false
+category:
+  - "text-to-video"
+  - "video-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/sora.com.ico"
+markdown: "## Overview\n\nOpenAI's text-to-video generation platform, which makes videos from written prompts; a directory note marks it as discontinued.\n\n## Links\n\n- Website: <https://sora.com/>\n\nListed under Text to Video, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Walrus"
+description: "Walrus is a data platform for AI workloads, designed so data stays portable, protected and verifiable for developers."
+source_url: "https://walrus.xyz/"
+featured: false
+category:
+  - "developer-tools"
+  - "vector-databases"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/walrus.xyz.ico"
+markdown: "## Overview\n\nWalrus is a data platform for AI workloads, designed so data stays portable, protected and verifiable for developers.\n\n## Links\n\n- Website: <https://walrus.xyz/>\n\nListed under Developer Tools, Vector Databases & Search.\n"
+updated_at: "2026-12-07 19:52"

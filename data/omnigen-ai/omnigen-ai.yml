@@ -1,0 +1,14 @@
+name: "OmniGen AI"
+description: "OmniGen AI generates consistent images and video from simple prompts, free online, and can also edit existing pictures with the same model."
+source_url: "https://omnigenai.org/"
+featured: false
+category:
+  - "text-to-image"
+  - "image-to-image"
+  - "video-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/omnigenai.org.ico"
+markdown: "## Overview\n\nOmniGen AI generates consistent images and video from simple prompts, free online, and can also edit existing pictures with the same model.\n\n## Links\n\n- Website: <https://omnigenai.org/>\n\nListed under Text to Image, Image to Image, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

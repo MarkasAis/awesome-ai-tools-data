@@ -1,0 +1,12 @@
+name: "Stanford CoreNLP"
+description: "Stanford CoreNLP is a set of natural language processing tools from Stanford, written in Java, for analyzing text."
+source_url: "https://stanfordnlp.github.io/CoreNLP"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/stanfordnlp.github.io.ico"
+markdown: "## Overview\n\nStanford CoreNLP is a set of natural language processing tools from Stanford, written in Java, for analyzing text.\n\n## Links\n\n- Website: <https://stanfordnlp.github.io/CoreNLP>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "outsourcerer"
+description: "outsourcerer keeps your main coding session as the orchestrator while handing routine work to other harnesses, subscriptions and local models from the terminal, and it keeps track of what each costs."
+source_url: "https://github.com/alexgreensh/outsourcerer"
+featured: false
+category:
+  - "autonomous-agents"
+  - "developer-tools"
+tags:
+  - "cli"
+  - "local"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\noutsourcerer keeps your main coding session as the orchestrator while handing routine work to other harnesses, subscriptions and local models from the terminal, and it keeps track of what each costs.\n\n## Links\n\n- Repository: <https://github.com/alexgreensh/outsourcerer>\n\nListed under Autonomous Agents, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

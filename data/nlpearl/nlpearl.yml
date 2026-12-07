@@ -1,0 +1,15 @@
+name: "NLPearl"
+description: "Describe what you need in plain language and NLPearl sets up a human-like AI call center that handles inbound and outbound calls without code."
+source_url: "https://nlpearl.ai/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+  - "lead-generation"
+tags:
+  - "no-code"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/nlpearl.ai.ico"
+markdown: "## Overview\n\nDescribe what you need in plain language and NLPearl sets up a human-like AI call center that handles inbound and outbound calls without code.\n\n## Links\n\n- Website: <https://nlpearl.ai/>\n\nListed under Voice Assistants & Voice Agents, Customer Support, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Pontia"
+description: "Pontia is an open-source, self-hosted remote control for coding agents such as Claude Code, Codex and Kiro that run on machines you own, encrypted end to end, with access from desktop or phone browsers."
+source_url: "https://github.com/anthod0/pontia"
+featured: false
+category:
+  - "code-assistants"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPontia is an open-source, self-hosted remote control for coding agents such as Claude Code, Codex and Kiro that run on machines you own, encrypted end to end, with access from desktop or phone browsers.\n\n## Links\n\n- Repository: <https://github.com/anthod0/pontia>\n\nLicense: Apache-2.0.\n\nListed under Code Assistants, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Strale"
+description: "Strale is a trust layer for AI agents offering 250+ independently tested business data and compliance capabilities over x402, such as IBAN and VAT validation and sanctions screening, via MCP server and REST API."
+source_url: "https://strale.io/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/strale.io.ico"
+markdown: "## Overview\r\n\r\nStrale is a trust layer for AI agents providing 250+ business data and compliance capabilities via x402 micropayments. It offers quality-scored data with dual-profile reliability tracking and both MCP server and REST API access.\r\n\r\n## Features\r\n\r\n- 250+ independently tested business data and compliance capabilities\r\n- x402 micropayments\r\n- IBAN validation, VAT checks, sanctions screening\r\n- Company data, SSL checks\r\n- MCP server + REST API\r\n- Quality-scored (SQS) with dual-profile reliability tracking\r\n- $0.02–$1.00 USDC\r\n\r\n## Pricing\r\n\r\n- $0.02–$1.00 USDC per capability\r\n\r\n## Deployment\r\n\r\nAPI at api.strale.io\r\n\r\n## Integrations\r\n\r\n- x402 payment protocol\r\n- MCP server\r\n- REST API\r\n- Base mainnet USDC\n"
+updated_at: "2026-12-07 19:52"

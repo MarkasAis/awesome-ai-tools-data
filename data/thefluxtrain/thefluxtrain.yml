@@ -1,0 +1,12 @@
+name: "TheFluxTrain"
+description: "TheFluxTrain is developing a world model for filmmaking and already offers an agentic studio for planning, generating and finishing films on a timeline."
+source_url: "https://thefluxtrain.com/"
+featured: false
+category:
+  - "video-generators"
+  - "video-editors"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/thefluxtrain.com.ico"
+markdown: "## Overview\n\nTheFluxTrain is developing a world model for filmmaking and already offers an agentic studio for planning, generating and finishing films on a timeline.\n\n## Links\n\n- Website: <https://thefluxtrain.com/>\n\nListed under AI Video Generators, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

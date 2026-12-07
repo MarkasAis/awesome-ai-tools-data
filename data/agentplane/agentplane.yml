@@ -1,0 +1,15 @@
+name: "AgentPlane"
+description: "AgentPlane is a Git-native CLI, local-first, that stores task state, approved plans, evidence of verification and finish records in the repository, for coding agents such as Cursor, Codex and Claude Code."
+source_url: "https://github.com/basilisk-labs/agentplane"
+featured: false
+category:
+  - "developer-tools"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "cli"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAgentPlane is a Git-native CLI, local-first, that stores task state, approved plans, evidence of verification and finish records in the repository, for coding agents such as Cursor, Codex and Claude Code.\n\n## Links\n\n- Repository: <https://github.com/basilisk-labs/agentplane>\n\nLicense: MIT.\n\nListed under Developer Tools, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

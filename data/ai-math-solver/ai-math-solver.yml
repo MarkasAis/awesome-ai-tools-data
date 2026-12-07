@@ -1,0 +1,12 @@
+name: "AI Math Solver"
+description: "AI Math Solver gives step-by-step solutions to math problems, accepts photos of problems and supports LaTeX, for students checking their homework."
+source_url: "https://aimathsolve.com/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/aimathsolve.com.ico"
+markdown: "## Overview\n\nAI Math Solver gives step-by-step solutions to math problems, accepts photos of problems and supports LaTeX, for students checking their homework.\n\n## Links\n\n- Website: <https://aimathsolve.com/>\n\nListed under Homework Help, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

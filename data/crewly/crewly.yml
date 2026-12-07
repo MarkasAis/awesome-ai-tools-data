@@ -1,0 +1,14 @@
+name: "Crewly"
+description: "Crewly is a local platform that runs role-based agents, such as developer, QA and PM, using Claude Code, Codex or Gemini CLI, with shared memory and a dashboard of live terminals."
+source_url: "https://github.com/stevehuang0115/crewly"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCrewly is a local platform that runs role-based agents, such as developer, QA and PM, using Claude Code, Codex or Gemini CLI, with shared memory and a dashboard of live terminals.\n\n## Links\n\n- Repository: <https://github.com/stevehuang0115/crewly>\n\nLicense: MIT.\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

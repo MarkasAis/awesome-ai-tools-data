@@ -1,0 +1,11 @@
+name: "Have I been pwned?"
+description: "A consumer service for checking if email addresses and passwords have been involved in data breaches."
+source_url: "https://haveibeenpwned.com/"
+featured: false
+category:
+  - "ai-security"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/haveibeenpwned.com.ico"
+markdown: "## Overview\r\n\r\nHave I been pwned? is a consumer service for checking if email addresses and passwords have been involved in data breaches.\r\n\r\n## Features\r\n\r\n- Email breach checking\r\n- Password exposure checking\r\n- Data breach notifications\r\n\r\n## Pricing\r\n\r\nFree.\n"
+updated_at: "2026-12-07 19:52"

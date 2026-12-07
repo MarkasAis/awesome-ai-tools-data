@@ -1,0 +1,13 @@
+name: "Filmora"
+description: "Filmora by Wondershare is a video production and design suite for creators, with AI tools and simple controls."
+source_url: "https://wondershare.tw/"
+featured: false
+category:
+  - "video-editors"
+  - "video-translation-dubbing"
+  - "background-removers"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/wondershare.tw.ico"
+markdown: "## Overview\n\nFilmora by Wondershare is a video production and design suite for creators, with AI tools and simple controls.\n\n## Links\n\n- Website: <https://wondershare.tw/>\n\nListed under AI Video Editors, Video Translation & Dubbing, Background Removers.\n"
+updated_at: "2026-12-07 19:52"

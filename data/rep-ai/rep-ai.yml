@@ -1,0 +1,15 @@
+name: "Rep AI"
+description: "Rep AI is a Shopify agent that watches how each shopper behaves, then recommends products, answers support questions and hands over to staff when needed. A 14-day trial is available."
+source_url: "https://hellorep.ai/"
+featured: false
+category:
+  - "sales-assistants"
+  - "customer-support"
+  - "ecommerce"
+tags:
+  - "free-trial"
+  - "plugin"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/hellorep.ai.ico"
+markdown: "## Overview\n\nRep AI is a Shopify agent that watches how each shopper behaves, then recommends products, answers support questions and hands over to staff when needed. A 14-day trial is available.\n\n## Links\n\n- Website: <https://hellorep.ai/>\n\nListed under Sales Assistants, Customer Support, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

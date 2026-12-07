@@ -1,0 +1,13 @@
+name: "VidMuse"
+description: "VidMuse is a video creation platform that takes an idea through script, storyboard, voiceover and music to a finished video."
+source_url: "https://vidmuse.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+  - "script-writing"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/vidmuse.ai.ico"
+markdown: "## Overview\n\nVidMuse is a video creation platform that takes an idea through script, storyboard, voiceover and music to a finished video.\n\n## Links\n\n- Website: <https://vidmuse.ai/>\n\nListed under AI Video Generators, Text to Video, Script Writing.\n"
+updated_at: "2026-12-07 19:52"

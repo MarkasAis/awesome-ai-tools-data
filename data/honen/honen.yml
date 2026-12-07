@@ -1,0 +1,13 @@
+name: "Honen"
+description: "Honen is a teaching and learning platform that converts documents, company knowledge or a topic into structured courses, with an AI teacher, projects and learner analytics. It works alongside an existing LMS."
+source_url: "https://honen.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags:
+  - "enterprise"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/honen.com.ico"
+markdown: "## Overview\n\nHonen is a teaching and learning platform that converts documents, company knowledge or a topic into structured courses, with an AI teacher, projects and learner analytics. It works alongside an existing LMS.\n\n## Links\n\n- Website: <https://honen.com/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

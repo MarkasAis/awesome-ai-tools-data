@@ -1,0 +1,12 @@
+name: "What The Diff"
+description: "AI-powered code review assistant. The free plan has a limit of 25,000 monthly tokens (~10 PRs)."
+source_url: "https://whatthediff.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/whatthediff.com.ico"
+markdown: "## Overview\r\n\r\nWhat The Diff is an AI-powered code review assistant.\r\n\r\n## Features\r\n\r\n- AI-powered code review\r\n- Free plan: 25,000 monthly tokens (~10 PRs)\r\n\r\n## Pricing\r\n\r\nFree plan has a limit of 25,000 monthly tokens (~10 PRs).\n"
+updated_at: "2026-12-07 19:52"

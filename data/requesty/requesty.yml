@@ -1,0 +1,11 @@
+name: "Requesty"
+description: "Hosted gateway and router for 600+ models through one OpenAI-compatible API, with routing, caching, failover, spend limits, and EU data residency. Proprietary commercial product."
+source_url: "https://www.requesty.ai/"
+featured: false
+category:
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/requesty.ai.ico"
+markdown: "## Overview\r\n\r\nRequesty is a hosted gateway and router for 600+ models through one OpenAI-compatible API, with routing, caching, failover, spend limits, and EU data residency.\r\n\r\n## Features\r\n\r\n- 600+ models\r\n- OpenAI-compatible API\r\n- Routing\r\n- Caching\r\n- Failover\r\n- Spend limits\r\n- EU data residency\r\n\r\n## Pricing Model\r\n\r\nCommercial pricing.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://www.requesty.ai\n"
+updated_at: "2026-12-07 19:52"

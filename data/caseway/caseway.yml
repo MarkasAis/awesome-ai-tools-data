@@ -1,0 +1,13 @@
+name: "Caseway"
+description: "Caseway builds and operates AI automation for regulated, high-stakes workflows such as legal work, beginning with a paid pilot using the customer's data."
+source_url: "https://caseway.ai/"
+featured: false
+category:
+  - "legal"
+  - "research-tools"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/caseway.ai.ico"
+markdown: "## Overview\n\nCaseway builds and operates AI automation for regulated, high-stakes workflows such as legal work, beginning with a paid pilot using the customer's data.\n\n## Links\n\n- Website: <https://caseway.ai/>\n\nListed under Legal & Contracts, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

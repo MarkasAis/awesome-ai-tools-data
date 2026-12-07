@@ -1,0 +1,11 @@
+name: "distribution.dev"
+description: "distribution.dev is a developer-focused ad network: a single campaign spans dev sites, newsletters, AI chat tools and coding agents, with labeled placements and reports by site."
+source_url: "https://distribution.dev/"
+featured: false
+category:
+  - "advertising"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/distribution.dev.ico"
+markdown: "## Overview\n\ndistribution.dev is a developer-focused ad network: a single campaign spans dev sites, newsletters, AI chat tools and coding agents, with labeled placements and reports by site.\n\n## Links\n\n- Website: <https://distribution.dev/>\n\nListed under Advertising.\n"
+updated_at: "2026-12-07 19:52"

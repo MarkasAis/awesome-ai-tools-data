@@ -1,0 +1,12 @@
+name: "STORM"
+description: "LogLens is an open-source CLI that hands raw production logs to a language model, such as DeepSeek or another OpenAI-compatible service, and gets back likely root causes and fixes. A web UI and live monitoring are included."
+source_url: "https://storm.genie.stanford.edu/"
+featured: false
+category:
+  - "research-tools"
+  - "report-writing"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/storm.genie.stanford.edu.ico"
+markdown: "## Overview\n\nLogLens is an open-source CLI that hands raw production logs to a language model, such as DeepSeek or another OpenAI-compatible service, and gets back likely root causes and fixes. A web UI and live monitoring are included.\n\n## Links\n\n- Website: <https://storm.genie.stanford.edu/>\n\nListed under Research Tools, Report Writing.\n"
+updated_at: "2026-12-07 19:52"

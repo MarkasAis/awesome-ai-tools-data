@@ -1,0 +1,12 @@
+name: "VideoTutor"
+description: "Ask a math or STEM question and get a custom tutoring video with animation and narration that walks through the solution, plus follow-up questions."
+source_url: "https://videotutor.io/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/videotutor.io.ico"
+markdown: "## Overview\n\nAsk a math or STEM question and get a custom tutoring video with animation and narration that walks through the solution, plus follow-up questions.\n\n## Links\n\n- Website: <https://videotutor.io/>\n\nListed under Homework Help, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

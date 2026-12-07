@@ -1,0 +1,13 @@
+name: "Incremental"
+description: "Incremental measures retail and commerce media advertising by causal impact rather than ROAS, showing daily which ads and placements actually produce sales."
+source_url: "https://incremental.com/"
+featured: false
+category:
+  - "marketing-analytics"
+  - "data-analysis"
+  - "advertising"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/incremental.com.ico"
+markdown: "## Overview\n\nIncremental measures retail and commerce media advertising by causal impact rather than ROAS, showing daily which ads and placements actually produce sales.\n\n## Links\n\n- Website: <https://incremental.com/>\n\nListed under Marketing Analytics, Data Analysis & BI, Advertising.\n"
+updated_at: "2026-12-07 19:52"

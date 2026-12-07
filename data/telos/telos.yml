@@ -1,0 +1,13 @@
+name: "Telos"
+description: "Telos takes a stated goal and has coding agents build, test, deploy and maintain the software, continuing to update it as the goals change."
+source_url: "https://usetelos.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "devops-cloud"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/usetelos.ai.ico"
+markdown: "## Overview\n\nTelos takes a stated goal and has coding agents build, test, deploy and maintain the software, continuing to update it as the goals change.\n\n## Links\n\n- Website: <https://usetelos.ai/>\n\nListed under Code Assistants, DevOps & Cloud, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

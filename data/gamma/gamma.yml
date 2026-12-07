@@ -1,0 +1,14 @@
+name: "Gamma"
+description: "Gamma uses AI to produce presentations, documents and websites from your prompt, free to use, with no need for design or programming experience."
+source_url: "https://gamma.app/"
+featured: false
+category:
+  - "presentations"
+  - "website-builders"
+tags:
+  - "free-plan"
+  - "no-code"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/gamma.app.ico"
+markdown: "## Overview\n\nGamma uses AI to produce presentations, documents and websites from your prompt, free to use, with no need for design or programming experience.\n\n## Links\n\n- Website: <https://gamma.app/>\n\nListed under Presentation Makers, AI Website Builders.\n"
+updated_at: "2026-12-07 19:52"

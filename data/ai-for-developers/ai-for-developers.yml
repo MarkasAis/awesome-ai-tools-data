@@ -1,0 +1,11 @@
+name: "AI For Developers"
+description: "AI For Developers is a curated list of AI coding tools, agents and SDKs, comparing options such as Cursor, Copilot and Windsurf for software teams."
+source_url: "https://aifordevelopers.org/"
+featured: false
+category:
+  - "code-assistants"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/aifordevelopers.org.ico"
+markdown: "## Overview\n\nAI For Developers is a curated list of AI coding tools, agents and SDKs, comparing options such as Cursor, Copilot and Windsurf for software teams.\n\n## Links\n\n- Website: <https://aifordevelopers.org/>\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

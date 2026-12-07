@@ -1,0 +1,12 @@
+name: "Blackshark.ai"
+description: "Blackshark.ai turns satellite and aerial imagery into structured 3D models of the world, using its HUNTR and REPLIKA tools."
+source_url: "https://blackshark.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "3d-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/blackshark.ai.ico"
+markdown: "## Overview\n\nBlackshark.ai turns satellite and aerial imagery into structured 3D models of the world, using its HUNTR and REPLIKA tools.\n\n## Links\n\n- Website: <https://blackshark.ai/>\n\nListed under Image Recognition & Vision, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

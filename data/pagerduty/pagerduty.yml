@@ -1,0 +1,14 @@
+name: "PagerDuty"
+description: "PagerDuty is an operations platform with AI features that helps teams detect, resolve and prevent serious incidents, automating much of the response."
+source_url: "https://pagerduty.com/"
+featured: false
+category:
+  - "devops-cloud"
+  - "monitoring-logs"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/pagerduty.com.ico"
+markdown: "## Overview\n\nPagerDuty is an operations platform with AI features that helps teams detect, resolve and prevent serious incidents, automating much of the response.\n\n## Links\n\n- Website: <https://pagerduty.com/>\n\nListed under DevOps & Cloud, Monitoring & Logs, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

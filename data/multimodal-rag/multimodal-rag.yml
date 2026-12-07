@@ -1,0 +1,11 @@
+name: "Multimodal RAG"
+description: "Retrieval-Augmented Generation extended to handle multiple modalities including text, images, video, and audio. Uses multimodal embeddings like Gemini Embedding 2 or CLIP to enable cross-modal search and generation."
+source_url: "https://analyticsvidhya.com/courses/mastering-multimodal-rag"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/analyticsvidhya.com.ico"
+markdown: "## Overview\r\n\r\nMultimodal RAG extends traditional text-based RAG to handle multiple modalities, text, images, video, audio, in a unified system. It enables queries like \"find images similar to this description\" or \"what does this video show?\"\r\n\r\n## Key Components\r\n\r\n### Multimodal Embeddings\r\n- Gemini Embedding 2 (text, image, video, audio)\r\n- CLIP (text and images)\r\n- ImageBind (six modalities)\r\n- Jina Embeddings v4 (text and images)\r\n\r\n### Vector Database\r\nStores embeddings from all modalities in unified space\r\n\r\n### Multimodal LLMs\r\n- GPT-4 Vision\r\n- Gemini Pro Vision\r\n- Claude 3 (vision-enabled)\r\n\r\n## How It Works\r\n\r\n1. **Index**: Embed documents, images, videos into same vector space\r\n2. **Query**: User provides text, image, or other modality\r\n3. **Retrieve**: Find similar items across all modalities\r\n4. **Generate**: Multimodal LLM generates response using retrieved context\r\n\r\n## Use Cases\r\n\r\n- Visual question answering\r\n- Medical image diagnosis with clinical notes\r\n- E-commerce (\"find products like this image\")\r\n- Video content search and summarization\r\n- Education (diagrams + text explanations)\r\n\r\n## Challenges\r\n\r\n- Alignment between modalities\r\n- Higher computational costs\r\n- Complex preprocessing\r\n- Modality-specific optimization\r\n\r\n## Pricing\r\n\r\nDepends on embedding and LLM providers. Typically higher than text-only RAG.\n"
+updated_at: "2026-12-07 19:52"

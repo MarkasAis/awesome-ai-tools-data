@@ -1,0 +1,13 @@
+name: "fileAI"
+description: "fileAI converts messy enterprise files into trusted records and controlled AI workflows for sectors such as finance, insurance, banking and healthcare."
+source_url: "https://file.ai/"
+featured: false
+category:
+  - "document-extraction"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/file.ai.ico"
+markdown: "## Overview\n\nfileAI converts messy enterprise files into trusted records and controlled AI workflows for sectors such as finance, insurance, banking and healthcare.\n\n## Links\n\n- Website: <https://file.ai/>\n\nListed under Document Extraction, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

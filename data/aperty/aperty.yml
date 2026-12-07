@@ -1,0 +1,12 @@
+name: "Aperty"
+description: "Aperty is a portrait editor from Skylum that retouches faces naturally and processes photos in batches, aimed at professional photographers."
+source_url: "https://skylum.com/portrait-photography"
+featured: false
+category:
+  - "photo-editors"
+  - "image-enhancers"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/skylum.com.ico"
+markdown: "## Overview\n\nAperty is a portrait editor from Skylum that retouches faces naturally and processes photos in batches, aimed at professional photographers.\n\n## Links\n\n- Website: <https://skylum.com/portrait-photography>\n\nListed under AI Photo Editors, Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

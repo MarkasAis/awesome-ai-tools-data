@@ -1,0 +1,13 @@
+name: "Tango"
+description: "Tango watches you perform a task on screen and writes it up as a shareable how-to walkthrough, which saves teams from typing out instructions and speeds up onboarding."
+source_url: "https://tango.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "knowledge-management"
+  - "team-collaboration"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/tango.ai.ico"
+markdown: "## Overview\n\nTango watches you perform a task on screen and writes it up as a shareable how-to walkthrough, which saves teams from typing out instructions and speeds up onboarding.\n\n## Links\n\n- Website: <https://tango.ai/>\n\nListed under Workflow Automation, Knowledge Bases, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

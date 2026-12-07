@@ -1,0 +1,11 @@
+name: "LinkNatics"
+description: "LinkNatics is an AI assistant that finds and adds internal links across a site's pages automatically, to help with search engine optimization."
+source_url: "https://linkactions.com/"
+featured: false
+category:
+  - "seo-tools"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/linkactions.com.ico"
+markdown: "## Overview\n\nLinkNatics is an AI assistant that finds and adds internal links across a site's pages automatically, to help with search engine optimization.\n\n## Links\n\n- Website: <https://linkactions.com/>\n\nListed under SEO.\n"
+updated_at: "2026-12-07 19:52"

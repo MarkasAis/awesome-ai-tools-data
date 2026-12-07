@@ -1,0 +1,14 @@
+name: "Glean"
+description: "Glean is an enterprise AI platform that connects to company data so employees can search, ask an assistant, and build agents that automate work."
+source_url: "https://glean.com/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "knowledge-management"
+  - "agent-builders"
+tags:
+  - "enterprise"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/glean.com.ico"
+markdown: "## Overview\n\nGlean is an enterprise AI platform that connects to company data so employees can search, ask an assistant, and build agents that automate work.\n\n## Links\n\n- Website: <https://glean.com/>\n\nListed under AI Search Engines, Knowledge Bases, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

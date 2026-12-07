@@ -1,0 +1,12 @@
+name: "Festival Speech Synthesis System"
+description: "Festival Speech Synthesis System is an open-source text-to-speech system developed by CSTR at the University of Edinburgh. It supports English (UK), English (US), Spanish, Hindi, Croatian, Finnish, Polish, Welsh and several other languages with an MIT-like license."
+source_url: "https://www.cstr.ed.ac.uk/projects/festival"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "open-source"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/cstr.ed.ac.uk.ico"
+markdown: "## Overview\r\n\r\nFestival Speech Synthesis System is an open-source text-to-speech system developed by CSTR at the University of Edinburgh.\r\n\r\n## Technical Details\r\n\r\n- **First public release date**: Unknown\r\n- **Latest stable version**: 2014, December\r\n- **License**: MIT-like license\r\n- **Available languages**: English (UK), English (US), Spanish, Hindi, Croatian, Finnish, Polish, Welsh\r\n- **Available voices**: Several\r\n- **Programming language**: C++\r\n- **Operating system(s)**: Linux, Windows\r\n\r\n## Technical Voice Details\r\n\r\n- CLI support: Yes\n"
+updated_at: "2026-12-07 19:52"

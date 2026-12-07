@@ -1,0 +1,13 @@
+name: "Tembo AI"
+description: "Tembo lets teams launch several coding agents simultaneously, each in a separate cloud machine, kicking off work from GitHub or Linear, or from Slack and Sentry alerts."
+source_url: "https://tembo.io/"
+featured: false
+category:
+  - "code-assistants"
+  - "agent-infrastructure"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/tembo.io.ico"
+markdown: "## Overview\n\nTembo lets teams launch several coding agents simultaneously, each in a separate cloud machine, kicking off work from GitHub or Linear, or from Slack and Sentry alerts.\n\n## Links\n\n- Website: <https://tembo.io/>\n\nListed under Code Assistants, Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

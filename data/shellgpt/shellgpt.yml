@@ -1,0 +1,13 @@
+name: "ShellGPT"
+description: "ShellGPT is a command-line tool that uses large language models to generate shell commands and answer questions, helping with system administration and daily terminal tasks."
+source_url: "https://github.com/TheR1D/shell_gpt"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nShellGPT is a command-line tool that uses large language models to generate shell commands and answer questions, helping with system administration and daily terminal tasks.\n\n## Links\n\n- Repository: <https://github.com/TheR1D/shell_gpt>\n\nLicense: MIT.\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

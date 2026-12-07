@@ -1,0 +1,14 @@
+name: "Balto AI"
+description: "Balto is contact center software that guides agents live during calls, automates quality checks, summarizes calls and offers coaching and voice agents."
+source_url: "https://balto.ai/"
+featured: false
+category:
+  - "customer-support"
+  - "sales-assistants"
+  - "coaching"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/balto.ai.ico"
+markdown: "## Overview\n\nBalto is contact center software that guides agents live during calls, automates quality checks, summarizes calls and offers coaching and voice agents.\n\n## Links\n\n- Website: <https://balto.ai/>\n\nListed under Customer Support, Sales Assistants, Coaching.\n"
+updated_at: "2026-12-07 19:52"

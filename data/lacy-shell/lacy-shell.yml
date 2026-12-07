@@ -1,0 +1,13 @@
+name: "Lacy Shell"
+description: "Lacy Shell is a ZSH and Bash plugin that tells commands from natural language: commands run normally, while questions go to Claude, Gemini or another AI agent."
+source_url: "https://lacy.sh/"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "plugin"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/lacy.sh.ico"
+markdown: "## Overview\n\nLacy Shell is a ZSH and Bash plugin that tells commands from natural language: commands run normally, while questions go to Claude, Gemini or another AI agent.\n\n## Links\n\n- Website: <https://lacy.sh/>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

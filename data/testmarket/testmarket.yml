@@ -1,0 +1,12 @@
+name: "Testmarket"
+description: "Testmarket is an online marketplace that brings verified buyers and sellers together, with analytics, cashback rewards and tools for promoting products."
+source_url: "https://testmarket.io/"
+featured: false
+category:
+  - "ecommerce"
+  - "marketing-analytics"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/testmarket.io.ico"
+markdown: "## Overview\n\nTestmarket is an online marketplace that brings verified buyers and sellers together, with analytics, cashback rewards and tools for promoting products.\n\n## Links\n\n- Website: <https://testmarket.io/>\n\nListed under E-commerce, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

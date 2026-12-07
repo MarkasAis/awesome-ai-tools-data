@@ -1,0 +1,13 @@
+name: "Podhome"
+description: "Podhome is podcast hosting on a single plan with no cap on shows, episodes or downloads, and includes live streaming, clips, chapters and transcripts."
+source_url: "https://podhome.fm/"
+featured: false
+category:
+  - "podcast-tools"
+  - "transcription"
+tags:
+  - "free-trial"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/podhome.fm.ico"
+markdown: "## Overview\n\nPodhome is podcast hosting on a single plan with no cap on shows, episodes or downloads, and includes live streaming, clips, chapters and transcripts.\n\n## Links\n\n- Website: <https://podhome.fm/>\n\nListed under Podcast Tools, Transcription.\n"
+updated_at: "2026-12-07 19:52"

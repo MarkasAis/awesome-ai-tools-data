@@ -1,0 +1,14 @@
+name: "Ellie"
+description: "Ellie links to your Gmail or Outlook account and writes reply drafts overnight in your own style, so a ready-to-send stack awaits each morning. A 7-day trial needs no card."
+source_url: "https://tryellie.com/"
+featured: false
+category:
+  - "email-assistants"
+  - "writing-assistants"
+tags:
+  - "free-trial"
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/tryellie.com.ico"
+markdown: "## Overview\n\nEllie links to your Gmail or Outlook account and writes reply drafts overnight in your own style, so a ready-to-send stack awaits each morning. A 7-day trial needs no card.\n\n## Links\n\n- Website: <https://tryellie.com/>\n\nListed under Email Assistants, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

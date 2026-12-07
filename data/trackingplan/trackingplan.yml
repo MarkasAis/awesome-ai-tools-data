@@ -1,0 +1,13 @@
+name: "Trackingplan"
+description: "Trackingplan is an analytics agent that answers questions on performance, consent and martech, handles routine tasks and checks tracking data for errors before they mislead."
+source_url: "https://trackingplan.com/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "testing-qa"
+  - "marketing-analytics"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/trackingplan.com.ico"
+markdown: "## Overview\n\nTrackingplan is an analytics agent that answers questions on performance, consent and martech, handles routine tasks and checks tracking data for errors before they mislead.\n\n## Links\n\n- Website: <https://trackingplan.com/>\n\nListed under Monitoring & Logs, Testing & QA, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

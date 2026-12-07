@@ -1,0 +1,12 @@
+name: "Archivarix Tube Search"
+description: "Archivarix Tube Search finds YouTube videos that were deleted, made private or blocked in some regions, restoring their details, preview images and captions from web archives, and adds LLM summaries."
+source_url: "https://tube.archivarix.net/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "youtube-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/tube.archivarix.net.ico"
+markdown: "## Overview\n\nArchivarix Tube Search finds YouTube videos that were deleted, made private or blocked in some regions, restoring their details, preview images and captions from web archives, and adds LLM summaries.\n\n## Links\n\n- Website: <https://tube.archivarix.net/>\n\nListed under AI Search Engines, YouTube Tools.\n"
+updated_at: "2026-12-07 19:52"

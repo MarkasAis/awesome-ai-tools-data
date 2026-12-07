@@ -1,0 +1,12 @@
+name: "Middleware.io"
+description: "Middleware is an observability platform covering the full stack, with live monitoring and an AI SRE agent that helps teams detect and diagnose issues."
+source_url: "https://middleware.io/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "devops-cloud"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/middleware.io.ico"
+markdown: "## Overview\n\nMiddleware is an observability platform covering the full stack, with live monitoring and an AI SRE agent that helps teams detect and diagnose issues.\n\n## Links\n\n- Website: <https://middleware.io/>\n\nListed under Monitoring & Logs, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Magai"
+description: "Magai gathers Claude, ChatGPT, Gemini, Grok and many other models in a single chat for one subscription price, and you can change models mid-conversation without losing history."
+source_url: "https://magai.co/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "llms"
+  - "content-generators"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/magai.co.ico"
+markdown: "## Overview\n\nMagai gathers Claude, ChatGPT, Gemini, Grok and many other models in a single chat for one subscription price, and you can change models mid-conversation without losing history.\n\n## Links\n\n- Website: <https://magai.co/>\n\nListed under AI Chatbots, Large Language Models, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

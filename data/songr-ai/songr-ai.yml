@@ -1,0 +1,14 @@
+name: "SongR AI"
+description: "SongR is a text-to-song app that creates custom pop, rock, chant or hip-hop songs from a few keywords."
+source_url: "https://songr.ai/"
+featured: false
+category:
+  - "music-generators"
+  - "poetry-lyrics"
+  - "gift-ideas"
+tags:
+  - "mobile-app"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/songr.ai.ico"
+markdown: "## Overview\n\nSongR is a text-to-song app that creates custom pop, rock, chant or hip-hop songs from a few keywords.\n\n## Links\n\n- Website: <https://songr.ai/>\n\nListed under Music Generators, Poetry & Lyrics, Gift Ideas.\n"
+updated_at: "2026-12-07 19:52"

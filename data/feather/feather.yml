@@ -1,0 +1,13 @@
+name: "Feather"
+description: "Write in Notion and Feather publishes the pages as a fast blog optimized for search, with no coding or design work needed."
+source_url: "https://feather.so/"
+featured: false
+category:
+  - "blog-writing"
+  - "seo-tools"
+tags:
+  - "no-code"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/feather.so.ico"
+markdown: "## Overview\n\nWrite in Notion and Feather publishes the pages as a fast blog optimized for search, with no coding or design work needed.\n\n## Links\n\n- Website: <https://feather.so/>\n\nListed under Blog Writing, SEO.\n"
+updated_at: "2026-12-07 19:52"

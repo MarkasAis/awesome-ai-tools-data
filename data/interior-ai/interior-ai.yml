@@ -1,0 +1,13 @@
+name: "Interior AI"
+description: "Interior AI redesigns a room from a photo in different decor styles and virtually stages empty spaces for real estate listings."
+source_url: "https://interiorai.com/"
+featured: false
+category:
+  - "interior-architecture"
+  - "image-to-image"
+  - "real-estate"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/interiorai.com.ico"
+markdown: "## Overview\n\nInterior AI redesigns a room from a photo in different decor styles and virtually stages empty spaces for real estate listings.\n\n## Links\n\n- Website: <https://interiorai.com/>\n\nListed under Interior & Architecture, Image to Image, Real Estate.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Agentic Radar"
+description: "Agentic Radar is an open-source command-line security scanner that inspects LLM agentic workflows for risks."
+source_url: "https://github.com/splx-ai/agentic-radar"
+featured: false
+category:
+  - "ai-security"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAgentic Radar is an open-source command-line security scanner that inspects LLM agentic workflows for risks.\n\n## Links\n\n- Repository: <https://github.com/splx-ai/agentic-radar>\n\nLicense: Apache-2.0.\n\nListed under AI Security.\n"
+updated_at: "2026-12-07 19:52"

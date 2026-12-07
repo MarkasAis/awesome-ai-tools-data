@@ -1,0 +1,14 @@
+name: "Video Studio AI"
+description: "Video Studio AI generates videos from text or images and also creates and edits pictures, with free credits to start."
+source_url: "https://videostudioai.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "image-to-video"
+  - "image-generators"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/videostudioai.ai.ico"
+markdown: "## Overview\n\nVideo Studio AI generates videos from text or images and also creates and edits pictures, with free credits to start.\n\n## Links\n\n- Website: <https://videostudioai.ai/>\n\nListed under AI Video Generators, Image to Video, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

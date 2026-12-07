@@ -1,0 +1,12 @@
+name: "SoWork"
+description: "SoWork is a virtual office where human teammates and AI agents work together in one company space, so people can see who is around and collaborate."
+source_url: "https://sowork.com/"
+featured: false
+category:
+  - "team-collaboration"
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/sowork.com.ico"
+markdown: "## Overview\n\nSoWork is a virtual office where human teammates and AI agents work together in one company space, so people can see who is around and collaborate.\n\n## Links\n\n- Website: <https://sowork.com/>\n\nListed under Team Collaboration, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

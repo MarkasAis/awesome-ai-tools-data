@@ -1,0 +1,15 @@
+name: "Pi"
+description: "Pi is a toolkit for building AI agents, with a unified LLM API, an agent loop, a terminal interface and a coding agent CLI."
+source_url: "https://github.com/earendil-works/pi"
+featured: false
+category:
+  - "agent-builders"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPi is a toolkit for building AI agents, with a unified LLM API, an agent loop, a terminal interface and a coding agent CLI.\n\n## Links\n\n- Repository: <https://github.com/earendil-works/pi>\n\nLicense: MIT.\n\nListed under Agent Builders & Frameworks, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

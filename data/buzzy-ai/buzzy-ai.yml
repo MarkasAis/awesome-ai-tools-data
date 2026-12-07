@@ -1,0 +1,12 @@
+name: "Buzzy AI"
+description: "Chat with the platform to generate and refine long-form AI films and commercials, with no editing timeline."
+source_url: "https://buzzy.now/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/buzzy.now.ico"
+markdown: "## Overview\n\nChat with the platform to generate and refine long-form AI films and commercials, with no editing timeline.\n\n## Links\n\n- Website: <https://buzzy.now/>\n\nListed under AI Video Generators, Text to Video.\n"
+updated_at: "2026-12-07 19:52"

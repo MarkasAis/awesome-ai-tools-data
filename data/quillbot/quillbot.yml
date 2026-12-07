@@ -1,0 +1,15 @@
+name: "QuillBot"
+description: "QuillBot is an AI paraphrasing and summarization tool for rewriting text. It includes grammar checking, citation generation, and multiple rewriting modes. A free version is available, with premium subscriptions for higher limits."
+source_url: "https://quillbot.com/"
+featured: false
+category:
+  - "rewriting-paraphrasing"
+  - "grammar-checkers"
+  - "summarizers"
+tags:
+  - "free-plan"
+  - "api"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/quillbot.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://quillbot.com/>\n"
+updated_at: "2026-12-07 19:52"

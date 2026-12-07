@@ -1,0 +1,14 @@
+name: "Magik Face"
+description: "Magik Face lets you train personal AI models using your own pictures to produce consistent characters, portraits and restyled selfies, no programming required."
+source_url: "https://magikface.com/"
+featured: false
+category:
+  - "image-generators"
+  - "photo-editors"
+  - "characters-companions"
+tags:
+  - "no-code"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/magikface.com.ico"
+markdown: "## Overview\n\nMagik Face lets you train personal AI models using your own pictures to produce consistent characters, portraits and restyled selfies, no programming required.\n\n## Links\n\n- Website: <https://magikface.com/>\n\nListed under AI Image Generators, AI Photo Editors, Characters & Companions.\n"
+updated_at: "2026-12-07 19:52"

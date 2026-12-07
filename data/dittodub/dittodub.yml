@@ -1,0 +1,13 @@
+name: "DittoDub"
+description: "DittoDub dubs YouTube videos into other languages with natural AI voices, and also handles translated titles, thumbnails and publishing, with review controls."
+source_url: "https://dittodub.com/"
+featured: false
+category:
+  - "video-translation-dubbing"
+  - "youtube-tools"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/dittodub.com.ico"
+markdown: "## Overview\n\nDittoDub dubs YouTube videos into other languages with natural AI voices, and also handles translated titles, thumbnails and publishing, with review controls.\n\n## Links\n\n- Website: <https://dittodub.com/>\n\nListed under Video Translation & Dubbing, YouTube Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "MineDojo"
+description: "Minecraft-based agent environment for testing AI agents in open-ended environments, providing a framework for embodied agent research in Minecraft."
+source_url: "https://minedojo.org/"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/minedojo.org.ico"
+markdown: "## Overview\r\n\r\nMineDojo is a Minecraft-based agent environment for testing AI agents in open-ended environments, providing a framework for embodied agent research in Minecraft.\r\n\r\n## Features\r\n\r\n- Minecraft-based agent environment\r\n- Open-ended environment testing\r\n- Embodied agent research\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

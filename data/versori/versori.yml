@@ -1,0 +1,14 @@
+name: "Versori"
+description: "Versori is an integration platform where teams build custom enterprise integrations with AI-driven workflow automation and little code."
+source_url: "https://versori.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "no-code-low-code"
+tags:
+  - "enterprise"
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/versori.com.ico"
+markdown: "## Overview\n\nVersori is an integration platform where teams build custom enterprise integrations with AI-driven workflow automation and little code.\n\n## Links\n\n- Website: <https://versori.com/>\n\nListed under Workflow Automation, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

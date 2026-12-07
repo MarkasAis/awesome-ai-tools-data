@@ -1,0 +1,11 @@
+name: "Mistral 3 14B"
+description: "Mistral's powerful 14B dense model with native multimodal and reasoning capabilities. Achieves 85% on AIME 2025 in reasoning variant and offers the best cost-to-performance ratio among open-source models."
+source_url: "https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nMistral 3 14B is a high-performing dense model that combines efficiency with capability. Part of the Mistral 3 family, it offers exceptional performance in reasoning and mathematical problem-solving.\r\n\r\n## Model Variants\r\n\r\n- **Base**: Foundation model for customization\r\n- **Instruct**: Dialogue and instruction following\r\n- **Reasoning**: Extended thinking for complex tasks\r\n\r\n## Reasoning Capabilities\r\n\r\nThe reasoning variant achieves state-of-the-art accuracy for its weight class:\r\n- AIME 2025: 85% accuracy\r\n- Advanced mathematical problem-solving\r\n- Complex logical reasoning\r\n- Multi-step problem decomposition\r\n\r\n## Performance Profile\r\n\r\nOffers the best cost-to-performance ratio among open-source models, matching or exceeding comparable proprietary models while being significantly more efficient.\r\n\r\n## Multimodal & Multilingual\r\n\r\n- Native image understanding and analysis\r\n- Support for dozens of languages\r\n- Vision-language reasoning capabilities\r\n\r\n## Deployment Options\r\n\r\n- Local deployment in 24GB VRAM or less (FP8 quantization)\r\n- Edge device support with quantization\r\n- Cloud and on-premises deployment\r\n\r\n## Technical Features\r\n\r\n- Grouped-Query Attention for efficient inference\r\n- Extended context support\r\n- Low token generation overhead\r\n\r\n## Licensing\r\n\r\nApache 2.0 licensed for unrestricted commercial and research use.\n"
+updated_at: "2026-12-07 19:52"

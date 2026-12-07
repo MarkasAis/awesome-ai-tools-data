@@ -1,0 +1,13 @@
+name: "Asana"
+description: "Asana helps teams and their AI agents share one place for planning and automating workflows and getting them done, with AI-generated insights for project management."
+source_url: "https://asana.com/"
+featured: false
+category:
+  - "project-management"
+  - "team-collaboration"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/asana.com.ico"
+markdown: "## Overview\n\nAsana helps teams and their AI agents share one place for planning and automating workflows and getting them done, with AI-generated insights for project management.\n\n## Links\n\n- Website: <https://asana.com/>\n\nListed under Project Management, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

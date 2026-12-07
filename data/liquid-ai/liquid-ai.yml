@@ -1,0 +1,15 @@
+name: "Liquid AI"
+description: "Liquid AI develops compact Liquid Foundation Models designed to run on devices, at the edge or in the cloud with low latency and privacy."
+source_url: "https://liquid.ai/"
+featured: false
+category:
+  - "llms"
+  - "open-source-models"
+  - "local-ai"
+tags:
+  - "local"
+  - "privacy-focused"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/liquid.ai.ico"
+markdown: "## Overview\n\nLiquid AI develops compact Liquid Foundation Models designed to run on devices, at the edge or in the cloud with low latency and privacy.\n\n## Links\n\n- Website: <https://liquid.ai/>\n\nListed under Large Language Models, Open-Source Models, Local AI.\n"
+updated_at: "2026-12-07 19:52"

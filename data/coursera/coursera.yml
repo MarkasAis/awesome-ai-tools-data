@@ -1,0 +1,12 @@
+name: "Coursera"
+description: "Coursera hosts online courses, professional certificates and degrees from universities and companies, including Andrew Ng's machine learning courses, with AI recommendations."
+source_url: "https://www.coursera.org/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/coursera.org.ico"
+markdown: "## Overview\n\nCoursera hosts online courses, professional certificates and degrees from universities and companies, including Andrew Ng's machine learning courses, with AI recommendations.\n\n## Links\n\n- Website: <https://www.coursera.org/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

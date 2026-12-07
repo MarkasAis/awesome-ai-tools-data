@@ -1,0 +1,12 @@
+name: "Grantable"
+description: "Grantable helps nonprofits and grant writers match with suitable funders, draft proposals that sound like their own team, and track each grant through its lifecycle."
+source_url: "https://grantable.co/"
+featured: false
+category:
+  - "writing-assistants"
+  - "document-assistants"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/grantable.co.ico"
+markdown: "## Overview\n\nGrantable helps nonprofits and grant writers match with suitable funders, draft proposals that sound like their own team, and track each grant through its lifecycle.\n\n## Links\n\n- Website: <https://grantable.co/>\n\nListed under Writing Assistants, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

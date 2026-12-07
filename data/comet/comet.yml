@@ -1,0 +1,12 @@
+name: "Comet"
+description: "Comet is an ML platform where data scientists track datasets, code changes, experiments and production models. The resources page holds webinars and reports."
+source_url: "https://www.comet.com/site/resources"
+featured: false
+category:
+  - "llmops-observability"
+  - "ml-platforms"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/comet.com.ico"
+markdown: "## Overview\n\nComet is an ML platform where data scientists track datasets, code changes, experiments and production models. The resources page holds webinars and reports.\n\n## Links\n\n- Website: <https://www.comet.com/site/resources>\n\nListed under LLM Ops & Evaluation, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

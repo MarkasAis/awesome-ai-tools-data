@@ -1,0 +1,14 @@
+name: "Veryfi"
+description: "Veryfi offers one API that reads checks, IDs, invoices and receipts into structured data, and flags documents that are tampered, AI-generated or duplicated."
+source_url: "https://veryfi.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "ocr"
+  - "accounting"
+tags:
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/veryfi.com.ico"
+markdown: "## Overview\n\nVeryfi offers one API that reads checks, IDs, invoices and receipts into structured data, and flags documents that are tampered, AI-generated or duplicated.\n\n## Links\n\n- Website: <https://veryfi.com/>\n\nListed under Document Extraction, OCR, Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Vizcom"
+description: "Vizcom is an AI design tool for designers of physical products and their colleagues that creates realistic 3D renders from rough sketches within seconds, and it can be started for free."
+source_url: "https://vizcom.com/"
+featured: false
+category:
+  - "design-assistants"
+  - "image-to-image"
+  - "3d-generators"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/vizcom.com.ico"
+markdown: "## Overview\n\nVizcom is an AI design tool for designers of physical products and their colleagues that creates realistic 3D renders from rough sketches within seconds, and it can be started for free.\n\n## Links\n\n- Website: <https://vizcom.com/>\n\nListed under Design Assistants, Image to Image, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

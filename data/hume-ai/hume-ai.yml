@@ -1,0 +1,14 @@
+name: "Hume AI"
+description: "Hume helps AI labs and enterprises build voice AI with more emotional awareness, through evaluation built around voice and human judgment."
+source_url: "https://hume.ai/"
+featured: false
+category:
+  - "voice-assistants"
+  - "llmops-observability"
+  - "text-to-speech"
+tags:
+  - "enterprise"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/hume.ai.ico"
+markdown: "## Overview\n\nHume helps AI labs and enterprises build voice AI with more emotional awareness, through evaluation built around voice and human judgment.\n\n## Links\n\n- Website: <https://hume.ai/>\n\nListed under Voice Assistants & Voice Agents, LLM Ops & Evaluation, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

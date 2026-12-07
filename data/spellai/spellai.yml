@@ -1,0 +1,13 @@
+name: "Spellai"
+description: "Simple generator for pictures and short videos from text prompts, with style templates and image-to-video animation aimed at casual users."
+source_url: "https://spellai.art/"
+featured: false
+category:
+  - "text-to-image"
+  - "art-generators"
+  - "image-to-video"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/spellai.art.ico"
+markdown: "## Overview\n\nSimple generator for pictures and short videos from text prompts, with style templates and image-to-video animation aimed at casual users.\n\n## Links\n\n- Website: <https://spellai.art/>\n\nListed under Text to Image, AI Art Generators, Image to Video.\n"
+updated_at: "2026-12-07 19:52"

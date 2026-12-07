@@ -1,0 +1,13 @@
+name: "Remail.ai"
+description: "Remail is an AI assistant that works across the web, helping with email and writing wherever you happen to be typing."
+source_url: "https://remail.ai/"
+featured: false
+category:
+  - "email-assistants"
+  - "writing-assistants"
+  - "browser-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/remail.ai.ico"
+markdown: "## Overview\n\nRemail is an AI assistant that works across the web, helping with email and writing wherever you happen to be typing.\n\n## Links\n\n- Website: <https://remail.ai/>\n\nListed under Email Assistants, Writing Assistants, Browser Assistants & Extensions.\n"
+updated_at: "2026-12-07 19:52"

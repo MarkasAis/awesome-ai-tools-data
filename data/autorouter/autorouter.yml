@@ -1,0 +1,13 @@
+name: "AutoRouter"
+description: "AutoRouter is a Mac app that gives Claude Code and Codex access to over 20 additional models and selects one for every coding task, starting with the ChatGPT and Claude subscriptions you already have."
+source_url: "https://auto.sh/"
+featured: false
+category:
+  - "llm-gateways"
+  - "code-assistants"
+tags:
+  - "desktop-app"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/auto.sh.ico"
+markdown: "## Overview\n\nAutoRouter is a Mac app that gives Claude Code and Codex access to over 20 additional models and selects one for every coding task, starting with the ChatGPT and Claude subscriptions you already have.\n\n## Links\n\n- Website: <https://auto.sh/>\n\nListed under LLM Gateways & Routers, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

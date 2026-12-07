@@ -1,0 +1,14 @@
+name: "Farna Control"
+description: "Farna Control is a self-hosted governance platform for software delivery that works air-gapped, chaining AI agents, manual tasks and human sign-off with optional evaluation gates and hash-chained audit records."
+source_url: "https://github.com/farnalabs/farna-control"
+featured: false
+category:
+  - "ai-governance"
+  - "devops-cloud"
+tags:
+  - "self-hosted"
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFarna Control is a self-hosted governance platform for software delivery that works air-gapped, chaining AI agents, manual tasks and human sign-off with optional evaluation gates and hash-chained audit records.\n\n## Links\n\n- Repository: <https://github.com/farnalabs/farna-control>\n\nListed under AI Governance & Safety, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

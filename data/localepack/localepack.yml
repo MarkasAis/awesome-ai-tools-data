@@ -1,0 +1,13 @@
+name: "LocalePack"
+description: "LocalePack translates locale files such as messages.json into 52 languages, keeping placeholders and nesting intact, for browser extensions and web apps, with a one-time payment."
+source_url: "https://localepack.app/"
+featured: false
+category:
+  - "translation"
+  - "developer-tools"
+tags:
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/localepack.app.ico"
+markdown: "## Overview\n\nLocalePack translates locale files such as messages.json into 52 languages, keeping placeholders and nesting intact, for browser extensions and web apps, with a one-time payment.\n\n## Links\n\n- Website: <https://localepack.app/>\n\nListed under Translation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Papilot"
+description: "Papilot is an open source, local-first LaTeX editor where you mark up the compiled PDF, let coding agents work in separate Git worktrees, and inspect rendered before-and-after differences."
+source_url: "https://github.com/PapilotAI/papilot"
+featured: false
+category:
+  - "academic-writing"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "local"
+  - "desktop-app"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPapilot is an open source, local-first LaTeX editor where you mark up the compiled PDF, let coding agents work in separate Git worktrees, and inspect rendered before-and-after differences.\n\n## Links\n\n- Repository: <https://github.com/PapilotAI/papilot>\n\nLicense: MIT.\n\nListed under Essay & Academic Writing, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "FractalAI x402 Proofs"
+description: "FractalAI x402 Proofs offers post-quantum verification services for AI agents on Base: Dilithium-2 signatures, on-chain AI-decision attestation and a provenance seal for training data. Each is priced per call in USDC."
+source_url: "https://fractalai.net.co/.well-known/x402.json"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/fractalai.net.co.ico"
+markdown: "## Overview\r\n\r\nFractalAI x402 Proofs provides post-quantum verification services for AI agents, self-facilitated on Base (USDC).\r\n\r\n## Features\r\n\r\n- Dilithium-2 (NIST FIPS 204) signature over any message/hash: $0.02\r\n- AI-decision attestation anchored on-chain via VAID-1: $0.05\r\n- drand + PQC provenance seal for training-data/artifact provenance: $0.05\r\n- Signatures resistant to known classical & quantum attacks per NIST FIPS 204\r\n- Not unbreakable\r\n- Self-facilitated on Base (USDC)\r\n- Discovery manifest at /.well-known/x402.json\r\n\r\n## Pricing\r\n\r\n- Dilithium-2 signature: $0.02\r\n- AI-decision attestation: $0.05\r\n- Provenance seal: $0.05\r\n\r\n## Deployment\r\n\r\nWeb service at fractalai.net.co\r\n\r\n## Discovery\r\n\r\nhttps://fractalai.net.co/.well-known/x402.json\n"
+updated_at: "2026-12-07 19:52"

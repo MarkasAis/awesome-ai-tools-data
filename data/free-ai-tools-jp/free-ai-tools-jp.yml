@@ -1,0 +1,13 @@
+name: "Free AI Tools JP"
+description: "A Japanese-language collection of free AI tools covering text writing, summaries, image processing, voice generation, developer utilities and fortune telling, all usable without registering."
+source_url: "https://free-ai-tools.jp/"
+featured: false
+category:
+  - "writing-assistants"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/free-ai-tools.jp.ico"
+markdown: "## Overview\n\nA Japanese-language collection of free AI tools covering text writing, summaries, image processing, voice generation, developer utilities and fortune telling, all usable without registering.\n\n## Links\n\n- Website: <https://free-ai-tools.jp/>\n\nListed under Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

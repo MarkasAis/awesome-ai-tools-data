@@ -1,0 +1,13 @@
+name: "JFrog Xray"
+description: "Xray scans software supply chains for open source vulnerabilities and license risks, helping DevOps teams rank and fix problems throughout the development lifecycle."
+source_url: "https://jfrog.com/xray"
+featured: false
+category:
+  - "ai-security"
+  - "devops-cloud"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/jfrog.com.ico"
+markdown: "## Overview\n\nXray scans software supply chains for open source vulnerabilities and license risks, helping DevOps teams rank and fix problems throughout the development lifecycle.\n\n## Links\n\n- Website: <https://jfrog.com/xray>\n\nListed under AI Security, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

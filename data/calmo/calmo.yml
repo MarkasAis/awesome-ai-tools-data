@@ -1,0 +1,12 @@
+name: "Calmo"
+description: "Calmo gives engineering teams AI agents to take over site reliability work: investigating incidents, finding what caused them, sorting alerts, running migrations, writing postmortems and tuning performance."
+source_url: "https://getcalmo.com/"
+featured: false
+category:
+  - "devops-cloud"
+  - "monitoring-logs"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/getcalmo.com.ico"
+markdown: "## Overview\n\nCalmo gives engineering teams AI agents to take over site reliability work: investigating incidents, finding what caused them, sorting alerts, running migrations, writing postmortems and tuning performance.\n\n## Links\n\n- Website: <https://getcalmo.com/>\n\nListed under DevOps & Cloud, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

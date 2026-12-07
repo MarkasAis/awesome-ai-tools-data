@@ -1,0 +1,13 @@
+name: "Craiyon"
+description: "Craiyon, previously known as DALL-E mini, is a free model that draws pictures from whatever text you type."
+source_url: "https://craiyon.com/"
+featured: false
+category:
+  - "text-to-image"
+  - "image-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/craiyon.com.ico"
+markdown: "## Overview\n\nCraiyon, previously known as DALL-E mini, is a free model that draws pictures from whatever text you type.\n\n## Links\n\n- Website: <https://craiyon.com/>\n\nListed under Text to Image, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

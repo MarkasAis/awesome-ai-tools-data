@@ -1,0 +1,14 @@
+name: "ChatPods"
+description: "ChatPods is a podcast app with personalized recommendations, quick episode summaries and the ability to ask questions about what was said."
+source_url: "https://chatpods.com/"
+featured: false
+category:
+  - "podcast-tools"
+  - "summarizers"
+  - "ai-search-engines"
+tags:
+  - "mobile-app"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/chatpods.com.ico"
+markdown: "## Overview\n\nChatPods is a podcast app with personalized recommendations, quick episode summaries and the ability to ask questions about what was said.\n\n## Links\n\n- Website: <https://chatpods.com/>\n\nListed under Podcast Tools, Summarizers, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

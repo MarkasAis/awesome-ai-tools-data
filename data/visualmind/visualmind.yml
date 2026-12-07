@@ -1,0 +1,13 @@
+name: "VisualMind"
+description: "VisualMind turns a question, a YouTube video or a link into an AI mind map that you can browse and chat about."
+source_url: "https://visualmind.app/"
+featured: false
+category:
+  - "mind-maps"
+  - "summarizers"
+  - "learning-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/visualmind.app.ico"
+markdown: "## Overview\n\nVisualMind turns a question, a YouTube video or a link into an AI mind map that you can browse and chat about.\n\n## Links\n\n- Website: <https://visualmind.app/>\n\nListed under Mind Maps, Summarizers, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

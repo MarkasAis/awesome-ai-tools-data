@@ -1,0 +1,13 @@
+name: "LANDR"
+description: "LANDR serves musicians with AI mastering, release distribution, plugins, samples, collaboration features and courses on one platform."
+source_url: "https://landr.com/"
+featured: false
+category:
+  - "audio-editing"
+  - "music-generators"
+tags:
+  - "plugin"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/landr.com.ico"
+markdown: "## Overview\n\nLANDR serves musicians with AI mastering, release distribution, plugins, samples, collaboration features and courses on one platform.\n\n## Links\n\n- Website: <https://landr.com/>\n\nListed under Audio Editing & Enhancement, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

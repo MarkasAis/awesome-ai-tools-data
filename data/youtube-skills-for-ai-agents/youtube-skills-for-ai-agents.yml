@@ -1,0 +1,13 @@
+name: "YouTube Skills for AI Agents"
+description: "A set of agent skills that fetch YouTube transcripts, find videos, list channels and pull playlists through TranscriptAPI."
+source_url: "https://github.com/ZeroPointRepo/youtube-skills"
+featured: false
+category:
+  - "youtube-tools"
+  - "transcription"
+tags:
+  - "open-source"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA set of agent skills that fetch YouTube transcripts, find videos, list channels and pull playlists through TranscriptAPI.\n\n## Links\n\n- Repository: <https://github.com/ZeroPointRepo/youtube-skills>\n\nLicense: MIT.\n\nListed under YouTube Tools, Transcription.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "CodeCombat"
+description: "CodeCombat teaches Python, JavaScript and HTML by letting students write real code to solve puzzles in a game, with AI-assisted learning support."
+source_url: "https://codecombat.com/"
+featured: false
+category:
+  - "games-game-dev"
+  - "learning-assistants"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/codecombat.com.ico"
+markdown: "## Overview\n\nCodeCombat teaches Python, JavaScript and HTML by letting students write real code to solve puzzles in a game, with AI-assisted learning support.\n\n## Links\n\n- Website: <https://codecombat.com/>\n\nListed under Games & Game Development, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

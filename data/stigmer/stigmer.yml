@@ -1,0 +1,13 @@
+name: "Stigmer"
+description: "Stigmer is an open-source backend that lets you embed agents in your own product, with libraries to define what they can do and the workflows they follow."
+source_url: "https://github.com/stigmer/stigmer"
+featured: false
+category:
+  - "agent-builders"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nStigmer is an open-source backend that lets you embed agents in your own product, with libraries to define what they can do and the workflows they follow.\n\n## Links\n\n- Repository: <https://github.com/stigmer/stigmer>\n\nLicense: Apache-2.0.\n\nListed under Agent Builders & Frameworks, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

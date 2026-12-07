@@ -1,0 +1,14 @@
+name: "Kuudo Skills"
+description: "Kuudo Skills are guided agent automations for repeated Amazon advertising and seller work such as campaigns, listings, returns and traffic reports, usable from a chat, in code or on the command line."
+source_url: "https://github.com/KuudoAI/skills"
+featured: false
+category:
+  - "ecommerce"
+  - "advertising"
+tags:
+  - "open-source"
+  - "cli"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nKuudo Skills are guided agent automations for repeated Amazon advertising and seller work such as campaigns, listings, returns and traffic reports, usable from a chat, in code or on the command line.\n\n## Links\n\n- Repository: <https://github.com/KuudoAI/skills>\n\nListed under E-commerce, Advertising.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Cramly AI"
+description: "Cramly is an AI study helper for students, pitched as an alternative to Chegg for getting answers and help with schoolwork."
+source_url: "https://cramly.ai/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+  - "academic-writing"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/cramly.ai.ico"
+markdown: "## Overview\n\nCramly is an AI study helper for students, pitched as an alternative to Chegg for getting answers and help with schoolwork.\n\n## Links\n\n- Website: <https://cramly.ai/>\n\nListed under Homework Help, Learning Assistants, Essay & Academic Writing.\n"
+updated_at: "2026-12-07 19:52"

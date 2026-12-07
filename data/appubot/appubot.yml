@@ -1,0 +1,15 @@
+name: "AppuBot"
+description: "AppuBot is a desktop app that runs teams of AI bots which operate the apps and files on a Mac, Windows or Linux computer you own, including scheduled tasks."
+source_url: "https://github.com/sarthakguptadev/AppuBot"
+featured: false
+category:
+  - "autonomous-agents"
+  - "productivity-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "local"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAppuBot is a desktop app that runs teams of AI bots which operate the apps and files on a Mac, Windows or Linux computer you own, including scheduled tasks.\n\n## Links\n\n- Repository: <https://github.com/sarthakguptadev/AppuBot>\n\nLicense: Apache-2.0.\n\nListed under Autonomous Agents, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

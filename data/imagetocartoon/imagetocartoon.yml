@@ -1,0 +1,14 @@
+name: "ImagetoCartoon"
+description: "ImageToCartoon lets you upload a picture, pick a comic, anime or 3D look, and get a cartoon avatar online at no cost."
+source_url: "https://imagetocartoon.com/"
+featured: false
+category:
+  - "anime-comics"
+  - "image-to-image"
+  - "avatar-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/imagetocartoon.com.ico"
+markdown: "## Overview\n\nImageToCartoon lets you upload a picture, pick a comic, anime or 3D look, and get a cartoon avatar online at no cost.\n\n## Links\n\n- Website: <https://imagetocartoon.com/>\n\nListed under Anime & Comics, Image to Image, Avatars & Headshots.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Roboto"
+description: "Roboto is a French platform that makes images, videos and voiceovers from a plain description, quoting the cost first so the user confirms before it creates anything."
+source_url: "https://roboto.fr/"
+featured: false
+category:
+  - "image-generators"
+  - "video-generators"
+  - "text-to-speech"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/roboto.fr.ico"
+markdown: "## Overview\n\nRoboto is a French platform that makes images, videos and voiceovers from a plain description, quoting the cost first so the user confirms before it creates anything.\n\n## Links\n\n- Website: <https://roboto.fr/>\n\nListed under AI Image Generators, AI Video Generators, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

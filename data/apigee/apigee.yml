@@ -1,0 +1,11 @@
+name: "Apigee"
+description: "Google Cloud API management used as an AI gateway to govern and secure LLM APIs and give developers consistent access to models across clouds. Proprietary commercial product offered by Google Cloud."
+source_url: "https://cloud.google.com/solutions/apigee-ai"
+featured: false
+category:
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cloud.google.com.ico"
+markdown: "## Overview\r\n\r\nApigee is Google Cloud API management used as an AI gateway to govern and secure LLM APIs and give developers consistent access to models across clouds.\r\n\r\n## Features\r\n\r\n- Govern and secure LLM APIs\r\n- Consistent access to models across clouds\r\n- Google Cloud API management\r\n\r\n## Pricing Model\r\n\r\nCommercial/Google Cloud pricing.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://cloud.google.com/solutions/apigee-ai#ucj-1-0\n"
+updated_at: "2026-12-07 19:52"

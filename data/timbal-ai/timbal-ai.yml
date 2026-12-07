@@ -1,0 +1,13 @@
+name: "Timbal AI"
+description: "Timbal supplies embedded engineers plus a full platform for building, operating and managing AI-native business applications at enterprises, from pilot to production."
+source_url: "https://timbal.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "developer-tools"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/timbal.ai.ico"
+markdown: "## Overview\n\nTimbal supplies embedded engineers plus a full platform for building, operating and managing AI-native business applications at enterprises, from pilot to production.\n\n## Links\n\n- Website: <https://timbal.ai/>\n\nListed under Agent Builders & Frameworks, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

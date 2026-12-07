@@ -1,0 +1,14 @@
+name: "BrewPage"
+description: "BrewPage gives AI agents free hosting that turns generated web pages, notes, small sites and data files into short-lived HTTPS links via GitHub Action, MCP server or API, with no account needed."
+source_url: "https://brewpage.app/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+tags:
+  - "api"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/brewpage.app.ico"
+markdown: "## Overview\n\nBrewPage gives AI agents free hosting that turns generated web pages, notes, small sites and data files into short-lived HTTPS links via GitHub Action, MCP server or API, with no account needed.\n\n## Links\n\n- Website: <https://brewpage.app/>\n\nListed under Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

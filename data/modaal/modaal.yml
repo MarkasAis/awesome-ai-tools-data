@@ -1,0 +1,14 @@
+name: "Modaal"
+description: "Modaal is a Mac application that creates native mobile software for both iPhone and Android in Swift and Kotlin, using the coding agent you already subscribe to and a spec you sign off on beforehand."
+source_url: "https://modaal.dev/"
+featured: false
+category:
+  - "app-builders"
+  - "code-assistants"
+tags:
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/modaal.dev.ico"
+markdown: "## Overview\n\nModaal is a Mac application that creates native mobile software for both iPhone and Android in Swift and Kotlin, using the coding agent you already subscribe to and a spec you sign off on beforehand.\n\n## Links\n\n- Website: <https://modaal.dev/>\n\nListed under AI App Builders, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

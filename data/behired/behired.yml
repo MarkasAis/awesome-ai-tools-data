@@ -1,0 +1,13 @@
+name: "Behired"
+description: "Behired is a German-language job application assistant that adapts your CV to each posting, writes cover letters, prepares you for interviews and tracks applications."
+source_url: "https://behired.net/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+  - "interview-prep"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/behired.net.ico"
+markdown: "## Overview\n\nBehired is a German-language job application assistant that adapts your CV to each posting, writes cover letters, prepares you for interviews and tracks applications.\n\n## Links\n\n- Website: <https://behired.net/>\n\nListed under Resumes & Cover Letters, Job Search, Interview Prep.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Grokipedia"
+description: "Grokipedia is an AI-written online encyclopedia, released as open source, that sets out to collect all human knowledge."
+source_url: "https://grokipedia.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "research-tools"
+tags:
+  - "open-source"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/grokipedia.com.ico"
+markdown: "## Overview\n\nGrokipedia is an AI-written online encyclopedia, released as open source, that sets out to collect all human knowledge.\n\n## Links\n\n- Website: <https://grokipedia.com/>\n\nListed under Knowledge Bases, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

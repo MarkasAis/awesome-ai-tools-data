@@ -1,0 +1,13 @@
+name: "table.studio"
+description: "table.studio is a spreadsheet where agent-driven cells extract, enrich and analyze data, suited to research and content work."
+source_url: "https://table.studio/"
+featured: false
+category:
+  - "spreadsheets"
+  - "research-tools"
+  - "web-scraping"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/table.studio.ico"
+markdown: "## Overview\n\ntable.studio is a spreadsheet where agent-driven cells extract, enrich and analyze data, suited to research and content work.\n\n## Links\n\n- Website: <https://table.studio/>\n\nListed under Spreadsheets, Research Tools, Web Scraping & Data Extraction.\n"
+updated_at: "2026-12-07 19:52"

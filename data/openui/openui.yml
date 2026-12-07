@@ -1,0 +1,14 @@
+name: "OpenUI"
+description: "OpenUI is open-source infrastructure that lets AI apps and agents reply with interactive interface components instead of only text, using your own models, components and design system."
+source_url: "https://openui.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "ui-ux-design"
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/openui.com.ico"
+markdown: "## Overview\n\nOpenUI is open-source infrastructure that lets AI apps and agents reply with interactive interface components instead of only text, using your own models, components and design system.\n\n## Links\n\n- Website: <https://openui.com/>\n\nListed under Developer Tools, UI & UX Design, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

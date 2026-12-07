@@ -1,0 +1,13 @@
+name: "Havoptic"
+description: "A free release tracker that gathers changelogs from AI coding tools such as Claude Code, Codex CLI, Cursor and Gemini CLI and explains each in plain English."
+source_url: "https://havoptic.com/"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/havoptic.com.ico"
+markdown: "## Overview\n\nA free release tracker that gathers changelogs from AI coding tools such as Claude Code, Codex CLI, Cursor and Gemini CLI and explains each in plain English.\n\n## Links\n\n- Website: <https://havoptic.com/>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

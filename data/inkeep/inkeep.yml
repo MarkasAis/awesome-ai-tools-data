@@ -1,0 +1,15 @@
+name: "Inkeep"
+description: "Inkeep is an agent platform where engineers and business teams build customer experience agents together, via a visual no-code builder or a developer SDK with two-way sync."
+source_url: "https://inkeep.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "customer-support"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/inkeep.com.ico"
+markdown: "## Overview\n\nInkeep is an agent platform where engineers and business teams build customer experience agents together, via a visual no-code builder or a developer SDK with two-way sync.\n\n## Links\n\n- Website: <https://inkeep.com/>\n\nListed under Agent Builders & Frameworks, Customer Support, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

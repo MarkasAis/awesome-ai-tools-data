@@ -1,0 +1,11 @@
+name: "Sonara"
+description: "Sonara learns your preferences, finds jobs that are currently hiring, and applies to them on your behalf so you can reach far more openings."
+source_url: "https://sonara.ai/"
+featured: false
+category:
+  - "job-search"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/sonara.ai.ico"
+markdown: "## Overview\n\nSonara learns your preferences, finds jobs that are currently hiring, and applies to them on your behalf so you can reach far more openings.\n\n## Links\n\n- Website: <https://sonara.ai/>\n\nListed under Job Search.\n"
+updated_at: "2026-12-07 19:52"

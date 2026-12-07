@@ -1,0 +1,14 @@
+name: "Virtual Staging AI"
+description: "Fills photos of empty rooms with realistic furniture in about ten seconds per image, aimed at real estate listings, with a free trial."
+source_url: "https://virtualstagingai.app/"
+featured: false
+category:
+  - "interior-architecture"
+  - "real-estate"
+  - "photo-editors"
+tags:
+  - "free-trial"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/virtualstagingai.app.ico"
+markdown: "## Overview\n\nFills photos of empty rooms with realistic furniture in about ten seconds per image, aimed at real estate listings, with a free trial.\n\n## Links\n\n- Website: <https://virtualstagingai.app/>\n\nListed under Interior & Architecture, Real Estate, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

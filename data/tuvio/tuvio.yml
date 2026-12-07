@@ -1,0 +1,13 @@
+name: "Tuvio"
+description: "Tuvio runs free security scans on apps built with AI, checking Supabase row-level security, secrets left in git history, vulnerable packages and the live site, then has an AI write a fix prompt."
+source_url: "https://tuvio.dev/"
+featured: false
+category:
+  - "ai-security"
+  - "testing-qa"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/tuvio.dev.ico"
+markdown: "## Overview\n\nTuvio runs free security scans on apps built with AI, checking Supabase row-level security, secrets left in git history, vulnerable packages and the live site, then has an AI write a fix prompt.\n\n## Links\n\n- Website: <https://tuvio.dev/>\n\nListed under AI Security, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

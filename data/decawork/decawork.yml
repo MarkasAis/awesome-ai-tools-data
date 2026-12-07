@@ -1,0 +1,14 @@
+name: "Decawork"
+description: "Decawork trains compact models on a company's own rules, task details and action history, so each AI agent step can be approved or blocked instantly."
+source_url: "https://decawork.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "ai-governance"
+  - "agent-builders"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/decawork.ai.ico"
+markdown: "## Overview\n\nDecawork trains compact models on a company's own rules, task details and action history, so each AI agent step can be approved or blocked instantly.\n\n## Links\n\n- Website: <https://decawork.ai/>\n\nListed under Agent Infrastructure, AI Governance & Safety, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

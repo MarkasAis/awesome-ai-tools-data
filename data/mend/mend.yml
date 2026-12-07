@@ -1,0 +1,13 @@
+name: "Mend"
+description: "Mend.io brings code security and AI-specific security under one roof, closing gaps that separate tools leave, and is also known for open-source vulnerability and license compliance checks."
+source_url: "https://www.mend.io/"
+featured: false
+category:
+  - "ai-security"
+  - "developer-tools"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/mend.io.ico"
+markdown: "## Overview\n\nMend.io brings code security and AI-specific security under one roof, closing gaps that separate tools leave, and is also known for open-source vulnerability and license compliance checks.\n\n## Links\n\n- Website: <https://www.mend.io/>\n\nListed under AI Security, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

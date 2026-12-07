@@ -1,0 +1,12 @@
+name: "HSH Data-on-Demand"
+description: "HSH Data-on-Demand supplies made-to-order B2B data for AI agents on Base mainnet. Describe a data need in plain language, get a quote and pay per call in USDC via x402, over HTTP or MCP with no signup."
+source_url: "https://dod.hshintelligence.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/dod.hshintelligence.com.ico"
+markdown: "## Overview\r\n\r\nHSH Data-on-Demand provides made-to-order B2B data for AI agents on Base mainnet, with custom quotes and per-call USDC payments via x402.\r\n\r\n## Features\r\n\r\n- Describe any data need in plain language\r\n- Receive a custom quote\r\n- Pay per call in USDC via x402\r\n- Live company intelligence (hsh_company_intelligence at $0.02/call)\r\n- Free /v1/quote-smart discovery\r\n- Arbitrary data fulfillment: lead lists, contact enrichment, custom pulls\r\n- Quoted by scope ($1–$50)\r\n- No signup, no API keys\r\n- HTTP API and MCP Streamable HTTP transports\r\n- Agent manifest at /.well-known/agent-manifest.json\r\n- x402 catalog\r\n\r\n## Pricing\r\n\r\n- $0.02/call for company intelligence\r\n- Custom quotes: $1–$50 by scope\r\n\r\n## Deployment\r\n\r\nCloud-hosted on Base mainnet via x402 payment rail.\n"
+updated_at: "2026-12-07 19:52"

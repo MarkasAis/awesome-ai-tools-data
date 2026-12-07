@@ -1,0 +1,12 @@
+name: "Chowdeck"
+description: "An on-demand delivery app in Africa for restaurant meals, groceries, drinks and medicines from nearby stores and local markets, with personalized suggestions."
+source_url: "https://chowdeck.com/"
+featured: false
+category:
+  - "ecommerce"
+tags:
+  - "mobile-app"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/chowdeck.com.ico"
+markdown: "## Overview\n\nAn on-demand delivery app in Africa for restaurant meals, groceries, drinks and medicines from nearby stores and local markets, with personalized suggestions.\n\n## Links\n\n- Website: <https://chowdeck.com/>\n\nListed under E-commerce.\n"
+updated_at: "2026-12-07 19:52"

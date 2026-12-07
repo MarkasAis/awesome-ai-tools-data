@@ -1,0 +1,13 @@
+name: "Omnigraph"
+description: "Omnigraph is an open-source graph database built on object storage with typed ontology and Git-style branching, so agents can branch and merge data; written in Rust with traversal, vector and BM25 search in one runtime."
+source_url: "https://github.com/ModernRelay/omnigraph"
+featured: false
+category:
+  - "sql-database"
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOmnigraph is an open-source graph database built on object storage with typed ontology and Git-style branching, so agents can branch and merge data; written in Rust with traversal, vector and BM25 search in one runtime.\n\n## Links\n\n- Repository: <https://github.com/ModernRelay/omnigraph>\n\nLicense: MIT.\n\nListed under SQL & Database Assistants, Vector Databases & Search.\n"
+updated_at: "2026-12-07 19:52"

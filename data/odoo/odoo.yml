@@ -1,0 +1,14 @@
+name: "Odoo"
+description: "Open-source business application suite including CRM, sales, and marketing automation modules. Community edition is self-hosted; enterprise cloud version includes AI features. AGPL license."
+source_url: "https://www.odoo.com/"
+featured: false
+category:
+  - "crm"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/odoo.com.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://www.odoo.com/>\r\n- Repository: <https://github.com/odoo/odoo>\r\n\r\nLicense: GNU AGPL v3.\n"
+updated_at: "2026-12-07 19:52"

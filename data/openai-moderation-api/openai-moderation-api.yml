@@ -1,0 +1,12 @@
+name: "OpenAI Moderation API"
+description: "OpenAI's built-in content moderation API that scans LLM inputs and outputs across categories including hate speech, self-harm, sexual/violent content, and illegal activity requests. Used as a backstop output filter for GPT models."
+source_url: "https://platform.openai.com/docs/guides/moderation"
+featured: false
+category:
+  - "open-source-models"
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/platform.openai.com.ico"
+markdown: "## Overview\r\n\r\nOpenAI's Moderation API is a content filtering service that detects potentially harmful categories in text inputs and outputs, enabling developers to block or flag policy-violating content before it reaches end users.\r\n\r\n## Features\r\n\r\n- **Multi-category detection**: Identifies hate speech, self-harm, sexual content, violence, illegal activity requests, and other harmful content types\r\n- **Severity scoring**: Provides per-category risk scores allowing configurable threshold tuning\r\n- **Input and output filtering**: Can be applied to both user prompts and model responses\r\n- **Cloud-hosted API**: Fully managed by OpenAI with regular model updates\r\n- **Integrated with base models**: GPT models themselves are alignment-trained (RLHF) to refuse harmful requests, with the Moderation API serving as an additional backstop\r\n\r\n## Use Cases\r\n\r\n- Content moderation for user-facing chatbots and generation endpoints\r\n- Compliance filtering for enterprise deployments\r\n- Automated content flagging for human review workflows\r\n\r\n## Limitations\r\n\r\n- Code-related queries may be misclassified as potential exploits\r\n- Multilingual coverage remains a gap, non-English jailbreaks can bypass filters\r\n- False positives occur for benign content containing trigger words\r\n\r\n## Pricing\r\n\r\nFree to use for standard moderation categories. No additional usage cost reported.\n"
+updated_at: "2026-12-07 19:52"

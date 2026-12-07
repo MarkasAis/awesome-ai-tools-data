@@ -1,0 +1,13 @@
+name: "CodeAnt AI"
+description: "CodeAnt AI uses agents backed by security researchers to review code from pull request to production and run penetration tests."
+source_url: "https://codeant.ai/"
+featured: false
+category:
+  - "code-review"
+  - "ai-security"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/codeant.ai.ico"
+markdown: "## Overview\n\nCodeAnt AI uses agents backed by security researchers to review code from pull request to production and run penetration tests.\n\n## Links\n\n- Website: <https://codeant.ai/>\n\nListed under Code Review, AI Security, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

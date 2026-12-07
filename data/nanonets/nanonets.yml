@@ -1,0 +1,13 @@
+name: "Nanonets"
+description: "Nanonets turns manual back-office processes such as accounts payable and claims into AI agents, using OCR to deliver clean data to systems like SAP and Salesforce."
+source_url: "https://nanonets.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/nanonets.com.ico"
+markdown: "## Overview\n\nNanonets turns manual back-office processes such as accounts payable and claims into AI agents, using OCR to deliver clean data to systems like SAP and Salesforce.\n\n## Links\n\n- Website: <https://nanonets.com/>\n\nListed under Document Extraction, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

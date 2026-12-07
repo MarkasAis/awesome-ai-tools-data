@@ -1,0 +1,13 @@
+name: "MREA"
+description: "Multi-role enterprise agent governance framework with separate Architect, Auditor, and Implementer roles, enforcing human approval gates and independent audits to prevent self-validation bias in AI-assisted development."
+source_url: "https://github.com/JairValle/mrea-framework"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nMREA is a multi-role enterprise agent governance framework.\r\n\r\n## Features\r\n\r\n- Separate Architect, Auditor, and Implementer roles\r\n- Human approval gates\r\n- Independent audits\r\n- Prevents self-validation bias\r\n\r\n## Deployment\r\n\r\nSelf-hosted\r\n\r\n## License\r\n\r\nNot specified\n"
+updated_at: "2026-12-07 19:52"

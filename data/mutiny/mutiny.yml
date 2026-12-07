@@ -1,0 +1,15 @@
+name: "Mutiny"
+description: "Mutiny is a sales assistant for enterprise teams that personalizes websites for target accounts, helping marketers turn buyer interest into pipeline without engineers."
+source_url: "https://mutinyhq.com/"
+featured: false
+category:
+  - "sales-assistants"
+  - "marketing-content"
+  - "lead-generation"
+tags:
+  - "no-code"
+  - "enterprise"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/mutinyhq.com.ico"
+markdown: "## Overview\n\nMutiny is a sales assistant for enterprise teams that personalizes websites for target accounts, helping marketers turn buyer interest into pipeline without engineers.\n\n## Links\n\n- Website: <https://mutinyhq.com/>\n\nListed under Sales Assistants, Marketing Content & Plans, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

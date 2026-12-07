@@ -1,0 +1,13 @@
+name: "AuthoredUp"
+description: "AuthoredUp helps people and teams draft, format and preview LinkedIn posts before publishing, then follow how their content and audience grow over time."
+source_url: "https://authoredup.com/"
+featured: false
+category:
+  - "linkedin-tools"
+  - "social-media"
+tags:
+  - "browser-extension"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/authoredup.com.ico"
+markdown: "## Overview\n\nAuthoredUp helps people and teams draft, format and preview LinkedIn posts before publishing, then follow how their content and audience grow over time.\n\n## Links\n\n- Website: <https://authoredup.com/>\n\nListed under LinkedIn Tools, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

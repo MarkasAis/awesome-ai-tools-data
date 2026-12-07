@@ -1,0 +1,12 @@
+name: "Reverb-TTS"
+description: "An open-source text-to-speech model hosted on Hugging Face by software-mansion. It is a neural TTS model available for inference and fine-tuning on the Hugging Face Hub."
+source_url: "https://huggingface.co/software-mansion/Reverb-TTS"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "open-source"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nReverb-TTS is an open-source text-to-speech model hosted on Hugging Face by software-mansion.\r\n\r\n## Details\r\n\r\n- Task: Text-to-Speech\r\n- Platform: Hugging Face Hub\r\n- Updated: 3 days ago\r\n- Downloads: 2.41k\r\n- Likes: 222\r\n\r\n## License\r\n\r\nLicense information is available on the Hugging Face model page.\r\n\r\n## Repository\r\n\r\nhttps://huggingface.co/software-mansion/Reverb-TTS\n"
+updated_at: "2026-12-07 19:52"

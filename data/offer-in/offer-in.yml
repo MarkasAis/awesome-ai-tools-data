@@ -1,0 +1,12 @@
+name: "Offer IN"
+description: "Offer IN is a copilot for online job interviews and coding tests. It answers with live web lookups, reads your screen and keeps clipboard text synced between devices."
+source_url: "https://offerin.cn/"
+featured: false
+category:
+  - "interview-prep"
+  - "job-search"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/offerin.cn.ico"
+markdown: "## Overview\n\nOffer IN is a copilot for online job interviews and coding tests. It answers with live web lookups, reads your screen and keeps clipboard text synced between devices.\n\n## Links\n\n- Website: <https://offerin.cn/>\n\nListed under Interview Prep, Job Search.\n"
+updated_at: "2026-12-07 19:52"

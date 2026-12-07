@@ -1,0 +1,14 @@
+name: "SQLAI.ai"
+description: "SQLAI.ai gives schema-aware generators that write, speed up, check and explain SQL, whether you have a plain question, a sluggish query or code you want to understand."
+source_url: "https://sqlai.ai/"
+featured: false
+category:
+  - "sql-database"
+  - "developer-tools"
+  - "data-analysis"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/sqlai.ai.ico"
+markdown: "## Overview\n\nSQLAI.ai gives schema-aware generators that write, speed up, check and explain SQL, whether you have a plain question, a sluggish query or code you want to understand.\n\n## Links\n\n- Website: <https://sqlai.ai/>\n\nListed under SQL & Database Assistants, Developer Tools, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

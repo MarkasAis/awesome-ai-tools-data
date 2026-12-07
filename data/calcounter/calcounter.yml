@@ -1,0 +1,13 @@
+name: "CalCounter"
+description: "CalCounter estimates calories from a photo of your meal and chats with you about personalized recipes and diet guidance."
+source_url: "https://calcounter.com/"
+featured: false
+category:
+  - "sports-fitness"
+  - "image-recognition"
+  - "cooking-recipes"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/calcounter.com.ico"
+markdown: "## Overview\n\nCalCounter estimates calories from a photo of your meal and chats with you about personalized recipes and diet guidance.\n\n## Links\n\n- Website: <https://calcounter.com/>\n\nListed under Sports & Fitness, Image Recognition & Vision, Cooking & Recipes.\n"
+updated_at: "2026-12-07 19:52"

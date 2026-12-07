@@ -1,0 +1,13 @@
+name: "Evoto AI"
+description: "Evoto is photo software for photographers that covers culling, RAW editing, color grading and portrait retouching in a single workflow."
+source_url: "https://evoto.ai/"
+featured: false
+category:
+  - "photo-editors"
+  - "image-enhancers"
+tags:
+  - "desktop-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/evoto.ai.ico"
+markdown: "## Overview\n\nEvoto is photo software for photographers that covers culling, RAW editing, color grading and portrait retouching in a single workflow.\n\n## Links\n\n- Website: <https://evoto.ai/>\n\nListed under AI Photo Editors, Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "ClawBench"
+description: "Open benchmark for evaluating AI web agents on 283 real-world tasks across live websites, with Docker-isolated runs and request interception before irreversible actions. Open-source project hosted on GitHub under the TIGER-AI-Lab organization."
+source_url: "https://github.com/TIGER-AI-Lab/ClawBench"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nClawBench is an open benchmark for evaluating AI web agents on real-world tasks across live websites.\r\n\r\n## Features\r\n\r\n- 283 real-world tasks across live websites\r\n- Docker-isolated runs for safety\r\n- Request interception before irreversible actions\r\n- Designed for AI web agent evaluation\r\n\r\n## License\r\n\r\nOpen-source (GitHub repository)\r\n\r\n## Repository\r\n\r\nhttps://github.com/TIGER-AI-Lab/ClawBench\n"
+updated_at: "2026-12-07 19:52"

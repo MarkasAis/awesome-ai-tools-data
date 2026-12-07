@@ -1,0 +1,12 @@
+name: "Chooch"
+description: "Chooch applies computer vision to video streams and now offers a hospital inventory system that keeps supply rooms current without manual scanning or counting."
+source_url: "https://www.chooch.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "health-medicine"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/chooch.com.ico"
+markdown: "## Overview\n\nChooch applies computer vision to video streams and now offers a hospital inventory system that keeps supply rooms current without manual scanning or counting.\n\n## Links\n\n- Website: <https://www.chooch.com/>\n\nListed under Image Recognition & Vision, Health & Medicine.\n"
+updated_at: "2026-12-07 19:52"

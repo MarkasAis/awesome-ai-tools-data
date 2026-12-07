@@ -1,0 +1,14 @@
+name: "FunBlocks"
+description: "FunBlocks is an AI workspace where you map ideas, then develop them into documents, slides and writing, with a browser assistant included."
+source_url: "https://funblocks.net/"
+featured: false
+category:
+  - "mind-maps"
+  - "presentations"
+  - "document-assistants"
+tags:
+  - "browser-extension"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/funblocks.net.ico"
+markdown: "## Overview\n\nFunBlocks is an AI workspace where you map ideas, then develop them into documents, slides and writing, with a browser assistant included.\n\n## Links\n\n- Website: <https://funblocks.net/>\n\nListed under Mind Maps, Presentation Makers, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

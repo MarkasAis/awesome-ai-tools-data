@@ -1,0 +1,12 @@
+name: "Front"
+description: "Front is a customer service platform where support, sales and operations teams work alongside AI agents to resolve customer requests."
+source_url: "https://front.com/"
+featured: false
+category:
+  - "customer-support"
+  - "team-collaboration"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/front.com.ico"
+markdown: "## Overview\n\nFront is a customer service platform where support, sales and operations teams work alongside AI agents to resolve customer requests.\n\n## Links\n\n- Website: <https://front.com/>\n\nListed under Customer Support, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

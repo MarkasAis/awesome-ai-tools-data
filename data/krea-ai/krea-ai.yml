@@ -1,0 +1,14 @@
+name: "Krea AI"
+description: "Krea is a studio for generating images and video that can learn your own styles, concepts or products, with an image upscaler and a free tier."
+source_url: "https://krea.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "video-generators"
+  - "image-enhancers"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/krea.ai.ico"
+markdown: "## Overview\n\nKrea is a studio for generating images and video that can learn your own styles, concepts or products, with an image upscaler and a free tier.\n\n## Links\n\n- Website: <https://krea.ai/>\n\nListed under AI Image Generators, AI Video Generators, Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

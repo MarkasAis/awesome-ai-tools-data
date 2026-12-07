@@ -1,0 +1,12 @@
+name: "Parasoft"
+description: "Parasoft is a testing platform that covers static analysis, unit tests and API tests through the whole software lifecycle, mixing AI assistance with human judgment to check quality."
+source_url: "https://www.parasoft.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/parasoft.com.ico"
+markdown: "## Overview\n\nParasoft is a testing platform that covers static analysis, unit tests and API tests through the whole software lifecycle, mixing AI assistance with human judgment to check quality.\n\n## Links\n\n- Website: <https://www.parasoft.com/>\n\nListed under Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

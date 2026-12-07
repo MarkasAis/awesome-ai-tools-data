@@ -1,0 +1,15 @@
+name: "Audiotype"
+description: "Audiotype turns audio and video files into editable text transcripts and subtitles in more than 36 languages, with no account needed to try it."
+source_url: "https://audiotype.org/"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+  - "captions-subtitles"
+tags:
+  - "free-trial"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/audiotype.org.ico"
+markdown: "## Overview\n\nAudiotype turns audio and video files into editable text transcripts and subtitles in more than 36 languages, with no account needed to try it.\n\n## Links\n\n- Website: <https://audiotype.org/>\n\nListed under Transcription, Speech to Text, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "ICME Labs"
+description: "ICME Labs offers formal verification of AI agent actions. Natural language policies compile to SMT-LIB logic checked by an SMT solver, with zero knowledge proofs and cryptographic audit trails for each decision."
+source_url: "https://docs.icme.io/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.icme.io.ico"
+markdown: "## Overview\r\n\r\nICME Labs provides formal verification for AI agent actions using the ARc paper approach.\r\n\r\n## Features\r\n\r\n- Natural language policies compile to SMT-LIB formal logic\r\n- Checked by an SMT solver: SAT = allowed, UNSAT = blocked\r\n- Wrapped in zero knowledge proofs for sub-1s verification\r\n- Private policies\r\n- Cryptographic audit trails per decision\r\n- 99%+ soundness under adversarial pressure\r\n\r\n## Pricing\r\n\r\n$0.10 USDC per check on Base, no account needed. Live demo policy available.\n"
+updated_at: "2026-12-07 19:52"

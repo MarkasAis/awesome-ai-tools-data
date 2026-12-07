@@ -1,0 +1,14 @@
+name: "Aippy"
+description: "Aippy lets anyone describe an idea in plain language and get a playable mini-game or interactive creation to remix and share, with no coding."
+source_url: "https://aippy.ai/"
+featured: false
+category:
+  - "games-game-dev"
+  - "app-builders"
+  - "fun-tools"
+tags:
+  - "no-code"
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/aippy.ai.ico"
+markdown: "## Overview\n\nAippy lets anyone describe an idea in plain language and get a playable mini-game or interactive creation to remix and share, with no coding.\n\n## Links\n\n- Website: <https://aippy.ai/>\n\nListed under Games & Game Development, AI App Builders, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

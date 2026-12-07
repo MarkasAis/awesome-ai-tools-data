@@ -1,0 +1,12 @@
+name: "Automaited"
+description: "Automaited uses AI agents to check and process customer orders against your business rules and existing ERP, leaving your staff to handle only the exceptions."
+source_url: "https://automaited.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "workflow-automation"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/automaited.com.ico"
+markdown: "## Overview\n\nAutomaited uses AI agents to check and process customer orders against your business rules and existing ERP, leaving your staff to handle only the exceptions.\n\n## Links\n\n- Website: <https://automaited.com/>\n\nListed under Document Extraction, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "AIFast Model Check"
+description: "A free browser tool that checks public OpenAI-compatible API endpoints for declared model, token handling, streaming and tool calls, to help spot relay services that misroute or downgrade models."
+source_url: "https://docs.aifast.hk/model-check"
+featured: false
+category:
+  - "testing-qa"
+  - "llmops-observability"
+tags:
+  - "free-plan"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.aifast.hk.ico"
+markdown: "## Overview\n\nA free browser tool that checks public OpenAI-compatible API endpoints for declared model, token handling, streaming and tool calls, to help spot relay services that misroute or downgrade models.\n\n## Links\n\n- Website: <https://docs.aifast.hk/model-check>\n\nListed under Testing & QA, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

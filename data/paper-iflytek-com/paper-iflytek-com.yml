@@ -1,0 +1,13 @@
+name: "星火科研助手"
+description: "Spark Research Assistant supports researchers from literature survey and review generation to paper reading, deep research, academic writing, a knowledge base and an agent."
+source_url: "https://paper.iflytek.com/"
+featured: false
+category:
+  - "research-tools"
+  - "academic-writing"
+  - "pdf-tools"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/paper.iflytek.com.ico"
+markdown: "## Overview\n\nSpark Research Assistant supports researchers from literature survey and review generation to paper reading, deep research, academic writing, a knowledge base and an agent.\n\n## Links\n\n- Website: <https://paper.iflytek.com/>\n\nListed under Research Tools, Essay & Academic Writing, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Fibery"
+description: "Fibery is a platform for work, intended to replace scattered tools and join teams up in one place."
+source_url: "https://fibery.com/"
+featured: false
+category:
+  - "project-management"
+  - "knowledge-management"
+  - "team-collaboration"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/fibery.com.ico"
+markdown: "## Overview\n\nFibery is a platform for work, intended to replace scattered tools and join teams up in one place.\n\n## Links\n\n- Website: <https://fibery.com/>\n\nListed under Project Management, Knowledge Bases, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

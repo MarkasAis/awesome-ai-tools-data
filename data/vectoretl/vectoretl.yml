@@ -1,0 +1,13 @@
+name: "VectorETL"
+description: "Powerful and flexible ETL framework designed to streamline the process of extracting data from various sources, converting it into vector embeddings, and loading these embeddings into a range of vector databases. Requires no code to execute end-to-end processes."
+source_url: "https://github.com/ContextData/VectorETL"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "no-code"
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nVectorETL is a powerful and flexible ETL framework designed to streamline the process of extracting data from various sources, converting it into vector embeddings, and loading these embeddings into a range of vector databases.\r\n\r\n## Key Features\r\n\r\n- **No-Code Configuration**: Execute end-to-end ETL processes with easily configurable YAML or JSON files\r\n- **Multiple Data Sources**: Extract data from databases, APIs, files, and other sources\r\n- **Embedding Generation**: Convert data into vector embeddings using various embedding models\r\n- **Multiple Vector Database Support**: Load embeddings into Pinecone, Weaviate, Milvus, Chroma, and more\r\n- **Flexible Pipeline**: Customizable ETL pipeline stages\r\n- **Batch Processing**: Efficient processing of large datasets\r\n- **Error Handling**: Reliable error handling and retry mechanisms\r\n\r\n## Architecture\r\n\r\nThe framework consists of three main components:\r\n\r\n1. **Extractors**: Pull data from various sources\r\n2. **Transformers**: Convert data into vector embeddings\r\n3. **Loaders**: Insert embeddings into vector databases\r\n\r\n## Configuration\r\n\r\nConfigure pipelines using simple YAML or JSON files:\r\n\r\n```yaml\r\nsource:\r\n  type: csv\r\n  path: /data/documents.csv\r\n\r\nconvert:\r\n  embedding_model: sentence-transformers/all-MiniLM-L6-v2\r\n  chunk_size: 512\r\n\r\ndestination:\r\n  type: pinecone\r\n  index: my-index\r\n```\r\n\r\n## Supported Sources\r\n\r\n- CSV/JSON files\r\n- SQL databases\r\n- REST APIs\r\n- Cloud storage (S3, GCS, Azure)\r\n- Document stores\r\n\r\n## Supported Destinations\r\n\r\n- Pinecone\r\n- Weaviate\r\n- Milvus\r\n- Qdrant\r\n- Chroma\r\n- PostgreSQL with pgvector\r\n\r\n## Use Cases\r\n\r\n- Migrating data to vector databases\r\n- Building RAG (Retrieval-Augmented Generation) applications\r\n- Creating semantic search systems\r\n- Data pipeline automation\r\n- Batch embedding generation\r\n\r\n## Pricing\r\n\r\nFree and open-source under MIT license.\n"
+updated_at: "2026-12-07 19:52"

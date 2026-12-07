@@ -1,0 +1,14 @@
+name: "Rowy"
+description: "Rowy gives Firebase and Google Cloud developers a spreadsheet-style editor for Firestore, with auth management, an instant admin panel and cloud functions you can extend in code."
+source_url: "https://rowy.io/"
+featured: false
+category:
+  - "no-code-low-code"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/rowy.io.ico"
+markdown: "## Overview\n\nRowy gives Firebase and Google Cloud developers a spreadsheet-style editor for Firestore, with auth management, an instant admin panel and cloud functions you can extend in code.\n\n## Links\n\n- Website: <https://rowy.io/>\n\nListed under No-Code & Low-Code, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

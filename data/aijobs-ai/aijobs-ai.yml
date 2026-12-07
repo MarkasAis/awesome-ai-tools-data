@@ -1,0 +1,11 @@
+name: "AIJobs.ai"
+description: "A job board focused on careers in artificial intelligence, ML and data science, with openings from startups and large employers."
+source_url: "https://aijobs.ai/"
+featured: false
+category:
+  - "job-search"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/aijobs.ai.ico"
+markdown: "## Overview\n\nA job board focused on careers in artificial intelligence, ML and data science, with openings from startups and large employers.\n\n## Links\n\n- Website: <https://aijobs.ai/>\n\nListed under Job Search.\n"
+updated_at: "2026-12-07 19:52"

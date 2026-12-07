@@ -1,0 +1,12 @@
+name: "remove.bg"
+description: "remove.bg takes the background out of photos using AI, and now sits within Canva's background remover feature."
+source_url: "https://www.canva.com/features/background-remover"
+featured: false
+category:
+  - "background-removers"
+  - "photo-editors"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/canva.com.ico"
+markdown: "## Overview\n\nremove.bg takes the background out of photos using AI, and now sits within Canva's background remover feature.\n\n## Links\n\n- Website: <https://www.canva.com/features/background-remover>\n\nListed under Background Removers, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

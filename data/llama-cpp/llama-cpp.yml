@@ -1,0 +1,12 @@
+name: "llama.cpp"
+description: "llama.cpp is a C++ inference engine for running LLMs on consumer CPUs and GPUs. It introduced the GGUF quantization format, which allows 4-bit and 8-bit models to run with low memory use on Mac, Linux and embedded devices."
+source_url: "https://github.com/ggml-org/llama.cpp"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nllama.cpp is a plain C/C++ implementation for running large language models efficiently on consumer hardware, including CPU-only systems. It is one of the most performant and widely supported inference engines, particularly for GGUF quantized models.\r\n\r\n## Features\r\n\r\n- CPU-friendly inference, works on older hardware\r\n- Supports GGUF quantized models\r\n- Runs models without requiring a GPU\r\n- Minimal dependencies\r\n- Cross-platform support (Linux, macOS, Windows)\r\n- Strong community and active development\r\n\r\n## Deployment\r\n\r\n- Designed for local, on-device inference\r\n- Works on systems without dedicated GPUs\r\n- Supports GGUF quantization formats for maximum compatibility\r\n- Ideal when GPU resources are unavailable or cost-prohibitive\r\n\r\n## Pricing\r\n\r\nFree and open source under the MIT license.\n"
+updated_at: "2026-12-07 19:52"

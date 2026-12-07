@@ -1,0 +1,14 @@
+name: "OpenCat"
+description: "OpenCat is a native chat client for Mac, iPhone and iPad that works with several AI models and adds voice chat, picture generation and Siri shortcuts."
+source_url: "https://opencat.app/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "personal-assistants"
+tags:
+  - "desktop-app"
+  - "mobile-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/opencat.app.ico"
+markdown: "## Overview\n\nOpenCat is a native chat client for Mac, iPhone and iPad that works with several AI models and adds voice chat, picture generation and Siri shortcuts.\n\n## Links\n\n- Website: <https://opencat.app/>\n\nListed under AI Chatbots, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

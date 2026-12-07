@@ -1,0 +1,11 @@
+name: "Monk"
+description: "Monk automates accounts receivable for finance teams, handling collections and cash application so invoices get paid sooner and fewer overdue issues slip through."
+source_url: "https://monk.com/"
+featured: false
+category:
+  - "accounting"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/monk.com.ico"
+markdown: "## Overview\n\nMonk automates accounts receivable for finance teams, handling collections and cash application so invoices get paid sooner and fewer overdue issues slip through.\n\n## Links\n\n- Website: <https://monk.com/>\n\nListed under Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

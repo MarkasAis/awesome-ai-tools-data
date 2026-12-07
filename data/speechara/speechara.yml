@@ -1,0 +1,13 @@
+name: "Speechara"
+description: "Speechara is an assistant for meetings with speech recognition and live translation across 88 languages, producing transcripts, summaries by AI, to-dos and a searchable history for multilingual teams."
+source_url: "https://speechara.ai/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "voice-translation"
+tags:
+  - "multilingual"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/speechara.ai.ico"
+markdown: "## Overview\n\nSpeechara is an assistant for meetings with speech recognition and live translation across 88 languages, producing transcripts, summaries by AI, to-dos and a searchable history for multilingual teams.\n\n## Links\n\n- Website: <https://speechara.ai/>\n\nListed under Meeting Assistants, Voice Translation.\n"
+updated_at: "2026-12-07 19:52"

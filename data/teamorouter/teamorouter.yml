@@ -1,0 +1,13 @@
+name: "TeamoRouter"
+description: "TeamoRouter is an LLM router for coding agents like Claude Code and Codex: a single key reaches models from OpenAI, Anthropic, Google and DeepSeek, with prepaid pay-as-you-go billing."
+source_url: "https://teamorouter.com/"
+featured: false
+category:
+  - "llm-gateways"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/teamorouter.com.ico"
+markdown: "## Overview\n\nTeamoRouter is an LLM router for coding agents like Claude Code and Codex: a single key reaches models from OpenAI, Anthropic, Google and DeepSeek, with prepaid pay-as-you-go billing.\n\n## Links\n\n- Website: <https://teamorouter.com/>\n\nListed under LLM Gateways & Routers, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

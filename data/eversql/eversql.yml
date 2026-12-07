@@ -1,0 +1,13 @@
+name: "EverSQL"
+description: "EverSQL - The #1 platform for database optimization. Gain critical"
+source_url: "https://www.eversql.com/"
+featured: false
+category:
+  - "sql-database"
+  - "monitoring-logs"
+  - "testing-qa"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/eversql.com.ico"
+markdown: "## Overview\r\n\r\nEverSQL is a database optimization platform that provides critical insights into databases and SQL queries automatically.\r\n\r\n## Features\r\n\r\n- Database optimization\r\n- SQL query optimization\r\n- Automatic insights\r\n- Performance analysis\r\n- Database monitoring\r\n\r\n## Pricing\r\n\r\nFree tier available.\n"
+updated_at: "2026-12-07 19:52"

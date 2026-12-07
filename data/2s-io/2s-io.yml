@@ -1,0 +1,12 @@
+name: "2s.io"
+description: "2s.io is a pay-per-call JSON API for AI agents with 35 endpoints, covering web extraction, geo and IP lookups, weather, research papers, patents and public records. Calls are paid in USDC on Base."
+source_url: "https://2s.io/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/2s.io.ico"
+markdown: "## Overview\r\n\r\n2s.io is a pay-per-call JSON API for AI agents with 35 endpoints spanning geolocation, web tools, image processing, barcodes, DNS/WHOIS, weather, climate, natural disaster data, reference content, legal/regulatory data, and demographics.\r\n\r\n## Features\r\n\r\n- 35 endpoints across multiple categories\r\n- Geo/IP lookups\r\n- Web extract, summarize, translate, screenshot\r\n- Image compress and describe\r\n- Barcodes: QR, Aztec, DataMatrix, PDF417\r\n- DNS + WHOIS\r\n- EVM gas oracle\r\n- US weather (NWS)\r\n- Climate stations, tides, sunrise (NOAA)\r\n- Live quakes and wildfires (USGS)\r\n- Wikipedia\r\n- Papers: arXiv, PubMed, Semantic Scholar\r\n- Patents\r\n- Federal court opinions, Federal Register, OFAC sanctions\r\n- US Census demographics\r\n- Airport registry\r\n- Sub-cent to $0.03 USDC on Base via Coinbase facilitator\r\n- Bearer-account flow in preview\r\n- x402 discovery at /.well-known/x402\r\n- OpenAPI specification\r\n- llms.txt\r\n\r\n## Pricing\r\n\r\n- Sub-cent to $0.03 USDC per call on Base\r\n\r\n## Deployment\r\n\r\nCloud-hosted on Base mainnet via x402 payment rail.\n"
+updated_at: "2026-12-07 19:52"

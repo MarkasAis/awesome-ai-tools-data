@@ -1,0 +1,13 @@
+name: "IrisGo"
+description: "IrisGo is a desktop assistant that learns your workflows, runs across your apps and gets better over time, acting like a coworker that automates routine tasks."
+source_url: "https://irisgo.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "productivity-tools"
+tags:
+  - "desktop-app"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/irisgo.ai.ico"
+markdown: "## Overview\n\nIrisGo is a desktop assistant that learns your workflows, runs across your apps and gets better over time, acting like a coworker that automates routine tasks.\n\n## Links\n\n- Website: <https://irisgo.ai/>\n\nListed under Workflow Automation, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

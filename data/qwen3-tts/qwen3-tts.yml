@@ -1,0 +1,14 @@
+name: "Qwen3-TTS"
+description: "An open series of Qwen speech models for streaming, expressive voice generation, with options to design a new voice or clone an existing one."
+source_url: "https://github.com/QwenLM/Qwen3-TTS"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-cloning"
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAn open series of Qwen speech models for streaming, expressive voice generation, with options to design a new voice or clone an existing one.\n\n## Links\n\n- Repository: <https://github.com/QwenLM/Qwen3-TTS>\n\nLicense: Apache-2.0.\n\nListed under Text to Speech, Voice Cloning, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

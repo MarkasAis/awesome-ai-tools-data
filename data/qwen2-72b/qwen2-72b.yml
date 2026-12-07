@@ -1,0 +1,11 @@
+name: "Qwen2 72B"
+description: "Qwen2 72B is Alibaba's 72B-parameter instruction-tuned language model with a 128K context window, strong multilingual and code skills, and support for tool use and function calling."
+source_url: "https://huggingface.co/Qwen/Qwen2-72B"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nQwen2 72B is a powerful model from Alibaba's Qwen2 family, known for extremely long context window capabilities and strong multilingual performance. It is a formidable competitor to Llama 3.1 70B and excels at long-document analysis.\r\n\r\n## Architecture\r\n\r\n- 72B parameter dense transformer\r\n- 128k context window\r\n- Advanced tokenization for multilingual support\r\n\r\n## Key Features\r\n\r\n- Extremely long context window for processing large documents (financial reports, legal contracts)\r\n- Strong multilingual capabilities across many languages\r\n- Competitive performance on reasoning and general benchmarks\r\n- Reliable language understanding for non-English text\r\n- 128k context enables analysis of very long structured documents\r\n\r\n## Use Cases\r\n\r\n- Long-document RAG (Retrieval-Augmented Generation)\r\n- Financial report and legal contract analysis\r\n- Multilingual applications and translation support\r\n- General-purpose AI assistants with strong non-English capabilities\r\n\r\n## Deployment\r\n\r\n- Ollama: `ollama run qwen2:72b`\r\n- Server deployment via vLLM or TGI\r\n- VRAM requirements: ~42 GB (4-bit), ~78 GB (8-bit)\r\n- Compatible with major inference frameworks\r\n\r\n## Licensing\r\n\r\nLicensed under Tongyi Qianwen (Tongyi Qianwen License 2.0), permissive for commercial use. Fine-tuning and modification are permitted. Users should review the full license text for specific terms.\r\n\r\n## Limitations\r\n\r\nThe community and tooling ecosystem around Qwen is not as mature as that for Llama, which may mean fewer third-party integrations and tutorials compared to more established families.\n"
+updated_at: "2026-12-07 19:52"

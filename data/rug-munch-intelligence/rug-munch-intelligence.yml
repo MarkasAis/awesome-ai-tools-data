@@ -1,0 +1,12 @@
+name: "Rug Munch Intelligence"
+description: "Rug Munch Intelligence offers crypto security and analytics tools over x402 micropayments, including contract audits, rug detection, wallet profiling and whale tracking, plus MCP tools across 28 services."
+source_url: "https://x402-base.cryptorugmuncher.workers.dev/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/x402-base.cryptorugmuncher.workers.dev.ico"
+markdown: "## Overview\r\n\r\nRug Munch Intelligence is a comprehensive crypto security and analytics platform with 175 tools accessible via x402 micropayments. It includes contract auditing, rug detection, wallet profiling, and integrates with 28 major crypto services.\r\n\r\n## Features\r\n\r\n- 175 crypto security & analytics tools via x402 micropayments\r\n- 21 RMI tools: contract audit, rug detection, wallet profiling, social analysis, whale tracking\r\n- 154 MCP tools across 28 services\r\n- Integrated services: DexScreener, Jupiter, Birdeye, GMGN, Arkham, Nansen, CoinGecko, DeFiLlama\r\n- $0.01-$0.15 USDC on Base+Solana\r\n- Free trials\r\n- Auto-refund guarantee\r\n- Discovery via .well-known/x402\r\n- MCP Catalog available\r\n- Smithery integration\r\n\r\n## Pricing\r\n\r\n- $0.01-$0.15 USDC per call on Base and Solana\r\n\r\n## Deployment\r\n\r\nCloud-hosted on Cloudflare Workers\r\n\r\n## Integrations\r\n\r\n- x402 payment protocol\r\n- Base and Solana USDC\r\n- MCP server\r\n- .well-known/x402 discovery\r\n- Smithery\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "AI Meter"
+description: "AI Meter is a free open-source Mac and Windows app that keeps a gauge of how much Claude Code or Codex allowance is left, and its reset time, in the menu bar or taskbar."
+source_url: "https://github.com/getguruhat/ai-meter"
+featured: false
+category:
+  - "llmops-observability"
+  - "productivity-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAI Meter is a free open-source Mac and Windows app that keeps a gauge of how much Claude Code or Codex allowance is left, and its reset time, in the menu bar or taskbar.\n\n## Links\n\n- Repository: <https://github.com/getguruhat/ai-meter>\n\nLicense: MIT.\n\nListed under LLM Ops & Evaluation, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

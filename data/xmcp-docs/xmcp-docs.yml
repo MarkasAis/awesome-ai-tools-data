@@ -1,0 +1,13 @@
+name: "xmcp Docs"
+description: "xmcp Docs is an MCP server that serves the documentation of the xmcp TypeScript framework, letting agents search it, list its pages and fetch individual ones."
+source_url: "https://github.com/basementstudio/xmcp"
+featured: false
+category:
+  - "developer-tools"
+  - "api-docs"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nxmcp Docs is an MCP server that serves the documentation of the xmcp TypeScript framework, letting agents search it, list its pages and fetch individual ones.\n\n## Links\n\n- Repository: <https://github.com/basementstudio/xmcp>\n\nLicense: MIT.\n\nListed under Developer Tools, API Design & Documentation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Simple Analytics"
+description: "Simple Analytics is a website analytics tool that can run alongside Google Analytics, and it offers a free 30-day trial of the setup."
+source_url: "https://simpleanalytics.com/"
+featured: false
+category:
+  - "marketing-analytics"
+  - "data-analysis"
+tags:
+  - "free-trial"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/simpleanalytics.com.ico"
+markdown: "## Overview\n\nSimple Analytics is a website analytics tool that can run alongside Google Analytics, and it offers a free 30-day trial of the setup.\n\n## Links\n\n- Website: <https://simpleanalytics.com/>\n\nListed under Marketing Analytics, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

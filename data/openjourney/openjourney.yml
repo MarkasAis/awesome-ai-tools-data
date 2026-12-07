@@ -1,0 +1,13 @@
+name: "Openjourney"
+description: "Openjourney is a Stable Diffusion model trained further on Midjourney v4 images, so text prompts yield art in that look."
+source_url: "https://huggingface.co/prompthero/midjourney-v4-diffusion"
+featured: false
+category:
+  - "text-to-image"
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nOpenjourney is a Stable Diffusion model trained further on Midjourney v4 images, so text prompts yield art in that look.\n\n## Links\n\n- Website: <https://huggingface.co/prompthero/midjourney-v4-diffusion>\n\nListed under Text to Image, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

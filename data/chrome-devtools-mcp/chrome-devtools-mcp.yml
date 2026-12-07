@@ -1,0 +1,12 @@
+name: "Chrome DevTools MCP"
+description: "Official MCP server from the Chrome DevTools team, with 26 tools for browser automation, debugging, and performance analysis."
+source_url: "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Chrome DevTools MCP\r\n\r\n## Overview\r\n\r\nChrome DevTools MCP is an official MCP server from the Chrome DevTools team, with 26 tools for browser automation, debugging, and performance analysis.\r\n\r\n## Features\r\n\r\n- MCP server for Chrome DevTools\r\n- 26 tools for browser automation, debugging, and performance analysis\r\n- Official Chrome DevTools project\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "SnapEdit"
+description: "SnapEdit is an online photo editor with over 25 tools for object removal, background erasing, HD and 4K enhancement and skin retouching. Free credits are given daily."
+source_url: "https://snapedit.app/"
+featured: false
+category:
+  - "photo-editors"
+  - "background-removers"
+  - "image-enhancers"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/snapedit.app.ico"
+markdown: "## Overview\n\nSnapEdit is an online photo editor with over 25 tools for object removal, background erasing, HD and 4K enhancement and skin retouching. Free credits are given daily.\n\n## Links\n\n- Website: <https://snapedit.app/>\n\nListed under AI Photo Editors, Background Removers, Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

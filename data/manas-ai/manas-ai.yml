@@ -1,0 +1,13 @@
+name: "Manas AI"
+description: "Manas AI is an AI agent for businesses and individuals that automates tasks, cuts costs and analyzes data to improve customer experiences."
+source_url: "https://manas.ai/"
+featured: false
+category:
+  - "productivity-tools"
+  - "autonomous-agents"
+  - "data-analysis"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/manas.ai.ico"
+markdown: "## Overview\n\nManas AI is an AI agent for businesses and individuals that automates tasks, cuts costs and analyzes data to improve customer experiences.\n\n## Links\n\n- Website: <https://manas.ai/>\n\nListed under Productivity Tools, Autonomous Agents, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

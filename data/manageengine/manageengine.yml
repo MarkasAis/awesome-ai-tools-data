@@ -1,0 +1,13 @@
+name: "ManageEngine"
+description: "ManageEngine offers IT operations, cybersecurity and service management software for enterprises, with AI features for monitoring and control."
+source_url: "https://manageengine.com/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "devops-cloud"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/manageengine.com.ico"
+markdown: "## Overview\n\nManageEngine offers IT operations, cybersecurity and service management software for enterprises, with AI features for monitoring and control.\n\n## Links\n\n- Website: <https://manageengine.com/>\n\nListed under Monitoring & Logs, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

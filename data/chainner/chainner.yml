@@ -1,0 +1,14 @@
+name: "chaiNNer"
+description: "chaiNNer is a node-based graphical tool for chaining image processing steps, which began as an AI upscaler and now handles many custom image workflows."
+source_url: "https://github.com/chaiNNer-org/chaiNNer"
+featured: false
+category:
+  - "image-enhancers"
+  - "photo-editors"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nchaiNNer is a node-based graphical tool for chaining image processing steps, which began as an AI upscaler and now handles many custom image workflows.\n\n## Links\n\n- Repository: <https://github.com/chaiNNer-org/chaiNNer>\n\nLicense: GPL-3.0.\n\nListed under Image Upscalers & Enhancers, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

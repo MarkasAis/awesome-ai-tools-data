@@ -1,0 +1,13 @@
+name: "Aster"
+description: "Aster runs on your machine as a software engineering agent, with shared tools, permissions, memory and retrieval behind its chat mode, code reviews and bug fixes."
+source_url: "https://github.com/Zfinix/aster"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAster runs on your machine as a software engineering agent, with shared tools, permissions, memory and retrieval behind its chat mode, code reviews and bug fixes.\n\n## Links\n\n- Repository: <https://github.com/Zfinix/aster>\n\nLicense: Apache-2.0.\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

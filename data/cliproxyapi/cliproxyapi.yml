@@ -1,0 +1,14 @@
+name: "CLIProxyAPI"
+description: "CLIProxyAPI wraps coding tools such as Antigravity, Codex, Claude Code and Grok Build into an API compatible with OpenAI, Gemini and Claude formats."
+source_url: "https://github.com/router-for-me/CLIProxyAPI"
+featured: false
+category:
+  - "llm-gateways"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCLIProxyAPI wraps coding tools such as Antigravity, Codex, Claude Code and Grok Build into an API compatible with OpenAI, Gemini and Claude formats.\n\n## Links\n\n- Repository: <https://github.com/router-for-me/CLIProxyAPI>\n\nLicense: MIT.\n\nListed under LLM Gateways & Routers, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Swimm"
+description: "Swimm helps teams modernize legacy systems, building from the existing codebase and leaving an agent-ready foundation for further development."
+source_url: "https://swimm.io/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+  - "api-docs"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/swimm.io.ico"
+markdown: "## Overview\n\nSwimm helps teams modernize legacy systems, building from the existing codebase and leaving an agent-ready foundation for further development.\n\n## Links\n\n- Website: <https://swimm.io/>\n\nListed under Developer Tools, Code Assistants, API Design & Documentation.\n"
+updated_at: "2026-12-07 19:52"

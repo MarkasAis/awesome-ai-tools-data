@@ -1,0 +1,13 @@
+name: "MusiCraft AI"
+description: "MusiCraft AI is a music workspace with an AI agent for generating tracks, editing stems, mastering and releasing, free to try."
+source_url: "https://musicraft.ai/"
+featured: false
+category:
+  - "music-generators"
+  - "audio-editing"
+tags:
+  - "free-trial"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/musicraft.ai.ico"
+markdown: "## Overview\n\nMusiCraft AI is a music workspace with an AI agent for generating tracks, editing stems, mastering and releasing, free to try.\n\n## Links\n\n- Website: <https://musicraft.ai/>\n\nListed under Music Generators, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

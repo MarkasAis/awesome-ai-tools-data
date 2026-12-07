@@ -1,0 +1,14 @@
+name: "Spoki.it"
+description: "Spoki is a marketing platform for chatting with customers over the WhatsApp Business API, using AI to automate engagement, sales and support."
+source_url: "https://spoki.it/"
+featured: false
+category:
+  - "customer-support"
+  - "ai-chatbots"
+  - "lead-generation"
+tags:
+  - "api"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/spoki.it.ico"
+markdown: "## Overview\n\nSpoki is a marketing platform for chatting with customers over the WhatsApp Business API, using AI to automate engagement, sales and support.\n\n## Links\n\n- Website: <https://spoki.it/>\n\nListed under Customer Support, AI Chatbots, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

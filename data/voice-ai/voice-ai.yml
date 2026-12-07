@@ -1,0 +1,15 @@
+name: "Voice.ai"
+description: "Voice.ai offers real-time voice agents, a voice changer and speech synthesis with thousands of voices, backed by APIs and SDKs for developers."
+source_url: "https://voice.ai/"
+featured: false
+category:
+  - "voice-changers"
+  - "text-to-speech"
+  - "voice-assistants"
+tags:
+  - "api"
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/voice.ai.ico"
+markdown: "## Overview\n\nVoice.ai offers real-time voice agents, a voice changer and speech synthesis with thousands of voices, backed by APIs and SDKs for developers.\n\n## Links\n\n- Website: <https://voice.ai/>\n\nListed under Voice Changers, Text to Speech, Voice Assistants & Voice Agents.\n"
+updated_at: "2026-12-07 19:52"

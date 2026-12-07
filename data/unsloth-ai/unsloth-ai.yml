@@ -1,0 +1,13 @@
+name: "Unsloth AI"
+description: "Unsloth is an open-source Python library that makes fine-tuning big language models quicker while needing less memory."
+source_url: "https://unsloth.ai/"
+featured: false
+category:
+  - "ml-platforms"
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/unsloth.ai.ico"
+markdown: "## Overview\n\nUnsloth is an open-source Python library that makes fine-tuning big language models quicker while needing less memory.\n\n## Links\n\n- Website: <https://unsloth.ai/>\n\nListed under ML Platforms & Training, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

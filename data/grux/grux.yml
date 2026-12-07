@@ -1,0 +1,17 @@
+name: "Grux"
+description: "Grux is a free macOS assistant able to work wholly on a local model, with undo for shell changes and a plain-text activity log, and it needs no account."
+source_url: "https://github.com/dotcomjack/grux"
+featured: false
+category:
+  - "personal-assistants"
+  - "local-ai"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "local"
+  - "free-plan"
+  - "privacy-focused"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGrux is a free macOS assistant able to work wholly on a local model, with undo for shell changes and a plain-text activity log, and it needs no account.\n\n## Links\n\n- Repository: <https://github.com/dotcomjack/grux>\n\nLicense: MIT.\n\nListed under Personal Assistants, Local AI.\n"
+updated_at: "2026-12-07 19:52"

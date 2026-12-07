@@ -1,0 +1,13 @@
+name: "Replika"
+description: "Replika is a mobile AI companion that can take the role of friend, partner or mentor, keeping memories of you across chat, voice call and video."
+source_url: "https://replika.com/"
+featured: false
+category:
+  - "characters-companions"
+  - "mental-health"
+tags:
+  - "mobile-app"
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/replika.com.ico"
+markdown: "## Overview\n\nReplika is a mobile AI companion that can take the role of friend, partner or mentor, keeping memories of you across chat, voice call and video.\n\n## Links\n\n- Website: <https://replika.com/>\n\nListed under Characters & Companions, Mental Health & Wellbeing.\n"
+updated_at: "2026-12-07 19:52"

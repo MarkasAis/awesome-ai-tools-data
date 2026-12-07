@@ -1,0 +1,13 @@
+name: "Knowunity"
+description: "Knowunity is a study companion for school pupils, combining shared study notes, AI helpers and a community of learners."
+source_url: "https://knowunity.com/"
+featured: false
+category:
+  - "learning-assistants"
+  - "homework-help"
+  - "note-taking"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/knowunity.com.ico"
+markdown: "## Overview\n\nKnowunity is a study companion for school pupils, combining shared study notes, AI helpers and a community of learners.\n\n## Links\n\n- Website: <https://knowunity.com/>\n\nListed under Learning Assistants, Homework Help, Notes.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Langdock"
+description: "Langdock gives teams one platform for AI models, agents and workflows, with ISO 27001 certification and GDPR compliance."
+source_url: "https://langdock.com/"
+featured: false
+category:
+  - "llms"
+  - "team-collaboration"
+  - "agent-builders"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/langdock.com.ico"
+markdown: "## Overview\n\nLangdock gives teams one platform for AI models, agents and workflows, with ISO 27001 certification and GDPR compliance.\n\n## Links\n\n- Website: <https://langdock.com/>\n\nListed under Large Language Models, Team Collaboration, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

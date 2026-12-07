@@ -1,0 +1,14 @@
+name: "WithPoly"
+description: "Poly is a cloud file browser and hosting service for personal files and media, with natural-language search, AI chat about your files and sync to your computer."
+source_url: "https://poly.app/"
+featured: false
+category:
+  - "document-assistants"
+  - "knowledge-management"
+  - "ai-search-engines"
+tags:
+  - "desktop-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/poly.app.ico"
+markdown: "## Overview\n\nPoly is a cloud file browser and hosting service for personal files and media, with natural-language search, AI chat about your files and sync to your computer.\n\n## Links\n\n- Website: <https://poly.app/>\n\nListed under Document Assistants, Knowledge Bases, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

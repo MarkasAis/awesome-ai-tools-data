@@ -1,0 +1,13 @@
+name: "Cloudflare"
+description: "Cloudflare runs a global network that hosts and secures internet applications, and its homepage now pitches the platform to developers building apps and agents."
+source_url: "https://cloudflare.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "devops-cloud"
+  - "developer-tools"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cloudflare.com.ico"
+markdown: "## Overview\n\nCloudflare runs a global network that hosts and secures internet applications, and its homepage now pitches the platform to developers building apps and agents.\n\n## Links\n\n- Website: <https://cloudflare.com/>\n\nListed under Agent Infrastructure, DevOps & Cloud, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

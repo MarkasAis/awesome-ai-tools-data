@@ -1,0 +1,11 @@
+name: "Building Applications with Vector Databases"
+description: "DeepLearning.AI course teaching six practical vector database applications using Pinecone, including RAG for LLMs, recommender systems, and hybrid search combining images and text."
+source_url: "https://www.deeplearning.ai/short-courses/building-applications-vector-databases"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/deeplearning.ai.ico"
+markdown: "## Overview\r\n\r\nDeepLearning.AI's short course teaches how to create six exciting applications of vector databases and implement them using Pinecone, covering RAG, recommender systems, and advanced search techniques.\r\n\r\n## Applications Covered\r\n\r\n1. **RAG for LLM Enhancement**: Augment language models with external knowledge\r\n2. **Recommender Systems**: Combine semantic search with RAG\r\n3. **Hybrid Search**: Find items using both images and descriptive text\r\n4. **Semantic Search**: Implement efficient similarity search\r\n5. **Anomaly Detection**: Identify outliers in vector spaces\r\n6. **Question Answering**: Build intelligent Q&A systems\r\n\r\n## Technical Skills\r\n\r\n- Implementing vector databases with Pinecone\r\n- Building RAG pipelines\r\n- Creating hybrid search systems\r\n- Multimodal retrieval techniques\r\n- Semantic similarity search\r\n- Production deployment strategies\r\n\r\n## Course Format\r\n\r\n- Short, focused course from DeepLearning.AI\r\n- Hands-on implementation exercises\r\n- Real-world application examples\r\n- Pinecone integration throughout\r\n- Practical, project-based learning\r\n\r\n## Target Audience\r\n\r\n- ML engineers and data scientists\r\n- AI application developers\r\n- Software engineers building with LLMs\r\n- Technical professionals in AI/ML\r\n\r\n## Prerequisites\r\n\r\n- Basic Python programming\r\n- Understanding of machine learning concepts\r\n- Familiarity with embeddings (helpful but not required)\r\n\r\n## Pricing\r\n\r\nFree course from DeepLearning.AI\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Tülu 3"
+description: "Tülu 3 is the Allen Institute for AI's instruction-tuned language model, fine-tuned from LLaMA base models with supervised fine-tuning and preference optimization, released with open weights and transparent training data."
+source_url: "https://allenai.org/tulu"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/allenai.org.ico"
+markdown: "## Overview\r\n\r\nTülu 3 is an open source 405-billion-parameter large language model developed by the Allen Institute for AI (Ai2). It combines supervised fine-tuning (SFT) and reinforcement learning at a larger scale than previous iterations.\r\n\r\n## Architecture\r\n\r\n- 405 billion parameters\r\n- Supervised fine-tuning combined with reinforcement learning\r\n- Uses Reinforcement Learning from Verifiable Rewards (RLVR) framework\r\n\r\n## Key Features\r\n\r\n- Fine-tuned for tasks with verifiable outcomes\r\n- Strong performance on mathematical problem-solving\r\n- Improved instruction following capabilities\r\n- Open source license enables research and commercial use\r\n\r\n## Use Cases\r\n\r\n- Mathematical reasoning and problem-solving\r\n- Complex instruction following\r\n- Research benchmarking\r\n- Training pipeline development for verifiable reward systems\n"
+updated_at: "2026-12-07 19:52"

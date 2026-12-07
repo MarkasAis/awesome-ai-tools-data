@@ -1,0 +1,14 @@
+name: "Syntha AI"
+description: "Syntha AI is a developer chat assistant that can write, explain, translate between languages, debug and tune code in 30-plus languages, with a free start."
+source_url: "https://syntha.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+  - "api-docs"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/syntha.ai.ico"
+markdown: "## Overview\n\nSyntha AI is a developer chat assistant that can write, explain, translate between languages, debug and tune code in 30-plus languages, with a free start.\n\n## Links\n\n- Website: <https://syntha.ai/>\n\nListed under Code Assistants, Developer Tools, API Design & Documentation.\n"
+updated_at: "2026-12-07 19:52"

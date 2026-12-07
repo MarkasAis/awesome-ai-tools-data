@@ -1,0 +1,15 @@
+name: "Zocks"
+description: "Zocks is an assistant for financial advisors that prepares meetings, writes notes, fills forms, drafts client emails and syncs the CRM, all without recording calls."
+source_url: "https://zocks.io/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "crm"
+  - "note-taking"
+tags:
+  - "privacy-focused"
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/zocks.io.ico"
+markdown: "## Overview\n\nZocks is an assistant for financial advisors that prepares meetings, writes notes, fills forms, drafts client emails and syncs the CRM, all without recording calls.\n\n## Links\n\n- Website: <https://zocks.io/>\n\nListed under Meeting Assistants, CRM, Notes.\n"
+updated_at: "2026-12-07 19:52"

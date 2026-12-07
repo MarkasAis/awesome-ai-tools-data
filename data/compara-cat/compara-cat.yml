@@ -1,0 +1,12 @@
+name: "Compara.cat"
+description: "Compara.cat compares products using the content of thousands of genuine user reviews, giving shoppers a neutral, data-based view."
+source_url: "https://compara.cat/"
+featured: false
+category:
+  - "ecommerce"
+  - "review-management"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/compara.cat.ico"
+markdown: "## Overview\n\nCompara.cat compares products using the content of thousands of genuine user reviews, giving shoppers a neutral, data-based view.\n\n## Links\n\n- Website: <https://compara.cat/>\n\nListed under E-commerce, Review Management.\n"
+updated_at: "2026-12-07 19:52"

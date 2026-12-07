@@ -1,0 +1,13 @@
+name: "Avery"
+description: "Avery gives freelancers, consultants and solo business owners a single home for accounts, spending, invoices and reports, on the web, phone and Google Sheets."
+source_url: "https://averyapp.ai/"
+featured: false
+category:
+  - "accounting"
+tags:
+  - "mobile-app"
+  - "plugin"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/averyapp.ai.ico"
+markdown: "## Overview\n\nAvery gives freelancers, consultants and solo business owners a single home for accounts, spending, invoices and reports, on the web, phone and Google Sheets.\n\n## Links\n\n- Website: <https://averyapp.ai/>\n\nListed under Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

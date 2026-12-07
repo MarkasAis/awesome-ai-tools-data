@@ -1,0 +1,12 @@
+name: "PostgreSQL"
+description: "A powerful, open-source relational database that can be extended with modules like pgvector to support efficient storage and similarity search of vector embeddings, effectively functioning as a vector database."
+source_url: "https://www.postgresql.org/"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/postgresql.org.ico"
+markdown: "### PostgreSQL\r\n\r\nPostgreSQL is a powerful, open-source object-relational database system with over 35 years of active development. It has earned a strong reputation for reliability, feature resilience, and performance, and is recognized as one of the world's most advanced open-source databases.\r\n\r\n#### Features\r\n\r\n*   **Open Source:** Freely available and community-driven.\r\n*   **Object-Relational Database:** Combines relational database management system (RDBMS) features with object-oriented concepts.\r\n*   **Reliability & Resilience:** Known for its stability and comprehensive feature set.\r\n*   **High Performance:** Engineered for efficient data handling and query processing.\r\n*   **Extensibility:** Can be extended with various modules, such as pgvector, to support advanced functionalities like efficient storage and similarity search of vector embeddings, effectively enabling it to function as a vector database.\r\n\r\n#### Pricing\r\n\r\nPricing information is not provided in the available content, as PostgreSQL is an open-source project.\n"
+updated_at: "2026-12-07 19:52"

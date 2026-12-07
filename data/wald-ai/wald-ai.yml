@@ -1,0 +1,14 @@
+name: "Wald.ai"
+description: "Wald protects company data by catching confidential information and secrets of the business on the employee's own machine before it can be sent to ChatGPT, Claude, Copilot or MCP tools."
+source_url: "https://wald.ai/"
+featured: false
+category:
+  - "ai-governance"
+  - "ai-security"
+tags:
+  - "enterprise"
+  - "privacy-focused"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/wald.ai.ico"
+markdown: "## Overview\n\nWald protects company data by catching confidential information and secrets of the business on the employee's own machine before it can be sent to ChatGPT, Claude, Copilot or MCP tools.\n\n## Links\n\n- Website: <https://wald.ai/>\n\nListed under AI Governance & Safety, AI Security.\n"
+updated_at: "2026-12-07 19:52"

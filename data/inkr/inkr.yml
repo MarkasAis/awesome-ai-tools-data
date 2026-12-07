@@ -1,0 +1,13 @@
+name: "Inkr"
+description: "Inkr turns recordings of audio and video into text you can search and structure, with live transcription and note-taking features."
+source_url: "https://inkr.app/"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+  - "recorders-note-takers"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/inkr.app.ico"
+markdown: "## Overview\n\nInkr turns recordings of audio and video into text you can search and structure, with live transcription and note-taking features.\n\n## Links\n\n- Website: <https://inkr.app/>\n\nListed under Transcription, Speech to Text, Recorders & Note Takers.\n"
+updated_at: "2026-12-07 19:52"

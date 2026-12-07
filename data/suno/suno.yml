@@ -1,0 +1,12 @@
+name: "Suno"
+description: "Suno writes complete songs from a text description, so anyone can make original music without playing an instrument."
+source_url: "https://suno.com/"
+featured: false
+category:
+  - "music-generators"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/suno.com.ico"
+markdown: "## Overview\n\nSuno writes complete songs from a text description, so anyone can make original music without playing an instrument.\n\n## Links\n\n- Website: <https://suno.com/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

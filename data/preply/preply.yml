@@ -1,0 +1,13 @@
+name: "Preply"
+description: "Preply is an online language-learning marketplace pairing students with expert tutors for live, personalized one-to-one lessons in over 90 languages."
+source_url: "https://preply.com/"
+featured: false
+category:
+  - "language-learning"
+  - "learning-assistants"
+tags:
+  - "multilingual"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/preply.com.ico"
+markdown: "## Overview\n\nPreply is an online language-learning marketplace pairing students with expert tutors for live, personalized one-to-one lessons in over 90 languages.\n\n## Links\n\n- Website: <https://preply.com/>\n\nListed under Language Learning, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

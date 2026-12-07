@@ -1,0 +1,12 @@
+name: "GenPPT"
+description: "GenPPT builds designed slide decks from notes, an outline or a PDF. You approve the outline, adjust slides by chat, then export to editable PowerPoint or PDF."
+source_url: "https://genppt.com/"
+featured: false
+category:
+  - "presentations"
+  - "design-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/genppt.com.ico"
+markdown: "## Overview\n\nGenPPT builds designed slide decks from notes, an outline or a PDF. You approve the outline, adjust slides by chat, then export to editable PowerPoint or PDF.\n\n## Links\n\n- Website: <https://genppt.com/>\n\nListed under Presentation Makers, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

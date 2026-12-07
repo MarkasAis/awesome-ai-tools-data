@@ -1,0 +1,13 @@
+name: "Maitly"
+description: "Maitly is an AI receptionist for restaurants that answers every phone call immediately and handles booking management."
+source_url: "https://maitly.ai/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+  - "calendar-scheduling"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/maitly.ai.ico"
+markdown: "## Overview\n\nMaitly is an AI receptionist for restaurants that answers every phone call immediately and handles booking management.\n\n## Links\n\n- Website: <https://maitly.ai/>\n\nListed under Voice Assistants & Voice Agents, Customer Support, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

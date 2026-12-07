@@ -1,0 +1,14 @@
+name: "SKI"
+description: "A voice-first harness for Mac that lets developers talk to coding agents such as Claude Code and Codex, hear replies, and get alerted when one needs attention."
+source_url: "https://justski.it/"
+featured: false
+category:
+  - "code-assistants"
+  - "voice-assistants"
+tags:
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/justski.it.ico"
+markdown: "## Overview\n\nA voice-first harness for Mac that lets developers talk to coding agents such as Claude Code and Codex, hear replies, and get alerted when one needs attention.\n\n## Links\n\n- Website: <https://justski.it/>\n\nListed under Code Assistants, Voice Assistants & Voice Agents.\n"
+updated_at: "2026-12-07 19:52"

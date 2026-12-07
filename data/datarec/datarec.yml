@@ -1,0 +1,13 @@
+name: "DataRec"
+description: "A Python library that standardizes and makes reproducible the handling of datasets used in recommender system research."
+source_url: "https://github.com/sisinflab/DataRec"
+featured: false
+category:
+  - "ml-platforms"
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA Python library that standardizes and makes reproducible the handling of datasets used in recommender system research.\n\n## Links\n\n- Repository: <https://github.com/sisinflab/DataRec>\n\nLicense: MIT.\n\nListed under ML Platforms & Training, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

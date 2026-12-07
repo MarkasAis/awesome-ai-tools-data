@@ -1,0 +1,15 @@
+name: "Pixelmator Pro"
+description: "Pixelmator Pro is an image editor for Mac and iPad with professional photo editing, design and painting tools, plus AI features for retouching and enhancement."
+source_url: "https://www.apple.com/pixelmator-pro"
+featured: false
+category:
+  - "photo-editors"
+  - "image-enhancers"
+  - "graphic-design"
+tags:
+  - "desktop-app"
+  - "mobile-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/apple.com.ico"
+markdown: "## Overview\n\nPixelmator Pro is an image editor for Mac and iPad with professional photo editing, design and painting tools, plus AI features for retouching and enhancement.\n\n## Links\n\n- Website: <https://www.apple.com/pixelmator-pro>\n\nListed under AI Photo Editors, Image Upscalers & Enhancers, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

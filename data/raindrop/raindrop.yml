@@ -1,0 +1,12 @@
+name: "Raindrop"
+description: "Raindrop traces every run of an AI agent, automatically fixes silent failures and simulates behavior before shipping, so teams catch agent problems early."
+source_url: "https://raindrop.ai/"
+featured: false
+category:
+  - "llmops-observability"
+  - "testing-qa"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/raindrop.ai.ico"
+markdown: "## Overview\n\nRaindrop traces every run of an AI agent, automatically fixes silent failures and simulates behavior before shipping, so teams catch agent problems early.\n\n## Links\n\n- Website: <https://raindrop.ai/>\n\nListed under LLM Ops & Evaluation, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

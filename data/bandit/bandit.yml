@@ -1,0 +1,12 @@
+name: "Bandit"
+description: "A Python security linter from PyCQA that finds common security issues in Python code, used for identifying vulnerabilities in AI and ML codebases."
+source_url: "https://github.com/PyCQA/bandit"
+featured: false
+category:
+  - "ai-security"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nBandit is a Python security linter from PyCQA that finds common security issues in Python code.\r\n\r\n## Features\r\n\r\n- Security issue detection\r\n- Code linting\r\n- Vulnerability identification\r\n- Python code analysis\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

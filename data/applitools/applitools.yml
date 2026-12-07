@@ -1,0 +1,13 @@
+name: "Applitools"
+description: "Applitools provides visual AI testing and monitoring for web and mobile applications. It detects visual regressions across browsers and devices using AI-powered computer vision and integrates with existing test frameworks."
+source_url: "https://applitools.com/"
+featured: false
+category:
+  - "testing-qa"
+  - "developer-tools"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/applitools.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://applitools.com/>\n"
+updated_at: "2026-12-07 19:52"

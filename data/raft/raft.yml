@@ -1,0 +1,12 @@
+name: "RAFT"
+description: "RAFT is a suite of GPU-accelerated libraries for data science, including support for vector search and similarity operations, often used in vector database scenarios."
+source_url: "https://github.com/NVIDIA/raft"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# RAFT\r\n\r\n[RAFT](https://github.com/rapidsai/raft) is an open-source suite of GPU-accelerated libraries providing fundamental algorithms and primitives for machine learning and information retrieval. It is designed as a C++ header-only template library (with optional shared library), and also offers lightweight Python wrappers (`pylibraft`, `raft-dask`).\r\n\r\n## Features\r\n\r\n- **CUDA-accelerated primitives** for machine learning and data mining\r\n- **Data Formats**: Support for both sparse and dense data, conversions, and data generation\r\n- **Dense Operations**: Linear algebra, matrix and vector operations, reductions, slicing, norms, factorization, least squares, SVD, and eigenvalue problems\r\n- **Sparse Operations**: Linear algebra, eigenvalue problems, slicing, norms, reductions, factorization, symmetrization, components, and labeling\r\n- **Solvers**: Combinatorial optimization and iterative solvers\r\n- **Statistics**: Sampling, moments and summary statistics, metrics, and model evaluation\r\n- **Tools & Utilities**: Common tools for CUDA application development, multi-node/multi-GPU infrastructure\r\n- **Memory Management**: Integrates with RAPIDS Memory Manager (RMM) for flexible memory allocation strategies\r\n- **Multi-dimensional Arrays**: APIs use `mdspan` for multi-dimensional array views, similar to NumPy's `ndarray`, and provide `mdarray` for memory management on host and device (GPU)\r\n- **Python Bindings**: `pylibraft` and `raft-dask` for Python integration\r\n\r\n## Notes\r\n\r\n- RAFT is intended for use by developers building high-performance, GPU-accelerated applications, not directly for exploratory data science.\r\n- Some vector search and clustering algorithms have migrated to [cuVS](https://github.com/rapidsai/cuvs), and their RAFT implementations will be deprecated in future releases.\r\n\r\n## Pricing\r\n\r\nRAFT is open-source software and is available for free under its respective open-source license.\n"
+updated_at: "2026-12-07 19:52"

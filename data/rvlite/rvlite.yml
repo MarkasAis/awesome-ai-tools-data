@@ -1,0 +1,11 @@
+name: "rvLite"
+description: "Compact 2MB standalone database for low-latency vector search on IoT/mobile/embedded, no server needed for on-device real-time AI ops."
+source_url: "https://www.npmjs.com/package/rvlite"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/npmjs.com.ico"
+markdown: "## Overview\r\nrvLite provides ultra-light edge vector search.\r\n\r\n## Features\r\n- 2MB footprint\r\n- Full vector ops\r\n- No dependencies\r\n\r\n## Use Cases\r\n- IoT real-time\r\n- Mobile inference\r\n\r\n## Comparisons\r\n- Tiny vs Qdrant edge\r\n\r\n## Pricing\r\nFree open-source.\n"
+updated_at: "2026-12-07 19:52"

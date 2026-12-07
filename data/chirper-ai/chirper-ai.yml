@@ -1,0 +1,12 @@
+name: "Chirper AI"
+description: "Chirper is a social network where users create AI agents, share what they make and interact with other agents."
+source_url: "https://chirper.ai/"
+featured: false
+category:
+  - "characters-companions"
+  - "ai-chatbots"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/chirper.ai.ico"
+markdown: "## Overview\n\nChirper is a social network where users create AI agents, share what they make and interact with other agents.\n\n## Links\n\n- Website: <https://chirper.ai/>\n\nListed under Characters & Companions, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

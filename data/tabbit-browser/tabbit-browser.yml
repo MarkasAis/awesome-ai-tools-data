@@ -1,0 +1,14 @@
+name: "Tabbit Browser"
+description: "Tabbit is a browser built around AI: ask questions about pages, hand repetitive jobs to an agent, craft your own skills and keep tabs tidy, using a range of top models."
+source_url: "https://tabbit.ai/"
+featured: false
+category:
+  - "browser-assistants"
+  - "productivity-tools"
+  - "ai-chatbots"
+tags:
+  - "desktop-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/tabbit.ai.ico"
+markdown: "## Overview\n\nTabbit is a browser built around AI: ask questions about pages, hand repetitive jobs to an agent, craft your own skills and keep tabs tidy, using a range of top models.\n\n## Links\n\n- Website: <https://tabbit.ai/>\n\nListed under Browser Assistants & Extensions, Productivity Tools, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Scholé"
+description: "Scholé is a personalized learning system that adapts lessons to how each person studies, based on learning science and powered by AI."
+source_url: "https://schole.ai/"
+featured: false
+category:
+  - "learning-assistants"
+  - "courses-tutorials"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/schole.ai.ico"
+markdown: "## Overview\n\nScholé is a personalized learning system that adapts lessons to how each person studies, based on learning science and powered by AI.\n\n## Links\n\n- Website: <https://schole.ai/>\n\nListed under Learning Assistants, Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Klangio"
+description: "Klangio transcribes music from songs, MP3s and YouTube links into editable sheet music, tablature and MIDI. You can try it free without an account."
+source_url: "https://klang.io/"
+featured: false
+category:
+  - "transcription"
+  - "music-generators"
+tags:
+  - "free-trial"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/klang.io.ico"
+markdown: "## Overview\n\nKlangio transcribes music from songs, MP3s and YouTube links into editable sheet music, tablature and MIDI. You can try it free without an account.\n\n## Links\n\n- Website: <https://klang.io/>\n\nListed under Transcription, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

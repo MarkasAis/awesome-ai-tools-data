@@ -1,0 +1,13 @@
+name: "Homiwork"
+description: "Homiwork collects many neural network tools in one service for generating images, videos, songs and text, and for animating photos or making banners and product cards."
+source_url: "https://homiwork.com/"
+featured: false
+category:
+  - "image-generators"
+  - "video-generators"
+  - "music-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/homiwork.com.ico"
+markdown: "## Overview\n\nHomiwork collects many neural network tools in one service for generating images, videos, songs and text, and for animating photos or making banners and product cards.\n\n## Links\n\n- Website: <https://homiwork.com/>\n\nListed under AI Image Generators, AI Video Generators, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

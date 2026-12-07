@@ -1,0 +1,13 @@
+name: "Janus-Pro"
+description: "The Janus series from DeepSeek combines image understanding and image generation in one open model family for researchers and developers."
+source_url: "https://github.com/deepseek-ai/Janus"
+featured: false
+category:
+  - "open-source-models"
+  - "image-generators"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThe Janus series from DeepSeek combines image understanding and image generation in one open model family for researchers and developers.\n\n## Links\n\n- Repository: <https://github.com/deepseek-ai/Janus>\n\nLicense: MIT.\n\nListed under Open-Source Models, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

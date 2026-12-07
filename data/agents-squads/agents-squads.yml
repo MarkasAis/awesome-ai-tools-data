@@ -1,0 +1,14 @@
+name: "Agents Squads"
+description: "Agents Squads is a command-line tool for defining and running squads of autonomous agents with shared goals, persistent memory and git-backed state."
+source_url: "https://github.com/agents-squads/squads-cli"
+featured: false
+category:
+  - "autonomous-agents"
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "cli"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAgents Squads is a command-line tool for defining and running squads of autonomous agents with shared goals, persistent memory and git-backed state.\n\n## Links\n\n- Repository: <https://github.com/agents-squads/squads-cli>\n\nLicense: MIT.\n\nListed under Autonomous Agents, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

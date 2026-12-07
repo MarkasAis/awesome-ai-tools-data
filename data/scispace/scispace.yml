@@ -1,0 +1,12 @@
+name: "SciSpace"
+description: "SciSpace is an AI research assistant that helps readers understand scientific literature and chat with research PDFs."
+source_url: "https://scispace.com/"
+featured: false
+category:
+  - "research-tools"
+  - "pdf-tools"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/scispace.com.ico"
+markdown: "## Overview\n\nSciSpace is an AI research assistant that helps readers understand scientific literature and chat with research PDFs.\n\n## Links\n\n- Website: <https://scispace.com/>\n\nListed under Research Tools, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "oh-my-kimi"
+description: "oh-my-kimi coordinates several Kimi-based coding agents in parallel git worktrees, scheduling their work as a DAG and applying live quality gates, with a terminal dashboard and MCP skill hooks."
+source_url: "https://github.com/dmae97/omk"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\noh-my-kimi coordinates several Kimi-based coding agents in parallel git worktrees, scheduling their work as a DAG and applying live quality gates, with a terminal dashboard and MCP skill hooks.\n\n## Links\n\n- Repository: <https://github.com/dmae97/omk>\n\nLicense: MIT.\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

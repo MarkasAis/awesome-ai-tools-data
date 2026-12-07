@@ -1,0 +1,12 @@
+name: "Jorb AI"
+description: "Jorb AI curates job openings at selected firms and cities for ambitious applicants. It sends alerts, tailors resumes and helps connect job seekers with someone on the inside."
+source_url: "https://jorb.ai/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/jorb.ai.ico"
+markdown: "## Overview\n\nJorb AI curates job openings at selected firms and cities for ambitious applicants. It sends alerts, tailors resumes and helps connect job seekers with someone on the inside.\n\n## Links\n\n- Website: <https://jorb.ai/>\n\nListed under Job Search, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

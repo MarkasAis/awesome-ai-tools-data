@@ -1,0 +1,12 @@
+name: "DSPy"
+description: "Programming framework for RAG and AI applications with cutting-edge optimization capabilities, featuring the lowest framework overhead and automatic improvement based on example data."
+source_url: "https://github.com/stanfordnlp/dspy"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nDSPy is a programming framework that offers cutting-edge optimization for teams willing to adopt a programmatic approach to building RAG and LLM applications, with automatic system improvement capabilities.\r\n\r\n## Features\r\n\r\n- Lowest framework overhead (~3.53 ms)\r\n- Automatic optimization based on example data\r\n- Clear programming model with signatures and modules\r\n- Programmatic approach to RAG systems\r\n- Self-improving systems\r\n- Research-backed optimization techniques\r\n\r\n## Performance\r\n\r\n- ~3.53 ms framework overhead (lowest among major frameworks)\r\n- ~2.03k token usage per operation\r\n- Efficient execution for production workloads\r\n\r\n## Getting Started\r\n\r\n- Simple installation: `pip install dspy-ai`\r\n- Clear programming model for defining RAG components\r\n- Extensive documentation and examples\r\n- Active research community\r\n\r\n## Use Cases\r\n\r\n- Optimized RAG pipelines\r\n- Self-improving AI systems\r\n- Research and experimentation\r\n- Production systems requiring optimization\r\n- Complex reasoning applications\r\n\r\n## Future Outlook\r\n\r\nExpected to drive more reliable, reproducible, and high-performing RAG systems as optimizers evolve in 2026.\r\n\r\n## Pricing\r\n\r\nFree and open-source\n"
+updated_at: "2026-12-07 19:52"

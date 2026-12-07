@@ -1,0 +1,15 @@
+name: "Play"
+description: "Play is a workspace for teams to gather their work in one spot, add AI co-workers and customize tools, with security and governance and little need for engineers."
+source_url: "https://play.fast/"
+featured: false
+category:
+  - "workflow-automation"
+  - "agent-builders"
+  - "team-collaboration"
+tags:
+  - "enterprise"
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/play.fast.ico"
+markdown: "## Overview\n\nPlay is a workspace for teams to gather their work in one spot, add AI co-workers and customize tools, with security and governance and little need for engineers.\n\n## Links\n\n- Website: <https://play.fast/>\n\nListed under Workflow Automation, Agent Builders & Frameworks, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "The Stack"
+description: "The Stack is a dataset of permissively licensed source code for training large language models, maintained by the BigCode project."
+source_url: "https://www.bigcode-project.org/docs/about/the-stack"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/bigcode-project.org.ico"
+markdown: "## Overview\r\n\r\nThe Stack is a dataset of permissively licensed source code for training large language models, maintained by the BigCode project.\r\n\r\n## Features\r\n\r\n- Permissively licensed source code dataset\r\n- LLM training data\r\n- BigCode project maintained\r\n\r\n## License\r\n\r\nOpen source\n"
+updated_at: "2026-12-07 19:52"

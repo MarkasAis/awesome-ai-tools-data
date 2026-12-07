@@ -1,0 +1,14 @@
+name: "LinearB"
+description: "LinearB gives engineering teams metrics, automation and AI agents across the software lifecycle, including on-demand reports on AI return on investment."
+source_url: "https://linearb.io/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-review"
+  - "project-management"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/linearb.io.ico"
+markdown: "## Overview\n\nLinearB gives engineering teams metrics, automation and AI agents across the software lifecycle, including on-demand reports on AI return on investment.\n\n## Links\n\n- Website: <https://linearb.io/>\n\nListed under Developer Tools, Code Review, Project Management.\n"
+updated_at: "2026-12-07 19:52"

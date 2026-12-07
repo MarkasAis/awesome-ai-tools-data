@@ -1,0 +1,14 @@
+name: "Guardrails"
+description: "A Python framework for adding validation, correction, and governance to LLM applications, providing input/output guardrails for AI safety."
+source_url: "https://github.com/guardrails-ai/guardrails"
+featured: false
+category:
+  - "ai-governance"
+  - "llmops-observability"
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nGuardrails is a Python framework for adding validation, correction, and governance to LLM applications.\r\n\r\n## Features\r\n\r\n- Input/output validation\r\n- Correction mechanisms\r\n- AI governance\r\n- LLM safety\r\n- Guardrails Hub integration\r\n\r\n## Pricing\r\n\r\nFree and open-source with commercial options available.\n"
+updated_at: "2026-12-07 19:52"

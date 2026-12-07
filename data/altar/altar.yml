@@ -1,0 +1,13 @@
+name: "ALTAR"
+description: "ALTAR is a workspace that arranges your notes, pictures and links into an organized knowledge base so captured inspiration can become action."
+source_url: "https://altar.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "note-taking"
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/altar.ai.ico"
+markdown: "## Overview\n\nALTAR is a workspace that arranges your notes, pictures and links into an organized knowledge base so captured inspiration can become action.\n\n## Links\n\n- Website: <https://altar.ai/>\n\nListed under Knowledge Bases, Notes, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

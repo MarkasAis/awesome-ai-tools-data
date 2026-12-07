@@ -1,0 +1,16 @@
+name: "Lyzr AI"
+description: "Lyzr offers private infrastructure for enterprise AI agents, deployable air-gapped, in a VPC or on company servers, to build and manage AI locally."
+source_url: "https://lyzr.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "agent-infrastructure"
+tags:
+  - "enterprise"
+  - "self-hosted"
+  - "local"
+  - "privacy-focused"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/lyzr.ai.ico"
+markdown: "## Overview\n\nLyzr offers private infrastructure for enterprise AI agents, deployable air-gapped, in a VPC or on company servers, to build and manage AI locally.\n\n## Links\n\n- Website: <https://lyzr.ai/>\n\nListed under Agent Builders & Frameworks, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

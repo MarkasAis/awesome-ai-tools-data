@@ -1,0 +1,13 @@
+name: "Plaud"
+description: "Plaud is an AI hardware recorder that captures phone calls and in-person meetings, then transcribes and summarizes them in an app. It is for professionals who want a dedicated device for conversation notes."
+source_url: "https://plaud.ai/"
+featured: false
+category:
+  - "recorders-note-takers"
+  - "meeting-assistants"
+  - "speech-to-text"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/plaud.ai.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://plaud.ai/>\n"
+updated_at: "2026-12-07 19:52"

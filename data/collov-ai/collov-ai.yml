@@ -1,0 +1,13 @@
+name: "Collov AI"
+description: "Real estate agents upload photos of empty rooms and Collov AI fills them with realistic virtual furniture, giving listings a furnished look at lower cost than physical staging."
+source_url: "https://collov.ai/"
+featured: false
+category:
+  - "interior-architecture"
+  - "real-estate"
+  - "image-to-image"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/collov.ai.ico"
+markdown: "## Overview\n\nReal estate agents upload photos of empty rooms and Collov AI fills them with realistic virtual furniture, giving listings a furnished look at lower cost than physical staging.\n\n## Links\n\n- Website: <https://collov.ai/>\n\nListed under Interior & Architecture, Real Estate, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

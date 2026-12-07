@@ -1,0 +1,12 @@
+name: "cilla-mini"
+description: "cilla-mini is an open-source text-to-speech model by mehdi-hf, hosted on Hugging Face. It is a 27.9M parameter lightweight TTS model for speech synthesis."
+source_url: "https://huggingface.co/mehdi-hf/cilla-mini"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "open-source"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\ncilla-mini is an open-source text-to-speech model developed by mehdi-hf and hosted on Hugging Face.\r\n\r\n## Details\r\n\r\n- Task: Text-to-Speech\r\n- Parameters: 27.9M\r\n- Platform: Hugging Face Hub\r\n- Updated: 7 days ago\r\n- Downloads: 82\r\n\r\n## License\r\n\r\nLicense information is available on the Hugging Face model page.\r\n\r\n## Repository\r\n\r\nhttps://huggingface.co/mehdi-hf/cilla-mini\n"
+updated_at: "2026-12-07 19:52"

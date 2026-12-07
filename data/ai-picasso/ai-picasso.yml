@@ -1,0 +1,13 @@
+name: "AI Picasso"
+description: "AI Picasso is a Japanese company whose app generates images and videos from text, with work in music and other creative generative AI as well."
+source_url: "https://aipicasso.co.jp/"
+featured: false
+category:
+  - "text-to-image"
+  - "art-generators"
+  - "video-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/aipicasso.co.jp.ico"
+markdown: "## Overview\n\nAI Picasso is a Japanese company whose app generates images and videos from text, with work in music and other creative generative AI as well.\n\n## Links\n\n- Website: <https://aipicasso.co.jp/>\n\nListed under Text to Image, AI Art Generators, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

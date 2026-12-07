@@ -1,0 +1,13 @@
+name: "Architecture Helper"
+description: "Architecture Helper analyzes buildings with AI, explains architectural styles from around the world and generates custom architectural designs in seconds."
+source_url: "https://architecturehelper.com/"
+featured: false
+category:
+  - "interior-architecture"
+  - "image-generators"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/architecturehelper.com.ico"
+markdown: "## Overview\n\nArchitecture Helper analyzes buildings with AI, explains architectural styles from around the world and generates custom architectural designs in seconds.\n\n## Links\n\n- Website: <https://architecturehelper.com/>\n\nListed under Interior & Architecture, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

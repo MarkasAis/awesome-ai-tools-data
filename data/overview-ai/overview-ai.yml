@@ -1,0 +1,13 @@
+name: "Overview.ai"
+description: "Overview.ai provides deep learning vision inspection for manufacturing quality control, running on edge cameras that spot micron-level defects without cloud dependence."
+source_url: "https://overview.ai/"
+featured: false
+category:
+  - "image-recognition"
+tags:
+  - "local"
+  - "enterprise"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/overview.ai.ico"
+markdown: "## Overview\n\nOverview.ai provides deep learning vision inspection for manufacturing quality control, running on edge cameras that spot micron-level defects without cloud dependence.\n\n## Links\n\n- Website: <https://overview.ai/>\n\nListed under Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

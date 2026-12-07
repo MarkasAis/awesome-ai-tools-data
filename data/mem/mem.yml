@@ -1,0 +1,12 @@
+name: "Mem"
+description: "Mem is an AI-powered workspace for notes and knowledge that organizes information automatically and helps people stay organized."
+source_url: "https://mem.ai/"
+featured: false
+category:
+  - "note-taking"
+  - "knowledge-management"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/mem.ai.ico"
+markdown: "## Overview\n\nMem is an AI-powered workspace for notes and knowledge that organizes information automatically and helps people stay organized.\n\n## Links\n\n- Website: <https://mem.ai/>\n\nListed under Notes, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

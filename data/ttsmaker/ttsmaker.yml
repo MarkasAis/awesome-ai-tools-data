@@ -1,0 +1,13 @@
+name: "TTSMaker"
+description: "TTSMaker is a free AI voice generator with 600+ voices in 100+ languages, allowing commercial use. It exports MP3, OGG, AAC, OPUS and WAV audio and generates SRT subtitle files."
+source_url: "https://ttsmaker.com/"
+featured: false
+category:
+  - "text-to-speech"
+  - "youtube-tools"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/ttsmaker.com.ico"
+markdown: "## Overview\r\n\r\nTTSMaker is a free AI voice generation platform designed for users working on a budget or testing AI voice technology without requiring a credit card.\r\n\r\n## Key Features\r\n\r\n- More than 600 voices across 100+ languages\r\n- 20 voices available for unlimited free generation\r\n- 20,000-character weekly limit for premium voices\r\n- Voice speed adjustment, pitch tweaks, and paragraph pause timing\r\n- Background music upload and layering\r\n- Multiple export formats: MP3, OGG, AAC, OPUS, WAV\r\n- SRT subtitle file generation alongside audio\r\n- Commercial use allowed even for free voices\r\n- Files stored for 30 minutes before deletion\r\n\r\n## Pricing\r\n\r\n- Free: unlimited voices (20 available) and 20,000 characters/week for premium voices\r\n- Lite plan: $13.99/month, unlocks 300,000 characters monthly\r\n\r\n## Deployment\r\n\r\nCloud-based (Web).\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Mysti"
+description: "Mysti puts Claude Code and Codex together as a coding team inside VS Code, where they brainstorm, debate and red-team solutions and keep persistent conversations."
+source_url: "https://github.com/DeepMyst/Mysti"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMysti puts Claude Code and Codex together as a coding team inside VS Code, where they brainstorm, debate and red-team solutions and keep persistent conversations.\n\n## Links\n\n- Repository: <https://github.com/DeepMyst/Mysti>\n\nLicense: Apache-2.0.\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

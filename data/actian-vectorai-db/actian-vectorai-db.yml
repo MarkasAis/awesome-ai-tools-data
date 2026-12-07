@@ -1,0 +1,11 @@
+name: "Actian VectorAI DB"
+description: "Actian VectorAI DB is an edge-native vector database that runs approximate nearest neighbor queries on remote devices without a cloud connection. It works offline and syncs later, for edge RAG, face recognition and IoT recommendations."
+source_url: "https://www.actian.com/databases/vectorai-db"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/actian.com.ico"
+markdown: "## Overview\r\n\r\nVectorAI DB is designed to run vector search wherever your application lives - on your laptop, at the edge, in your data center, or in air-gapped environments. It has no cloud dependency and no connectivity assumptions.\r\n\r\n## Key Features\r\n\r\n- Single-node deployment at remote locations and edge devices\r\n- Sub-15ms query latency for real-time decision making\r\n- Operates independently during network outages with optional synchronization\r\n- Facial recognition for security, access control, and identity verification at the edge\r\n- Processes biometric data locally without cloud dependencies for privacy and compliance\r\n- No network round-trips or cloud API delays required\r\n\r\n## Use Cases\r\n\r\n- Store checkout hardware with unstable connectivity\r\n- Factory-floor machinery and industrial IoT\r\n- Air-gapped environments requiring local data analytics\r\n- Edge devices requiring autonomous behavior\r\n- Security and access control systems\r\n\r\n## Availability\r\n\r\nVectorAI DB addresses the native edge deployment gap with a database that accounts for the physical and network realities of offline scenarios.\n"
+updated_at: "2026-12-07 19:52"

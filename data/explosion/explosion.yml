@@ -1,0 +1,13 @@
+name: "Explosion"
+description: "Explosion is the company that makes spaCy, Prodigy and Thinc, and it sells developer tooling and consulting for NLP and AI work."
+source_url: "https://explosion.ai/"
+featured: false
+category:
+  - "developer-tools"
+  - "ml-platforms"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/explosion.ai.ico"
+markdown: "## Overview\n\nExplosion is the company that makes spaCy, Prodigy and Thinc, and it sells developer tooling and consulting for NLP and AI work.\n\n## Links\n\n- Website: <https://explosion.ai/>\n\nListed under Developer Tools, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

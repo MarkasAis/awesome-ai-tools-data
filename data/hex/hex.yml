@@ -1,0 +1,14 @@
+name: "Hex"
+description: "a collaborative data platform for notebooks, data apps, and knowledge libraries. Free community tier with up to five projects."
+source_url: "https://hex.tech/"
+featured: false
+category:
+  - "data-analysis"
+  - "sql-database"
+  - "charts-infographics"
+tags:
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/hex.tech.ico"
+markdown: "## Overview\r\n\r\nHex is a collaborative data platform for notebooks, data apps, and knowledge libraries.\r\n\r\n## Features\r\n\r\n- Collaborative data platform\r\n- Notebooks\r\n- Data apps\r\n- Knowledge libraries\r\n- Free community tier: up to five projects\r\n\r\n## Pricing\r\n\r\nFree community tier with up to five projects.\n"
+updated_at: "2026-12-07 19:52"

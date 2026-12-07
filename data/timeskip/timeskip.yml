@@ -1,0 +1,12 @@
+name: "TimeSkip"
+description: "TimeSkip generates YouTube chapters and timestamps within seconds for long videos such as podcasts, webinars and tutorials."
+source_url: "https://timeskip.io/"
+featured: false
+category:
+  - "youtube-tools"
+  - "seo-tools"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/timeskip.io.ico"
+markdown: "## Overview\n\nTimeSkip generates YouTube chapters and timestamps within seconds for long videos such as podcasts, webinars and tutorials.\n\n## Links\n\n- Website: <https://timeskip.io/>\n\nListed under YouTube Tools, SEO.\n"
+updated_at: "2026-12-07 19:52"

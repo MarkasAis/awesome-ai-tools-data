@@ -1,0 +1,11 @@
+name: "Concerty"
+description: "Concerty is a global concert and festival guide that surfaces local events and uses AI to predict the setlists artists are likely to play."
+source_url: "https://concerty.com/"
+featured: false
+category:
+  - "ai-search-engines"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/concerty.com.ico"
+markdown: "## Overview\n\nConcerty is a global concert and festival guide that surfaces local events and uses AI to predict the setlists artists are likely to play.\n\n## Links\n\n- Website: <https://concerty.com/>\n\nListed under AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

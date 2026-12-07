@@ -1,0 +1,12 @@
+name: "AiCoursify"
+description: "AiCoursify generates a full online course from a topic or a Word file, then lets creators tweak the lesson scripts, attach quizzes and narrated videos, and publish."
+source_url: "https://www.aicoursify.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "quizzes-flashcards"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/aicoursify.com.ico"
+markdown: "## Overview\n\nAiCoursify generates a full online course from a topic or a Word file, then lets creators tweak the lesson scripts, attach quizzes and narrated videos, and publish.\n\n## Links\n\n- Website: <https://www.aicoursify.com/>\n\nListed under Courses & Tutorials, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

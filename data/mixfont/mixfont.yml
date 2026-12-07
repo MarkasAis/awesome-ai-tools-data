@@ -1,0 +1,11 @@
+name: "Mixfont"
+description: "Mixfont makes new typefaces from a text prompt or reference image, lets you preview them and downloads usable TTF files."
+source_url: "https://mixfont.com/"
+featured: false
+category:
+  - "fonts-typography"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/mixfont.com.ico"
+markdown: "## Overview\n\nMixfont makes new typefaces from a text prompt or reference image, lets you preview them and downloads usable TTF files.\n\n## Links\n\n- Website: <https://mixfont.com/>\n\nListed under Fonts & Typography.\n"
+updated_at: "2026-12-07 19:52"

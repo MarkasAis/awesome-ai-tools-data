@@ -1,0 +1,13 @@
+name: "BrainGrid"
+description: "BrainGrid creates your app using the Claude or ChatGPT plan you already pay for, with no extra credits. Building is free and payment comes when you publish."
+source_url: "https://braingrid.ai/"
+featured: false
+category:
+  - "app-builders"
+  - "project-management"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/braingrid.ai.ico"
+markdown: "## Overview\n\nBrainGrid creates your app using the Claude or ChatGPT plan you already pay for, with no extra credits. Building is free and payment comes when you publish.\n\n## Links\n\n- Website: <https://braingrid.ai/>\n\nListed under AI App Builders, Project Management.\n"
+updated_at: "2026-12-07 19:52"

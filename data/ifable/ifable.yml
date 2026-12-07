@@ -1,0 +1,12 @@
+name: "iFable"
+description: "iFable turns a short prompt into an interactive story game you can play. The site was still marked as in progress when checked."
+source_url: "https://ifable.ai/"
+featured: false
+category:
+  - "creative-writing"
+  - "games-game-dev"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/ifable.ai.ico"
+markdown: "## Overview\n\niFable turns a short prompt into an interactive story game you can play. The site was still marked as in progress when checked.\n\n## Links\n\n- Website: <https://ifable.ai/>\n\nListed under Story & Book Writing, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

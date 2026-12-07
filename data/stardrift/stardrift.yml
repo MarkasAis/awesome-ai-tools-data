@@ -1,0 +1,12 @@
+name: "Stardrift"
+description: "Chat with a travel planner that digs into hours, details and options for your trip, then builds shareable free itineraries covering flights, hotels and activities."
+source_url: "https://stardrift.ai/"
+featured: false
+category:
+  - "travel-planning"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/stardrift.ai.ico"
+markdown: "## Overview\n\nChat with a travel planner that digs into hours, details and options for your trip, then builds shareable free itineraries covering flights, hotels and activities.\n\n## Links\n\n- Website: <https://stardrift.ai/>\n\nListed under Travel Planning.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "RAMen"
+description: "RAMen is a memory service that carries what you said across Claude, ChatGPT and Chrome, lets long chats continue using many fewer tokens and organizes past conversations into a task board and a preview of your coming week."
+source_url: "https://getramenai.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "productivity-tools"
+tags:
+  - "free-trial"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/getramenai.com.ico"
+markdown: "## Overview\n\nRAMen is a memory service that carries what you said across Claude, ChatGPT and Chrome, lets long chats continue using many fewer tokens and organizes past conversations into a task board and a preview of your coming week.\n\n## Links\n\n- Website: <https://getramenai.com/>\n\nListed under Knowledge Bases, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

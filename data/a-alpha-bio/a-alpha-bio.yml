@@ -1,0 +1,12 @@
+name: "A-Alpha Bio"
+description: "A-Alpha Bio measures millions of protein interactions at once and applies machine learning to predict and engineer them for drug discovery."
+source_url: "https://www.aalphabio.com/"
+featured: false
+category:
+  - "health-medicine"
+  - "ml-platforms"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/aalphabio.com.ico"
+markdown: "## Overview\n\nA-Alpha Bio measures millions of protein interactions at once and applies machine learning to predict and engineer them for drug discovery.\n\n## Links\n\n- Website: <https://www.aalphabio.com/>\n\nListed under Health & Medicine, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

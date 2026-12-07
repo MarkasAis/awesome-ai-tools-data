@@ -1,0 +1,12 @@
+name: "Enterpret"
+description: "Enterpret gathers customer feedback from many sources, spots the gaps teams are missing, and passes the resulting fixes to product teams and their coding agents."
+source_url: "https://enterpret.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "customer-support"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/enterpret.com.ico"
+markdown: "## Overview\n\nEnterpret gathers customer feedback from many sources, spots the gaps teams are missing, and passes the resulting fixes to product teams and their coding agents.\n\n## Links\n\n- Website: <https://enterpret.com/>\n\nListed under Data Analysis & BI, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Pig"
+description: "Pig is an API that lets AI agents launch and operate Windows desktop apps remotely."
+source_url: "https://pig.dev/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "workflow-automation"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/pig.dev.ico"
+markdown: "## Overview\n\nPig is an API that lets AI agents launch and operate Windows desktop apps remotely.\n\n## Links\n\n- Website: <https://pig.dev/>\n\nListed under Agent Infrastructure, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

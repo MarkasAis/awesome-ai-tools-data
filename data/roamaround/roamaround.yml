@@ -1,0 +1,11 @@
+name: "RoamAround"
+description: "RoamAround is an AI trip planner that helps travelers put together itineraries for their destinations."
+source_url: "https://www.roamaround.io/"
+featured: false
+category:
+  - "travel-planning"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/roamaround.io.ico"
+markdown: "## Overview\n\nRoamAround is an AI trip planner that helps travelers put together itineraries for their destinations.\n\n## Links\n\n- Website: <https://www.roamaround.io/>\n\nListed under Travel Planning.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Eddie AI"
+description: "Eddie is an AI video editor that turns imported interviews into rough cuts through chat, works with Claude or ChatGPT over MCP, and exports to Adobe, Final Cut, DaVinci Resolve and Avid."
+source_url: "https://heyeddie.ai/"
+featured: false
+category:
+  - "video-editors"
+  - "short-clips"
+tags:
+  - "plugin"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/heyeddie.ai.ico"
+markdown: "## Overview\n\nEddie is an AI video editor that turns imported interviews into rough cuts through chat, works with Claude or ChatGPT over MCP, and exports to Adobe, Final Cut, DaVinci Resolve and Avid.\n\n## Links\n\n- Website: <https://heyeddie.ai/>\n\nListed under AI Video Editors, Short Clips & Repurposing.\n"
+updated_at: "2026-12-07 19:52"

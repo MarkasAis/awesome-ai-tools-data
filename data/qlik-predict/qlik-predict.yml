@@ -1,0 +1,14 @@
+name: "Qlik Predict"
+description: "Qlik Predict lets business users build predictive models with AutoML and no coding, within Qlik's platform for integrating, cleaning and analyzing data, which now includes Talend."
+source_url: "https://www.qlik.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "ml-platforms"
+tags:
+  - "no-code"
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/qlik.com.ico"
+markdown: "## Overview\n\nQlik Predict lets business users build predictive models with AutoML and no coding, within Qlik's platform for integrating, cleaning and analyzing data, which now includes Talend.\n\n## Links\n\n- Website: <https://www.qlik.com/>\n\nListed under Data Analysis & BI, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

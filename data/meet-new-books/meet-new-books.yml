@@ -1,0 +1,12 @@
+name: "Meet New Books"
+description: "Meet New Books recommends titles based on the books you already love, your preferred genres and what the reading community likes."
+source_url: "https://meetnewbooks.com/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "personal-assistants"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/meetnewbooks.com.ico"
+markdown: "## Overview\n\nMeet New Books recommends titles based on the books you already love, your preferred genres and what the reading community likes.\n\n## Links\n\n- Website: <https://meetnewbooks.com/>\n\nListed under AI Search Engines, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

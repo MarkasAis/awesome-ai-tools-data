@@ -1,0 +1,13 @@
+name: "Ambient.ai"
+description: "Ambient.ai applies computer vision to physical security, detecting threats automatically and verifying them visually so security teams can respond to incidents faster."
+source_url: "https://ambient.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "ai-security"
+tags:
+  - "enterprise"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/ambient.ai.ico"
+markdown: "## Overview\n\nAmbient.ai applies computer vision to physical security, detecting threats automatically and verifying them visually so security teams can respond to incidents faster.\n\n## Links\n\n- Website: <https://ambient.ai/>\n\nListed under Image Recognition & Vision, AI Security.\n"
+updated_at: "2026-12-07 19:52"

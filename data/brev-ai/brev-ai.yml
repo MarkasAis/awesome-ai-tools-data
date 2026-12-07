@@ -1,0 +1,13 @@
+name: "Brev AI"
+description: "Brev AI turns text into music tracks, with royalty-free output, vocal removal and AI lyrics, and no sign-up is needed to start."
+source_url: "https://brev.ai/"
+featured: false
+category:
+  - "music-generators"
+  - "audio-editing"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/brev.ai.ico"
+markdown: "## Overview\n\nBrev AI turns text into music tracks, with royalty-free output, vocal removal and AI lyrics, and no sign-up is needed to start.\n\n## Links\n\n- Website: <https://brev.ai/>\n\nListed under Music Generators, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

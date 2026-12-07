@@ -1,0 +1,16 @@
+name: "Odyssey"
+description: "Odyssey is a Mac application that bundles image creation, language models and task automation into workflows that run under the user's own control."
+source_url: "https://odysseyapp.io/"
+featured: false
+category:
+  - "image-generators"
+  - "workflow-automation"
+  - "local-ai"
+tags:
+  - "desktop-app"
+  - "local"
+  - "privacy-focused"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/odysseyapp.io.ico"
+markdown: "## Overview\n\nOdyssey is a Mac application that bundles image creation, language models and task automation into workflows that run under the user's own control.\n\n## Links\n\n- Website: <https://odysseyapp.io/>\n\nListed under AI Image Generators, Workflow Automation, Local AI.\n"
+updated_at: "2026-12-07 19:52"

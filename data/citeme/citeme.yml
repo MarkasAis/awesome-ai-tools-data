@@ -1,0 +1,15 @@
+name: "CiteMe"
+description: "CiteMe finds sources from databases like OpenAlex and PubMed and formats citations in over 40 styles, as a web app plus Chrome, Google Docs and Word add-ons."
+source_url: "https://citeme.app/"
+featured: false
+category:
+  - "academic-writing"
+  - "research-tools"
+tags:
+  - "browser-extension"
+  - "plugin"
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/citeme.app.ico"
+markdown: "## Overview\n\nCiteMe finds sources from databases like OpenAlex and PubMed and formats citations in over 40 styles, as a web app plus Chrome, Google Docs and Word add-ons.\n\n## Links\n\n- Website: <https://citeme.app/>\n\nListed under Essay & Academic Writing, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

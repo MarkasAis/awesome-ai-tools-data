@@ -1,0 +1,14 @@
+name: "Meta AI"
+description: "Meta AI is the company's assistant on Llama, for answers and image creation in WhatsApp, Instagram, Messenger, on the web and in Ray-Ban glasses through voice, text or photos."
+source_url: "https://meta.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "personal-assistants"
+  - "voice-assistants"
+tags:
+  - "mobile-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/meta.ai.ico"
+markdown: "## Overview\n\nMeta AI is the company's assistant on Llama, for answers and image creation in WhatsApp, Instagram, Messenger, on the web and in Ray-Ban glasses through voice, text or photos.\n\n## Links\n\n- Website: <https://meta.ai/>\n\nListed under AI Chatbots, Personal Assistants, Voice Assistants & Voice Agents.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Meridian"
+description: "Meridian shows engineering leaders the health of their delivery: risks, decisions and what recently changed, answering why AI-assisted coding has not made shipping feel quicker."
+source_url: "https://meridiona.com/"
+featured: false
+category:
+  - "project-management"
+  - "data-analysis"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/meridiona.com.ico"
+markdown: "## Overview\n\nMeridian shows engineering leaders the health of their delivery: risks, decisions and what recently changed, answering why AI-assisted coding has not made shipping feel quicker.\n\n## Links\n\n- Website: <https://meridiona.com/>\n\nListed under Project Management, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

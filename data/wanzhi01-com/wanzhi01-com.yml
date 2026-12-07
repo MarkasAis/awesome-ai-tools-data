@@ -1,0 +1,13 @@
+name: "万知"
+description: "Workplace assistant where you ask questions, search, analyze documents and generate slide decks in one chat-driven app."
+source_url: "https://wanzhi01.com/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "presentations"
+  - "document-assistants"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/wanzhi01.com.ico"
+markdown: "## Overview\n\nWorkplace assistant where you ask questions, search, analyze documents and generate slide decks in one chat-driven app.\n\n## Links\n\n- Website: <https://wanzhi01.com/>\n\nListed under AI Chatbots, Presentation Makers, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

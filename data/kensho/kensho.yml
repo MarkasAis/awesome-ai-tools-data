@@ -1,0 +1,14 @@
+name: "Kensho"
+description: "Kensho, part of S&P Global, builds AI infrastructure, NLP and machine learning components, and a data retrieval API for agent workflows in finance and business."
+source_url: "https://kensho.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "model-apis-hosting"
+tags:
+  - "api"
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/kensho.com.ico"
+markdown: "## Overview\n\nKensho, part of S&P Global, builds AI infrastructure, NLP and machine learning components, and a data retrieval API for agent workflows in finance and business.\n\n## Links\n\n- Website: <https://kensho.com/>\n\nListed under Document Extraction, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

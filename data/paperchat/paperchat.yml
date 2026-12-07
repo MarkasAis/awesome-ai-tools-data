@@ -1,0 +1,13 @@
+name: "PaperChat"
+description: "PaperChat lets you chat with several types of documents, search them and extract data, with each answer backed by sources."
+source_url: "https://paperchat.io/"
+featured: false
+category:
+  - "pdf-tools"
+  - "document-assistants"
+  - "research-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/paperchat.io.ico"
+markdown: "## Overview\n\nPaperChat lets you chat with several types of documents, search them and extract data, with each answer backed by sources.\n\n## Links\n\n- Website: <https://paperchat.io/>\n\nListed under PDF Tools, Document Assistants, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Thordata"
+description: "Thordata runs a proxy network of 60-million-plus residential IP addresses around the world, for scraping web data and automation."
+source_url: "https://thordata.com/"
+featured: false
+category:
+  - "web-scraping"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/thordata.com.ico"
+markdown: "## Overview\n\nThordata runs a proxy network of 60-million-plus residential IP addresses around the world, for scraping web data and automation.\n\n## Links\n\n- Website: <https://thordata.com/>\n\nListed under Web Scraping & Data Extraction.\n"
+updated_at: "2026-12-07 19:52"

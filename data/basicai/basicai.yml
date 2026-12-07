@@ -1,0 +1,13 @@
+name: "BasicAI"
+description: "BasicAI offers a data annotation platform and professional labeling services for training AI models, serving fields such as autonomous driving and smart cities."
+source_url: "https://basic.ai/"
+featured: false
+category:
+  - "ml-platforms"
+  - "image-recognition"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/basic.ai.ico"
+markdown: "## Overview\n\nBasicAI offers a data annotation platform and professional labeling services for training AI models, serving fields such as autonomous driving and smart cities.\n\n## Links\n\n- Website: <https://basic.ai/>\n\nListed under ML Platforms & Training, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

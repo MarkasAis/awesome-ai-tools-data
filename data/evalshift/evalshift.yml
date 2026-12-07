@@ -1,0 +1,12 @@
+name: "EvalShift"
+description: "Regression testing for LLM model changes that replays the same test cases on two models and scores the outputs with LLM-as-judge, semantic and tool-call evaluators."
+source_url: "https://github.com/evalshift/evalshift-cli"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# EvalShift\r\n\r\n## Overview\r\n\r\nEvalShift is regression testing for LLM model changes that replays the same test cases on two models and scores the outputs with LLM-as-judge, semantic and tool-call evaluators.\r\n\r\n## Features\r\n\r\n- LLM model change regression testing\r\n- Test case replay across models\r\n- LLM-as-judge scoring\r\n- Semantic evaluation\r\n- Tool-call evaluation\r\n- Open source\r\n\r\n## Pricing\r\n\r\nOpen core (free tier with paid features).\n"
+updated_at: "2026-12-07 19:52"

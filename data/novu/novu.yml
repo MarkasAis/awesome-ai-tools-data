@@ -1,0 +1,14 @@
+name: "Novu"
+description: "Novu is open source infrastructure for notifications and agent messages, reaching customers through inbox, mail, text, push, WhatsApp, Slack, Teams and Telegram via a single API."
+source_url: "https://novu.co/"
+featured: false
+category:
+  - "developer-tools"
+  - "workflow-automation"
+tags:
+  - "open-source"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/novu.co.ico"
+markdown: "## Overview\n\nNovu is open source infrastructure for notifications and agent messages, reaching customers through inbox, mail, text, push, WhatsApp, Slack, Teams and Telegram via a single API.\n\n## Links\n\n- Website: <https://novu.co/>\n\nListed under Developer Tools, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

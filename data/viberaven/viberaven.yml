@@ -1,0 +1,15 @@
+name: "VibeRaven"
+description: "VibeRaven demonstrates concurrency races in Supabase apps using a local PostgreSQL and replayable statement orders, and on each pull request it also examines RLS policies, Stripe webhooks and grants for the Data API."
+source_url: "https://github.com/ohad6k/VibeRaven"
+featured: false
+category:
+  - "testing-qa"
+  - "code-review"
+tags:
+  - "open-source"
+  - "cli"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nVibeRaven demonstrates concurrency races in Supabase apps using a local PostgreSQL and replayable statement orders, and on each pull request it also examines RLS policies, Stripe webhooks and grants for the Data API.\n\n## Links\n\n- Repository: <https://github.com/ohad6k/VibeRaven>\n\nLicense: MIT.\n\nListed under Testing & QA, Code Review.\n"
+updated_at: "2026-12-07 19:52"

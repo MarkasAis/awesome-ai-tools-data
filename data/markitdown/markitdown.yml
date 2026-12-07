@@ -1,0 +1,13 @@
+name: "MarkItDown"
+description: "MarkItDown is a Python tool from Microsoft that converts office documents and other files into Markdown, a format that works well as input for language models."
+source_url: "https://github.com/microsoft/markitdown"
+featured: false
+category:
+  - "document-extraction"
+  - "document-assistants"
+tags:
+  - "open-source"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMarkItDown is a Python tool from Microsoft that converts office documents and other files into Markdown, a format that works well as input for language models.\n\n## Links\n\n- Repository: <https://github.com/microsoft/markitdown>\n\nLicense: MIT.\n\nListed under Document Extraction, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

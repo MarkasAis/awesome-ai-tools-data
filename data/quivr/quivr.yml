@@ -1,0 +1,14 @@
+name: "quivr"
+description: "quivr is open-source software that takes in endless streams of content and makes them searchable and monitored, with alerts, hybrid search and plugins that add file formats, models or custom business logic."
+source_url: "https://github.com/The-Vibe-Company/quivr"
+featured: false
+category:
+  - "ai-search-engines"
+  - "knowledge-management"
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nquivr is open-source software that takes in endless streams of content and makes them searchable and monitored, with alerts, hybrid search and plugins that add file formats, models or custom business logic.\n\n## Links\n\n- Repository: <https://github.com/The-Vibe-Company/quivr>\n\nLicense: MIT.\n\nListed under AI Search Engines, Knowledge Bases, Vector Databases & Search.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Hiration"
+description: "Hiration is a career platform using AI for resume building and review, cover letters, LinkedIn tuning and interview practice."
+source_url: "https://hiration.com/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "interview-prep"
+  - "job-search"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/hiration.com.ico"
+markdown: "## Overview\n\nHiration is a career platform using AI for resume building and review, cover letters, LinkedIn tuning and interview practice.\n\n## Links\n\n- Website: <https://hiration.com/>\n\nListed under Resumes & Cover Letters, Interview Prep, Job Search.\n"
+updated_at: "2026-12-07 19:52"

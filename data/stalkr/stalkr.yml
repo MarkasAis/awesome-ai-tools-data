@@ -1,0 +1,14 @@
+name: "Stalkr"
+description: "Stalkr is a mention monitor for startups. It follows brand, product and competitor names across LinkedIn, YouTube, Reddit and X, and pushes alerts by email, webhook, MCP or API."
+source_url: "https://stalkr.ai/"
+featured: false
+category:
+  - "social-media"
+  - "marketing-analytics"
+  - "research-tools"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/stalkr.ai.ico"
+markdown: "## Overview\n\nStalkr is a mention monitor for startups. It follows brand, product and competitor names across LinkedIn, YouTube, Reddit and X, and pushes alerts by email, webhook, MCP or API.\n\n## Links\n\n- Website: <https://stalkr.ai/>\n\nListed under Social Media Management, Marketing Analytics, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

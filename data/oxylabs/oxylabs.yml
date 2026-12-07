@@ -1,0 +1,13 @@
+name: "Oxylabs"
+description: "Oxylabs supplies proxies and web data APIs so AI agents and applications can pull fresh web data at scale, with a pool of 177M+ IPs."
+source_url: "https://oxylabs.io/"
+featured: false
+category:
+  - "web-scraping"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/oxylabs.io.ico"
+markdown: "## Overview\n\nOxylabs supplies proxies and web data APIs so AI agents and applications can pull fresh web data at scale, with a pool of 177M+ IPs.\n\n## Links\n\n- Website: <https://oxylabs.io/>\n\nListed under Web Scraping & Data Extraction, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

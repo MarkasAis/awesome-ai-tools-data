@@ -1,0 +1,12 @@
+name: "Fizzy"
+description: "Fizzy is a lightweight kanban board for quickly following bugs, issues and ideas, keeping cards and columns fast and uncomplicated."
+source_url: "https://fizzy.do/"
+featured: false
+category:
+  - "project-management"
+  - "team-collaboration"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/fizzy.do.ico"
+markdown: "## Overview\n\nFizzy is a lightweight kanban board for quickly following bugs, issues and ideas, keeping cards and columns fast and uncomplicated.\n\n## Links\n\n- Website: <https://fizzy.do/>\n\nListed under Project Management, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

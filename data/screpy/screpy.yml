@@ -1,0 +1,12 @@
+name: "Screpy"
+description: "Screpy scans a site for search optimization problems, from technical setup to links and images, also gauges AI-search readiness and lists what to fix first."
+source_url: "https://screpy.com/"
+featured: false
+category:
+  - "seo-tools"
+  - "monitoring-logs"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/screpy.com.ico"
+markdown: "## Overview\n\nScrepy scans a site for search optimization problems, from technical setup to links and images, also gauges AI-search readiness and lists what to fix first.\n\n## Links\n\n- Website: <https://screpy.com/>\n\nListed under SEO, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Vsub"
+description: "Vsub takes a script or a recorded voiceover and makes an illustrated video: it divides it into scenes, narrates them, and draws frames in a style copied from a reference clip."
+source_url: "https://vsub.io/"
+featured: false
+category:
+  - "text-to-video"
+  - "video-generators"
+  - "captions-subtitles"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/vsub.io.ico"
+markdown: "## Overview\n\nVsub takes a script or a recorded voiceover and makes an illustrated video: it divides it into scenes, narrates them, and draws frames in a style copied from a reference clip.\n\n## Links\n\n- Website: <https://vsub.io/>\n\nListed under Text to Video, AI Video Generators, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

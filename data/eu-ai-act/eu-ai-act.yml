@@ -1,0 +1,11 @@
+name: "EU AI Act"
+description: "EU regulation classifying AI systems by risk with requirements for transparency, human oversight, and governance."
+source_url: "https://artificialintelligenceact.eu/"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/artificialintelligenceact.eu.ico"
+markdown: "## Overview\r\n\r\nThe EU AI Act is an EU regulation classifying AI systems by risk with requirements for transparency, human oversight, and governance.\r\n\r\n## Category\r\n\r\nEU AI Act Compliance\r\n\r\n## Pricing\r\n\r\nRegulation, free to access.\r\n\r\n## Source\r\n\r\nWebsite: https://artificialintelligenceact.eu/\n"
+updated_at: "2026-12-07 19:52"

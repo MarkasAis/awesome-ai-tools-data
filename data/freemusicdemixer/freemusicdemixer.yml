@@ -1,0 +1,13 @@
+name: "FreeMusicDemixer"
+description: "FreeMusicDemixer runs in the browser to separate songs into vocal, drum and instrument stems, and converts audio files such as MP3, WAV and FLAC into sheet music, MusicXML and MIDI."
+source_url: "https://musicdemixer.com/"
+featured: false
+category:
+  - "audio-editing"
+  - "music-generators"
+tags:
+  - "local"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/musicdemixer.com.ico"
+markdown: "## Overview\n\nFreeMusicDemixer runs in the browser to separate songs into vocal, drum and instrument stems, and converts audio files such as MP3, WAV and FLAC into sheet music, MusicXML and MIDI.\n\n## Links\n\n- Website: <https://musicdemixer.com/>\n\nListed under Audio Editing & Enhancement, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

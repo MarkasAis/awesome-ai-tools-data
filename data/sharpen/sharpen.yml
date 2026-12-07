@@ -1,0 +1,13 @@
+name: "Sharpen"
+description: "Sharpen is a study app for college students that simplifies textbook material into short videos, mini quizzes and flashcards."
+source_url: "https://studysharpen.com/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+tags:
+  - "mobile-app"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/studysharpen.com.ico"
+markdown: "## Overview\n\nSharpen is a study app for college students that simplifies textbook material into short videos, mini quizzes and flashcards.\n\n## Links\n\n- Website: <https://studysharpen.com/>\n\nListed under Quizzes & Flashcards, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

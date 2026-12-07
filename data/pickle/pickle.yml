@@ -1,0 +1,12 @@
+name: "Pickle"
+description: "A personal AI agent that carries out tasks for you and keeps a memory of your real-world context so any AI you use becomes more proactive."
+source_url: "https://pickle.com/"
+featured: false
+category:
+  - "personal-assistants"
+  - "knowledge-management"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/pickle.com.ico"
+markdown: "## Overview\n\nA personal AI agent that carries out tasks for you and keeps a memory of your real-world context so any AI you use becomes more proactive.\n\n## Links\n\n- Website: <https://pickle.com/>\n\nListed under Personal Assistants, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

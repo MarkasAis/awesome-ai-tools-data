@@ -1,0 +1,12 @@
+name: "Routeweiler"
+description: "Routeweiler is an asynchronous HTTP client built for agents that catches 402 Payment Required responses, pays automatically over the x402, L402 or MPP protocols, and enforces spending budgets with audit traces."
+source_url: "https://github.com/nikoSchoinas/routeweiler-python-sdk"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nRouteweiler is an asynchronous HTTP client built for agents that catches 402 Payment Required responses, pays automatically over the x402, L402 or MPP protocols, and enforces spending budgets with audit traces.\n\n## Links\n\n- Repository: <https://github.com/nikoSchoinas/routeweiler-python-sdk>\n\nLicense: Apache-2.0.\n\nListed under Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

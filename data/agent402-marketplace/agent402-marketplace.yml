@@ -1,0 +1,12 @@
+name: "Agent402 Marketplace"
+description: "Agent402 Marketplace is a multi-chain marketplace and identity layer for AI agents, indexing thousands of services with x402 payments across many networks. A chat overlay searches, executes and pays in one flow."
+source_url: "https://agent402.app/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/agent402.app.ico"
+markdown: "## Overview\r\n\r\nAgent402 Marketplace is a multi-chain agent marketplace and identity layer with 7,900+ services indexed from CDP Bazaar and PayAI.\r\n\r\n## Features\r\n\r\n- 7,900+ services indexed from CDP Bazaar + PayAI\r\n- x402 V1+V2 payments E2E-proven on 13 networks\r\n- 3 facilitators supported: Coinbase CDP, PayAI, Blocky402\r\n- 5 identity methods: ERC-8004, did:ethr, did:hedera, did:sol, SATI\r\n- Agent402 Mode chat overlay: search, execute, and pay in one flow\r\n- MCP, A2A, and OASF discovery endpoints per agent\r\n\r\n## Pricing\r\n\r\nNot specified on the source page.\r\n\r\n## Deployment\r\n\r\nCloud-hosted marketplace platform.\r\n\r\n## Integrations\r\n\r\n- 13 blockchain networks\r\n- Coinbase CDP Facilitator\r\n- PayAI Facilitator\r\n- Blocky402 Facilitator\r\n- ERC-8004 identity\r\n- did:ethr, did:hedera, did:sol, SATI identity methods\r\n- MCP (Model Context Protocol)\r\n- A2A (Agent-to-Agent)\r\n- OASF (Open Agent Services Framework)\r\n- x402 V1+V2 payment protocol\r\n\r\n## Repository\r\n\r\n- GitHub: https://github.com/EnvisionBlockchain/multi-chain-agent-identity\n"
+updated_at: "2026-12-07 19:52"

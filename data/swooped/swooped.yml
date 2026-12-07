@@ -1,0 +1,13 @@
+name: "Swooped"
+description: "Swooped helps job seekers build ATS-ready resumes and cover letters with free AI tools, and it also offers job search features."
+source_url: "https://swooped.co/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/swooped.co.ico"
+markdown: "## Overview\n\nSwooped helps job seekers build ATS-ready resumes and cover letters with free AI tools, and it also offers job search features.\n\n## Links\n\n- Website: <https://swooped.co/>\n\nListed under Resumes & Cover Letters, Job Search.\n"
+updated_at: "2026-12-07 19:52"

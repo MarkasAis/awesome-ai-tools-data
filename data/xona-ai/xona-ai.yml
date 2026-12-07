@@ -1,0 +1,12 @@
+name: "Xona.ai"
+description: "Xona.ai redesigns rooms from a single uploaded photo, producing photorealistic interiors in a chosen style, all in the browser."
+source_url: "https://xona.ai/"
+featured: false
+category:
+  - "interior-architecture"
+  - "image-generators"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/xona.ai.ico"
+markdown: "## Overview\n\nXona.ai redesigns rooms from a single uploaded photo, producing photorealistic interiors in a chosen style, all in the browser.\n\n## Links\n\n- Website: <https://xona.ai/>\n\nListed under Interior & Architecture, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

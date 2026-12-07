@@ -1,0 +1,14 @@
+name: "Explorium"
+description: "Explorium supplies business data and infrastructure through an API so AI agents and sales teams can work with up-to-date company and prospect information."
+source_url: "https://explorium.ai/"
+featured: false
+category:
+  - "lead-generation"
+  - "sales-assistants"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/explorium.ai.ico"
+markdown: "## Overview\n\nExplorium supplies business data and infrastructure through an API so AI agents and sales teams can work with up-to-date company and prospect information.\n\n## Links\n\n- Website: <https://explorium.ai/>\n\nListed under Lead Generation, Sales Assistants, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

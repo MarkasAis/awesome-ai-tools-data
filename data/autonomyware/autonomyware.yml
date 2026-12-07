@@ -1,0 +1,12 @@
+name: "Autonomyware"
+description: "Autonomyware uses AI to engineer physical products from requirements to production, outputting accurate CAD, electronics designs, a parts list and files for manufacturing."
+source_url: "https://autonomyware.ai/"
+featured: false
+category:
+  - "3d-generators"
+  - "design-assistants"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/autonomyware.ai.ico"
+markdown: "## Overview\n\nAutonomyware uses AI to engineer physical products from requirements to production, outputting accurate CAD, electronics designs, a parts list and files for manufacturing.\n\n## Links\n\n- Website: <https://autonomyware.ai/>\n\nListed under 3D Model Generators, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

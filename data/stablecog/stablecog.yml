@@ -1,0 +1,15 @@
+name: "Stablecog"
+description: "Stablecog generates images from text with models such as Kandinsky, FLUX and Stable Diffusion, and it is free, open source and available in multiple languages."
+source_url: "https://stablecog.com/"
+featured: false
+category:
+  - "text-to-image"
+  - "image-generators"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "multilingual"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/stablecog.com.ico"
+markdown: "## Overview\n\nStablecog generates images from text with models such as Kandinsky, FLUX and Stable Diffusion, and it is free, open source and available in multiple languages.\n\n## Links\n\n- Website: <https://stablecog.com/>\n\nListed under Text to Image, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

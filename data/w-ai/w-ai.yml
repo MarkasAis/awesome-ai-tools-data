@@ -1,0 +1,12 @@
+name: "w.ai"
+description: "w.ai lets people contribute idle processing capacity from their devices with a few clicks and get rewards, as part of a push for open access to advanced AI."
+source_url: "https://w.ai/"
+featured: false
+category:
+  - "gpu-cloud"
+  - "model-apis-hosting"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/w.ai.ico"
+markdown: "## Overview\n\nw.ai lets people contribute idle processing capacity from their devices with a few clicks and get rewards, as part of a push for open access to advanced AI.\n\n## Links\n\n- Website: <https://w.ai/>\n\nListed under GPU Cloud, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

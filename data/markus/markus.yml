@@ -1,0 +1,13 @@
+name: "Markus"
+description: "Markus is a web workspace for assembling teams of AI agents, coordinating them and tracking their work."
+source_url: "https://github.com/markus-global/markus"
+featured: false
+category:
+  - "agent-builders"
+  - "team-collaboration"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMarkus is a web workspace for assembling teams of AI agents, coordinating them and tracking their work.\n\n## Links\n\n- Repository: <https://github.com/markus-global/markus>\n\nLicense: Apache-2.0.\n\nListed under Agent Builders & Frameworks, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

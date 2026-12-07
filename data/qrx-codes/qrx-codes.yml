@@ -1,0 +1,12 @@
+name: "QRX Codes"
+description: "QRX Codes generates artistic QR codes: you describe an image and supply a URL, and the tool weaves the code into the artwork while keeping it readable by phone cameras."
+source_url: "https://qrx.codes/"
+featured: false
+category:
+  - "art-generators"
+  - "graphic-design"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/qrx.codes.ico"
+markdown: "## Overview\n\nQRX Codes generates artistic QR codes: you describe an image and supply a URL, and the tool weaves the code into the artwork while keeping it readable by phone cameras.\n\n## Links\n\n- Website: <https://qrx.codes/>\n\nListed under AI Art Generators, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

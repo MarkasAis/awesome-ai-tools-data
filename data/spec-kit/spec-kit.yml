@@ -1,0 +1,14 @@
+name: "Spec Kit"
+description: "Spec Kit is a toolkit from GitHub for starting spec-driven development, or any other process, with AI coding agents."
+source_url: "https://github.com/github/spec-kit"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSpec Kit is a toolkit from GitHub for starting spec-driven development, or any other process, with AI coding agents.\n\n## Links\n\n- Repository: <https://github.com/github/spec-kit>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

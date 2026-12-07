@@ -1,0 +1,13 @@
+name: "Qwen3-Omni"
+description: "Qwen3-Omni is an Alibaba Cloud model that handles text, audio, pictures and video together and replies with live speech."
+source_url: "https://github.com/QwenLM/Qwen3-Omni"
+featured: false
+category:
+  - "open-source-models"
+  - "llms"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nQwen3-Omni is an Alibaba Cloud model that handles text, audio, pictures and video together and replies with live speech.\n\n## Links\n\n- Repository: <https://github.com/QwenLM/Qwen3-Omni>\n\nLicense: Apache-2.0.\n\nListed under Open-Source Models, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

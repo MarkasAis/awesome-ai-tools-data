@@ -1,0 +1,14 @@
+name: "agy-powerline"
+description: "agy-powerline is a fast, configurable status line for Google's Antigravity CLI, displaying quota pacing, context, tokens, cost and Git state, with 22 themes and zero dependencies."
+source_url: "https://github.com/wassim-azi/agy-powerline"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "cli"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nagy-powerline is a fast, configurable status line for Google's Antigravity CLI, displaying quota pacing, context, tokens, cost and Git state, with 22 themes and zero dependencies.\n\n## Links\n\n- Repository: <https://github.com/wassim-azi/agy-powerline>\n\nLicense: MIT.\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

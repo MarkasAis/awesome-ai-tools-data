@@ -1,0 +1,13 @@
+name: "Floom"
+description: "Floom orchestrates and runs generative AI pipelines so developers and DevOps teams can add AI features to products without building the plumbing themselves."
+source_url: "https://github.com/FloomAI/Floom"
+featured: false
+category:
+  - "llm-gateways"
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFloom orchestrates and runs generative AI pipelines so developers and DevOps teams can add AI features to products without building the plumbing themselves.\n\n## Links\n\n- Repository: <https://github.com/FloomAI/Floom>\n\nLicense: MIT.\n\nListed under LLM Gateways & Routers, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

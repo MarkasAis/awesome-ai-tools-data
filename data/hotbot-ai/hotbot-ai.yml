@@ -1,0 +1,13 @@
+name: "HotBot AI"
+description: "HotBot AI is a chat assistant offering quick answers, help with writing and understanding of images, and it can be tried for free."
+source_url: "https://hotbot.com/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "llms"
+tags:
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/hotbot.com.ico"
+markdown: "## Overview\n\nHotBot AI is a chat assistant offering quick answers, help with writing and understanding of images, and it can be tried for free.\n\n## Links\n\n- Website: <https://hotbot.com/>\n\nListed under AI Chatbots, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

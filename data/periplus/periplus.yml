@@ -1,0 +1,14 @@
+name: "Periplus"
+description: "Periplus writes custom courses, readings, practice questions and flashcards about whatever topic you pick, and you can begin at no cost."
+source_url: "https://periplus.app/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+  - "quizzes-flashcards"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/periplus.app.ico"
+markdown: "## Overview\n\nPeriplus writes custom courses, readings, practice questions and flashcards about whatever topic you pick, and you can begin at no cost.\n\n## Links\n\n- Website: <https://periplus.app/>\n\nListed under Courses & Tutorials, Learning Assistants, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,16 @@
+name: "AI Visibility Monitor"
+description: "An open-source Python CLI that checks if Perplexity, Claude and ChatGPT cite your site, then shows the buyer questions where you could come out ahead and the content worth publishing. Runs locally on your own API keys."
+source_url: "https://github.com/WorkSmartAI-alt/ai-visibility-monitor"
+featured: false
+category:
+  - "ai-search-visibility"
+  - "seo-tools"
+tags:
+  - "open-source"
+  - "cli"
+  - "local"
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAn open-source Python CLI that checks if Perplexity, Claude and ChatGPT cite your site, then shows the buyer questions where you could come out ahead and the content worth publishing. Runs locally on your own API keys.\n\n## Links\n\n- Repository: <https://github.com/WorkSmartAI-alt/ai-visibility-monitor>\n\nLicense: MIT.\n\nListed under AI Search Visibility (GEO), SEO.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,16 @@
+name: "antiburn"
+description: "antiburn is a local desktop app that audits Claude Code, Codex and Cursor sessions for habits that waste tokens, such as overlong sessions, oversized models, broken caching and idle MCP servers."
+source_url: "https://github.com/antiburn/antiburn"
+featured: false
+category:
+  - "llmops-observability"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "local"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nantiburn is a local desktop app that audits Claude Code, Codex and Cursor sessions for habits that waste tokens, such as overlong sessions, oversized models, broken caching and idle MCP servers.\n\n## Links\n\n- Repository: <https://github.com/antiburn/antiburn>\n\nLicense: MIT.\n\nListed under LLM Ops & Evaluation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

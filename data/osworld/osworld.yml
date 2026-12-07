@@ -1,0 +1,12 @@
+name: "OSWorld"
+description: "NeurIPS 2024 benchmark for evaluating multimodal AI agents on open-ended tasks in real computer environments, supporting VMware, Docker, and AWS virtualization. Open-source project hosted on GitHub under xlang-ai."
+source_url: "https://github.com/xlang-ai/OSWorld"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nOSWorld is an open-source benchmark introduced at NeurIPS 2024 for evaluating multimodal AI agents on open-ended tasks in real computer environments.\r\n\r\n## Features\r\n\r\n- Evaluates multimodal AI agents\r\n- Open-ended tasks in real computer environments\r\n- Supports VMware, Docker, and AWS virtualization\r\n- Introduced at NeurIPS 2024\r\n\r\n## License\r\n\r\nOpen-source (GitHub repository)\r\n\r\n## Repository\r\n\r\nhttps://github.com/xlang-ai/OSWorld\n"
+updated_at: "2026-12-07 19:52"

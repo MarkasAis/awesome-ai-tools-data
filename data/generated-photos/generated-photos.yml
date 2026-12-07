@@ -1,0 +1,12 @@
+name: "Generated Photos"
+description: "A database of AI-made human photos and headshots that you can download without copyright worries, ready for production use."
+source_url: "https://generated.photos/"
+featured: false
+category:
+  - "avatar-generators"
+  - "image-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/generated.photos.ico"
+markdown: "## Overview\n\nA database of AI-made human photos and headshots that you can download without copyright worries, ready for production use.\n\n## Links\n\n- Website: <https://generated.photos/>\n\nListed under Avatars & Headshots, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

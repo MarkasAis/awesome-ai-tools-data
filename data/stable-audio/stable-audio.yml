@@ -1,0 +1,12 @@
+name: "Stable Audio"
+description: "An audio toolkit for creating music and sound effects iteratively, using customizable models described as commercially safe and giving professionals fine control."
+source_url: "https://stableaudio.com/"
+featured: false
+category:
+  - "music-generators"
+  - "audio-editing"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/stableaudio.com.ico"
+markdown: "## Overview\n\nAn audio toolkit for creating music and sound effects iteratively, using customizable models described as commercially safe and giving professionals fine control.\n\n## Links\n\n- Website: <https://stableaudio.com/>\n\nListed under Music Generators, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

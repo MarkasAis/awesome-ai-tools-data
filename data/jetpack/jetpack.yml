@@ -1,0 +1,13 @@
+name: "Jetpack"
+description: "Jetpack is a WordPress plugin that adds live backups, malware scans, speed optimization and growth tools, plus AI that works inside your site."
+source_url: "https://jetpack.com/"
+featured: false
+category:
+  - "seo-tools"
+  - "website-builders"
+tags:
+  - "plugin"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/jetpack.com.ico"
+markdown: "## Overview\n\nJetpack is a WordPress plugin that adds live backups, malware scans, speed optimization and growth tools, plus AI that works inside your site.\n\n## Links\n\n- Website: <https://jetpack.com/>\n\nListed under SEO, AI Website Builders.\n"
+updated_at: "2026-12-07 19:52"

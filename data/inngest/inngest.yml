@@ -1,0 +1,14 @@
+name: "Inngest"
+description: "Durable execution and event-driven workflows for TypeScript, Python, and Go. Hobby plan is free with 50k executions/month, 5 concurrent steps, 500k events ingested, and no credit card required."
+source_url: "https://www.inngest.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "agent-builders"
+  - "developer-tools"
+tags:
+  - "free-plan"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/inngest.com.ico"
+markdown: "## Overview\r\n\r\nInngest is a durable execution and event-driven workflows platform.\r\n\r\n## Features\r\n\r\n- Durable execution\r\n- Event-driven workflows\r\n- TypeScript, Python, and Go support\r\n- Hobby plan: 50k executions/month, 5 concurrent steps, 500k events ingested\r\n- No credit card required\r\n\r\n## Pricing\r\n\r\nHobby plan is free with 50k executions/month, 5 concurrent steps, 500k events ingested.\n"
+updated_at: "2026-12-07 19:52"

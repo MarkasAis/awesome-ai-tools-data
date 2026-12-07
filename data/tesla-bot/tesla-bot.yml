@@ -1,0 +1,11 @@
+name: "Tesla Bot"
+description: "A humanoid robot under development at Tesla, intended to handle everyday tasks and interact with people."
+source_url: "https://www.tesla.com/"
+featured: false
+category:
+  - "ai-devices-robots"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/tesla.com.ico"
+markdown: "## Overview\n\nA humanoid robot under development at Tesla, intended to handle everyday tasks and interact with people.\n\n## Links\n\n- Website: <https://www.tesla.com/>\n\nListed under AI Devices & Robots.\n"
+updated_at: "2026-12-07 19:52"

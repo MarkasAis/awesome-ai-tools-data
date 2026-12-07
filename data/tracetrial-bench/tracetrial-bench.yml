@@ -1,0 +1,12 @@
+name: "TraceTrial-Bench"
+description: "TraceTrial-Bench is a benchmark of 95 tasks across seven components that tests how reliable an agent harness is, using execution traces to tell whether a failure came from the harness or the work itself."
+source_url: "https://github.com/TraceLite-AI/TraceTrial-Bench"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTraceTrial-Bench is a benchmark of 95 tasks across seven components that tests how reliable an agent harness is, using execution traces to tell whether a failure came from the harness or the work itself.\n\n## Links\n\n- Repository: <https://github.com/TraceLite-AI/TraceTrial-Bench>\n\nLicense: MIT.\n\nListed under LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

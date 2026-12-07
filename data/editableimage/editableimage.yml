@@ -1,0 +1,12 @@
+name: "EditableImage"
+description: "EditableImage changes static pictures into files you can modify: layered PSDs, SVG vectors, draw.io diagrams, PowerPoint decks or formatted text, with a side-by-side view against the original and online editing."
+source_url: "https://editableimage.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "graphic-design"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/editableimage.com.ico"
+markdown: "## Overview\n\nEditableImage changes static pictures into files you can modify: layered PSDs, SVG vectors, draw.io diagrams, PowerPoint decks or formatted text, with a side-by-side view against the original and online editing.\n\n## Links\n\n- Website: <https://editableimage.com/>\n\nListed under Image Recognition & Vision, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

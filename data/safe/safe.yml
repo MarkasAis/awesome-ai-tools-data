@@ -1,0 +1,14 @@
+name: "Safe"
+description: "Multi-signature wallet and asset management platform on Ethereum and other chains. Supports programmable transactions and treasury control for agents."
+source_url: "https://safe.global/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/safe.global.ico"
+markdown: "## Pricing\r\n\r\nFree.\r\n\r\n## Links\r\n\r\n- Website: <https://safe.global/>\r\n- Repository: <https://github.com/safe-global/safe-smart-account>\r\n\r\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 19:52"

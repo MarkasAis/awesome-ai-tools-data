@@ -1,0 +1,12 @@
+name: "MAQPNA"
+description: "Self-hosted gateway for MCP, A2A, HTTP, and model calls that applies default-deny policy per tool and argument, DLP redaction, human approvals, and budgets, runs agent sessions in sandboxes, and keeps a hash-chained audit ledger. Proprietary commercial product."
+source_url: "https://maqpna.com/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/maqpna.com.ico"
+markdown: "## Overview\r\n\r\nMAQPNA is a self-hosted gateway for MCP, A2A, HTTP, and model calls that applies default-deny policy per tool and argument, DLP redaction, human approvals, and budgets. It runs agent sessions in sandboxes and keeps a hash-chained audit ledger.\r\n\r\n## Features\r\n\r\n- Gateway for MCP, A2A, HTTP, and model calls\r\n- Default-deny policy per tool and argument\r\n- DLP redaction\r\n- Human approvals\r\n- Budgets\r\n- Sandboxed agent sessions\r\n- Hash-chained audit ledger\r\n\r\n## Pricing Model\r\n\r\nCommercial pricing.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://maqpna.com\n"
+updated_at: "2026-12-07 19:52"

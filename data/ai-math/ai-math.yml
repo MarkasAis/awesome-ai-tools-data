@@ -1,0 +1,13 @@
+name: "AI Math"
+description: "AI Math solves math problems step by step from typed or photographed input, acting as a free solver and calculator for students doing homework."
+source_url: "https://aimath.com/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/aimath.com.ico"
+markdown: "## Overview\n\nAI Math solves math problems step by step from typed or photographed input, acting as a free solver and calculator for students doing homework.\n\n## Links\n\n- Website: <https://aimath.com/>\n\nListed under Homework Help, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

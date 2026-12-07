@@ -1,0 +1,13 @@
+name: "GPT for Sheets and Docs"
+description: "GPT for Sheets and Docs brings ChatGPT into Google Sheets, Docs, Slides and Forms so you can generate and process text inside your files."
+source_url: "https://workspace.google.com/marketplace/app/gpt_for_sheets_and_docs/677318054654"
+featured: false
+category:
+  - "spreadsheets"
+  - "document-assistants"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/workspace.google.com.ico"
+markdown: "## Overview\n\nGPT for Sheets and Docs brings ChatGPT into Google Sheets, Docs, Slides and Forms so you can generate and process text inside your files.\n\n## Links\n\n- Website: <https://workspace.google.com/marketplace/app/gpt_for_sheets_and_docs/677318054654>\n\nListed under Spreadsheets, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

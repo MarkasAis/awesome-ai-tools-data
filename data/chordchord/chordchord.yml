@@ -1,0 +1,12 @@
+name: "ChordChord"
+description: "Songwriters build chord progressions, listen immediately and export MIDI, WAV or PDF; it also helps with drum beats and lyrics."
+source_url: "https://chordchord.com/"
+featured: false
+category:
+  - "music-generators"
+  - "poetry-lyrics"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/chordchord.com.ico"
+markdown: "## Overview\n\nSongwriters build chord progressions, listen immediately and export MIDI, WAV or PDF; it also helps with drum beats and lyrics.\n\n## Links\n\n- Website: <https://chordchord.com/>\n\nListed under Music Generators, Poetry & Lyrics.\n"
+updated_at: "2026-12-07 19:52"

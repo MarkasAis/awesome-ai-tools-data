@@ -1,0 +1,11 @@
+name: "Stormy AI"
+description: "Stormy is a lab for physical AI. Its Workcell robot enclosure carries out assembly jobs from written instructions after proving them in simulation, and it publishes a Physical AI Bench."
+source_url: "https://stormy.ai/"
+featured: false
+category:
+  - "ai-devices-robots"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/stormy.ai.ico"
+markdown: "## Overview\n\nStormy is a lab for physical AI. Its Workcell robot enclosure carries out assembly jobs from written instructions after proving them in simulation, and it publishes a Physical AI Bench.\n\n## Links\n\n- Website: <https://stormy.ai/>\n\nListed under AI Devices & Robots.\n"
+updated_at: "2026-12-07 19:52"

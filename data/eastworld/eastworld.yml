@@ -1,0 +1,13 @@
+name: "eastworld"
+description: "eastworld is an Apache-2.0 licensed toolkit for building game characters that have backstories, lore knowledge, their own dialects and the ability to act in the game world."
+source_url: "https://github.com/mluogh/eastworld"
+featured: false
+category:
+  - "games-game-dev"
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\neastworld is an Apache-2.0 licensed toolkit for building game characters that have backstories, lore knowledge, their own dialects and the ability to act in the game world.\n\n## Links\n\n- Repository: <https://github.com/mluogh/eastworld>\n\nLicense: Apache-2.0.\n\nListed under Games & Game Development, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

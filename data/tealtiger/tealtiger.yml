@@ -1,0 +1,13 @@
+name: "TealTiger"
+description: "TealTiger is an SDK that protects AI applications, enforcing policies deterministically, applying guardrails, tracking spend and producing audit evidence."
+source_url: "https://github.com/agentguard-ai/tealtiger"
+featured: false
+category:
+  - "ai-security"
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTealTiger is an SDK that protects AI applications, enforcing policies deterministically, applying guardrails, tracking spend and producing audit evidence.\n\n## Links\n\n- Repository: <https://github.com/agentguard-ai/tealtiger>\n\nLicense: Apache-2.0.\n\nListed under AI Security, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

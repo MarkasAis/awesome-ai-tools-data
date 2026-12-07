@@ -1,0 +1,14 @@
+name: "Remotion"
+description: "Remotion is an open-source framework that lets developers write React code to render videos and animations as MP4 files."
+source_url: "https://remotion.dev/"
+featured: false
+category:
+  - "video-generators"
+  - "video-editors"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/remotion.dev.ico"
+markdown: "## Overview\n\nRemotion is an open-source framework that lets developers write React code to render videos and animations as MP4 files.\n\n## Links\n\n- Website: <https://remotion.dev/>\n\nListed under AI Video Generators, AI Video Editors, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

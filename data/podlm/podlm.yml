@@ -1,0 +1,12 @@
+name: "PodLM"
+description: "PodLM generates podcast episodes from links, text and documents, with choice of voices and publishing options for creators and teams."
+source_url: "https://podlm.ai/"
+featured: false
+category:
+  - "podcast-tools"
+  - "text-to-speech"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/podlm.ai.ico"
+markdown: "## Overview\n\nPodLM generates podcast episodes from links, text and documents, with choice of voices and publishing options for creators and teams.\n\n## Links\n\n- Website: <https://podlm.ai/>\n\nListed under Podcast Tools, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

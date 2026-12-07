@@ -1,0 +1,12 @@
+name: "Unstructured"
+description: "Open-source library for preprocessing unstructured documents (PDFs, Word, HTML, images) for RAG and LLM applications. Handles extraction, chunking, and cleaning of diverse document types."
+source_url: "https://unstructured.io/"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/unstructured.io.ico"
+markdown: "## Overview\r\n\r\nUnstructured is an open-source library for preprocessing unstructured documents into formats suitable for RAG and LLM applications.\r\n\r\n## Supported Formats\r\n\r\n- PDF\r\n- Word (DOCX)\r\n- HTML\r\n- Images (with OCR)\r\n- PowerPoint\r\n- Markdown\r\n- Email (MSG, EML)\r\n- CSV/Excel\r\n\r\n## Features\r\n\r\n**Extraction**:\r\n- Text extraction\r\n- Table detection\r\n- Image handling\r\n- Layout analysis\r\n\r\n**Processing**:\r\n- Semantic chunking\r\n- Metadata extraction\r\n- Element classification\r\n- Cleaning and normalization\r\n\r\n## Use Cases\r\n\r\n- RAG document ingestion\r\n- Knowledge base building\r\n- Document search indexing\r\n- Data pipeline preprocessing\r\n\r\n## Integration\r\n\r\n- LangChain\r\n- LlamaIndex\r\n- Haystack\r\n- Custom pipelines\r\n\r\n## Availability\r\n\r\nOpen-source Python library\r\n\r\nManaged API service\n"
+updated_at: "2026-12-07 19:52"

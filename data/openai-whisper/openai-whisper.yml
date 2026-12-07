@@ -1,0 +1,12 @@
+name: "OpenAI Whisper"
+description: "Whisper base is a small speech model from OpenAI that transcribes audio and translates speech, with roughly 72 million parameters and hosting on Hugging Face."
+source_url: "https://huggingface.co/openai/whisper-base"
+featured: false
+category:
+  - "speech-to-text"
+  - "open-source-models"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nWhisper base is a small speech model from OpenAI that transcribes audio and translates speech, with roughly 72 million parameters and hosting on Hugging Face.\n\n## Links\n\n- Website: <https://huggingface.co/openai/whisper-base>\n\nListed under Speech to Text, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "jina-embeddings-v5"
+description: "Jina AI's latest embedding model achieving the highest multilingual performance among models under 1B parameters with 71.7 average MTEB score and 67.7 MMTEB score."
+source_url: "https://huggingface.co/jinaai/jina-embeddings-v5-text-small"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\njina-embeddings-v5-text-small was released on February 18, 2026, achieving state-of-the-art multilingual performance with 677M parameters, the highest among embedding models under 1B parameters.\r\n\r\n## Features\r\n\r\n- 71.7 average score on MTEB English v2\r\n- 67.7 score on MMTEB (Multilingual)\r\n- 677M parameters for efficient deployment\r\n- API compatibility with OpenAI's text-embedding-3-large\r\n- Drop-in replacement for OpenAI embeddings\r\n- Open-source under Apache 2.0 license\r\n\r\n## Performance\r\n\r\n- Highest multilingual performance under 1B parameters\r\n- Excellent semantic understanding across languages\r\n- Efficient inference on consumer hardware\r\n\r\n## API Compatibility\r\n\r\nThe API endpoint matches OpenAI's JSON schemas, allowing users to easily replace OpenAI models with Jina embeddings without code changes.\r\n\r\n## Pricing\r\n\r\nGenerous free tier with millions of tokens included, competitive paid tiers for production use\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Sondo AI"
+description: "Sondo makes an original song and a complete music video from a cover image and your idea for the track, in a few minutes."
+source_url: "https://sondo.ai/"
+featured: false
+category:
+  - "music-generators"
+  - "video-generators"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/sondo.ai.ico"
+markdown: "## Overview\n\nSondo makes an original song and a complete music video from a cover image and your idea for the track, in a few minutes.\n\n## Links\n\n- Website: <https://sondo.ai/>\n\nListed under Music Generators, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

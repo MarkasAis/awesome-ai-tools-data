@@ -1,0 +1,13 @@
+name: "Amazon Polly"
+description: "AWS service that converts text into lifelike speech using deep learning, supporting standard and neural voices across many languages. Pay-as-you-go cloud API."
+source_url: "https://aws.amazon.com/polly"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "api"
+  - "enterprise"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://aws.amazon.com/polly>\n"
+updated_at: "2026-12-07 19:52"

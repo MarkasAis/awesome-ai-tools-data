@@ -1,0 +1,13 @@
+name: "Fieldguide"
+description: "Fieldguide serves audit and advisory firms with AI agents that carry out planning, testing and review work on engagements."
+source_url: "https://www.fieldguide.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "autonomous-agents"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/fieldguide.com.ico"
+markdown: "## Overview\n\nFieldguide serves audit and advisory firms with AI agents that carry out planning, testing and review work on engagements.\n\n## Links\n\n- Website: <https://www.fieldguide.com/>\n\nListed under Workflow Automation, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

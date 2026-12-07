@@ -1,0 +1,14 @@
+name: "StyleSeed"
+description: "StyleSeed is an open-source agent skill for Claude Code, Codex and Cursor that guides UI design with ready components, design rules, brand skins and a framer-motion animation system."
+source_url: "https://github.com/bitjaru/styleseed"
+featured: false
+category:
+  - "design-assistants"
+  - "ui-ux-design"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nStyleSeed is an open-source agent skill for Claude Code, Codex and Cursor that guides UI design with ready components, design rules, brand skins and a framer-motion animation system.\n\n## Links\n\n- Repository: <https://github.com/bitjaru/styleseed>\n\nLicense: MIT.\n\nListed under Design Assistants, UI & UX Design.\n"
+updated_at: "2026-12-07 19:52"

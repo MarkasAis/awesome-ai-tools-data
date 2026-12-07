@@ -1,0 +1,13 @@
+name: "OpenObserve"
+description: "An open-source observability platform that brings logs, metrics, traces, real user monitoring and LLM workloads together, with a focus on low storage cost."
+source_url: "https://openobserve.ai/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "devops-cloud"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/openobserve.ai.ico"
+markdown: "## Overview\n\nAn open-source observability platform that brings logs, metrics, traces, real user monitoring and LLM workloads together, with a focus on low storage cost.\n\n## Links\n\n- Website: <https://openobserve.ai/>\n\nListed under Monitoring & Logs, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

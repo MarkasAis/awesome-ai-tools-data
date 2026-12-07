@@ -1,0 +1,14 @@
+name: "Orgo"
+description: "Orgo gives each AI agent its own always-on Linux, Windows or Mac desktop in the cloud that models can see and control."
+source_url: "https://orgo.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "agent-builders"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/orgo.ai.ico"
+markdown: "## Overview\n\nOrgo gives each AI agent its own always-on Linux, Windows or Mac desktop in the cloud that models can see and control.\n\n## Links\n\n- Website: <https://orgo.ai/>\n\nListed under Agent Infrastructure, Agent Builders & Frameworks, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

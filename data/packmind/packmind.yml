@@ -1,0 +1,14 @@
+name: "Packmind"
+description: "Lets engineering teams capture their coding standards and turn them into guardrails for AI coding agents such as Cursor, Claude and Copilot."
+source_url: "https://packmind.com/"
+featured: false
+category:
+  - "code-review"
+  - "developer-tools"
+  - "ai-governance"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/packmind.com.ico"
+markdown: "## Overview\n\nLets engineering teams capture their coding standards and turn them into guardrails for AI coding agents such as Cursor, Claude and Copilot.\n\n## Links\n\n- Website: <https://packmind.com/>\n\nListed under Code Review, Developer Tools, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

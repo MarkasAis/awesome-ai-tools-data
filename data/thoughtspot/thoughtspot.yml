@@ -1,0 +1,12 @@
+name: "ThoughtSpot"
+description: "ThoughtSpot lets people ask questions of their data by search, backed by AI agents that surface insights on their own and an embeddable layer, with the Sage assistant."
+source_url: "https://www.thoughtspot.com/"
+featured: false
+category:
+  - "data-analysis"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/thoughtspot.com.ico"
+markdown: "## Overview\n\nThoughtSpot lets people ask questions of their data by search, backed by AI agents that surface insights on their own and an embeddable layer, with the Sage assistant.\n\n## Links\n\n- Website: <https://www.thoughtspot.com/>\n\nListed under Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

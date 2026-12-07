@@ -1,0 +1,13 @@
+name: "MotherDuck"
+description: "A cloud data warehouse that can be leveraged to store vector embeddings as List data types, enabling semantic search capabilities through SQL-based similarity functions within an existing data pipeline."
+source_url: "https://motherduck.com/"
+featured: false
+category:
+  - "sql-database"
+  - "data-analysis"
+  - "vector-databases"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/motherduck.com.ico"
+markdown: "# MotherDuck\r\n\r\n**Description:** MotherDuck is a cloud data warehouse that functions as a serverless cloud service for analytics, building upon the capabilities of DuckDB. It is designed to store vector embeddings as List data types, facilitating semantic search functionalities through SQL-based similarity functions within existing data pipelines.\r\n\r\n**Origin Story:** The concept for MotherDuck emerged when co-founder Jordan Tigani, inspired by DuckDB's capabilities and his experience with Google's BigQuery, envisioned creating a serverless cloud version of the database. He collaborated with DuckDB's creators, Hannes Mühleisen and Mark Raasveldt, who were seeking a partner for a commercial cloud offering. This partnership led to the establishment of MotherDuck, with DuckDB Labs becoming a co-founder. The name \"MotherDuck\" was suggested by Lloyd Tabb.\r\n\r\n**Features:**\r\n*   Cloud data warehouse\r\n*   Serverless cloud service\r\n*   Leverages DuckDB for analytical processing\r\n*   Supports storage of vector embeddings as List data types\r\n*   Enables semantic search capabilities\r\n*   Utilizes SQL-based similarity functions\r\n*   Integrates with existing data pipelines\r\n\r\n**Pricing:**\r\nPricing details are available on their website, but specific plans are not provided in the given content.\n"
+updated_at: "2026-12-07 19:52"

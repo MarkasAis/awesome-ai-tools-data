@@ -1,0 +1,13 @@
+name: "Tapesearch"
+description: "Tapesearch is a podcast search engine that scans AI-made transcripts so listeners can jump to the exact moment a topic comes up."
+source_url: "https://tapesearch.com/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "podcast-tools"
+  - "transcription"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/tapesearch.com.ico"
+markdown: "## Overview\n\nTapesearch is a podcast search engine that scans AI-made transcripts so listeners can jump to the exact moment a topic comes up.\n\n## Links\n\n- Website: <https://tapesearch.com/>\n\nListed under AI Search Engines, Podcast Tools, Transcription.\n"
+updated_at: "2026-12-07 19:52"

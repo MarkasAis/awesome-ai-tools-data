@@ -1,0 +1,12 @@
+name: "DeepMotion"
+description: "DeepMotion turns video into 3D animations in the browser, using AI to track bodies and capture movement."
+source_url: "https://deepmotion.com/"
+featured: false
+category:
+  - "3d-generators"
+  - "animation"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/deepmotion.com.ico"
+markdown: "## Overview\n\nDeepMotion turns video into 3D animations in the browser, using AI to track bodies and capture movement.\n\n## Links\n\n- Website: <https://deepmotion.com/>\n\nListed under 3D Model Generators, Animation & Cartoons.\n"
+updated_at: "2026-12-07 19:52"

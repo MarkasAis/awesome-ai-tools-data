@@ -1,0 +1,12 @@
+name: "Cohere Rerank"
+description: "Proprietary neural network reranker accessed via API that processes query and document together as a cross-encoder to precisely judge relevance. Supports over 100 languages with Rerank 3 Nimble variant for faster production performance."
+source_url: "https://cohere.com/rerank"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cohere.com.ico"
+markdown: "## Overview\r\n\r\nCohere Rerank is a sophisticated neural network reranker, likely based on transformer architecture, that acts as a cross-encoder to improve retrieval quality in RAG systems. It's accessed via a managed API without requiring self-hosting.\r\n\r\n## Features\r\n\r\n- **Cross-Encoder**: Jointly processes query and document for accurate relevance\r\n- **Multilingual**: Supports over 100 languages\r\n- **Managed API**: No infrastructure management required\r\n- **Fast Response**: Rerank 3 Nimble offers 595-603ms average latency\r\n- **Production Ready**: Built for scale with SLAs\r\n- **Easy Integration**: Simple API calls\r\n- **High Accuracy**: Consistently top-performing in benchmarks\r\n\r\n## Model Variants\r\n\r\n- **Rerank 3**: Latest generation with improved accuracy\r\n- **Rerank 3 Nimble**: Optimized for faster performance in production\r\n- **Rerank 3.5**: Newest version with enhanced capabilities\r\n\r\n## Performance\r\n\r\nVoyage Rerank 2.5 and Cohere Rerank 3.5 offer the fastest response times at around 595-603ms average latency while maintaining high accuracy.\r\n\r\n## Use Cases\r\n\r\n- Production RAG systems where reliability matters\r\n- Multi-language applications\r\n- High-volume search systems\r\n- Enterprise applications with SLA requirements\r\n- Applications requiring minimal infrastructure management\r\n\r\n## Integration\r\n\r\nWorks with LangChain, LlamaIndex, and custom applications. Simple REST API integration.\r\n\r\n## Recommendations\r\n\r\nUse Cohere Rerank 3.5 when budget is not the constraint, as you're paying for reliability with managed infrastructure and SLAs that matter more than latency at scale.\r\n\r\n## Pricing\r\n\r\nUsage-based API pricing with different tiers. Free trial available for testing.\n"
+updated_at: "2026-12-07 19:52"

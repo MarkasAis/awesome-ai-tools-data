@@ -1,0 +1,15 @@
+name: "BrowserOS"
+description: "BrowserOS is a free, open-source browser for AI agents, which do chores in tabs of their own, logged in as you, while you watch. It integrates with Claude Code and Codex through MCP."
+source_url: "https://browseros.com/"
+featured: false
+category:
+  - "browser-assistants"
+  - "autonomous-agents"
+  - "workflow-automation"
+tags:
+  - "open-source"
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/browseros.com.ico"
+markdown: "## Overview\n\nBrowserOS is a free, open-source browser for AI agents, which do chores in tabs of their own, logged in as you, while you watch. It integrates with Claude Code and Codex through MCP.\n\n## Links\n\n- Website: <https://browseros.com/>\n\nListed under Browser Assistants & Extensions, Autonomous Agents, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Popl"
+description: "Popl helps companies capture leads at events by scanning badges, enriching the data and syncing it into a CRM, so in-person events produce measurable growth."
+source_url: "https://popl.co/"
+featured: false
+category:
+  - "lead-generation"
+  - "crm"
+  - "sales-assistants"
+tags:
+  - "mobile-app"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/popl.co.ico"
+markdown: "## Overview\n\nPopl helps companies capture leads at events by scanning badges, enriching the data and syncing it into a CRM, so in-person events produce measurable growth.\n\n## Links\n\n- Website: <https://popl.co/>\n\nListed under Lead Generation, CRM, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

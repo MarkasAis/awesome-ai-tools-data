@@ -1,0 +1,11 @@
+name: "Art Blocks"
+description: "Art Blocks is a platform where artists publish programmable generative artworks on the Ethereum blockchain and collectors discover and buy them."
+source_url: "https://www.artblocks.io/"
+featured: false
+category:
+  - "art-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/artblocks.io.ico"
+markdown: "## Overview\n\nArt Blocks is a platform where artists publish programmable generative artworks on the Ethereum blockchain and collectors discover and buy them.\n\n## Links\n\n- Website: <https://www.artblocks.io/>\n\nListed under AI Art Generators.\n"
+updated_at: "2026-12-07 19:52"

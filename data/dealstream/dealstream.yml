@@ -1,0 +1,12 @@
+name: "DealStream"
+description: "DealStream is a marketplace for finding businesses for sale, investment properties and funding, with AI-personalized deal suggestions."
+source_url: "https://dealstream.com/"
+featured: false
+category:
+  - "investing-trading"
+  - "lead-generation"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/dealstream.com.ico"
+markdown: "## Overview\n\nDealStream is a marketplace for finding businesses for sale, investment properties and funding, with AI-personalized deal suggestions.\n\n## Links\n\n- Website: <https://dealstream.com/>\n\nListed under Investing & Trading, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

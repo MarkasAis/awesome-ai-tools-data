@@ -1,0 +1,13 @@
+name: "Toggle AI"
+description: "Reflexivity, formerly known as Toggle AI, is an investment analysis platform for institutional investors that pairs market data from major providers with explainable AI."
+source_url: "https://reflexivity.com/en"
+featured: false
+category:
+  - "investing-trading"
+  - "data-analysis"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/reflexivity.com.ico"
+markdown: "## Overview\n\nReflexivity, formerly known as Toggle AI, is an investment analysis platform for institutional investors that pairs market data from major providers with explainable AI.\n\n## Links\n\n- Website: <https://reflexivity.com/en>\n\nListed under Investing & Trading, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

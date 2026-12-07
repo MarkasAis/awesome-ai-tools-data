@@ -1,0 +1,14 @@
+name: "TencentDB Agent Memory"
+description: "TencentDB Agent Memory gives teams a shared store for agent knowledge, converting chats, documents and code into reusable chat memory, skills, wiki pages and code graphs that several agents and frameworks can draw on."
+source_url: "https://github.com/TencentCloud/TencentDB-Agent-Memory"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "knowledge-management"
+tags:
+  - "open-source"
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTencentDB Agent Memory gives teams a shared store for agent knowledge, converting chats, documents and code into reusable chat memory, skills, wiki pages and code graphs that several agents and frameworks can draw on.\n\n## Links\n\n- Repository: <https://github.com/TencentCloud/TencentDB-Agent-Memory>\n\nListed under Agent Infrastructure, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

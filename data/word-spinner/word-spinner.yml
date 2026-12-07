@@ -1,0 +1,13 @@
+name: "Word Spinner"
+description: "Word Spinner scans text for AI patterns, rewrites just the flagged sentences and reports a score before and after, while preserving your voice."
+source_url: "https://word-spinner.com/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "ai-detectors"
+  - "rewriting-paraphrasing"
+tags: []
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/word-spinner.com.ico"
+markdown: "## Overview\n\nWord Spinner scans text for AI patterns, rewrites just the flagged sentences and reports a score before and after, while preserving your voice.\n\n## Links\n\n- Website: <https://word-spinner.com/>\n\nListed under AI Humanizers, AI Content Detectors, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

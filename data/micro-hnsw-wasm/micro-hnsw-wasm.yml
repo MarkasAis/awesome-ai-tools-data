@@ -1,0 +1,12 @@
+name: "micro-hnsw-wasm"
+description: "WASM library for brain-inspired neuromorphic HNSW vector search in 11.8KB. Optimized for edge devices with spiking neurons for energy-efficient similarity search."
+source_url: "https://crates.io/crates/micro-hnsw-wasm"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nUltra-lightweight HNSW for browser and IoT.\r\n\r\n## Features\r\n\r\n- 11.8KB binary\r\n- Spiking neural integration\r\n- Offline AI search\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Pileometer"
+description: "Pile[o]meter uses recognition technology to identify and organize your brick collection and suggest designs you can build with it."
+source_url: "https://pileometer.app/"
+featured: false
+category:
+  - "image-recognition"
+  - "productivity-tools"
+tags:
+  - "mobile-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/pileometer.app.ico"
+markdown: "## Overview\n\nPile[o]meter uses recognition technology to identify and organize your brick collection and suggest designs you can build with it.\n\n## Links\n\n- Website: <https://pileometer.app/>\n\nListed under Image Recognition & Vision, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

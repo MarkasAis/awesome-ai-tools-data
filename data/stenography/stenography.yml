@@ -1,0 +1,12 @@
+name: "Stenography"
+description: "Stenography automatically writes documentation for your code, so developers do not have to explain each function by hand."
+source_url: "https://stenography.dev/"
+featured: false
+category:
+  - "api-docs"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/stenography.dev.ico"
+markdown: "## Overview\n\nStenography automatically writes documentation for your code, so developers do not have to explain each function by hand.\n\n## Links\n\n- Website: <https://stenography.dev/>\n\nListed under API Design & Documentation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

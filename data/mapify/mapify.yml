@@ -1,0 +1,12 @@
+name: "Mapify"
+description: "Mapify summarizes PDFs, YouTube videos, web pages and research papers as structured mind maps, so the main ideas are quick to grasp."
+source_url: "https://mapify.so/"
+featured: false
+category:
+  - "mind-maps"
+  - "summarizers"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/mapify.so.ico"
+markdown: "## Overview\n\nMapify summarizes PDFs, YouTube videos, web pages and research papers as structured mind maps, so the main ideas are quick to grasp.\n\n## Links\n\n- Website: <https://mapify.so/>\n\nListed under Mind Maps, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

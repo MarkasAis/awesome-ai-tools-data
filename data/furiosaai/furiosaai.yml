@@ -1,0 +1,13 @@
+name: "FuriosaAI"
+description: "FuriosaAI designs power-efficient NPU accelerator chips for data centers, running computer vision, generative AI and large language model workloads."
+source_url: "https://furiosa.ai/"
+featured: false
+category:
+  - "ai-devices-robots"
+  - "llms"
+tags:
+  - "enterprise"
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/furiosa.ai.ico"
+markdown: "## Overview\n\nFuriosaAI designs power-efficient NPU accelerator chips for data centers, running computer vision, generative AI and large language model workloads.\n\n## Links\n\n- Website: <https://furiosa.ai/>\n\nListed under AI Devices & Robots, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

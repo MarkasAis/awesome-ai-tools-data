@@ -1,0 +1,17 @@
+name: "Daytona"
+description: "Open-source dev environment engine for provisioning ephemeral, secure environments for AI agents and developers. Supports self-hosted and cloud deployment with SDKs for environment lifecycle management."
+source_url: "https://daytona.io/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-builders"
+  - "devops-cloud"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/daytona.io.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://daytona.io/>\r\n- Repository: <https://github.com/daytonaio/daytona>\r\n\r\nLicense: Apache 2.0.\n"
+updated_at: "2026-12-07 19:52"

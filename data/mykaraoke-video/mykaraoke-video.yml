@@ -1,0 +1,14 @@
+name: "MyKaraoke Video"
+description: "MyKaraoke Video makes karaoke and lyric videos from your song and pasted lyrics, with AI vocal removal and automatic timing."
+source_url: "https://mykaraoke.video/"
+featured: false
+category:
+  - "video-generators"
+  - "audio-editing"
+  - "captions-subtitles"
+tags:
+  - "free-trial"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/mykaraoke.video.ico"
+markdown: "## Overview\n\nMyKaraoke Video makes karaoke and lyric videos from your song and pasted lyrics, with AI vocal removal and automatic timing.\n\n## Links\n\n- Website: <https://mykaraoke.video/>\n\nListed under AI Video Generators, Audio Editing & Enhancement, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

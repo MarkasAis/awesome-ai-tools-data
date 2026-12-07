@@ -1,0 +1,12 @@
+name: "AI Summarizer"
+description: "AI Summarizer condenses any article, essay or block of text into its key points on the spot, and it costs nothing to use."
+source_url: "https://summarizer.org/"
+featured: false
+category:
+  - "summarizers"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/summarizer.org.ico"
+markdown: "## Overview\n\nAI Summarizer condenses any article, essay or block of text into its key points on the spot, and it costs nothing to use.\n\n## Links\n\n- Website: <https://summarizer.org/>\n\nListed under Summarizers.\n"
+updated_at: "2026-12-07 19:52"

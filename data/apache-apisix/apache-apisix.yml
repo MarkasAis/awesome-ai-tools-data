@@ -1,0 +1,15 @@
+name: "Apache APISIX"
+description: "Apache APISIX is an open-source API gateway with AI plugins for LLM proxying, token rate limiting, semantic caching, and request/response transformation. It runs on etcd, supports plugin-based extensibility, and targets high-performance cloud-native traffic management."
+source_url: "https://apisix.apache.org/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/apisix.apache.org.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://apisix.apache.org/>\r\n- Repository: <https://github.com/apache/apisix>\r\n\r\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 19:52"

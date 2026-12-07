@@ -1,0 +1,13 @@
+name: "Segments.ai"
+description: "Segments.ai is a labeling platform where machine learning teams annotate point clouds and camera images in one task, built for robotics and autonomous vehicle data."
+source_url: "https://segments.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "ml-platforms"
+tags:
+  - "free-trial"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/segments.ai.ico"
+markdown: "## Overview\n\nSegments.ai is a labeling platform where machine learning teams annotate point clouds and camera images in one task, built for robotics and autonomous vehicle data.\n\n## Links\n\n- Website: <https://segments.ai/>\n\nListed under Image Recognition & Vision, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Plume AI"
+description: "A student tool that writes and corrects homework, turns courses into revision sheets and smooths AI-written text, with Word or PDF export."
+source_url: "https://plume-ai.com/"
+featured: false
+category:
+  - "academic-writing"
+  - "homework-help"
+  - "ai-humanizers"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/plume-ai.com.ico"
+markdown: "## Overview\n\nA student tool that writes and corrects homework, turns courses into revision sheets and smooths AI-written text, with Word or PDF export.\n\n## Links\n\n- Website: <https://plume-ai.com/>\n\nListed under Essay & Academic Writing, Homework Help, AI Humanizers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Flighty"
+description: "A flight tracking app for iPhone and Mac that sends real-time updates, fast alerts and delay predictions, and logs your travel history."
+source_url: "https://flighty.com/"
+featured: false
+category:
+  - "travel-planning"
+tags:
+  - "mobile-app"
+  - "desktop-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/flighty.com.ico"
+markdown: "## Overview\n\nA flight tracking app for iPhone and Mac that sends real-time updates, fast alerts and delay predictions, and logs your travel history.\n\n## Links\n\n- Website: <https://flighty.com/>\n\nListed under Travel Planning.\n"
+updated_at: "2026-12-07 19:52"

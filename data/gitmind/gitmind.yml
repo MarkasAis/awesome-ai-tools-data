@@ -1,0 +1,13 @@
+name: "GitMind"
+description: "GitMind is a free mind mapping and brainstorming app with AI, for making mind maps, flowcharts, org charts and UML diagrams on your own or live with teammates."
+source_url: "https://gitmind.com/"
+featured: false
+category:
+  - "mind-maps"
+  - "diagrams-flowcharts"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/gitmind.com.ico"
+markdown: "## Overview\n\nGitMind is a free mind mapping and brainstorming app with AI, for making mind maps, flowcharts, org charts and UML diagrams on your own or live with teammates.\n\n## Links\n\n- Website: <https://gitmind.com/>\n\nListed under Mind Maps, Diagrams & Flowcharts.\n"
+updated_at: "2026-12-07 19:52"

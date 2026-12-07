@@ -1,0 +1,13 @@
+name: "Mammouth AI"
+description: "Mammouth AI gives access to several well-known language and image models through a single subscription, with ways to organize work into projects and use it on multiple devices."
+source_url: "https://mammouth.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "llms"
+tags:
+  - "mobile-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/mammouth.ai.ico"
+markdown: "## Overview\n\nMammouth AI gives access to several well-known language and image models through a single subscription, with ways to organize work into projects and use it on multiple devices.\n\n## Links\n\n- Website: <https://mammouth.ai/>\n\nListed under AI Chatbots, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

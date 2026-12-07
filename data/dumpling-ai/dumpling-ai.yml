@@ -1,0 +1,14 @@
+name: "Dumpling AI"
+description: "Dumpling AI bundles scraping, search, document parsing, social data and enrichment behind one API for AI agents, with a single invoice and optional provider pinning."
+source_url: "https://dumplingai.com/"
+featured: false
+category:
+  - "web-scraping"
+  - "agent-infrastructure"
+  - "agent-builders"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/dumplingai.com.ico"
+markdown: "## Overview\n\nDumpling AI bundles scraping, search, document parsing, social data and enrichment behind one API for AI agents, with a single invoice and optional provider pinning.\n\n## Links\n\n- Website: <https://dumplingai.com/>\n\nListed under Web Scraping & Data Extraction, Agent Infrastructure, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "ATS Checker"
+description: "A free resume checker that shows what hiring systems can parse, scores your resume, compares it with a job description and suggests specific edits."
+source_url: "https://atschecker.app/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/atschecker.app.ico"
+markdown: "## Overview\n\nA free resume checker that shows what hiring systems can parse, scores your resume, compares it with a job description and suggests specific edits.\n\n## Links\n\n- Website: <https://atschecker.app/>\n\nListed under Resumes & Cover Letters, Job Search.\n"
+updated_at: "2026-12-07 19:52"

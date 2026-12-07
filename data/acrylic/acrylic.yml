@@ -1,0 +1,13 @@
+name: "Acrylic"
+description: "Content studio, previously called Yapper, that gathers current AI models for video generation, image animation, lip sync and voice cloning on a single site."
+source_url: "https://acrylic.so/"
+featured: false
+category:
+  - "video-generators"
+  - "lip-sync"
+  - "voice-cloning"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/acrylic.so.ico"
+markdown: "## Overview\n\nContent studio, previously called Yapper, that gathers current AI models for video generation, image animation, lip sync and voice cloning on a single site.\n\n## Links\n\n- Website: <https://acrylic.so/>\n\nListed under AI Video Generators, Lip Sync, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

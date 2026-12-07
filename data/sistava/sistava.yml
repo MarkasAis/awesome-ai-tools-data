@@ -1,0 +1,13 @@
+name: "Sistava"
+description: "Sistava is a business platform where people and hired AI employees share the work of sales, marketing, finance and support, reachable over Slack, WhatsApp, email, voice and an API."
+source_url: "https://sistava.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+tags:
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/sistava.com.ico"
+markdown: "## Overview\n\nSistava is a business platform where people and hired AI employees share the work of sales, marketing, finance and support, reachable over Slack, WhatsApp, email, voice and an API.\n\n## Links\n\n- Website: <https://sistava.com/>\n\nListed under Agent Builders & Frameworks, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

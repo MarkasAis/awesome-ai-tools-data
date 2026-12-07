@@ -1,0 +1,13 @@
+name: "Laper"
+description: "Laper is free screenwriting software with an AI script writer, automatic formatting, collaboration and story planning for film projects."
+source_url: "https://laper.ai/"
+featured: false
+category:
+  - "script-writing"
+  - "creative-writing"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/laper.ai.ico"
+markdown: "## Overview\n\nLaper is free screenwriting software with an AI script writer, automatic formatting, collaboration and story planning for film projects.\n\n## Links\n\n- Website: <https://laper.ai/>\n\nListed under Script Writing, Story & Book Writing.\n"
+updated_at: "2026-12-07 19:52"

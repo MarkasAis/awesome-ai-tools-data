@@ -1,0 +1,15 @@
+name: "Wave Terminal"
+description: "Wave is a terminal whose code is public, running on Mac, Linux and Windows, with an AI helper, a built-in web view, quick file previews and editing, and tidy workspaces."
+source_url: "https://waveterm.dev/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/waveterm.dev.ico"
+markdown: "## Overview\n\nWave is a terminal whose code is public, running on Mac, Linux and Windows, with an AI helper, a built-in web view, quick file previews and editing, and tidy workspaces.\n\n## Links\n\n- Website: <https://waveterm.dev/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Sequel"
+description: "Sequel lets Claude or ChatGPT read your marketing and revenue numbers from sources such as Stripe, HubSpot and GA4, read-only unless you say otherwise, using your own metric definitions."
+source_url: "https://sequel.sh/"
+featured: false
+category:
+  - "data-analysis"
+  - "marketing-analytics"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/sequel.sh.ico"
+markdown: "## Overview\n\nSequel lets Claude or ChatGPT read your marketing and revenue numbers from sources such as Stripe, HubSpot and GA4, read-only unless you say otherwise, using your own metric definitions.\n\n## Links\n\n- Website: <https://sequel.sh/>\n\nListed under Data Analysis & BI, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Ultracite"
+description: "Ultracite is a linter and formatter preset for agentic development that needs no configuration and works with Oxlint, Biome and ESLint to keep AI-written code consistent."
+source_url: "https://ultracite.ai/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-review"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/ultracite.ai.ico"
+markdown: "## Overview\n\nUltracite is a linter and formatter preset for agentic development that needs no configuration and works with Oxlint, Biome and ESLint to keep AI-written code consistent.\n\n## Links\n\n- Website: <https://ultracite.ai/>\n\nListed under Developer Tools, Code Review.\n"
+updated_at: "2026-12-07 19:52"

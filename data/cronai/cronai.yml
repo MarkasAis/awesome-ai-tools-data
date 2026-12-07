@@ -1,0 +1,12 @@
+name: "CronAI"
+description: "CronAI converts a plain-English schedule such as every weekday at nine into a valid cron expression, supporting both standard and extended formats."
+source_url: "https://cronai-nu.vercel.app/"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/cronai-nu.vercel.app.ico"
+markdown: "## Overview\n\nCronAI converts a plain-English schedule such as every weekday at nine into a valid cron expression, supporting both standard and extended formats.\n\n## Links\n\n- Website: <https://cronai-nu.vercel.app/>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

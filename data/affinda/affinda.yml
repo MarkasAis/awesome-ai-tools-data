@@ -1,0 +1,13 @@
+name: "Affinda"
+description: "Affinda automates document workflows with AI, extracting data from documents such as resumes and forms, and has specialists who help move AI projects into production."
+source_url: "https://affinda.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "ocr"
+  - "recruiting-hr"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/affinda.com.ico"
+markdown: "## Overview\n\nAffinda automates document workflows with AI, extracting data from documents such as resumes and forms, and has specialists who help move AI projects into production.\n\n## Links\n\n- Website: <https://affinda.com/>\n\nListed under Document Extraction, OCR, Recruiting & HR.\n"
+updated_at: "2026-12-07 19:52"

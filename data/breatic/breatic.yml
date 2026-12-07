@@ -1,0 +1,12 @@
+name: "Breatic"
+description: "Breatic is a workspace where creative teams collaborate in real time, combining shared documents, a canvas for AI-generated media and agent suggestions that people review before accepting."
+source_url: "https://github.com/orime-org/breatic"
+featured: false
+category:
+  - "design-assistants"
+  - "team-collaboration"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nBreatic is a workspace where creative teams collaborate in real time, combining shared documents, a canvas for AI-generated media and agent suggestions that people review before accepting.\n\n## Links\n\n- Repository: <https://github.com/orime-org/breatic>\n\nListed under Design Assistants, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

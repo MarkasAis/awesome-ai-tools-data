@@ -1,0 +1,13 @@
+name: "Removebg.one"
+description: "Removebg.one is a free web tool that strips the backdrop from pictures, whether the subject is a person, product, pet, vehicle or logo."
+source_url: "https://removebg.one/"
+featured: false
+category:
+  - "background-removers"
+  - "photo-editors"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/removebg.one.ico"
+markdown: "## Overview\n\nRemovebg.one is a free web tool that strips the backdrop from pictures, whether the subject is a person, product, pet, vehicle or logo.\n\n## Links\n\n- Website: <https://removebg.one/>\n\nListed under Background Removers, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

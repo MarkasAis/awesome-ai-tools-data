@@ -1,0 +1,13 @@
+name: "Studocu"
+description: "Studocu is a study platform full of student-shared lecture notes, summaries and guides for exams, with tools to record lectures and summarize notes."
+source_url: "https://studocu.com/"
+featured: false
+category:
+  - "learning-assistants"
+  - "summarizers"
+  - "recorders-note-takers"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/studocu.com.ico"
+markdown: "## Overview\n\nStudocu is a study platform full of student-shared lecture notes, summaries and guides for exams, with tools to record lectures and summarize notes.\n\n## Links\n\n- Website: <https://studocu.com/>\n\nListed under Learning Assistants, Summarizers, Recorders & Note Takers.\n"
+updated_at: "2026-12-07 19:52"

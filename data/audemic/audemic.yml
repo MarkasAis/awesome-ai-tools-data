@@ -1,0 +1,13 @@
+name: "Audemic"
+description: "Audemic converts academic papers into audio and short key-point summaries so graduate students and researchers can get through reading faster."
+source_url: "https://audemic.io/"
+featured: false
+category:
+  - "research-tools"
+  - "text-to-speech"
+  - "summarizers"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/audemic.io.ico"
+markdown: "## Overview\n\nAudemic converts academic papers into audio and short key-point summaries so graduate students and researchers can get through reading faster.\n\n## Links\n\n- Website: <https://audemic.io/>\n\nListed under Research Tools, Text to Speech, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

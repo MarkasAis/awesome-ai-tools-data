@@ -1,0 +1,13 @@
+name: "Nuanced"
+description: "Nuanced is a Mac document editor aimed at people building software."
+source_url: "https://nuanced.dev/"
+featured: false
+category:
+  - "developer-tools"
+  - "document-assistants"
+tags:
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/nuanced.dev.ico"
+markdown: "## Overview\n\nNuanced is a Mac document editor aimed at people building software.\n\n## Links\n\n- Website: <https://nuanced.dev/>\n\nListed under Developer Tools, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

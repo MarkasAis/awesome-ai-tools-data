@@ -1,0 +1,14 @@
+name: "Doc2X"
+description: "Converts PDFs and images into Word files that keep layout, with editable formulas and bilingual translation. It also builds a knowledge base from many documents and offers an open API."
+source_url: "https://noedgeai.com/"
+featured: false
+category:
+  - "ocr"
+  - "document-extraction"
+  - "pdf-tools"
+tags:
+  - "api"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/noedgeai.com.ico"
+markdown: "## Overview\n\nConverts PDFs and images into Word files that keep layout, with editable formulas and bilingual translation. It also builds a knowledge base from many documents and offers an open API.\n\n## Links\n\n- Website: <https://noedgeai.com/>\n\nListed under OCR, Document Extraction, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

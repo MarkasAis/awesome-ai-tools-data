@@ -1,0 +1,13 @@
+name: "Plot Party"
+description: "Plot Party is a studio for vertical AI microdramas that turns scripts into multi-shot films, reuses character references and lets you direct several video models."
+source_url: "https://plotparty.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+  - "short-clips"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/plotparty.ai.ico"
+markdown: "## Overview\n\nPlot Party is a studio for vertical AI microdramas that turns scripts into multi-shot films, reuses character references and lets you direct several video models.\n\n## Links\n\n- Website: <https://plotparty.ai/>\n\nListed under AI Video Generators, Text to Video, Short Clips & Repurposing.\n"
+updated_at: "2026-12-07 19:52"

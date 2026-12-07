@@ -1,0 +1,13 @@
+name: "Hoody"
+description: "Hoody provides AI with dedicated Linux computers and the tools, bots and files it needs, each opened through its own link. An AI assistant is built in and starting costs nothing."
+source_url: "https://hoody.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "ai-chatbots"
+tags:
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/hoody.com.ico"
+markdown: "## Overview\n\nHoody provides AI with dedicated Linux computers and the tools, bots and files it needs, each opened through its own link. An AI assistant is built in and starting costs nothing.\n\n## Links\n\n- Website: <https://hoody.com/>\n\nListed under Agent Infrastructure, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

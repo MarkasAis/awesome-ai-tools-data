@@ -1,0 +1,13 @@
+name: "Pensiv"
+description: "Pensiv is a focused writing space for authors, with organization tools, sync across devices and an optional AI review that keeps your work private."
+source_url: "https://pensiv.so/"
+featured: false
+category:
+  - "writing-assistants"
+  - "creative-writing"
+tags:
+  - "privacy-focused"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/pensiv.so.ico"
+markdown: "## Overview\n\nPensiv is a focused writing space for authors, with organization tools, sync across devices and an optional AI review that keeps your work private.\n\n## Links\n\n- Website: <https://pensiv.so/>\n\nListed under Writing Assistants, Story & Book Writing.\n"
+updated_at: "2026-12-07 19:52"

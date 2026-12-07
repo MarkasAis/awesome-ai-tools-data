@@ -1,0 +1,11 @@
+name: "RunThisLLM"
+description: "RunThisLLM lists the computer hardware needed to run local language, image, video and audio models, and gives build specifications, expected speed and benchmark results for 295+ models."
+source_url: "https://runthisllm.com/"
+featured: false
+category:
+  - "local-ai"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/runthisllm.com.ico"
+markdown: "## Overview\n\nRunThisLLM lists the computer hardware needed to run local language, image, video and audio models, and gives build specifications, expected speed and benchmark results for 295+ models.\n\n## Links\n\n- Website: <https://runthisllm.com/>\n\nListed under Local AI.\n"
+updated_at: "2026-12-07 19:52"

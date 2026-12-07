@@ -1,0 +1,15 @@
+name: "InterSub"
+description: "InterSub is a browser extension that shows two subtitle tracks on Netflix and YouTube, with word lookups on hover and a saved vocabulary list for language learners."
+source_url: "https://intersub.cc/"
+featured: false
+category:
+  - "language-learning"
+  - "captions-subtitles"
+  - "translation"
+tags:
+  - "browser-extension"
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/intersub.cc.ico"
+markdown: "## Overview\n\nInterSub is a browser extension that shows two subtitle tracks on Netflix and YouTube, with word lookups on hover and a saved vocabulary list for language learners.\n\n## Links\n\n- Website: <https://intersub.cc/>\n\nListed under Language Learning, Captions & Subtitles, Translation.\n"
+updated_at: "2026-12-07 19:52"

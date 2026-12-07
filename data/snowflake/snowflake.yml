@@ -1,0 +1,11 @@
+name: "Snowflake"
+description: "A cloud data platform that offers capabilities for storing and querying various data types, including vector embeddings, often used in conjunction with its data warehousing features."
+source_url: "https://www.snowflake.com/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/snowflake.com.ico"
+markdown: "Snowflake is a cloud data platform designed for storing and querying various data types, including vector embeddings, often integrated with its data warehousing functionalities.\r\n\r\n### Features\r\n*   Analytics\r\n*   AI/ML Capabilities\r\n*   Data Engineering\r\n*   Collaboration Tools\r\n*   Cloud Integration\r\n*   Data Migration\r\n*   Partner Network Access\r\n\r\n### Pricing\r\nPricing details are not available in the provided content.\n"
+updated_at: "2026-12-07 19:52"

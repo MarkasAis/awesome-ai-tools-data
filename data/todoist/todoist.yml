@@ -1,0 +1,12 @@
+name: "Todoist"
+description: "A to-do list and task manager for individuals and teams, with scheduling of tasks from plain-language dates using AI."
+source_url: "https://todoist.com/"
+featured: false
+category:
+  - "project-management"
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/todoist.com.ico"
+markdown: "## Overview\n\nA to-do list and task manager for individuals and teams, with scheduling of tasks from plain-language dates using AI.\n\n## Links\n\n- Website: <https://todoist.com/>\n\nListed under Project Management, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

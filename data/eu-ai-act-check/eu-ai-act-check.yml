@@ -1,0 +1,12 @@
+name: "EU AI Act Check"
+description: "EU AI Act Check is a German-language browser tool for preliminary AI Act risk classification and obligations assessment."
+source_url: "https://i6eal.de/eu-ai-act-check"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/i6eal.de.ico"
+markdown: "## Overview\r\n\r\nEU AI Act Check is a German-language browser tool that provides preliminary AI Act risk classification and obligations assessment.\r\n\r\n## Features\r\n\r\n- Preliminary AI Act risk classification\r\n- Obligations assessment\r\n- German language\r\n- Browser-based tool\r\n\r\n## Pricing\r\n\r\nFree.\n"
+updated_at: "2026-12-07 19:52"

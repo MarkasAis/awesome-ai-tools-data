@@ -1,0 +1,13 @@
+name: "Saga"
+description: "Saga is a collaborative workspace that brings notes, docs, tasks and other tools together with AI, for individuals and teams."
+source_url: "https://saga.so/"
+featured: false
+category:
+  - "knowledge-management"
+  - "note-taking"
+  - "team-collaboration"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/saga.so.ico"
+markdown: "## Overview\n\nSaga is a collaborative workspace that brings notes, docs, tasks and other tools together with AI, for individuals and teams.\n\n## Links\n\n- Website: <https://saga.so/>\n\nListed under Knowledge Bases, Notes, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

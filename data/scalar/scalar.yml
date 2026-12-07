@@ -1,0 +1,14 @@
+name: "Scalar"
+description: "Scalar converts an OpenAPI file into API documentation, SDKs and an MCP server it hosts for you, acting as the infrastructure layer linking APIs to the AI agents that call them."
+source_url: "https://scalar.com/"
+featured: false
+category:
+  - "api-docs"
+  - "developer-tools"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/scalar.com.ico"
+markdown: "## Overview\n\nScalar converts an OpenAPI file into API documentation, SDKs and an MCP server it hosts for you, acting as the infrastructure layer linking APIs to the AI agents that call them.\n\n## Links\n\n- Website: <https://scalar.com/>\n\nListed under API Design & Documentation, Developer Tools, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

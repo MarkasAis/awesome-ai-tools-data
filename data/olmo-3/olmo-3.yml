@@ -1,0 +1,11 @@
+name: "OLMo 3"
+description: "Allen Institute for AI's latest open language model focusing on interpretability and transparency. Provides complete training transparency including data, code, and detailed documentation."
+source_url: "https://allenai.org/olmo"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/allenai.org.ico"
+markdown: "## Overview\r\n\r\nOLMo 3 is the Allen Institute for AI's latest addition to their Open Language Models series, emphasizing complete transparency and interpretability in large language model development.\r\n\r\n## Philosophy\r\n\r\nAI2 is committed to:\r\n- **Transparency**: Full disclosure of training methodology\r\n- **Reproducibility**: Complete ability to recreate the model\r\n- **Interpretability**: Understanding model behavior\r\n- **Open Science**: Advancing the field through openness\r\n\r\n## Key Features\r\n\r\n- **Training Transparency**: Complete training data documentation\r\n- **Code Availability**: Full training code release\r\n- **Model Weights**: Open-source model weights\r\n- **Documentation**: Comprehensive technical documentation\r\n\r\n## Use Cases\r\n\r\n- Research and academic study\r\n- Interpretability research\r\n- Understanding model behavior\r\n- Transparent AI development\r\n- Reproducible research\r\n- Education and learning\r\n\r\n## Research Focus\r\n\r\n- Model interpretability\r\n- Behavior understanding\r\n- Scaling laws\r\n- Training dynamics\r\n- Model analysis\r\n\r\n## Licensing\r\n\r\nOpen-source with permissive licensing for research and development.\r\n\r\n## Availability\r\n\r\nAvailable through AI2's platforms with complete documentation and reproducibility materials.\r\n\r\n## Community\r\n\r\nPart of AI2's commitment to advancing open-source AI research and fostering scientific understanding of large language models.\n"
+updated_at: "2026-12-07 19:52"

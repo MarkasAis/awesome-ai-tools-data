@@ -1,0 +1,13 @@
+name: "Robolly"
+description: "Design a template once in Robolly, then call its API to produce personalized pictures, clips and PDFs in bulk."
+source_url: "https://robolly.com/"
+featured: false
+category:
+  - "graphic-design"
+  - "marketing-content"
+tags:
+  - "api"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/robolly.com.ico"
+markdown: "## Overview\n\nDesign a template once in Robolly, then call its API to produce personalized pictures, clips and PDFs in bulk.\n\n## Links\n\n- Website: <https://robolly.com/>\n\nListed under Graphic Design, Marketing Content & Plans.\n"
+updated_at: "2026-12-07 19:52"

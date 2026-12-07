@@ -1,0 +1,15 @@
+name: "Noiz"
+description: "Noiz condenses YouTube videos and PDF files into short summaries in several languages, so readers can get the main points without watching or reading everything."
+source_url: "https://noiz.io/"
+featured: false
+category:
+  - "summarizers"
+  - "youtube-tools"
+  - "pdf-tools"
+tags:
+  - "multilingual"
+  - "free-trial"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/noiz.io.ico"
+markdown: "## Overview\n\nNoiz condenses YouTube videos and PDF files into short summaries in several languages, so readers can get the main points without watching or reading everything.\n\n## Links\n\n- Website: <https://noiz.io/>\n\nListed under Summarizers, YouTube Tools, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "Artificial Analysis Omniscience Index"
+description: "An AI model evaluation index by Artificial Analysis."
+source_url: "https://artificialanalysis.ai/evaluations/omniscience"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/artificialanalysis.ai.ico"
+markdown: "## Overview\r\n\r\nArtificial Analysis Omniscience Index is an AI model evaluation index. Part of the LLM Evaluations and Benchmarks section.\r\n\r\n## Creator\r\n\r\nArtificial Analysis\r\n\r\n## Category\r\n\r\nLLM Evaluations and Benchmarks\r\n\r\n## Website\r\n\r\nhttps://artificialanalysis.ai/evaluations/omniscience\n"
+updated_at: "2026-12-07 19:52"

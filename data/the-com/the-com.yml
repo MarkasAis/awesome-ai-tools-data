@@ -1,0 +1,12 @@
+name: "The.com"
+description: "The.com generates web pages at scale: type the.com/ followed by a word and get a clean single page about that subject."
+source_url: "https://www.the.com/"
+featured: false
+category:
+  - "website-builders"
+  - "marketing-content"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/the.com.ico"
+markdown: "## Overview\n\nThe.com generates web pages at scale: type the.com/ followed by a word and get a clean single page about that subject.\n\n## Links\n\n- Website: <https://www.the.com/>\n\nListed under AI Website Builders, Marketing Content & Plans.\n"
+updated_at: "2026-12-07 19:52"

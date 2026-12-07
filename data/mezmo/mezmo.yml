@@ -1,0 +1,14 @@
+name: "Mezmo"
+description: "Mezmo supplies context, memory, governance and audit trails for SRE agents running in production, and also handles telemetry pipelines and log management."
+source_url: "https://mezmo.com/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "devops-cloud"
+  - "agent-infrastructure"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/mezmo.com.ico"
+markdown: "## Overview\n\nMezmo supplies context, memory, governance and audit trails for SRE agents running in production, and also handles telemetry pipelines and log management.\n\n## Links\n\n- Website: <https://mezmo.com/>\n\nListed under Monitoring & Logs, DevOps & Cloud, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

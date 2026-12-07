@@ -1,0 +1,12 @@
+name: "CourseMind"
+description: "CourseMind is an e-learning platform for building online courses, producing their content, marketing them and running a school."
+source_url: "https://coursemind.io/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "content-generators"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/coursemind.io.ico"
+markdown: "## Overview\n\nCourseMind is an e-learning platform for building online courses, producing their content, marketing them and running a school.\n\n## Links\n\n- Website: <https://coursemind.io/>\n\nListed under Courses & Tutorials, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

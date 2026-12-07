@@ -1,0 +1,13 @@
+name: "Vercel AI Gateway"
+description: "Vercel AI Gateway is a managed service that provides a unified API for multiple AI providers with edge caching, rate limiting, and observability. It integrates with Vercel's frontend cloud and supports streaming responses for real-time AI applications."
+source_url: "https://vercel.com/docs/ai-gateway"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/vercel.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://vercel.com/docs/ai-gateway>\n"
+updated_at: "2026-12-07 19:52"

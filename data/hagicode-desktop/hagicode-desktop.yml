@@ -1,0 +1,15 @@
+name: "HagiCode Desktop"
+description: "HagiCode Desktop manages HagiCode on a developer's computer: it handles installation, updates and monitoring of the server, and lets you pick which agent executor to use."
+source_url: "https://github.com/HagiCode-org/desktop"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nHagiCode Desktop manages HagiCode on a developer's computer: it handles installation, updates and monitoring of the server, and lets you pick which agent executor to use.\n\n## Links\n\n- Repository: <https://github.com/HagiCode-org/desktop>\n\nLicense: AGPL-3.0.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

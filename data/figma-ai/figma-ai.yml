@@ -1,0 +1,13 @@
+name: "Figma AI"
+description: "Figma AI adds AI features inside Figma for design automation, finding assets and turning designs into code, so teams can produce on-brand work faster within their existing files."
+source_url: "https://figma.com/ai"
+featured: false
+category:
+  - "design-assistants"
+  - "ui-ux-design"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/figma.com.ico"
+markdown: "## Overview\n\nFigma AI adds AI features inside Figma for design automation, finding assets and turning designs into code, so teams can produce on-brand work faster within their existing files.\n\n## Links\n\n- Website: <https://figma.com/ai>\n\nListed under Design Assistants, UI & UX Design.\n"
+updated_at: "2026-12-07 19:52"

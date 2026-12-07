@@ -1,0 +1,13 @@
+name: "Tack"
+description: "Tack lets you annotate any page on the web, then hands the notes to your AI coding agent as Markdown it can act on, including in-place text rewrites, using one lightweight script tag with no dependencies."
+source_url: "https://gettack.dev/"
+featured: false
+category:
+  - "developer-tools"
+  - "browser-assistants"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/gettack.dev.ico"
+markdown: "## Overview\n\nTack lets you annotate any page on the web, then hands the notes to your AI coding agent as Markdown it can act on, including in-place text rewrites, using one lightweight script tag with no dependencies.\n\n## Links\n\n- Website: <https://gettack.dev/>\n\nListed under Developer Tools, Browser Assistants & Extensions.\n"
+updated_at: "2026-12-07 19:52"

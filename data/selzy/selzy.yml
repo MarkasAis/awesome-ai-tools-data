@@ -1,0 +1,14 @@
+name: "Selzy"
+description: "Selzy is an email marketing service for sending bulk campaigns, tracking statistics, running A/B tests and automating campaigns."
+source_url: "https://selzy.com/"
+featured: false
+category:
+  - "email-assistants"
+  - "marketing-content"
+  - "ecommerce"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/selzy.com.ico"
+markdown: "## Overview\n\nSelzy is an email marketing service for sending bulk campaigns, tracking statistics, running A/B tests and automating campaigns.\n\n## Links\n\n- Website: <https://selzy.com/>\n\nListed under Email Assistants, Marketing Content & Plans, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Contextual AI"
+description: "Contextual AI is a context engineering platform for companies building accurate, secure, specialized AI agents grounded in their own knowledge through retrieval."
+source_url: "https://contextual.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "knowledge-management"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/contextual.ai.ico"
+markdown: "## Overview\n\nContextual AI is a context engineering platform for companies building accurate, secure, specialized AI agents grounded in their own knowledge through retrieval.\n\n## Links\n\n- Website: <https://contextual.ai/>\n\nListed under Agent Builders & Frameworks, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

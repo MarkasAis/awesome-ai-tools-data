@@ -1,0 +1,15 @@
+name: "AuditBoard"
+description: "AuditBoard is a commercial, cloud-deployed compliance and audit management platform for enterprise customers, letting auditors analyze, manage and report on business operations with collaborative features."
+source_url: "https://optro.ai/"
+featured: false
+category:
+  - "document-extraction"
+  - "accounting"
+  - "spreadsheets"
+tags:
+  - "enterprise"
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/optro.ai.ico"
+markdown: "## Overview\r\n\r\nAuditBoard is a cloud-based platform for audit, risk, and compliance management that enables audit teams to analyze, manage, and report on business operations.\r\n\r\n## Features\r\n\r\n- Comprehensive Platform\r\n- User-Friendly Interface\r\n- Collaborative Features\r\n- Scalability\r\n\r\n## Pricing\r\n\r\nPaid (enterprise pricing, contact vendor for details)\r\n\r\n## Deployment\r\n\r\nCloud-based\r\n\r\n## Integrations\r\n\r\nThird-party integrations available\n"
+updated_at: "2026-12-07 19:52"

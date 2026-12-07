@@ -1,0 +1,11 @@
+name: "ANN-Benchmarks"
+description: "ANN-Benchmarks is a standardized benchmark that compares approximate nearest neighbor libraries on throughput, latency, recall, build time and memory, using datasets such as SIFT1M. Used to pick a vector index at million scale."
+source_url: "https://ann-benchmarks.com/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ann-benchmarks.com.ico"
+markdown: "## Overview\r\n\r\nStandardized benchmark surveying ANN libraries performance.\r\n\r\n## Features\r\n\r\n- Datasets: SIFT1M, GIST1M, GloVe, Deep1B\r\n- Metrics: recall, QPS, build time\r\n- Algorithms: HNSW, FAISS, ScaNN, etc.\r\n\r\n## Theory/Practice Gaps\r\n\r\n- Theoretical optimality vs hardware perf\r\n- Static benchmarks vs dynamic workloads\r\n\r\n## Use Cases\r\n\r\n- Academic index selection\r\n- Production algorithm choice\r\n\r\n## Comparisons\r\n\r\n| Aspect | ANN-Benchmarks | VLDB Survey | NeurIPS BigANN |\r\n|--------|----------------|-------------|----------------|\r\n| Scale | Million-scale | Systems | Billion-scale |\r\n\r\n## Pricing\r\nFree open-source.\n"
+updated_at: "2026-12-07 19:52"

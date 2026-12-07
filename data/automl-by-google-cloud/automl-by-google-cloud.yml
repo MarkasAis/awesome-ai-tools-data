@@ -1,0 +1,13 @@
+name: "AutoML by Google Cloud"
+description: "AutoML is Google Cloud's machine learning automation suite, now presented within the Gemini platform for developers who build, scale, govern and tune AI agents."
+source_url: "https://cloud.google.com/automl"
+featured: false
+category:
+  - "ml-platforms"
+  - "model-apis-hosting"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cloud.google.com.ico"
+markdown: "## Overview\n\nAutoML is Google Cloud's machine learning automation suite, now presented within the Gemini platform for developers who build, scale, govern and tune AI agents.\n\n## Links\n\n- Website: <https://cloud.google.com/automl>\n\nListed under ML Platforms & Training, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

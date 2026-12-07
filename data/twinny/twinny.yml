@@ -1,0 +1,17 @@
+name: "twinny"
+description: "twinny is a VS Code extension for completion, chat, inline edits and review that runs on local models through Ollama, llama.cpp or LM Studio, with no telemetry."
+source_url: "https://twinny.dev/"
+featured: false
+category:
+  - "code-assistants"
+  - "local-ai"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "local"
+  - "plugin"
+  - "privacy-focused"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/twinny.dev.ico"
+markdown: "## Overview\n\ntwinny is a VS Code extension for completion, chat, inline edits and review that runs on local models through Ollama, llama.cpp or LM Studio, with no telemetry.\n\n## Links\n\n- Website: <https://twinny.dev/>\n\nListed under Code Assistants, Local AI.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "艾绘"
+description: "Picture book creation site that turns a short written idea into an illustrated storybook, with optional voice narration."
+source_url: "https://aiyou.art/"
+featured: false
+category:
+  - "creative-writing"
+  - "illustration"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/aiyou.art.ico"
+markdown: "## Overview\n\nPicture book creation site that turns a short written idea into an illustrated storybook, with optional voice narration.\n\n## Links\n\n- Website: <https://aiyou.art/>\n\nListed under Story & Book Writing, Illustration Generators.\n"
+updated_at: "2026-12-07 19:52"

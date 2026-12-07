@@ -1,0 +1,13 @@
+name: "Averroes.ai"
+description: "Averroes.ai is a no-code platform for automated visual inspection on production lines, aiming for accuracy above 99% with almost no false alarms."
+source_url: "https://averroes.ai/"
+featured: false
+category:
+  - "image-recognition"
+tags:
+  - "no-code"
+  - "enterprise"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/averroes.ai.ico"
+markdown: "## Overview\n\nAverroes.ai is a no-code platform for automated visual inspection on production lines, aiming for accuracy above 99% with almost no false alarms.\n\n## Links\n\n- Website: <https://averroes.ai/>\n\nListed under Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

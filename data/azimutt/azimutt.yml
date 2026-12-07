@@ -1,0 +1,12 @@
+name: "Azimutt"
+description: "Azimutt is an entity-relationship diagram tool for designing, documenting and analyzing large, complex databases."
+source_url: "https://azimutt.app/"
+featured: false
+category:
+  - "diagrams-flowcharts"
+  - "sql-database"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/azimutt.app.ico"
+markdown: "## Overview\n\nAzimutt is an entity-relationship diagram tool for designing, documenting and analyzing large, complex databases.\n\n## Links\n\n- Website: <https://azimutt.app/>\n\nListed under Diagrams & Flowcharts, SQL & Database Assistants.\n"
+updated_at: "2026-12-07 19:52"

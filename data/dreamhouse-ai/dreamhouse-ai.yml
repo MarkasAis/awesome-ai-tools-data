@@ -1,0 +1,12 @@
+name: "Dreamhouse AI"
+description: "Dreamhouse AI redesigns a room from an uploaded photo in over 20 interior styles, with chat refinements and the option to add products to the design."
+source_url: "https://dreamhouseai.com/"
+featured: false
+category:
+  - "interior-architecture"
+  - "image-generators"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/dreamhouseai.com.ico"
+markdown: "## Overview\n\nDreamhouse AI redesigns a room from an uploaded photo in over 20 interior styles, with chat refinements and the option to add products to the design.\n\n## Links\n\n- Website: <https://dreamhouseai.com/>\n\nListed under Interior & Architecture, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

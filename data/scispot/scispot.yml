@@ -1,0 +1,13 @@
+name: "Scispot"
+description: "Scispot is a lab operating system for biotech teams that unifies scattered lab data, automates workflows and supports research and development."
+source_url: "https://scispot.com/"
+featured: false
+category:
+  - "research-tools"
+  - "workflow-automation"
+  - "data-analysis"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/scispot.com.ico"
+markdown: "## Overview\n\nScispot is a lab operating system for biotech teams that unifies scattered lab data, automates workflows and supports research and development.\n\n## Links\n\n- Website: <https://scispot.com/>\n\nListed under Research Tools, Workflow Automation, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

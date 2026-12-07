@@ -1,0 +1,14 @@
+name: "StarCoder 2"
+description: "StarCoder 2 is an open code-generation language model with 15 billion parameters from the BigCode project, trained on more than 600 programming languages."
+source_url: "https://huggingface.co/bigcode/starcoder2-15b"
+featured: false
+category:
+  - "open-source-models"
+  - "llms"
+tags:
+  - "open-source"
+  - "multilingual"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nStarCoder 2 is an open code-generation language model with 15 billion parameters from the BigCode project, trained on more than 600 programming languages.\n\n## Links\n\n- Website: <https://huggingface.co/bigcode/starcoder2-15b>\n\nListed under Open-Source Models, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

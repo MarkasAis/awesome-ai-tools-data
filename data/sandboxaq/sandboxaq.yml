@@ -1,0 +1,14 @@
+name: "SandboxAQ"
+description: "SandboxAQ combines AI with advanced computing for simulation, cryptography management in cybersecurity and sensing, serving large organizations in areas like healthcare and materials science."
+source_url: "https://sandboxaq.com/"
+featured: false
+category:
+  - "research-tools"
+  - "ai-security"
+  - "health-medicine"
+tags:
+  - "enterprise"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/sandboxaq.com.ico"
+markdown: "## Overview\n\nSandboxAQ combines AI with advanced computing for simulation, cryptography management in cybersecurity and sensing, serving large organizations in areas like healthcare and materials science.\n\n## Links\n\n- Website: <https://sandboxaq.com/>\n\nListed under Research Tools, AI Security, Health & Medicine.\n"
+updated_at: "2026-12-07 19:52"

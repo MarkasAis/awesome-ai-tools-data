@@ -1,0 +1,13 @@
+name: "Codeac.io"
+description: "Automated Infrastructure as Code review tool for DevOps that integrates with GitHub, Bitbucket, and GitLab (even self-hosted). Analyzes standard languages plus Ansible, Terraform, CloudFormation, Kubernetes, and more. Open-source free."
+source_url: "https://codeac.io/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/codeac.io.ico"
+markdown: "## Overview\r\n\r\nCodeac.io is an automated Infrastructure as Code review tool for DevOps teams. It integrates with GitHub, Bitbucket, and GitLab, including self-hosted instances.\r\n\r\n## Features\r\n\r\n- Automated IaC code review\r\n- Integrates with GitHub, Bitbucket, and GitLab (including self-hosted)\r\n- Analyzes Ansible, Terraform, CloudFormation, Kubernetes\r\n- Supports standard programming languages\r\n- Open-source and free\r\n\r\n## Pricing\r\n\r\nOpen-source and free to use.\n"
+updated_at: "2026-12-07 19:52"

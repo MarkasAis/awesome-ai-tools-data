@@ -1,0 +1,13 @@
+name: "Wayin AI"
+description: "WayinVideo is a platform for creators and teams to summarize, transcribe, caption, resize and repurpose video, including YouTube clips."
+source_url: "https://wayin.ai/"
+featured: false
+category:
+  - "summarizers"
+  - "short-clips"
+  - "video-editors"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/wayin.ai.ico"
+markdown: "## Overview\n\nWayinVideo is a platform for creators and teams to summarize, transcribe, caption, resize and repurpose video, including YouTube clips.\n\n## Links\n\n- Website: <https://wayin.ai/>\n\nListed under Summarizers, Short Clips & Repurposing, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

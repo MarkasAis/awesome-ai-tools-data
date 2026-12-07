@@ -1,0 +1,14 @@
+name: "Photomath"
+description: "Photomath is a camera-based math solver app that scans a problem and explains the solution step by step for students."
+source_url: "https://photomath.com/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+  - "ocr"
+tags:
+  - "mobile-app"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/photomath.com.ico"
+markdown: "## Overview\n\nPhotomath is a camera-based math solver app that scans a problem and explains the solution step by step for students.\n\n## Links\n\n- Website: <https://photomath.com/>\n\nListed under Homework Help, Learning Assistants, OCR.\n"
+updated_at: "2026-12-07 19:52"

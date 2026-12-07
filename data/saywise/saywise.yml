@@ -1,0 +1,12 @@
+name: "Saywise"
+description: "Saywise is an agentic assistant for job hunting, built to take over much of the work of finding your next role."
+source_url: "https://saywise.com/"
+featured: false
+category:
+  - "job-search"
+  - "coaching"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/saywise.com.ico"
+markdown: "## Overview\n\nSaywise is an agentic assistant for job hunting, built to take over much of the work of finding your next role.\n\n## Links\n\n- Website: <https://saywise.com/>\n\nListed under Job Search, Coaching.\n"
+updated_at: "2026-12-07 19:52"

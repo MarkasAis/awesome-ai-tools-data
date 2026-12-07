@@ -1,0 +1,14 @@
+name: "Thesys"
+description: "Maker of OpenUI, an open standard for generative interfaces, so AI apps can reply with interactive charts, cards and dashboards instead of plain text."
+source_url: "https://thesys.dev/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "agent-builders"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/thesys.dev.ico"
+markdown: "## Overview\n\nMaker of OpenUI, an open standard for generative interfaces, so AI apps can reply with interactive charts, cards and dashboards instead of plain text.\n\n## Links\n\n- Website: <https://thesys.dev/>\n\nListed under UI & UX Design, Agent Builders & Frameworks, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

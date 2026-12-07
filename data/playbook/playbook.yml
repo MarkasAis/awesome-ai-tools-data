@@ -1,0 +1,12 @@
+name: "Playbook"
+description: "Playbook is file infrastructure that stores, searches and delivers images, videos and other files, both for teams and for the apps built on it."
+source_url: "https://playbook.com/"
+featured: false
+category:
+  - "document-assistants"
+  - "team-collaboration"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/playbook.com.ico"
+markdown: "## Overview\n\nPlaybook is file infrastructure that stores, searches and delivers images, videos and other files, both for teams and for the apps built on it.\n\n## Links\n\n- Website: <https://playbook.com/>\n\nListed under Document Assistants, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

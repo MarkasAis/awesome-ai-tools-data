@@ -1,0 +1,13 @@
+name: "Detectron2"
+description: "Detectron2 is Facebook Research's open-source library for training and running models that find and outline objects in images, along with other visual recognition work."
+source_url: "https://github.com/facebookresearch/detectron2"
+featured: false
+category:
+  - "image-recognition"
+  - "ml-platforms"
+tags:
+  - "open-source"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDetectron2 is Facebook Research's open-source library for training and running models that find and outline objects in images, along with other visual recognition work.\n\n## Links\n\n- Repository: <https://github.com/facebookresearch/detectron2>\n\nLicense: Apache-2.0.\n\nListed under Image Recognition & Vision, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

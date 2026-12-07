@@ -1,0 +1,11 @@
+name: "Qwen3-235B-A22B-Instruct-2507"
+description: "Alibaba's Qwen3-235B-A22B-Instruct-2507 is a leading open-source LLM with 235B total parameters (22B active per token across 128 experts). It achieves state-of-the-art performance in instruction following, coding, math, and science benchmarks, outperforming GPT-4o and DeepSeek-V3 in several areas."
+source_url: "https://github.com/QwenLM/Qwen3"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\nQwen3-235B-A22B-Instruct-2507 is the flagship model in Alibaba's Qwen series, known for its consistent contributions to the open-source LLM ecosystem. This model pushes the boundaries of performance in various essential domains.\r\n\r\n## Technical Specifications\r\n- **Total Parameters:** 235 Billion\r\n- **Active Parameters per Token:** 22 Billion across 128 experts, utilizing an Mixture-of-Experts (MoE) architecture.\r\n- **Multilingual Support:** Supports over 100 languages and dialects, offering stronger multilingual coverage than previous Qwen iterations.\r\n- **Context Length:** Natively supports 262,144 tokens, and can be extended to over 1 million tokens with appropriate hardware.\r\n\r\n## Performance\r\n- **Instruction Following, Coding, Math, and Science Benchmarks:** Delivers state-of-the-art performance.\r\n- **Outperforms:** Demonstrates superior performance compared to GPT-4o and DeepSeek-V3 on benchmarks such as GPQA, AIME25, and LiveCodeBench.\r\n\r\n## Distinctive Features\r\n- **Ultra-Long Context:** Its exceptional context length makes it an ideal choice for RAG (Retrieval Augmented Generation) systems, extensive agent traces, and processing large documents.\r\n\r\n## Related Models\r\n- **Qwen3-Next-80B-A3B:** A more efficient follow-on model that matches the 235B variant in many benchmarks, with particular advantages in ultra-long-context tasks.\r\n\r\n## Best For\r\nMultilingual applications, RAG pipelines, long-context document analysis, and agentic systems requiring deep context.\n"
+updated_at: "2026-12-07 19:52"

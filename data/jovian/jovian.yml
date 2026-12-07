@@ -1,0 +1,12 @@
+name: "Jovian"
+description: "Jovian offers practical, beginner-friendly online courses and project work in machine learning and data science, with a large library of learning hours."
+source_url: "https://jovian.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/jovian.com.ico"
+markdown: "## Overview\n\nJovian offers practical, beginner-friendly online courses and project work in machine learning and data science, with a large library of learning hours.\n\n## Links\n\n- Website: <https://jovian.com/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

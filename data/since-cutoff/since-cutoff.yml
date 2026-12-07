@@ -1,0 +1,15 @@
+name: "since-cutoff"
+description: "since-cutoff scans your pinned Python dependencies for APIs that changed once your coding model stopped training, and turns a static diff into brief notes for the agent without calling any model."
+source_url: "https://github.com/MohammadHijjawi97/since-cutoff"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nsince-cutoff scans your pinned Python dependencies for APIs that changed once your coding model stopped training, and turns a static diff into brief notes for the agent without calling any model.\n\n## Links\n\n- Repository: <https://github.com/MohammadHijjawi97/since-cutoff>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Akkadu AI"
+description: "Akkadu adds live captions in over 90 languages to meetings on Zoom, Teams, WhatsApp and other platforms, using AI speech recognition."
+source_url: "https://akkadu.ai/"
+featured: false
+category:
+  - "captions-subtitles"
+  - "voice-translation"
+  - "meeting-assistants"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/akkadu.ai.ico"
+markdown: "## Overview\n\nAkkadu adds live captions in over 90 languages to meetings on Zoom, Teams, WhatsApp and other platforms, using AI speech recognition.\n\n## Links\n\n- Website: <https://akkadu.ai/>\n\nListed under Captions & Subtitles, Voice Translation, Meeting Assistants.\n"
+updated_at: "2026-12-07 19:52"

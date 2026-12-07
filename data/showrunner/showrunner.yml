@@ -1,0 +1,12 @@
+name: "Showrunner"
+description: "Showrunner lets you watch AI-made shows and films and create your own animated episodes in minutes, in any genre or world."
+source_url: "https://www.showrunnerstudio.com/"
+featured: false
+category:
+  - "animation"
+  - "video-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/showrunnerstudio.com.ico"
+markdown: "## Overview\n\nShowrunner lets you watch AI-made shows and films and create your own animated episodes in minutes, in any genre or world.\n\n## Links\n\n- Website: <https://www.showrunnerstudio.com/>\n\nListed under Animation & Cartoons, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Gigapixel AI"
+description: "Gigapixel from Topaz applies deep learning to raise image resolution, a favorite of photographers preparing prints, crops and restorations. It is sold as paid software."
+source_url: "https://www.topazlabs.com/gigapixel-ai"
+featured: false
+category:
+  - "image-enhancers"
+  - "photo-restoration"
+tags:
+  - "desktop-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/topazlabs.com.ico"
+markdown: "## Overview\n\nGigapixel from Topaz applies deep learning to raise image resolution, a favorite of photographers preparing prints, crops and restorations. It is sold as paid software.\n\n## Links\n\n- Website: <https://www.topazlabs.com/gigapixel-ai>\n\nListed under Image Upscalers & Enhancers, Photo Restoration.\n"
+updated_at: "2026-12-07 19:52"

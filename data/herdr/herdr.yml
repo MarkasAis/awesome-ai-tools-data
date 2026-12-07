@@ -1,0 +1,13 @@
+name: "Herdr"
+description: "Herdr is a desktop program for running coding agents, and the agent itself can reshape it, from side panel to entirely new panes. Closing the program leaves the agents working."
+source_url: "https://herdr.dev/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/herdr.dev.ico"
+markdown: "## Overview\n\nHerdr is a desktop program for running coding agents, and the agent itself can reshape it, from side panel to entirely new panes. Closing the program leaves the agents working.\n\n## Links\n\n- Website: <https://herdr.dev/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

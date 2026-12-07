@@ -1,0 +1,12 @@
+name: "Mistral Embed"
+description: "State-of-the-art embedding model from Mistral AI that generates 1024-dimensional vectors for text, supporting semantic search, clustering, and retrieval-augmented generation applications."
+source_url: "https://docs.mistral.ai/capabilities/embeddings"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.mistral.ai.ico"
+markdown: "## Overview\r\n\r\nmistral-embed is Mistral AI's general-purpose embedding model that turns text into 1024-dimensional vector representations, capturing semantic meaning for various NLP tasks.\r\n\r\n## Technical Specifications\r\n\r\n- **Dimensions**: 1024\r\n- **Normalization**: Norm 1 vectors (cosine similarity, dot product, and Euclidean distance are equivalent)\r\n- **Processing**: Batch processing support for improved efficiency\r\n- **Input**: Any text length\r\n\r\n## Companion Model: Codestral-Embed\r\n\r\nMistral also offers **codestral-embed** for code-specific use cases:\r\n- **Dimensions**: Up to 3072 (configurable via output_dimension)\r\n- **Purpose**: Code search, repository analysis, coding assistants\r\n- **Use Cases**: Semantic code search, duplicate detection, code analytics\r\n\r\n## Use Cases\r\n\r\n- **Retrieval Systems**: Power RAG pipelines with semantic retrieval\r\n- **Clustering**: Group similar documents or code snippets\r\n- **Classification**: Categorize text at scale\r\n- **Semantic Search**: Find conceptually similar content\r\n- **Duplicate Detection**: Identify similar or duplicate content\r\n- **Code Search**: Navigate codebases semantically\r\n\r\n## Distance Metrics\r\n\r\nDue to norm 1 normalization, all these metrics are equivalent:\r\n- Cosine similarity\r\n- Dot product\r\n- Euclidean distance\r\n\r\n## API Integration\r\n\r\nAvailable through Mistral AI's Embeddings API with support for:\r\n- Batch processing\r\n- Multiple text inputs\r\n- Configurable output dimensions (codestral-embed)\r\n\r\n## Integration Support\r\n\r\n- LangChain\r\n- LlamaIndex\r\n- Qdrant\r\n- Elasticsearch\r\n- Custom implementations\n"
+updated_at: "2026-12-07 19:52"

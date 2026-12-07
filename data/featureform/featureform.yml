@@ -1,0 +1,12 @@
+name: "Featureform"
+description: "An open-source virtual feature store that sits on top of the data infrastructure you already run, so ML teams can define and serve features without migrating data."
+source_url: "https://github.com/featureform/featureform"
+featured: false
+category:
+  - "ml-platforms"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAn open-source virtual feature store that sits on top of the data infrastructure you already run, so ML teams can define and serve features without migrating data.\n\n## Links\n\n- Repository: <https://github.com/featureform/featureform>\n\nLicense: MPL-2.0.\n\nListed under ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

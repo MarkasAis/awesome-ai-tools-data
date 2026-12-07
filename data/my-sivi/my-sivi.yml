@@ -1,0 +1,12 @@
+name: "My Sivi"
+description: "My Sivi helps people improve spoken English by mixing conversations with an AI partner and practice with other learners."
+source_url: "https://mysivi.ai/"
+featured: false
+category:
+  - "language-learning"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/mysivi.ai.ico"
+markdown: "## Overview\n\nMy Sivi helps people improve spoken English by mixing conversations with an AI partner and practice with other learners.\n\n## Links\n\n- Website: <https://mysivi.ai/>\n\nListed under Language Learning, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

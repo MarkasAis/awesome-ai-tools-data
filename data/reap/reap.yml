@@ -1,0 +1,16 @@
+name: "reap"
+description: "reap converts webinars, interviews and other long videos into short clips, animated captions, dubs and translated subtitles in 100+ languages, and can be automated through its API, command line or MCP."
+source_url: "https://reap.video/"
+featured: false
+category:
+  - "short-clips"
+  - "video-translation-dubbing"
+  - "captions-subtitles"
+tags:
+  - "api"
+  - "cli"
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/reap.video.ico"
+markdown: "## Overview\n\nreap converts webinars, interviews and other long videos into short clips, animated captions, dubs and translated subtitles in 100+ languages, and can be automated through its API, command line or MCP.\n\n## Links\n\n- Website: <https://reap.video/>\n\nListed under Short Clips & Repurposing, Video Translation & Dubbing, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

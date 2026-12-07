@@ -1,0 +1,12 @@
+name: "Allchemy"
+description: "Allchemy is a crafting game driven by AI: you begin with four basic items and keep combining them to create practically anything."
+source_url: "https://allchemy.io/"
+featured: false
+category:
+  - "games-game-dev"
+  - "fun-tools"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/allchemy.io.ico"
+markdown: "## Overview\n\nAllchemy is a crafting game driven by AI: you begin with four basic items and keep combining them to create practically anything.\n\n## Links\n\n- Website: <https://allchemy.io/>\n\nListed under Games & Game Development, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

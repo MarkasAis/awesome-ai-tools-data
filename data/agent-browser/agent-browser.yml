@@ -1,0 +1,14 @@
+name: "agent-browser"
+description: "agent-browser is a command-line tool that lets AI agents drive a web browser, useful for automation, testing and data collection."
+source_url: "https://agent-browser.dev/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "web-scraping"
+  - "testing-qa"
+tags:
+  - "cli"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/agent-browser.dev.ico"
+markdown: "## Overview\n\nagent-browser is a command-line tool that lets AI agents drive a web browser, useful for automation, testing and data collection.\n\n## Links\n\n- Website: <https://agent-browser.dev/>\n\nListed under Agent Infrastructure, Web Scraping & Data Extraction, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

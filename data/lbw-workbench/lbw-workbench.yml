@@ -1,0 +1,14 @@
+name: "LBW Workbench"
+description: "LBW Workbench is a portable Windows app that loads skill trees and prompt packs onto eleven AI clients, keeping an exact backup so a single click restores the previous state."
+source_url: "https://github.com/edwardmackiezyv885-art/lbwapi-workbench"
+featured: false
+category:
+  - "prompt-tools"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLBW Workbench is a portable Windows app that loads skill trees and prompt packs onto eleven AI clients, keeping an exact backup so a single click restores the previous state.\n\n## Links\n\n- Repository: <https://github.com/edwardmackiezyv885-art/lbwapi-workbench>\n\nLicense: MIT.\n\nListed under Prompt Tools, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

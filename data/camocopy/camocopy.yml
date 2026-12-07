@@ -1,0 +1,14 @@
+name: "CamoCopy"
+description: "CamoCopy is a privacy-minded AI assistant with a built-in search engine, handling writing and image creation while keeping you anonymous."
+source_url: "https://camocopy.com/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "ai-search-engines"
+  - "image-generators"
+tags:
+  - "privacy-focused"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/camocopy.com.ico"
+markdown: "## Overview\n\nCamoCopy is a privacy-minded AI assistant with a built-in search engine, handling writing and image creation while keeping you anonymous.\n\n## Links\n\n- Website: <https://camocopy.com/>\n\nListed under AI Chatbots, AI Search Engines, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

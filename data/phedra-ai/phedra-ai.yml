@@ -1,0 +1,14 @@
+name: "Phedra AI"
+description: "Phedra AI is an online image editor where you describe the change in a prompt and the AI edits the picture. It is free to use."
+source_url: "https://phedra.ai/"
+featured: false
+category:
+  - "photo-editors"
+  - "background-removers"
+  - "image-enhancers"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/phedra.ai.ico"
+markdown: "## Overview\n\nPhedra AI is an online image editor where you describe the change in a prompt and the AI edits the picture. It is free to use.\n\n## Links\n\n- Website: <https://phedra.ai/>\n\nListed under AI Photo Editors, Background Removers, Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

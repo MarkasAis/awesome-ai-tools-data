@@ -1,0 +1,12 @@
+name: "Traceloop Hub"
+description: "LLM gateway that exposes an OpenAI-compatible API over OpenAI, Anthropic, Azure OpenAI, Vertex AI, and Bedrock and records every call as OpenTelemetry traces. Open source under Apache-2.0, implemented in Rust."
+source_url: "https://github.com/traceloop/hub"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nTraceloop Hub is an LLM gateway that exposes an OpenAI-compatible API over OpenAI, Anthropic, Azure OpenAI, Vertex AI, and Bedrock. It records every call as OpenTelemetry traces.\r\n\r\n## Features\r\n\r\n- OpenAI-compatible API\r\n- Supports OpenAI, Anthropic, Azure OpenAI, Vertex AI, and Bedrock\r\n- Records every call as OpenTelemetry traces\r\n- Observability-first design\r\n\r\n## License\r\n\r\nApache-2.0\r\n\r\n## Implementation Language\r\n\r\nRust\r\n\r\n## Repository\r\n\r\nhttps://github.com/traceloop/hub\n"
+updated_at: "2026-12-07 19:52"

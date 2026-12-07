@@ -1,0 +1,13 @@
+name: "Openlayer"
+description: "Openlayer is a governance and observability platform where regulated companies test, monitor and control each AI model, agent and system they operate."
+source_url: "https://openlayer.com/"
+featured: false
+category:
+  - "llmops-observability"
+  - "ai-governance"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/openlayer.com.ico"
+markdown: "## Overview\n\nOpenlayer is a governance and observability platform where regulated companies test, monitor and control each AI model, agent and system they operate.\n\n## Links\n\n- Website: <https://openlayer.com/>\n\nListed under LLM Ops & Evaluation, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

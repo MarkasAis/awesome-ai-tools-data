@@ -1,0 +1,13 @@
+name: "Glasshand"
+description: "Glasshand rents out dedicated physical iPhones and Macs that an AI agent can operate through an API, to run apps, manage accounts or test software."
+source_url: "https://glasshand.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "testing-qa"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/glasshand.com.ico"
+markdown: "## Overview\n\nGlasshand rents out dedicated physical iPhones and Macs that an AI agent can operate through an API, to run apps, manage accounts or test software.\n\n## Links\n\n- Website: <https://glasshand.com/>\n\nListed under Agent Infrastructure, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

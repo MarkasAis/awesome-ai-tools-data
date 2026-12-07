@@ -1,0 +1,13 @@
+name: "SymbolicAI"
+description: "SymbolicAI is a BSD-licensed framework mixing neural and symbolic approaches to build applications where an LLM sits at the center alongside classical programming."
+source_url: "https://github.com/ExtensityAI/symbolicai"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSymbolicAI is a BSD-licensed framework mixing neural and symbolic approaches to build applications where an LLM sits at the center alongside classical programming.\n\n## Links\n\n- Repository: <https://github.com/ExtensityAI/symbolicai>\n\nLicense: BSD-3-Clause.\n\nListed under Developer Tools, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Distill"
+description: "Watches news, company websites and LinkedIn for the organizations you follow and alerts you to updates. A free trial is available."
+source_url: "https://distillintelligence.com/"
+featured: false
+category:
+  - "research-tools"
+  - "investing-trading"
+tags:
+  - "free-trial"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/distillintelligence.com.ico"
+markdown: "## Overview\n\nWatches news, company websites and LinkedIn for the organizations you follow and alerts you to updates. A free trial is available.\n\n## Links\n\n- Website: <https://distillintelligence.com/>\n\nListed under Research Tools, Investing & Trading.\n"
+updated_at: "2026-12-07 19:52"

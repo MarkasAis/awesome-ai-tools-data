@@ -1,0 +1,11 @@
+name: "WebPageTest"
+description: "Performance testing with AI-suggested optimizations."
+source_url: "https://www.webpagetest.org/"
+featured: false
+category:
+  - "testing-qa"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/webpagetest.org.ico"
+markdown: "# WebPageTest\r\n\r\n## Overview\r\n\r\nWebPageTest is a performance testing tool with AI-suggested optimizations.\r\n\r\n## Features\r\n\r\n- Performance testing\r\n- AI-suggested optimizations\r\n- Web performance\r\n\r\n## Pricing\r\n\r\nOpen core (free tier with paid features).\n"
+updated_at: "2026-12-07 19:52"

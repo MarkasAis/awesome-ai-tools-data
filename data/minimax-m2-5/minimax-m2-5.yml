@@ -1,0 +1,12 @@
+name: "MiniMax M2.5"
+description: "MiniMax M2.5 is a reinforcement-learning-trained model aimed at real-world productivity tasks such as coding, tool use and office workflows, with attention to planning and efficient reasoning."
+source_url: "https://ollama.com/library/minimax-m2.5"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ollama.com.ico"
+markdown: "## Overview\r\n\r\nMiniMax M2.5 is a reinforcement learning–driven model focused on real-world productivity tasks such as coding, tool use, and office workflows. It is trained across a large number of simulated environments to improve task decomposition, planning, and execution. The model emphasizes efficiency in reasoning and cost, enabling faster completion of complex tasks with fewer steps.\r\n\r\n## Features\r\n\r\n- Reinforcement learning at scale: Trained on hundreds of thousands of environments to improve real-world task performance\r\n- Strong coding capabilities: Supports full software lifecycle tasks, from system design to testing across multiple languages\r\n- Efficient task decomposition: Breaks down complex problems into structured steps with reduced token usage\r\n- Advanced tool use and search: Performs multi-step retrieval and tool interactions with improved decision-making\r\n- High throughput and low cost: Optimized for fast inference and reduced operational cost in agentic workflows\r\n\r\n## Pricing\r\n\r\nFree and open-source under the Modified MIT license.\n"
+updated_at: "2026-12-07 19:52"

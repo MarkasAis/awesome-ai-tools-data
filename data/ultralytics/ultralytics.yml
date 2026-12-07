@@ -1,0 +1,14 @@
+name: "Ultralytics"
+description: "Ultralytics makes the YOLO family of computer vision models that run in real time, available under license for products or through its platform for labeling, training and deployment."
+source_url: "https://ultralytics.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "developer-tools"
+  - "ml-platforms"
+tags:
+  - "enterprise"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/ultralytics.com.ico"
+markdown: "## Overview\n\nUltralytics makes the YOLO family of computer vision models that run in real time, available under license for products or through its platform for labeling, training and deployment.\n\n## Links\n\n- Website: <https://ultralytics.com/>\n\nListed under Image Recognition & Vision, Developer Tools, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

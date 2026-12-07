@@ -1,0 +1,13 @@
+name: "Leeroo"
+description: "Leeroo plugs into every system your company operates, builds one continuously learning picture of the business, then ships agents that deliver results; it deploys on your cloud or on-premises."
+source_url: "https://leeroo.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "autonomous-agents"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/leeroo.com.ico"
+markdown: "## Overview\n\nLeeroo plugs into every system your company operates, builds one continuously learning picture of the business, then ships agents that deliver results; it deploys on your cloud or on-premises.\n\n## Links\n\n- Website: <https://leeroo.com/>\n\nListed under Agent Builders & Frameworks, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "B2B SDR Agent Template"
+description: "An open-source template of six digital sales workers that manage B2B export leads through a ten-stage pipeline, reaching prospects by WhatsApp, email and Telegram."
+source_url: "https://github.com/iPythoning/b2b-sdr-agent-template"
+featured: false
+category:
+  - "sales-assistants"
+  - "lead-generation"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAn open-source template of six digital sales workers that manage B2B export leads through a ten-stage pipeline, reaching prospects by WhatsApp, email and Telegram.\n\n## Links\n\n- Repository: <https://github.com/iPythoning/b2b-sdr-agent-template>\n\nLicense: MIT.\n\nListed under Sales Assistants, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

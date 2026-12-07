@@ -1,0 +1,13 @@
+name: "Katalon"
+description: "Katalon is a test automation platform for web, API, mobile, and desktop testing. It includes AI-powered test generation, self-healing mechanisms, and a low-code interface for teams of all skill levels."
+source_url: "https://katalon.com/"
+featured: false
+category:
+  - "testing-qa"
+  - "developer-tools"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/katalon.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://katalon.com/>\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "StudyArena"
+description: "StudyArena lets students put one homework question to three anonymous AI models, compare their answers side by side, vote, and then see which models they were."
+source_url: "https://studyarena.com/"
+featured: false
+category:
+  - "homework-help"
+  - "ai-chatbots"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/studyarena.com.ico"
+markdown: "## Overview\n\nStudyArena lets students put one homework question to three anonymous AI models, compare their answers side by side, vote, and then see which models they were.\n\n## Links\n\n- Website: <https://studyarena.com/>\n\nListed under Homework Help, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

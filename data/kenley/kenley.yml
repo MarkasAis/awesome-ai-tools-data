@@ -1,0 +1,13 @@
+name: "Kenley"
+description: "Kenley provides enterprise search, research agents and automation for consultancies and other professional service firms, using their accumulated expertise."
+source_url: "https://www.kenley.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "research-tools"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/kenley.ai.ico"
+markdown: "## Overview\n\nKenley provides enterprise search, research agents and automation for consultancies and other professional service firms, using their accumulated expertise.\n\n## Links\n\n- Website: <https://www.kenley.ai/>\n\nListed under Knowledge Bases, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

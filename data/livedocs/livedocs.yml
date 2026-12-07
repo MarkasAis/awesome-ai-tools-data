@@ -1,0 +1,13 @@
+name: "Livedocs"
+description: "Livedocs offers AI agents that study your data, plus notebooks that mix SQL, Python and AI to produce interactive dashboards and data apps for a whole organization."
+source_url: "https://livedocs.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "sql-database"
+  - "charts-infographics"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/livedocs.com.ico"
+markdown: "## Overview\n\nLivedocs offers AI agents that study your data, plus notebooks that mix SQL, Python and AI to produce interactive dashboards and data apps for a whole organization.\n\n## Links\n\n- Website: <https://livedocs.com/>\n\nListed under Data Analysis & BI, SQL & Database Assistants, Charts & Infographics.\n"
+updated_at: "2026-12-07 19:52"

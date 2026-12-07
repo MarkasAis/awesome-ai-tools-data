@@ -1,0 +1,11 @@
+name: "Late Interaction Workshop"
+description: "Late Interaction Workshop is a community workshop on late interaction retrieval, where similarity is computed between query and document token-level representations. It covers research on ColBERT, ColPali and MUVERA."
+source_url: "https://www.lateinteraction.com/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/lateinteraction.com.ico"
+markdown: "# Late Interaction Workshop\r\n\r\nCommunity workshop dedicated to late interaction techniques in information retrieval, a retrieval approach where fine-grained similarity is computed between query and document token-level representations rather than single global embeddings. Addresses research in ColBERT, ColPali, MUVERA, and related methods.\r\n\r\n[https://www.lateinteraction.com/](https://www.lateinteraction.com/)\n"
+updated_at: "2026-12-07 19:52"

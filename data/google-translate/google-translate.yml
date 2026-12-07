@@ -1,0 +1,13 @@
+name: "Google Translate"
+description: "Google Translate is a free service for translating text, documents and web pages between many languages."
+source_url: "https://translate.google.com/"
+featured: false
+category:
+  - "translation"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/translate.google.com.ico"
+markdown: "## Overview\n\nGoogle Translate is a free service for translating text, documents and web pages between many languages.\n\n## Links\n\n- Website: <https://translate.google.com/>\n\nListed under Translation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "SlidesGPT"
+description: "SlidesGPT generates PowerPoint, Google Slides and PDF presentations from a prompt, so you can skip building each slide by hand."
+source_url: "https://slidesgpt.com/"
+featured: false
+category:
+  - "presentations"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/slidesgpt.com.ico"
+markdown: "## Overview\n\nSlidesGPT generates PowerPoint, Google Slides and PDF presentations from a prompt, so you can skip building each slide by hand.\n\n## Links\n\n- Website: <https://slidesgpt.com/>\n\nListed under Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "TCAV (Testing with Concept Activation Vectors)"
+description: "A Python package for testing with Concept Activation Vectors, part of the Interpretability/Explicability subsection."
+source_url: "https://pypi.org/project/tcav"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/pypi.org.ico"
+markdown: "## Overview\r\n\r\nTCAV (Testing with Concept Activation Vectors) is a Python package for interpretability. Part of the Interpretability/Explicability subsection.\r\n\r\n## Language\r\n\r\nPython\r\n\r\n## Package\r\n\r\nPyPI: https://pypi.org/project/tcav/\n"
+updated_at: "2026-12-07 19:52"

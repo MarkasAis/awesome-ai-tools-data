@@ -1,0 +1,11 @@
+name: "Qwen3.5-27B"
+description: "Alibaba's efficient 27B dense model from the Qwen3.5 series, supporting 800K+ context tokens. Offers performance comparable to Claude Sonnet 4.5 while maintaining exceptional efficiency for local deployment."
+source_url: "https://huggingface.co/Qwen/Qwen3.5-27B"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nQwen3.5-27B is an efficient dense model from Alibaba's Qwen3.5 series, designed for high-performance inference on standard hardware. Part of a series released for commercial usage under Apache 2.0 license.\r\n\r\n## Technical Specifications\r\n\r\n- Parameters: 27 billion (dense, no MoE)\r\n- Context Length: 800,000+ tokens natively\r\n- Architecture: Optimized dense transformer\r\n- Training Data: Massive diverse dataset\r\n- Quantization: Maintains accuracy at 4-bit precision\r\n\r\n## Performance Profile\r\n\r\n- Competitive performance with Claude Sonnet 4.5\r\n- Exceptional efficiency compared to larger models\r\n- Fast inference on consumer hardware\r\n- Low memory footprint for 27B model\r\n\r\n## Deployment Advantages\r\n\r\n- Single GPU deployment (with quantization)\r\n- Minimal memory requirements\r\n- Real-time inference latency\r\n- Battery-friendly for edge devices\r\n- Cost-effective operation\r\n\r\n## Context and Language Support\r\n\r\n- Ultra-long context (800K+ tokens)\r\n- Multilingual capabilities\r\n- Strong instruction following\r\n- Tool-calling support\r\n\r\n## Quantization Support\r\n\r\n- 4-bit quantization with minimal accuracy loss\r\n- 8-bit quantization for higher precision\r\n- Compatible with popular quantization formats\r\n- Further reduces memory footprint\r\n\r\n## Use Cases\r\n\r\n- Local inference on consumer GPUs\r\n- Edge device deployment\r\n- Document processing with long context\r\n- Multilingual applications\r\n- Cost-conscious production deployments\r\n\r\n## Licensing\r\n\r\nApache 2.0 licensed for unrestricted commercial and research use.\n"
+updated_at: "2026-12-07 19:52"

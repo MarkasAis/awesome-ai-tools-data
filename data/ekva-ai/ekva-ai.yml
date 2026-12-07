@@ -1,0 +1,14 @@
+name: "Ekva AI"
+description: "Ekva AI is an enterprise platform that ties together a company's systems, data and workflows within private environments."
+source_url: "https://ekva.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "workflow-automation"
+  - "knowledge-management"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/ekva.ai.ico"
+markdown: "## Overview\n\nEkva AI is an enterprise platform that ties together a company's systems, data and workflows within private environments.\n\n## Links\n\n- Website: <https://ekva.ai/>\n\nListed under Data Analysis & BI, Workflow Automation, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

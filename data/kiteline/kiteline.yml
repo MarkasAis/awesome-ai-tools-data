@@ -1,0 +1,15 @@
+name: "Kiteline"
+description: "Kiteline lets developers monitor Claude Code, Codex and OpenCode sessions from an iPhone, iPad or Apple Watch, approving requests and answering questions while the agents keep working on the desktop."
+source_url: "https://github.com/hon6/kiteline"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "mobile-app"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nKiteline lets developers monitor Claude Code, Codex and OpenCode sessions from an iPhone, iPad or Apple Watch, approving requests and answering questions while the agents keep working on the desktop.\n\n## Links\n\n- Repository: <https://github.com/hon6/kiteline>\n\nLicense: AGPL-3.0.\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

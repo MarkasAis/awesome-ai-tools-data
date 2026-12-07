@@ -1,0 +1,14 @@
+name: "Datadog"
+description: "Datadog brings metrics from apps, tools and services into one view, adding AI-assisted insights for monitoring, observability and security."
+source_url: "https://www.datadoghq.com/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "devops-cloud"
+tags:
+  - "free-trial"
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/datadoghq.com.ico"
+markdown: "## Overview\n\nDatadog brings metrics from apps, tools and services into one view, adding AI-assisted insights for monitoring, observability and security.\n\n## Links\n\n- Website: <https://www.datadoghq.com/>\n\nListed under Monitoring & Logs, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

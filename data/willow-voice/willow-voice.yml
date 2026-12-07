@@ -1,0 +1,15 @@
+name: "Willow Voice"
+description: "Willow Voice is a dictation app for Mac, Windows, iPhone and Android that turns speech into cleaned-up text in emails, documents and chat, with custom dictionaries."
+source_url: "https://willowvoice.com/"
+featured: false
+category:
+  - "speech-to-text"
+  - "productivity-tools"
+tags:
+  - "desktop-app"
+  - "mobile-app"
+  - "privacy-focused"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/willowvoice.com.ico"
+markdown: "## Overview\n\nWillow Voice is a dictation app for Mac, Windows, iPhone and Android that turns speech into cleaned-up text in emails, documents and chat, with custom dictionaries.\n\n## Links\n\n- Website: <https://willowvoice.com/>\n\nListed under Speech to Text, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

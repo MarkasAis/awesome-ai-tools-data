@@ -1,0 +1,12 @@
+name: "HeyDeer"
+description: "HeyDeer is a review agent aimed at GitHub pull requests that checks its own findings before posting and can open fix PRs when asked; a free tier covers individuals and teams, private repos included."
+source_url: "https://heydeer.ai/"
+featured: false
+category:
+  - "code-review"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/heydeer.ai.ico"
+markdown: "## Overview\n\nHeyDeer is a review agent aimed at GitHub pull requests that checks its own findings before posting and can open fix PRs when asked; a free tier covers individuals and teams, private repos included.\n\n## Links\n\n- Website: <https://heydeer.ai/>\n\nListed under Code Review.\n"
+updated_at: "2026-12-07 19:52"

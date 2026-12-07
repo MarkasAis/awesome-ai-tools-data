@@ -1,0 +1,12 @@
+name: "Tently"
+description: "Tently reviews pull requests on GitHub and spots regressions hidden in code beyond the diff, plus changes violating a team's architecture decisions, learning those from earlier PRs, threads and docs."
+source_url: "https://tently.dev/"
+featured: false
+category:
+  - "code-review"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/tently.dev.ico"
+markdown: "## Overview\n\nTently reviews pull requests on GitHub and spots regressions hidden in code beyond the diff, plus changes violating a team's architecture decisions, learning those from earlier PRs, threads and docs.\n\n## Links\n\n- Website: <https://tently.dev/>\n\nListed under Code Review.\n"
+updated_at: "2026-12-07 19:52"

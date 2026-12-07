@@ -1,0 +1,15 @@
+name: "100x Engineer Skill"
+description: "This free skill and CLI, open source, requires coding agents to declare formal properties, execute checks and log evidence of review before they declare a task finished."
+source_url: "https://github.com/DeadInternetStudios/100x-engineer-skill"
+featured: false
+category:
+  - "testing-qa"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThis free skill and CLI, open source, requires coding agents to declare formal properties, execute checks and log evidence of review before they declare a task finished.\n\n## Links\n\n- Repository: <https://github.com/DeadInternetStudios/100x-engineer-skill>\n\nLicense: MIT.\n\nListed under Testing & QA, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

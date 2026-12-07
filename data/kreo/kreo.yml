@@ -1,0 +1,14 @@
+name: "Kreo"
+description: "Kreo is construction estimating software that does quantity takeoffs from plans using AI agents, helping AEC professionals price bids many times faster."
+source_url: "https://kreo.net/"
+featured: false
+category:
+  - "image-recognition"
+  - "document-extraction"
+  - "project-management"
+tags:
+  - "free-trial"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/kreo.net.ico"
+markdown: "## Overview\n\nKreo is construction estimating software that does quantity takeoffs from plans using AI agents, helping AEC professionals price bids many times faster.\n\n## Links\n\n- Website: <https://kreo.net/>\n\nListed under Image Recognition & Vision, Document Extraction, Project Management.\n"
+updated_at: "2026-12-07 19:52"

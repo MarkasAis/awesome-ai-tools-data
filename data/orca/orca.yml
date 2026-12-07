@@ -1,0 +1,14 @@
+name: "Orca"
+description: "Orca is an open source IDE where Cursor, Gemini, Codex and Claude Code CLIs run at the same moment, each one placed in its own git worktree so their edits stay apart."
+source_url: "https://orca.dev/?__orca_moved=1&"
+featured: false
+category:
+  - "code-assistants"
+  - "team-collaboration"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/orca.dev.ico"
+markdown: "## Overview\n\nOrca is an open source IDE where Cursor, Gemini, Codex and Claude Code CLIs run at the same moment, each one placed in its own git worktree so their edits stay apart.\n\n## Links\n\n- Website: <https://orca.dev/?__orca_moved=1&>\n\nListed under Code Assistants, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

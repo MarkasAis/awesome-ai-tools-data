@@ -1,0 +1,15 @@
+name: "DeepSeek"
+description: "DeepSeek is a research company building general-purpose foundation models, releasing open source ones such as DeepSeek-V4 and R1, with a chat app and an API."
+source_url: "https://deepseek.com/"
+featured: false
+category:
+  - "llms"
+  - "open-source-models"
+  - "ai-chatbots"
+tags:
+  - "open-source"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/deepseek.com.ico"
+markdown: "## Overview\n\nDeepSeek is a research company building general-purpose foundation models, releasing open source ones such as DeepSeek-V4 and R1, with a chat app and an API.\n\n## Links\n\n- Website: <https://deepseek.com/>\n\nListed under Large Language Models, Open-Source Models, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

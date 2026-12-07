@@ -1,0 +1,14 @@
+name: "OnceUponABot"
+description: "Once Upon a Bot generates illustrated children's stories from your input, with adjustable reading levels and several languages."
+source_url: "https://onceuponabot.com/"
+featured: false
+category:
+  - "creative-writing"
+  - "illustration"
+  - "learning-assistants"
+tags:
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/onceuponabot.com.ico"
+markdown: "## Overview\n\nOnce Upon a Bot generates illustrated children's stories from your input, with adjustable reading levels and several languages.\n\n## Links\n\n- Website: <https://onceuponabot.com/>\n\nListed under Story & Book Writing, Illustration Generators, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

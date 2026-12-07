@@ -1,0 +1,12 @@
+name: "Chirpz AI"
+description: "Chirpz AI is a research lab focused on agent engineering, building tooling and infrastructure so AI agents behave reliably, can be observed and are fit for production."
+source_url: "https://chirpz.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "llmops-observability"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/chirpz.ai.ico"
+markdown: "## Overview\n\nChirpz AI is a research lab focused on agent engineering, building tooling and infrastructure so AI agents behave reliably, can be observed and are fit for production.\n\n## Links\n\n- Website: <https://chirpz.ai/>\n\nListed under Agent Infrastructure, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

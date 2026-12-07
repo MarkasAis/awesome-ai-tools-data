@@ -1,0 +1,13 @@
+name: "Help.center"
+description: "Help.center gives companies a support knowledge base with AI search and a chat widget, so customers get instant answers on a company-branded help site."
+source_url: "https://help.center/"
+featured: false
+category:
+  - "customer-support"
+  - "knowledge-management"
+  - "chatbot-builders"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/help.center.ico"
+markdown: "## Overview\n\nHelp.center gives companies a support knowledge base with AI search and a chat widget, so customers get instant answers on a company-branded help site.\n\n## Links\n\n- Website: <https://help.center/>\n\nListed under Customer Support, Knowledge Bases, Chatbot Builders.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "text-extract-api"
+description: "This API extracts and parses text from PDF, Word and PowerPoint files using OCR and Ollama models, can strip personal data, and returns structured JSON or Markdown."
+source_url: "https://github.com/CatchTheTornado/text-extract-api"
+featured: false
+category:
+  - "document-extraction"
+  - "ocr"
+tags:
+  - "open-source"
+  - "api"
+  - "local"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThis API extracts and parses text from PDF, Word and PowerPoint files using OCR and Ollama models, can strip personal data, and returns structured JSON or Markdown.\n\n## Links\n\n- Repository: <https://github.com/CatchTheTornado/text-extract-api>\n\nLicense: MIT.\n\nListed under Document Extraction, OCR.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Bravos"
+description: "Bravos is a commercial CLI with plugins for Gemini CLI, Cursor, Copilot, Codex and Claude Code that guides the coding agent you already use through threat modeling, SAST, a code graph and authorized pentests, and can block risky pull requests."
+source_url: "https://www.bugb.io/bravos"
+featured: false
+category:
+  - "ai-security"
+  - "code-review"
+tags:
+  - "cli"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/bugb.io.ico"
+markdown: "## Overview\n\nBravos is a commercial CLI with plugins for Gemini CLI, Cursor, Copilot, Codex and Claude Code that guides the coding agent you already use through threat modeling, SAST, a code graph and authorized pentests, and can block risky pull requests.\n\n## Links\n\n- Website: <https://www.bugb.io/bravos>\n\nListed under AI Security, Code Review.\n"
+updated_at: "2026-12-07 19:52"

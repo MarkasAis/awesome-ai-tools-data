@@ -1,0 +1,13 @@
+name: "改图鸭"
+description: "Gaituya is an online image tool for editing, compressing and converting formats directly in the browser, with no software to install."
+source_url: "https://gaituya.com/"
+featured: false
+category:
+  - "photo-editors"
+  - "background-removers"
+  - "image-enhancers"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/gaituya.com.ico"
+markdown: "## Overview\n\nGaituya is an online image tool for editing, compressing and converting formats directly in the browser, with no software to install.\n\n## Links\n\n- Website: <https://gaituya.com/>\n\nListed under AI Photo Editors, Background Removers, Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "WhisperX"
+description: "WhisperX is a speech recognition tool that returns word-level timestamps and identifies speakers in the transcript."
+source_url: "https://github.com/m-bain/whisperX"
+featured: false
+category:
+  - "speech-to-text"
+  - "transcription"
+tags:
+  - "open-source"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nWhisperX is a speech recognition tool that returns word-level timestamps and identifies speakers in the transcript.\n\n## Links\n\n- Repository: <https://github.com/m-bain/whisperX>\n\nLicense: BSD-2-Clause.\n\nListed under Speech to Text, Transcription.\n"
+updated_at: "2026-12-07 19:52"

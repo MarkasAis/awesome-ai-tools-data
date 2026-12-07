@@ -1,0 +1,14 @@
+name: "Bika.ai"
+description: "Bika.ai is a workspace for building an AI agent team that joins agents, automations, databases, dashboards and documents, aimed at solo businesses."
+source_url: "https://bika.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/bika.ai.ico"
+markdown: "## Overview\n\nBika.ai is a workspace for building an AI agent team that joins agents, automations, databases, dashboards and documents, aimed at solo businesses.\n\n## Links\n\n- Website: <https://bika.ai/>\n\nListed under Agent Builders & Frameworks, Workflow Automation, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

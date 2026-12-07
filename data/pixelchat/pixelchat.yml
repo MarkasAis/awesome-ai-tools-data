@@ -1,0 +1,13 @@
+name: "PixelChat"
+description: "PixelChat lets businesses create customizable chatbots that talk with customers and capture leads."
+source_url: "https://pixelchat.ai/"
+featured: false
+category:
+  - "chatbot-builders"
+  - "customer-support"
+  - "lead-generation"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/pixelchat.ai.ico"
+markdown: "## Overview\n\nPixelChat lets businesses create customizable chatbots that talk with customers and capture leads.\n\n## Links\n\n- Website: <https://pixelchat.ai/>\n\nListed under Chatbot Builders, Customer Support, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

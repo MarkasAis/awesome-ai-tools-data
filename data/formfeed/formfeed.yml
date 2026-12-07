@@ -1,0 +1,13 @@
+name: "Formfeed"
+description: "API for PDF and image generation from JSON with a simple API or automation tools like Zapier & Make. The free plan includes 100 free PDF conversions per month."
+source_url: "https://formfeed.io/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/formfeed.io.ico"
+markdown: "## Overview\r\n\r\nFormfeed is an API for PDF and image generation from JSON.\r\n\r\n## Features\r\n\r\n- PDF and image generation from JSON\r\n- Simple API or automation tools (Zapier, Make)\r\n- Free plan: 100 free PDF conversions per month\r\n\r\n## Pricing\r\n\r\nFree plan includes 100 free PDF conversions per month.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "GenColor.ai"
+description: "GenColor.ai converts a picture or a written idea into a coloring page ready for printing, free to try with no sign-in needed."
+source_url: "https://gencolor.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "fun-tools"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/gencolor.ai.ico"
+markdown: "## Overview\n\nGenColor.ai converts a picture or a written idea into a coloring page ready for printing, free to try with no sign-in needed.\n\n## Links\n\n- Website: <https://gencolor.ai/>\n\nListed under AI Image Generators, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "gNucleus AI"
+description: "gNucleus applies generative AI to produce editable 3D CAD models from written descriptions, pictures or data, and exports them in multiple formats."
+source_url: "https://gnucleus.ai/"
+featured: false
+category:
+  - "3d-generators"
+  - "design-assistants"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/gnucleus.ai.ico"
+markdown: "## Overview\n\ngNucleus applies generative AI to produce editable 3D CAD models from written descriptions, pictures or data, and exports them in multiple formats.\n\n## Links\n\n- Website: <https://gnucleus.ai/>\n\nListed under 3D Model Generators, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

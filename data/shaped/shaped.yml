@@ -1,0 +1,13 @@
+name: "Shaped"
+description: "Shaped is a cloud-hosted platform for hybrid vector search and personalization, with auto-scaling, GPU-accelerated ranking and warehouse integrations. It targets enterprise RAG, recommendations and real-time search."
+source_url: "https://www.shaped.ai/"
+featured: false
+category:
+  - "ecommerce"
+  - "ai-search-engines"
+  - "data-analysis"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/shaped.ai.ico"
+markdown: "## Overview\r\n\r\nShaped is an AI-native personalization and hybrid search platform that provides the functionality of a vector database plus additional ranking, experimentation, and business-objective control layers out of the box.\r\n\r\n## Features\r\n\r\n- **Hybrid search**: keyword + vector retrieval fused together for relevance\r\n- **Ranking & personalization**: embeddings, multi-stage ranking (two-tower, ANN, transformers), and real-time session adaptation\r\n- **Value Modeling**: blend conversions, engagement, diversity, freshness, and fairness at inference time without retraining\r\n- **Warehouse-native**: plug directly into Snowflake, BigQuery, Redshift with SQL conversions for transparent feature engineering\r\n- **Real-time APIs**: personalized feeds, recommendations, and search endpoints ready for production\r\n- **Cold-start handling**: uses metadata, hybrid retrieval, and transfer learning to serve relevant results from day one\r\n- **Real-time updates**: supports ingesting and re-ranking in real time, adapting within-session\r\n\r\n## Pricing\r\n\r\nContact-based pricing; no public self-serve tier listed.\n"
+updated_at: "2026-12-07 19:52"

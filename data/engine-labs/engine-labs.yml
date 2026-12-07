@@ -1,0 +1,13 @@
+name: "Engine Labs"
+description: "Engine Labs offers an AI software engineer that writes, tests and deploys code on its own and fits into a team's existing workflow."
+source_url: "https://enginelabs.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+  - "testing-qa"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/enginelabs.ai.ico"
+markdown: "## Overview\n\nEngine Labs offers an AI software engineer that writes, tests and deploys code on its own and fits into a team's existing workflow.\n\n## Links\n\n- Website: <https://enginelabs.ai/>\n\nListed under Code Assistants, Autonomous Agents, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

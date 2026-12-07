@@ -1,0 +1,13 @@
+name: "Open CX"
+description: "Open is a customer support platform where AI agents resolve a large share of tickets across channels, with security controls and handoff to a human when needed."
+source_url: "https://open.cx/"
+featured: false
+category:
+  - "customer-support"
+  - "voice-assistants"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/open.cx.ico"
+markdown: "## Overview\n\nOpen is a customer support platform where AI agents resolve a large share of tickets across channels, with security controls and handoff to a human when needed.\n\n## Links\n\n- Website: <https://open.cx/>\n\nListed under Customer Support, Voice Assistants & Voice Agents.\n"
+updated_at: "2026-12-07 19:52"

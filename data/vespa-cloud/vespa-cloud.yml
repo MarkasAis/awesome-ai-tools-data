@@ -1,0 +1,11 @@
+name: "Vespa Cloud"
+description: "Vespa Cloud is a managed service for Vespa, an open big-data serving engine with vector search, hybrid ranking and real-time ML, used for production search apps and personalized feeds without ops work."
+source_url: "https://cloud.vespa.ai/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cloud.vespa.ai.ico"
+markdown: "## Overview\r\n\r\nVespa Cloud is the fully managed platform powered by the Vespa engine for scalable AI search and serving.\r\n\r\n## Features\r\n\r\n- SQL-like queries (Vespa Query Language)\r\n- Tensor compute for advanced ML operations\r\n- Multi-phase ranking pipelines\r\n- Hybrid search (vector, text, structured)\r\n- Real-time updates and low-latency serving\r\n- Automatic scaling and management\r\n\r\n## Use Cases\r\n\r\n- Production search applications\r\n- Personalized recommendation feeds\r\n- Enterprise RAG systems\r\n\r\n## Comparisons\r\n\r\n| Tool | Vespa Difference |\r\n|------|------------------|\r\n| Elasticsearch | Native vector/tensor support |\r\n| Milvus | Full serving platform with integrated ranking/ML |\r\n\r\n## Pricing\r\n\r\nUsage-based pricing. Free trial and development tier available.\n"
+updated_at: "2026-12-07 19:52"

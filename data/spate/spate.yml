@@ -1,0 +1,12 @@
+name: "Spate"
+description: "Spate forecasts consumer trends for brands selling cosmetics, wellness products and food, by mining huge amounts of search and social data."
+source_url: "https://spate.nyc/"
+featured: false
+category:
+  - "marketing-analytics"
+  - "research-tools"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/spate.nyc.ico"
+markdown: "## Overview\n\nSpate forecasts consumer trends for brands selling cosmetics, wellness products and food, by mining huge amounts of search and social data.\n\n## Links\n\n- Website: <https://spate.nyc/>\n\nListed under Marketing Analytics, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Memenome"
+description: "Turns PDFs into short, meme-style videos in which familiar characters explain the material, aimed at Gen Z researchers and learners."
+source_url: "https://www.memenome.com/"
+featured: false
+category:
+  - "learning-assistants"
+  - "short-clips"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/memenome.com.ico"
+markdown: "## Overview\n\nTurns PDFs into short, meme-style videos in which familiar characters explain the material, aimed at Gen Z researchers and learners.\n\n## Links\n\n- Website: <https://www.memenome.com/>\n\nListed under Learning Assistants, Short Clips & Repurposing.\n"
+updated_at: "2026-12-07 19:52"

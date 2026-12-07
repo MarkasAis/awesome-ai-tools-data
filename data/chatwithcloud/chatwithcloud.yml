@@ -1,0 +1,13 @@
+name: "ChatWithCloud"
+description: "ChatWithCloud is a command-line tool where you ask questions about your AWS account in plain English, such as finding wasted spend or auditing IAM."
+source_url: "https://chatwithcloud.ai/"
+featured: false
+category:
+  - "devops-cloud"
+  - "developer-tools"
+tags:
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/chatwithcloud.ai.ico"
+markdown: "## Overview\n\nChatWithCloud is a command-line tool where you ask questions about your AWS account in plain English, such as finding wasted spend or auditing IAM.\n\n## Links\n\n- Website: <https://chatwithcloud.ai/>\n\nListed under DevOps & Cloud, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

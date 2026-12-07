@@ -1,0 +1,12 @@
+name: "Skydive"
+description: "Set up AI agents hosted in the cloud and message them through Slack, iMessage or email. Each agent works on a computer of its own to finish your tasks."
+source_url: "https://skydive.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "productivity-tools"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/skydive.com.ico"
+markdown: "## Overview\n\nSet up AI agents hosted in the cloud and message them through Slack, iMessage or email. Each agent works on a computer of its own to finish your tasks.\n\n## Links\n\n- Website: <https://skydive.com/>\n\nListed under Agent Builders & Frameworks, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

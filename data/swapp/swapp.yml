@@ -1,0 +1,13 @@
+name: "SWAPP"
+description: "SWAPP automates construction documents and building models inside Revit and ArchiCAD for architecture firms, following each firm's own working style."
+source_url: "https://www.swapp.ai/"
+featured: false
+category:
+  - "interior-architecture"
+  - "design-assistants"
+tags:
+  - "plugin"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/swapp.ai.ico"
+markdown: "## Overview\n\nSWAPP automates construction documents and building models inside Revit and ArchiCAD for architecture firms, following each firm's own working style.\n\n## Links\n\n- Website: <https://www.swapp.ai/>\n\nListed under Interior & Architecture, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

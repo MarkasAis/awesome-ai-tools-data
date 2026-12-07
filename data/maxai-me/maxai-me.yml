@@ -1,0 +1,13 @@
+name: "MaxAI.me"
+description: "MaxAI lets people question a page directly, summarizing, explaining and translating it, and writing text with models such as GPT-4o and Claude."
+source_url: "https://maxai.me/"
+featured: false
+category:
+  - "browser-assistants"
+  - "summarizers"
+  - "writing-assistants"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/maxai.me.ico"
+markdown: "## Overview\n\nMaxAI lets people question a page directly, summarizing, explaining and translating it, and writing text with models such as GPT-4o and Claude.\n\n## Links\n\n- Website: <https://maxai.me/>\n\nListed under Browser Assistants & Extensions, Summarizers, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

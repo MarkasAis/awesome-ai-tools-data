@@ -1,0 +1,12 @@
+name: "Graphite"
+description: "Graphite is a code review platform for teams on GitHub, built around stacked pull requests and AI-powered review insights."
+source_url: "https://graphite.com/"
+featured: false
+category:
+  - "code-review"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/graphite.com.ico"
+markdown: "## Overview\n\nGraphite is a code review platform for teams on GitHub, built around stacked pull requests and AI-powered review insights.\n\n## Links\n\n- Website: <https://graphite.com/>\n\nListed under Code Review, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

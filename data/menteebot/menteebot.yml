@@ -1,0 +1,11 @@
+name: "MenteeBot"
+description: "MenteeBot is a humanoid robot that perceives, moves and interacts using AI, and that users can mentor to teach it new tasks."
+source_url: "https://www.menteebot.com/"
+featured: false
+category:
+  - "ai-devices-robots"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/menteebot.com.ico"
+markdown: "## Overview\n\nMenteeBot is a humanoid robot that perceives, moves and interacts using AI, and that users can mentor to teach it new tasks.\n\n## Links\n\n- Website: <https://www.menteebot.com/>\n\nListed under AI Devices & Robots.\n"
+updated_at: "2026-12-07 19:52"

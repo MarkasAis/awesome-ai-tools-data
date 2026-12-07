@@ -1,0 +1,13 @@
+name: "BulkPublish"
+description: "BulkPublish schedules and publishes posts to many social accounts from one dashboard, and offers an API and MCP server so AI agents can post and reply too."
+source_url: "https://www.bulkpublish.com/"
+featured: false
+category:
+  - "social-media"
+  - "workflow-automation"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/bulkpublish.com.ico"
+markdown: "## Overview\n\nBulkPublish schedules and publishes posts to many social accounts from one dashboard, and offers an API and MCP server so AI agents can post and reply too.\n\n## Links\n\n- Website: <https://www.bulkpublish.com/>\n\nListed under Social Media Management, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

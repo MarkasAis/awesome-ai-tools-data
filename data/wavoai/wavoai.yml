@@ -1,0 +1,13 @@
+name: "WavoAI"
+description: "Transcribes recordings with speaker identification and offers interactive summaries, so users can pull action items from audio."
+source_url: "https://wavoai.com/"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+  - "summarizers"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/wavoai.com.ico"
+markdown: "## Overview\n\nTranscribes recordings with speaker identification and offers interactive summaries, so users can pull action items from audio.\n\n## Links\n\n- Website: <https://wavoai.com/>\n\nListed under Transcription, Speech to Text, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "OurToken"
+description: "An aggregator-type OpenAI-compatible gateway aggregating OpenAI, Anthropic Claude, Gemini, DeepSeek, MiniMax, GLM, Kimi and Tencent Hunyuan models behind a single API key and billing account. Card payment accepted."
+source_url: "https://ourtoken.ai/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ourtoken.ai.ico"
+markdown: "## Overview\r\n\r\nOurToken is an aggregator-type OpenAI-compatible gateway aggregating multiple model providers behind a single API key and billing account.\r\n\r\n## Features\r\n\r\n- Aggregator-type gateway\r\n- OpenAI-compatible\r\n- Aggregates OpenAI, Anthropic Claude, Gemini, DeepSeek, MiniMax, GLM, Kimi and Tencent Hunyuan models\r\n- Single API key and billing account\r\n- Card payment accepted\r\n\r\n## Pricing\r\n\r\nPaid service with Card payment. Prices change frequently; verify on-site.\r\n\r\n## Deployment\r\n\r\nCloud-hosted aggregator service.\n"
+updated_at: "2026-12-07 19:52"

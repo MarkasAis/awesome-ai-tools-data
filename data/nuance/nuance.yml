@@ -1,0 +1,13 @@
+name: "Nuance"
+description: "Nuance builds AI speech recognition and is now part of Microsoft, offering workflow tools with security and infrastructure behind them."
+source_url: "https://www.nuance.com/"
+featured: false
+category:
+  - "speech-to-text"
+  - "health-medicine"
+tags:
+  - "enterprise"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/nuance.com.ico"
+markdown: "## Overview\n\nNuance builds AI speech recognition and is now part of Microsoft, offering workflow tools with security and infrastructure behind them.\n\n## Links\n\n- Website: <https://www.nuance.com/>\n\nListed under Speech to Text, Health & Medicine.\n"
+updated_at: "2026-12-07 19:52"

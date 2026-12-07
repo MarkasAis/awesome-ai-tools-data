@@ -1,0 +1,13 @@
+name: "Le Scribouillard"
+description: "Le Scribouillard helps French writers produce quality web content quickly, with SEO tuning and media integration."
+source_url: "https://lescribouillard.fr/"
+featured: false
+category:
+  - "seo-writing"
+  - "content-generators"
+  - "blog-writing"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/lescribouillard.fr.ico"
+markdown: "## Overview\n\nLe Scribouillard helps French writers produce quality web content quickly, with SEO tuning and media integration.\n\n## Links\n\n- Website: <https://lescribouillard.fr/>\n\nListed under SEO Writing, Content Generators, Blog Writing.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,16 @@
+name: "Freebuff"
+description: "Freebuff is an ad-supported coding agent that writes, builds and deploys apps from the desktop, browser, command line and phone."
+source_url: "https://freebuff.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "app-builders"
+  - "developer-tools"
+tags:
+  - "cli"
+  - "free-plan"
+  - "mobile-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/freebuff.com.ico"
+markdown: "## Overview\n\nFreebuff is an ad-supported coding agent that writes, builds and deploys apps from the desktop, browser, command line and phone.\n\n## Links\n\n- Website: <https://freebuff.com/>\n\nListed under Code Assistants, AI App Builders, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

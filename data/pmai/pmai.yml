@@ -1,0 +1,13 @@
+name: "PMAI"
+description: "Assistant for product managers that produces clickable prototype screens from one sentence and drafts requirement documents, positioned as an alternative to Axure."
+source_url: "https://pm-ai.cn/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "document-assistants"
+  - "project-management"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/pm-ai.cn.ico"
+markdown: "## Overview\n\nAssistant for product managers that produces clickable prototype screens from one sentence and drafts requirement documents, positioned as an alternative to Axure.\n\n## Links\n\n- Website: <https://pm-ai.cn/>\n\nListed under UI & UX Design, Document Assistants, Project Management.\n"
+updated_at: "2026-12-07 19:52"

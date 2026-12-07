@@ -1,0 +1,13 @@
+name: "BoldVoice"
+description: "BoldVoice is an app for training the accent of non-native English speakers, pairing video lessons from accent coaches with instant AI feedback on speech."
+source_url: "https://boldvoice.com/"
+featured: false
+category:
+  - "language-learning"
+  - "coaching"
+tags:
+  - "mobile-app"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/boldvoice.com.ico"
+markdown: "## Overview\n\nBoldVoice is an app for training the accent of non-native English speakers, pairing video lessons from accent coaches with instant AI feedback on speech.\n\n## Links\n\n- Website: <https://boldvoice.com/>\n\nListed under Language Learning, Coaching.\n"
+updated_at: "2026-12-07 19:52"

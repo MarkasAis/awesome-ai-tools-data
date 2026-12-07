@@ -1,0 +1,13 @@
+name: "TattoosAI"
+description: "TattoosAI draws a tattoo from your description in seconds, in any style and for any body placement, and gives four designs free without a card."
+source_url: "https://tattoosai.com/"
+featured: false
+category:
+  - "tattoo-design"
+  - "text-to-image"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/tattoosai.com.ico"
+markdown: "## Overview\n\nTattoosAI draws a tattoo from your description in seconds, in any style and for any body placement, and gives four designs free without a card.\n\n## Links\n\n- Website: <https://tattoosai.com/>\n\nListed under Tattoo Design, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

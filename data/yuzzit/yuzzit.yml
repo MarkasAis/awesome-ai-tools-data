@@ -1,0 +1,13 @@
+name: "Yuzzit"
+description: "Yuzzit is a video platform for creators and media teams that clips live streams in real time, adds subtitles, reframes footage and publishes the results to social networks."
+source_url: "https://yuzzit.video/"
+featured: false
+category:
+  - "video-editors"
+  - "short-clips"
+  - "captions-subtitles"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/yuzzit.video.ico"
+markdown: "## Overview\n\nYuzzit is a video platform for creators and media teams that clips live streams in real time, adds subtitles, reframes footage and publishes the results to social networks.\n\n## Links\n\n- Website: <https://yuzzit.video/>\n\nListed under AI Video Editors, Short Clips & Repurposing, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

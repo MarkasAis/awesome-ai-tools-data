@@ -1,0 +1,14 @@
+name: "DocuClipper"
+description: "DocuClipper converts scanned or digital PDF bank statements into spreadsheet or accounting-software formats, verifying every result against the balances the bank reports."
+source_url: "https://docuclipper.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "ocr"
+  - "accounting"
+tags:
+  - "free-trial"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/docuclipper.com.ico"
+markdown: "## Overview\n\nDocuClipper converts scanned or digital PDF bank statements into spreadsheet or accounting-software formats, verifying every result against the balances the bank reports.\n\n## Links\n\n- Website: <https://docuclipper.com/>\n\nListed under Document Extraction, OCR, Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

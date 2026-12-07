@@ -1,0 +1,12 @@
+name: "ruvector-robotics"
+description: "Rust crate for cognitive robotics platform with perception, A* planning, behavior trees, and swarm coordination using vector search. Supports no_std and cross-domain transfer learning."
+source_url: "https://crates.io/crates/ruvector-robotics"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nPerception-think-act-learn loop for autonomous robots.\r\n\r\n## Features\r\n\r\n- OccupancyGrid and PointCloud processing\r\n- A* pathfinding and potential fields\r\n- Swarm coordination\r\n- Domain expansion for transfer learning\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

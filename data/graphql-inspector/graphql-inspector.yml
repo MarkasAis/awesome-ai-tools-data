@@ -1,0 +1,13 @@
+name: "GraphQL Inspector"
+description: "GraphQL Inspector outputs a list of changes between two GraphQL schemas. Every difference is precisely explained and marked as breaking, non-breaking, or dangerous. It helps teams detect breaking changes before deploying schema updates."
+source_url: "https://the-guild.dev/graphql/inspector"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/the-guild.dev.ico"
+markdown: "## Overview\r\n\r\nGraphQL Inspector compares two GraphQL schemas and identifies all differences between them, classifying each change as breaking, non-breaking, or dangerous.\r\n\r\n## Key Features\r\n\r\n- Schema comparison between two GraphQL schemas\r\n- Breaking change detection with precise classification\r\n- Non-breaking change identification\r\n- Dangerous change flagging\r\n- Detailed explanations for every difference detected\r\n\r\n## Pricing\r\n\r\nFree plan available. Listed as a free tool in the free-for-dev testing section.\n"
+updated_at: "2026-12-07 19:52"

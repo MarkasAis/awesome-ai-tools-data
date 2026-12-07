@@ -1,0 +1,13 @@
+name: "VidDay"
+description: "VidDay collects video messages and photos from friends through a single link and combines them into a group video gift or tribute. It is free to start and needs no app."
+source_url: "https://vidday.com/"
+featured: false
+category:
+  - "video-editors"
+  - "gift-ideas"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/vidday.com.ico"
+markdown: "## Overview\n\nVidDay collects video messages and photos from friends through a single link and combines them into a group video gift or tribute. It is free to start and needs no app.\n\n## Links\n\n- Website: <https://vidday.com/>\n\nListed under AI Video Editors, Gift Ideas.\n"
+updated_at: "2026-12-07 19:52"

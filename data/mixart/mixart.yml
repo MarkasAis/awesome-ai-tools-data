@@ -1,0 +1,13 @@
+name: "Mixart"
+description: "Mixart is an AI studio that turns a screenshot from SketchUp, Revit or Rhino into a photorealistic render for architects, with generating, editing and upscaling in a single node editor."
+source_url: "https://mixart.ai/"
+featured: false
+category:
+  - "interior-architecture"
+  - "image-generators"
+  - "photo-editors"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/mixart.ai.ico"
+markdown: "## Overview\n\nMixart is an AI studio that turns a screenshot from SketchUp, Revit or Rhino into a photorealistic render for architects, with generating, editing and upscaling in a single node editor.\n\n## Links\n\n- Website: <https://mixart.ai/>\n\nListed under Interior & Architecture, AI Image Generators, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Datascale"
+description: "Datascale maps data relationships and dependencies automatically, then serves as an AI workspace where teams design, document and discuss their databases."
+source_url: "https://getdatascale.com/"
+featured: false
+category:
+  - "sql-database"
+  - "knowledge-management"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/getdatascale.com.ico"
+markdown: "## Overview\n\nDatascale maps data relationships and dependencies automatically, then serves as an AI workspace where teams design, document and discuss their databases.\n\n## Links\n\n- Website: <https://getdatascale.com/>\n\nListed under SQL & Database Assistants, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Hyper3D"
+description: "Hyper3D runs Rodin, a generator that creates 3D models from simple input, producing assets close to ready for use in supported pipelines."
+source_url: "https://hyper3d.ai/"
+featured: false
+category:
+  - "3d-generators"
+  - "games-game-dev"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/hyper3d.ai.ico"
+markdown: "## Overview\n\nHyper3D runs Rodin, a generator that creates 3D models from simple input, producing assets close to ready for use in supported pipelines.\n\n## Links\n\n- Website: <https://hyper3d.ai/>\n\nListed under 3D Model Generators, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "面试猫"
+description: "Live helper for online job interviews that listens through speech recognition, reads on-screen images and suggests answers in several languages. The site says it is free."
+source_url: "https://offermore.cc/"
+featured: false
+category:
+  - "interview-prep"
+  - "job-search"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/offermore.cc.ico"
+markdown: "## Overview\n\nLive helper for online job interviews that listens through speech recognition, reads on-screen images and suggests answers in several languages. The site says it is free.\n\n## Links\n\n- Website: <https://offermore.cc/>\n\nListed under Interview Prep, Job Search.\n"
+updated_at: "2026-12-07 19:52"

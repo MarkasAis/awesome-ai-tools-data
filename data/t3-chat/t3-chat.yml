@@ -1,0 +1,12 @@
+name: "T3 Chat"
+description: "A quick AI chat app that gives access to many top models from one interface, with a local-first design."
+source_url: "https://t3.chat/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "llms"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/t3.chat.ico"
+markdown: "## Overview\n\nA quick AI chat app that gives access to many top models from one interface, with a local-first design.\n\n## Links\n\n- Website: <https://t3.chat/>\n\nListed under AI Chatbots, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

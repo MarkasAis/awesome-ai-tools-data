@@ -1,0 +1,13 @@
+name: "Modulos"
+description: "Modulos is a Swiss-based AI governance platform that connects frameworks, requirements, controls, and evidence into a governance graph to support AI compliance and risk management."
+source_url: "https://www.modulos.ai/"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "enterprise"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/modulos.ai.ico"
+markdown: "## Overview\r\n\r\nModulos is a Swiss-based AI governance platform that connects frameworks, requirements, controls, and evidence into a governance graph, enabling organizations to manage AI compliance and risk.\r\n\r\n## Features\r\n\r\n- Framework-to-requirement mapping\r\n- Controls management\r\n- Evidence collection\r\n- Governance graph\r\n- Compliance tracking\r\n\r\n## Pricing\r\n\r\nPricing information is not publicly disclosed; contact Modulos for details.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Gemini CLI"
+description: "Gemini CLI is an open-source agent that brings Gemini into your terminal, and it is now being replaced by Antigravity."
+source_url: "https://geminicli.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/geminicli.com.ico"
+markdown: "## Overview\n\nGemini CLI is an open-source agent that brings Gemini into your terminal, and it is now being replaced by Antigravity.\n\n## Links\n\n- Website: <https://geminicli.com/>\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

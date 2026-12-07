@@ -1,0 +1,14 @@
+name: "Odin AI"
+description: "Odin AI is a platform for large companies to create agents, automate workflows and link their data sources, forming an AI workforce."
+source_url: "https://getodin.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+  - "knowledge-management"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/getodin.ai.ico"
+markdown: "## Overview\n\nOdin AI is a platform for large companies to create agents, automate workflows and link their data sources, forming an AI workforce.\n\n## Links\n\n- Website: <https://getodin.ai/>\n\nListed under Agent Builders & Frameworks, Workflow Automation, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Google Imagen"
+description: "Google's family of photorealistic image models from DeepMind, which now includes the Gemini image model nicknamed Nano Banana."
+source_url: "https://deepmind.google/technologies/imagen"
+featured: false
+category:
+  - "text-to-image"
+  - "image-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/deepmind.google.ico"
+markdown: "## Overview\n\nGoogle's family of photorealistic image models from DeepMind, which now includes the Gemini image model nicknamed Nano Banana.\n\n## Links\n\n- Website: <https://deepmind.google/technologies/imagen>\n\nListed under Text to Image, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

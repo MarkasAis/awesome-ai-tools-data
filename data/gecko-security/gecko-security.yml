@@ -1,0 +1,12 @@
+name: "Gecko Security"
+description: "Gecko is an AI security engineer for fast-growing codebases. It fixes whole classes of vulnerabilities at the root so the same issues do not keep coming back."
+source_url: "https://gecko.security/"
+featured: false
+category:
+  - "ai-security"
+  - "code-review"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/gecko.security.ico"
+markdown: "## Overview\n\nGecko is an AI security engineer for fast-growing codebases. It fixes whole classes of vulnerabilities at the root so the same issues do not keep coming back.\n\n## Links\n\n- Website: <https://gecko.security/>\n\nListed under AI Security, Code Review.\n"
+updated_at: "2026-12-07 19:52"

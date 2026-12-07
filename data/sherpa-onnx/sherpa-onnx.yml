@@ -1,0 +1,13 @@
+name: "sherpa-onnx"
+description: "sherpa-onnx is an offline multi-platform speech synthesis engine supporting VITS, Piper, and Kokoro on embedded, mobile, and desktop platforms. It is implemented in C++, Python, and Go."
+source_url: "https://github.com/k2-fsa/sherpa-onnx"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nsherpa-onnx is an offline multi-platform speech synthesis engine supporting VITS, Piper, and Kokoro on embedded, mobile, and desktop platforms.\r\n\r\n## License\r\n\r\nOpen source\r\n\r\n## Deployment\r\n\r\nSelf-hosted, local, offline\r\n\r\n## Repository\r\n\r\nhttps://github.com/k2-fsa/sherpa-onnx\n"
+updated_at: "2026-12-07 19:52"

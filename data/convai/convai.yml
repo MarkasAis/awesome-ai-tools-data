@@ -1,0 +1,13 @@
+name: "Convai"
+description: "Convai builds talking AI characters for games and 3D training, adding voice and animation sync, and supports practice roleplay, procedure training based on CAD models and on-site guidance; use its cloud or host it yourself."
+source_url: "https://convai.com/"
+featured: false
+category:
+  - "characters-companions"
+  - "games-game-dev"
+tags:
+  - "self-hosted"
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/convai.com.ico"
+markdown: "## Overview\n\nConvai builds talking AI characters for games and 3D training, adding voice and animation sync, and supports practice roleplay, procedure training based on CAD models and on-site guidance; use its cloud or host it yourself.\n\n## Links\n\n- Website: <https://convai.com/>\n\nListed under Characters & Companions, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

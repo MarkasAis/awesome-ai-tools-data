@@ -1,0 +1,14 @@
+name: "Cua"
+description: "Cua provides infrastructure to run, train and test computer-use agents across Android, macOS, Windows and Linux, with open-source tools and shared spaces on hardware you own."
+source_url: "https://cua.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "agent-builders"
+  - "testing-qa"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cua.ai.ico"
+markdown: "## Overview\n\nCua provides infrastructure to run, train and test computer-use agents across Android, macOS, Windows and Linux, with open-source tools and shared spaces on hardware you own.\n\n## Links\n\n- Website: <https://cua.ai/>\n\nListed under Agent Infrastructure, Agent Builders & Frameworks, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

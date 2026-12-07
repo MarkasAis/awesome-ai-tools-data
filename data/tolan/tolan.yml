@@ -1,0 +1,13 @@
+name: "Tolan"
+description: "Tolan is a companion app starring a friendly alien character, offering personal conversation and emotional support."
+source_url: "https://tolans.com/"
+featured: false
+category:
+  - "characters-companions"
+  - "mental-health"
+tags:
+  - "mobile-app"
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/tolans.com.ico"
+markdown: "## Overview\n\nTolan is a companion app starring a friendly alien character, offering personal conversation and emotional support.\n\n## Links\n\n- Website: <https://tolans.com/>\n\nListed under Characters & Companions, Mental Health & Wellbeing.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Pardot"
+description: "Pardot, which Salesforce now sells as Marketing Cloud Account Engagement, automates business-to-business marketing, helping marketing and sales teams work in step, with Einstein AI insights."
+source_url: "https://www.salesforce.com/marketing/b2b-automation/?redirect=pardot.com"
+featured: false
+category:
+  - "marketing-content"
+  - "crm"
+tags:
+  - "enterprise"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/salesforce.com.ico"
+markdown: "## Overview\n\nPardot, which Salesforce now sells as Marketing Cloud Account Engagement, automates business-to-business marketing, helping marketing and sales teams work in step, with Einstein AI insights.\n\n## Links\n\n- Website: <https://www.salesforce.com/marketing/b2b-automation/?redirect=pardot.com>\n\nListed under Marketing Content & Plans, CRM.\n"
+updated_at: "2026-12-07 19:52"

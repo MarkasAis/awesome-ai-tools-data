@@ -1,0 +1,13 @@
+name: "Aviator"
+description: "Aviator is for engineering teams drowning in AI-written code: it adds shared context, quicker reviews, deterministic verification and automated merging through to deployment."
+source_url: "https://aviator.co/"
+featured: false
+category:
+  - "code-review"
+  - "devops-cloud"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/aviator.co.ico"
+markdown: "## Overview\n\nAviator is for engineering teams drowning in AI-written code: it adds shared context, quicker reviews, deterministic verification and automated merging through to deployment.\n\n## Links\n\n- Website: <https://aviator.co/>\n\nListed under Code Review, DevOps & Cloud, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

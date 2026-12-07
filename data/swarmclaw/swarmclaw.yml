@@ -1,0 +1,16 @@
+name: "SwarmClaw"
+description: "A self-hosted runtime for multi-agent swarms with persistent memory, schedules, MCP tools and more than 23 model providers, as a desktop app, CLI or Docker."
+source_url: "https://github.com/swarmclawai/swarmclaw"
+featured: false
+category:
+  - "agent-builders"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "desktop-app"
+  - "cli"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA self-hosted runtime for multi-agent swarms with persistent memory, schedules, MCP tools and more than 23 model providers, as a desktop app, CLI or Docker.\n\n## Links\n\n- Repository: <https://github.com/swarmclawai/swarmclaw>\n\nLicense: MIT.\n\nListed under Agent Builders & Frameworks, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

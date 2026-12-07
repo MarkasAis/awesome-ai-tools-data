@@ -1,0 +1,13 @@
+name: "ApeRAG"
+description: "ApeRAG is a GraphRAG system that indexes documents and multimodal content, pulls relevant context for a question and makes that retrieval available to agents over MCP."
+source_url: "https://github.com/apecloud/ApeRAG"
+featured: false
+category:
+  - "knowledge-management"
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nApeRAG is a GraphRAG system that indexes documents and multimodal content, pulls relevant context for a question and makes that retrieval available to agents over MCP.\n\n## Links\n\n- Repository: <https://github.com/apecloud/ApeRAG>\n\nLicense: Apache-2.0.\n\nListed under Knowledge Bases, Vector Databases & Search.\n"
+updated_at: "2026-12-07 19:52"

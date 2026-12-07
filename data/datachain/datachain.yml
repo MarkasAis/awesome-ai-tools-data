@@ -1,0 +1,14 @@
+name: "DataChain"
+description: "DataChain comes from the team behind Iterative and helps teams prepare, enrich and track versions of AI datasets, plus experiments and model versions."
+source_url: "https://www.datachain.ai/"
+featured: false
+category:
+  - "ml-platforms"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/datachain.ai.ico"
+markdown: "## Overview\n\nDataChain comes from the team behind Iterative and helps teams prepare, enrich and track versions of AI datasets, plus experiments and model versions.\n\n## Links\n\n- Website: <https://www.datachain.ai/>\n\nListed under ML Platforms & Training, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

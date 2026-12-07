@@ -1,0 +1,11 @@
+name: "Namify"
+description: "Namify uses AI to suggest and search for domain names for a new brand, and lets you register the one you pick."
+source_url: "https://namify.tech/"
+featured: false
+category:
+  - "naming-domains"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/namify.tech.ico"
+markdown: "## Overview\n\nNamify uses AI to suggest and search for domain names for a new brand, and lets you register the one you pick.\n\n## Links\n\n- Website: <https://namify.tech/>\n\nListed under Naming & Domains.\n"
+updated_at: "2026-12-07 19:52"

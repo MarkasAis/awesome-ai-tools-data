@@ -1,0 +1,14 @@
+name: "OpenMontage"
+description: "OpenMontage is an open-source system that lets an AI coding assistant act as a video production studio, with a dozen production pipelines and over 100 tools."
+source_url: "https://github.com/OpenMontageInc/OpenMontage"
+featured: false
+category:
+  - "video-generators"
+  - "video-editors"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpenMontage is an open-source system that lets an AI coding assistant act as a video production studio, with a dozen production pipelines and over 100 tools.\n\n## Links\n\n- Repository: <https://github.com/OpenMontageInc/OpenMontage>\n\nLicense: AGPL-3.0.\n\nListed under AI Video Generators, AI Video Editors, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

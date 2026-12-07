@@ -1,0 +1,12 @@
+name: "Deployer AI Risk Register (DARR)"
+description: "DARR consolidates canonical AI risks for organizations that deploy AI systems, crosswalked to ISO/IEC 42001, the EU AI Act, and MITRE ATLAS."
+source_url: "https://www.airiskdeployer.org/"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/airiskdeployer.org.ico"
+markdown: "## Overview\r\n\r\nDARR consolidates canonical AI risks for organizations that deploy AI systems, crosswalked to ISO/IEC 42001, the EU AI Act, and MITRE ATLAS.\r\n\r\n## Features\r\n\r\n- Canonical AI risks for deployers\r\n- Crosswalk to ISO/IEC 42001\r\n- Crosswalk to EU AI Act\r\n- Crosswalk to MITRE ATLAS\r\n- Open data (CC BY 4.0)\r\n\r\n## License\r\n\r\nCC BY 4.0\r\n\r\n## Repository\r\n\r\nhttps://github.com/Myr-Aya/darr-deployer-ai-risk-register\n"
+updated_at: "2026-12-07 19:52"

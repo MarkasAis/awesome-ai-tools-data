@@ -1,0 +1,17 @@
+name: "VoiceStudio"
+description: "VoiceStudio is a free open-source app for cloning and designing voices and dubbing video into as many as 646 languages, all running on your computer with no account."
+source_url: "https://voicestudio.sh/"
+featured: false
+category:
+  - "voice-cloning"
+  - "video-translation-dubbing"
+  - "text-to-speech"
+tags:
+  - "open-source"
+  - "local"
+  - "multilingual"
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/voicestudio.sh.ico"
+markdown: "## Overview\n\nVoiceStudio is a free open-source app for cloning and designing voices and dubbing video into as many as 646 languages, all running on your computer with no account.\n\n## Links\n\n- Website: <https://voicestudio.sh/>\n\nListed under Voice Cloning, Video Translation & Dubbing, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

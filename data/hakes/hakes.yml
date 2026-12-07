@@ -1,0 +1,11 @@
+name: "HAKES"
+description: "HAKES is a system designed for efficient data search using embedding vectors at scale, making it a relevant solution for vector database applications."
+source_url: "https://www.comp.nus.edu.sg/~dbsystem/hakes"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/comp.nus.edu.sg.ico"
+markdown: "#HAKES\r\n\r\nHAKES is a system designed for efficient data search using embedding vectors at scale, making it a relevant solution for vector database applications.\r\n\r\n[https://www.comp.nus.edu.sg/~dbsystem/hakes](https://www.comp.nus.edu.sg/~dbsystem/hakes)\n"
+updated_at: "2026-12-07 19:52"

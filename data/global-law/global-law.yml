@@ -1,0 +1,13 @@
+name: "Global law"
+description: "Global law lets agents search legislation by country and date, compare versions of a provision and verify citations through an MCP server."
+source_url: "https://github.com/lexifina/global-law"
+featured: false
+category:
+  - "legal"
+  - "research-tools"
+tags:
+  - "open-source"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGlobal law lets agents search legislation by country and date, compare versions of a provision and verify citations through an MCP server.\n\n## Links\n\n- Repository: <https://github.com/lexifina/global-law>\n\nListed under Legal & Contracts, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

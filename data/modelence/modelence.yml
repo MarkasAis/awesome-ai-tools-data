@@ -1,0 +1,14 @@
+name: "Modelence"
+description: "Modelence takes apps built with tools such as Claude Code or Cursor and deploys them to a production AWS cloud, configuring the database, scaling and monitoring on the first deploy."
+source_url: "https://modelence.com/"
+featured: false
+category:
+  - "devops-cloud"
+  - "app-builders"
+  - "developer-tools"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/modelence.com.ico"
+markdown: "## Overview\n\nModelence takes apps built with tools such as Claude Code or Cursor and deploys them to a production AWS cloud, configuring the database, scaling and monitoring on the first deploy.\n\n## Links\n\n- Website: <https://modelence.com/>\n\nListed under DevOps & Cloud, AI App Builders, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

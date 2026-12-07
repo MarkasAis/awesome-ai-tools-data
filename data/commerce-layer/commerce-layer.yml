@@ -1,0 +1,13 @@
+name: "Commerce Layer"
+description: "Composable commerce API that can build, place, and manage orders from any front end. The developer plan allows 100 orders per month and up to 1,000 SKUs for free."
+source_url: "https://commercelayer.io/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/commercelayer.io.ico"
+markdown: "## Overview\r\n\r\nCommerce Layer is a composable commerce API.\r\n\r\n## Features\r\n\r\n- Build, place, and manage orders from any front end\r\n- Developer plan: 100 orders per month and up to 1,000 SKUs for free\r\n\r\n## Pricing\r\n\r\nDeveloper plan allows 100 orders per month and up to 1,000 SKUs for free.\n"
+updated_at: "2026-12-07 19:52"

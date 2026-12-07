@@ -1,0 +1,11 @@
+name: "AI Valley"
+description: "AI Valley curates daily lists of new AI tools and prompts, with over 1,700 tools and 400 prompts chosen by AI experts."
+source_url: "https://aivalley.ai/"
+featured: false
+category:
+  - "prompt-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/aivalley.ai.ico"
+markdown: "## Overview\n\nAI Valley curates daily lists of new AI tools and prompts, with over 1,700 tools and 400 prompts chosen by AI experts.\n\n## Links\n\n- Website: <https://aivalley.ai/>\n\nListed under Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

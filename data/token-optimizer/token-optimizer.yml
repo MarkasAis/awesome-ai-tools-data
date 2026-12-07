@@ -1,0 +1,14 @@
+name: "token-optimizer"
+description: "token-optimizer helps AI coding agents waste fewer tokens by finding hidden token sinks, keeping context intact through compaction and limiting quality decay, via plugins for OpenClaw, OpenCode, Codex and Claude Code."
+source_url: "https://github.com/alexgreensh/token-optimizer"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ntoken-optimizer helps AI coding agents waste fewer tokens by finding hidden token sinks, keeping context intact through compaction and limiting quality decay, via plugins for OpenClaw, OpenCode, Codex and Claude Code.\n\n## Links\n\n- Repository: <https://github.com/alexgreensh/token-optimizer>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

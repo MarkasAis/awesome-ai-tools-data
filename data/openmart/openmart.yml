@@ -1,0 +1,13 @@
+name: "Openmart"
+description: "Openmart is a database of small local companies that sales teams can filter by trade and place, showing profiles, websites, contacts, ratings and market insight."
+source_url: "https://openmart.com/"
+featured: false
+category:
+  - "lead-generation"
+  - "sales-assistants"
+  - "crm"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/openmart.com.ico"
+markdown: "## Overview\n\nOpenmart is a database of small local companies that sales teams can filter by trade and place, showing profiles, websites, contacts, ratings and market insight.\n\n## Links\n\n- Website: <https://openmart.com/>\n\nListed under Lead Generation, Sales Assistants, CRM.\n"
+updated_at: "2026-12-07 19:52"

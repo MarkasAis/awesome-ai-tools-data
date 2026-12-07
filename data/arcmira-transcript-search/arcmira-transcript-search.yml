@@ -1,0 +1,13 @@
+name: "Arcmira Transcript Search"
+description: "An MCP server that lets your AI search YouTube transcripts and pull exact passages with timestamps and speaker context where available."
+source_url: "https://github.com/arcmira/mcp"
+featured: false
+category:
+  - "youtube-tools"
+  - "transcription"
+tags:
+  - "open-source"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAn MCP server that lets your AI search YouTube transcripts and pull exact passages with timestamps and speaker context where available.\n\n## Links\n\n- Repository: <https://github.com/arcmira/mcp>\n\nLicense: Apache-2.0.\n\nListed under YouTube Tools, Transcription.\n"
+updated_at: "2026-12-07 19:52"

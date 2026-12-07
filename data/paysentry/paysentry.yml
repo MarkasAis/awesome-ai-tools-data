@@ -1,0 +1,12 @@
+name: "PaySentry"
+description: "Control plane for AI agent payments. Spending limits, circuit"
+source_url: "https://github.com/mkmkkkkk/paysentry"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nPaySentry is a control plane for AI agent payments.\r\n\r\n## Features\r\n\r\n- Spending limits\r\n- Circuit breakers\r\n- Anomaly detection\r\n- Audit trails for x402 integrations\r\n\r\n## License\r\n\r\nOpen source.\r\n\r\n## Pricing\r\n\r\nOpen source, free to use. npm package: @paysentry/x402.\n"
+updated_at: "2026-12-07 19:52"

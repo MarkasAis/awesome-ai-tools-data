@@ -1,0 +1,11 @@
+name: "Scripod"
+description: "Scripod is a podcast and knowledge site publishing episodes about artificial intelligence, product building and new business ideas."
+source_url: "https://scripod.com/"
+featured: false
+category:
+  - "podcast-tools"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/scripod.com.ico"
+markdown: "## Overview\n\nScripod is a podcast and knowledge site publishing episodes about artificial intelligence, product building and new business ideas.\n\n## Links\n\n- Website: <https://scripod.com/>\n\nListed under Podcast Tools.\n"
+updated_at: "2026-12-07 19:52"

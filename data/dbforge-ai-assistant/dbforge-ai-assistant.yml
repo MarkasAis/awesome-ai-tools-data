@@ -1,0 +1,12 @@
+name: "dbForge AI Assistant"
+description: "dbForge AI Assistant helps SQL professionals write, optimize and fix queries by generating SQL from plain requests inside Devart's database tools."
+source_url: "https://www.devart.com/dbforge/ai-assistant"
+featured: false
+category:
+  - "sql-database"
+  - "code-assistants"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/devart.com.ico"
+markdown: "## Overview\n\ndbForge AI Assistant helps SQL professionals write, optimize and fix queries by generating SQL from plain requests inside Devart's database tools.\n\n## Links\n\n- Website: <https://www.devart.com/dbforge/ai-assistant>\n\nListed under SQL & Database Assistants, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

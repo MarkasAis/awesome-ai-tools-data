@@ -1,0 +1,15 @@
+name: "巧文书"
+description: "Qiaowenshu is an enterprise system for bid teams that interprets tender documents, builds scoring outlines, writes and reviews proposals, draws on a company knowledge base and supports private deployment."
+source_url: "https://qiaowenshu.cn/"
+featured: false
+category:
+  - "document-assistants"
+  - "report-writing"
+  - "legal"
+tags:
+  - "enterprise"
+  - "self-hosted"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/qiaowenshu.cn.ico"
+markdown: "## Overview\n\nQiaowenshu is an enterprise system for bid teams that interprets tender documents, builds scoring outlines, writes and reviews proposals, draws on a company knowledge base and supports private deployment.\n\n## Links\n\n- Website: <https://qiaowenshu.cn/>\n\nListed under Document Assistants, Report Writing, Legal & Contracts.\n"
+updated_at: "2026-12-07 19:52"

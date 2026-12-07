@@ -1,0 +1,17 @@
+name: "MemoAI"
+description: "MemoAI converts audio and video files into text, subtitles and translated notes, and works offline in many languages with processing done on your own machine."
+source_url: "https://memo.ac/"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+  - "captions-subtitles"
+tags:
+  - "local"
+  - "privacy-focused"
+  - "multilingual"
+  - "desktop-app"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/memo.ac.ico"
+markdown: "## Overview\n\nMemoAI converts audio and video files into text, subtitles and translated notes, and works offline in many languages with processing done on your own machine.\n\n## Links\n\n- Website: <https://memo.ac/>\n\nListed under Transcription, Speech to Text, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

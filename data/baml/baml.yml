@@ -1,0 +1,13 @@
+name: "BAML"
+description: "BAML is a programming language built for agents, designed for writing LLM functions with types, structured results and streaming."
+source_url: "https://github.com/BoundaryML/baml"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nBAML is a programming language built for agents, designed for writing LLM functions with types, structured results and streaming.\n\n## Links\n\n- Repository: <https://github.com/BoundaryML/baml>\n\nLicense: Apache-2.0.\n\nListed under Developer Tools, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "faiss-quickeradc"
+description: "faiss-quickeradc is an optimized Faiss variant with faster ADC quantization for CUDA GPU vector search, aimed at real-time, high-throughput workloads on NVIDIA hardware."
+source_url: "https://github.com/technicolor-research/faiss-quickeradc"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# faiss-quickeradc\r\n\r\n## Overview\r\nfaiss-quickeradc extends FAISS with Quicker ADC for accelerated product-quantization ANN search on GPUs via CUDA.\r\n\r\n## Features\r\n- CUDA-accelerated distance computations using SIMD shuffle instructions\r\n- Faster encoding/decoding for PQ indices\r\n- Integration with FAISS GPU stack\r\n- C/C++/Python APIs\r\n\r\n## Use Cases\r\n- Real-time AI recommendations\r\n- CV inference pipelines\r\n- High-throughput similarity search in GPU clusters\r\n\r\n## Comparisons\r\n- Significantly faster ADC than CPU Faiss\r\n- GPU acceleration provides 10-100x speedup over CPU Faiss baselines\r\n- Better throughput than standard GPU Faiss PQ\r\n\r\n## Pricing\r\nFree open-source (check repo license).\n"
+updated_at: "2026-12-07 19:52"

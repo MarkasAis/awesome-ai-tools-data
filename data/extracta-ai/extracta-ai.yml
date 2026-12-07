@@ -1,0 +1,13 @@
+name: "Extracta.ai"
+description: "Extracta LABS pulls structured data out of documents and images with AI, and offers customizable APIs for automating the extraction."
+source_url: "https://extracta.ai/"
+featured: false
+category:
+  - "document-extraction"
+  - "ocr"
+tags:
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/extracta.ai.ico"
+markdown: "## Overview\n\nExtracta LABS pulls structured data out of documents and images with AI, and offers customizable APIs for automating the extraction.\n\n## Links\n\n- Website: <https://extracta.ai/>\n\nListed under Document Extraction, OCR.\n"
+updated_at: "2026-12-07 19:52"

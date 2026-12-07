@@ -1,0 +1,13 @@
+name: "FormX.ai"
+description: "FormX.ai automatically pulls data out of forms and business documents, removing manual entry and cutting human mistakes in document workflows."
+source_url: "https://formx.ai/"
+featured: false
+category:
+  - "document-extraction"
+  - "ocr"
+tags:
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/formx.ai.ico"
+markdown: "## Overview\n\nFormX.ai automatically pulls data out of forms and business documents, removing manual entry and cutting human mistakes in document workflows.\n\n## Links\n\n- Website: <https://formx.ai/>\n\nListed under Document Extraction, OCR.\n"
+updated_at: "2026-12-07 19:52"

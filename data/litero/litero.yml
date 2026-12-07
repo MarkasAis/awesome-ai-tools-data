@@ -1,0 +1,12 @@
+name: "Litero"
+description: "Litero is a source-grounded writing partner for students and teachers, covering research, drafting and citation in one place."
+source_url: "https://litero.ai/"
+featured: false
+category:
+  - "academic-writing"
+  - "research-tools"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/litero.ai.ico"
+markdown: "## Overview\n\nLitero is a source-grounded writing partner for students and teachers, covering research, drafting and citation in one place.\n\n## Links\n\n- Website: <https://litero.ai/>\n\nListed under Essay & Academic Writing, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

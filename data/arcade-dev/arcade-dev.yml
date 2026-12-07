@@ -1,0 +1,16 @@
+name: "Arcade.dev"
+description: "MCP gateway for companies that lets agents act for users through authorized tool calls, with run-time policies, OAuth integrations and an option for air-gapped deployment."
+source_url: "https://arcade.dev/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "agent-builders"
+  - "developer-tools"
+tags:
+  - "enterprise"
+  - "api"
+  - "free-trial"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/arcade.dev.ico"
+markdown: "## Overview\n\nMCP gateway for companies that lets agents act for users through authorized tool calls, with run-time policies, OAuth integrations and an option for air-gapped deployment.\n\n## Links\n\n- Website: <https://arcade.dev/>\n\nListed under Agent Infrastructure, Agent Builders & Frameworks, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

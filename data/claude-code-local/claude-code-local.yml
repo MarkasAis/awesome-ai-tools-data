@@ -1,0 +1,15 @@
+name: "Claude Code Local"
+description: "Claude Code Local lets you keep using the Claude Code CLI when your usage limit runs out, by pointing it at models on your own machine (Gemma, Qwen, Llama) through an Apple Silicon MLX server, or llama.cpp elsewhere."
+source_url: "https://github.com/nicedreamzapp/claude-code-local"
+featured: false
+category:
+  - "local-ai"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "local"
+  - "cli"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nClaude Code Local lets you keep using the Claude Code CLI when your usage limit runs out, by pointing it at models on your own machine (Gemma, Qwen, Llama) through an Apple Silicon MLX server, or llama.cpp elsewhere.\n\n## Links\n\n- Repository: <https://github.com/nicedreamzapp/claude-code-local>\n\nLicense: MIT.\n\nListed under Local AI, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

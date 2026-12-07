@@ -1,0 +1,14 @@
+name: "Coze"
+description: "Coze is ByteDance's agent platform for building chatbots and AI agents with plugins and workflows, and offers an office suite with AI writing, slide generation, web development and design."
+source_url: "https://www.coze.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "chatbot-builders"
+  - "productivity-tools"
+tags:
+  - "plugin"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/coze.com.ico"
+markdown: "## Overview\n\nCoze is ByteDance's agent platform for building chatbots and AI agents with plugins and workflows, and offers an office suite with AI writing, slide generation, web development and design.\n\n## Links\n\n- Website: <https://www.coze.com/>\n\nListed under Agent Builders & Frameworks, Chatbot Builders, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

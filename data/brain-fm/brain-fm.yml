@@ -1,0 +1,13 @@
+name: "Brain.fm"
+description: "Brain.fm plays functional music designed with neuroscience to help people concentrate, relax and sleep."
+source_url: "https://brain.fm/"
+featured: false
+category:
+  - "music-generators"
+  - "productivity-tools"
+  - "mental-health"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/brain.fm.ico"
+markdown: "## Overview\n\nBrain.fm plays functional music designed with neuroscience to help people concentrate, relax and sleep.\n\n## Links\n\n- Website: <https://brain.fm/>\n\nListed under Music Generators, Productivity Tools, Mental Health & Wellbeing.\n"
+updated_at: "2026-12-07 19:52"

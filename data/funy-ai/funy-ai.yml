@@ -1,0 +1,14 @@
+name: "Funy AI"
+description: "Funy AI offers free, no-signup tools for AI video and image creation, effects, face swap, background removal and photo enhancement."
+source_url: "https://funy.ai/"
+featured: false
+category:
+  - "art-generators"
+  - "video-generators"
+  - "photo-editors"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/funy.ai.ico"
+markdown: "## Overview\n\nFuny AI offers free, no-signup tools for AI video and image creation, effects, face swap, background removal and photo enhancement.\n\n## Links\n\n- Website: <https://funy.ai/>\n\nListed under AI Art Generators, AI Video Generators, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

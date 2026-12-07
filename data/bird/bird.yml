@@ -1,0 +1,14 @@
+name: "Bird"
+description: "Bird gives developers a REST API, SDKs, a CLI and an MCP server to send transactional alerts, run campaigns and manage two-way replies over email, SMS, WhatsApp and voice."
+source_url: "https://bird.com/"
+featured: false
+category:
+  - "customer-support"
+  - "ai-chatbots"
+tags:
+  - "api"
+  - "cli"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/bird.com.ico"
+markdown: "## Overview\n\nBird gives developers a REST API, SDKs, a CLI and an MCP server to send transactional alerts, run campaigns and manage two-way replies over email, SMS, WhatsApp and voice.\n\n## Links\n\n- Website: <https://bird.com/>\n\nListed under Customer Support, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

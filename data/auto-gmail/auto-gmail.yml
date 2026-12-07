@@ -1,0 +1,14 @@
+name: "Auto Gmail"
+description: "Auto Gmail is a Chrome extension using OpenAI's ChatGPT to write replies to your emails right inside Gmail."
+source_url: "https://autogmail.com/"
+featured: false
+category:
+  - "email-assistants"
+  - "writing-assistants"
+tags:
+  - "browser-extension"
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/autogmail.com.ico"
+markdown: "## Overview\n\nAuto Gmail is a Chrome extension using OpenAI's ChatGPT to write replies to your emails right inside Gmail.\n\n## Links\n\n- Website: <https://autogmail.com/>\n\nListed under Email Assistants, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

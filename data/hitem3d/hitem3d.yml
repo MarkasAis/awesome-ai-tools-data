@@ -1,0 +1,12 @@
+name: "HiTem3D"
+description: "HiTem3D generates detailed 3D models from images within seconds, giving game makers and designers assets they can use in real projects."
+source_url: "https://hitem3d.ai/"
+featured: false
+category:
+  - "3d-generators"
+  - "games-game-dev"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/hitem3d.ai.ico"
+markdown: "## Overview\n\nHiTem3D generates detailed 3D models from images within seconds, giving game makers and designers assets they can use in real projects.\n\n## Links\n\n- Website: <https://hitem3d.ai/>\n\nListed under 3D Model Generators, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

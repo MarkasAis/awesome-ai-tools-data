@@ -1,0 +1,12 @@
+name: "Canny"
+description: "Canny collects customer feedback, uses AI to analyze and rank it, and shows product teams which requests to build next."
+source_url: "https://canny.io/"
+featured: false
+category:
+  - "customer-support"
+  - "project-management"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/canny.io.ico"
+markdown: "## Overview\n\nCanny collects customer feedback, uses AI to analyze and rank it, and shows product teams which requests to build next.\n\n## Links\n\n- Website: <https://canny.io/>\n\nListed under Customer Support, Project Management.\n"
+updated_at: "2026-12-07 19:52"

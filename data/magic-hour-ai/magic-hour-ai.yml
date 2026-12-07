@@ -1,0 +1,15 @@
+name: "Magic Hour AI"
+description: "Magic Hour offers AI tools for swapping faces, syncing lips, talking photos, and generating images and video, with credit packs and an API to many models."
+source_url: "https://magichour.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "image-to-video"
+  - "lip-sync"
+tags:
+  - "api"
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/magichour.ai.ico"
+markdown: "## Overview\n\nMagic Hour offers AI tools for swapping faces, syncing lips, talking photos, and generating images and video, with credit packs and an API to many models.\n\n## Links\n\n- Website: <https://magichour.ai/>\n\nListed under AI Video Generators, Image to Video, Lip Sync.\n"
+updated_at: "2026-12-07 19:52"

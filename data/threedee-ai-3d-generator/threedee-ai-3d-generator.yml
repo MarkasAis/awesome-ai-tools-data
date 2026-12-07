@@ -1,0 +1,11 @@
+name: "ThreeDee AI 3D Generator"
+description: "ThreeDee Nova builds a downloadable 3D model from a single photo or a written prompt, for creative and production work."
+source_url: "https://www.threedee.design/products/ai-3d-generator"
+featured: false
+category:
+  - "3d-generators"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/threedee.design.ico"
+markdown: "## Overview\n\nThreeDee Nova builds a downloadable 3D model from a single photo or a written prompt, for creative and production work.\n\n## Links\n\n- Website: <https://www.threedee.design/products/ai-3d-generator>\n\nListed under 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

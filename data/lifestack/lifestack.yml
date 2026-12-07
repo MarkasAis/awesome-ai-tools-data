@@ -1,0 +1,13 @@
+name: "Lifestack"
+description: "Lifestack is a planner app for people with ADHD that arranges your schedule around your energy levels, combining health insights with task planning."
+source_url: "https://lifestack.ai/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "productivity-tools"
+tags:
+  - "mobile-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/lifestack.ai.ico"
+markdown: "## Overview\n\nLifestack is a planner app for people with ADHD that arranges your schedule around your energy levels, combining health insights with task planning.\n\n## Links\n\n- Website: <https://lifestack.ai/>\n\nListed under Calendar & Scheduling, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

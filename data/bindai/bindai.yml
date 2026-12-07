@@ -1,0 +1,12 @@
+name: "BindAI"
+description: "With BindAI you assemble AI applications in Python from reusable building blocks for model providers, retrieval over knowledge, memory, tools and agent workflows."
+source_url: "https://github.com/BindBrain/BindAI"
+featured: false
+category:
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nWith BindAI you assemble AI applications in Python from reusable building blocks for model providers, retrieval over knowledge, memory, tools and agent workflows.\n\n## Links\n\n- Repository: <https://github.com/BindBrain/BindAI>\n\nLicense: MIT.\n\nListed under Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

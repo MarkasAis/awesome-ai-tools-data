@@ -1,0 +1,14 @@
+name: "Nerve"
+description: "Nerve is an enterprise AI platform acting as a chief of staff for each employee, helping them identify, rank and carry out the work that matters most."
+source_url: "https://usenerve.com/"
+featured: false
+category:
+  - "productivity-tools"
+  - "workflow-automation"
+  - "personal-assistants"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/usenerve.com.ico"
+markdown: "## Overview\n\nNerve is an enterprise AI platform acting as a chief of staff for each employee, helping them identify, rank and carry out the work that matters most.\n\n## Links\n\n- Website: <https://usenerve.com/>\n\nListed under Productivity Tools, Workflow Automation, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Dream by WOMBO"
+description: "Dream by WOMBO is an app that creates images and short cinematic clips from written prompts, offering over 100 art styles."
+source_url: "https://dream.ai/"
+featured: false
+category:
+  - "art-generators"
+  - "text-to-video"
+tags:
+  - "mobile-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/dream.ai.ico"
+markdown: "## Overview\n\nDream by WOMBO is an app that creates images and short cinematic clips from written prompts, offering over 100 art styles.\n\n## Links\n\n- Website: <https://dream.ai/>\n\nListed under AI Art Generators, Text to Video.\n"
+updated_at: "2026-12-07 19:52"

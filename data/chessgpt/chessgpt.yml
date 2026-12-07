@@ -1,0 +1,12 @@
+name: "ChessGPT"
+description: "ChessGPT connects ChatGPT to a chessboard in the browser so you can play a full game against it. The author says careful prompting makes it a strong opponent."
+source_url: "https://chessgpt.ai/"
+featured: false
+category:
+  - "games-game-dev"
+  - "coaching"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/chessgpt.ai.ico"
+markdown: "## Overview\n\nChessGPT connects ChatGPT to a chessboard in the browser so you can play a full game against it. The author says careful prompting makes it a strong opponent.\n\n## Links\n\n- Website: <https://chessgpt.ai/>\n\nListed under Games & Game Development, Coaching.\n"
+updated_at: "2026-12-07 19:52"

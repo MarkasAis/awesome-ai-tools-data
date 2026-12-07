@@ -1,0 +1,13 @@
+name: "AIDetector"
+description: "AIDetector tests text for signs it came from models like ChatGPT, GPT-4, Claude or Gemini, with no word cap and no charge, and includes a humanizing option."
+source_url: "https://aidetector.com/"
+featured: false
+category:
+  - "ai-detectors"
+  - "ai-humanizers"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/aidetector.com.ico"
+markdown: "## Overview\n\nAIDetector tests text for signs it came from models like ChatGPT, GPT-4, Claude or Gemini, with no word cap and no charge, and includes a humanizing option.\n\n## Links\n\n- Website: <https://aidetector.com/>\n\nListed under AI Content Detectors, AI Humanizers.\n"
+updated_at: "2026-12-07 19:52"

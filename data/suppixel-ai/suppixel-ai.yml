@@ -1,0 +1,12 @@
+name: "SupPixel AI"
+description: "SupPixel upscales and sharpens images, producing higher-resolution, clearer and more detailed versions of low-quality pictures."
+source_url: "https://suppixel.ai/"
+featured: false
+category:
+  - "image-enhancers"
+  - "photo-restoration"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/suppixel.ai.ico"
+markdown: "## Overview\n\nSupPixel upscales and sharpens images, producing higher-resolution, clearer and more detailed versions of low-quality pictures.\n\n## Links\n\n- Website: <https://suppixel.ai/>\n\nListed under Image Upscalers & Enhancers, Photo Restoration.\n"
+updated_at: "2026-12-07 19:52"

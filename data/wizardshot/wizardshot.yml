@@ -1,0 +1,12 @@
+name: "Wizardshot"
+description: "Wizardshot watches your recorded actions on screen and writes step-by-step tutorials from them, making it quick to share a process with others."
+source_url: "https://wizardshot.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "screen-recording"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/wizardshot.com.ico"
+markdown: "## Overview\n\nWizardshot watches your recorded actions on screen and writes step-by-step tutorials from them, making it quick to share a process with others.\n\n## Links\n\n- Website: <https://wizardshot.com/>\n\nListed under Courses & Tutorials, Screen & Video Recording.\n"
+updated_at: "2026-12-07 19:52"

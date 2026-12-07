@@ -1,0 +1,13 @@
+name: "Document360"
+description: "Document360 is knowledge base software where teams write and publish help documentation, and readers find answers through AI-assisted search."
+source_url: "https://document360.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "customer-support"
+  - "ai-search-engines"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/document360.com.ico"
+markdown: "## Overview\n\nDocument360 is knowledge base software where teams write and publish help documentation, and readers find answers through AI-assisted search.\n\n## Links\n\n- Website: <https://document360.com/>\n\nListed under Knowledge Bases, Customer Support, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

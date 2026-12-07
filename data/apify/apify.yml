@@ -1,0 +1,14 @@
+name: "Apify"
+description: "Apify is a cloud platform for web scraping, data extraction, and automation actors. It provides APIs to crawl websites and feed structured data to LLMs and agents. Freemium with paid compute usage."
+source_url: "https://apify.com/"
+featured: false
+category:
+  - "web-scraping"
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/apify.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://apify.com/>\n"
+updated_at: "2026-12-07 19:52"

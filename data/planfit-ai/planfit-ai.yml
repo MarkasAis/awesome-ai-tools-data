@@ -1,0 +1,14 @@
+name: "Planfit AI"
+description: "Planfit is a personal trainer app for gym beginners with free personalized workout plans, video exercise guides and progress tracking."
+source_url: "https://planfit.ai/"
+featured: false
+category:
+  - "sports-fitness"
+  - "coaching"
+tags:
+  - "mobile-app"
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/planfit.ai.ico"
+markdown: "## Overview\n\nPlanfit is a personal trainer app for gym beginners with free personalized workout plans, video exercise guides and progress tracking.\n\n## Links\n\n- Website: <https://planfit.ai/>\n\nListed under Sports & Fitness, Coaching.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Rex Fit"
+description: "Re.fit makes the DROP, a wearable that tracks food and calories using computer vision and AI, plus an API so fitness apps can add the same nutrition tracking."
+source_url: "https://rex.fit/"
+featured: false
+category:
+  - "sports-fitness"
+  - "health-medicine"
+tags:
+  - "api"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/rex.fit.ico"
+markdown: "## Overview\n\nRe.fit makes the DROP, a wearable that tracks food and calories using computer vision and AI, plus an API so fitness apps can add the same nutrition tracking.\n\n## Links\n\n- Website: <https://rex.fit/>\n\nListed under Sports & Fitness, Health & Medicine.\n"
+updated_at: "2026-12-07 19:52"

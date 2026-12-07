@@ -1,0 +1,13 @@
+name: "Zendesk AI Agents"
+description: "Zendesk AI Agents are generative AI bots built into the Zendesk Suite, designed to automate customer interactions and assist agents within the Zendesk help desk environment."
+source_url: "https://www.zendesk.de/"
+featured: false
+category:
+  - "customer-support"
+tags:
+  - "enterprise"
+  - "api"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/zendesk.de.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://www.zendesk.com/>\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "invisible-playwright"
+description: "A Python drop-in for Playwright's Firefox that hides automation from bot detection with a patched browser, for scraping and browser automation."
+source_url: "https://github.com/oss-invisible/playwright"
+featured: false
+category:
+  - "web-scraping"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA Python drop-in for Playwright's Firefox that hides automation from bot detection with a patched browser, for scraping and browser automation.\n\n## Links\n\n- Repository: <https://github.com/oss-invisible/playwright>\n\nLicense: MIT.\n\nListed under Web Scraping & Data Extraction, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

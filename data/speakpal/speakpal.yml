@@ -1,0 +1,13 @@
+name: "SpeakPal"
+description: "SpeakPal is a language learning platform where you practice by chatting with an AI tutor, available for more than 30 languages."
+source_url: "https://speakpal.ai/"
+featured: false
+category:
+  - "language-learning"
+  - "voice-assistants"
+tags:
+  - "multilingual"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/speakpal.ai.ico"
+markdown: "## Overview\n\nSpeakPal is a language learning platform where you practice by chatting with an AI tutor, available for more than 30 languages.\n\n## Links\n\n- Website: <https://speakpal.ai/>\n\nListed under Language Learning, Voice Assistants & Voice Agents.\n"
+updated_at: "2026-12-07 19:52"

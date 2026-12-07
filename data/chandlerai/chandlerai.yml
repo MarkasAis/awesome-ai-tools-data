@@ -1,0 +1,13 @@
+name: "ChandlerAi"
+description: "ChandlerAi is a personal AI helper with GPT-4 chat, image creation, PDF reading and similar features."
+source_url: "https://chandler.bet/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "image-generators"
+  - "document-assistants"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/chandler.bet.ico"
+markdown: "## Overview\n\nChandlerAi is a personal AI helper with GPT-4 chat, image creation, PDF reading and similar features.\n\n## Links\n\n- Website: <https://chandler.bet/>\n\nListed under AI Chatbots, AI Image Generators, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

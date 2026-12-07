@@ -1,0 +1,11 @@
+name: "Akamas"
+description: "AI-driven performance optimization and tuning."
+source_url: "https://akamas.io/"
+featured: false
+category:
+  - "testing-qa"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/akamas.io.ico"
+markdown: "# Akamas\r\n\r\n## Overview\r\n\r\nAkamas is an AI-driven performance optimization and tuning platform.\r\n\r\n## Features\r\n\r\n- Performance optimization\r\n- AI-driven\r\n- Tuning\r\n\r\n## Pricing\r\n\r\nCommercial (paid).\n"
+updated_at: "2026-12-07 19:52"

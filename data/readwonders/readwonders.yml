@@ -1,0 +1,12 @@
+name: "ReadWonders"
+description: "ReadWonders is a workspace for literature reviews that searches more than 320 million scholarly works, drawing on OpenAlex and Semantic Scholar, and helps you organize and cite them."
+source_url: "https://readwonders.com/"
+featured: false
+category:
+  - "research-tools"
+tags:
+  - "free-trial"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/readwonders.com.ico"
+markdown: "## Overview\n\nReadWonders is a workspace for literature reviews that searches more than 320 million scholarly works, drawing on OpenAlex and Semantic Scholar, and helps you organize and cite them.\n\n## Links\n\n- Website: <https://readwonders.com/>\n\nListed under Research Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "GuardLink"
+description: "GuardLink is an open-source tool that keeps a project's threat model inside code comments as security annotations; CI checks and compares them, SARIF export is supported and AI coding agents keep them current."
+source_url: "https://github.com/Bugb-Technologies/guardlink"
+featured: false
+category:
+  - "ai-security"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGuardLink is an open-source tool that keeps a project's threat model inside code comments as security annotations; CI checks and compares them, SARIF export is supported and AI coding agents keep them current.\n\n## Links\n\n- Repository: <https://github.com/Bugb-Technologies/guardlink>\n\nLicense: MIT.\n\nListed under AI Security, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

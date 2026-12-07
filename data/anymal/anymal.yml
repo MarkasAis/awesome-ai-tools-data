@@ -1,0 +1,11 @@
+name: "ANYmal"
+description: "ANYmal is a four-legged robot from ANYbotics that walks through plants such as oil, gas and mining sites to carry out routine industrial inspections."
+source_url: "https://www.anybotics.com/anymal"
+featured: false
+category:
+  - "ai-devices-robots"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/anybotics.com.ico"
+markdown: "## Overview\n\nANYmal is a four-legged robot from ANYbotics that walks through plants such as oil, gas and mining sites to carry out routine industrial inspections.\n\n## Links\n\n- Website: <https://www.anybotics.com/anymal>\n\nListed under AI Devices & Robots.\n"
+updated_at: "2026-12-07 19:52"

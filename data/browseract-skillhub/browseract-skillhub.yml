@@ -1,0 +1,11 @@
+name: "BrowserAct SkillHub"
+description: "BrowserAct SkillHub helps you find and install AI agent skills from a catalog of more than 100,000, compare their security audits, and copy the install command."
+source_url: "https://skills.browseract.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/skills.browseract.com.ico"
+markdown: "## Overview\n\nBrowserAct SkillHub helps you find and install AI agent skills from a catalog of more than 100,000, compare their security audits, and copy the install command.\n\n## Links\n\n- Website: <https://skills.browseract.com/>\n\nListed under Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

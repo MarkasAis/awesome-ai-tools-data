@@ -1,0 +1,14 @@
+name: "Viso Suite"
+description: "A computer vision platform for building vision agents and running analytics on live camera feeds, from a quick free-to-start builder to enterprise-scale deployments."
+source_url: "https://viso.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "agent-builders"
+tags:
+  - "free-plan"
+  - "enterprise"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/viso.ai.ico"
+markdown: "## Overview\n\nA computer vision platform for building vision agents and running analytics on live camera feeds, from a quick free-to-start builder to enterprise-scale deployments.\n\n## Links\n\n- Website: <https://viso.ai/>\n\nListed under Image Recognition & Vision, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "CutCut"
+description: "CutCut is an online tool that downloads clips from YouTube, Twitter and similar sites in 4K and trims them precisely, requiring no installation or signup."
+source_url: "https://cutcut.top/"
+featured: false
+category:
+  - "video-editors"
+  - "short-clips"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/cutcut.top.ico"
+markdown: "## Overview\n\nCutCut is an online tool that downloads clips from YouTube, Twitter and similar sites in 4K and trims them precisely, requiring no installation or signup.\n\n## Links\n\n- Website: <https://cutcut.top/>\n\nListed under AI Video Editors, Short Clips & Repurposing.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Dorothy"
+description: "Dorothy is a desktop application, open source under MIT, that coordinates several coding agents such as Claude Code, Codex and Gemini at once, with automations, a Kanban board and remote control."
+source_url: "https://github.com/Charlie85270/Dorothy"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDorothy is a desktop application, open source under MIT, that coordinates several coding agents such as Claude Code, Codex and Gemini at once, with automations, a Kanban board and remote control.\n\n## Links\n\n- Repository: <https://github.com/Charlie85270/Dorothy>\n\nLicense: MIT.\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

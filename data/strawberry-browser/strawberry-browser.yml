@@ -1,0 +1,13 @@
+name: "Strawberry Browser"
+description: "Strawberry is a browser with built-in AI helpers that take over long tasks and complete them within the sites and accounts where you are already logged in."
+source_url: "https://strawberrybrowser.com/"
+featured: false
+category:
+  - "browser-assistants"
+  - "autonomous-agents"
+  - "productivity-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/strawberrybrowser.com.ico"
+markdown: "## Overview\n\nStrawberry is a browser with built-in AI helpers that take over long tasks and complete them within the sites and accounts where you are already logged in.\n\n## Links\n\n- Website: <https://strawberrybrowser.com/>\n\nListed under Browser Assistants & Extensions, Autonomous Agents, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

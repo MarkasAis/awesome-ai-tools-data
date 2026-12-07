@@ -1,0 +1,13 @@
+name: "TapVid"
+description: "TapVid builds explainer videos with motion graphics from prompts, documents and links, producing editable results that stay consistent with a brand."
+source_url: "https://tapvid.ai/"
+featured: false
+category:
+  - "text-to-video"
+  - "video-generators"
+  - "animation"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/tapvid.ai.ico"
+markdown: "## Overview\n\nTapVid builds explainer videos with motion graphics from prompts, documents and links, producing editable results that stay consistent with a brand.\n\n## Links\n\n- Website: <https://tapvid.ai/>\n\nListed under Text to Video, AI Video Generators, Animation & Cartoons.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,16 @@
+name: "n8nChat"
+description: "n8nChat is a Chrome and Firefox add-on that creates automations in n8n after you describe them in chat. It works with an API key from OpenAI, Gemini or OpenRouter that you provide."
+source_url: "https://n8nchat.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "no-code-low-code"
+  - "browser-assistants"
+tags:
+  - "browser-extension"
+  - "plugin"
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/n8nchat.com.ico"
+markdown: "## Overview\n\nn8nChat is a Chrome and Firefox add-on that creates automations in n8n after you describe them in chat. It works with an API key from OpenAI, Gemini or OpenRouter that you provide.\n\n## Links\n\n- Website: <https://n8nchat.com/>\n\nListed under Workflow Automation, No-Code & Low-Code, Browser Assistants & Extensions.\n"
+updated_at: "2026-12-07 19:52"

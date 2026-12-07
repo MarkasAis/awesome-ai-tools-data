@@ -1,0 +1,13 @@
+name: "Conveo"
+description: "Conveo runs AI-led interviews to capture and analyze customer conversations at scale, giving research teams more nuance than surveys do."
+source_url: "https://conveo.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "forms-surveys"
+  - "data-analysis"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/conveo.ai.ico"
+markdown: "## Overview\n\nConveo runs AI-led interviews to capture and analyze customer conversations at scale, giving research teams more nuance than surveys do.\n\n## Links\n\n- Website: <https://conveo.ai/>\n\nListed under Research Tools, Forms & Surveys, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

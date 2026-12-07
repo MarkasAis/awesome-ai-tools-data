@@ -1,0 +1,13 @@
+name: "Wan AI"
+description: "Wan is Alibaba's creative AI platform covering image generation, picture-to-picture, video from text or stills, and picture editing, with cinema-style control."
+source_url: "https://wan.video/"
+featured: false
+category:
+  - "text-to-video"
+  - "image-to-video"
+  - "video-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/wan.video.ico"
+markdown: "## Overview\n\nWan is Alibaba's creative AI platform covering image generation, picture-to-picture, video from text or stills, and picture editing, with cinema-style control.\n\n## Links\n\n- Website: <https://wan.video/>\n\nListed under Text to Video, Image to Video, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

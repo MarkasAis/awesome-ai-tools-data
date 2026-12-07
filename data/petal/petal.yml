@@ -1,0 +1,13 @@
+name: "Petal"
+description: "Petal lets you chat with your own documents and get answers sourced from them, summarize and translate text, and make sense of technical material quickly."
+source_url: "https://petal.org/"
+featured: false
+category:
+  - "document-assistants"
+  - "pdf-tools"
+  - "research-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/petal.org.ico"
+markdown: "## Overview\n\nPetal lets you chat with your own documents and get answers sourced from them, summarize and translate text, and make sense of technical material quickly.\n\n## Links\n\n- Website: <https://petal.org/>\n\nListed under Document Assistants, PDF Tools, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

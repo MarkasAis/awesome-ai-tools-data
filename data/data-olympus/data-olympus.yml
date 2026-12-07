@@ -1,0 +1,14 @@
+name: "Data Olympus"
+description: "Data Olympus is a governed knowledge base reached over MCP by AI coding agents, which suggest learnings that humans approve, while outdated or replaced rules never come back. It is pre-release."
+source_url: "https://github.com/knaisoma/data-olympus"
+featured: false
+category:
+  - "knowledge-management"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "cli"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nData Olympus is a governed knowledge base reached over MCP by AI coding agents, which suggest learnings that humans approve, while outdated or replaced rules never come back. It is pre-release.\n\n## Links\n\n- Repository: <https://github.com/knaisoma/data-olympus>\n\nLicense: Apache-2.0.\n\nListed under Knowledge Bases, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

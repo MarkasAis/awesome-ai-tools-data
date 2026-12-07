@@ -1,0 +1,11 @@
+name: "Tencent Cloud VectorDB"
+description: "Fully managed, enterprise-level distributed vector database from Tencent Cloud, supporting billion-scale vector search with millisecond latency and millions of QPS using the self-developed Olama engine."
+source_url: "https://www.tencentcloud.com/product/vdb"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/tencentcloud.com.ico"
+markdown: "## Overview\r\n\r\nTencent Cloud VectorDB is a self-developed enterprise-level distributed database service designed for storing, retrieving, and analyzing multidimensional vector data. Launched in July 2023, it serves as the vector database infrastructure for Tencent's AI initiatives.\r\n\r\n## Performance\r\n\r\n- **Scale**: Billion-scale single-index vector searches\r\n- **Throughput**: Millions of QPS sustained\r\n- **Latency**: Millisecond-level query response\r\n- **Index Types**: Multiple index types supported\r\n- **Similarity Metrics**: Various similarity calculation methods\r\n\r\n## Core Technology\r\n\r\n- **Olama Engine**: Self-developed distributed core engine\r\n- **AI Native**: Built specifically for AI applications\r\n- **Enterprise-Grade**: High availability and reliability\r\n\r\n## Use Cases at Tencent\r\n\r\nApplied across 30+ business scenarios including:\r\n- QQ Browser\r\n- Tencent Video\r\n- Tencent Games\r\n- QQ Music\r\n- Sogou Input Method\r\n\r\n## Applications\r\n\r\n- **RAG Systems**: External knowledge base for LLMs\r\n- **Recommendation Systems**: Personalized content delivery\r\n- **NLP**: Natural language processing tasks\r\n- **Semantic Search**: Intelligent search capabilities\r\n\r\n## SDK Support\r\n\r\n- Python SDK (vectordatabase-sdk-python)\r\n- Java SDK (vectordatabase-sdk-java)\r\n- Go SDK (vectordatabase-sdk-go)\r\n\r\n## Integration\r\n\r\n- LangChain integration available\r\n- Self-query retriever support\r\n- REST API access\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "FurtherAI"
+description: "FurtherAI builds AI for commercial insurance teams, supporting underwriting, claims handling and policy servicing, and reports use at several major carriers."
+source_url: "https://furtherai.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/furtherai.com.ico"
+markdown: "## Overview\n\nFurtherAI builds AI for commercial insurance teams, supporting underwriting, claims handling and policy servicing, and reports use at several major carriers.\n\n## Links\n\n- Website: <https://furtherai.com/>\n\nListed under Document Extraction, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

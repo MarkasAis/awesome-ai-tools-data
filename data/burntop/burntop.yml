@@ -1,0 +1,13 @@
+name: "burntop"
+description: "burntop is an open-source starter template built on Postgres, FastAPI and React 19 with login, CRUD and over 200 tests that cover the whole flow, failing the build on mocks or untested routes to keep coding agents in line."
+source_url: "https://burntop.dev/"
+featured: false
+category:
+  - "developer-tools"
+  - "app-builders"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/burntop.dev.ico"
+markdown: "## Overview\n\nburntop is an open-source starter template built on Postgres, FastAPI and React 19 with login, CRUD and over 200 tests that cover the whole flow, failing the build on mocks or untested routes to keep coding agents in line.\n\n## Links\n\n- Website: <https://burntop.dev/>\n\nListed under Developer Tools, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

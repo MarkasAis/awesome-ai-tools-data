@@ -1,0 +1,13 @@
+name: "Vana"
+description: "Vana is open infrastructure for AI that uses personal data, letting each person decide when their information moves and keeping a record of every transfer."
+source_url: "https://vana.org/"
+featured: false
+category:
+  - "ai-governance"
+  - "ml-platforms"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/vana.org.ico"
+markdown: "## Overview\n\nVana is open infrastructure for AI that uses personal data, letting each person decide when their information moves and keeping a record of every transfer.\n\n## Links\n\n- Website: <https://vana.org/>\n\nListed under AI Governance & Safety, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

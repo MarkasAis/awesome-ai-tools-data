@@ -1,0 +1,13 @@
+name: "telemetry.dev"
+description: "telemetry.dev provides observability for AI and LLM applications on OpenTelemetry, tracing model calls and tool steps with tokens, cost, latency and errors, via OTLP over HTTP or TypeScript SDKs."
+source_url: "https://telemetry.dev/"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/telemetry.dev.ico"
+markdown: "## Overview\r\n\r\ntelemetry.dev is an observability platform for AI and LLM applications built on OpenTelemetry. It traces model calls and tool steps, capturing tokens, cost, latency, and errors.\r\n\r\n## Features\r\n\r\n- Observability for AI/LLM applications\r\n- Built on OpenTelemetry\r\n- Traces model calls and tool steps\r\n- Captures tokens, cost, latency, and errors\r\n- Send OTLP over HTTP from any language\r\n- TypeScript SDKs available\r\n- Free plan: 10,000 spans per month\r\n- Free plan: 7-day retention\r\n- Free plan: 1 project\r\n- Free plan: 2 seats\r\n- No credit card required\r\n\r\n## Pricing\r\n\r\nFreemium. Free plan includes 10,000 spans/month, 7-day retention, 1 project, and 2 seats. Paid plans available for higher usage.\r\n\r\n## Deployment\r\n\r\nCloud-hosted.\r\n\r\n## Integrations\r\n\r\nOpenTelemetry-compatible; TypeScript SDKs; OTLP over HTTP.\n"
+updated_at: "2026-12-07 19:52"

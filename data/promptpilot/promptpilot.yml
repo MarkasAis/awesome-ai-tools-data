@@ -1,0 +1,13 @@
+name: "PromptPilot"
+description: "Volcengine platform for people building on large models: it drafts prompts from an idea, then tunes them using evaluation data and API feedback so outputs match real business needs."
+source_url: "https://promptpilot.volcengine.com/"
+featured: false
+category:
+  - "prompt-tools"
+  - "llmops-observability"
+tags:
+  - "api"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/promptpilot.volcengine.com.ico"
+markdown: "## Overview\n\nVolcengine platform for people building on large models: it drafts prompts from an idea, then tunes them using evaluation data and API feedback so outputs match real business needs.\n\n## Links\n\n- Website: <https://promptpilot.volcengine.com/>\n\nListed under Prompt Tools, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

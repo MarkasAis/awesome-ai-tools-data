@@ -1,0 +1,14 @@
+name: "ShortsPilot AI"
+description: "ShortsPilot AI researches viral posts, makes TikTok slideshows and short videos, and publishes them to TikTok, YouTube Shorts and Instagram, through the web or MCP."
+source_url: "https://shortspilot.ai/"
+featured: false
+category:
+  - "short-clips"
+  - "video-generators"
+  - "social-media"
+tags:
+  - "api"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/shortspilot.ai.ico"
+markdown: "## Overview\n\nShortsPilot AI researches viral posts, makes TikTok slideshows and short videos, and publishes them to TikTok, YouTube Shorts and Instagram, through the web or MCP.\n\n## Links\n\n- Website: <https://shortspilot.ai/>\n\nListed under Short Clips & Repurposing, AI Video Generators, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

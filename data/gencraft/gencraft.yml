@@ -1,0 +1,14 @@
+name: "Gencraft"
+description: "An AI art generator with hundreds of models for images, avatars and photos, plus artwork from a large community you can remix. A free account is offered."
+source_url: "https://gencraft.com/"
+featured: false
+category:
+  - "art-generators"
+  - "text-to-image"
+  - "video-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/gencraft.com.ico"
+markdown: "## Overview\n\nAn AI art generator with hundreds of models for images, avatars and photos, plus artwork from a large community you can remix. A free account is offered.\n\n## Links\n\n- Website: <https://gencraft.com/>\n\nListed under AI Art Generators, Text to Image, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

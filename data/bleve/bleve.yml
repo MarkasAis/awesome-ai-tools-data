@@ -1,0 +1,13 @@
+name: "Bleve"
+description: "Bleve is an open-source full-text search and indexing library in Go with experimental vector search for hybrid retrieval. It supports numeric and geo-spatial indexing, and is Apache 2.0 licensed."
+source_url: "https://github.com/blevesearch/bleve"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nBleve is a Go search library with modern indexing for text, numeric, geo, and experimental vector data.\r\n\r\n## Features\r\n\r\n- Full-text search\r\n- Numeric and geo-spatial indexing\r\n- Experimental vector search\r\n- Hybrid search capabilities\r\n- Custom indexing configurations\r\n\r\n## Pricing\r\n\r\nFree and open-source (Apache 2.0).\n"
+updated_at: "2026-12-07 19:52"

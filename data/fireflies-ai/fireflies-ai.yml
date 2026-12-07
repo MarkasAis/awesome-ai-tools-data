@@ -1,0 +1,15 @@
+name: "Fireflies.ai"
+description: "Fireflies.ai records, transcribes, and summarizes meetings across video conferencing platforms. It targets sales and support teams seeking conversation intelligence and CRM logging. Offers freemium and paid business plans."
+source_url: "https://fireflies.ai/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "recorders-note-takers"
+  - "transcription"
+tags:
+  - "free-plan"
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/fireflies.ai.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://fireflies.ai/>\n"
+updated_at: "2026-12-07 19:52"

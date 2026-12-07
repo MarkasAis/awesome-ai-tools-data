@@ -1,0 +1,14 @@
+name: "Pairfob"
+description: "Pairfob is an open-source Herdr plugin that lets you steer Grok, Codex and Claude Code sessions from a phone browser after scanning a QR code, with end-to-end encryption and no account."
+source_url: "https://github.com/arronKler/pairfob"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPairfob is an open-source Herdr plugin that lets you steer Grok, Codex and Claude Code sessions from a phone browser after scanning a QR code, with end-to-end encryption and no account.\n\n## Links\n\n- Repository: <https://github.com/arronKler/pairfob>\n\nLicense: Apache-2.0.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

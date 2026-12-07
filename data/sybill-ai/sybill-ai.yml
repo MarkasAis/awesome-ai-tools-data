@@ -1,0 +1,13 @@
+name: "Sybill AI"
+description: "Sybill is a sales assistant that summarizes calls, answers deal questions and handles meeting prep, follow-up emails and CRM updates for revenue teams."
+source_url: "https://sybill.ai/"
+featured: false
+category:
+  - "sales-assistants"
+  - "meeting-assistants"
+  - "crm"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/sybill.ai.ico"
+markdown: "## Overview\n\nSybill is a sales assistant that summarizes calls, answers deal questions and handles meeting prep, follow-up emails and CRM updates for revenue teams.\n\n## Links\n\n- Website: <https://sybill.ai/>\n\nListed under Sales Assistants, Meeting Assistants, CRM.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Codex Fixes"
+description: "Codex Fixes inspects a local Codex setup for known problems and runs the matching fix scripts maintained by the community."
+source_url: "https://github.com/zhuhaow/codex-fixes"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCodex Fixes inspects a local Codex setup for known problems and runs the matching fix scripts maintained by the community.\n\n## Links\n\n- Repository: <https://github.com/zhuhaow/codex-fixes>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

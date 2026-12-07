@@ -1,0 +1,12 @@
+name: "Alibi Detect"
+description: "A Python library for drift detection, outlier detection, and adversarial detection in machine learning models. Created by SeldonIO."
+source_url: "https://github.com/SeldonIO/alibi-detect"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nAlibi Detect is a Python library for drift detection, outlier detection, and adversarial detection in machine learning models.\r\n\r\n## Features\r\n\r\n- Drift detection\r\n- Outlier detection\r\n- Adversarial detection\r\n\r\n## Language\r\n\r\nPython\r\n\r\n## License\r\n\r\nOpen source\r\n\r\n## Repository\r\n\r\nhttps://github.com/SeldonIO/alibi-detect\n"
+updated_at: "2026-12-07 19:52"

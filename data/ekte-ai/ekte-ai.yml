@@ -1,0 +1,14 @@
+name: "Ekte.ai"
+description: "Ekte.ai is a Norwegian-language checker that detects AI-written text and plagiarism, built with support from NTNU, and free to try."
+source_url: "https://ekte.ai/"
+featured: false
+category:
+  - "ai-detectors"
+  - "plagiarism-checkers"
+tags:
+  - "multilingual"
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/ekte.ai.ico"
+markdown: "## Overview\n\nEkte.ai is a Norwegian-language checker that detects AI-written text and plagiarism, built with support from NTNU, and free to try.\n\n## Links\n\n- Website: <https://ekte.ai/>\n\nListed under AI Content Detectors, Plagiarism Checkers.\n"
+updated_at: "2026-12-07 19:52"

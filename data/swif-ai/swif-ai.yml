@@ -1,0 +1,13 @@
+name: "Swif.ai"
+description: "Swif.ai is a device management service covering computers and phones on every major operating system, with automatic compliance proof and a view of unapproved apps."
+source_url: "https://swif.ai/"
+featured: false
+category:
+  - "developer-tools"
+  - "monitoring-logs"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/swif.ai.ico"
+markdown: "## Overview\n\nSwif.ai is a device management service covering computers and phones on every major operating system, with automatic compliance proof and a view of unapproved apps.\n\n## Links\n\n- Website: <https://swif.ai/>\n\nListed under Developer Tools, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

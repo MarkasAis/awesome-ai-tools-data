@@ -1,0 +1,14 @@
+name: "ClawMetry"
+description: "ClawMetry is a dashboard you host yourself that reads the logs coding agents already store on disk, displaying sessions, calls to tools, token counts and money spent for Cursor, Codex, Claude Code and more, with no SDK."
+source_url: "https://github.com/vivekchand/clawmetry"
+featured: false
+category:
+  - "llmops-observability"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nClawMetry is a dashboard you host yourself that reads the logs coding agents already store on disk, displaying sessions, calls to tools, token counts and money spent for Cursor, Codex, Claude Code and more, with no SDK.\n\n## Links\n\n- Repository: <https://github.com/vivekchand/clawmetry>\n\nLicense: MIT.\n\nListed under LLM Ops & Evaluation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

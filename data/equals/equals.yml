@@ -1,0 +1,13 @@
+name: "Equals"
+description: "Equals is a spreadsheet connected to live data, with AI help for building trusted workbooks and sharing them across a company."
+source_url: "https://equals.com/"
+featured: false
+category:
+  - "spreadsheets"
+  - "data-analysis"
+  - "sql-database"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/equals.com.ico"
+markdown: "## Overview\n\nEquals is a spreadsheet connected to live data, with AI help for building trusted workbooks and sharing them across a company.\n\n## Links\n\n- Website: <https://equals.com/>\n\nListed under Spreadsheets, Data Analysis & BI, SQL & Database Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Stunna"
+description: "Stunna is a free iPhone and Android photo editor offering film and flash camera looks, lighting fixes and more than 140 live pose guides for shooting."
+source_url: "https://stunna-app.com/"
+featured: false
+category:
+  - "photo-editors"
+tags:
+  - "mobile-app"
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/stunna-app.com.ico"
+markdown: "## Overview\n\nStunna is a free iPhone and Android photo editor offering film and flash camera looks, lighting fixes and more than 140 live pose guides for shooting.\n\n## Links\n\n- Website: <https://stunna-app.com/>\n\nListed under AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

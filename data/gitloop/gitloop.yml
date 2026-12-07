@@ -1,0 +1,13 @@
+name: "GitLoop"
+description: "GitLoop is an assistant that understands your Git repositories, letting you chat with the code and generate docs and unit tests or get code reviews."
+source_url: "https://gitloop.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "code-review"
+  - "api-docs"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/gitloop.com.ico"
+markdown: "## Overview\n\nGitLoop is an assistant that understands your Git repositories, letting you chat with the code and generate docs and unit tests or get code reviews.\n\n## Links\n\n- Website: <https://gitloop.com/>\n\nListed under Code Assistants, Code Review, API Design & Documentation.\n"
+updated_at: "2026-12-07 19:52"

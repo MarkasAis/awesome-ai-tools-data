@@ -1,0 +1,13 @@
+name: "Ink Studio AI"
+description: "Ink Studio AI creates tattoo ideas in several styles on demand, offering free and paid tiers."
+source_url: "https://inkstudioai.com/"
+featured: false
+category:
+  - "tattoo-design"
+  - "text-to-image"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/inkstudioai.com.ico"
+markdown: "## Overview\n\nInk Studio AI creates tattoo ideas in several styles on demand, offering free and paid tiers.\n\n## Links\n\n- Website: <https://inkstudioai.com/>\n\nListed under Tattoo Design, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

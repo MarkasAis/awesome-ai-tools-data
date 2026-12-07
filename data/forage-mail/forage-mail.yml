@@ -1,0 +1,12 @@
+name: "Forage Mail"
+description: "Forage Mail sifts low-priority Gmail messages out of your inbox and sends a clean daily digest with short summaries of newsletters."
+source_url: "https://foragemail.com/"
+featured: false
+category:
+  - "email-assistants"
+  - "newsletters"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/foragemail.com.ico"
+markdown: "## Overview\n\nForage Mail sifts low-priority Gmail messages out of your inbox and sends a clean daily digest with short summaries of newsletters.\n\n## Links\n\n- Website: <https://foragemail.com/>\n\nListed under Email Assistants, Newsletter Tools.\n"
+updated_at: "2026-12-07 19:52"

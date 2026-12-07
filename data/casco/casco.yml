@@ -1,0 +1,13 @@
+name: "Casco"
+description: "Casco combines ongoing AI penetration testing, threat modelling, bounty report triage, code and dependency security, and compliance for application security teams."
+source_url: "https://casco.com/"
+featured: false
+category:
+  - "ai-security"
+  - "testing-qa"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/casco.com.ico"
+markdown: "## Overview\n\nCasco combines ongoing AI penetration testing, threat modelling, bounty report triage, code and dependency security, and compliance for application security teams.\n\n## Links\n\n- Website: <https://casco.com/>\n\nListed under AI Security, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Mindgrasp AI"
+description: "Mindgrasp converts lectures into notes, quizzes and flashcards for students, and offers a free try."
+source_url: "https://mindgrasp.ai/"
+featured: false
+category:
+  - "learning-assistants"
+  - "quizzes-flashcards"
+  - "note-taking"
+tags:
+  - "free-trial"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/mindgrasp.ai.ico"
+markdown: "## Overview\n\nMindgrasp converts lectures into notes, quizzes and flashcards for students, and offers a free try.\n\n## Links\n\n- Website: <https://mindgrasp.ai/>\n\nListed under Learning Assistants, Quizzes & Flashcards, Notes.\n"
+updated_at: "2026-12-07 19:52"

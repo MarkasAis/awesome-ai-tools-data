@@ -1,0 +1,12 @@
+name: "Timely"
+description: "Timely records your working hours automatically, assigns them to projects and drafts a timesheet you approve in one click, with no timers or manual chasing."
+source_url: "https://www.timely.com/"
+featured: false
+category:
+  - "productivity-tools"
+  - "project-management"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/timely.com.ico"
+markdown: "## Overview\n\nTimely records your working hours automatically, assigns them to projects and drafts a timesheet you approve in one click, with no timers or manual chasing.\n\n## Links\n\n- Website: <https://www.timely.com/>\n\nListed under Productivity Tools, Project Management.\n"
+updated_at: "2026-12-07 19:52"

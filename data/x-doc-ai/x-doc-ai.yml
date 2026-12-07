@@ -1,0 +1,13 @@
+name: "X-doc AI"
+description: "X-doc AI translates technical documents, slides, PDFs and audio while preserving formatting, with bulk processing, human quality review and enterprise security."
+source_url: "https://x-doc.ai/"
+featured: false
+category:
+  - "translation"
+  - "document-assistants"
+tags:
+  - "enterprise"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/x-doc.ai.ico"
+markdown: "## Overview\n\nX-doc AI translates technical documents, slides, PDFs and audio while preserving formatting, with bulk processing, human quality review and enterprise security.\n\n## Links\n\n- Website: <https://x-doc.ai/>\n\nListed under Translation, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

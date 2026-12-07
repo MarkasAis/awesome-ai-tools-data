@@ -1,0 +1,12 @@
+name: "Mozart AI"
+description: "Mozart AI is a song generator and music maker for artists, creating full tracks in seconds, with commercial rights on its Creator and higher plans."
+source_url: "https://mozartai.com/"
+featured: false
+category:
+  - "music-generators"
+  - "audio-editing"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/mozartai.com.ico"
+markdown: "## Overview\n\nMozart AI is a song generator and music maker for artists, creating full tracks in seconds, with commercial rights on its Creator and higher plans.\n\n## Links\n\n- Website: <https://mozartai.com/>\n\nListed under Music Generators, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

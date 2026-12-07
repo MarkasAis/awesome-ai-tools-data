@@ -1,0 +1,17 @@
+name: "Helicone"
+description: "Helicone is an open-source observability platform for LLMs that acts as a proxy to log requests, track costs, latency, and quality metrics. It supports self-hosted and cloud deployments with features for prompt versioning, experiments, and user feedback collection."
+source_url: "https://www.helicone.ai/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "developer-tools"
+  - "llm-gateways"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/helicone.ai.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://www.helicone.ai/>\r\n- Repository: <https://github.com/helicone/helicone>\r\n\r\nLicense: MIT.\n"
+updated_at: "2026-12-07 19:52"

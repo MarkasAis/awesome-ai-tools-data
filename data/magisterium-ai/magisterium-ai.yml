@@ -1,0 +1,13 @@
+name: "Magisterium AI"
+description: "A Catholic AI assistant answering from Church teaching, Church Fathers and over 60,000 sources, with citations. Chatting is free."
+source_url: "https://magisterium.com/"
+featured: false
+category:
+  - "religion-spirituality"
+  - "research-tools"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/magisterium.com.ico"
+markdown: "## Overview\n\nA Catholic AI assistant answering from Church teaching, Church Fathers and over 60,000 sources, with citations. Chatting is free.\n\n## Links\n\n- Website: <https://magisterium.com/>\n\nListed under Religion & Spirituality, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

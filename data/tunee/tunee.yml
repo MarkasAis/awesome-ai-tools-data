@@ -1,0 +1,13 @@
+name: "Tunee"
+description: "Tunee has you chat with a music agent that creates songs from your ideas, lyrics or recordings, and builds the visuals for full music videos in minutes."
+source_url: "https://tunee.ai/"
+featured: false
+category:
+  - "music-generators"
+  - "video-generators"
+  - "poetry-lyrics"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/tunee.ai.ico"
+markdown: "## Overview\n\nTunee has you chat with a music agent that creates songs from your ideas, lyrics or recordings, and builds the visuals for full music videos in minutes.\n\n## Links\n\n- Website: <https://tunee.ai/>\n\nListed under Music Generators, AI Video Generators, Poetry & Lyrics.\n"
+updated_at: "2026-12-07 19:52"

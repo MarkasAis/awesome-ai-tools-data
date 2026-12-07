@@ -1,0 +1,13 @@
+name: "Routine"
+description: "Routine puts to-dos, calendars and notes in one AI-assisted workspace, helping you map out the day and concentrate on priorities."
+source_url: "https://routine.co/"
+featured: false
+category:
+  - "productivity-tools"
+  - "calendar-scheduling"
+  - "note-taking"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/routine.co.ico"
+markdown: "## Overview\n\nRoutine puts to-dos, calendars and notes in one AI-assisted workspace, helping you map out the day and concentrate on priorities.\n\n## Links\n\n- Website: <https://routine.co/>\n\nListed under Productivity Tools, Calendar & Scheduling, Notes.\n"
+updated_at: "2026-12-07 19:52"

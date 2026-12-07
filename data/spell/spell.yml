@@ -1,0 +1,12 @@
+name: "Spell"
+description: "Spell is an AI document generator that takes you from a blank page to a polished document, as an alternative to Google Docs."
+source_url: "https://spellapp.com/"
+featured: false
+category:
+  - "document-assistants"
+  - "writing-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/spellapp.com.ico"
+markdown: "## Overview\n\nSpell is an AI document generator that takes you from a blank page to a polished document, as an alternative to Google Docs.\n\n## Links\n\n- Website: <https://spellapp.com/>\n\nListed under Document Assistants, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

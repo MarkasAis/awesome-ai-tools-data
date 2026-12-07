@@ -1,0 +1,11 @@
+name: "Arc Browser"
+description: "Arc is a web browser whose site now announces it is being shut down on December 22, 2026, with users moving to the Dia browser."
+source_url: "https://arc.net/"
+featured: false
+category:
+  - "browser-assistants"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/arc.net.ico"
+markdown: "## Overview\n\nArc is a web browser whose site now announces it is being shut down on December 22, 2026, with users moving to the Dia browser.\n\n## Links\n\n- Website: <https://arc.net/>\n\nListed under Browser Assistants & Extensions.\n"
+updated_at: "2026-12-07 19:52"

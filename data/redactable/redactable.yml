@@ -1,0 +1,14 @@
+name: "Redactable"
+description: "Redactable finds and permanently removes sensitive information from documents automatically, with a free trial available."
+source_url: "https://redactable.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "legal"
+  - "document-assistants"
+tags:
+  - "free-trial"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/redactable.com.ico"
+markdown: "## Overview\n\nRedactable finds and permanently removes sensitive information from documents automatically, with a free trial available.\n\n## Links\n\n- Website: <https://redactable.com/>\n\nListed under Document Extraction, Legal & Contracts, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Verificient Technologies"
+description: "Verificient applies biometrics, image analysis and ML models to confirm identities online and monitor remote test-takers."
+source_url: "https://verificient.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "learning-assistants"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/verificient.com.ico"
+markdown: "## Overview\n\nVerificient applies biometrics, image analysis and ML models to confirm identities online and monitor remote test-takers.\n\n## Links\n\n- Website: <https://verificient.com/>\n\nListed under Image Recognition & Vision, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

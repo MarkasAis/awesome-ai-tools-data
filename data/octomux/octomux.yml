@@ -1,0 +1,14 @@
+name: "octomux"
+description: "octomux is a local macOS dashboard for running several Cursor and Claude Code agents at once, showing a kanban view of the fleet, a shared inbox for permission prompts and diff review within the app."
+source_url: "https://github.com/ShreyPaharia/octomux"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\noctomux is a local macOS dashboard for running several Cursor and Claude Code agents at once, showing a kanban view of the fleet, a shared inbox for permission prompts and diff review within the app.\n\n## Links\n\n- Repository: <https://github.com/ShreyPaharia/octomux>\n\nLicense: MIT.\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

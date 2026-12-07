@@ -1,0 +1,15 @@
+name: "Figma Maxxing"
+description: "Figma Maxxing bundles eight agent skills for editing real Figma files from Gemini CLI, Copilot CLI, Codex and Claude Code, documenting Plugin API pitfalls and verifying each write."
+source_url: "https://github.com/thiagoxikota/figma-maxxing"
+featured: false
+category:
+  - "design-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "plugin"
+  - "cli"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFigma Maxxing bundles eight agent skills for editing real Figma files from Gemini CLI, Copilot CLI, Codex and Claude Code, documenting Plugin API pitfalls and verifying each write.\n\n## Links\n\n- Repository: <https://github.com/thiagoxikota/figma-maxxing>\n\nLicense: MIT.\n\nListed under Design Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

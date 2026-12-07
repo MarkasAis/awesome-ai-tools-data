@@ -1,0 +1,13 @@
+name: "CollegeVine"
+description: "CollegeVine builds a single model of a university from its existing systems, then deploys agents that plan, act and measure results across campus offices."
+source_url: "https://collegevine.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "knowledge-management"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/collegevine.com.ico"
+markdown: "## Overview\n\nCollegeVine builds a single model of a university from its existing systems, then deploys agents that plan, act and measure results across campus offices.\n\n## Links\n\n- Website: <https://collegevine.com/>\n\nListed under Agent Builders & Frameworks, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

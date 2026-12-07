@@ -1,0 +1,14 @@
+name: "Claude Account Switcher"
+description: "Claude Account Switcher is a tray app for Windows and macOS, open source, that lets you swap accounts in the Claude desktop app with one click, keeps Claude Code chats along and displays usage per 5-hour and weekly window."
+source_url: "https://github.com/SnlperStripes/claude-account-switcher"
+featured: false
+category:
+  - "productivity-tools"
+  - "llmops-observability"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nClaude Account Switcher is a tray app for Windows and macOS, open source, that lets you swap accounts in the Claude desktop app with one click, keeps Claude Code chats along and displays usage per 5-hour and weekly window.\n\n## Links\n\n- Repository: <https://github.com/SnlperStripes/claude-account-switcher>\n\nLicense: Apache-2.0.\n\nListed under Productivity Tools, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

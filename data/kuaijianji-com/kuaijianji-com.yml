@@ -1,0 +1,14 @@
+name: "快剪辑"
+description: "Kuai Jianji is a cloud video editor for individuals and small businesses with watermark removal, screen and audio recording, subtitles, templates, music and effects, on web and mobile."
+source_url: "https://kuaijianji.com/"
+featured: false
+category:
+  - "video-editors"
+  - "captions-subtitles"
+  - "screen-recording"
+tags:
+  - "mobile-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/kuaijianji.com.ico"
+markdown: "## Overview\n\nKuai Jianji is a cloud video editor for individuals and small businesses with watermark removal, screen and audio recording, subtitles, templates, music and effects, on web and mobile.\n\n## Links\n\n- Website: <https://kuaijianji.com/>\n\nListed under AI Video Editors, Captions & Subtitles, Screen & Video Recording.\n"
+updated_at: "2026-12-07 19:52"

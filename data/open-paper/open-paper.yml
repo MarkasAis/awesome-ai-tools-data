@@ -1,0 +1,14 @@
+name: "Open Paper"
+description: "Open Paper is an open source reading workbench where researchers annotate academic papers and get AI help with clearly traceable citations."
+source_url: "https://openpaper.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "pdf-tools"
+  - "document-assistants"
+tags:
+  - "open-source"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/openpaper.ai.ico"
+markdown: "## Overview\n\nOpen Paper is an open source reading workbench where researchers annotate academic papers and get AI help with clearly traceable citations.\n\n## Links\n\n- Website: <https://openpaper.ai/>\n\nListed under Research Tools, PDF Tools, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

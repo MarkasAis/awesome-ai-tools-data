@@ -1,0 +1,14 @@
+name: "Rota"
+description: "Rota is an open-source macOS app living in the menu bar that runs recurring routines for Antigravity, Grok Build, Codex, Claude Code and shell commands, and gathers the resulting sessions into one inbox."
+source_url: "https://wiltodelta.com/projects/rota"
+featured: false
+category:
+  - "workflow-automation"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/wiltodelta.com.ico"
+markdown: "## Overview\n\nRota is an open-source macOS app living in the menu bar that runs recurring routines for Antigravity, Grok Build, Codex, Claude Code and shell commands, and gathers the resulting sessions into one inbox.\n\n## Links\n\n- Website: <https://wiltodelta.com/projects/rota>\n\nListed under Workflow Automation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

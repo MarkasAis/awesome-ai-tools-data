@@ -1,0 +1,14 @@
+name: "Mintlify"
+description: "Modern standard for API documentation. Beautiful and easy-to-maintain UI components, in-app search, and interactive playground. Free for 1 editor."
+source_url: "https://mintlify.com/"
+featured: false
+category:
+  - "api-docs"
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/mintlify.com.ico"
+markdown: "## Overview\r\n\r\nMintlify is a modern standard for API documentation.\r\n\r\n## Features\r\n\r\n- API documentation\r\n- Beautiful UI components\r\n- In-app search\r\n- Interactive playground\r\n- Free for 1 editor\r\n\r\n## Pricing\r\n\r\nFree for 1 editor.\n"
+updated_at: "2026-12-07 19:52"

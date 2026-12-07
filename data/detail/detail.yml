@@ -1,0 +1,16 @@
+name: "Detail"
+description: "Detail is an iOS and macOS app for recording video and podcasts, capturing all audio and video in sync, with AI-generated highlights and a timeline for imported footage."
+source_url: "https://detail.co/"
+featured: false
+category:
+  - "screen-recording"
+  - "video-editors"
+  - "podcast-tools"
+tags:
+  - "mobile-app"
+  - "desktop-app"
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/detail.co.ico"
+markdown: "## Overview\n\nDetail is an iOS and macOS app for recording video and podcasts, capturing all audio and video in sync, with AI-generated highlights and a timeline for imported footage.\n\n## Links\n\n- Website: <https://detail.co/>\n\nListed under Screen & Video Recording, AI Video Editors, Podcast Tools.\n"
+updated_at: "2026-12-07 19:52"

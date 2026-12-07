@@ -1,0 +1,14 @@
+name: "host4.ai"
+description: "host4.ai offers cloud hosting where Claude Code and Codex come preinstalled: tell the agent what you want and it builds and deploys it, with an SSH terminal and a free-tier subdomain."
+source_url: "https://host4.ai/"
+featured: false
+category:
+  - "app-builders"
+  - "developer-tools"
+tags:
+  - "free-plan"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/host4.ai.ico"
+markdown: "## Overview\n\nhost4.ai offers cloud hosting where Claude Code and Codex come preinstalled: tell the agent what you want and it builds and deploys it, with an SSH terminal and a free-tier subdomain.\n\n## Links\n\n- Website: <https://host4.ai/>\n\nListed under AI App Builders, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

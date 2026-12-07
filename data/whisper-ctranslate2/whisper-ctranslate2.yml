@@ -1,0 +1,14 @@
+name: "whisper-ctranslate2"
+description: "whisper-ctranslate2 is a command-line Whisper client that matches the original OpenAI client but uses CTranslate2 for faster transcription."
+source_url: "https://github.com/Softcatala/whisper-ctranslate2"
+featured: false
+category:
+  - "speech-to-text"
+  - "transcription"
+tags:
+  - "open-source"
+  - "cli"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nwhisper-ctranslate2 is a command-line Whisper client that matches the original OpenAI client but uses CTranslate2 for faster transcription.\n\n## Links\n\n- Repository: <https://github.com/Softcatala/whisper-ctranslate2>\n\nLicense: MIT.\n\nListed under Speech to Text, Transcription.\n"
+updated_at: "2026-12-07 19:52"

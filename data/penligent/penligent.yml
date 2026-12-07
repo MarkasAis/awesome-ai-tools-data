@@ -1,0 +1,12 @@
+name: "Penligent"
+description: "Penligent is a self-improving security platform covering AI systems, agents and apps, finding vulnerabilities, confirming the risk and automating penetration tests."
+source_url: "https://penligent.ai/"
+featured: false
+category:
+  - "ai-security"
+  - "testing-qa"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/penligent.ai.ico"
+markdown: "## Overview\n\nPenligent is a self-improving security platform covering AI systems, agents and apps, finding vulnerabilities, confirming the risk and automating penetration tests.\n\n## Links\n\n- Website: <https://penligent.ai/>\n\nListed under AI Security, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

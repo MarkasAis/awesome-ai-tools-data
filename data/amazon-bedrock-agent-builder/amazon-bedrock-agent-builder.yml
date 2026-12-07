@@ -1,0 +1,13 @@
+name: "Amazon Bedrock Agent Builder"
+description: "Amazon Bedrock Agent Builder is an AWS service for creating generative AI agents. It allows developers to configure agents that call APIs and access knowledge bases. Usage is billed through AWS."
+source_url: "https://aws.amazon.com/bedrock/agents"
+featured: false
+category:
+  - "agent-builders"
+tags:
+  - "enterprise"
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://aws.amazon.com/bedrock/agents>\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Ideoy"
+description: "Ideoy remakes each week's trending memes from a single selfie, producing short videos that avoid copyrighted audio."
+source_url: "https://ideoy.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "fun-tools"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/ideoy.ai.ico"
+markdown: "## Overview\n\nIdeoy remakes each week's trending memes from a single selfie, producing short videos that avoid copyrighted audio.\n\n## Links\n\n- Website: <https://ideoy.ai/>\n\nListed under AI Video Generators, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

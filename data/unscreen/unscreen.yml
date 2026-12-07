@@ -1,0 +1,12 @@
+name: "Unscreen"
+description: "Unscreen removes the background from a video automatically, with no green screen required, and is now offered as a video background remover inside Canva."
+source_url: "https://www.canva.com/features/video-background-remover"
+featured: false
+category:
+  - "background-removers"
+  - "video-editors"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/canva.com.ico"
+markdown: "## Overview\n\nUnscreen removes the background from a video automatically, with no green screen required, and is now offered as a video background remover inside Canva.\n\n## Links\n\n- Website: <https://www.canva.com/features/video-background-remover>\n\nListed under Background Removers, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Paper"
+description: "A design tool built close to code, with layout features, animated shaders and AI help for making production-ready designs and sharing them with others."
+source_url: "https://paper.design/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "graphic-design"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/paper.design.ico"
+markdown: "## Overview\n\nA design tool built close to code, with layout features, animated shaders and AI help for making production-ready designs and sharing them with others.\n\n## Links\n\n- Website: <https://paper.design/>\n\nListed under UI & UX Design, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

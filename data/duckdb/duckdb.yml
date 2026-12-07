@@ -1,0 +1,12 @@
+name: "DuckDB"
+description: "Embeddable SQL OLAP engine with VSS extension for low-latency HNSW vector search on local files, ideal for edge AI prototyping and analytics. SQL-first approach for on-device vector ops vs cloud vector DBs like Qdrant."
+source_url: "https://duckdb.org/"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/duckdb.org.ico"
+markdown: "## Overview\r\nDuckDB enables low-latency vector search via SQL on edge devices.\r\n\r\n## Features\r\n- HNSW vector search extension\r\n- In-process embeddable\r\n- Parquet/CSV support\r\n- Multi-platform\r\n\r\n## Use Cases\r\n- Desktop edge AI analytics\r\n- IoT data processing\r\n- Local CV inference\r\n\r\n## Comparisons\r\n- On-device SQL vs cloud Qdrant\r\n- Lighter than LanceDB for analytics\r\n\r\n## Pricing\r\nFree open-source (MIT).\n"
+updated_at: "2026-12-07 19:52"

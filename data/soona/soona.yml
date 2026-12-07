@@ -1,0 +1,12 @@
+name: "Soona"
+description: "An e-commerce creative platform supplying product photography, UGC-style content and edits for listings and sales channels, with virtual shoots and quick delivery."
+source_url: "https://soona.co/"
+featured: false
+category:
+  - "ecommerce"
+  - "photo-editors"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/soona.co.ico"
+markdown: "## Overview\n\nAn e-commerce creative platform supplying product photography, UGC-style content and edits for listings and sales channels, with virtual shoots and quick delivery.\n\n## Links\n\n- Website: <https://soona.co/>\n\nListed under E-commerce, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

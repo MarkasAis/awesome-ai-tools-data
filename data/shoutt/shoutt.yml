@@ -1,0 +1,12 @@
+name: "Shoutt"
+description: "Shoutt pushes matching job listings to your phone by message as they appear; pressing Apply sends the task to a human who customizes and files your application. Interview prep is included."
+source_url: "https://shoutt.ai/"
+featured: false
+category:
+  - "job-search"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/shoutt.ai.ico"
+markdown: "## Overview\n\nShoutt pushes matching job listings to your phone by message as they appear; pressing Apply sends the task to a human who customizes and files your application. Interview prep is included.\n\n## Links\n\n- Website: <https://shoutt.ai/>\n\nListed under Job Search.\n"
+updated_at: "2026-12-07 19:52"

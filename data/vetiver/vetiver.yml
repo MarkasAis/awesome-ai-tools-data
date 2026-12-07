@@ -1,0 +1,11 @@
+name: "Vetiver"
+description: "An R and Python tool for model deployment and monitoring, created by Posit, part of the Interpretability/Explicability subsection."
+source_url: "https://rstudio.github.io/vetiver-r"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/rstudio.github.io.ico"
+markdown: "## Overview\r\n\r\nVetiver is an R and Python tool for model deployment and monitoring. Part of the Interpretability/Explicability subsection.\r\n\r\n## Languages\r\n\r\nR, Python\r\n\r\n## Creator\r\n\r\nPosit\r\n\r\n## Website\r\n\r\nhttps://rstudio.github.io/vetiver-r/\n"
+updated_at: "2026-12-07 19:52"

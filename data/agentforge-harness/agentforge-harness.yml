@@ -1,0 +1,13 @@
+name: "AgentForge Harness"
+description: "AgentForge Harness is built for studying how agents work internally, from the main loop and tool use to MCP, skills, persistence and safety, as an open command-line coding agent whose runtime you can inspect."
+source_url: "https://github.com/MohitGoyal09/AgentForge"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAgentForge Harness is built for studying how agents work internally, from the main loop and tool use to MCP, skills, persistence and safety, as an open command-line coding agent whose runtime you can inspect.\n\n## Links\n\n- Repository: <https://github.com/MohitGoyal09/AgentForge>\n\nLicense: MIT.\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Fakeface"
+description: "Fakeface swaps faces in photos, videos and GIFs for free, delivers HD output quickly, and has extras like image-to-video."
+source_url: "https://fakeface.io/"
+featured: false
+category:
+  - "image-to-image"
+  - "photo-editors"
+  - "video-editors"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/fakeface.io.ico"
+markdown: "## Overview\n\nFakeface swaps faces in photos, videos and GIFs for free, delivers HD output quickly, and has extras like image-to-video.\n\n## Links\n\n- Website: <https://fakeface.io/>\n\nListed under Image to Image, AI Photo Editors, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

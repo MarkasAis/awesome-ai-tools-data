@@ -1,0 +1,13 @@
+name: "Letterpress-1"
+description: "Letter is an agent for websites kept in Git: it finds ways to grow traffic, lets other AI agents query the site with evidence, and delivers each edit as a pull request."
+source_url: "https://letter.dev/"
+featured: false
+category:
+  - "code-assistants"
+  - "website-builders"
+  - "ai-search-visibility"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/letter.dev.ico"
+markdown: "## Overview\n\nLetter is an agent for websites kept in Git: it finds ways to grow traffic, lets other AI agents query the site with evidence, and delivers each edit as a pull request.\n\n## Links\n\n- Website: <https://letter.dev/>\n\nListed under Code Assistants, AI Website Builders, AI Search Visibility (GEO).\n"
+updated_at: "2026-12-07 19:52"

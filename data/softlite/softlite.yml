@@ -1,0 +1,13 @@
+name: "Softlite"
+description: "AI tools for web developers, including a service for copying and customizing existing websites without writing code."
+source_url: "https://softlite.io/"
+featured: false
+category:
+  - "website-builders"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/softlite.io.ico"
+markdown: "## Overview\n\nAI tools for web developers, including a service for copying and customizing existing websites without writing code.\n\n## Links\n\n- Website: <https://softlite.io/>\n\nListed under AI Website Builders, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

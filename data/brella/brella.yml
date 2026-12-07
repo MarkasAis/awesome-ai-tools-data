@@ -1,0 +1,12 @@
+name: "Brella"
+description: "Brella is an event app for organizers that uses AI matchmaking to connect attendees, boost networking and show sponsors a return."
+source_url: "https://brella.io/"
+featured: false
+category:
+  - "team-collaboration"
+  - "calendar-scheduling"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/brella.io.ico"
+markdown: "## Overview\n\nBrella is an event app for organizers that uses AI matchmaking to connect attendees, boost networking and show sponsors a return.\n\n## Links\n\n- Website: <https://brella.io/>\n\nListed under Team Collaboration, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

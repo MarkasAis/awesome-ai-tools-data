@@ -1,0 +1,13 @@
+name: "Pangea"
+description: "Pangea supplies protective guardrails around AI apps, added with only a little code, so teams can release them securely and fast."
+source_url: "https://pangea.cloud/"
+featured: false
+category:
+  - "ai-security"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/pangea.cloud.ico"
+markdown: "## Overview\n\nPangea supplies protective guardrails around AI apps, added with only a little code, so teams can release them securely and fast.\n\n## Links\n\n- Website: <https://pangea.cloud/>\n\nListed under AI Security, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

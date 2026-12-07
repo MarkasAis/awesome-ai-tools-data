@@ -1,0 +1,14 @@
+name: "Ariso"
+description: "Ari, from Ariso, is an AI assistant in the chief-of-staff role. It organizes your day and business, and shows enterprises how their staff really work together."
+source_url: "https://ariso.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "productivity-tools"
+  - "project-management"
+tags:
+  - "enterprise"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/ariso.ai.ico"
+markdown: "## Overview\n\nAri, from Ariso, is an AI assistant in the chief-of-staff role. It organizes your day and business, and shows enterprises how their staff really work together.\n\n## Links\n\n- Website: <https://ariso.ai/>\n\nListed under Personal Assistants, Productivity Tools, Project Management.\n"
+updated_at: "2026-12-07 19:52"

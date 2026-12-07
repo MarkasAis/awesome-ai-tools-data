@@ -1,0 +1,12 @@
+name: "Telborg"
+description: "Telborg tracks the data center market with deal listings, contact lists and news, and has also offered an AI tool for drafting climate research from government and institutional data."
+source_url: "https://telborg.com/"
+featured: false
+category:
+  - "research-tools"
+  - "ai-search-engines"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/telborg.com.ico"
+markdown: "## Overview\n\nTelborg tracks the data center market with deal listings, contact lists and news, and has also offered an AI tool for drafting climate research from government and institutional data.\n\n## Links\n\n- Website: <https://telborg.com/>\n\nListed under Research Tools, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

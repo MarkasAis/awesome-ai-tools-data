@@ -1,0 +1,13 @@
+name: "Eklipse"
+description: "Eklipse cuts livestreams from Twitch, YouTube and Kick into captioned vertical clips, then schedules them for TikTok, Reels and Shorts."
+source_url: "https://eklipse.gg/"
+featured: false
+category:
+  - "short-clips"
+  - "social-media"
+  - "video-editors"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/eklipse.gg.ico"
+markdown: "## Overview\n\nEklipse cuts livestreams from Twitch, YouTube and Kick into captioned vertical clips, then schedules them for TikTok, Reels and Shorts.\n\n## Links\n\n- Website: <https://eklipse.gg/>\n\nListed under Short Clips & Repurposing, Social Media Management, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

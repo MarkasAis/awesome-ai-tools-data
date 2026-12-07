@@ -1,0 +1,11 @@
+name: "Promptly"
+description: "Promptly is a place to discover, create and share prompts for AI tools."
+source_url: "https://altsociety.ai/"
+featured: false
+category:
+  - "prompt-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/altsociety.ai.ico"
+markdown: "## Overview\n\nPromptly is a place to discover, create and share prompts for AI tools.\n\n## Links\n\n- Website: <https://altsociety.ai/>\n\nListed under Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

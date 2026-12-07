@@ -1,0 +1,12 @@
+name: "Smithery"
+description: "Smithery is a registry of MCP servers that link AI agents to many external services, and it is now part of Arcade."
+source_url: "https://smithery.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/smithery.ai.ico"
+markdown: "## Overview\n\nSmithery is a registry of MCP servers that link AI agents to many external services, and it is now part of Arcade.\n\n## Links\n\n- Website: <https://smithery.ai/>\n\nListed under Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

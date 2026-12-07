@@ -1,0 +1,13 @@
+name: "Dorascribe AI"
+description: "Dorascribe turns patient visits into well-structured clinical documentation and drafts referral letters. The Community Edition includes fifty free transcriptions each month."
+source_url: "https://dorascribe.ai/"
+featured: false
+category:
+  - "health-medicine"
+  - "transcription"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/dorascribe.ai.ico"
+markdown: "## Overview\n\nDorascribe turns patient visits into well-structured clinical documentation and drafts referral letters. The Community Edition includes fifty free transcriptions each month.\n\n## Links\n\n- Website: <https://dorascribe.ai/>\n\nListed under Health & Medicine, Transcription.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Vercel AI SDK"
+description: "Free open-source TypeScript toolkit for building AI-powered applications with a unified API supporting 15+ providers including OpenAI, Anthropic, Google, and more. Created by the makers of Next.js for seamless AI integration."
+source_url: "https://ai-sdk.dev/"
+featured: false
+category:
+  - "text-to-speech"
+  - "speech-to-text"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/ai-sdk.dev.ico"
+markdown: "## Overview\r\n\r\nThe Vercel AI SDK is a free, open-source TypeScript toolkit that simplifies building AI applications by providing a unified API to interact with various large language models. Created by the team behind Next.js.\r\n\r\n## Features\r\n\r\n- **Unified API**: Single interface for 15+ LLM providers\r\n- **Provider Support**: OpenAI, Anthropic, Google, Azure OpenAI, Bedrock, Cohere, Mistral, Groq, and more\r\n- **TypeScript-First**: Built for type safety and developer experience\r\n- **Streaming Support**: Built-in streaming responses\r\n- **React Integration**: Hooks and components for React applications\r\n- **AI Gateway**: Vercel AI Gateway for unified access\r\n- **Reasoning Support**: Claude Opus 4 and Sonnet 4 reasoning capabilities\r\n- **Web Search**: Provider-defined web search tools\r\n\r\n## Anthropic Claude Integration\r\n\r\nSupports Claude models with thinking/reasoning features, effort levels (high/medium/low), and provider-defined web search tools. Use model strings like 'anthropic/claude-opus-4.5'.\r\n\r\n## Use Cases\r\n\r\n- Next.js AI applications\r\n- Multi-provider AI applications\r\n- Streaming chat interfaces\r\n- AI-powered web applications\r\n- Production AI products\r\n\r\n## Integration\r\n\r\nSeamless integration with Next.js, React, and other JavaScript frameworks. Works with vector databases for RAG applications.\r\n\r\n## Pricing\r\n\r\nFree and open-source. Pay only for underlying LLM API usage.\n"
+updated_at: "2026-12-07 19:52"

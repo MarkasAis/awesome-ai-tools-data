@@ -1,0 +1,12 @@
+name: "WebArena"
+description: "Self-hostable web environment for building and evaluating autonomous agents on realistic, multi-site tasks. Open-source project hosted on GitHub under web-arena-x."
+source_url: "https://github.com/web-arena-x/webarena"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nWebArena is an open-source, self-hostable web environment for building and evaluating autonomous agents on realistic, multi-site tasks.\r\n\r\n## Features\r\n\r\n- Self-hostable web environment\r\n- Realistic multi-site tasks\r\n- Designed for autonomous agent evaluation\r\n- Supports web navigation and interaction tasks\r\n\r\n## License\r\n\r\nOpen-source (GitHub repository)\r\n\r\n## Repository\r\n\r\nhttps://github.com/web-arena-x/webarena\n"
+updated_at: "2026-12-07 19:52"

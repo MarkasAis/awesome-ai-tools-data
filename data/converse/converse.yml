@@ -1,0 +1,13 @@
+name: "Converse"
+description: "Converse is a reading companion that stores articles from the web, PDFs and YouTube videos, writes summaries and key takeaways, and lets you chat with the content."
+source_url: "https://getconverse.com/"
+featured: false
+category:
+  - "summarizers"
+  - "document-assistants"
+  - "research-tools"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/getconverse.com.ico"
+markdown: "## Overview\n\nConverse is a reading companion that stores articles from the web, PDFs and YouTube videos, writes summaries and key takeaways, and lets you chat with the content.\n\n## Links\n\n- Website: <https://getconverse.com/>\n\nListed under Summarizers, Document Assistants, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

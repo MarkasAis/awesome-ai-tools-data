@@ -1,0 +1,11 @@
+name: "RVF"
+description: "RuVector Format (RVF) is a universal binary file format combining database, model, graph engine, kernel, and attestation into a deployable cognitive container. Provides quantum-resistant vector storage with post-quantum signatures, tamper-evident chains, and support for federated AI agent workflows."
+source_url: "https://crates.io/crates/rvf-cli"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nRVF serves as a secure, executable knowledge unit for quantum-resistant vector operations and agent memory in distributed AI systems. Single .rvf files deploy from browser to bare metal with built-in security.\r\n\r\n## Features\r\n\r\n| What It Does | How |\r\n|-|-|\r\n| Self-boot as microservice | Real Linux kernel, 125ms boot |\r\n| Hardware-speed lookups | eBPF bypasses userspace |\r\n| Browser execution | 5.5KB WASM runtime |\r\n| Git-like branching | COW for vectors |\r\n| Tamper-evident | Hash-linked witness chains |\r\n| Post-quantum signatures | ML-DSA-65 on segments |\r\n| Federated manifests | Secure multi-party learning support |\r\n\r\n28 segment types for secure agentic workflows.\r\n\r\n## Installation\r\n\r\n```sh\r\ncargo install rvf-cli\r\ncargo add rvf-runtime\r\nnpm install @ruvector/rvf\r\nnpx @ruvector/rvf-mcp-server --transport stdio\r\n```\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

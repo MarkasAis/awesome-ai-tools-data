@@ -1,0 +1,14 @@
+name: "ContentBot.ai"
+description: "Build custom AI content flows that automate writing tasks, from blog posts to marketing copy, in several languages."
+source_url: "https://contentbot.ai/"
+featured: false
+category:
+  - "content-generators"
+  - "blog-writing"
+  - "copywriting"
+tags:
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/contentbot.ai.ico"
+markdown: "## Overview\n\nBuild custom AI content flows that automate writing tasks, from blog posts to marketing copy, in several languages.\n\n## Links\n\n- Website: <https://contentbot.ai/>\n\nListed under Content Generators, Blog Writing, Copywriting.\n"
+updated_at: "2026-12-07 19:52"

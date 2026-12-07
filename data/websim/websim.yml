@@ -1,0 +1,13 @@
+name: "WebSim"
+description: "WebSim is a community where people create and enjoy interactive worlds, such as games, episodes and memes, in a shared space."
+source_url: "https://websim.com/"
+featured: false
+category:
+  - "website-builders"
+  - "games-game-dev"
+  - "fun-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/websim.com.ico"
+markdown: "## Overview\n\nWebSim is a community where people create and enjoy interactive worlds, such as games, episodes and memes, in a shared space.\n\n## Links\n\n- Website: <https://websim.com/>\n\nListed under AI Website Builders, Games & Game Development, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

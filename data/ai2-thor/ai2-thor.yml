@@ -1,0 +1,12 @@
+name: "AI2-THOR"
+description: "Interactive 3D environments for embodied AI research, providing near-photorealistic indoor scenes for testing embodied AI agents."
+source_url: "https://ai2thor.allenai.org/"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ai2thor.allenai.org.ico"
+markdown: "## Overview\r\n\r\nAI2-THOR is a platform providing interactive 3D environments for embodied AI research, with near-photorealistic indoor scenes for testing embodied AI agents.\r\n\r\n## Features\r\n\r\n- Interactive 3D environments\r\n- Near-photorealistic indoor scenes\r\n- Embodied AI agent testing\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

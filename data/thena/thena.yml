@@ -1,0 +1,14 @@
+name: "Thena"
+description: "Thena is a customer support platform for B2B teams with ticketing across channels, AI chat agents, smart routing, and integrations for Slack, email and Microsoft Teams."
+source_url: "https://thena.ai/"
+featured: false
+category:
+  - "customer-support"
+  - "workflow-automation"
+tags:
+  - "plugin"
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/thena.ai.ico"
+markdown: "## Overview\n\nThena is a customer support platform for B2B teams with ticketing across channels, AI chat agents, smart routing, and integrations for Slack, email and Microsoft Teams.\n\n## Links\n\n- Website: <https://thena.ai/>\n\nListed under Customer Support, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

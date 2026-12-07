@@ -1,0 +1,15 @@
+name: "agenttrace"
+description: "agenttrace is a local Rust terminal app that audits AI coding agent sessions, reporting cost, token use, latency, failures and overall health for tools like Claude Code, Codex CLI and Aider."
+source_url: "https://github.com/luoyuctl/agenttrace"
+featured: false
+category:
+  - "llmops-observability"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "local"
+  - "cli"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nagenttrace is a local Rust terminal app that audits AI coding agent sessions, reporting cost, token use, latency, failures and overall health for tools like Claude Code, Codex CLI and Aider.\n\n## Links\n\n- Repository: <https://github.com/luoyuctl/agenttrace>\n\nLicense: MIT.\n\nListed under LLM Ops & Evaluation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

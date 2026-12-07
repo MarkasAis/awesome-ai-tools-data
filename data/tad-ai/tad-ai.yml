@@ -1,0 +1,13 @@
+name: "Tad AI"
+description: "Tad AI is a music studio that creates custom songs, audio tracks and music videos from prompts almost instantly, free to begin with."
+source_url: "https://tad.ai/"
+featured: false
+category:
+  - "music-generators"
+  - "poetry-lyrics"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/tad.ai.ico"
+markdown: "## Overview\n\nTad AI is a music studio that creates custom songs, audio tracks and music videos from prompts almost instantly, free to begin with.\n\n## Links\n\n- Website: <https://tad.ai/>\n\nListed under Music Generators, Poetry & Lyrics.\n"
+updated_at: "2026-12-07 19:52"

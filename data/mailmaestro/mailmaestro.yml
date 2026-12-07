@@ -1,0 +1,14 @@
+name: "MailMaestro"
+description: "Flowrite, the tool that wrote people's daily emails in the browser, has joined Maestro Labs and continues as MailMaestro, an email assistant for Gmail and Outlook."
+source_url: "https://www.maestrolabs.com/flowrite"
+featured: false
+category:
+  - "email-assistants"
+  - "writing-assistants"
+tags:
+  - "browser-extension"
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/maestrolabs.com.ico"
+markdown: "## Overview\n\nFlowrite, the tool that wrote people's daily emails in the browser, has joined Maestro Labs and continues as MailMaestro, an email assistant for Gmail and Outlook.\n\n## Links\n\n- Website: <https://www.maestrolabs.com/flowrite>\n\nListed under Email Assistants, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

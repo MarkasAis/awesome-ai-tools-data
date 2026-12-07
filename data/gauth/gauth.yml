@@ -1,0 +1,13 @@
+name: "Gauth"
+description: "Gauth is an AI homework helper for students: type a question or upload one, then get worked solutions, use a calculator, or reach live human tutors."
+source_url: "https://gauthmath.com/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/gauthmath.com.ico"
+markdown: "## Overview\n\nGauth is an AI homework helper for students: type a question or upload one, then get worked solutions, use a calculator, or reach live human tutors.\n\n## Links\n\n- Website: <https://gauthmath.com/>\n\nListed under Homework Help, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

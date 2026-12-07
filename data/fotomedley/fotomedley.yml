@@ -1,0 +1,13 @@
+name: "FotoMedley"
+description: "FotoMedley changes your own pictures into coloring pages and activity sheets you can print, or into artistic styles."
+source_url: "https://fotomedley.com/"
+featured: false
+category:
+  - "image-to-image"
+  - "art-generators"
+  - "fun-tools"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/fotomedley.com.ico"
+markdown: "## Overview\n\nFotoMedley changes your own pictures into coloring pages and activity sheets you can print, or into artistic styles.\n\n## Links\n\n- Website: <https://fotomedley.com/>\n\nListed under Image to Image, AI Art Generators, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

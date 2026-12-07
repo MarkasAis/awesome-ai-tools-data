@@ -1,0 +1,11 @@
+name: "Testorim"
+description: "Describe a web test in plain English and an AI agent plans the steps, runs them in a real Chromium browser, and reports what happened with video, a Playwright trace, and an accessibility scan."
+source_url: "https://testorim.com/"
+featured: false
+category:
+  - "testing-qa"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/testorim.com.ico"
+markdown: "# Testorim\r\n\r\n## Overview\r\n\r\nTestorim lets you describe a web test in plain English and an AI agent plans the steps, runs them in a real Chromium browser, and reports what happened with video, a Playwright trace, and an accessibility scan.\r\n\r\n## Features\r\n\r\n- Plain English test description\r\n- AI agent test planning\r\n- Real Chromium browser execution\r\n- Video reporting\r\n- Playwright trace\r\n- Accessibility scan\r\n\r\n## Pricing\r\n\r\nCommercial (paid).\n"
+updated_at: "2026-12-07 19:52"

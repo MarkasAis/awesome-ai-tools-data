@@ -1,0 +1,13 @@
+name: "ResuMax"
+description: "ResuMax helps tech job seekers find fitting roles, adapt their resume per posting, write cover letters, score them and rehearse for interviews."
+source_url: "https://resumax.ai/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+  - "interview-prep"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/resumax.ai.ico"
+markdown: "## Overview\n\nResuMax helps tech job seekers find fitting roles, adapt their resume per posting, write cover letters, score them and rehearse for interviews.\n\n## Links\n\n- Website: <https://resumax.ai/>\n\nListed under Resumes & Cover Letters, Job Search, Interview Prep.\n"
+updated_at: "2026-12-07 19:52"

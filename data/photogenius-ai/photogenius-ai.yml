@@ -1,0 +1,13 @@
+name: "PhotoGenius AI"
+description: "PhotoGenius is one studio for images, video and 3D using many top models such as FLUX and Veo, with pay-per-result credits and reusable chained Flows."
+source_url: "https://photogenius.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "video-generators"
+  - "3d-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/photogenius.ai.ico"
+markdown: "## Overview\n\nPhotoGenius is one studio for images, video and 3D using many top models such as FLUX and Veo, with pay-per-result credits and reusable chained Flows.\n\n## Links\n\n- Website: <https://photogenius.ai/>\n\nListed under AI Image Generators, AI Video Generators, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

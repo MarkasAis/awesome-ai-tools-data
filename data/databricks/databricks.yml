@@ -1,0 +1,13 @@
+name: "Databricks"
+description: "Databricks is a single platform for AI, analytics and data engineering, covering ETL pipelines, warehousing, governance and models trained on a company's own data."
+source_url: "https://databricks.com/"
+featured: false
+category:
+  - "ml-platforms"
+  - "data-analysis"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/databricks.com.ico"
+markdown: "## Overview\n\nDatabricks is a single platform for AI, analytics and data engineering, covering ETL pipelines, warehousing, governance and models trained on a company's own data.\n\n## Links\n\n- Website: <https://databricks.com/>\n\nListed under ML Platforms & Training, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

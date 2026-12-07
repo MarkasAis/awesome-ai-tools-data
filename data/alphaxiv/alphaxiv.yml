@@ -1,0 +1,11 @@
+name: "alphaXiv"
+description: "alphaXiv is a place to read, discuss and discover arXiv papers, follow trending research and follow the authors behind it."
+source_url: "https://www.alphaxiv.org/"
+featured: false
+category:
+  - "research-tools"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/alphaxiv.org.ico"
+markdown: "## Overview\n\nalphaXiv is a place to read, discuss and discover arXiv papers, follow trending research and follow the authors behind it.\n\n## Links\n\n- Website: <https://www.alphaxiv.org/>\n\nListed under Research Tools.\n"
+updated_at: "2026-12-07 19:52"

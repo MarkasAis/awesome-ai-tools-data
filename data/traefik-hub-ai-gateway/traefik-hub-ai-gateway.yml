@@ -1,0 +1,11 @@
+name: "Traefik Hub AI Gateway"
+description: "Control layer on top of the Traefik Hub API Gateway that adds middlewares for chat completion and other LLM traffic, alongside a separate MCP gateway. Proprietary commercial product offered by Traefik Labs."
+source_url: "https://doc.traefik.io/traefik-hub/ai-gateway/overview"
+featured: false
+category:
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/doc.traefik.io.ico"
+markdown: "## Overview\r\n\r\nTraefik Hub AI Gateway is a control layer on top of the Traefik Hub API Gateway that adds middlewares for chat completion and other LLM traffic, alongside a separate MCP gateway.\r\n\r\n## Features\r\n\r\n- Middlewares for chat completion and other LLM traffic\r\n- Separate MCP gateway\r\n- Control layer on Traefik Hub API Gateway\r\n\r\n## Pricing Model\r\n\r\nCommercial/Enterprise pricing.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://doc.traefik.io/traefik-hub/ai-gateway/overview#how-it-works\n"
+updated_at: "2026-12-07 19:52"

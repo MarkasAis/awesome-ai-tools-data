@@ -1,0 +1,14 @@
+name: "NeverCap"
+description: "NeverCap transcribes audio and video in over 100 languages with no minute limits, claims 96 percent accuracy and handles batches of up to 50 files."
+source_url: "https://nevercap.ai/"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+tags:
+  - "multilingual"
+  - "free-trial"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/nevercap.ai.ico"
+markdown: "## Overview\n\nNeverCap transcribes audio and video in over 100 languages with no minute limits, claims 96 percent accuracy and handles batches of up to 50 files.\n\n## Links\n\n- Website: <https://nevercap.ai/>\n\nListed under Transcription, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

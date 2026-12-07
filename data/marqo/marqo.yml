@@ -1,0 +1,13 @@
+name: "Marqo"
+description: "Managed vector database and search engine optimized for AI applications with multimodal search capabilities."
+source_url: "https://www.marqo.ai/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "ecommerce"
+  - "vector-databases"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/marqo.ai.ico"
+markdown: "## Overview\r\n\r\nMarqo provides a vector database and search service for easy integration with AI models.\r\n\r\n## Features\r\n\r\n- Vector, keyword, and hybrid search\r\n- Multimodal support\r\n- Managed cloud service\r\n\r\n## Pricing\r\n\r\nFree tier available, paid plans for production.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Use AI"
+description: "Use AI is one subscription covering more than 25 top language models in a single workspace for chat, web research, coding and writing."
+source_url: "https://use.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "llms"
+  - "research-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/use.ai.ico"
+markdown: "## Overview\n\nUse AI is one subscription covering more than 25 top language models in a single workspace for chat, web research, coding and writing.\n\n## Links\n\n- Website: <https://use.ai/>\n\nListed under AI Chatbots, Large Language Models, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

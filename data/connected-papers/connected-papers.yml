@@ -1,0 +1,12 @@
+name: "Connected Papers"
+description: "Connected Papers draws interactive graphs of related academic papers so researchers can find relevant work in their field."
+source_url: "https://connectedpapers.com/"
+featured: false
+category:
+  - "research-tools"
+  - "knowledge-management"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/connectedpapers.com.ico"
+markdown: "## Overview\n\nConnected Papers draws interactive graphs of related academic papers so researchers can find relevant work in their field.\n\n## Links\n\n- Website: <https://connectedpapers.com/>\n\nListed under Research Tools, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

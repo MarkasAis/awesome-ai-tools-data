@@ -1,0 +1,15 @@
+name: "Hi Translate"
+description: "Hi Translate translates chats in WhatsApp, Messenger and other social apps live, plus voice, photos and documents, across more than 140 languages."
+source_url: "https://hitranslate.ai/"
+featured: false
+category:
+  - "translation"
+  - "voice-translation"
+  - "image-translators"
+tags:
+  - "multilingual"
+  - "mobile-app"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/hitranslate.ai.ico"
+markdown: "## Overview\n\nHi Translate translates chats in WhatsApp, Messenger and other social apps live, plus voice, photos and documents, across more than 140 languages.\n\n## Links\n\n- Website: <https://hitranslate.ai/>\n\nListed under Translation, Voice Translation, Image Translators.\n"
+updated_at: "2026-12-07 19:52"

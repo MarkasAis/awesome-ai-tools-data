@@ -1,0 +1,15 @@
+name: "Monologue"
+description: "Monologue combines dictation, voice notes and meeting transcription with no bot joining the call, in one program running on Macs, iPads, iPhones and Apple Watches."
+source_url: "https://monologue.to/"
+featured: false
+category:
+  - "speech-to-text"
+  - "transcription"
+  - "productivity-tools"
+tags:
+  - "desktop-app"
+  - "mobile-app"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/monologue.to.ico"
+markdown: "## Overview\n\nMonologue combines dictation, voice notes and meeting transcription with no bot joining the call, in one program running on Macs, iPads, iPhones and Apple Watches.\n\n## Links\n\n- Website: <https://monologue.to/>\n\nListed under Speech to Text, Transcription, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

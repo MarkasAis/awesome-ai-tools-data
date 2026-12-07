@@ -1,0 +1,13 @@
+name: "Soundify"
+description: "Soundify turns a text description into a sound effect, useful for adding audio to videos and memes. The generator is free to use."
+source_url: "https://soundifytext.io/"
+featured: false
+category:
+  - "music-generators"
+  - "audio-editing"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/soundifytext.io.ico"
+markdown: "## Overview\n\nSoundify turns a text description into a sound effect, useful for adding audio to videos and memes. The generator is free to use.\n\n## Links\n\n- Website: <https://soundifytext.io/>\n\nListed under Music Generators, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

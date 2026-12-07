@@ -1,0 +1,12 @@
+name: "NinjaTools AI"
+description: "NinjaTools bundles dozens of AI tools for writing, images, music, code and research in one workspace under a single subscription."
+source_url: "https://ninjatools.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "content-generators"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/ninjatools.ai.ico"
+markdown: "## Overview\n\nNinjaTools bundles dozens of AI tools for writing, images, music, code and research in one workspace under a single subscription.\n\n## Links\n\n- Website: <https://ninjatools.ai/>\n\nListed under AI Chatbots, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

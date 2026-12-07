@@ -1,0 +1,12 @@
+name: "Patchright"
+description: "Patched Playwright for stealth automation."
+source_url: "https://github.com/Kaliiiiiiiiii-Vinyzu/patchright"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Patchright\r\n\r\n## Overview\r\n\r\nPatchright is a patched Playwright for stealth automation.\r\n\r\n## Features\r\n\r\n- Patched Playwright\r\n- Stealth automation\r\n- Open source\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

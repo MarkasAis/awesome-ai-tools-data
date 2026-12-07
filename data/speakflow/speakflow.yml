@@ -1,0 +1,14 @@
+name: "Speakflow"
+description: "Speakflow is a teleprompter whose text scrolls as you speak, available on web, Mac, Windows and iOS, with script saving, team sharing and video recording."
+source_url: "https://speakflow.com/"
+featured: false
+category:
+  - "screen-recording"
+  - "voice-assistants"
+tags:
+  - "desktop-app"
+  - "mobile-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/speakflow.com.ico"
+markdown: "## Overview\n\nSpeakflow is a teleprompter whose text scrolls as you speak, available on web, Mac, Windows and iOS, with script saving, team sharing and video recording.\n\n## Links\n\n- Website: <https://speakflow.com/>\n\nListed under Screen & Video Recording, Voice Assistants & Voice Agents.\n"
+updated_at: "2026-12-07 19:52"

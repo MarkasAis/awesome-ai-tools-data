@@ -1,0 +1,15 @@
+name: "Extremely Autonomous Agents"
+description: "Extremely Autonomous Agents puts a team of AI workers for sales, marketing and support on your own machine, running nonstop on your Copilot, Claude or ChatGPT subscription, API keys or local Ollama models."
+source_url: "https://github.com/maxkxd/extremely-autonomous-agents"
+featured: false
+category:
+  - "autonomous-agents"
+  - "local-ai"
+tags:
+  - "open-source"
+  - "local"
+  - "free-plan"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nExtremely Autonomous Agents puts a team of AI workers for sales, marketing and support on your own machine, running nonstop on your Copilot, Claude or ChatGPT subscription, API keys or local Ollama models.\n\n## Links\n\n- Repository: <https://github.com/maxkxd/extremely-autonomous-agents>\n\nLicense: AGPL-3.0.\n\nListed under Autonomous Agents, Local AI.\n"
+updated_at: "2026-12-07 19:52"

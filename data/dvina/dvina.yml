@@ -1,0 +1,12 @@
+name: "Dvina"
+description: "Dvina is a proactive AI assistant that follows your email, calendar and files and brings you what matters before you have to ask."
+source_url: "https://dvina.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "productivity-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/dvina.ai.ico"
+markdown: "## Overview\n\nDvina is a proactive AI assistant that follows your email, calendar and files and brings you what matters before you have to ask.\n\n## Links\n\n- Website: <https://dvina.ai/>\n\nListed under Personal Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

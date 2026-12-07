@@ -1,0 +1,16 @@
+name: "Gumloop"
+description: "Gumloop is a no-code automation platform that lets users build AI-powered workflows using a visual interface. It connects data sources and large language models to automate tasks. It offers a free tier and paid subscriptions."
+source_url: "https://gumloop.com/"
+featured: false
+category:
+  - "no-code-low-code"
+  - "workflow-automation"
+  - "web-scraping"
+tags:
+  - "no-code"
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/gumloop.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://gumloop.com/>\n"
+updated_at: "2026-12-07 19:52"

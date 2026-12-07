@@ -1,0 +1,13 @@
+name: "Cradl AI"
+description: "Cradl AI pulls values out of documents for automation teams, validates each one, sends only doubtful fields to a person for review and learns from corrections."
+source_url: "https://cradl.ai/"
+featured: false
+category:
+  - "document-extraction"
+  - "ocr"
+tags:
+  - "no-code"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/cradl.ai.ico"
+markdown: "## Overview\n\nCradl AI pulls values out of documents for automation teams, validates each one, sends only doubtful fields to a person for review and learns from corrections.\n\n## Links\n\n- Website: <https://cradl.ai/>\n\nListed under Document Extraction, OCR.\n"
+updated_at: "2026-12-07 19:52"

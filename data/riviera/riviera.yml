@@ -1,0 +1,13 @@
+name: "Riviera"
+description: "Riviera supplies AI voice agents for hotels that answer calls and guest questions and take action around the clock."
+source_url: "https://withriviera.com/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/withriviera.com.ico"
+markdown: "## Overview\n\nRiviera supplies AI voice agents for hotels that answer calls and guest questions and take action around the clock.\n\n## Links\n\n- Website: <https://withriviera.com/>\n\nListed under Voice Assistants & Voice Agents, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

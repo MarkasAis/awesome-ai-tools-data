@@ -1,0 +1,13 @@
+name: "Scribeist"
+description: "Scribeist offers writing workspaces built for novels, blogs and similar projects, with tracking for characters, timelines, search optimization and AI assistance you can turn on if wanted."
+source_url: "https://scribeist.com/"
+featured: false
+category:
+  - "creative-writing"
+  - "blog-writing"
+  - "seo-writing"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/scribeist.com.ico"
+markdown: "## Overview\n\nScribeist offers writing workspaces built for novels, blogs and similar projects, with tracking for characters, timelines, search optimization and AI assistance you can turn on if wanted.\n\n## Links\n\n- Website: <https://scribeist.com/>\n\nListed under Story & Book Writing, Blog Writing, SEO Writing.\n"
+updated_at: "2026-12-07 19:52"

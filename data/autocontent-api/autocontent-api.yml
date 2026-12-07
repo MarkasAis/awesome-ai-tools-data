@@ -1,0 +1,13 @@
+name: "AutoContent API"
+description: "Developers send PDFs, links, videos or text to AutoContent API's REST interface and receive podcasts, videos, infographics, slides and quizzes in return."
+source_url: "https://autocontentapi.com/"
+featured: false
+category:
+  - "content-generators"
+  - "podcast-tools"
+tags:
+  - "api"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/autocontentapi.com.ico"
+markdown: "## Overview\n\nDevelopers send PDFs, links, videos or text to AutoContent API's REST interface and receive podcasts, videos, infographics, slides and quizzes in return.\n\n## Links\n\n- Website: <https://autocontentapi.com/>\n\nListed under Content Generators, Podcast Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "teebe"
+description: "teebe is a macOS app for developers running several coding agents at once. It lists each git worktree with change badges and diffs, and flags merged ones that are safe to delete."
+source_url: "https://teebe.io/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/teebe.io.ico"
+markdown: "## Overview\n\nteebe is a macOS app for developers running several coding agents at once. It lists each git worktree with change badges and diffs, and flags merged ones that are safe to delete.\n\n## Links\n\n- Website: <https://teebe.io/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

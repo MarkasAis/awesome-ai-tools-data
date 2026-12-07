@@ -1,0 +1,13 @@
+name: "NextBrain AI"
+description: "cogit saves why your code changed: it stores the decisions and rejected options from each Claude Code message, links them to the resulting commits and answers questions about any file line. MIT-licensed, with a CLI."
+source_url: "https://nextbrain.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "no-code-low-code"
+  - "workflow-automation"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/nextbrain.ai.ico"
+markdown: "## Overview\n\ncogit saves why your code changed: it stores the decisions and rejected options from each Claude Code message, links them to the resulting commits and answers questions about any file line. MIT-licensed, with a CLI.\n\n## Links\n\n- Website: <https://nextbrain.ai/>\n\nListed under Data Analysis & BI, No-Code & Low-Code, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

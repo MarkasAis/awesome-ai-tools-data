@@ -1,0 +1,13 @@
+name: "Flora Incognita"
+description: "Flora Incognita is an app that identifies wild plants from photos, covering more than sixteen thousand vascular plant species worldwide."
+source_url: "https://floraincognita.de/"
+featured: false
+category:
+  - "image-recognition"
+  - "research-tools"
+tags:
+  - "mobile-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/floraincognita.de.ico"
+markdown: "## Overview\n\nFlora Incognita is an app that identifies wild plants from photos, covering more than sixteen thousand vascular plant species worldwide.\n\n## Links\n\n- Website: <https://floraincognita.de/>\n\nListed under Image Recognition & Vision, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

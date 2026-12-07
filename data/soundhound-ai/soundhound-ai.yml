@@ -1,0 +1,13 @@
+name: "SoundHound AI"
+description: "SoundHound AI runs the OASYS platform, which supports voice-first AI agents handling conversations about commerce, operations and service for large brands."
+source_url: "https://soundhound.com/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+tags:
+  - "enterprise"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/soundhound.com.ico"
+markdown: "## Overview\n\nSoundHound AI runs the OASYS platform, which supports voice-first AI agents handling conversations about commerce, operations and service for large brands.\n\n## Links\n\n- Website: <https://soundhound.com/>\n\nListed under Voice Assistants & Voice Agents, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

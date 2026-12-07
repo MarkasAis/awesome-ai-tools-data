@@ -1,0 +1,14 @@
+name: "Cognigy"
+description: "Cognigy provides an enterprise conversational AI platform for building voice and chatbots with low-code tools, analytics, and contact center integrations. It targets large organizations. Pricing is custom enterprise."
+source_url: "https://cognigy.com/"
+featured: false
+category:
+  - "customer-support"
+  - "no-code-low-code"
+  - "voice-assistants"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/cognigy.com.ico"
+markdown: "## Pricing\r\n\r\nEnterprise.\r\n\r\n## Links\r\n\r\n- Website: <https://cognigy.com/>\n"
+updated_at: "2026-12-07 19:52"

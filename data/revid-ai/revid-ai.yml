@@ -1,0 +1,13 @@
+name: "Revid AI"
+description: "Revid converts prompts, scripts, product pages, audio or PDFs into editable short videos, then helps creators publish them and automate recurring social posts."
+source_url: "https://revid.ai/"
+featured: false
+category:
+  - "text-to-video"
+  - "short-clips"
+  - "social-media"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/revid.ai.ico"
+markdown: "## Overview\n\nRevid converts prompts, scripts, product pages, audio or PDFs into editable short videos, then helps creators publish them and automate recurring social posts.\n\n## Links\n\n- Website: <https://revid.ai/>\n\nListed under Text to Video, Short Clips & Repurposing, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

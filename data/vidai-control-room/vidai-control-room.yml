@@ -1,0 +1,15 @@
+name: "Vidai Control Room"
+description: "Vidai Control Room is an AI gateway that runs inside your own network and applies cost limits, sensitive-data masking and model policies to traffic from staff, applications and coding agents such as Codex. A free Community edition exists."
+source_url: "https://vidaicontrol.com/platform"
+featured: false
+category:
+  - "llm-gateways"
+  - "ai-governance"
+tags:
+  - "self-hosted"
+  - "enterprise"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/vidaicontrol.com.ico"
+markdown: "## Overview\n\nVidai Control Room is an AI gateway that runs inside your own network and applies cost limits, sensitive-data masking and model policies to traffic from staff, applications and coding agents such as Codex. A free Community edition exists.\n\n## Links\n\n- Website: <https://vidaicontrol.com/platform>\n\nListed under LLM Gateways & Routers, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

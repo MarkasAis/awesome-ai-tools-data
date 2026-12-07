@@ -1,0 +1,13 @@
+name: "Creative Fabrica"
+description: "Creative Fabrica is a marketplace-style library of fonts, graphics and craft files for designers and makers, now with some AI assistance."
+source_url: "https://creativefabrica.com/"
+featured: false
+category:
+  - "graphic-design"
+  - "fonts-typography"
+  - "illustration"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/creativefabrica.com.ico"
+markdown: "## Overview\n\nCreative Fabrica is a marketplace-style library of fonts, graphics and craft files for designers and makers, now with some AI assistance.\n\n## Links\n\n- Website: <https://creativefabrica.com/>\n\nListed under Graphic Design, Fonts & Typography, Illustration Generators.\n"
+updated_at: "2026-12-07 19:52"

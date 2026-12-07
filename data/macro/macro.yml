@@ -1,0 +1,13 @@
+name: "Macro"
+description: "Macro gathers email, chat, tasks and AI agents in one inbox, with shared documents agents can edit live, memory-aware workspace search, and a customer list built from mail."
+source_url: "https://macro.com/"
+featured: false
+category:
+  - "productivity-tools"
+  - "document-assistants"
+  - "team-collaboration"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/macro.com.ico"
+markdown: "## Overview\n\nMacro gathers email, chat, tasks and AI agents in one inbox, with shared documents agents can edit live, memory-aware workspace search, and a customer list built from mail.\n\n## Links\n\n- Website: <https://macro.com/>\n\nListed under Productivity Tools, Document Assistants, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

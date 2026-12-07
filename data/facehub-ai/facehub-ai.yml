@@ -1,0 +1,12 @@
+name: "FaceHub AI"
+description: "FaceHub swaps faces in photos and videos online, giving selfie and social content creators a quick way to try on another person's look."
+source_url: "https://facengine.ai/"
+featured: false
+category:
+  - "photo-editors"
+  - "video-to-video"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/facengine.ai.ico"
+markdown: "## Overview\n\nFaceHub swaps faces in photos and videos online, giving selfie and social content creators a quick way to try on another person's look.\n\n## Links\n\n- Website: <https://facengine.ai/>\n\nListed under AI Photo Editors, Video to Video.\n"
+updated_at: "2026-12-07 19:52"

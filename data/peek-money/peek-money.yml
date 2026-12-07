@@ -1,0 +1,13 @@
+name: "Peek Money"
+description: "Peek is a personal finance app that tracks your spending automatically and uses AI to help you understand it and build better money habits."
+source_url: "https://peek.money/"
+featured: false
+category:
+  - "accounting"
+  - "coaching"
+tags:
+  - "mobile-app"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/peek.money.ico"
+markdown: "## Overview\n\nPeek is a personal finance app that tracks your spending automatically and uses AI to help you understand it and build better money habits.\n\n## Links\n\n- Website: <https://peek.money/>\n\nListed under Accounting & Bookkeeping, Coaching.\n"
+updated_at: "2026-12-07 19:52"

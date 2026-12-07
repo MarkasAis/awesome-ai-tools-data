@@ -1,0 +1,12 @@
+name: "pgvector-haskell"
+description: "Haskell bindings and examples for pgvector, enabling Haskell applications to treat PostgreSQL as a vector database."
+source_url: "https://github.com/pgvector/pgvector-haskell"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# pgvector-haskell\r\n\r\n**Category:** SDKs & Libraries  \r\n**Brand:** pgvector  \r\n**License:** MIT  \r\n**Language:** Haskell\r\n\r\nHaskell bindings for the pgvector PostgreSQL extension, allowing Haskell applications to use PostgreSQL as a vector database. Designed to work with the `postgresql-simple` library.\r\n\r\n---\r\n\r\n## Features\r\n\r\n- **Haskell bindings for pgvector**  \r\n  - Provides types and functions to work with pgvector columns from Haskell code.\r\n  - Enables storage and retrieval of vector data in PostgreSQL using the pgvector extension.\r\n\r\n- **Integration with `postgresql-simple`**  \r\n  - Explicit support for the `postgresql-simple` Haskell database library.  \r\n  - Library can be imported via:\r\n    ```haskell\r\n    import Pgvector\r\n    ```\r\n\r\n- **Database extension support**  \r\n  - Intended to be used with the PostgreSQL `pgvector` extension (e.g., enabling via `CREATE EXTENSION` in SQL).  \r\n  - Bridges Haskell types to the underlying `vector` column type provided by pgvector.\r\n\r\n- **Hackage-style dependency management**  \r\n  - Distributed as a Haskell package named `pgvector`.  \r\n  - Can be added to a `.cabal` file with version bounds, e.g.:\r\n    ```cabal\r\n    build-depends: pgvector >= 0.1 && < 0.2\r\n    ```\r\n\r\n- **Versioned and changelogged**  \r\n  - Includes a `CHANGELOG.md` for tracking changes across releases.\r\n\r\n---\r\n\r\n## Installation & Setup\r\n\r\n- Add to your `.cabal` file under `build-depends`:\r\n  ```cabal\r\n  pgvector >= 0.1 && < 0.2\r\n  ```\r\n- Ensure the PostgreSQL `pgvector` extension is installed and enabled in your database (e.g., via `CREATE EXTENSION pgvector;`).\r\n- Use with the `postgresql-simple` library in your Haskell application.\r\n\r\n---\r\n\r\n## Pricing\r\n\r\n- Open source, available under the MIT license (no usage fee).\n"
+updated_at: "2026-12-07 19:52"

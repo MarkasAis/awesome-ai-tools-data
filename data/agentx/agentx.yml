@@ -1,0 +1,14 @@
+name: "AgentX"
+description: "AgentX is an enterprise platform for orchestrating, evaluating, tracing and observing AI agents, covering everything from building multi-agent systems to monitoring them in production."
+source_url: "https://agentx.so/"
+featured: false
+category:
+  - "agent-builders"
+  - "llmops-observability"
+tags:
+  - "enterprise"
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/agentx.so.ico"
+markdown: "## Overview\n\nAgentX is an enterprise platform for orchestrating, evaluating, tracing and observing AI agents, covering everything from building multi-agent systems to monitoring them in production.\n\n## Links\n\n- Website: <https://agentx.so/>\n\nListed under Agent Builders & Frameworks, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

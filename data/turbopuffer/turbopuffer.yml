@@ -1,0 +1,11 @@
+name: "Turbopuffer"
+description: "Turbopuffer is a serverless, cloud-hosted vector database with managed paged storage, auto-scaling HNSW indexes, metadata filtering and pay-per-use pricing, built for cost-efficient storage at scale in RAG apps."
+source_url: "https://turbopuffer.com/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/turbopuffer.com.ico"
+markdown: "## Overview\r\n\r\nTurbopuffer is a managed serverless vector database designed for multi-tenant SaaS products.\r\n\r\n## Key Features\r\n\r\n- No enforced namespace limits\r\n- Cheapest managed option\r\n- Usage-based pricing\r\n\r\n## Pricing\r\n\r\nUsage-based, $64/mo minimum. No free tier.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "Memgraph"
+description: "Memgraph is a graph-enhanced vector database for hybrid graph and vector search in knowledge-graph RAG. It supports Cypher queries and HNSW vector indexes for multi-hop retrieval."
+source_url: "https://memgraph.com/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/memgraph.com.ico"
+markdown: "## Overview\r\n\r\nGraph DB with native vector search.\r\n\r\n## Features\r\n- Cypher + vector indexes\r\n\r\n## Use Cases\r\n- Knowledge graphs\r\n- KG-RAG\r\n\r\n## Comparisons\r\nVs pure vector: Native Cypher graph queries.\r\n\r\n## Pricing\r\nOSS free, Enterprise.\n"
+updated_at: "2026-12-07 19:52"

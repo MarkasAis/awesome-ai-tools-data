@@ -1,0 +1,13 @@
+name: "Numerous.ai"
+description: "Numerous.ai is a spreadsheet add-in that brings ChatGPT into Google Sheets and Excel for writing content, categorizing data and automating cell work."
+source_url: "https://numerous.ai/"
+featured: false
+category:
+  - "spreadsheets"
+  - "data-analysis"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/numerous.ai.ico"
+markdown: "## Overview\n\nNumerous.ai is a spreadsheet add-in that brings ChatGPT into Google Sheets and Excel for writing content, categorizing data and automating cell work.\n\n## Links\n\n- Website: <https://numerous.ai/>\n\nListed under Spreadsheets, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

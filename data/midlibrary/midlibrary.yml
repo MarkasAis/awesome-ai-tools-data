@@ -1,0 +1,11 @@
+name: "Midlibrary"
+description: "Midlibrary is a library of prompts and style references for people making images with Midjourney."
+source_url: "https://midlibrary.io/"
+featured: false
+category:
+  - "prompt-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/midlibrary.io.ico"
+markdown: "## Overview\n\nMidlibrary is a library of prompts and style references for people making images with Midjourney.\n\n## Links\n\n- Website: <https://midlibrary.io/>\n\nListed under Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

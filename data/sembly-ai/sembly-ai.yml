@@ -1,0 +1,14 @@
+name: "Sembly AI"
+description: "Sembly AI is an AI meeting assistant that records, transcribes, and generates meeting minutes and insights. It works with Zoom, Google Meet, and Microsoft Teams for professional teams. Freemium model with paid plans for advanced features."
+source_url: "https://sembly.ai/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "recorders-note-takers"
+  - "transcription"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/sembly.ai.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://sembly.ai/>\n"
+updated_at: "2026-12-07 19:52"

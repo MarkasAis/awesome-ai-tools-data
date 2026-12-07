@@ -1,0 +1,12 @@
+name: "BeeDone"
+description: "BeeDone is a to-do list for people with ADHD who struggle to begin a task, helping them start with a much smaller first step."
+source_url: "https://beedone.co/"
+featured: false
+category:
+  - "productivity-tools"
+  - "personal-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/beedone.co.ico"
+markdown: "## Overview\n\nBeeDone is a to-do list for people with ADHD who struggle to begin a task, helping them start with a much smaller first step.\n\n## Links\n\n- Website: <https://beedone.co/>\n\nListed under Productivity Tools, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

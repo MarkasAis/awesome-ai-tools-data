@@ -1,0 +1,15 @@
+name: "Zerve"
+description: "Zerve offers autonomous agents that create, test and check investment research ideas side by side, designed for financial institutions and run within their own infrastructure."
+source_url: "https://zerve.ai/"
+featured: false
+category:
+  - "investing-trading"
+  - "autonomous-agents"
+  - "data-analysis"
+tags:
+  - "enterprise"
+  - "self-hosted"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/zerve.ai.ico"
+markdown: "## Overview\n\nZerve offers autonomous agents that create, test and check investment research ideas side by side, designed for financial institutions and run within their own infrastructure.\n\n## Links\n\n- Website: <https://zerve.ai/>\n\nListed under Investing & Trading, Autonomous Agents, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

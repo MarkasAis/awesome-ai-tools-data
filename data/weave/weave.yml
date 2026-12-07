@@ -1,0 +1,13 @@
+name: "Weave"
+description: "Weave applies language models and machine learning to engineering output, estimating the volume and quality of work and how much AI contributed to it."
+source_url: "https://weaveos.com/"
+featured: false
+category:
+  - "marketing-analytics"
+  - "project-management"
+  - "code-review"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/weaveos.com.ico"
+markdown: "## Overview\n\nWeave applies language models and machine learning to engineering output, estimating the volume and quality of work and how much AI contributed to it.\n\n## Links\n\n- Website: <https://weaveos.com/>\n\nListed under Marketing Analytics, Project Management, Code Review.\n"
+updated_at: "2026-12-07 19:52"

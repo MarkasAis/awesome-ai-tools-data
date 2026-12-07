@@ -1,0 +1,13 @@
+name: "Phantomwriter"
+description: "Phantomwriter generates and schedules LinkedIn posts for you, a cheaper stand-in for a ghostwriter that saves hours of weekly writing."
+source_url: "https://phantomwriter.io/"
+featured: false
+category:
+  - "linkedin-tools"
+  - "content-generators"
+  - "social-media"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/phantomwriter.io.ico"
+markdown: "## Overview\n\nPhantomwriter generates and schedules LinkedIn posts for you, a cheaper stand-in for a ghostwriter that saves hours of weekly writing.\n\n## Links\n\n- Website: <https://phantomwriter.io/>\n\nListed under LinkedIn Tools, Content Generators, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Dog Breed Finder"
+description: "Dog Breed Finder checks an uploaded dog photo against 120 breeds and lists the three most likely matches in around ten seconds, free."
+source_url: "https://whatbreedismydog.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "pets"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/whatbreedismydog.com.ico"
+markdown: "## Overview\n\nDog Breed Finder checks an uploaded dog photo against 120 breeds and lists the three most likely matches in around ten seconds, free.\n\n## Links\n\n- Website: <https://whatbreedismydog.com/>\n\nListed under Image Recognition & Vision, Pets.\n"
+updated_at: "2026-12-07 19:52"

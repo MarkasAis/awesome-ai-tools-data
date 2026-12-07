@@ -1,0 +1,17 @@
+name: "PostHog"
+description: "Open-source product analytics platform that can be self-hosted to track user traffic, including AI-driven referrals. Offers feature flags, session replay, and analytics. Open source with cloud and self-hosted options."
+source_url: "https://posthog.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "marketing-analytics"
+  - "ai-search-visibility"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/posthog.com.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://posthog.com/>\r\n- Repository: <https://github.com/PostHog/posthog>\r\n\r\nLicense: MIT.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "CodeBuddy"
+description: "Tencent Cloud's coding helper built on its Hunyuan model. Developers get code chat, autocomplete, diagnosis of problems and suggestions for improving existing code."
+source_url: "https://copilot.tencent.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/copilot.tencent.com.ico"
+markdown: "## Overview\n\nTencent Cloud's coding helper built on its Hunyuan model. Developers get code chat, autocomplete, diagnosis of problems and suggestions for improving existing code.\n\n## Links\n\n- Website: <https://copilot.tencent.com/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

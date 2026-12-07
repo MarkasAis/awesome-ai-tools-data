@@ -1,0 +1,13 @@
+name: "BrowserStack"
+description: "BrowserStack rents out more than 3500 browsers and genuine iOS and Android devices so teams can test sites and apps across platforms, with AI features at each stage. A free trial exists."
+source_url: "https://browserstack.com/"
+featured: false
+category:
+  - "testing-qa"
+  - "developer-tools"
+tags:
+  - "free-trial"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/browserstack.com.ico"
+markdown: "## Overview\n\nBrowserStack rents out more than 3500 browsers and genuine iOS and Android devices so teams can test sites and apps across platforms, with AI features at each stage. A free trial exists.\n\n## Links\n\n- Website: <https://browserstack.com/>\n\nListed under Testing & QA, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,16 @@
+name: "Andromity"
+description: "Teams that want to audit what an AI did can use Andromity inside VS Code or a terminal, where each model call, file change and command appears live along with how far every turn reached."
+source_url: "https://github.com/agenticmarket/andromity"
+featured: false
+category:
+  - "code-assistants"
+  - "ai-governance"
+tags:
+  - "open-source"
+  - "cli"
+  - "plugin"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTeams that want to audit what an AI did can use Andromity inside VS Code or a terminal, where each model call, file change and command appears live along with how far every turn reached.\n\n## Links\n\n- Repository: <https://github.com/agenticmarket/andromity>\n\nLicense: MIT.\n\nListed under Code Assistants, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

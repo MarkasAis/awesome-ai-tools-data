@@ -1,0 +1,13 @@
+name: "README-AI"
+description: "README-AI generates README files for a repository automatically with AI, so developers get a structured project overview without writing it by hand."
+source_url: "https://github.com/eli64s/readme-ai"
+featured: false
+category:
+  - "api-docs"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nREADME-AI generates README files for a repository automatically with AI, so developers get a structured project overview without writing it by hand.\n\n## Links\n\n- Repository: <https://github.com/eli64s/readme-ai>\n\nLicense: MIT.\n\nListed under API Design & Documentation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

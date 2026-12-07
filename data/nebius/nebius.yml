@@ -1,0 +1,15 @@
+name: "Nebius"
+description: "AI-centric cloud platform offering GPU infrastructure and managed services for training and inference. Built for European enterprises and AI developers requiring compliant compute. Pricing is paid."
+source_url: "https://nebius.com/"
+featured: false
+category:
+  - "llms"
+  - "developer-tools"
+  - "content-generators"
+tags:
+  - "enterprise"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/nebius.com.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://nebius.com/>\n"
+updated_at: "2026-12-07 19:52"

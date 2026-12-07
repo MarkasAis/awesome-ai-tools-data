@@ -1,0 +1,12 @@
+name: "ruqu"
+description: "Rust crate for quantum circuit simulation and coherence assessment using min-cut gates. Integrates MWPM decoder and post-quantum signatures providing quantum-resistant security for AI safety in quantum-inspired vector computing environments."
+source_url: "https://crates.io/crates/ruqu"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nClassical simulation of quantum coherence for secure AI vector applications featuring post-quantum cryptography.\r\n\r\n## Features\r\n\r\n- Real-time coherence gates for secure processing\r\n- Min-cut aggregation with quantum-resistant guarantees\r\n- 50% FLOPs reduction in attention mechanisms\r\n- Post-quantum crypto integration for long-term security\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

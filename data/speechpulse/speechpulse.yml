@@ -1,0 +1,14 @@
+name: "SpeechPulse"
+description: "SpeechPulse is a voice typing tool that works offline, recognizing and translating speech in many languages and formatting the text with AI."
+source_url: "https://speechpulse.com/"
+featured: false
+category:
+  - "speech-to-text"
+  - "transcription"
+tags:
+  - "local"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/speechpulse.com.ico"
+markdown: "## Overview\n\nSpeechPulse is a voice typing tool that works offline, recognizing and translating speech in many languages and formatting the text with AI.\n\n## Links\n\n- Website: <https://speechpulse.com/>\n\nListed under Speech to Text, Transcription.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Koncert"
+description: "Koncert is an AI dialer for B2B sales teams, with low-latency calling, caller ID management and live coaching during outbound calls."
+source_url: "https://koncert.com/"
+featured: false
+category:
+  - "sales-assistants"
+  - "lead-generation"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/koncert.com.ico"
+markdown: "## Overview\n\nKoncert is an AI dialer for B2B sales teams, with low-latency calling, caller ID management and live coaching during outbound calls.\n\n## Links\n\n- Website: <https://koncert.com/>\n\nListed under Sales Assistants, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

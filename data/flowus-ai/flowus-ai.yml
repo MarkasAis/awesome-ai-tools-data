@@ -1,0 +1,13 @@
+name: "FlowUs AI"
+description: "FlowUs is a Chinese platform for building and publishing knowledge, with collaborative documents, AI writing help and translation across languages."
+source_url: "https://flowus.cn/"
+featured: false
+category:
+  - "document-assistants"
+  - "writing-assistants"
+  - "knowledge-management"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/flowus.cn.ico"
+markdown: "## Overview\n\nFlowUs is a Chinese platform for building and publishing knowledge, with collaborative documents, AI writing help and translation across languages.\n\n## Links\n\n- Website: <https://flowus.cn/>\n\nListed under Document Assistants, Writing Assistants, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

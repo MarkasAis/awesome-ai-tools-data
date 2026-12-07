@@ -1,0 +1,13 @@
+name: "DeerFlow"
+description: "DeerFlow is an open-source framework built on LangChain for creating agents that handle research, reporting and other long multi-step tasks."
+source_url: "https://deerflow.tech/"
+featured: false
+category:
+  - "agent-builders"
+  - "research-tools"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/deerflow.tech.ico"
+markdown: "## Overview\n\nDeerFlow is an open-source framework built on LangChain for creating agents that handle research, reporting and other long multi-step tasks.\n\n## Links\n\n- Website: <https://deerflow.tech/>\n\nListed under Agent Builders & Frameworks, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

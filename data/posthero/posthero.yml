@@ -1,0 +1,14 @@
+name: "PostHero"
+description: "PostHero schedules and publishes social content across X, Instagram, TikTok, LinkedIn and more, and your AI agent in Claude or ChatGPT can run it as well as the dashboard."
+source_url: "https://posthero.ai/"
+featured: false
+category:
+  - "social-media"
+  - "content-generators"
+tags:
+  - "free-plan"
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/posthero.ai.ico"
+markdown: "## Overview\n\nPostHero schedules and publishes social content across X, Instagram, TikTok, LinkedIn and more, and your AI agent in Claude or ChatGPT can run it as well as the dashboard.\n\n## Links\n\n- Website: <https://posthero.ai/>\n\nListed under Social Media Management, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

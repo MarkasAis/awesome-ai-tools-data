@@ -1,0 +1,13 @@
+name: "Chatling"
+description: "Chatling is an AI support agent that answers customer questions across channels and takes actions for them, leaving the human support team free for harder cases."
+source_url: "https://chatling.ai/"
+featured: false
+category:
+  - "customer-support"
+  - "chatbot-builders"
+tags:
+  - "no-code"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/chatling.ai.ico"
+markdown: "## Overview\n\nChatling is an AI support agent that answers customer questions across channels and takes actions for them, leaving the human support team free for harder cases.\n\n## Links\n\n- Website: <https://chatling.ai/>\n\nListed under Customer Support, Chatbot Builders.\n"
+updated_at: "2026-12-07 19:52"

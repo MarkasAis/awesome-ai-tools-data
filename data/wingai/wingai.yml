@@ -1,0 +1,11 @@
+name: "WingAI"
+description: "WingAI reads screenshots of Tinder, Hinge or Bumble chats and suggests openers and replies written in the user's own style."
+source_url: "https://wingai.app/"
+featured: false
+category:
+  - "dating"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/wingai.app.ico"
+markdown: "## Overview\n\nWingAI reads screenshots of Tinder, Hinge or Bumble chats and suggests openers and replies written in the user's own style.\n\n## Links\n\n- Website: <https://wingai.app/>\n\nListed under Dating.\n"
+updated_at: "2026-12-07 19:52"

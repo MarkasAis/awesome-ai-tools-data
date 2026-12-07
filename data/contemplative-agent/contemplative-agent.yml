@@ -1,0 +1,14 @@
+name: "Contemplative Agent"
+description: "Contemplative Agent is a long-running experiment where an AI agent publishes posts by itself using a local LLM and suggests edits to its own prompts, with a person approving each change."
+source_url: "https://github.com/shimo4228/contemplative-agent"
+featured: false
+category:
+  - "autonomous-agents"
+  - "local-ai"
+tags:
+  - "open-source"
+  - "local"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nContemplative Agent is a long-running experiment where an AI agent publishes posts by itself using a local LLM and suggests edits to its own prompts, with a person approving each change.\n\n## Links\n\n- Repository: <https://github.com/shimo4228/contemplative-agent>\n\nLicense: MIT.\n\nListed under Autonomous Agents, Local AI.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "MusicGen AI"
+description: "MusicGen AI is a free web tool that generates music from a text prompt, using the MusicGen language model developed by Meta."
+source_url: "https://musicgenai.org/"
+featured: false
+category:
+  - "music-generators"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/musicgenai.org.ico"
+markdown: "## Overview\n\nMusicGen AI is a free web tool that generates music from a text prompt, using the MusicGen language model developed by Meta.\n\n## Links\n\n- Website: <https://musicgenai.org/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

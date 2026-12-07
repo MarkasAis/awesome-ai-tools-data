@@ -1,0 +1,13 @@
+name: "CalPulse"
+description: "Photograph a restaurant menu and get calories and macros for each dish."
+source_url: "https://calpulse.ai/"
+featured: false
+category:
+  - "health-medicine"
+  - "image-recognition"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/calpulse.ai.ico"
+markdown: "## Overview\n\nPhotograph a restaurant menu and get calories and macros for each dish.\n\n## Links\n\n- Website: <https://calpulse.ai/>\n\nListed under Health & Medicine, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

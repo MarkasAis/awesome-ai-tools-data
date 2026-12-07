@@ -1,0 +1,14 @@
+name: "Symvol"
+description: "Symvol is an AI lab that makes instructional videos from your content, in your branding and in over thirty languages, for education institutions and charitable foundations."
+source_url: "https://symvol.io/"
+featured: false
+category:
+  - "text-to-video"
+  - "video-generators"
+  - "learning-assistants"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/symvol.io.ico"
+markdown: "## Overview\n\nSymvol is an AI lab that makes instructional videos from your content, in your branding and in over thirty languages, for education institutions and charitable foundations.\n\n## Links\n\n- Website: <https://symvol.io/>\n\nListed under Text to Video, AI Video Generators, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

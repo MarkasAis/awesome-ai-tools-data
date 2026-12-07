@@ -1,0 +1,12 @@
+name: "ReRoom AI"
+description: "Upload a room photo and get photorealistic redesigns in more than 20 interior styles."
+source_url: "https://reroom.ai/"
+featured: false
+category:
+  - "interior-architecture"
+  - "image-to-image"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/reroom.ai.ico"
+markdown: "## Overview\n\nUpload a room photo and get photorealistic redesigns in more than 20 interior styles.\n\n## Links\n\n- Website: <https://reroom.ai/>\n\nListed under Interior & Architecture, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

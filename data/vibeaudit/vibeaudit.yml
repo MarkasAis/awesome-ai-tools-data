@@ -1,0 +1,13 @@
+name: "VibeAudit"
+description: "VibeAudit reads your entire GitHub repo before launch, looking for holes in security, leaked data and payment bugs, then gives a readiness score and fixes written as prompts to paste into your AI editor."
+source_url: "https://vibeaudit.sh/"
+featured: false
+category:
+  - "code-review"
+  - "ai-security"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/vibeaudit.sh.ico"
+markdown: "## Overview\n\nVibeAudit reads your entire GitHub repo before launch, looking for holes in security, leaked data and payment bugs, then gives a readiness score and fixes written as prompts to paste into your AI editor.\n\n## Links\n\n- Website: <https://vibeaudit.sh/>\n\nListed under Code Review, AI Security.\n"
+updated_at: "2026-12-07 19:52"

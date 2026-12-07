@@ -1,0 +1,12 @@
+name: "MagicTellers"
+description: "MagicTellers turns written text into interactive stories enriched with images and other media, for readers, parents and young learners."
+source_url: "https://magictellers.com/"
+featured: false
+category:
+  - "creative-writing"
+  - "learning-assistants"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/magictellers.com.ico"
+markdown: "## Overview\n\nMagicTellers turns written text into interactive stories enriched with images and other media, for readers, parents and young learners.\n\n## Links\n\n- Website: <https://magictellers.com/>\n\nListed under Story & Book Writing, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

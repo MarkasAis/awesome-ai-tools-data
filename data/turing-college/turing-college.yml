@@ -1,0 +1,12 @@
+name: "Turing College"
+description: "An online school for working professionals with mentor-led programs on AI, programming and data, plus career support for graduates."
+source_url: "https://turingcollege.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "coaching"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/turingcollege.com.ico"
+markdown: "## Overview\n\nAn online school for working professionals with mentor-led programs on AI, programming and data, plus career support for graduates.\n\n## Links\n\n- Website: <https://turingcollege.com/>\n\nListed under Courses & Tutorials, Coaching.\n"
+updated_at: "2026-12-07 19:52"

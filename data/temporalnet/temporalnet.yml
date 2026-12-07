@@ -1,0 +1,13 @@
+name: "TemporalNet"
+description: "TemporalNet is a ControlNet model that keeps generated video frames consistent from one to the next, shared on Hugging Face."
+source_url: "https://huggingface.co/CiaraRowles/TemporalNet"
+featured: false
+category:
+  - "video-enhancers"
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nTemporalNet is a ControlNet model that keeps generated video frames consistent from one to the next, shared on Hugging Face.\n\n## Links\n\n- Website: <https://huggingface.co/CiaraRowles/TemporalNet>\n\nListed under Video Enhancers, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

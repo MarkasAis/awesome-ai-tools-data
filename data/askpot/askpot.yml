@@ -1,0 +1,12 @@
+name: "Askpot"
+description: "Askpot runs AI research for marketers, analyzing competitors and turning what it finds into insights that support faster decisions."
+source_url: "https://askpot.com/"
+featured: false
+category:
+  - "marketing-analytics"
+  - "research-tools"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/askpot.com.ico"
+markdown: "## Overview\n\nAskpot runs AI research for marketers, analyzing competitors and turning what it finds into insights that support faster decisions.\n\n## Links\n\n- Website: <https://askpot.com/>\n\nListed under Marketing Analytics, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

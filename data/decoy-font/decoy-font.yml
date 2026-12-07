@@ -1,0 +1,11 @@
+name: "Decoy Font"
+description: "A font-based tool for protecting text from unauthorized extraction and use by AI systems, part of the Mixfont experiments."
+source_url: "https://www.mixfont.com/experiments/decoy-font"
+featured: false
+category:
+  - "ai-security"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/mixfont.com.ico"
+markdown: "## Overview\r\n\r\nDecoy Font is a font-based tool for protecting text from unauthorized extraction by AI systems.\r\n\r\n## Features\r\n\r\n- Font-based protection\r\n- Text extraction prevention\r\n- Mixfont experiment\r\n\r\n## Pricing\r\n\r\nPricing information not available.\n"
+updated_at: "2026-12-07 19:52"

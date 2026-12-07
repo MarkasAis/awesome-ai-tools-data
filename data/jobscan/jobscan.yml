@@ -1,0 +1,12 @@
+name: "Jobscan"
+description: "Jobscan helps job seekers tune a resume and LinkedIn profile by matching keywords the way applicant tracking systems do."
+source_url: "https://jobscan.co/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/jobscan.co.ico"
+markdown: "## Overview\n\nJobscan helps job seekers tune a resume and LinkedIn profile by matching keywords the way applicant tracking systems do.\n\n## Links\n\n- Website: <https://jobscan.co/>\n\nListed under Resumes & Cover Letters, Job Search.\n"
+updated_at: "2026-12-07 19:52"

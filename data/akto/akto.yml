@@ -1,0 +1,13 @@
+name: "Akto"
+description: "Akto protects AI agents, both employee-used and in-house, with runtime guardrails, through its Atlas and Argus products."
+source_url: "https://akto.io/"
+featured: false
+category:
+  - "ai-security"
+  - "testing-qa"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/akto.io.ico"
+markdown: "## Overview\n\nAkto protects AI agents, both employee-used and in-house, with runtime guardrails, through its Atlas and Argus products.\n\n## Links\n\n- Website: <https://akto.io/>\n\nListed under AI Security, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

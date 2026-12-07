@@ -1,0 +1,12 @@
+name: "Markstream Vue"
+description: "Markstream Vue is an MIT-licensed renderer for streaming Markdown in AI chat interfaces, supporting Mermaid, KaTeX and server rendering, with integrations for Angular, Svelte, React and Vue."
+source_url: "https://markstream-vue.simonhe.me/"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/markstream-vue.simonhe.me.ico"
+markdown: "## Overview\n\nMarkstream Vue is an MIT-licensed renderer for streaming Markdown in AI chat interfaces, supporting Mermaid, KaTeX and server rendering, with integrations for Angular, Svelte, React and Vue.\n\n## Links\n\n- Website: <https://markstream-vue.simonhe.me/>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

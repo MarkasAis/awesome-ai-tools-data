@@ -1,0 +1,12 @@
+name: "Questgen"
+description: "Questgen builds quizzes from text, PDFs, web pages and videos, in formats such as multiple choice, true or false and fill in the blank."
+source_url: "https://questgen.ai/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/questgen.ai.ico"
+markdown: "## Overview\n\nQuestgen builds quizzes from text, PDFs, web pages and videos, in formats such as multiple choice, true or false and fill in the blank.\n\n## Links\n\n- Website: <https://questgen.ai/>\n\nListed under Quizzes & Flashcards, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

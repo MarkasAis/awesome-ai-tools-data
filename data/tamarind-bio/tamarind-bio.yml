@@ -1,0 +1,13 @@
+name: "Tamarind Bio"
+description: "Tamarind gives biotech researchers one interface to over 300 molecular design tools such as AlphaFold, RFdiffusion and BindCraft, usable through a web app, API or agents."
+source_url: "https://tamarind.bio/"
+featured: false
+category:
+  - "research-tools"
+  - "ml-platforms"
+tags:
+  - "api"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/tamarind.bio.ico"
+markdown: "## Overview\n\nTamarind gives biotech researchers one interface to over 300 molecular design tools such as AlphaFold, RFdiffusion and BindCraft, usable through a web app, API or agents.\n\n## Links\n\n- Website: <https://tamarind.bio/>\n\nListed under Research Tools, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

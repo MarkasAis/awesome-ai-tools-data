@@ -1,0 +1,12 @@
+name: "reconfigured"
+description: "reconfigured is a notepad for knowledge workers that captures thoughts and organizes and retrieves them with AI, so nobody has to file notes by hand."
+source_url: "https://reconfigured.io/"
+featured: false
+category:
+  - "note-taking"
+  - "knowledge-management"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/reconfigured.io.ico"
+markdown: "## Overview\n\nreconfigured is a notepad for knowledge workers that captures thoughts and organizes and retrieves them with AI, so nobody has to file notes by hand.\n\n## Links\n\n- Website: <https://reconfigured.io/>\n\nListed under Notes, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

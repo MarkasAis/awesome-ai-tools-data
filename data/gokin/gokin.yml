@@ -1,0 +1,15 @@
+name: "Gokin"
+description: "Gokin is an open source terminal coding agent that handles file work, code search, shell commands and git in plain language, and works with local Ollama models, with no telemetry."
+source_url: "https://github.com/ginkida/gokin"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+  - "local"
+  - "privacy-focused"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGokin is an open source terminal coding agent that handles file work, code search, shell commands and git in plain language, and works with local Ollama models, with no telemetry.\n\n## Links\n\n- Repository: <https://github.com/ginkida/gokin>\n\nLicense: MIT.\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

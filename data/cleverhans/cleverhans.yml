@@ -1,0 +1,12 @@
+name: "CleverHans"
+description: "Open-source library for creating adversarial attacks and benchmarking model resilience in machine learning systems. Provides implementations of adversarial examples and resilience evaluation tools."
+source_url: "https://github.com/cleverhans-lab/cleverhans"
+featured: false
+category:
+  - "ai-security"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nCleverHans is an open-source library for adversarial machine learning. It provides implementations of adversarial attack algorithms and tools for benchmarking the resilience of machine learning models against adversarial examples.\r\n\r\n## Features\r\n\r\n- Adversarial attack algorithms (FGSM, BIM, JSMA, Carlini-Wagner, DeepFool, etc.)\r\n- Adversarial training defenses\r\n- Model resilience benchmarking utilities\r\n- Support for TensorFlow and other ML frameworks\r\n- Python library with academic research focus\r\n\r\n## License\r\n\r\nMIT\r\n\r\n## Repository\r\n\r\nhttps://github.com/cleverhans-lab/cleverhans\n"
+updated_at: "2026-12-07 19:52"

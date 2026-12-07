@@ -1,0 +1,12 @@
+name: "ERNIE"
+description: "Baidu's ERNIE assistant and model site, where users chat with the company's language models, including a Flash preview of version 5.5."
+source_url: "https://ernie.baidu.com/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "llms"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/ernie.baidu.com.ico"
+markdown: "## Overview\n\nBaidu's ERNIE assistant and model site, where users chat with the company's language models, including a Flash preview of version 5.5.\n\n## Links\n\n- Website: <https://ernie.baidu.com/>\n\nListed under AI Chatbots, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "GradeWithAI"
+description: "GradeWithAI is a grading helper for teachers that drafts feedback from a rubric for typed essays, handwritten pages and assignments from learning management systems."
+source_url: "https://gradewithai.com/"
+featured: false
+category:
+  - "essay-checkers"
+  - "learning-assistants"
+tags: []
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/gradewithai.com.ico"
+markdown: "## Overview\n\nGradeWithAI is a grading helper for teachers that drafts feedback from a rubric for typed essays, handwritten pages and assignments from learning management systems.\n\n## Links\n\n- Website: <https://gradewithai.com/>\n\nListed under Essay Graders & Feedback, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

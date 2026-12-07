@@ -1,0 +1,12 @@
+name: "tau-bench"
+description: "Benchmark for evaluating tool-using language agents through dynamic conversations with simulated users and domain-specific APIs. Open-source project hosted on GitHub under sierra-research."
+source_url: "https://github.com/sierra-research/tau-bench"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\ntau-bench is an open-source benchmark for evaluating tool-using language agents through dynamic conversations with simulated users and domain-specific APIs.\r\n\r\n## Features\r\n\r\n- Evaluates tool-using language agents\r\n- Dynamic conversations with simulated users\r\n- Domain-specific API interactions\r\n- Designed for agent tool-use evaluation\r\n\r\n## License\r\n\r\nOpen-source (GitHub repository)\r\n\r\n## Repository\r\n\r\nhttps://github.com/sierra-research/tau-bench\n"
+updated_at: "2026-12-07 19:52"

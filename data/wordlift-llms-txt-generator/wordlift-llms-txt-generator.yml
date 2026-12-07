@@ -1,0 +1,11 @@
+name: "WordLift llms.txt Generator"
+description: "WordLift llms.txt Generator is a WordPress integration for generating llms.txt files. It helps WordPress site owners implement the llms.txt protocol for AI search visibility."
+source_url: "https://wordlift.io/generate-llms-txt"
+featured: false
+category:
+  - "ai-search-visibility"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/wordlift.io.ico"
+markdown: "## Overview\r\n\r\nWordLift llms.txt Generator is a WordPress integration for generating llms.txt files.\r\n\r\n## Features\r\n\r\n- WordPress integration\r\n- llms.txt generation for WordPress sites\r\n\r\n## Pricing\r\n\r\nPaid (WordLift platform).\n"
+updated_at: "2026-12-07 19:52"

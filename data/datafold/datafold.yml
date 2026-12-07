@@ -1,0 +1,13 @@
+name: "Datafold"
+description: "Datafold moves legacy data estates to the cloud platform you pick, makes the data ready for AI and builds enterprise AI apps, at a fixed price."
+source_url: "https://datafold.com/"
+featured: false
+category:
+  - "sql-database"
+  - "devops-cloud"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/datafold.com.ico"
+markdown: "## Overview\n\nDatafold moves legacy data estates to the cloud platform you pick, makes the data ready for AI and builds enterprise AI apps, at a fixed price.\n\n## Links\n\n- Website: <https://datafold.com/>\n\nListed under SQL & Database Assistants, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Fal"
+description: "Generative-media inference engine optimized for diffusion and real-time image/video workloads, providing scalable GPU inference for creative AI applications."
+source_url: "https://fal.ai/"
+featured: false
+category:
+  - "text-to-image"
+  - "video-generators"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/fal.ai.ico"
+markdown: "## Overview\r\n\r\nFal is a generative-media inference engine optimized for diffusion models and real-time image/video workloads.\r\n\r\n## Features\r\n\r\n- Optimized for diffusion and real-time image/video inference\r\n- Scalable GPU inference for generative media\r\n- API for integrating generative AI into applications\r\n\r\n## Pricing\r\n\r\nPaid. Pricing varies by model, usage, and inference volume.\n"
+updated_at: "2026-12-07 19:52"

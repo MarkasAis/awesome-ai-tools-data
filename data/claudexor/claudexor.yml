@@ -1,0 +1,14 @@
+name: "Claudexor"
+description: "Claudexor is a control plane for Cursor, OpenCode, Codex and Claude Code, local-first, that switches subscriptions based on quota, shares thread context, and supports review across models and parallel best-of-N attempts."
+source_url: "https://github.com/razzant/claudexor"
+featured: false
+category:
+  - "developer-tools"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nClaudexor is a control plane for Cursor, OpenCode, Codex and Claude Code, local-first, that switches subscriptions based on quota, shares thread context, and supports review across models and parallel best-of-N attempts.\n\n## Links\n\n- Repository: <https://github.com/razzant/claudexor>\n\nLicense: MIT.\n\nListed under Developer Tools, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

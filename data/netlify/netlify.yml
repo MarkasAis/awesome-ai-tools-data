@@ -1,0 +1,13 @@
+name: "Netlify"
+description: "Netlify hosts and deploys websites and web apps, whether you start from code, an AI agent or a prompt, and handles previews and sharing along the way."
+source_url: "https://netlify.com/"
+featured: false
+category:
+  - "devops-cloud"
+  - "website-builders"
+  - "app-builders"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/netlify.com.ico"
+markdown: "## Overview\n\nNetlify hosts and deploys websites and web apps, whether you start from code, an AI agent or a prompt, and handles previews and sharing along the way.\n\n## Links\n\n- Website: <https://netlify.com/>\n\nListed under DevOps & Cloud, AI Website Builders, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

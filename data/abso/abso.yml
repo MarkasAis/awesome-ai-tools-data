@@ -1,0 +1,14 @@
+name: "Abso"
+description: "Abso is a TypeScript SDK that lets developers call more than 100 LLM providers through one interface that follows the OpenAI request format."
+source_url: "https://github.com/lunary-ai/abso"
+featured: false
+category:
+  - "llm-gateways"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAbso is a TypeScript SDK that lets developers call more than 100 LLM providers through one interface that follows the OpenAI request format.\n\n## Links\n\n- Repository: <https://github.com/lunary-ai/abso>\n\nLicense: MIT.\n\nListed under LLM Gateways & Routers, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

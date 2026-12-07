@@ -1,0 +1,12 @@
+name: "Novel"
+description: "Novel is a rich text editor in the style of Notion with AI autocompletion that developers embed in their apps, built on Tiptap and the Vercel AI SDK."
+source_url: "https://novel.sh/"
+featured: false
+category:
+  - "developer-tools"
+  - "writing-assistants"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/novel.sh.ico"
+markdown: "## Overview\n\nNovel is a rich text editor in the style of Notion with AI autocompletion that developers embed in their apps, built on Tiptap and the Vercel AI SDK.\n\n## Links\n\n- Website: <https://novel.sh/>\n\nListed under Developer Tools, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

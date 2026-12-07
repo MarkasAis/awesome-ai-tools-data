@@ -1,0 +1,12 @@
+name: "Playwright MCP"
+description: "Official Playwright MCP server giving AI agents full browser control through structured accessibility snapshots."
+source_url: "https://github.com/microsoft/playwright-mcp"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Playwright MCP\r\n\r\n## Overview\r\n\r\nPlaywright MCP is the official Playwright MCP server giving AI agents full browser control through structured accessibility snapshots.\r\n\r\n## Features\r\n\r\n- MCP server for Playwright\r\n- AI agent browser control\r\n- Structured accessibility snapshots\r\n- Official Microsoft project\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Architect"
+description: "Architect is a macOS app with open code that ranks the functions of a JS or TS codebase by importance, sketches the call tree, and gives coding agents an MCP architecture contract to verify their changes against."
+source_url: "https://github.com/abhiramshaji-cyber/Architect"
+featured: false
+category:
+  - "developer-tools"
+  - "code-review"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nArchitect is a macOS app with open code that ranks the functions of a JS or TS codebase by importance, sketches the call tree, and gives coding agents an MCP architecture contract to verify their changes against.\n\n## Links\n\n- Repository: <https://github.com/abhiramshaji-cyber/Architect>\n\nLicense: Apache-2.0.\n\nListed under Developer Tools, Code Review.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Pazi"
+description: "Pazi lets you assemble a team of AI agents that plan and carry out the work of running a business from one dashboard while you stay in control."
+source_url: "https://pazi.ai/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "app-builders"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/pazi.ai.ico"
+markdown: "## Overview\n\nPazi lets you assemble a team of AI agents that plan and carry out the work of running a business from one dashboard while you stay in control.\n\n## Links\n\n- Website: <https://pazi.ai/>\n\nListed under Autonomous Agents, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "PhotoRestore.io"
+description: "PhotoRestore.io repairs old, torn, scratched or faded photos in about a minute while keeping faces unchanged. Two photos a month are free, and PNG downloads carry no watermark."
+source_url: "https://photorestore.io/"
+featured: false
+category:
+  - "photo-restoration"
+  - "image-enhancers"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/photorestore.io.ico"
+markdown: "## Overview\n\nPhotoRestore.io repairs old, torn, scratched or faded photos in about a minute while keeping faces unchanged. Two photos a month are free, and PNG downloads carry no watermark.\n\n## Links\n\n- Website: <https://photorestore.io/>\n\nListed under Photo Restoration, Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

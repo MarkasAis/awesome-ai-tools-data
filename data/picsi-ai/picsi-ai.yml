@@ -1,0 +1,14 @@
+name: "Picsi.AI"
+description: "Picsi.AI swaps faces across photos, GIFs and videos using InsightFace, and builds scenes that keep one person's identity consistent. It can be tried for free."
+source_url: "https://picsi.ai/"
+featured: false
+category:
+  - "photo-editors"
+  - "image-to-image"
+  - "emoji-sticker-gif"
+tags:
+  - "free-trial"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/picsi.ai.ico"
+markdown: "## Overview\n\nPicsi.AI swaps faces across photos, GIFs and videos using InsightFace, and builds scenes that keep one person's identity consistent. It can be tried for free.\n\n## Links\n\n- Website: <https://picsi.ai/>\n\nListed under AI Photo Editors, Image to Image, Emoji, Sticker & GIF Makers.\n"
+updated_at: "2026-12-07 19:52"

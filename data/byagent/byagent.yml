@@ -1,0 +1,14 @@
+name: "byagent"
+description: "byagent is a free command-line tool paired with an agent skill that turns the Markdown or HTML pages your coding agents produce into permanent links others can read and comment on."
+source_url: "https://byagent.dev/"
+featured: false
+category:
+  - "developer-tools"
+  - "team-collaboration"
+tags:
+  - "cli"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/byagent.dev.ico"
+markdown: "## Overview\n\nbyagent is a free command-line tool paired with an agent skill that turns the Markdown or HTML pages your coding agents produce into permanent links others can read and comment on.\n\n## Links\n\n- Website: <https://byagent.dev/>\n\nListed under Developer Tools, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

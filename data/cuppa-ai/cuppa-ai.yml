@@ -1,0 +1,15 @@
+name: "Cuppa AI"
+description: "Cuppa AI lets agencies and agents handle brand identity, SEO articles, ad creatives, UGC video, social posts and images through an MCP server, a command line tool and an API on your own AI keys."
+source_url: "https://cuppa.ai/"
+featured: false
+category:
+  - "marketing-content"
+  - "seo-writing"
+  - "content-generators"
+tags:
+  - "api"
+  - "cli"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/cuppa.ai.ico"
+markdown: "## Overview\n\nCuppa AI lets agencies and agents handle brand identity, SEO articles, ad creatives, UGC video, social posts and images through an MCP server, a command line tool and an API on your own AI keys.\n\n## Links\n\n- Website: <https://cuppa.ai/>\n\nListed under Marketing Content & Plans, SEO Writing, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

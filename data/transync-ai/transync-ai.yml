@@ -1,0 +1,13 @@
+name: "Transync AI"
+description: "Transync AI translates speech live in 60 languages for multilingual meetings, with voice playback, low delay and automatic meeting summaries."
+source_url: "https://transyncai.com/"
+featured: false
+category:
+  - "voice-translation"
+  - "meeting-assistants"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/transyncai.com.ico"
+markdown: "## Overview\n\nTransync AI translates speech live in 60 languages for multilingual meetings, with voice playback, low delay and automatic meeting summaries.\n\n## Links\n\n- Website: <https://transyncai.com/>\n\nListed under Voice Translation, Meeting Assistants.\n"
+updated_at: "2026-12-07 19:52"

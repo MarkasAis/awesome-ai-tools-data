@@ -1,0 +1,14 @@
+name: "BIGVU"
+description: "BIGVU packs a teleprompter, AI subtitles, scripting, editing, eye-contact fixing, voice tools and post scheduling into one app for realtors, coaches and marketers."
+source_url: "https://bigvu.tv/"
+featured: false
+category:
+  - "video-editors"
+  - "captions-subtitles"
+  - "script-writing"
+tags:
+  - "mobile-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/bigvu.tv.ico"
+markdown: "## Overview\n\nBIGVU packs a teleprompter, AI subtitles, scripting, editing, eye-contact fixing, voice tools and post scheduling into one app for realtors, coaches and marketers.\n\n## Links\n\n- Website: <https://bigvu.tv/>\n\nListed under AI Video Editors, Captions & Subtitles, Script Writing.\n"
+updated_at: "2026-12-07 19:52"

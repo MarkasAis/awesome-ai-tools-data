@@ -1,0 +1,12 @@
+name: "Inkbox"
+description: "Inkbox gives each AI agent a persistent identity with a personal email address, phone number, iMessage and WhatsApp, plus a machine to run on."
+source_url: "https://inkbox.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "agent-builders"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/inkbox.ai.ico"
+markdown: "## Overview\n\nInkbox gives each AI agent a persistent identity with a personal email address, phone number, iMessage and WhatsApp, plus a machine to run on.\n\n## Links\n\n- Website: <https://inkbox.ai/>\n\nListed under Agent Infrastructure, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

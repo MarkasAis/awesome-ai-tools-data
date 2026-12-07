@@ -1,0 +1,12 @@
+name: "Layla"
+description: "Layla is a chat-based trip planner that builds tailored itineraries and road trips, then helps travelers carry the plan through to booking hotels and activities."
+source_url: "https://layla.ai/"
+featured: false
+category:
+  - "travel-planning"
+  - "ai-chatbots"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/layla.ai.ico"
+markdown: "## Overview\n\nLayla is a chat-based trip planner that builds tailored itineraries and road trips, then helps travelers carry the plan through to booking hotels and activities.\n\n## Links\n\n- Website: <https://layla.ai/>\n\nListed under Travel Planning, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

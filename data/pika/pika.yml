@@ -1,0 +1,13 @@
+name: "Pika"
+description: "Pika is a creative platform for making AI video, pictures and sound, bringing several third-party video models together in one workspace."
+source_url: "https://pika.art/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+  - "image-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/pika.art.ico"
+markdown: "## Overview\n\nPika is a creative platform for making AI video, pictures and sound, bringing several third-party video models together in one workspace.\n\n## Links\n\n- Website: <https://pika.art/>\n\nListed under AI Video Generators, Text to Video, Image to Video.\n"
+updated_at: "2026-12-07 19:52"

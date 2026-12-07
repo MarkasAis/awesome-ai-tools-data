@@ -1,0 +1,13 @@
+name: "Slidely AI"
+description: "PowerPoint add-in that builds on-brand slides or improves existing ones, aimed at professionals who want faster presentation design."
+source_url: "https://slidely.ai/"
+featured: false
+category:
+  - "presentations"
+  - "design-assistants"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/slidely.ai.ico"
+markdown: "## Overview\n\nPowerPoint add-in that builds on-brand slides or improves existing ones, aimed at professionals who want faster presentation design.\n\n## Links\n\n- Website: <https://slidely.ai/>\n\nListed under Presentation Makers, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

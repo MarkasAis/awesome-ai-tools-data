@@ -1,0 +1,14 @@
+name: "EU AI Act MCP Server"
+description: "EU AI Act MCP Server is an open-source MCP server with compliance tools including risk classification, prohibited practice checks, and transparency disclosures for EU AI Act compliance."
+source_url: "https://github.com/SonnyLabs/EU_AI_ACT_MCP"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nEU AI Act MCP Server is an open-source MCP server providing compliance tools for EU AI Act, including risk classification, prohibited practice checks, and transparency disclosures.\r\n\r\n## Features\r\n\r\n- Risk classification\r\n- Prohibited practice checks\r\n- Transparency disclosures\r\n- MCP server protocol\r\n- EU AI Act compliance tools\r\n\r\n## Pricing\r\n\r\nFree and open-source.\r\n\r\n## Repository\r\n\r\nhttps://github.com/SonnyLabs/EU_AI_ACT_MCP\n"
+updated_at: "2026-12-07 19:52"

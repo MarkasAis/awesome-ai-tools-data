@@ -1,0 +1,13 @@
+name: "MyVocal.AI"
+description: "MyVocal.AI has tools for cloning voices, turning text into speech, making AI covers of songs and creating music from text, with public audio samples to hear first."
+source_url: "https://myvocal.ai/"
+featured: false
+category:
+  - "voice-cloning"
+  - "text-to-speech"
+  - "music-generators"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/myvocal.ai.ico"
+markdown: "## Overview\n\nMyVocal.AI has tools for cloning voices, turning text into speech, making AI covers of songs and creating music from text, with public audio samples to hear first.\n\n## Links\n\n- Website: <https://myvocal.ai/>\n\nListed under Voice Cloning, Text to Speech, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

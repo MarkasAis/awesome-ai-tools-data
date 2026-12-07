@@ -1,0 +1,11 @@
+name: "HeatWave"
+description: "A feature for MySQL that integrates vector store capabilities, allowing users to store and process vector embeddings for AI applications."
+source_url: "https://docs.oracle.com/en-us/iaas/mysql-database/home.htm"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.oracle.com.ico"
+markdown: "# HeatWave\r\n\r\nHeatWave is a feature for MySQL that integrates vector store capabilities, allowing users to store and process vector embeddings for AI applications.\r\n\r\n## Features\r\n\r\n*   Integrates vector store capabilities with MySQL.\r\n*   Enables storage and processing of vector embeddings.\r\n*   Designed for AI applications.\r\n\r\n## Pricing\r\n\r\nPricing information is not available from the provided content.\n"
+updated_at: "2026-12-07 19:52"

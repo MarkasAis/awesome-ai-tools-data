@@ -1,0 +1,13 @@
+name: "AT&T Natural Voices"
+description: "AT&T Natural Voices is a proprietary text-to-speech system developed by AT&T Labs, first released with an unknown date and last updated in 2008. It supports multiple English variants, French, German, Italian, and Spanish with 20 voices available."
+source_url: "https://www.att.com/"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "enterprise"
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/att.com.ico"
+markdown: "## Overview\r\n\r\nAT&T Natural Voices is a proprietary text-to-speech system developed by AT&T Labs.\r\n\r\n## Technical Details\r\n\r\n- **First public release date**: Unknown\r\n- **Latest stable version**: 2008\r\n- **License**: Proprietary\r\n- **Available languages**: English (British), English (Indian), English (US), French, French (Canadian), German, Italian, Spanish (Latin American)\r\n- **Available voices**: 20\r\n- **Programming language**: C++\r\n- **Operating system(s)**: Linux, Windows\r\n\r\n## Technical Voice Details\r\n\r\n- SSML support: Yes\r\n- SAPI version: 5.1\n"
+updated_at: "2026-12-07 19:52"

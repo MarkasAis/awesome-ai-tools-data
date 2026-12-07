@@ -1,0 +1,13 @@
+name: "Bizplanr"
+description: "Bizplanr is a free generator that drafts professional business plans quickly, aimed at founders seeking funding."
+source_url: "https://bizplanr.ai/"
+featured: false
+category:
+  - "business-strategy"
+  - "document-assistants"
+tags:
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/bizplanr.ai.ico"
+markdown: "## Overview\n\nBizplanr is a free generator that drafts professional business plans quickly, aimed at founders seeking funding.\n\n## Links\n\n- Website: <https://bizplanr.ai/>\n\nListed under Business Ideas & Strategy, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

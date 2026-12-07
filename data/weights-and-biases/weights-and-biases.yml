@@ -1,0 +1,15 @@
+name: "Weights & Biases"
+description: "MLOps platform for experiment tracking, model registry, and performance monitoring for GPU training runs, providing tools to track, visualize, and optimize machine learning experiments."
+source_url: "https://forge.coreweave.com/wandb"
+featured: false
+category:
+  - "research-tools"
+  - "marketing-analytics"
+  - "monitoring-logs"
+tags:
+  - "api"
+  - "enterprise"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/forge.coreweave.com.ico"
+markdown: "## Overview\r\n\r\nWeights & Biases is an MLOps platform for experiment tracking, model registry, and performance monitoring for GPU training runs.\r\n\r\n## Features\r\n\r\n- Experiment tracking for ML training\r\n- Model registry and versioning\r\n- Performance monitoring and visualization\r\n- GPU training run tracking\r\n- Hyperparameter optimization\r\n- Collaboration tools for ML teams\r\n\r\n## Pricing\r\n\r\nPaid. Free tier available for individuals; team and enterprise plans with usage-based pricing.\n"
+updated_at: "2026-12-07 19:52"

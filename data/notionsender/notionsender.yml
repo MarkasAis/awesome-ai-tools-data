@@ -1,0 +1,13 @@
+name: "NotionSender"
+description: "NotionSender connects Notion to Apple Mail, Gmail and Outlook, so you can archive received messages inside Notion and write replies from a page."
+source_url: "https://notionsender.com/"
+featured: false
+category:
+  - "email-assistants"
+  - "workflow-automation"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/notionsender.com.ico"
+markdown: "## Overview\n\nNotionSender connects Notion to Apple Mail, Gmail and Outlook, so you can archive received messages inside Notion and write replies from a page.\n\n## Links\n\n- Website: <https://notionsender.com/>\n\nListed under Email Assistants, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

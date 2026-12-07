@@ -1,0 +1,13 @@
+name: "Vocareum"
+description: "Lab infrastructure for teaching AI, cloud and data: instructors set up real environments, describe simulations in everyday words and release them to their LMS."
+source_url: "https://vocareum.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags:
+  - "enterprise"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/vocareum.com.ico"
+markdown: "## Overview\n\nLab infrastructure for teaching AI, cloud and data: instructors set up real environments, describe simulations in everyday words and release them to their LMS.\n\n## Links\n\n- Website: <https://vocareum.com/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

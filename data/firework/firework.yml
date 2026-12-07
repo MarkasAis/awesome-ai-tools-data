@@ -1,0 +1,13 @@
+name: "Firework"
+description: "Firework is a video commerce platform where brands publish shoppable short videos and live shopping that connect online customers with the in-store feel."
+source_url: "https://firework.com/"
+featured: false
+category:
+  - "ecommerce"
+  - "video-generators"
+  - "sales-assistants"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/firework.com.ico"
+markdown: "## Overview\n\nFirework is a video commerce platform where brands publish shoppable short videos and live shopping that connect online customers with the in-store feel.\n\n## Links\n\n- Website: <https://firework.com/>\n\nListed under E-commerce, AI Video Generators, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

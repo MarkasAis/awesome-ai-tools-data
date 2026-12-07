@@ -1,0 +1,12 @@
+name: "Customer.io"
+description: "Customer.io is a platform for building personalized, automated customer journeys over email, push, SMS, WhatsApp and in-app messages."
+source_url: "https://customer.io/"
+featured: false
+category:
+  - "crm"
+  - "marketing-content"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/customer.io.ico"
+markdown: "## Overview\n\nCustomer.io is a platform for building personalized, automated customer journeys over email, push, SMS, WhatsApp and in-app messages.\n\n## Links\n\n- Website: <https://customer.io/>\n\nListed under CRM, Marketing Content & Plans.\n"
+updated_at: "2026-12-07 19:52"

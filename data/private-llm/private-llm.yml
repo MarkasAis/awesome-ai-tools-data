@@ -1,0 +1,17 @@
+name: "Private LLM"
+description: "Private LLM runs DeepSeek R1, Llama and Qwen models on iPhone, iPad and Mac with no internet needed, for a one-off payment instead of a subscription."
+source_url: "https://privatellm.app/"
+featured: false
+category:
+  - "local-ai"
+  - "ai-chatbots"
+  - "llms"
+tags:
+  - "local"
+  - "mobile-app"
+  - "desktop-app"
+  - "privacy-focused"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/privatellm.app.ico"
+markdown: "## Overview\n\nPrivate LLM runs DeepSeek R1, Llama and Qwen models on iPhone, iPad and Mac with no internet needed, for a one-off payment instead of a subscription.\n\n## Links\n\n- Website: <https://privatellm.app/>\n\nListed under Local AI, AI Chatbots, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

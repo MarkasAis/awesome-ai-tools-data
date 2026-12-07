@@ -1,0 +1,12 @@
+name: "Neighbor"
+description: "Ruby gem for approximate nearest neighbor search that can integrate with pgvector and other backends to power vector similarity search in Ruby applications."
+source_url: "https://github.com/ankane/neighbor"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Neighbor\r\n\r\n**Category:** SDKs & Libraries  \r\n**Website:** https://github.com/ankane/neighbor  \r\n**Ecosystem:** Ruby, Rails\r\n\r\n## Overview\r\nNeighbor is a Ruby gem that adds approximate nearest neighbor (ANN) and vector similarity search to Rails applications. It integrates with multiple database backends, including pgvector, to enable efficient vector-based querying directly from Ruby.\r\n\r\n## Features\r\n- **Nearest neighbor search for Rails**  \r\n  - Provides high-level Ruby/Rails interfaces for performing nearest neighbor and similarity searches.\r\n\r\n- **Database backend support**\r\n  - **Postgres**\r\n    - Supports the `cube` extension.\r\n    - Supports the `pgvector` extension for vector similarity search.\r\n  - **MariaDB 11.8**\r\n    - Native support for nearest neighbor search on this version.\r\n  - **MySQL 9 (experimental)**\r\n    - Nearest neighbor searching supported when using HeatWave (experimental status).\r\n  - **SQLite (experimental)**\r\n    - Supports vector search via `sqlite-vec`.\r\n\r\n- **Additional ecosystem integrations**\r\n  - Companion libraries for other storage backends:\r\n    - **Redis** via `neighbor-redis`.\r\n    - **S3-based vectors** via `neighbor-s3`.\r\n\r\n- **Ruby gem packaging**\r\n  - Distributed as a standard Ruby gem for easy inclusion in Rails and other Ruby applications.\r\n\r\n- **Open-source licensing**\r\n  - Licensed under the MIT license.\r\n\r\n## Pricing\r\nNeighbor is open source under the MIT license and can be used free of charge.\n"
+updated_at: "2026-12-07 19:52"

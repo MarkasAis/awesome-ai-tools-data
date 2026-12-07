@@ -1,0 +1,15 @@
+name: "OpenSEO"
+description: "OpenSEO is an open-source substitute for big SEO suites with keyword research, backlink data, position tracking and site audits. Billing follows usage, self-hosting costs nothing, and agents connect through MCP."
+source_url: "https://openseo.so/"
+featured: false
+category:
+  - "seo-tools"
+  - "ai-search-visibility"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/openseo.so.ico"
+markdown: "## Overview\n\nOpenSEO is an open-source substitute for big SEO suites with keyword research, backlink data, position tracking and site audits. Billing follows usage, self-hosting costs nothing, and agents connect through MCP.\n\n## Links\n\n- Website: <https://openseo.so/>\n\nListed under SEO, AI Search Visibility (GEO).\n"
+updated_at: "2026-12-07 19:52"

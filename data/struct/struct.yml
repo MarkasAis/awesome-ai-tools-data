@@ -1,0 +1,13 @@
+name: "Struct"
+description: "Struct provides observability for teams with coding agents: the agents attach live metrics, logs and traces with no redeploy, then query them through CLI or MCP and set alerts."
+source_url: "https://struct.ai/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "devops-cloud"
+tags:
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/struct.ai.ico"
+markdown: "## Overview\n\nStruct provides observability for teams with coding agents: the agents attach live metrics, logs and traces with no redeploy, then query them through CLI or MCP and set alerts.\n\n## Links\n\n- Website: <https://struct.ai/>\n\nListed under Monitoring & Logs, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

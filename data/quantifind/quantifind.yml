@@ -1,0 +1,13 @@
+name: "Quantifind"
+description: "Quantifind is a risk intelligence platform for compliance and security teams, helping them catch threats early, lower risk and justify decisions with evidence."
+source_url: "https://quantifind.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "ai-security"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/quantifind.com.ico"
+markdown: "## Overview\n\nQuantifind is a risk intelligence platform for compliance and security teams, helping them catch threats early, lower risk and justify decisions with evidence.\n\n## Links\n\n- Website: <https://quantifind.com/>\n\nListed under Data Analysis & BI, AI Security.\n"
+updated_at: "2026-12-07 19:52"

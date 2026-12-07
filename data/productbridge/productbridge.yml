@@ -1,0 +1,13 @@
+name: "ProductBridge"
+description: "ProductBridge keeps chat, a help center, surveys, boards for feedback, a roadmap and a changelog together on a single customer record, so product teams see what to build and whom to inform."
+source_url: "https://productbridge.io/"
+featured: false
+category:
+  - "customer-support"
+  - "forms-surveys"
+  - "data-analysis"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/productbridge.io.ico"
+markdown: "## Overview\n\nProductBridge keeps chat, a help center, surveys, boards for feedback, a roadmap and a changelog together on a single customer record, so product teams see what to build and whom to inform.\n\n## Links\n\n- Website: <https://productbridge.io/>\n\nListed under Customer Support, Forms & Surveys, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

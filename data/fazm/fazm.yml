@@ -1,0 +1,15 @@
+name: "Fazm"
+description: "Fazm is a macOS app with a local AI agent that sees your screen and listens to your voice, then works across your apps, web browsers, files and routines for you."
+source_url: "https://github.com/mediar-ai/fazm"
+featured: false
+category:
+  - "personal-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "local"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFazm is a macOS app with a local AI agent that sees your screen and listens to your voice, then works across your apps, web browsers, files and routines for you.\n\n## Links\n\n- Repository: <https://github.com/mediar-ai/fazm>\n\nListed under Personal Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

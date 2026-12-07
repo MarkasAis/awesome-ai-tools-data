@@ -1,0 +1,15 @@
+name: "muster"
+description: "muster is an MIT-licensed server you host yourself that shows coding agent sessions from several machines' tmux panes in a phone web app, adding dictation, push alerts, MCP tools and a board for tasks."
+source_url: "https://github.com/ZacxDev/muster"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "mobile-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nmuster is an MIT-licensed server you host yourself that shows coding agent sessions from several machines' tmux panes in a phone web app, adding dictation, push alerts, MCP tools and a board for tasks.\n\n## Links\n\n- Repository: <https://github.com/ZacxDev/muster>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

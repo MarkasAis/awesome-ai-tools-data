@@ -1,0 +1,13 @@
+name: "Bind AI"
+description: "Bind AI is a code editor with built-in AI chat that writes code and builds full-stack web apps, using several models such as Claude, Gemini and ChatGPT, with GitHub integration."
+source_url: "https://getbind.co/"
+featured: false
+category:
+  - "code-assistants"
+  - "app-builders"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/getbind.co.ico"
+markdown: "## Overview\n\nBind AI is a code editor with built-in AI chat that writes code and builds full-stack web apps, using several models such as Claude, Gemini and ChatGPT, with GitHub integration.\n\n## Links\n\n- Website: <https://getbind.co/>\n\nListed under Code Assistants, AI App Builders, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

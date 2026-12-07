@@ -1,0 +1,12 @@
+name: "WishBot"
+description: "WishBot makes custom greeting cards, with editable designs and messages, that you can send to people."
+source_url: "https://wishbot.app/"
+featured: false
+category:
+  - "gift-ideas"
+  - "image-generators"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/wishbot.app.ico"
+markdown: "## Overview\n\nWishBot makes custom greeting cards, with editable designs and messages, that you can send to people.\n\n## Links\n\n- Website: <https://wishbot.app/>\n\nListed under Gift Ideas, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

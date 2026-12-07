@@ -1,0 +1,14 @@
+name: "Recraft"
+description: "An AI art generator for creating vector art, icons, and illustrations. It offers tools for professional graphic design workflows."
+source_url: "https://recraft.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "logo-icon-makers"
+  - "text-to-image"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/recraft.ai.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://recraft.ai/>\r\n\r\nLicense: Proprietary.\n"
+updated_at: "2026-12-07 19:52"

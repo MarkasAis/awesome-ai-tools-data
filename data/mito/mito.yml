@@ -1,0 +1,13 @@
+name: "Mito"
+description: "Mito brings AI into Jupyter notebook work, with an agent, Streamlit apps, database connections and SQL for exploratory analysis and automation."
+source_url: "https://trymito.io/"
+featured: false
+category:
+  - "data-analysis"
+  - "code-assistants"
+  - "spreadsheets"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/trymito.io.ico"
+markdown: "## Overview\n\nMito brings AI into Jupyter notebook work, with an agent, Streamlit apps, database connections and SQL for exploratory analysis and automation.\n\n## Links\n\n- Website: <https://trymito.io/>\n\nListed under Data Analysis & BI, Code Assistants, Spreadsheets.\n"
+updated_at: "2026-12-07 19:52"

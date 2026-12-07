@@ -1,0 +1,13 @@
+name: "DeeVid AI"
+description: "DeeVid AI generates videos and images from prompts using models such as Veo, Sora and Kling, and it can be tried for free."
+source_url: "https://deevid.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/deevid.ai.ico"
+markdown: "## Overview\n\nDeeVid AI generates videos and images from prompts using models such as Veo, Sora and Kling, and it can be tried for free.\n\n## Links\n\n- Website: <https://deevid.ai/>\n\nListed under AI Video Generators, Text to Video.\n"
+updated_at: "2026-12-07 19:52"

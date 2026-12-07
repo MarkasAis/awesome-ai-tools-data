@@ -1,0 +1,13 @@
+name: "FlowMuse AI"
+description: "FlowMuse AI is a visual canvas for agent workflows where teams link multimodal models, run several generations at once and work together on content."
+source_url: "https://flowmuse.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "content-generators"
+  - "image-generators"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/flowmuse.ai.ico"
+markdown: "## Overview\n\nFlowMuse AI is a visual canvas for agent workflows where teams link multimodal models, run several generations at once and work together on content.\n\n## Links\n\n- Website: <https://flowmuse.ai/>\n\nListed under Workflow Automation, Content Generators, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

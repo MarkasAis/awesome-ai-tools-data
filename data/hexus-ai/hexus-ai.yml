@@ -1,0 +1,13 @@
+name: "Hexus AI"
+description: "Hexus helps teams produce demos, guides and videos of their product on one shared content platform, so they can present what they sell."
+source_url: "https://hexus.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "content-generators"
+  - "courses-tutorials"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/hexus.ai.ico"
+markdown: "## Overview\n\nHexus helps teams produce demos, guides and videos of their product on one shared content platform, so they can present what they sell.\n\n## Links\n\n- Website: <https://hexus.ai/>\n\nListed under AI Video Generators, Content Generators, Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

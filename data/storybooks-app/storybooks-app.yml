@@ -1,0 +1,12 @@
+name: "Storybooks App"
+description: "Storybooks creates personalized stories for children that build reading skills, creativity and social-emotional awareness at storytime."
+source_url: "https://storybooks.app/"
+featured: false
+category:
+  - "creative-writing"
+  - "learning-assistants"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/storybooks.app.ico"
+markdown: "## Overview\n\nStorybooks creates personalized stories for children that build reading skills, creativity and social-emotional awareness at storytime.\n\n## Links\n\n- Website: <https://storybooks.app/>\n\nListed under Story & Book Writing, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

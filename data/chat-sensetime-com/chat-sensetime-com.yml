@@ -1,0 +1,13 @@
+name: "商量"
+description: "SenseChat is SenseTime's chat assistant for summarizing financial news, interpreting policy, analyzing earnings reports, drafting copy, generating images and writing code."
+source_url: "https://chat.sensetime.com/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "writing-assistants"
+  - "code-assistants"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/chat.sensetime.com.ico"
+markdown: "## Overview\n\nSenseChat is SenseTime's chat assistant for summarizing financial news, interpreting policy, analyzing earnings reports, drafting copy, generating images and writing code.\n\n## Links\n\n- Website: <https://chat.sensetime.com/>\n\nListed under AI Chatbots, Writing Assistants, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "ExtraBrain"
+description: "ExtraBrain is a free assistant on Mac and Windows that supports you during interviews and meetings as they happen, offering live transcription and screen context, using its built-in AI or a provider you choose."
+source_url: "https://extrabrain.app/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "interview-prep"
+tags:
+  - "desktop-app"
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/extrabrain.app.ico"
+markdown: "## Overview\n\nExtraBrain is a free assistant on Mac and Windows that supports you during interviews and meetings as they happen, offering live transcription and screen context, using its built-in AI or a provider you choose.\n\n## Links\n\n- Website: <https://extrabrain.app/>\n\nListed under Meeting Assistants, Interview Prep.\n"
+updated_at: "2026-12-07 19:52"

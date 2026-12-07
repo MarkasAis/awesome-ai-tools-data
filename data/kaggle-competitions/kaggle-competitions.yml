@@ -1,0 +1,12 @@
+name: "Kaggle Competitions"
+description: "Kaggle hosts AI competitions and hackathons where data scientists compete for prizes and build a portfolio of work."
+source_url: "https://www.kaggle.com/competitions"
+featured: false
+category:
+  - "ml-platforms"
+  - "learning-assistants"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/kaggle.com.ico"
+markdown: "## Overview\n\nKaggle hosts AI competitions and hackathons where data scientists compete for prizes and build a portfolio of work.\n\n## Links\n\n- Website: <https://www.kaggle.com/competitions>\n\nListed under ML Platforms & Training, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

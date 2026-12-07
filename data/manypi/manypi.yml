@@ -1,0 +1,13 @@
+name: "ManyPI"
+description: "ManyPI is a sales agent: describe the customer you want, and it finds matching leads online, verifies their email addresses and carries out cold outreach."
+source_url: "https://manypi.com/"
+featured: false
+category:
+  - "lead-generation"
+  - "sales-assistants"
+tags:
+  - "free-plan"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/manypi.com.ico"
+markdown: "## Overview\n\nManyPI is a sales agent: describe the customer you want, and it finds matching leads online, verifies their email addresses and carries out cold outreach.\n\n## Links\n\n- Website: <https://manypi.com/>\n\nListed under Lead Generation, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

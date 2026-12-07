@@ -1,0 +1,13 @@
+name: "Shortodella"
+description: "Shortodella publishes short AI-made stories with scenes that could not be filmed, and offers a canvas editor for generating images and videos with a free tier."
+source_url: "https://shortodella.com/"
+featured: false
+category:
+  - "video-generators"
+  - "image-generators"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/shortodella.com.ico"
+markdown: "## Overview\n\nShortodella publishes short AI-made stories with scenes that could not be filmed, and offers a canvas editor for generating images and videos with a free tier.\n\n## Links\n\n- Website: <https://shortodella.com/>\n\nListed under AI Video Generators, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

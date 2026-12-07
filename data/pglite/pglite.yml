@@ -1,0 +1,11 @@
+name: "PGLite"
+description: "PGLite is a lightweight WASM build of Postgres, packaged as a TypeScript library that runs in the browser, Node.js, Bun and Deno with pgvector support, at about 3MB gzipped."
+source_url: "https://pglite.dev/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/pglite.dev.ico"
+markdown: "## Overview\r\n\r\nPGLite is a WASM Postgres build packaged into a TypeScript client library that enables you to run Postgres in the browser, Node.js, Bun and Deno, with no need to install any other dependencies. Unlike previous \"Postgres in the browser\" projects, PGLite does not use a Linux virtual machine - it is simply Postgres in WASM.\r\n\r\n## Key Features\r\n\r\n- Only 3mb gzipped with support for many Postgres extensions, including pgvector\r\n- Single-process mode that facilitates interaction with PostgreSQL when compiled to WASM\r\n- Full Postgres functionality in environments where Postgres was never supposed to run: browsers, offline apps, developer tools, CI pipelines, edge functions, and local-first systems\r\n- No need for Docker containers or virtual machines\r\n\r\n## Technical Implementation\r\n\r\nBuilding upon PostgreSQL's \"single user mode,\" PGLite introduces an input/output pathway that enables interaction with PostgreSQL when compiled to WASM within a JavaScript environment. Programs compiled with Emscripten cannot fork new processes and operate strictly in single-process mode.\r\n\r\n## Use Cases\r\n\r\n- Testing with real Postgres instead of SQLite\r\n- Offline-first applications\r\n- Browser-based development tools\r\n- Edge computing functions\r\n- CI/CD pipelines without database servers\r\n\r\n## Pricing\r\n\r\nFree and open-source under the Apache 2.0 license.\n"
+updated_at: "2026-12-07 19:52"

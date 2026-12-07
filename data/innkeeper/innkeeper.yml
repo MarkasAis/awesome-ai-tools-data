@@ -1,0 +1,12 @@
+name: "Innkeeper"
+description: "Innkeeper is booking and property software for small hotels, B&Bs and inns, with a single calendar, channel sync, bookings without commission and invoicing."
+source_url: "https://innkeeper.ai/"
+featured: false
+category:
+  - "customer-support"
+  - "marketing-analytics"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/innkeeper.ai.ico"
+markdown: "## Overview\n\nInnkeeper is booking and property software for small hotels, B&Bs and inns, with a single calendar, channel sync, bookings without commission and invoicing.\n\n## Links\n\n- Website: <https://innkeeper.ai/>\n\nListed under Customer Support, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

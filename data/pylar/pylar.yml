@@ -1,0 +1,13 @@
+name: "Pylar"
+description: "Pylar lets agents reach your structured data safely, using MCP tools and governed views built on SQL that you can deploy into any agent builder."
+source_url: "https://pylar.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "sql-database"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/pylar.ai.ico"
+markdown: "## Overview\n\nPylar lets agents reach your structured data safely, using MCP tools and governed views built on SQL that you can deploy into any agent builder.\n\n## Links\n\n- Website: <https://pylar.ai/>\n\nListed under Agent Infrastructure, SQL & Database Assistants.\n"
+updated_at: "2026-12-07 19:52"

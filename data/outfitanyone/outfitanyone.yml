@@ -1,0 +1,12 @@
+name: "OutfitAnyone"
+description: "OutfitAnyone is a Hugging Face Space for virtual try-on: pick a model, upload a top and optionally a lower garment, and get an image of them wearing it."
+source_url: "https://huggingface.co/spaces/HumanAIGC/OutfitAnyone"
+featured: false
+category:
+  - "fashion-try-on"
+  - "image-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nOutfitAnyone is a Hugging Face Space for virtual try-on: pick a model, upload a top and optionally a lower garment, and get an image of them wearing it.\n\n## Links\n\n- Website: <https://huggingface.co/spaces/HumanAIGC/OutfitAnyone>\n\nListed under Fashion & Virtual Try-On, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Demodesk"
+description: "Demodesk records sales calls, updates the CRM, coaches reps and drafts follow-ups automatically. Built in Germany and GDPR-native."
+source_url: "https://demodesk.ai/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "sales-assistants"
+  - "recorders-note-takers"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/demodesk.ai.ico"
+markdown: "## Overview\n\nDemodesk records sales calls, updates the CRM, coaches reps and drafts follow-ups automatically. Built in Germany and GDPR-native.\n\n## Links\n\n- Website: <https://demodesk.ai/>\n\nListed under Meeting Assistants, Sales Assistants, Recorders & Note Takers.\n"
+updated_at: "2026-12-07 19:52"

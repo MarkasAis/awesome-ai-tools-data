@@ -1,0 +1,12 @@
+name: "Infinity by ProjectX"
+description: "Infinity is a cloud workspace that runs heavy applications inside your browser on dedicated compute with a shared filesystem, for teams and agents building together."
+source_url: "https://projectx.cloud/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-infrastructure"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/projectx.cloud.ico"
+markdown: "## Overview\n\nInfinity is a cloud workspace that runs heavy applications inside your browser on dedicated compute with a shared filesystem, for teams and agents building together.\n\n## Links\n\n- Website: <https://projectx.cloud/>\n\nListed under Developer Tools, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

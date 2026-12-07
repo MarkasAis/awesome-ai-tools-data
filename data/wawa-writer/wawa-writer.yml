@@ -1,0 +1,12 @@
+name: "蛙蛙写作 (WaWa Writer)"
+description: "WaWa Writer is a Chinese AI novel-writing platform with continuation, outlining, book analysis and script conversion, tied to Meituan Novel for submission and signing."
+source_url: "https://wawawriter.com/"
+featured: false
+category:
+  - "creative-writing"
+  - "content-generators"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/wawawriter.com.ico"
+markdown: "## Overview\n\nWaWa Writer is a Chinese AI novel-writing platform with continuation, outlining, book analysis and script conversion, tied to Meituan Novel for submission and signing.\n\n## Links\n\n- Website: <https://wawawriter.com/>\n\nListed under Story & Book Writing, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

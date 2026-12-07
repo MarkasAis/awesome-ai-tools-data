@@ -1,0 +1,12 @@
+name: "SPUN"
+description: "SPUN is an online visa service in Indonesia that processes visa and permit applications with round-the-clock support and a money-back guarantee."
+source_url: "https://spun.global/"
+featured: false
+category:
+  - "travel-planning"
+  - "document-assistants"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/spun.global.ico"
+markdown: "## Overview\n\nSPUN is an online visa service in Indonesia that processes visa and permit applications with round-the-clock support and a money-back guarantee.\n\n## Links\n\n- Website: <https://spun.global/>\n\nListed under Travel Planning, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

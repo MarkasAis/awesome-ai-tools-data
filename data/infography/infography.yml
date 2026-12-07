@@ -1,0 +1,14 @@
+name: "Infography"
+description: "Give Infography a blog link, a PDF or just a topic and it assembles an editable infographic within about a minute, with text legible in over 100 languages."
+source_url: "https://infography.in/"
+featured: false
+category:
+  - "charts-infographics"
+  - "graphic-design"
+tags:
+  - "multilingual"
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/infography.in.ico"
+markdown: "## Overview\n\nGive Infography a blog link, a PDF or just a topic and it assembles an editable infographic within about a minute, with text legible in over 100 languages.\n\n## Links\n\n- Website: <https://infography.in/>\n\nListed under Charts & Infographics, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

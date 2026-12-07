@@ -1,0 +1,13 @@
+name: "AI Detector Writer"
+description: "A free checker that analyzes text without limits to judge whether ChatGPT or Gemini wrote it, with batch uploads and detailed reports."
+source_url: "https://aidetectorwriter.com/"
+featured: false
+category:
+  - "ai-detectors"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/aidetectorwriter.com.ico"
+markdown: "## Overview\n\nA free checker that analyzes text without limits to judge whether ChatGPT or Gemini wrote it, with batch uploads and detailed reports.\n\n## Links\n\n- Website: <https://aidetectorwriter.com/>\n\nListed under AI Content Detectors.\n"
+updated_at: "2026-12-07 19:52"

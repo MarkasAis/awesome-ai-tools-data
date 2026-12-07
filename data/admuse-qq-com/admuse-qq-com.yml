@@ -1,0 +1,13 @@
+name: "妙思"
+description: "Tencent's marketing content studio that creates ad visuals and videos from prompts, covering the path from first idea to finished creative."
+source_url: "https://admuse.qq.com/"
+featured: false
+category:
+  - "advertising"
+  - "text-to-image"
+  - "text-to-video"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/admuse.qq.com.ico"
+markdown: "## Overview\n\nTencent's marketing content studio that creates ad visuals and videos from prompts, covering the path from first idea to finished creative.\n\n## Links\n\n- Website: <https://admuse.qq.com/>\n\nListed under Advertising, Text to Image, Text to Video.\n"
+updated_at: "2026-12-07 19:52"

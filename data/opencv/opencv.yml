@@ -1,0 +1,13 @@
+name: "OpenCV"
+description: "OpenCV is an open-source software library for computer vision tasks, used by developers to build image and video analysis features."
+source_url: "https://opencv.org/"
+featured: false
+category:
+  - "image-recognition"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/opencv.org.ico"
+markdown: "## Overview\n\nOpenCV is an open-source software library for computer vision tasks, used by developers to build image and video analysis features.\n\n## Links\n\n- Website: <https://opencv.org/>\n\nListed under Image Recognition & Vision, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

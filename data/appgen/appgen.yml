@@ -1,0 +1,14 @@
+name: "AppGen"
+description: "AppGen converts an idea into a mobile or web app through AI, which you can then tweak and publish in minutes, with no prior coding experience."
+source_url: "https://appgen.com/"
+featured: false
+category:
+  - "app-builders"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+  - "mobile-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/appgen.com.ico"
+markdown: "## Overview\n\nAppGen converts an idea into a mobile or web app through AI, which you can then tweak and publish in minutes, with no prior coding experience.\n\n## Links\n\n- Website: <https://appgen.com/>\n\nListed under AI App Builders, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

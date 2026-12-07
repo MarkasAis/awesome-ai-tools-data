@@ -1,0 +1,14 @@
+name: "Picsart"
+description: "Picsart is an editing and design app for making videos, images and graphics, with AI tools, collage and drawing features and ways to share creations."
+source_url: "https://picsart.com/"
+featured: false
+category:
+  - "photo-editors"
+  - "image-generators"
+  - "graphic-design"
+tags:
+  - "mobile-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/picsart.com.ico"
+markdown: "## Overview\n\nPicsart is an editing and design app for making videos, images and graphics, with AI tools, collage and drawing features and ways to share creations.\n\n## Links\n\n- Website: <https://picsart.com/>\n\nListed under AI Photo Editors, AI Image Generators, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

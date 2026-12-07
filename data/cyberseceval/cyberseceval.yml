@@ -1,0 +1,13 @@
+name: "CyberSecEval"
+description: "Meta's benchmark suite for LLM cybersecurity risks including insecure code generation and prompt extraction."
+source_url: "https://github.com/meta-llama/PurpleLlama"
+featured: false
+category:
+  - "ai-security"
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nCyberSecEval is Meta's benchmark suite for LLM cybersecurity risks including insecure code generation and prompt extraction.\r\n\r\n## Features\r\n\r\n- Benchmark suite for LLM cybersecurity risks\r\n- Insecure code generation assessment\r\n- Prompt extraction testing\r\n- Part of Meta's Purple Llama safety suite\r\n\r\n## Pricing\r\n\r\nOpen source. Repository: https://github.com/meta-llama/PurpleLlama/tree/main/CybersecurityBenchmarks\n"
+updated_at: "2026-12-07 19:52"

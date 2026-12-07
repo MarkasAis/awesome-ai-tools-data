@@ -1,0 +1,14 @@
+name: "Borg"
+description: "Borg is a personal assistant and developer helper delivered as an agent runtime you host yourself, with adjustable permissions and integrations for tools."
+source_url: "https://github.com/adelphidata/borg"
+featured: false
+category:
+  - "personal-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nBorg is a personal assistant and developer helper delivered as an agent runtime you host yourself, with adjustable permissions and integrations for tools.\n\n## Links\n\n- Repository: <https://github.com/adelphidata/borg>\n\nLicense: MIT.\n\nListed under Personal Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "Learning to Route in Similarity Graphs"
+description: "ICML 2019 paper introducing a learned routing approach for similarity graphs, using machine learning to guide greedy search traversal in graph-based approximate nearest neighbor search."
+source_url: "https://proceedings.mlr.press/v97/baranchuk19a.html"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/proceedings.mlr.press.ico"
+markdown: "## Overview\r\n\r\nThis paper applies machine learning to improve routing decisions during graph traversal for approximate nearest neighbor search.\r\n\r\n## Key Contributions\r\n\r\n- Learned routing function replaces heuristic graph traversal\r\n- Improves search quality through data-driven navigation\r\n- Compatible with existing graph-based indexes\r\n- Published in ICML 2019\r\n\r\n## Publication\r\n\r\n- **Venue**: ICML 2019\r\n- **Authors**: Baranchuk et al.\n"
+updated_at: "2026-12-07 19:52"

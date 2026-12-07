@@ -1,0 +1,12 @@
+name: "OpenRead Academy"
+description: "A research platform with access to more than 300 million papers, where AI helps you read, summarize and analyze literature for science, market and policy work."
+source_url: "https://openread.academy/"
+featured: false
+category:
+  - "research-tools"
+  - "summarizers"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/openread.academy.ico"
+markdown: "## Overview\n\nA research platform with access to more than 300 million papers, where AI helps you read, summarize and analyze literature for science, market and policy work.\n\n## Links\n\n- Website: <https://openread.academy/>\n\nListed under Research Tools, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

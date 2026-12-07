@@ -1,0 +1,13 @@
+name: "AI Character for GPT"
+description: "This browser extension lets you set a character for chatbots like ChatGPT and Google Bard in one click to shape how they answer."
+source_url: "https://chromewebstore.google.com/detail/ai-character-for-gpt/daoeioifimkjegafelcaljboknjkkohh"
+featured: false
+category:
+  - "browser-assistants"
+  - "prompt-tools"
+tags:
+  - "browser-extension"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/chromewebstore.google.com.ico"
+markdown: "## Overview\n\nThis browser extension lets you set a character for chatbots like ChatGPT and Google Bard in one click to shape how they answer.\n\n## Links\n\n- Website: <https://chromewebstore.google.com/detail/ai-character-for-gpt/daoeioifimkjegafelcaljboknjkkohh>\n\nListed under Browser Assistants & Extensions, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

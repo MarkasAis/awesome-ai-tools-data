@@ -1,0 +1,13 @@
+name: "Ghibli Image Generator"
+description: "This free online tool restyles your photos into Studio Ghibli-style artwork, using ChatGPT 4o."
+source_url: "https://ghibliimagegenerator.com/"
+featured: false
+category:
+  - "anime-comics"
+  - "image-to-image"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/ghibliimagegenerator.com.ico"
+markdown: "## Overview\n\nThis free online tool restyles your photos into Studio Ghibli-style artwork, using ChatGPT 4o.\n\n## Links\n\n- Website: <https://ghibliimagegenerator.com/>\n\nListed under Anime & Comics, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

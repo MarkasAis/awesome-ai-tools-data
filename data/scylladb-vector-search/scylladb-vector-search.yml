@@ -1,0 +1,11 @@
+name: "ScyllaDB Vector Search"
+description: "High-performance NoSQL database with vector search capabilities built on USearch library and shard-per-core architecture, storing vector embeddings alongside structured data in unified tables."
+source_url: "https://vector-search.scylladb.com/stable"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/vector-search.scylladb.com.ico"
+markdown: "## Overview\r\n\r\nScyllaDB launched vector search and storage capabilities in January 2026, enabling organizations to store vector embeddings alongside structured data attributes in the same ScyllaDB table.\r\n\r\n## Features\r\n\r\n- Vector search underpinned by USearch library\r\n- Shard-per-core architecture for optimized resource allocation\r\n- Unified storage of vectors and structured data\r\n- High-performance distributed NoSQL foundation\r\n- Scalable vector search capabilities\r\n- Self-managed and cloud deployment options\r\n\r\n## Technical Architecture\r\n\r\n- Built on ScyllaDB's shard-per-core architecture\r\n- USearch integration via Rust extension\r\n- Optimized for ScyllaDB's distributed design\r\n- Combines NoSQL benefits with vector search\r\n\r\n## Deployment Options\r\n\r\n- ScyllaDB Cloud with managed vector search\r\n- Self-managed database deployment\r\n- Multi-cloud support\r\n\r\n## Use Cases\r\n\r\n- Applications requiring both structured and vector data\r\n- High-performance semantic search\r\n- Real-time recommendation systems\r\n- Unified data platform for AI applications\r\n\r\n## Pricing\r\n\r\nBased on ScyllaDB Cloud or self-managed deployment costs\n"
+updated_at: "2026-12-07 19:52"

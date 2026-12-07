@@ -1,0 +1,15 @@
+name: "AnySpeech"
+description: "AnySpeech converts text to speech with over 100 voices in more than 50 languages, plus voice cloning and transcription, and needs no signup to try."
+source_url: "https://anyspeech.io/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-cloning"
+  - "speech-to-text"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/anyspeech.io.ico"
+markdown: "## Overview\n\nAnySpeech converts text to speech with over 100 voices in more than 50 languages, plus voice cloning and transcription, and needs no signup to try.\n\n## Links\n\n- Website: <https://anyspeech.io/>\n\nListed under Text to Speech, Voice Cloning, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

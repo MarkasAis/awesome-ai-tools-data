@@ -1,0 +1,13 @@
+name: "SpecStory"
+description: "SpecStory is an extension for Cursor, VS Code and Claude Code that keeps the AI conversations behind your code, and its RunStory agent runs QA on software and returns defects to your coding agent."
+source_url: "https://specstory.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "testing-qa"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/specstory.com.ico"
+markdown: "## Overview\n\nSpecStory is an extension for Cursor, VS Code and Claude Code that keeps the AI conversations behind your code, and its RunStory agent runs QA on software and returns defects to your coding agent.\n\n## Links\n\n- Website: <https://specstory.com/>\n\nListed under Developer Tools, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

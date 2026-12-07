@@ -1,0 +1,13 @@
+name: "Jellypod"
+description: "Jellypod makes videos, shorts and podcasts, plus narration tracks and micro dramas with illustrations, letting you design characters, rework each script line in turn and post to many destinations."
+source_url: "https://www.jellypod.com/"
+featured: false
+category:
+  - "podcast-tools"
+  - "video-generators"
+  - "text-to-speech"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/jellypod.com.ico"
+markdown: "## Overview\n\nJellypod makes videos, shorts and podcasts, plus narration tracks and micro dramas with illustrations, letting you design characters, rework each script line in turn and post to many destinations.\n\n## Links\n\n- Website: <https://www.jellypod.com/>\n\nListed under Podcast Tools, AI Video Generators, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

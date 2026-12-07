@@ -1,0 +1,15 @@
+name: "Gab AI"
+description: "Gab AI collects several top models in one app for chatting and for creating sites, documents, code, video and games. It runs on web, desktop, mobile and as a browser extension."
+source_url: "https://gab.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "content-generators"
+tags:
+  - "desktop-app"
+  - "mobile-app"
+  - "browser-extension"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/gab.ai.ico"
+markdown: "## Overview\n\nGab AI collects several top models in one app for chatting and for creating sites, documents, code, video and games. It runs on web, desktop, mobile and as a browser extension.\n\n## Links\n\n- Website: <https://gab.ai/>\n\nListed under AI Chatbots, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "tinyvector"
+description: "tinyvector is a minimal vector database / ANN engine focused on simplicity and compact implementation for educational and small-scale similarity search uses."
+source_url: "https://github.com/0hq/tinyvector"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# tinyvector\r\n\r\n**Category:** Vector Database Engines  \r\n**Website/Source:** https://github.com/0hq/tinyvector\r\n\r\n## Description\r\n\r\ntinyvector is a minimal vector database / approximate nearest neighbor (ANN) engine built with SQLite and PyTorch. It is focused on simplicity and compact implementation for educational use and small-scale similarity search applications. The project is currently in pre-release and still under active development.\r\n\r\n## Features\r\n\r\n- Minimal vector database / ANN engine\r\n- Designed for educational and small-scale similarity search use cases\r\n- Built on top of **SQLite** for storage\r\n- Uses **PyTorch** in its implementation\r\n- Provides a server that can be run manually\r\n- Test suite available for validation and development\r\n- Multi-language ecosystem:\r\n  - Python implementation: `tinyvector` (this repository)\r\n  - Rust implementation: [`tinyvector-rs`](https://github.com/m1guelpf/tinyvector-rs)\r\n\r\n### Development status\r\n- Pre-release, not yet production-ready\r\n- Aiming for production readiness in a future release (timeline indicated as late July in the repository, subject to change)\r\n\r\n## Usage\r\n\r\nBasic commands from the repository:\r\n\r\n```bash\r\n# Run the server manually\r\npip install -r requirements.txt\r\npython -m server\r\n\r\n# Run tests\r\npip install pytest pytest-mock\r\npytest\r\n```\r\n\r\n## Pricing\r\n\r\n- Open-source project (license present in repository).  \r\n  No paid pricing plans are listed in the available content.\n"
+updated_at: "2026-12-07 19:52"

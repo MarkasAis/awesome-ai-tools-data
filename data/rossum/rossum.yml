@@ -1,0 +1,13 @@
+name: "Rossum"
+description: "Rossum uses AI agents to read and process documents in transactional workflows, cutting manual paperwork and improving accuracy."
+source_url: "https://rossum.ai/"
+featured: false
+category:
+  - "document-extraction"
+  - "accounting"
+  - "workflow-automation"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/rossum.ai.ico"
+markdown: "## Overview\n\nRossum uses AI agents to read and process documents in transactional workflows, cutting manual paperwork and improving accuracy.\n\n## Links\n\n- Website: <https://rossum.ai/>\n\nListed under Document Extraction, Accounting & Bookkeeping, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

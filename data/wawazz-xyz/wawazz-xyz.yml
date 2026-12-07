@@ -1,0 +1,12 @@
+name: "wawazz.xyz"
+description: "WAWA ZZ API describes itself as an AI API gateway that gives developers a single point of access to language models."
+source_url: "https://wawazz.xyz/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/wawazz.xyz.ico"
+markdown: "## Overview\n\nWAWA ZZ API describes itself as an AI API gateway that gives developers a single point of access to language models.\n\n## Links\n\n- Website: <https://wawazz.xyz/>\n\nListed under LLM Gateways & Routers.\n"
+updated_at: "2026-12-07 19:52"

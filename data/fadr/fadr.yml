@@ -1,0 +1,13 @@
+name: "Fadr"
+description: "Fadr is a music platform with a vocal remover, a splitter for songs, a detector for key and chords, and a remix maker, and most features are free."
+source_url: "https://fadr.com/"
+featured: false
+category:
+  - "audio-editing"
+  - "music-generators"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/fadr.com.ico"
+markdown: "## Overview\n\nFadr is a music platform with a vocal remover, a splitter for songs, a detector for key and chords, and a remix maker, and most features are free.\n\n## Links\n\n- Website: <https://fadr.com/>\n\nListed under Audio Editing & Enhancement, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

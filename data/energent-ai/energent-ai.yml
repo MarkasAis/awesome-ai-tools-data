@@ -1,0 +1,12 @@
+name: "Energent.ai"
+description: "Energent.ai audits what AI tells you by checking its answers, documents and math against the original sources, so hallucinations are caught before they cause damage."
+source_url: "https://energent.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "document-extraction"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/energent.ai.ico"
+markdown: "## Overview\n\nEnergent.ai audits what AI tells you by checking its answers, documents and math against the original sources, so hallucinations are caught before they cause damage.\n\n## Links\n\n- Website: <https://energent.ai/>\n\nListed under Data Analysis & BI, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

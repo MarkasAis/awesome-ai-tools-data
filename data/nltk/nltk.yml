@@ -1,0 +1,11 @@
+name: "NLTK"
+description: "NLTK, the Natural Language Toolkit, is a Python platform for working with human language data. It gives access to lexical resources like WordNet and tools for classification, tokenization, stemming, tagging and parsing."
+source_url: "https://www.nltk.org/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/nltk.org.ico"
+markdown: "# NLTK\r\n\r\nThe Natural Language Toolkit (NLTK) is a leading Python platform for building programs to work with human language data. It provides easy-to-use interfaces to lexical resources like WordNet, along with a suite of text processing libraries for classification, tokenization, stemming, tagging, parsing, and semantic reasoning.\r\n\r\n[https://www.nltk.org/](https://www.nltk.org/)\n"
+updated_at: "2026-12-07 19:52"

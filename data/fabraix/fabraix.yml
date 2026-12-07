@@ -1,0 +1,12 @@
+name: "Fabraix"
+description: "Fabraix deploys red-team agents that keep hunting for security flaws in customer-facing AI, and adds attack simulation with runtime protection."
+source_url: "https://fabraix.com/"
+featured: false
+category:
+  - "ai-security"
+  - "testing-qa"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/fabraix.com.ico"
+markdown: "## Overview\n\nFabraix deploys red-team agents that keep hunting for security flaws in customer-facing AI, and adds attack simulation with runtime protection.\n\n## Links\n\n- Website: <https://fabraix.com/>\n\nListed under AI Security, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

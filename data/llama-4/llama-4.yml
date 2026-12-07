@@ -1,0 +1,12 @@
+name: "LLaMA 4"
+description: "LLaMA 4 is Meta's latest generation of open-weight language models, with native text and visual input. Variants range from single-GPU setups to large-scale distributed deployments, tuned for performance and cost."
+source_url: "https://github.com/meta-llama"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nLlaMA 4 is the latest generation of Meta’s open-weight language models, designed for scalability, efficiency, and multimodal capabilities. It supports both text and visual inputs natively, enabling more advanced reasoning across different data types. The models are optimized for deployment across environments, from single-GPU setups to large-scale distributed systems, and include variants tailored for performance and cost efficiency.\r\n\r\n## Features\r\n\r\n- Native multimodal capabilities: Processes both text and images using a unified architecture with early fusion of modalities\r\n- Long context window: Supports context lengths up to 10 million tokens for handling long documents and extended conversations\r\n- Efficient deployment: Designed to run efficiently even on a single high-performance GPU while scaling to larger infrastructures\r\n- Advanced reasoning and coding performance: Demonstrates strong results across benchmarks for reasoning, coding, and knowledge tasks\r\n- Image grounding capabilities: Provides detailed understanding and reasoning over visual inputs\r\n- Built-in safety mechanisms: Includes system-level protections and tools to mitigate risks in generative AI applications\r\n\r\n## Pricing\r\n\r\nFree and open-source under the Meta Llama 4 community license.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Clay"
+description: "Prospecting and data enrichment platform that aggregates information from multiple sources to build lead lists and personalize outreach. Used by growth and sales teams for account research. Offers a free plan and paid tiers."
+source_url: "https://clay.com/"
+featured: false
+category:
+  - "lead-generation"
+  - "web-scraping"
+  - "crm"
+tags:
+  - "free-plan"
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/clay.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://clay.com/>\n"
+updated_at: "2026-12-07 19:52"

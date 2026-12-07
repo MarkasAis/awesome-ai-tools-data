@@ -1,0 +1,13 @@
+name: "Clam"
+description: "Clam lets AI agents draft and answer your Gmail through MCP while seeing only the messages you permit, and you can review everything they do."
+source_url: "https://useclam.ai/"
+featured: false
+category:
+  - "email-assistants"
+  - "agent-infrastructure"
+tags:
+  - "privacy-focused"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/useclam.ai.ico"
+markdown: "## Overview\n\nClam lets AI agents draft and answer your Gmail through MCP while seeing only the messages you permit, and you can review everything they do.\n\n## Links\n\n- Website: <https://useclam.ai/>\n\nListed under Email Assistants, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

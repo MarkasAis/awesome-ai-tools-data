@@ -1,0 +1,13 @@
+name: "CGDream AI"
+description: "CGDream creates images from prompts and ties 2D generation to 3D models, giving designers a way to produce visual content in both forms."
+source_url: "https://www.cgtrader.com/ai-image-generator"
+featured: false
+category:
+  - "image-generators"
+  - "text-to-image"
+  - "3d-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/cgtrader.com.ico"
+markdown: "## Overview\n\nCGDream creates images from prompts and ties 2D generation to 3D models, giving designers a way to produce visual content in both forms.\n\n## Links\n\n- Website: <https://www.cgtrader.com/ai-image-generator>\n\nListed under AI Image Generators, Text to Image, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

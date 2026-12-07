@@ -1,0 +1,13 @@
+name: "BookAI.chat"
+description: "BookAI.chat lets readers talk with a book: give a title and author and ask questions about it. It works in over 30 languages."
+source_url: "https://bookai.chat/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "learning-assistants"
+tags:
+  - "multilingual"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/bookai.chat.ico"
+markdown: "## Overview\n\nBookAI.chat lets readers talk with a book: give a title and author and ask questions about it. It works in over 30 languages.\n\n## Links\n\n- Website: <https://bookai.chat/>\n\nListed under AI Chatbots, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

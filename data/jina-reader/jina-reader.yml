@@ -1,0 +1,13 @@
+name: "Jina Reader"
+description: "Jina Reader turns any web page into Markdown when you put its address after the reader URL, which gives language models clean text to work with."
+source_url: "https://r.jina.ai/"
+featured: false
+category:
+  - "web-scraping"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/r.jina.ai.ico"
+markdown: "## Overview\n\nJina Reader turns any web page into Markdown when you put its address after the reader URL, which gives language models clean text to work with.\n\n## Links\n\n- Website: <https://r.jina.ai/>\n\nListed under Web Scraping & Data Extraction, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "GigaBody AI Muscle Filter"
+description: "GigaBody applies a muscle filter to your photo to show how you might look after fitness progress, with body composition analytics."
+source_url: "https://gigabody.app/"
+featured: false
+category:
+  - "sports-fitness"
+  - "photo-editors"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/gigabody.app.ico"
+markdown: "## Overview\n\nGigaBody applies a muscle filter to your photo to show how you might look after fitness progress, with body composition analytics.\n\n## Links\n\n- Website: <https://gigabody.app/>\n\nListed under Sports & Fitness, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

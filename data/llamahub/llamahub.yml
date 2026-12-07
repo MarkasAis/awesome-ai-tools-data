@@ -1,0 +1,12 @@
+name: "LlamaHub"
+description: "Open-source repository with 160+ community-created data loaders, readers, tools, and connectors for LlamaIndex applications, covering formats from PDFs to Notion databases."
+source_url: "https://llamahub.ai/"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/llamahub.ai.ico"
+markdown: "## Overview\r\n\r\nLlamaHub is an open-source repository containing data loaders that can easily plug and play into any LlamaIndex application, with over 160 data connectors created by the community.\r\n\r\n## Features\r\n\r\n- 160+ data connectors\r\n- Community-driven contributions\r\n- Easy plug-and-play integration\r\n- Wide format support (PDFs, databases, APIs)\r\n- Comprehensive documentation\r\n- Active development\r\n\r\n## Connector Types\r\n\r\n### Document Formats\r\n- PDF documents\r\n- Word documents\r\n- Markdown files\r\n- HTML pages\r\n- Text files\r\n\r\n### Data Sources\r\n- Notion databases\r\n- Google Drive\r\n- Confluence\r\n- Slack\r\n- GitHub repositories\r\n- SQL databases\r\n- APIs and webhooks\r\n\r\n## Integration\r\n\r\n- Native LlamaIndex support\r\n- Compatible with LangChain\r\n- Simple pip install\r\n- Minimal configuration required\r\n- Standardized interfaces\r\n\r\n## Use Cases\r\n\r\n- RAG pipeline data ingestion\r\n- Multi-source data integration\r\n- Document processing workflows\r\n- Knowledge base construction\r\n- Data migration\r\n\r\n## Community\r\n\r\n- Open-source contributions\r\n- Active GitHub repository\r\n- Community-maintained loaders\r\n- Regular updates and improvements\r\n- Growing connector library\r\n\r\n## Technical Details\r\n\r\n- Python-based loaders\r\n- Asynchronous support\r\n- Batch processing capabilities\r\n- Error handling and retry logic\r\n- Metadata extraction\r\n\r\n## Pricing\r\n\r\nFree and open-source\n"
+updated_at: "2026-12-07 19:52"

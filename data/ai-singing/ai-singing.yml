@@ -1,0 +1,13 @@
+name: "AI Singing"
+description: "AI Singing is an online generator, free to use, that creates singing voices and music, acting as an AI singer for songs."
+source_url: "https://aisinging.ai/"
+featured: false
+category:
+  - "music-generators"
+  - "poetry-lyrics"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/aisinging.ai.ico"
+markdown: "## Overview\n\nAI Singing is an online generator, free to use, that creates singing voices and music, acting as an AI singer for songs.\n\n## Links\n\n- Website: <https://aisinging.ai/>\n\nListed under Music Generators, Poetry & Lyrics.\n"
+updated_at: "2026-12-07 19:52"

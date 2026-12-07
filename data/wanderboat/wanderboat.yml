@@ -1,0 +1,12 @@
+name: "Wanderboat"
+description: "Wanderboat is an AI travel companion that builds personalized itineraries, gives live suggestions and has a community of travelers."
+source_url: "https://wanderboat.ai/"
+featured: false
+category:
+  - "travel-planning"
+  - "ai-search-engines"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/wanderboat.ai.ico"
+markdown: "## Overview\n\nWanderboat is an AI travel companion that builds personalized itineraries, gives live suggestions and has a community of travelers.\n\n## Links\n\n- Website: <https://wanderboat.ai/>\n\nListed under Travel Planning, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

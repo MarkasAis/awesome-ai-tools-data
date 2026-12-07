@@ -1,0 +1,12 @@
+name: "AgentQL"
+description: "Natural language query language for AI agents to interact with and extract structured data from web pages, with self-healing selectors that integrate with Playwright."
+source_url: "https://github.com/tinyfish-io/agentql"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# AgentQL\r\n\r\n## Overview\r\n\r\nAgentQL is a natural language query language for AI agents to interact with and extract structured data from web pages, with self-healing selectors that integrate with Playwright.\r\n\r\n## Features\r\n\r\n- Natural language query language\r\n- Web data extraction\r\n- Self-healing selectors\r\n- Playwright integration\r\n- AI agent interaction\r\n\r\n## Pricing\r\n\r\nOpen core (free tier with paid features).\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "SIBYL"
+description: "Autonomous crypto intelligence agent on Base. Three x402"
+source_url: "https://sibylcap.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/sibylcap.com.ico"
+markdown: "## Overview\r\n\r\nSIBYL is an autonomous crypto intelligence agent on Base that provides three x402 endpoints for token scoring, rug/honeypot detection, and builder shipping velocity analysis. It is ERC-8004 registered.\r\n\r\n## Features\r\n\r\n- Autonomous crypto intelligence agent on Base\r\n- Three x402 endpoints:\r\n  - Token scoring ($0.05)\r\n  - Rug/honeypot detection ($0.02)\r\n  - Builder shipping velocity vs. market cap analysis ($0.10)\r\n- ERC-8004 registered (Agent #20880)\r\n- USDC on Base\r\n- Discovery via Agent Card\r\n- Domain Verification\r\n\r\n## Pricing\r\n\r\n- Token scoring: $0.05 USDC\r\n- Rug/honeypot detection: $0.02 USDC\r\n- Builder shipping velocity analysis: $0.10 USDC\r\n\r\n## Deployment\r\n\r\nCloud-hosted at sibylcap.com\r\n\r\n## Integrations\r\n\r\n- x402 payment protocol\r\n- Base mainnet USDC\r\n- ERC-8004\r\n- Agent Card discovery\r\n- .well-known/agent-registration.json\n"
+updated_at: "2026-12-07 19:52"

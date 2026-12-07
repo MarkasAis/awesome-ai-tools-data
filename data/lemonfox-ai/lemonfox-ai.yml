@@ -1,0 +1,14 @@
+name: "Lemonfox.ai"
+description: "Lemonfox offers affordable APIs for transcribing audio, speech synthesis, image generation and chat, with endpoints compatible with OpenAI's."
+source_url: "https://lemonfox.ai/"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "speech-to-text"
+  - "text-to-speech"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/lemonfox.ai.ico"
+markdown: "## Overview\n\nLemonfox offers affordable APIs for transcribing audio, speech synthesis, image generation and chat, with endpoints compatible with OpenAI's.\n\n## Links\n\n- Website: <https://lemonfox.ai/>\n\nListed under Model APIs & Hosting, Speech to Text, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

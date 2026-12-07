@@ -1,0 +1,13 @@
+name: "Locusive"
+description: "Locusive builds AI copilots that sit inside SaaS products, letting users query and analyze data from several sources in plain language and trigger actions."
+source_url: "https://locusive.com/"
+featured: false
+category:
+  - "sql-database"
+  - "agent-builders"
+  - "data-analysis"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/locusive.com.ico"
+markdown: "## Overview\n\nLocusive builds AI copilots that sit inside SaaS products, letting users query and analyze data from several sources in plain language and trigger actions.\n\n## Links\n\n- Website: <https://locusive.com/>\n\nListed under SQL & Database Assistants, Agent Builders & Frameworks, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

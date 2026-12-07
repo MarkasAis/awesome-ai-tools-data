@@ -1,0 +1,12 @@
+name: "Character.AI"
+description: "Character.AI lets people create their own characters and chat with them."
+source_url: "https://character.ai/"
+featured: false
+category:
+  - "characters-companions"
+  - "ai-chatbots"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/character.ai.ico"
+markdown: "## Overview\n\nCharacter.AI lets people create their own characters and chat with them.\n\n## Links\n\n- Website: <https://character.ai/>\n\nListed under Characters & Companions, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Rindler"
+description: "Rindler makes Maxxwell, a desktop app that runs Claude Code and Codex agents next to each other on your own computer."
+source_url: "https://rindler.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "desktop-app"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/rindler.com.ico"
+markdown: "## Overview\n\nRindler makes Maxxwell, a desktop app that runs Claude Code and Codex agents next to each other on your own computer.\n\n## Links\n\n- Website: <https://rindler.com/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

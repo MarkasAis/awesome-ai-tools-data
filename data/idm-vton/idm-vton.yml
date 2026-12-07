@@ -1,0 +1,13 @@
+name: "IDM VTON"
+description: "IDM VTON offers online virtual try-on using diffusion models, letting you swap garments onto photos across many body types."
+source_url: "https://idmvton.com/"
+featured: false
+category:
+  - "fashion-try-on"
+  - "image-to-image"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/idmvton.com.ico"
+markdown: "## Overview\n\nIDM VTON offers online virtual try-on using diffusion models, letting you swap garments onto photos across many body types.\n\n## Links\n\n- Website: <https://idmvton.com/>\n\nListed under Fashion & Virtual Try-On, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

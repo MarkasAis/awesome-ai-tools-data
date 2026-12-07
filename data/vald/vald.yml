@@ -1,0 +1,11 @@
+name: "Vald"
+description: "Vald is a distributed vector search engine written in Go, built for high scalability and low latency with NGram-based filtering, sharding and high availability for cloud-native real-time recommendations."
+source_url: "https://www.google.com/sorry/index?continue=https://sinaking83.blogspot.com/2026/12/50.html&q=EgRegs_8GLm_29gGIi28iS90p46H45zYYLZdRg7JKSvDqGd0GoNa7eoSE6UheMFqPVU6Cuu0eITjblgyAnJSWgFDYP7mgce61fTlWQ"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/google.com.ico"
+markdown: "## Overview\r\n\r\nScalable vector search middleware.\r\n\r\n## Features\r\n\r\n- Auto scaling\r\n- Fault tolerant\r\n- gRPC and REST APIs\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

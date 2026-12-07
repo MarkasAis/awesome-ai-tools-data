@@ -1,0 +1,12 @@
+name: "Floor Plan AI"
+description: "Floor Plan AI is a free web tool for laying out rooms and spaces, producing professional architectural floor plans in minutes."
+source_url: "https://floor-plan.ai/"
+featured: false
+category:
+  - "interior-architecture"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/floor-plan.ai.ico"
+markdown: "## Overview\n\nFloor Plan AI is a free web tool for laying out rooms and spaces, producing professional architectural floor plans in minutes.\n\n## Links\n\n- Website: <https://floor-plan.ai/>\n\nListed under Interior & Architecture.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "DDSP-VST"
+description: "DDSP-VST is a plugin for music production that uses neural audio synthesis, and it lets users train their own sound models."
+source_url: "https://magenta.tensorflow.org/ddsp-vst-blog"
+featured: false
+category:
+  - "audio-editing"
+  - "music-generators"
+tags:
+  - "plugin"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/magenta.tensorflow.org.ico"
+markdown: "## Overview\n\nDDSP-VST is a plugin for music production that uses neural audio synthesis, and it lets users train their own sound models.\n\n## Links\n\n- Website: <https://magenta.tensorflow.org/ddsp-vst-blog>\n\nListed under Audio Editing & Enhancement, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

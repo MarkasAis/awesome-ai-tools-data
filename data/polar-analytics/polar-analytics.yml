@@ -1,0 +1,13 @@
+name: "Polar Analytics"
+description: "Polar Analytics collects store, advertising, email and marketplace numbers in a Snowflake warehouse owned by the merchant, then adds AI answers, attribution and alerts for Shopify brands."
+source_url: "https://polaranalytics.com/"
+featured: false
+category:
+  - "marketing-analytics"
+  - "ecommerce"
+  - "data-analysis"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/polaranalytics.com.ico"
+markdown: "## Overview\n\nPolar Analytics collects store, advertising, email and marketplace numbers in a Snowflake warehouse owned by the merchant, then adds AI answers, attribution and alerts for Shopify brands.\n\n## Links\n\n- Website: <https://polaranalytics.com/>\n\nListed under Marketing Analytics, E-commerce, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

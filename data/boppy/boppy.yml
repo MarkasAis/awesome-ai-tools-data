@@ -1,0 +1,12 @@
+name: "Boppy"
+description: "Boppy turns a song idea into a finished track: it writes lyrics, sings them and produces the full audio in any genre. The web version needs no account."
+source_url: "https://boppy.me/"
+featured: false
+category:
+  - "music-generators"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/boppy.me.ico"
+markdown: "## Overview\n\nBoppy turns a song idea into a finished track: it writes lyrics, sings them and produces the full audio in any genre. The web version needs no account.\n\n## Links\n\n- Website: <https://boppy.me/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

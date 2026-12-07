@@ -1,0 +1,14 @@
+name: "Cuckoo"
+description: "Cuckoo is a live AI translator for international sales, marketing and support teams, helping them talk to customers and colleagues across languages."
+source_url: "https://cuckoo.so/"
+featured: false
+category:
+  - "voice-translation"
+  - "meeting-assistants"
+  - "translation"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/cuckoo.so.ico"
+markdown: "## Overview\n\nCuckoo is a live AI translator for international sales, marketing and support teams, helping them talk to customers and colleagues across languages.\n\n## Links\n\n- Website: <https://cuckoo.so/>\n\nListed under Voice Translation, Meeting Assistants, Translation.\n"
+updated_at: "2026-12-07 19:52"

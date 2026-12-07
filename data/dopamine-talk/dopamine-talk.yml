@@ -1,0 +1,14 @@
+name: "Dopamine Talk"
+description: "Dopamine Talk bundles three Markdown skills under the MIT license that make coding agents write short, direct chat replies, changelogs and READMEs, installed with a single line for 20+ agents, in English and Russian."
+source_url: "https://github.com/AnnenkovLabs/dopamine-talk"
+featured: false
+category:
+  - "prompt-tools"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "multilingual"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDopamine Talk bundles three Markdown skills under the MIT license that make coding agents write short, direct chat replies, changelogs and READMEs, installed with a single line for 20+ agents, in English and Russian.\n\n## Links\n\n- Repository: <https://github.com/AnnenkovLabs/dopamine-talk>\n\nLicense: MIT.\n\nListed under Prompt Tools, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

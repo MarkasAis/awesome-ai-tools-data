@@ -1,0 +1,11 @@
+name: "Vagon"
+description: "Vagon streams a GPU-backed cloud desktop to any browser or device, so heavy creative and 3D applications run without a strong local computer."
+source_url: "https://vagon.io/"
+featured: false
+category:
+  - "gpu-cloud"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/vagon.io.ico"
+markdown: "## Overview\n\nVagon streams a GPU-backed cloud desktop to any browser or device, so heavy creative and 3D applications run without a strong local computer.\n\n## Links\n\n- Website: <https://vagon.io/>\n\nListed under GPU Cloud.\n"
+updated_at: "2026-12-07 19:52"

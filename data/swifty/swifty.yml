@@ -1,0 +1,12 @@
+name: "Swifty"
+description: "Swifty is a business travel assistant where you book flights and hotels by chatting with it."
+source_url: "https://swifty.so/"
+featured: false
+category:
+  - "travel-planning"
+  - "ai-chatbots"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/swifty.so.ico"
+markdown: "## Overview\n\nSwifty is a business travel assistant where you book flights and hotels by chatting with it.\n\n## Links\n\n- Website: <https://swifty.so/>\n\nListed under Travel Planning, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

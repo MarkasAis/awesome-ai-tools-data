@@ -1,0 +1,12 @@
+name: "NMSLIB"
+description: "NMSLIB is a Non-Metric Space Library for approximate nearest neighbor search in metric and non-metric spaces, implementing HNSW, SW-graph and VPTree with Python, C++ and Java bindings."
+source_url: "https://github.com/nmslib/nmslib"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Features\r\n\r\n- Indexing methods: HNSW, SW-graph, VPTree, and more\r\n- Custom distance metrics: Euclidean, Cosine, Jaccard, and more\r\n- Efficient index construction and query processing\r\n- Python, C++, and Java bindings\r\n\r\n## Installation and Usage\r\n\r\nNMSLIB can be installed using pip or built from source, and it offers a Python API with examples and documentation.\n"
+updated_at: "2026-12-07 19:52"

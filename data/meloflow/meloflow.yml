@@ -1,0 +1,12 @@
+name: "Meloflow"
+description: "Meloflow composes original songs from text descriptions, lyrics or ideas, for creators who need soundtracks for videos, including commercial projects."
+source_url: "https://meloflow.ai/"
+featured: false
+category:
+  - "music-generators"
+tags:
+  - "free-trial"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/meloflow.ai.ico"
+markdown: "## Overview\n\nMeloflow composes original songs from text descriptions, lyrics or ideas, for creators who need soundtracks for videos, including commercial projects.\n\n## Links\n\n- Website: <https://meloflow.ai/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

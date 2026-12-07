@@ -1,0 +1,13 @@
+name: "Perigon"
+description: "Perigon structures reporting from over 240,000 worldwide news outlets into data you can search and monitor, for teams, apps and AI agents."
+source_url: "https://perigon.io/"
+featured: false
+category:
+  - "research-tools"
+  - "web-scraping"
+tags:
+  - "api"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/perigon.io.ico"
+markdown: "## Overview\n\nPerigon structures reporting from over 240,000 worldwide news outlets into data you can search and monitor, for teams, apps and AI agents.\n\n## Links\n\n- Website: <https://perigon.io/>\n\nListed under Research Tools, Web Scraping & Data Extraction.\n"
+updated_at: "2026-12-07 19:52"

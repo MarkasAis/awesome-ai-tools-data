@@ -1,0 +1,11 @@
+name: "MIT OpenCourseWare - Artificial Intelligence"
+description: "MIT's 6.034 course notes and materials on AI fundamentals: representing knowledge, solving problems and machine learning, aimed at students building intelligent systems for concrete computing tasks."
+source_url: "https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010"
+featured: false
+category:
+  - "courses-tutorials"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/ocw.mit.edu.ico"
+markdown: "## Overview\n\nMIT's 6.034 course notes and materials on AI fundamentals: representing knowledge, solving problems and machine learning, aimed at students building intelligent systems for concrete computing tasks.\n\n## Links\n\n- Website: <https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010>\n\nListed under Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

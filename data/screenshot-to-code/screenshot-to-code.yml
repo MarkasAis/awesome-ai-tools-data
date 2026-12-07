@@ -1,0 +1,15 @@
+name: "screenshot-to-code"
+description: "screenshot-to-code takes a screenshot or design and generates HTML, Tailwind, React or Vue code from it, using your own OpenAI, Anthropic or Gemini API key."
+source_url: "https://github.com/abi/screenshot-to-code"
+featured: false
+category:
+  - "app-builders"
+  - "code-assistants"
+  - "ui-ux-design"
+tags:
+  - "open-source"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nscreenshot-to-code takes a screenshot or design and generates HTML, Tailwind, React or Vue code from it, using your own OpenAI, Anthropic or Gemini API key.\n\n## Links\n\n- Repository: <https://github.com/abi/screenshot-to-code>\n\nLicense: MIT.\n\nListed under AI App Builders, Code Assistants, UI & UX Design.\n"
+updated_at: "2026-12-07 19:52"

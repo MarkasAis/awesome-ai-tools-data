@@ -1,0 +1,13 @@
+name: "Sim"
+description: "Collaborative visual workspace for building, deploying, and"
+source_url: "https://github.com/simstudioai/sim"
+featured: false
+category:
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nSim is a collaborative visual workspace for building, deploying, and monitoring AI agents and workflows.\r\n\r\n## Features\r\n\r\n- Visual agent building\r\n- Agent deployment\r\n- Workflow monitoring\r\n- Collaborative workspace\r\n\r\n## Deployment\r\n\r\n- Self-hosted\r\n- Vendor cloud available\r\n\r\n## License\r\n\r\nApache-2.0\n"
+updated_at: "2026-12-07 19:52"

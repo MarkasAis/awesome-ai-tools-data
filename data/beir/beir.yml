@@ -1,0 +1,12 @@
+name: "BEIR"
+description: "BEIR (Benchmarking IR) is a benchmark suite for evaluating information retrieval and vector search systems across multiple tasks and datasets. Useful for comparing vector database performance."
+source_url: "https://github.com/beir-cellar/beir"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# BEIR\r\n\r\n[BEIR](https://github.com/beir-cellar/beir) (Benchmarking IR) is a heterogeneous benchmark suite designed for evaluating information retrieval and vector search systems across a wide range of tasks and datasets. It provides a standardized framework for comparing the performance of NLP-based retrieval models and vector databases.\r\n\r\n## Features\r\n- **Heterogeneous Benchmark**: Includes 15+ diverse IR (Information Retrieval) datasets covering different domains and tasks.\r\n- **Unified Evaluation Framework**: Offers a consistent and easy-to-use interface for evaluating retrieval models across all included datasets.\r\n- **Dataset Variety**: Datasets span various domains such as web search, question answering, fact checking, financial QA, biomedical, news, and more. Notable datasets include MSMARCO, TREC-COVID, BioASQ, NQ, HotpotQA, FiQA-2018, Quora, DBPedia, FEVER, SciFact, and others.\r\n- **Ready-to-Use Datasets**: Most datasets are publicly available and can be downloaded and used directly; some datasets require reproduction due to licensing.\r\n- **Model and Dataset Integration**: Integrates with Hugging Face for models and datasets, facilitating easy experimentation.\r\n- **Leaderboard**: Maintains a public leaderboard for performance comparison via Eval AI.\r\n- **Extensive Documentation**: Provides a wiki with quick start guides, dataset details, metrics, and tutorials.\r\n- **Python Support**: Installable via pip, compatible with Python 3.9+.\r\n- **Community Collaboration**: Open to contributions and dataset/model submissions from the community.\r\n\r\n## Pricing\r\n- BEIR is an open-source project and is free to use.\r\n\r\n## Links\r\n- [GitHub Repository](https://github.com/beir-cellar/beir)\r\n- [Wiki Documentation](https://github.com/beir-cellar/beir/wiki)\r\n- [Hugging Face Models & Datasets](https://huggingface.co/BeIR)\r\n- [Leaderboard on Eval AI](https://eval.ai/web/challenges/challenge-page/1897)\r\n\r\n## Category\r\n- benchmarks-evaluation\r\n\r\n## Tags\r\nbenchmark, evaluation, vector-search, datasets\n"
+updated_at: "2026-12-07 19:52"

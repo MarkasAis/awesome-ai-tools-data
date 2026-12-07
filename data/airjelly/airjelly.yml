@@ -1,0 +1,13 @@
+name: "AirJelly"
+description: "AirJelly records what happens on your screen as context, letting both you and your agents recall earlier work and act on it."
+source_url: "https://airjelly.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "knowledge-management"
+tags:
+  - "desktop-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/airjelly.ai.ico"
+markdown: "## Overview\n\nAirJelly records what happens on your screen as context, letting both you and your agents recall earlier work and act on it.\n\n## Links\n\n- Website: <https://airjelly.ai/>\n\nListed under Personal Assistants, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

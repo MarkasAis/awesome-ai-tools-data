@@ -1,0 +1,13 @@
+name: "Super Engineer AI"
+description: "super.engineering is a control plane for managing many coding agents at once, so a developer can direct a whole fleet without friction."
+source_url: "https://super.engineering/"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/super.engineering.ico"
+markdown: "## Overview\n\nsuper.engineering is a control plane for managing many coding agents at once, so a developer can direct a whole fleet without friction.\n\n## Links\n\n- Website: <https://super.engineering/>\n\nListed under Code Assistants, Autonomous Agents, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

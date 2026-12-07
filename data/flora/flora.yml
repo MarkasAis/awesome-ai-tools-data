@@ -1,0 +1,13 @@
+name: "Flora"
+description: "Flora is a node-based infinite canvas where designers and agencies generate and edit images and video across dozens of AI models in a shared workspace."
+source_url: "https://flora.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "video-generators"
+  - "design-assistants"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/flora.ai.ico"
+markdown: "## Overview\n\nFlora is a node-based infinite canvas where designers and agencies generate and edit images and video across dozens of AI models in a shared workspace.\n\n## Links\n\n- Website: <https://flora.ai/>\n\nListed under AI Image Generators, AI Video Generators, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

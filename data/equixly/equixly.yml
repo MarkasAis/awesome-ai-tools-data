@@ -1,0 +1,14 @@
+name: "Equixly"
+description: "Equixly runs autonomous penetration tests on web apps, APIs, LLM-based apps and servers using MCP, and provides AI red teaming to enterprise security and engineering groups."
+source_url: "https://equixly.com/"
+featured: false
+category:
+  - "ai-security"
+  - "testing-qa"
+tags:
+  - "enterprise"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/equixly.com.ico"
+markdown: "## Overview\n\nEquixly runs autonomous penetration tests on web apps, APIs, LLM-based apps and servers using MCP, and provides AI red teaming to enterprise security and engineering groups.\n\n## Links\n\n- Website: <https://equixly.com/>\n\nListed under AI Security, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

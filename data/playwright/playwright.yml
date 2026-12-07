@@ -1,0 +1,13 @@
+name: "Playwright"
+description: "Playwright is a Microsoft framework for automating the web, used for end-to-end tests, scripts and AI agents that control a browser in modern apps."
+source_url: "https://playwright.dev/"
+featured: false
+category:
+  - "testing-qa"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/playwright.dev.ico"
+markdown: "## Overview\n\nPlaywright is a Microsoft framework for automating the web, used for end-to-end tests, scripts and AI agents that control a browser in modern apps.\n\n## Links\n\n- Website: <https://playwright.dev/>\n\nListed under Testing & QA, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

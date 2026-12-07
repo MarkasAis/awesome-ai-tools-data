@@ -1,0 +1,14 @@
+name: "SnapMeasureAI"
+description: "SnapMeasureAI creates a 3D body scan with over 100 measurements from two phone photos, for apparel sizing, uniforms and progress tracking."
+source_url: "https://snapmeasureai.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "fashion-try-on"
+  - "ecommerce"
+tags:
+  - "mobile-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/snapmeasureai.com.ico"
+markdown: "## Overview\n\nSnapMeasureAI creates a 3D body scan with over 100 measurements from two phone photos, for apparel sizing, uniforms and progress tracking.\n\n## Links\n\n- Website: <https://snapmeasureai.com/>\n\nListed under Image Recognition & Vision, Fashion & Virtual Try-On, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

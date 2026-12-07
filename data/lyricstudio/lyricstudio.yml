@@ -1,0 +1,12 @@
+name: "LyricStudio"
+description: "LyricStudio is a songwriting helper that suggests lyric lines to musicians stuck on a verse, with ownership of the results left to the songwriter."
+source_url: "https://lyricstudio.net/"
+featured: false
+category:
+  - "poetry-lyrics"
+  - "creative-writing"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/lyricstudio.net.ico"
+markdown: "## Overview\n\nLyricStudio is a songwriting helper that suggests lyric lines to musicians stuck on a verse, with ownership of the results left to the songwriter.\n\n## Links\n\n- Website: <https://lyricstudio.net/>\n\nListed under Poetry & Lyrics, Story & Book Writing.\n"
+updated_at: "2026-12-07 19:52"

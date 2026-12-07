@@ -1,0 +1,15 @@
+name: "BeautyPlus"
+description: "BeautyPlus is a free photo editor, offered as an app and online, with AI filters, background removal and video enhancement."
+source_url: "https://beautyplus.com/"
+featured: false
+category:
+  - "photo-editors"
+  - "background-removers"
+  - "image-enhancers"
+tags:
+  - "free-plan"
+  - "mobile-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/beautyplus.com.ico"
+markdown: "## Overview\n\nBeautyPlus is a free photo editor, offered as an app and online, with AI filters, background removal and video enhancement.\n\n## Links\n\n- Website: <https://beautyplus.com/>\n\nListed under AI Photo Editors, Background Removers, Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

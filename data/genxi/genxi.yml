@@ -1,0 +1,13 @@
+name: "GenXi"
+description: "GenXi generates pictures from text prompts across different styles, so creators can turn an idea into a visual, and it also offers video."
+source_url: "https://genxi.io/"
+featured: false
+category:
+  - "text-to-image"
+  - "image-generators"
+  - "text-to-video"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/genxi.io.ico"
+markdown: "## Overview\n\nGenXi generates pictures from text prompts across different styles, so creators can turn an idea into a visual, and it also offers video.\n\n## Links\n\n- Website: <https://genxi.io/>\n\nListed under Text to Image, AI Image Generators, Text to Video.\n"
+updated_at: "2026-12-07 19:52"

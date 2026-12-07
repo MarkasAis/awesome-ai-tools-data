@@ -1,0 +1,12 @@
+name: "USearch"
+description: "USearch is a lightweight, header-only C++ library for ANN search with HNSW and scalar quantization, optimized for low RAM and high-speed on CPU. It supports binary and custom metrics for edge devices. Compared to Faiss, USearch is simpler, faster on small datasets, and embeddable without deps."
+source_url: "https://github.com/unum-cloud/USearch"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nC++ library with Python bindings for vector search.\r\n\r\n## Features\r\n\r\n- HNSW index\r\n- Multiple metrics\r\n- Single header\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

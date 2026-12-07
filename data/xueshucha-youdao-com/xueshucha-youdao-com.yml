@@ -1,0 +1,13 @@
+name: "学术猹"
+description: "学术猹 is a NetEase Youdao service for study-abroad documents and academic papers. It spots AI-written passages and rewrites text to bring duplication and AI-detection rates below 10 percent."
+source_url: "https://xueshucha.youdao.com/"
+featured: false
+category:
+  - "plagiarism-checkers"
+  - "ai-humanizers"
+  - "academic-writing"
+tags: []
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/xueshucha.youdao.com.ico"
+markdown: "## Overview\n\n学术猹 is a NetEase Youdao service for study-abroad documents and academic papers. It spots AI-written passages and rewrites text to bring duplication and AI-detection rates below 10 percent.\n\n## Links\n\n- Website: <https://xueshucha.youdao.com/>\n\nListed under Plagiarism Checkers, AI Humanizers, Essay & Academic Writing.\n"
+updated_at: "2026-12-07 19:52"

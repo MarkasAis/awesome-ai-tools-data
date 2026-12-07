@@ -1,0 +1,14 @@
+name: "Viggle AI"
+description: "Viggle AI turns a character picture into a moving figure, including dance clips, so creators can make short animated videos without animation skills. Free to try, according to the site."
+source_url: "https://viggleai.io/"
+featured: false
+category:
+  - "image-to-video"
+  - "video-generators"
+  - "animation"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/viggleai.io.ico"
+markdown: "## Overview\n\nViggle AI turns a character picture into a moving figure, including dance clips, so creators can make short animated videos without animation skills. Free to try, according to the site.\n\n## Links\n\n- Website: <https://viggleai.io/>\n\nListed under Image to Video, AI Video Generators, Animation & Cartoons.\n"
+updated_at: "2026-12-07 19:52"

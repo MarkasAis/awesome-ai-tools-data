@@ -1,0 +1,13 @@
+name: "Agentbase"
+description: "Agentbase is a serverless platform for developers who build, deploy and improve their own AI agents through a single API."
+source_url: "https://agentbase.sh/"
+featured: false
+category:
+  - "agent-builders"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/agentbase.sh.ico"
+markdown: "## Overview\n\nAgentbase is a serverless platform for developers who build, deploy and improve their own AI agents through a single API.\n\n## Links\n\n- Website: <https://agentbase.sh/>\n\nListed under Agent Builders & Frameworks, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

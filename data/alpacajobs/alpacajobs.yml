@@ -1,0 +1,12 @@
+name: "AlpacaJobs"
+description: "Job seekers produce resumes that pass applicant tracking systems, receive matched openings and build a portfolio site, all in one platform."
+source_url: "https://alpacajobs.ai/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/alpacajobs.ai.ico"
+markdown: "## Overview\n\nJob seekers produce resumes that pass applicant tracking systems, receive matched openings and build a portfolio site, all in one platform.\n\n## Links\n\n- Website: <https://alpacajobs.ai/>\n\nListed under Resumes & Cover Letters, Job Search.\n"
+updated_at: "2026-12-07 19:52"

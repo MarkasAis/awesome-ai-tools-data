@@ -1,0 +1,13 @@
+name: "AutoRFP.ai"
+description: "AutoRFP.ai is agentic RFP software that helps sales and proposal teams respond to more requests and win more deals."
+source_url: "https://autorfp.ai/"
+featured: false
+category:
+  - "document-assistants"
+  - "sales-assistants"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/autorfp.ai.ico"
+markdown: "## Overview\n\nAutoRFP.ai is agentic RFP software that helps sales and proposal teams respond to more requests and win more deals.\n\n## Links\n\n- Website: <https://autorfp.ai/>\n\nListed under Document Assistants, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

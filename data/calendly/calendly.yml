@@ -1,0 +1,13 @@
+name: "Calendly"
+description: "Calendly is a meeting scheduling platform that now includes AI note-taking. Its Notetaker transcribes meetings and attaches recaps, and Callie, an AI booking assistant, handles scheduling from email. Free and paid plans."
+source_url: "https://calendly.com/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "meeting-assistants"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/calendly.com.ico"
+markdown: "## Overview\r\n\r\nCalendly is a meeting scheduling tool that has added AI notetaking capabilities through its Notetaker and Callie features. It works across Zoom, Google Meet, Microsoft Teams, GoTo Meeting, and WebEx.\r\n\r\n## Key Features\r\n\r\n- **Callie**: AI assistant (in beta) that handles meeting booking directly from email by adding callie@calendly.com to any thread\r\n- **Notetaker**: Transcribes meetings and attaches recaps directly to the relevant attendee's profile in Calendly's contacts view\r\n- Works across all meetings, not just ones booked through Calendly\r\n- Routing forms, lead qualification, and round-robin assignment for teams\r\n- Hundreds of native integrations including Salesforce and HubSpot\r\n- Zapier integration for connecting to thousands of other apps\r\n- AI features (Notetaker and Callie) are currently English-only\r\n\r\n## Pricing\r\n\r\n- Free plan: unlimited one-on-one meetings\r\n- Paid plans start at $10/user/month (billed annually)\r\n- Notetaker and Callie available on Standard Plus and Teams Plus plans, $8/user/month (billed annually) on top of base plan\r\n\r\n## Deployment\r\n\r\nCloud-hosted SaaS platform.\n"
+updated_at: "2026-12-07 19:52"

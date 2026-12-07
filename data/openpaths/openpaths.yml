@@ -1,0 +1,13 @@
+name: "OpenPaths"
+description: "OpenPaths is an open-source router that sends requests across hundreds of model providers through one OpenAI-compatible endpoint, choosing routes with a learned model."
+source_url: "https://openpaths.io/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/openpaths.io.ico"
+markdown: "## Overview\n\nOpenPaths is an open-source router that sends requests across hundreds of model providers through one OpenAI-compatible endpoint, choosing routes with a learned model.\n\n## Links\n\n- Website: <https://openpaths.io/>\n\nListed under LLM Gateways & Routers.\n"
+updated_at: "2026-12-07 19:52"

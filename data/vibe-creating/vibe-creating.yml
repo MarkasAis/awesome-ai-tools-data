@@ -1,0 +1,15 @@
+name: "Vibe Creating"
+description: "Vibe Creating is a bilingual English and Chinese agent skill for Claude Code and similar tools that polishes a loose idea into a text-to-video prompt, then renders it with Kling, Veo or Wan."
+source_url: "https://github.com/Alisa0808/vibe-creating-skill"
+featured: false
+category:
+  - "prompt-tools"
+  - "text-to-video"
+tags:
+  - "open-source"
+  - "plugin"
+  - "multilingual"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nVibe Creating is a bilingual English and Chinese agent skill for Claude Code and similar tools that polishes a loose idea into a text-to-video prompt, then renders it with Kling, Veo or Wan.\n\n## Links\n\n- Repository: <https://github.com/Alisa0808/vibe-creating-skill>\n\nListed under Prompt Tools, Text to Video.\n"
+updated_at: "2026-12-07 19:52"

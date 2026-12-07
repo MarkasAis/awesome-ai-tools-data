@@ -1,0 +1,12 @@
+name: "Querio"
+description: "Querio lets teams and their AI agents build analytics, from data pipelines to dashboards, as code in a git repository that the team owns."
+source_url: "https://querio.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "sql-database"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/querio.ai.ico"
+markdown: "## Overview\n\nQuerio lets teams and their AI agents build analytics, from data pipelines to dashboards, as code in a git repository that the team owns.\n\n## Links\n\n- Website: <https://querio.ai/>\n\nListed under Data Analysis & BI, SQL & Database Assistants.\n"
+updated_at: "2026-12-07 19:52"

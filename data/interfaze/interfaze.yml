@@ -1,0 +1,14 @@
+name: "Interfaze"
+description: "Interfaze is a model for deterministic jobs like OCR, audio understanding and structured data extraction, aimed at consistent and precise output."
+source_url: "https://interfaze.ai/"
+featured: false
+category:
+  - "document-extraction"
+  - "ocr"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/interfaze.ai.ico"
+markdown: "## Overview\n\nInterfaze is a model for deterministic jobs like OCR, audio understanding and structured data extraction, aimed at consistent and precise output.\n\n## Links\n\n- Website: <https://interfaze.ai/>\n\nListed under Document Extraction, OCR, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

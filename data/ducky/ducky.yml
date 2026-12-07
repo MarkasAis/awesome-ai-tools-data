@@ -1,0 +1,13 @@
+name: "Ducky"
+description: "Ducky is a managed retrieval and RAG service for developers who want to add AI-powered search to their own product without running the infrastructure."
+source_url: "https://ducky.ai/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "vector-databases"
+tags:
+  - "api"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/ducky.ai.ico"
+markdown: "## Overview\n\nDucky is a managed retrieval and RAG service for developers who want to add AI-powered search to their own product without running the infrastructure.\n\n## Links\n\n- Website: <https://ducky.ai/>\n\nListed under AI Search Engines, Vector Databases & Search.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Chroma-go"
+description: "Go SDK (chroma-go) client library for ChromaDB with async goroutine-based queries, batch collection creation/ingest via HNSW config, in-process persistence. Enables Go app integration and LangChain workflows; offers native speed and type-safety vs Python/JS HTTP clients or native REST APIs."
+source_url: "https://github.com/amikos-tech/chroma-go"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nChroma-go is the official Go client library for Chroma vector database, providing a type-safe, idiomatic Go interface for vector storage and retrieval operations.\r\n\r\n## Compatibility\r\n\r\n- Current release lines (v0.3.x and v0.4.x) are compatible with Chroma v1.x\r\n- Supports both client-server and in-process deployment modes\r\n\r\n## Key Features\r\n\r\n- **In-Process Storage**: Run Chroma locally using `NewPersistentClient`, with automatic shim library download on first use\r\n- **HNSW Configuration**: Configure HNSW parameters including:\r\n  - `space`: Distance metric (L2, cosine, IP)\r\n  - `ef_construction`: Index construction time quality parameter\r\n  - `ef_search`: Search time accuracy parameter\r\n  - `max_neighbors`: Maximum number of neighbors per node\r\n\r\n- **Full API Support**: Complete implementation of Chroma's vector operations\r\n- **Type Safety**: Leverages Go's type system for compile-time safety\r\n\r\n## Installation\r\n\r\n```bash\r\ngo get github.com/amikos-tech/chroma-go\r\n```\r\n\r\n## Use Cases\r\n\r\n- Building Go-based RAG applications\r\n- Embedding management in Go services\r\n- Vector search for Go microservices\r\n- Integration with Go web frameworks\n"
+updated_at: "2026-12-07 19:52"

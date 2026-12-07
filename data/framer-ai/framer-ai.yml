@@ -1,0 +1,14 @@
+name: "Framer AI"
+description: "A website builder that uses AI to generate and publish sites from text prompts. It includes design and prototyping capabilities."
+source_url: "https://www.framer.com/"
+featured: false
+category:
+  - "website-builders"
+  - "ui-ux-design"
+  - "no-code-low-code"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/framer.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://www.framer.com/>\r\n\r\nLicense: Proprietary.\n"
+updated_at: "2026-12-07 19:52"

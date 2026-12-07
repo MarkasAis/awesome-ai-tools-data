@@ -1,0 +1,14 @@
+name: "MarketMirror"
+description: "MarketMirror simulates how synthetic buyers react to pitches, emails, pricing and ads, recording their objections so you can plan real customer experiments."
+source_url: "https://github.com/DarkWorldCoder/market-mirror"
+featured: false
+category:
+  - "marketing-analytics"
+  - "marketing-content"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMarketMirror simulates how synthetic buyers react to pitches, emails, pricing and ads, recording their objections so you can plan real customer experiments.\n\n## Links\n\n- Repository: <https://github.com/DarkWorldCoder/market-mirror>\n\nLicense: AGPL-3.0.\n\nListed under Marketing Analytics, Marketing Content & Plans.\n"
+updated_at: "2026-12-07 19:52"

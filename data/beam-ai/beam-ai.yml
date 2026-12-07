@@ -1,0 +1,14 @@
+name: "Beam AI"
+description: "Beam AI lets companies build and deploy AI agents that automate business processes, connecting into existing workflows within minutes."
+source_url: "https://beam.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+  - "autonomous-agents"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/beam.ai.ico"
+markdown: "## Overview\n\nBeam AI lets companies build and deploy AI agents that automate business processes, connecting into existing workflows within minutes.\n\n## Links\n\n- Website: <https://beam.ai/>\n\nListed under Agent Builders & Frameworks, Workflow Automation, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

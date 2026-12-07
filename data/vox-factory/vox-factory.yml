@@ -1,0 +1,13 @@
+name: "VOX Factory"
+description: "VOX Factory is a Korean singing voice synthesizer with multilingual voices, and it can convert recorded audio into a synthetic voice or into MIDI notes."
+source_url: "https://voxfactory.app/"
+featured: false
+category:
+  - "music-generators"
+  - "voice-changers"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/voxfactory.app.ico"
+markdown: "## Overview\n\nVOX Factory is a Korean singing voice synthesizer with multilingual voices, and it can convert recorded audio into a synthetic voice or into MIDI notes.\n\n## Links\n\n- Website: <https://voxfactory.app/>\n\nListed under Music Generators, Voice Changers.\n"
+updated_at: "2026-12-07 19:52"

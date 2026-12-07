@@ -1,0 +1,13 @@
+name: "Opera Neon"
+description: "Opera Neon is a browser that acts on your behalf: it grasps what you intend and carries out tasks, with agents running both on your device and online."
+source_url: "https://operaneon.com/"
+featured: false
+category:
+  - "browser-assistants"
+  - "workflow-automation"
+tags:
+  - "desktop-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/operaneon.com.ico"
+markdown: "## Overview\n\nOpera Neon is a browser that acts on your behalf: it grasps what you intend and carries out tasks, with agents running both on your device and online.\n\n## Links\n\n- Website: <https://operaneon.com/>\n\nListed under Browser Assistants & Extensions, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

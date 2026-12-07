@@ -1,0 +1,12 @@
+name: "Audie AI"
+description: "Authors upload a manuscript and get an audiobook with distinct voices for each character, with no studio needed and output suited to Amazon."
+source_url: "https://audie.ai/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-cloning"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/audie.ai.ico"
+markdown: "## Overview\n\nAuthors upload a manuscript and get an audiobook with distinct voices for each character, with no studio needed and output suited to Amazon.\n\n## Links\n\n- Website: <https://audie.ai/>\n\nListed under Text to Speech, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

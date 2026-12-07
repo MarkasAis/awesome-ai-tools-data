@@ -1,0 +1,14 @@
+name: "Extend"
+description: "Extend parses, extracts and splits difficult documents using specialized vision models, giving engineering teams and AI agents reliable document pipelines."
+source_url: "https://extend.ai/"
+featured: false
+category:
+  - "document-extraction"
+  - "ocr"
+  - "document-assistants"
+tags:
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/extend.ai.ico"
+markdown: "## Overview\n\nExtend parses, extracts and splits difficult documents using specialized vision models, giving engineering teams and AI agents reliable document pipelines.\n\n## Links\n\n- Website: <https://extend.ai/>\n\nListed under Document Extraction, OCR, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Feta"
+description: "Feta is a meeting management tool for product and engineering teams that tracks tasks and documents discussions automatically."
+source_url: "https://feta.io/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "project-management"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/feta.io.ico"
+markdown: "## Overview\n\nFeta is a meeting management tool for product and engineering teams that tracks tasks and documents discussions automatically.\n\n## Links\n\n- Website: <https://feta.io/>\n\nListed under Meeting Assistants, Project Management.\n"
+updated_at: "2026-12-07 19:52"

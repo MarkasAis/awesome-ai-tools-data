@@ -1,0 +1,15 @@
+name: "Lispr"
+description: "Lispr is a free voice dictation app for Windows with translation included: hold right Ctrl, speak, and text lands at the cursor in roughly 99 languages."
+source_url: "https://lispr.ai/"
+featured: false
+category:
+  - "speech-to-text"
+  - "voice-translation"
+tags:
+  - "desktop-app"
+  - "free-plan"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/lispr.ai.ico"
+markdown: "## Overview\n\nLispr is a free voice dictation app for Windows with translation included: hold right Ctrl, speak, and text lands at the cursor in roughly 99 languages.\n\n## Links\n\n- Website: <https://lispr.ai/>\n\nListed under Speech to Text, Voice Translation.\n"
+updated_at: "2026-12-07 19:52"

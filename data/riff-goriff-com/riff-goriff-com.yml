@@ -1,0 +1,12 @@
+name: "Riff"
+description: "GoRiff makes personalized storybooks in which your own child is the main character."
+source_url: "https://goriff.com/"
+featured: false
+category:
+  - "creative-writing"
+  - "illustration"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/goriff.com.ico"
+markdown: "## Overview\n\nGoRiff makes personalized storybooks in which your own child is the main character.\n\n## Links\n\n- Website: <https://goriff.com/>\n\nListed under Story & Book Writing, Illustration Generators.\n"
+updated_at: "2026-12-07 19:52"

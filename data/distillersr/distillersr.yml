@@ -1,0 +1,13 @@
+name: "DistillerSR"
+description: "DistillerSR uses AI and workflow tools to automate systematic literature reviews, so research teams deliver evidence sooner and share it across the organization."
+source_url: "https://www.distillersr.com/"
+featured: false
+category:
+  - "research-tools"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/distillersr.com.ico"
+markdown: "## Overview\n\nDistillerSR uses AI and workflow tools to automate systematic literature reviews, so research teams deliver evidence sooner and share it across the organization.\n\n## Links\n\n- Website: <https://www.distillersr.com/>\n\nListed under Research Tools, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

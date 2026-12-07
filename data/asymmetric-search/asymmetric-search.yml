@@ -1,0 +1,11 @@
+name: "Asymmetric Search"
+description: "A search paradigm where queries and documents are encoded differently, optimized for scenarios where queries are short and documents are long. Common in information retrieval and modern embedding models designed specifically for search."
+source_url: "https://www.sbert.net/examples/applications/semantic-search/README.html"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/sbert.net.ico"
+markdown: "## Overview\r\n\r\nAsymmetric search recognizes that queries and documents have different characteristics: queries are typically short (3-10 words) while documents are long (100-1000s of words). Some embedding models optimize for this asymmetry.\r\n\r\n## Query vs Document\r\n\r\n**Query**: \"best pizza recipe\"\r\n- Short\r\n- Keyword-like  \r\n- User intent\r\n- Natural language questions\r\n\r\n**Document**: Full recipe with ingredients, instructions, tips\r\n- Long\r\n- Complete information\r\n- Structured content\r\n\r\n## Asymmetric Models\r\n\r\nModels like Sentence-BERT can be trained with different encoders or prompts for queries vs documents:\r\n\r\n```python\r\n# Some models use prefixes\r\nquery_embedding = model.encode(\"query: best pizza recipe\")\r\ndoc_embedding = model.encode(\"passage: [full recipe text]\")\r\n```\r\n\r\n## Benefits\r\n\r\n- Better matching of short queries to long documents\r\n- Optimized for search use case\r\n- Improved recall\r\n\r\n## Contrast with Symmetric\r\n\r\n**Symmetric**: Document-to-document similarity (clustering)\r\n**Asymmetric**: Query-to-document search (retrieval)\r\n\r\n## Model Examples\r\n\r\n- INSTRUCTOR embeddings (instruction-based)\r\n- Cohere embed-english-v3 (search-optimized)\r\n- Some Sentence-BERT configurations\r\n\r\n## Pricing\r\n\r\nNot applicable (search paradigm).\n"
+updated_at: "2026-12-07 19:52"

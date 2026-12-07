@@ -1,0 +1,11 @@
+name: "all-MiniLM-L6-v2"
+description: "A compact and efficient pre-trained sentence embedding model, widely used for generating vector representations of text. It's a popular choice for applications requiring fast and accurate semantic search, often integrated with vector databases."
+source_url: "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "# all-MiniLM-L6-v2\r\n\r\n## Description\r\n\"all-MiniLM-L6-v2\" is a sentence-transformers model that maps sentences and paragraphs to a 384-dimensional dense vector space.\r\n\r\n## Features\r\n*   Generates 384-dimensional dense vector representations of text.\r\n*   Can be used for tasks like clustering or semantic search.\r\n*   Supports usage with the Sentence-Transformers library.\r\n*   Supports usage with the HuggingFace Transformers library.\r\n*   Compatible with PyTorch, TensorFlow, Rust, ONNX, Safetensors, and OpenVINO frameworks.\r\n*   Licensed under Apache-2.0.\r\n*   Supports the English language.\r\n*   Associated with `bert`, `feature-extraction`, and `text-embeddings-inference` categories.\r\n\r\n## Intended Uses\r\n*   Clustering\r\n*   Semantic search\n"
+updated_at: "2026-12-07 19:52"

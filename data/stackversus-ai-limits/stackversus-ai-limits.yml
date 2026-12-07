@@ -1,0 +1,12 @@
+name: "StackVersus AI Limits"
+description: "StackVersus AI Limits is a free reference listing prices and stated usage limits of about 75 AI plans from Claude, ChatGPT, Cursor, Copilot and Gemini, each with a source and check date, in JSON or CSV."
+source_url: "https://getstackversus.com/limits"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/getstackversus.com.ico"
+markdown: "## Overview\n\nStackVersus AI Limits is a free reference listing prices and stated usage limits of about 75 AI plans from Claude, ChatGPT, Cursor, Copilot and Gemini, each with a source and check date, in JSON or CSV.\n\n## Links\n\n- Website: <https://getstackversus.com/limits>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

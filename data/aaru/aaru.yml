@@ -1,0 +1,12 @@
+name: "Aaru"
+description: "Aaru simulates human behavior at large scale, relying on measured actions and outcomes rather than surveys to predict what people really do."
+source_url: "https://aaru.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "marketing-analytics"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/aaru.com.ico"
+markdown: "## Overview\n\nAaru simulates human behavior at large scale, relying on measured actions and outcomes rather than surveys to predict what people really do.\n\n## Links\n\n- Website: <https://aaru.com/>\n\nListed under Data Analysis & BI, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

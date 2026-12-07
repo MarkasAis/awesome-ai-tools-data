@@ -1,0 +1,13 @@
+name: "WordfixerBot"
+description: "WordfixerBot is a free online paraphraser that rewrites sentences, articles and papers in a human-like voice, keeps the meaning and offers several tones."
+source_url: "https://wordfixerbot.com/"
+featured: false
+category:
+  - "rewriting-paraphrasing"
+  - "writing-assistants"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/wordfixerbot.com.ico"
+markdown: "## Overview\n\nWordfixerBot is a free online paraphraser that rewrites sentences, articles and papers in a human-like voice, keeps the meaning and offers several tones.\n\n## Links\n\n- Website: <https://wordfixerbot.com/>\n\nListed under Rewriting & Paraphrasing, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

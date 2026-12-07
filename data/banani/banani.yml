@@ -1,0 +1,13 @@
+name: "Banani"
+description: "Banani generates user interface designs from text, from quick wireframes to detailed screens, and lets you adjust them by typing prompts."
+source_url: "https://banani.co/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "design-assistants"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/banani.co.ico"
+markdown: "## Overview\n\nBanani generates user interface designs from text, from quick wireframes to detailed screens, and lets you adjust them by typing prompts.\n\n## Links\n\n- Website: <https://banani.co/>\n\nListed under UI & UX Design, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

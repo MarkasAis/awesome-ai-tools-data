@@ -1,0 +1,15 @@
+name: "onUI"
+description: "onUI is a free browser extension plus MCP server for drawing on any web interface to hand AI agents structured context, without touching the app code. Claude Code, Cursor and Copilot work with it."
+source_url: "https://github.com/onllm-dev/onUI"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "browser-extension"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nonUI is a free browser extension plus MCP server for drawing on any web interface to hand AI agents structured context, without touching the app code. Claude Code, Cursor and Copilot work with it.\n\n## Links\n\n- Repository: <https://github.com/onllm-dev/onUI>\n\nLicense: GPL-3.0.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

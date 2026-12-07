@@ -1,0 +1,11 @@
+name: "clawdbot-formal-models"
+description: "Formal TLA+ models that describe and check security properties of the Clawdbot agent, for people reviewing how it behaves."
+source_url: "https://github.com/vignesh07/clawdbot-formal-models"
+featured: false
+category:
+  - "ai-security"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFormal TLA+ models that describe and check security properties of the Clawdbot agent, for people reviewing how it behaves.\n\n## Links\n\n- Repository: <https://github.com/vignesh07/clawdbot-formal-models>\n\nListed under AI Security.\n"
+updated_at: "2026-12-07 19:52"

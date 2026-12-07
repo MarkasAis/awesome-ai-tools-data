@@ -1,0 +1,13 @@
+name: "Pixwit"
+description: "Pixwit makes music, pictures and clips from written or image prompts in one browser studio, with reference-based workflows and built-in editing."
+source_url: "https://pixwit.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "image-generators"
+  - "music-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/pixwit.ai.ico"
+markdown: "## Overview\n\nPixwit makes music, pictures and clips from written or image prompts in one browser studio, with reference-based workflows and built-in editing.\n\n## Links\n\n- Website: <https://pixwit.ai/>\n\nListed under AI Video Generators, AI Image Generators, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

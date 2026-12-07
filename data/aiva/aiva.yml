@@ -1,0 +1,11 @@
+name: "AIVA"
+description: "AIVA composes original music, focusing on classical and cinematic pieces, with more than 250 styles to start from."
+source_url: "https://aiva.ai/"
+featured: false
+category:
+  - "music-generators"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/aiva.ai.ico"
+markdown: "## Overview\n\nAIVA composes original music, focusing on classical and cinematic pieces, with more than 250 styles to start from.\n\n## Links\n\n- Website: <https://aiva.ai/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

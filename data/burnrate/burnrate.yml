@@ -1,0 +1,15 @@
+name: "BurnRate"
+description: "A dashboard that connects to your AI model providers to show spend in one place, with a local CLI that adds per-agent cost detail for coding tools."
+source_url: "https://getburnrate.io/"
+featured: false
+category:
+  - "llmops-observability"
+  - "developer-tools"
+tags:
+  - "free-plan"
+  - "cli"
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/getburnrate.io.ico"
+markdown: "## Overview\n\nA dashboard that connects to your AI model providers to show spend in one place, with a local CLI that adds per-agent cost detail for coding tools.\n\n## Links\n\n- Website: <https://getburnrate.io/>\n\nListed under LLM Ops & Evaluation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

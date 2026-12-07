@@ -1,0 +1,14 @@
+name: "Nitrosend"
+description: "Nitrosend is an email service for agencies and builders covering campaigns, automated sequences and transactional mail, operated from an AI agent, code or its own interface."
+source_url: "https://nitrosend.com/"
+featured: false
+category:
+  - "email-assistants"
+  - "newsletters"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/nitrosend.com.ico"
+markdown: "## Overview\n\nNitrosend is an email service for agencies and builders covering campaigns, automated sequences and transactional mail, operated from an AI agent, code or its own interface.\n\n## Links\n\n- Website: <https://nitrosend.com/>\n\nListed under Email Assistants, Newsletter Tools, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

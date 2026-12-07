@@ -1,0 +1,12 @@
+name: "Formswrite"
+description: "Formswrite builds quizzes and forms from PDFs, Word files or Google Docs in roughly a minute, then exports them to Moodle, Canvas, Google Forms and over 25 more platforms."
+source_url: "https://formswrite.com/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "forms-surveys"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/formswrite.com.ico"
+markdown: "## Overview\n\nFormswrite builds quizzes and forms from PDFs, Word files or Google Docs in roughly a minute, then exports them to Moodle, Canvas, Google Forms and over 25 more platforms.\n\n## Links\n\n- Website: <https://formswrite.com/>\n\nListed under Quizzes & Flashcards, Forms & Surveys.\n"
+updated_at: "2026-12-07 19:52"

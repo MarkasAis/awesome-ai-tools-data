@@ -1,0 +1,13 @@
+name: "TimeTac"
+description: "TimeTac, which absorbed the EARLY tracker, logs working hours, leave and overtime so project teams can bill accurately and see where time is spent."
+source_url: "https://www.timetac.com/en/?from_domain=early.app"
+featured: false
+category:
+  - "productivity-tools"
+  - "project-management"
+tags:
+  - "free-trial"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/timetac.com.ico"
+markdown: "## Overview\n\nTimeTac, which absorbed the EARLY tracker, logs working hours, leave and overtime so project teams can bill accurately and see where time is spent.\n\n## Links\n\n- Website: <https://www.timetac.com/en/?from_domain=early.app>\n\nListed under Productivity Tools, Project Management.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "Mermaid"
+description: "Mermaid creates diagrams like flowcharts and sequence diagrams from text, using AI, written syntax or a drag-and-drop editor."
+source_url: "https://mermaid.ai/"
+featured: false
+category:
+  - "diagrams-flowcharts"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/mermaid.ai.ico"
+markdown: "## Overview\n\nMermaid creates diagrams like flowcharts and sequence diagrams from text, using AI, written syntax or a drag-and-drop editor.\n\n## Links\n\n- Website: <https://mermaid.ai/>\n\nListed under Diagrams & Flowcharts.\n"
+updated_at: "2026-12-07 19:52"

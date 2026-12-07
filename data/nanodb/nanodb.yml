@@ -1,0 +1,12 @@
+name: "NanoDB"
+description: "NanoDB is a CUDA-optimized multimodal vector database that indexes text and images with CLIP embeddings in one shared space, for text-to-image search and edge multimedia recommendations."
+source_url: "https://github.com/dusty-nv/NanoDB"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nNanoDB is a GPU-optimized database for text/image vectors using CLIP embeddings, enabling realtime text-to-image search on edge devices.\r\n\r\n## Multimodal Vector Support\r\n\r\nShared embedding space for text and images (float16 disk storage); supports PNG/JPG/TIFF/etc.\r\n\r\n## Features\r\n\r\n- Multi-modal indexing for text-to-image\r\n- Fusion-style similarity in CLIP space\r\n- CUDA acceleration on Jetson/NVIDIA\r\n- Incremental scanning and autosave\r\n- Gradio UI for search\r\n- Duplicate detection/validation\r\n\r\n## Use Cases\r\n\r\n- CV + text search (e.g., on MS COCO dataset)\r\n- Edge multimedia recommendations\r\n- LLM RAG with images\r\n\r\n## Comparisons\r\n\r\n**Vs text-only pgvector**: NanoDB specializes in vision-language multimodal search with GPU realtime performance on edge, storing only embeddings without full images.\r\n\r\n## Usage\r\n\r\nIndexing:\r\n```\r\npython3 -m nanodb --scan /dataset --path /nanodb --autosave --validate\r\n```\r\n\r\nSearch: `a girl riding a horse`\r\n\r\nServer:\r\n```\r\npython3 -m nanodb --path /nanodb --server --port=7860\r\n```\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

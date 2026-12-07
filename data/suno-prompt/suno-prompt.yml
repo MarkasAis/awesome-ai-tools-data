@@ -1,0 +1,14 @@
+name: "Suno Prompt"
+description: "Suno Prompt helps write prompts for AI songs, then produces tracks starting from lyrics, text, images or video, removes vocals and separates stems. Starting is free."
+source_url: "https://sunoprompt.com/"
+featured: false
+category:
+  - "music-generators"
+  - "prompt-tools"
+  - "poetry-lyrics"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/sunoprompt.com.ico"
+markdown: "## Overview\n\nSuno Prompt helps write prompts for AI songs, then produces tracks starting from lyrics, text, images or video, removes vocals and separates stems. Starting is free.\n\n## Links\n\n- Website: <https://sunoprompt.com/>\n\nListed under Music Generators, Prompt Tools, Poetry & Lyrics.\n"
+updated_at: "2026-12-07 19:52"

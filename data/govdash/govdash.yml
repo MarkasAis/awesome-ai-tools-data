@@ -1,0 +1,13 @@
+name: "GovDash"
+description: "GovDash is an AI platform serving government contractors, from finding opportunities through capture, pricing and proposals to contracts."
+source_url: "https://govdash.com/"
+featured: false
+category:
+  - "document-assistants"
+  - "legal"
+  - "lead-generation"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/govdash.com.ico"
+markdown: "## Overview\n\nGovDash is an AI platform serving government contractors, from finding opportunities through capture, pricing and proposals to contracts.\n\n## Links\n\n- Website: <https://govdash.com/>\n\nListed under Document Assistants, Legal & Contracts, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "DB-IP"
+description: "Free IP geolocation API with 1k request per IP per day. lite database under the CC-BY 4.0 License is free too."
+source_url: "https://db-ip.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/db-ip.com.ico"
+markdown: "## Overview\r\n\r\nDB-IP is a free IP geolocation API.\r\n\r\n## Features\r\n\r\n- IP geolocation API\r\n- 1k request per IP per day\r\n- Lite database under CC-BY 4.0 License\r\n\r\n## Pricing\r\n\r\nFree API with 1k requests per IP per day.\n"
+updated_at: "2026-12-07 19:52"

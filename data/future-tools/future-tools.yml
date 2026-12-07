@@ -1,0 +1,11 @@
+name: "Future Tools"
+description: "Future Tools, curated by Matt Wolfe, pairs a catalog of AI tools with news, commentary, interviews and a newsletter that reaches 250,000+ readers."
+source_url: "https://www.futuretools.io/"
+featured: false
+category:
+  - "newsletters"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/futuretools.io.ico"
+markdown: "## Overview\n\nFuture Tools, curated by Matt Wolfe, pairs a catalog of AI tools with news, commentary, interviews and a newsletter that reaches 250,000+ readers.\n\n## Links\n\n- Website: <https://www.futuretools.io/>\n\nListed under Newsletter Tools.\n"
+updated_at: "2026-12-07 19:52"

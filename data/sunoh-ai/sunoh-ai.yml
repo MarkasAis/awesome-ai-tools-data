@@ -1,0 +1,14 @@
+name: "Sunoh.ai"
+description: "Sunoh.ai is an ambient medical scribe: it listens during the patient visit, drafts the clinical note for the doctor to review and connects to the EHR."
+source_url: "https://sunoh.ai/"
+featured: false
+category:
+  - "health-medicine"
+  - "transcription"
+  - "speech-to-text"
+tags:
+  - "enterprise"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/sunoh.ai.ico"
+markdown: "## Overview\n\nSunoh.ai is an ambient medical scribe: it listens during the patient visit, drafts the clinical note for the doctor to review and connects to the EHR.\n\n## Links\n\n- Website: <https://sunoh.ai/>\n\nListed under Health & Medicine, Transcription, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

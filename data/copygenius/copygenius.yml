@@ -1,0 +1,14 @@
+name: "CopyGenius"
+description: "CopyGenius is an AI copywriter for online stores that drafts product descriptions, ad copy and blog outlines. No credit card is needed to start."
+source_url: "https://copygenius.io/"
+featured: false
+category:
+  - "copywriting"
+  - "content-generators"
+  - "ecommerce"
+tags:
+  - "free-trial"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/copygenius.io.ico"
+markdown: "## Overview\n\nCopyGenius is an AI copywriter for online stores that drafts product descriptions, ad copy and blog outlines. No credit card is needed to start.\n\n## Links\n\n- Website: <https://copygenius.io/>\n\nListed under Copywriting, Content Generators, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

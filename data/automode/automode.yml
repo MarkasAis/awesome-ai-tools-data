@@ -1,0 +1,15 @@
+name: "AutoMode"
+description: "AutoMode is a free Claude Code plugin choosing between Haiku, Sonnet and Opus, and the reasoning effort, for each prompt; it learns from your sessions and keeps long chats cache-friendly."
+source_url: "https://github.com/mralexivy/AutoMode"
+featured: false
+category:
+  - "developer-tools"
+  - "llm-gateways"
+tags:
+  - "open-source"
+  - "plugin"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAutoMode is a free Claude Code plugin choosing between Haiku, Sonnet and Opus, and the reasoning effort, for each prompt; it learns from your sessions and keeps long chats cache-friendly.\n\n## Links\n\n- Repository: <https://github.com/mralexivy/AutoMode>\n\nLicense: MIT.\n\nListed under Developer Tools, LLM Gateways & Routers.\n"
+updated_at: "2026-12-07 19:52"

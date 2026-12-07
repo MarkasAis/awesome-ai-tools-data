@@ -1,0 +1,12 @@
+name: "tiktoken"
+description: "OpenAI's tokenizer library for encoding and decoding text into tokens, primarily used for calculating token counts with OpenAI's models and estimating chunk sizes for vector database document processing."
+source_url: "https://github.com/openai/tiktoken"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\ntiktoken is OpenAI's tokenizer library that enables fast token counting and text encoding/decoding using the same tokenizers used by OpenAI's language models. It is commonly used in chunking strategies for vector databases to ensure accurate token counts before embedding.\r\n\r\n## Features\r\n\r\n- Fast token encoding and decoding for multiple tokenizer models (cl100k_base, r50k_base, p50k_base)\r\n- Compatible with GPT-4, GPT-3.5-Turbo, and other OpenAI models\r\n- Supports encoding, decoding, and token counting in a single pass\r\n- Written in Rust with Python bindings for performance\r\n- Useful for calculating chunk sizes when preparing documents for vector database ingestion\r\n\r\n## Common Use Cases\r\n\r\n- Estimating token counts before sending text to embedding models\r\n- Implementing fixed token window chunking strategies\r\n- Calculating overlap between chunks for semantic coherence\r\n- Validating that text inputs fit within model context limits\r\n\r\n## Pricing\r\n\r\nFree and open-source under the MIT license.\n"
+updated_at: "2026-12-07 19:52"

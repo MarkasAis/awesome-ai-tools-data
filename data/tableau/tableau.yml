@@ -1,0 +1,13 @@
+name: "Tableau"
+description: "Tableau is a data visualization platform that adds AI through Einstein and Tableau Pulse to surface insights from business data in dashboards."
+source_url: "https://tableau.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "charts-infographics"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/tableau.com.ico"
+markdown: "## Overview\n\nTableau is a data visualization platform that adds AI through Einstein and Tableau Pulse to surface insights from business data in dashboards.\n\n## Links\n\n- Website: <https://tableau.com/>\n\nListed under Data Analysis & BI, Charts & Infographics.\n"
+updated_at: "2026-12-07 19:52"

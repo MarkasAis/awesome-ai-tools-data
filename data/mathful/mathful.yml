@@ -1,0 +1,13 @@
+name: "Mathful"
+description: "Mathful solves math problems from a photo or typed input and walks through each step, giving students a free calculator and tutor for many topics."
+source_url: "https://mathful.com/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/mathful.com.ico"
+markdown: "## Overview\n\nMathful solves math problems from a photo or typed input and walks through each step, giving students a free calculator and tutor for many topics.\n\n## Links\n\n- Website: <https://mathful.com/>\n\nListed under Homework Help, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

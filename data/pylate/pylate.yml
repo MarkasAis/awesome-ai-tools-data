@@ -1,0 +1,12 @@
+name: "PyLate"
+description: "Library built on Sentence Transformers for flexible training, inference, and retrieval with state-of-the-art ColBERT models. Features FastPLAID index for efficient multi-vector late interaction retrieval with 10x storage compression and sub-200ms latency."
+source_url: "https://github.com/lightonai/pylate"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nPyLate is a library built on top of Sentence Transformers, designed to simplify and optimize fine-tuning, inference, and retrieval with state-of-the-art ColBERT models.\r\n\r\n## Key Features\r\n\r\n### Training Capabilities\r\n- Easy fine-tuning on both single and multiple GPUs\r\n- Supports Hugging Face Datasets\r\n- Enables triplet / knowledge distillation based training\r\n\r\n### FastPLAID Index\r\n- PyLate provides an efficient index with FastPLAID\r\n- 10x storage compression compared to original PLAID\r\n- Sub-200ms latency for queries\r\n- PyLate leverages PLAID, a purpose-built index for fast ColBERT retrieval\r\n\r\n### Multi-Vector Retrieval\r\nUnlike traditional bi-encoders that pool all token representations into a single one, ColBERT models retain all token representations and use late interaction (MaxSim) to compute query/document similarity.\r\n\r\n## Performance & Applications\r\n\r\nPyLate has enabled the development of state-of-the-art models including GTE-ModernColBERT and Reason-ModernColBERT, demonstrating its practical utility for both research and production environments.\r\n\r\n### Advanced Capabilities\r\n- Enhanced out-of-domain generalization\r\n- Long-context handling\r\n- Performance in complex retrieval scenarios\r\n- Preserves individual token embeddings for better semantic matching\r\n\r\n## Installation\r\n\r\nAvailable on PyPI:\r\n```bash\r\npip install pylate\r\n```\r\n\r\n## Resources\r\n\r\n- GitHub: https://github.com/lightonai/pylate\r\n- Documentation: https://lightonai.github.io/pylate/\r\n- Published at CIKM 2025 with accompanying arXiv paper\r\n\r\n## License\r\n\r\nReleased under MIT license.\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

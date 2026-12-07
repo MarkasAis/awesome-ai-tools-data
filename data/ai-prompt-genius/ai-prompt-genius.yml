@@ -1,0 +1,14 @@
+name: "AI Prompt Genius"
+description: "AI Prompt Genius is a browser extension for finding, sharing and importing ChatGPT prompts, and for keeping your chat history saved locally."
+source_url: "https://chromewebstore.google.com/detail/ai-prompt-genius/jjdnakkfjnnbbckhifcfchagnpofjffo"
+featured: false
+category:
+  - "prompt-tools"
+  - "browser-assistants"
+tags:
+  - "browser-extension"
+  - "local"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/chromewebstore.google.com.ico"
+markdown: "## Overview\n\nAI Prompt Genius is a browser extension for finding, sharing and importing ChatGPT prompts, and for keeping your chat history saved locally.\n\n## Links\n\n- Website: <https://chromewebstore.google.com/detail/ai-prompt-genius/jjdnakkfjnnbbckhifcfchagnpofjffo>\n\nListed under Prompt Tools, Browser Assistants & Extensions.\n"
+updated_at: "2026-12-07 19:52"

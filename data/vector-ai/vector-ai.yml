@@ -1,0 +1,11 @@
+name: "Vector.ai"
+description: "Vector.ai is a managed vector search platform that provides an API for creating, managing, and searching vector indices. It is designed to handle large volumes of high-dimensional data for efficient similarity search in machine learning and AI applications."
+source_url: "https://www.vectordb.com/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/vectordb.com.ico"
+markdown: "## Features\r\n\r\n- Managed service with autoscaling\r\n- Indexing methods: HNSW, PQ, and more\r\n- Python and RESTful API\r\n- Data versioning and backup\r\n- Integration with popular machine learning frameworks\r\n\r\n## Pricing\r\n\r\nOffers a free tier with limited resources, as well as paid plans with additional features, support, and custom pricing for enterprise customers.\n"
+updated_at: "2026-12-07 19:52"

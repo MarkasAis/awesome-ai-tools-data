@@ -1,0 +1,12 @@
+name: "Berkeley Function Calling Leaderboard"
+description: "Open-source benchmark for function calling evaluation with multi-turn and parallel function calling, relevance detection, parameter extraction, and support for various model architectures. Licensed under MIT."
+source_url: "https://gorilla.cs.berkeley.edu/leaderboard.html"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/gorilla.cs.berkeley.edu.ico"
+markdown: "## Overview\r\n\r\nBerkeley Function Calling Leaderboard is an open-source benchmark for evaluating function calling capabilities of AI models.\r\n\r\n## Features\r\n\r\n- Multi-turn and parallel function calling\r\n- Relevance detection\r\n- Parameter extraction\r\n- Support for various model architectures\r\n- Leaderboard rankings\r\n- Function call correctness metrics\r\n\r\n## Pricing\r\n\r\nFree and open-source under the MIT license.\n"
+updated_at: "2026-12-07 19:52"

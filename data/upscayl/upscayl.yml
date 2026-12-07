@@ -1,0 +1,14 @@
+name: "Upscayl"
+description: "Upscayl is a free, open-source Linux, macOS and Windows app that uses AI to enlarge low-resolution pictures up to four times while keeping them sharp."
+source_url: "https://upscayl.org/"
+featured: false
+category:
+  - "image-enhancers"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/upscayl.org.ico"
+markdown: "## Overview\n\nUpscayl is a free, open-source Linux, macOS and Windows app that uses AI to enlarge low-resolution pictures up to four times while keeping them sharp.\n\n## Links\n\n- Website: <https://upscayl.org/>\n\nListed under Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Cumora"
+description: "Cumora is a team chat for people and AI agents together, where agents hold memory and status and can begin conversations on their own."
+source_url: "https://cumora.ai/"
+featured: false
+category:
+  - "team-collaboration"
+  - "agent-builders"
+tags:
+  - "desktop-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/cumora.ai.ico"
+markdown: "## Overview\n\nCumora is a team chat for people and AI agents together, where agents hold memory and status and can begin conversations on their own.\n\n## Links\n\n- Website: <https://cumora.ai/>\n\nListed under Team Collaboration, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

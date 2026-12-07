@@ -1,0 +1,11 @@
+name: "Imagera LLM API"
+description: "Hosted OpenAI-compatible API that serves 320+ language models from 48 labs with one API key, streams responses as server-sent events, and bills per token from the account's Imagera balance. Proprietary commercial product."
+source_url: "https://imagera.ai/llm-api"
+featured: false
+category:
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/imagera.ai.ico"
+markdown: "## Overview\r\n\r\nImagera LLM API is a hosted OpenAI-compatible API that serves 320+ language models from 48 labs with one API key. It streams responses as server-sent events and bills per token from the account's Imagera balance.\r\n\r\n## Features\r\n\r\n- 320+ language models from 48 labs\r\n- One API key\r\n- OpenAI-compatible API\r\n- Server-sent events streaming\r\n- Per-token billing from Imagera balance\r\n\r\n## Pricing Model\r\n\r\nPer-token billing.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://imagera.ai/llm-api\n"
+updated_at: "2026-12-07 19:52"

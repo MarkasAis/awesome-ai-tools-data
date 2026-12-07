@@ -1,0 +1,12 @@
+name: "Spacelift"
+description: "Spacelift orchestrates infrastructure pipelines for Terraform, OpenTofu and Ansible, with policy as code and AI-assisted automation for secure, cost-aware infrastructure delivery."
+source_url: "https://spacelift.io/"
+featured: false
+category:
+  - "devops-cloud"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/spacelift.io.ico"
+markdown: "## Overview\n\nSpacelift orchestrates infrastructure pipelines for Terraform, OpenTofu and Ansible, with policy as code and AI-assisted automation for secure, cost-aware infrastructure delivery.\n\n## Links\n\n- Website: <https://spacelift.io/>\n\nListed under DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

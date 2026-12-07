@@ -1,0 +1,13 @@
+name: "Expertise AI"
+description: "Expertise AI deploys agents for sales and customer support that are wired into a company's systems and knowledge, with chat and voice."
+source_url: "https://expertise.ai/"
+featured: false
+category:
+  - "customer-support"
+  - "sales-assistants"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/expertise.ai.ico"
+markdown: "## Overview\n\nExpertise AI deploys agents for sales and customer support that are wired into a company's systems and knowledge, with chat and voice.\n\n## Links\n\n- Website: <https://expertise.ai/>\n\nListed under Customer Support, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

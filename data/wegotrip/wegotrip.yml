@@ -1,0 +1,13 @@
+name: "WeGoTrip"
+description: "WeGoTrip sells attraction and museum tickets bundled with self-guided audio tours that work offline, for travelers getting around on their own."
+source_url: "https://wegotrip.com/"
+featured: false
+category:
+  - "travel-planning"
+  - "text-to-speech"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/wegotrip.com.ico"
+markdown: "## Overview\n\nWeGoTrip sells attraction and museum tickets bundled with self-guided audio tours that work offline, for travelers getting around on their own.\n\n## Links\n\n- Website: <https://wegotrip.com/>\n\nListed under Travel Planning, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

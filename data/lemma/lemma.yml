@@ -1,0 +1,12 @@
+name: "Lemma"
+description: "Lemma monitors AI agents in production, surfaces silent failures, pulls context across traces and helps teams fix an agent before users give up on it."
+source_url: "https://uselemma.ai/"
+featured: false
+category:
+  - "llmops-observability"
+  - "monitoring-logs"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/uselemma.ai.ico"
+markdown: "## Overview\n\nLemma monitors AI agents in production, surfaces silent failures, pulls context across traces and helps teams fix an agent before users give up on it.\n\n## Links\n\n- Website: <https://uselemma.ai/>\n\nListed under LLM Ops & Evaluation, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

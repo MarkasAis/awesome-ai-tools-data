@@ -1,0 +1,14 @@
+name: "Langfuse"
+description: "Open-source LLM engineering platform providing observability, metrics, evaluations, and prompt management. Integrates with OpenTelemetry, LangChain, OpenAI SDK, and vector databases for RAG pipeline monitoring."
+source_url: "https://langfuse.com/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "developer-tools"
+  - "prompt-tools"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/langfuse.com.ico"
+markdown: "## Overview\r\n\r\nLangfuse is an open-source LLM engineering platform that helps teams collaboratively debug, analyze, and iterate on their LLM applications. Provides LLM Observability, metrics, evals, prompt management, playground, and datasets.\r\n\r\n## Core Features\r\n\r\n### LLM Observability\r\n- Purpose-built for LLM applications with native understanding of LLM-specific concepts\r\n- Captures token usage, model parameters, prompt/completion pairs, and evaluation scores\r\n- Application tracing for every operation: LLM calls, retrieval steps, tool executions, and custom logic\r\n- Timing, inputs, outputs, and metadata tracking\r\n\r\n### Prompt Management\r\n- Systematic approach to storing, versioning, and retrieving prompts\r\n- Central management instead of hardcoding prompts in application code\r\n- Version control for prompt iterations\r\n\r\n### Vector Database Integration\r\n- Monitors RAG pipelines that fetch relevant context from vector databases (ChromaDB, etc.)\r\n- Tracks document retrieval operations\r\n- Vector search monitoring (VectorStoreRetriever)\r\n- Answer generation tracking\r\n\r\n## OpenTelemetry Support\r\n\r\nOTEL-native Langfuse SDK v3 is a thin layer on top of official OpenTelemetry client that:\r\n- Automatically converts spans into rich Langfuse observations\r\n- Provides first-class helpers for token usage and cost tracking\r\n- Supports prompt linking and scoring\r\n\r\n## Integrations\r\n\r\n- OpenTelemetry\r\n- LangChain\r\n- OpenAI SDK\r\n- LiteLLM\r\n- ChromaDB and other vector databases\n"
+updated_at: "2026-12-07 19:52"

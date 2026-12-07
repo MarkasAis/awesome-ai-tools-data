@@ -1,0 +1,12 @@
+name: "Sonic"
+description: "Fast in-memory backend with HNSW vector support for low-latency on-device hybrid full-text + vector search, ideal for edge performance-critical apps. Sub-ms ingest/retrieval; lightweight alternative to cloud Qdrant."
+source_url: "https://github.com/valeriansaliou/sonic"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\nSonic enables low-latency edge vector/hybrid search.\r\n\r\n## Features\r\n- HNSW vector + full-text\r\n- In-memory sub-ms ops\r\n- HTTP/JSON API\r\n- Multi-threaded\r\n\r\n## Use Cases\r\n- IoT real-time AI\r\n- Edge semantic search\r\n- CV inference\r\n\r\n## Comparisons\r\n- Lightweight on-device vs cloud Qdrant\r\n- Faster ingest than heavier DBs\r\n\r\n## Pricing\r\nFree open-source (MPL 2.0).\n"
+updated_at: "2026-12-07 19:52"

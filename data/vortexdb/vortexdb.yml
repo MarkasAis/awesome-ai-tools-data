@@ -1,0 +1,12 @@
+name: "VortexDB"
+description: "Rust-built vector DB with pluggable HNSW/KD-Tree/Flat indexers for low-latency on-device similarity search, HTTP/gRPC/TUI clients, RocksDB persistence. Suited for edge AI; modular vs monolithic Qdrant."
+source_url: "https://github.com/sdslabs/VortexDB"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\nVortexDB supports flexible low-latency edge vector search.\r\n\r\n## Features\r\n- HNSW/KD-Tree/Flat indexers\r\n- Multiple distances\r\n- RocksDB/in-memory\r\n- HTTP/gRPC/TUI\r\n\r\n## Use Cases\r\n- IoT real-time similarity\r\n- Edge RAG\r\n- Embedded CV\r\n\r\n## Comparisons\r\n- Modular edge vs cloud Qdrant\r\n- Multiple index options\r\n\r\n## Pricing\r\nFree open-source (Apache 2.0).\n"
+updated_at: "2026-12-07 19:52"

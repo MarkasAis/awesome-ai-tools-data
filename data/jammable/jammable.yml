@@ -1,0 +1,12 @@
+name: "Jammable"
+description: "Jammable creates AI covers of songs in seconds using thousands of voice models that community members have uploaded."
+source_url: "https://jammable.com/"
+featured: false
+category:
+  - "music-generators"
+  - "voice-changers"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/jammable.com.ico"
+markdown: "## Overview\n\nJammable creates AI covers of songs in seconds using thousands of voice models that community members have uploaded.\n\n## Links\n\n- Website: <https://jammable.com/>\n\nListed under Music Generators, Voice Changers.\n"
+updated_at: "2026-12-07 19:52"

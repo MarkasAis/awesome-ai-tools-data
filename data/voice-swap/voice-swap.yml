@@ -1,0 +1,13 @@
+name: "Voice-Swap"
+description: "Voice-Swap is for musicians and creators who want to build custom voice models and convert vocals to sound like featured artists."
+source_url: "https://voice-swap.ai/"
+featured: false
+category:
+  - "voice-changers"
+  - "voice-cloning"
+  - "music-generators"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/voice-swap.ai.ico"
+markdown: "## Overview\n\nVoice-Swap is for musicians and creators who want to build custom voice models and convert vocals to sound like featured artists.\n\n## Links\n\n- Website: <https://voice-swap.ai/>\n\nListed under Voice Changers, Voice Cloning, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

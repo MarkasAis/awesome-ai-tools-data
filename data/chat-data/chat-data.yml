@@ -1,0 +1,13 @@
+name: "Chat Data"
+description: "Chat Data helps support teams assemble custom AI agents and bots, publish them on a website, WhatsApp, Slack or over ten other channels, and hand off to live chat. It is HIPAA compliant."
+source_url: "https://chat-data.com/"
+featured: false
+category:
+  - "chatbot-builders"
+  - "customer-support"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/chat-data.com.ico"
+markdown: "## Overview\n\nChat Data helps support teams assemble custom AI agents and bots, publish them on a website, WhatsApp, Slack or over ten other channels, and hand off to live chat. It is HIPAA compliant.\n\n## Links\n\n- Website: <https://chat-data.com/>\n\nListed under Chatbot Builders, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

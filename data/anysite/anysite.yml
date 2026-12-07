@@ -1,0 +1,13 @@
+name: "Anysite"
+description: "Ask your AI agent for B2B leads and get matching firms, their decision makers, business email addresses and phone numbers, plus funding or hiring news, gathered from over 900 sources."
+source_url: "https://anysite.io/"
+featured: false
+category:
+  - "lead-generation"
+  - "web-scraping"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/anysite.io.ico"
+markdown: "## Overview\n\nAsk your AI agent for B2B leads and get matching firms, their decision makers, business email addresses and phone numbers, plus funding or hiring news, gathered from over 900 sources.\n\n## Links\n\n- Website: <https://anysite.io/>\n\nListed under Lead Generation, Web Scraping & Data Extraction.\n"
+updated_at: "2026-12-07 19:52"

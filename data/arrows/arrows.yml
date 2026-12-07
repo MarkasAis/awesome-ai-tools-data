@@ -1,0 +1,13 @@
+name: "Arrows"
+description: "Arrows sits over your CRM and plans each deal through to close, drafts follow-up messages and keeps the CRM up to date so no step gets missed."
+source_url: "https://arrows.to/"
+featured: false
+category:
+  - "sales-assistants"
+  - "crm"
+tags:
+  - "plugin"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/arrows.to.ico"
+markdown: "## Overview\n\nArrows sits over your CRM and plans each deal through to close, drafts follow-up messages and keeps the CRM up to date so no step gets missed.\n\n## Links\n\n- Website: <https://arrows.to/>\n\nListed under Sales Assistants, CRM.\n"
+updated_at: "2026-12-07 19:52"

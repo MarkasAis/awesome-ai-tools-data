@@ -1,0 +1,14 @@
+name: "Thea Study"
+description: "Thea Study generates tailored study materials for students such as flashcards, study guides and practice questions, and works in over 80 languages."
+source_url: "https://theastudy.com/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+  - "homework-help"
+tags:
+  - "multilingual"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/theastudy.com.ico"
+markdown: "## Overview\n\nThea Study generates tailored study materials for students such as flashcards, study guides and practice questions, and works in over 80 languages.\n\n## Links\n\n- Website: <https://theastudy.com/>\n\nListed under Quizzes & Flashcards, Learning Assistants, Homework Help.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Context"
+description: "Context provides AI agents and the platform to run them inside a company's own cloud, with an office suite for making polished decks and documents."
+source_url: "https://context.ai/"
+featured: false
+category:
+  - "productivity-tools"
+  - "presentations"
+  - "document-assistants"
+tags:
+  - "enterprise"
+  - "self-hosted"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/context.ai.ico"
+markdown: "## Overview\n\nContext provides AI agents and the platform to run them inside a company's own cloud, with an office suite for making polished decks and documents.\n\n## Links\n\n- Website: <https://context.ai/>\n\nListed under Productivity Tools, Presentation Makers, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

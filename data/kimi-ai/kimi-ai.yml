@@ -1,0 +1,13 @@
+name: "Kimi AI"
+description: "Kimi is Moonshot AI's assistant for conversation, in-depth research, programming and coordinated multi-agent work, now built on its K3.1 Pro model."
+source_url: "https://kimi.com/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "llms"
+  - "research-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/kimi.com.ico"
+markdown: "## Overview\n\nKimi is Moonshot AI's assistant for conversation, in-depth research, programming and coordinated multi-agent work, now built on its K3.1 Pro model.\n\n## Links\n\n- Website: <https://kimi.com/>\n\nListed under AI Chatbots, Large Language Models, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

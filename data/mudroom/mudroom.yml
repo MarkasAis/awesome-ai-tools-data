@@ -1,0 +1,16 @@
+name: "Mudroom"
+description: "Mudroom launches coding agents such as Codex and Claude Code inside a local Linux micro-VM using a copy of your project, so you can review what they changed as if it were a pull request."
+source_url: "https://github.com/Kernel-Hunter/mudroom"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "cli"
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMudroom launches coding agents such as Codex and Claude Code inside a local Linux micro-VM using a copy of your project, so you can review what they changed as if it were a pull request.\n\n## Links\n\n- Repository: <https://github.com/Kernel-Hunter/mudroom>\n\nLicense: MIT.\n\nListed under Agent Infrastructure, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Hasura"
+description: "Hasura provides a GraphQL engine and data delivery network for AI and digital products, from the makers of PromptQL, with AI query optimization for the API layer."
+source_url: "https://hasura.io/"
+featured: false
+category:
+  - "sql-database"
+  - "api-docs"
+tags:
+  - "api"
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/hasura.io.ico"
+markdown: "## Overview\n\nHasura provides a GraphQL engine and data delivery network for AI and digital products, from the makers of PromptQL, with AI query optimization for the API layer.\n\n## Links\n\n- Website: <https://hasura.io/>\n\nListed under SQL & Database Assistants, API Design & Documentation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Answer.AI"
+description: "Answer.AI is a mobile app and web extension that acts as an AI tutor for students, answering coursework questions at any hour."
+source_url: "https://answerai.pro/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+tags:
+  - "mobile-app"
+  - "browser-extension"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/answerai.pro.ico"
+markdown: "## Overview\n\nAnswer.AI is a mobile app and web extension that acts as an AI tutor for students, answering coursework questions at any hour.\n\n## Links\n\n- Website: <https://answerai.pro/>\n\nListed under Homework Help, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

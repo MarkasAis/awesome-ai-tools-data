@@ -1,0 +1,14 @@
+name: "Room AI"
+description: "Room AI redesigns a room from your photo: describe the change in chat and each reply returns a new picture of the same space with the layout preserved."
+source_url: "https://roomai.com/"
+featured: false
+category:
+  - "interior-architecture"
+  - "image-to-image"
+  - "design-assistants"
+tags:
+  - "free-trial"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/roomai.com.ico"
+markdown: "## Overview\n\nRoom AI redesigns a room from your photo: describe the change in chat and each reply returns a new picture of the same space with the layout preserved.\n\n## Links\n\n- Website: <https://roomai.com/>\n\nListed under Interior & Architecture, Image to Image, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

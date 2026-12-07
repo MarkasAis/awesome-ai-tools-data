@@ -1,0 +1,16 @@
+name: "Helmor"
+description: "Helmor is a local-first, open source workbench that runs several coding agents, including Claude Code and Codex, in parallel on separate worktrees, covering the loop from planning to merging."
+source_url: "https://helmor.ai/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+  - "code-review"
+tags:
+  - "open-source"
+  - "local"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/helmor.ai.ico"
+markdown: "## Overview\n\nHelmor is a local-first, open source workbench that runs several coding agents, including Claude Code and Codex, in parallel on separate worktrees, covering the loop from planning to merging.\n\n## Links\n\n- Website: <https://helmor.ai/>\n\nListed under Developer Tools, Code Assistants, Code Review.\n"
+updated_at: "2026-12-07 19:52"

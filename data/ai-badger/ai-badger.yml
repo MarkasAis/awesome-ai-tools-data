@@ -1,0 +1,15 @@
+name: "AI Badger"
+description: "AI Badger is a local command-line tool that pulls only the relevant code from a repository so you can paste focused context into any AI chat without wasting tokens."
+source_url: "https://github.com/PVRLabs/aibadger"
+featured: false
+category:
+  - "developer-tools"
+  - "prompt-tools"
+tags:
+  - "open-source"
+  - "cli"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAI Badger is a local command-line tool that pulls only the relevant code from a repository so you can paste focused context into any AI chat without wasting tokens.\n\n## Links\n\n- Repository: <https://github.com/PVRLabs/aibadger>\n\nLicense: MIT.\n\nListed under Developer Tools, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

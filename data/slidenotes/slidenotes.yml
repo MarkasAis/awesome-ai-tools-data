@@ -1,0 +1,13 @@
+name: "SlideNotes"
+description: "SlideNotes converts PowerPoint and PDF slide decks into short, readable notes, which suits students and professionals who want to review a presentation quickly."
+source_url: "https://slidenotes.dev/"
+featured: false
+category:
+  - "summarizers"
+  - "note-taking"
+  - "pdf-tools"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/slidenotes.dev.ico"
+markdown: "## Overview\n\nSlideNotes converts PowerPoint and PDF slide decks into short, readable notes, which suits students and professionals who want to review a presentation quickly.\n\n## Links\n\n- Website: <https://slidenotes.dev/>\n\nListed under Summarizers, Notes, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

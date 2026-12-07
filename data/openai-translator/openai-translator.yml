@@ -1,0 +1,16 @@
+name: "openai-translator"
+description: "openai-translator translates highlighted text through the ChatGPT API, as a browser add-on and as a desktop app on several platforms. It costs nothing, but you must bring your own OpenAI API key."
+source_url: "https://github.com/nextai-translator/nextai-translator"
+featured: false
+category:
+  - "translation"
+  - "browser-assistants"
+tags:
+  - "open-source"
+  - "browser-extension"
+  - "desktop-app"
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nopenai-translator translates highlighted text through the ChatGPT API, as a browser add-on and as a desktop app on several platforms. It costs nothing, but you must bring your own OpenAI API key.\n\n## Links\n\n- Repository: <https://github.com/nextai-translator/nextai-translator>\n\nLicense: AGPL-3.0.\n\nListed under Translation, Browser Assistants & Extensions.\n"
+updated_at: "2026-12-07 19:52"

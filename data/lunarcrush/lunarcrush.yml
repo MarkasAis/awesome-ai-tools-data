@@ -1,0 +1,13 @@
+name: "LunarCrush"
+description: "LunarCrush shows live crypto prices next to social data, ranking coins by engagement, mentions and sentiment gathered from X, Reddit, TikTok and YouTube."
+source_url: "https://lunarcrush.com/"
+featured: false
+category:
+  - "investing-trading"
+  - "marketing-analytics"
+  - "data-analysis"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/lunarcrush.com.ico"
+markdown: "## Overview\n\nLunarCrush shows live crypto prices next to social data, ranking coins by engagement, mentions and sentiment gathered from X, Reddit, TikTok and YouTube.\n\n## Links\n\n- Website: <https://lunarcrush.com/>\n\nListed under Investing & Trading, Marketing Analytics, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

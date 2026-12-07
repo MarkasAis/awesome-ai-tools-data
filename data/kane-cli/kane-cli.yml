@@ -1,0 +1,12 @@
+name: "Kane CLI"
+description: "Testing agent and assurance layer for coding agents that turns a PRD, ticket or spec into acceptance criteria and tests, runs them on the real web or mobile app, and reports which requirements a run has proven, with step-by-step evidence."
+source_url: "https://github.com/LambdaTest/kane-cli"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Kane CLI\r\n\r\n## Overview\r\n\r\nKane CLI is a testing agent and assurance layer for coding agents that turns a PRD, ticket or spec into acceptance criteria and tests, runs them on the real web or mobile app, and reports which requirements a run has proven, with step-by-step evidence.\r\n\r\n## Features\r\n\r\n- Testing agent for coding agents\r\n- PRD/ticket/spec to acceptance criteria and tests\r\n- Real web and mobile app testing\r\n- Requirements verification reporting\r\n- Step-by-step evidence\r\n\r\n## Pricing\r\n\r\nOpen core (free tier with paid features).\n"
+updated_at: "2026-12-07 19:52"

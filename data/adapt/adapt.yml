@@ -1,0 +1,13 @@
+name: "Adapt"
+description: "Adapt is a platform for company agents that teams delegate tasks to, grounded in your own tools and knowledge, with isolated sandboxes, storage and a gateway to models for any agent."
+source_url: "https://adapt.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "agent-infrastructure"
+  - "workflow-automation"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/adapt.com.ico"
+markdown: "## Overview\n\nAdapt is a platform for company agents that teams delegate tasks to, grounded in your own tools and knowledge, with isolated sandboxes, storage and a gateway to models for any agent.\n\n## Links\n\n- Website: <https://adapt.com/>\n\nListed under Agent Builders & Frameworks, Agent Infrastructure, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Vidnoz AI"
+description: "Vidnoz makes videos with AI avatars and AI voices, offering free tools for creating clips faster."
+source_url: "https://vidnoz.com/"
+featured: false
+category:
+  - "ai-avatars-video"
+  - "video-generators"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/vidnoz.com.ico"
+markdown: "## Overview\n\nVidnoz makes videos with AI avatars and AI voices, offering free tools for creating clips faster.\n\n## Links\n\n- Website: <https://vidnoz.com/>\n\nListed under AI Avatars & Talking Heads, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

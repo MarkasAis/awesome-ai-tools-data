@@ -1,0 +1,15 @@
+name: "Elementor"
+description: "Elementor is a website builder for creating sites and online stores without coding, with a free version available."
+source_url: "https://elementor.com/"
+featured: false
+category:
+  - "website-builders"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+  - "free-plan"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/elementor.com.ico"
+markdown: "## Overview\n\nElementor is a website builder for creating sites and online stores without coding, with a free version available.\n\n## Links\n\n- Website: <https://elementor.com/>\n\nListed under AI Website Builders, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

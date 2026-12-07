@@ -1,0 +1,12 @@
+name: "TwoShot"
+description: "TwoShot is a music sampling app with a large sound library and ways to create custom sounds, built to fit into a producer's workflow."
+source_url: "https://twoshot.app/"
+featured: false
+category:
+  - "music-generators"
+  - "audio-editing"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/twoshot.app.ico"
+markdown: "## Overview\n\nTwoShot is a music sampling app with a large sound library and ways to create custom sounds, built to fit into a producer's workflow.\n\n## Links\n\n- Website: <https://twoshot.app/>\n\nListed under Music Generators, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

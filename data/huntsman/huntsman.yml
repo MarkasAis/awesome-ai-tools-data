@@ -1,0 +1,14 @@
+name: "Huntsman"
+description: "Huntsman is a self-hosted scraper that converts any web page to clean Markdown through an API compatible with Firecrawl."
+source_url: "https://github.com/TulipFarm/huntsman"
+featured: false
+category:
+  - "web-scraping"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nHuntsman is a self-hosted scraper that converts any web page to clean Markdown through an API compatible with Firecrawl.\n\n## Links\n\n- Repository: <https://github.com/TulipFarm/huntsman>\n\nLicense: Apache-2.0.\n\nListed under Web Scraping & Data Extraction.\n"
+updated_at: "2026-12-07 19:52"

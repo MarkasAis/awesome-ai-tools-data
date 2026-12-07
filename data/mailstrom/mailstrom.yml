@@ -1,0 +1,11 @@
+name: "Mailstrom"
+description: "Mailstrom helps clean up a crowded inbox by removing hundreds or thousands of messages at once, using AI-assisted bulk cleanup to get closer to Inbox Zero."
+source_url: "https://mailstrom.co/"
+featured: false
+category:
+  - "email-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/mailstrom.co.ico"
+markdown: "## Overview\n\nMailstrom helps clean up a crowded inbox by removing hundreds or thousands of messages at once, using AI-assisted bulk cleanup to get closer to Inbox Zero.\n\n## Links\n\n- Website: <https://mailstrom.co/>\n\nListed under Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

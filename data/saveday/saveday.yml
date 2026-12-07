@@ -1,0 +1,13 @@
+name: "SaveDay"
+description: "SaveDay is a bookmark manager that stores web content, organizes it, and lets you search and summarize your saved items with AI."
+source_url: "https://save.day/"
+featured: false
+category:
+  - "knowledge-management"
+  - "productivity-tools"
+  - "research-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/save.day.ico"
+markdown: "## Overview\n\nSaveDay is a bookmark manager that stores web content, organizes it, and lets you search and summarize your saved items with AI.\n\n## Links\n\n- Website: <https://save.day/>\n\nListed under Knowledge Bases, Productivity Tools, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

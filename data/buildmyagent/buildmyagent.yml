@@ -1,0 +1,14 @@
+name: "BuildMyAgent"
+description: "BuildMyAgent lets you set up AI agents by talking to an assistant, with more than 750 app connections for automating work."
+source_url: "https://buildmyagent.io/"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/buildmyagent.io.ico"
+markdown: "## Overview\n\nBuildMyAgent lets you set up AI agents by talking to an assistant, with more than 750 app connections for automating work.\n\n## Links\n\n- Website: <https://buildmyagent.io/>\n\nListed under Agent Builders & Frameworks, Workflow Automation, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Duolingo"
+description: "Duolingo is a language learning app, and its Max tier adds AI features such as conversational roleplay for practicing what you learn."
+source_url: "https://www.duolingo.com/"
+featured: false
+category:
+  - "language-learning"
+  - "learning-assistants"
+tags:
+  - "mobile-app"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/duolingo.com.ico"
+markdown: "## Overview\n\nDuolingo is a language learning app, and its Max tier adds AI features such as conversational roleplay for practicing what you learn.\n\n## Links\n\n- Website: <https://www.duolingo.com/>\n\nListed under Language Learning, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

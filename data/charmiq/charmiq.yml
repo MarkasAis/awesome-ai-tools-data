@@ -1,0 +1,13 @@
+name: "CharmIQ"
+description: "CharmIQ gives each user customizable AI partners, called Charms, that work alongside you in shared document workspaces and support several AI models."
+source_url: "https://charmiq.ai/"
+featured: false
+category:
+  - "productivity-tools"
+  - "agent-builders"
+  - "team-collaboration"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/charmiq.ai.ico"
+markdown: "## Overview\n\nCharmIQ gives each user customizable AI partners, called Charms, that work alongside you in shared document workspaces and support several AI models.\n\n## Links\n\n- Website: <https://charmiq.ai/>\n\nListed under Productivity Tools, Agent Builders & Frameworks, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

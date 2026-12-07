@@ -1,0 +1,13 @@
+name: "Swishy"
+description: "Swishy produces motion graphics, animated type and short video animations from text prompts in the browser, with export to MP4, MOV or GIF and no After Effects needed."
+source_url: "https://swishy.ai/"
+featured: false
+category:
+  - "animation"
+  - "text-to-video"
+  - "video-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/swishy.ai.ico"
+markdown: "## Overview\n\nSwishy produces motion graphics, animated type and short video animations from text prompts in the browser, with export to MP4, MOV or GIF and no After Effects needed.\n\n## Links\n\n- Website: <https://swishy.ai/>\n\nListed under Animation & Cartoons, Text to Video, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

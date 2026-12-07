@@ -1,0 +1,13 @@
+name: "SupaVoxel"
+description: "SupaVoxel quickly turns any flat picture into a 3D voxel model right in the browser, free and without login."
+source_url: "https://supavoxel.com/"
+featured: false
+category:
+  - "3d-generators"
+  - "games-game-dev"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/supavoxel.com.ico"
+markdown: "## Overview\n\nSupaVoxel quickly turns any flat picture into a 3D voxel model right in the browser, free and without login.\n\n## Links\n\n- Website: <https://supavoxel.com/>\n\nListed under 3D Model Generators, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Cladwell"
+description: "Cladwell is a styling app that picks up your tastes and recommends daily outfits from clothes you already own, helping you build a capsule wardrobe."
+source_url: "https://cladwell.com/"
+featured: false
+category:
+  - "fashion-try-on"
+  - "personal-assistants"
+tags:
+  - "mobile-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/cladwell.com.ico"
+markdown: "## Overview\n\nCladwell is a styling app that picks up your tastes and recommends daily outfits from clothes you already own, helping you build a capsule wardrobe.\n\n## Links\n\n- Website: <https://cladwell.com/>\n\nListed under Fashion & Virtual Try-On, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

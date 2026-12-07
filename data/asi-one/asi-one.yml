@@ -1,0 +1,13 @@
+name: "ASI:One"
+description: "ASI:One is a personal AI you shape through conversation, which can act on everyday tasks and connect with other AIs for social interaction and shared planning."
+source_url: "https://asi1.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "personal-assistants"
+  - "agent-builders"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/asi1.ai.ico"
+markdown: "## Overview\n\nASI:One is a personal AI you shape through conversation, which can act on everyday tasks and connect with other AIs for social interaction and shared planning.\n\n## Links\n\n- Website: <https://asi1.ai/>\n\nListed under AI Chatbots, Personal Assistants, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Z.ai GLM 5"
+description: "Z.ai GLM 5 is a large mixture-of-experts model for complex reasoning and long-horizon agentic tasks, using sparse attention to cut deployment cost and reinforcement learning to improve coding and tool use."
+source_url: "https://github.com/zai-org/GLM-5"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nGLM-5 is a large-scale mixture-of-experts model for complex reasoning and long-horizon agentic tasks. It expands over previous versions in total parameters and training data, while introducing optimizations such as sparse attention to reduce deployment cost. The model combines large-scale pretraining with reinforcement learning to improve reasoning, coding, and tool-use performance across a range of benchmarks.\r\n\r\n## Features\r\n\r\n- Mixture-of-experts scaling: Uses a large parameter pool (744B total, 40B active) to improve efficiency while maintaining high performance\r\n- Long-context support: Handles extended contexts with optimized attention mechanisms such as DeepSeek Sparse Attention\r\n- Reinforcement learning infrastructure: Uses an asynchronous RL system to improve training efficiency and enable iterative refinement\r\n- Agentic task optimization: Designed for complex multi-step tasks such as systems engineering and tool-based workflows\r\n- Broad benchmark performance: Demonstrates strong results across reasoning, coding, and tool-use evaluations\r\n\r\n## Pricing\r\n\r\nFree and open-source under the MIT license.\n"
+updated_at: "2026-12-07 19:52"

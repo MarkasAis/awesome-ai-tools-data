@@ -1,0 +1,14 @@
+name: "LobeHub"
+description: "LobeHub adds AI agents to a team's workflow, accepting requests through Telegram, Slack or Discord and passing programming work on to Codex or Claude Code."
+source_url: "https://lobehub.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "ai-chatbots"
+  - "productivity-tools"
+tags:
+  - "plugin"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/lobehub.com.ico"
+markdown: "## Overview\n\nLobeHub adds AI agents to a team's workflow, accepting requests through Telegram, Slack or Discord and passing programming work on to Codex or Claude Code.\n\n## Links\n\n- Website: <https://lobehub.com/>\n\nListed under Agent Builders & Frameworks, AI Chatbots, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

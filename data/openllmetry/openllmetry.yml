@@ -1,0 +1,11 @@
+name: "OpenLLMetry"
+description: "Open-source observability for GenAI and LLM applications based on OpenTelemetry, providing AI-aware instrumentation for vector databases, LLM frameworks, and model providers."
+source_url: "https://www.traceloop.com/docs/openllmetry/introduction"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/traceloop.com.ico"
+markdown: "## Overview\r\n\r\nOpenLLMetry is a set of extensions built on top of OpenTelemetry that provides complete observability over LLM applications. It enables monitoring and debugging through non-intrusive tracing that captures LLM-specific data and metrics.\r\n\r\n## LLM-Specific Instrumentation\r\n\r\nOpenLLMetry extends OpenTelemetry with AI-aware instrumentation that captures:\r\n- Prompt details and responses\r\n- Token usage and consumption metrics\r\n- Model parameters (temperature, max tokens)\r\n- Specific model versions used\r\n- Execution times and performance data\r\n\r\n## Vector Database Support\r\n\r\nOpenLLMetry provides custom extensions that instrument vector database calls including:\r\n- **Chroma**: Vector storage and retrieval tracing\r\n- **Pinecone**: Cloud vector database monitoring\r\n- **Qdrant**: Vector search performance tracking\r\n- **Weaviate**: Vector operations observability\r\n\r\n## Integration Support\r\n\r\nBuilt-in instrumentations for:\r\n- **LLMs**: OpenAI, Anthropic, Cohere\r\n- **Frameworks**: LangChain, Haystack\r\n- **Vector DBs**: Pinecone, Chroma, Qdrant, Weaviate\r\n\r\n## Observability Platform Compatibility\r\n\r\nUses OpenTelemetry protocol to connect with:\r\n- Datadog\r\n- Honeycomb\r\n- Dynatrace\r\n- Custom monitoring solutions\r\n\r\n## Multi-Language Support\r\n\r\n- Python (main repository)\r\n- TypeScript/JavaScript (openllmetry-js)\r\n- Go (go-openllmetry)\r\n- Ruby (openllmetry-ruby)\r\n\r\n## License\r\n\r\nApache 2.0 License\n"
+updated_at: "2026-12-07 19:52"

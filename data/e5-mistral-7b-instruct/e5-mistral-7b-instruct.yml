@@ -1,0 +1,12 @@
+name: "E5-Mistral-7B-Instruct"
+description: "Open-source embeddings model from Microsoft initialized from Mistral-7B-v0.1, achieving state-of-the-art BEIR score of 56.9 for English text embedding and retrieval tasks with 4096-dimensional vectors."
+source_url: "https://huggingface.co/intfloat/e5-mistral-7b-instruct"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nE5-Mistral is an open-source embeddings model developed by Microsoft, released under the MIT license. This E5 embedding model by Microsoft is initialized from Mistral-7B-v0.1 and fine-tuned on a mixture of multilingual datasets.\r\n\r\n## Technical Specifications\r\n\r\n- **Layers**: 32 layers\r\n- **Embedding Size**: 4096 dimensions\r\n- **Performance**: Achieves a BEIR score of 56.9\r\n- **Model Size**: 14GB (the biggest on the MTEB leaderboard but also top performing)\r\n\r\n## Key Features\r\n\r\n### Instruction-Based Customization\r\n\r\nThe task definition should be a one-sentence instruction that describes the task. This is a way to customize text embeddings for different scenarios through natural language instructions.\r\n\r\n### High-Quality Representations\r\n\r\nBuilt with PyTorch, it generates high-quality vector representations useful for:\r\n- Semantic search\r\n- Information retrieval\r\n- Clustering tasks\r\n- Text similarity\r\n\r\n## Language Support\r\n\r\nSince Mistral-7B-v0.1 is mainly trained on English data, it's recommended to use this model for English only.\r\n\r\n## Requirements\r\n\r\nFor e5-mistral-7b-instruct, it would require transformers>=4.34 to load Mistral model.\r\n\r\n## Microsoft Integration\r\n\r\nThe model is available on:\r\n- Microsoft's AI Model Catalog as second-state-e5-mistral-7b-instruct-embedding-gguf\r\n- Part of Microsoft's UniLM project\r\n- Hugging Face model hub\r\n\r\n## Use Cases\r\n\r\n- Enterprise semantic search\r\n- Document retrieval systems\r\n- Question answering pipelines\r\n- Embedding-based classification\r\n\r\n## Pricing\r\n\r\nFree and open-source under MIT license.\n"
+updated_at: "2026-12-07 19:52"

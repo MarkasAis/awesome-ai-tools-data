@@ -1,0 +1,13 @@
+name: "DAIN"
+description: "DAIN is a video frame interpolation model that uses depth information to synthesize intermediate frames, making footage play more smoothly."
+source_url: "https://github.com/baowenbo/DAIN"
+featured: false
+category:
+  - "video-enhancers"
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDAIN is a video frame interpolation model that uses depth information to synthesize intermediate frames, making footage play more smoothly.\n\n## Links\n\n- Repository: <https://github.com/baowenbo/DAIN>\n\nLicense: MIT.\n\nListed under Video Enhancers, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

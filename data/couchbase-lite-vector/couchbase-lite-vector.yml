@@ -1,0 +1,11 @@
+name: "Couchbase Lite Vector"
+description: "Embedded NoSQL database enabling low-latency on-device vector search for offline GenAI on mobile/IoT/browsers via ANN indexing. ACID-compliant with sync replication for edge RAG; more mobile-focused and offline-capable than cloud Qdrant."
+source_url: "https://www.couchbase.com/products/lite"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/couchbase.com.ico"
+markdown: "## Overview\r\nCouchbase Lite Vector supports on-device low-latency semantic queries for edge AI.\r\n\r\n## Features\r\n- ANN vector search\r\n- ACID transactions\r\n- Multi-platform (iOS/Android/web)\r\n- Offline-first with sync\r\n\r\n## Use Cases\r\n- Mobile/IoT real-time AI\r\n- Personalized recs on edge\r\n- CV inference offline\r\n\r\n## Comparisons\r\n- On-device vs cloud Qdrant\r\n- Embedded unlike server-based alternatives\r\n\r\n## Pricing\r\nContact Couchbase for details.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "RestorePhotos.io"
+description: "RestorePhotos.io repairs old and blurry photos of faces, bringing back clarity and color so family memories look sharp again."
+source_url: "https://restorephotos.io/"
+featured: false
+category:
+  - "photo-restoration"
+  - "image-enhancers"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/restorephotos.io.ico"
+markdown: "## Overview\n\nRestorePhotos.io repairs old and blurry photos of faces, bringing back clarity and color so family memories look sharp again.\n\n## Links\n\n- Website: <https://restorephotos.io/>\n\nListed under Photo Restoration, Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

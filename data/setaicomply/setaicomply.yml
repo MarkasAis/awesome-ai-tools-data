@@ -1,0 +1,13 @@
+name: "SetAIComply"
+description: "SetAIComply offers a free client-side AI Act risk-tier checker available in all 24 EU languages, with embeddable functionality for preliminary EU AI Act risk assessment."
+source_url: "https://www.setaicomply.com/tools/risk-checker"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/setaicomply.com.ico"
+markdown: "## Overview\r\n\r\nSetAIComply provides a free client-side AI Act risk-tier checker tool available in all 24 EU languages, with embeddable capabilities for organizations assessing EU AI Act risk tiers.\r\n\r\n## Features\r\n\r\n- AI Act risk-tier classification\r\n- Available in all 24 EU languages\r\n- Client-side tool\r\n- Embeddable widget\r\n- Free risk checker\r\n\r\n## Pricing\r\n\r\nFree.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Anything"
+description: "Anything is an AI agent that turns a plain description into working sites, apps and tools, for people who want to build software without coding."
+source_url: "https://create.xyz/"
+featured: false
+category:
+  - "app-builders"
+  - "no-code-low-code"
+  - "website-builders"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/create.xyz.ico"
+markdown: "## Overview\n\nAnything is an AI agent that turns a plain description into working sites, apps and tools, for people who want to build software without coding.\n\n## Links\n\n- Website: <https://create.xyz/>\n\nListed under AI App Builders, No-Code & Low-Code, AI Website Builders.\n"
+updated_at: "2026-12-07 19:52"

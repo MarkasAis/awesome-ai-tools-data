@@ -1,0 +1,14 @@
+name: "tl;dv"
+description: "tl;dv records and transcribes Google Meet and Microsoft Teams meetings, generating AI summaries and timestamps. It serves remote teams needing searchable video meeting libraries. Freemium model with paid plans for unlimited exports and integrations."
+source_url: "https://tldv.io/"
+featured: false
+category:
+  - "recorders-note-takers"
+  - "meeting-assistants"
+  - "team-collaboration"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/tldv.io.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://tldv.io/>\n"
+updated_at: "2026-12-07 19:52"

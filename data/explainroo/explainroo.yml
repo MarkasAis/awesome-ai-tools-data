@@ -1,0 +1,15 @@
+name: "explainroo"
+description: "explainroo lets an AI agent produce narrated product demos and walkthrough videos from a script, using an on-device voice (Kokoro), Whisper timing and a canvas renderer."
+source_url: "https://github.com/vincentsch/explainroo"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-speech"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "local"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nexplainroo lets an AI agent produce narrated product demos and walkthrough videos from a script, using an on-device voice (Kokoro), Whisper timing and a canvas renderer.\n\n## Links\n\n- Repository: <https://github.com/vincentsch/explainroo>\n\nLicense: MIT.\n\nListed under AI Video Generators, Text to Speech, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "ClipDrop"
+description: "ClipDrop bundles image tools such as background removal, cleanup, upscaling and Stable Diffusion generation for creating and editing visuals."
+source_url: "https://clipdrop.co/"
+featured: false
+category:
+  - "photo-editors"
+  - "background-removers"
+  - "image-enhancers"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/clipdrop.co.ico"
+markdown: "## Overview\n\nClipDrop bundles image tools such as background removal, cleanup, upscaling and Stable Diffusion generation for creating and editing visuals.\n\n## Links\n\n- Website: <https://clipdrop.co/>\n\nListed under AI Photo Editors, Background Removers, Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

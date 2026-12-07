@@ -1,0 +1,13 @@
+name: "Apt"
+description: "Apt offers an AI career test and mentor that gives personal guidance on career direction, resumes and interview practice."
+source_url: "https://tryapt.ai/"
+featured: false
+category:
+  - "coaching"
+  - "job-search"
+  - "interview-prep"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/tryapt.ai.ico"
+markdown: "## Overview\n\nApt offers an AI career test and mentor that gives personal guidance on career direction, resumes and interview practice.\n\n## Links\n\n- Website: <https://tryapt.ai/>\n\nListed under Coaching, Job Search, Interview Prep.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "AgentSkill.sh"
+description: "AgentSkill.sh is a marketplace of reusable skills for coding agents such as Claude Code, Cursor and Copilot, with a one-command install."
+source_url: "https://agentskill.sh/"
+featured: false
+category:
+  - "agent-builders"
+tags:
+  - "cli"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/agentskill.sh.ico"
+markdown: "## Overview\n\nAgentSkill.sh is a marketplace of reusable skills for coding agents such as Claude Code, Cursor and Copilot, with a one-command install.\n\n## Links\n\n- Website: <https://agentskill.sh/>\n\nListed under Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

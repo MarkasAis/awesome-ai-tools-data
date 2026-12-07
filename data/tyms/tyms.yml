@@ -1,0 +1,13 @@
+name: "Tyms"
+description: "Tyms is AI accounting for small businesses: it categorizes transactions, tracks income and spending and produces financial statements. The free tier stays free."
+source_url: "https://tyms.io/"
+featured: false
+category:
+  - "accounting"
+  - "document-extraction"
+tags:
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/tyms.io.ico"
+markdown: "## Overview\n\nTyms is AI accounting for small businesses: it categorizes transactions, tracks income and spending and produces financial statements. The free tier stays free.\n\n## Links\n\n- Website: <https://tyms.io/>\n\nListed under Accounting & Bookkeeping, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

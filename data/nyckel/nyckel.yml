@@ -1,0 +1,14 @@
+name: "Nyckel"
+description: "Nyckel lets you train your own image or text classifier within minutes from your data, with no pipeline, labeling software or servers to maintain."
+source_url: "https://nyckel.com/"
+featured: false
+category:
+  - "ml-platforms"
+  - "image-recognition"
+tags:
+  - "api"
+  - "no-code"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/nyckel.com.ico"
+markdown: "## Overview\n\nNyckel lets you train your own image or text classifier within minutes from your data, with no pipeline, labeling software or servers to maintain.\n\n## Links\n\n- Website: <https://nyckel.com/>\n\nListed under ML Platforms & Training, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

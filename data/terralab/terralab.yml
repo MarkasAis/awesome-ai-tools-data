@@ -1,0 +1,13 @@
+name: "TerraLab"
+description: "TerraLab is an AI agent for QGIS that builds a finished map from one prompt, and adds segmentation of polygons from imagery and simulation of site changes."
+source_url: "https://terra-lab.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "image-recognition"
+tags:
+  - "plugin"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/terra-lab.ai.ico"
+markdown: "## Overview\n\nTerraLab is an AI agent for QGIS that builds a finished map from one prompt, and adds segmentation of polygons from imagery and simulation of site changes.\n\n## Links\n\n- Website: <https://terra-lab.ai/>\n\nListed under Data Analysis & BI, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "skills-manager"
+description: "skills-manager is a command-line hub that keeps one library of agent skills, manages it through chat and distributes the skills to more than seventy coding agents."
+source_url: "https://github.com/shenysun/skills-manager"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nskills-manager is a command-line hub that keeps one library of agent skills, manages it through chat and distributes the skills to more than seventy coding agents.\n\n## Links\n\n- Repository: <https://github.com/shenysun/skills-manager>\n\nLicense: MIT.\n\nListed under Developer Tools, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

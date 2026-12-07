@@ -1,0 +1,12 @@
+name: "rvDNA"
+description: "rvDNA is an AI-native genomic analysis library that runs on any device, including phones and browsers, without cloud or GPU. It covers mutation detection, protein translation, health risk scoring and genome similarity search."
+source_url: "https://crates.io/crates/rvdna"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nrvDNA puts genomic diagnostics on any device, a phone, a laptop, a browser tab, in 12 milliseconds. Private by default, no cloud or GPU required.\r\n\r\n## Features\r\n\r\n| What It Does | How |\r\n|-|-|\r\n| Find mutations (sickle cell, cancer) | Bayesian variant calling, 155 ns/SNP |\r\n| Translate DNA to protein | Full codon table + GNN contact graphs |\r\n| Predict biological age | Horvath clock, 353 CpG sites |\r\n| Recommend drug doses | CYP2D6 star alleles + CPIC guidelines |\r\n| Score health risks | 20 SNPs, 6 gene-gene interactions, composite risk scoring in 2 µs |\r\n| Stream biomarker data | Real-time anomaly detection, CUSUM changepoints, >100k readings/sec |\r\n| Search genomes by similarity | HNSW k-mer vectors, O(log N) |\r\n| Store pre-computed AI features | .rvdna binary format, open and instant |\r\n\r\n## Installation\r\n\r\n```sh\r\ncargo add rvdna              # Rust\r\nnpm install @ruvector/rvdna  # JavaScript / TypeScript\r\n```\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "ZeroClick"
+description: "ZeroClick lets businesses present any API or service as something AI agents can buy, with a machine-readable storefront, x402 and MPP support and agent transaction analytics."
+source_url: "https://zeroclick.ai/"
+featured: false
+category:
+  - "ecommerce"
+  - "api-docs"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/zeroclick.ai.ico"
+markdown: "## Overview\n\nZeroClick lets businesses present any API or service as something AI agents can buy, with a machine-readable storefront, x402 and MPP support and agent transaction analytics.\n\n## Links\n\n- Website: <https://zeroclick.ai/>\n\nListed under E-commerce, API Design & Documentation, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

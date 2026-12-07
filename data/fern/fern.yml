@@ -1,0 +1,13 @@
+name: "Fern"
+description: "Fern produces SDKs in multiple programming languages and complete API reference docs straight from an API specification, for teams publishing developer-facing APIs."
+source_url: "https://buildwithfern.com/"
+featured: false
+category:
+  - "api-docs"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/buildwithfern.com.ico"
+markdown: "## Overview\n\nFern produces SDKs in multiple programming languages and complete API reference docs straight from an API specification, for teams publishing developer-facing APIs.\n\n## Links\n\n- Website: <https://buildwithfern.com/>\n\nListed under API Design & Documentation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

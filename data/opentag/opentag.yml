@@ -1,0 +1,14 @@
+name: "OpenTag"
+description: "OpenTag is an AI teammate in Slack that draws on company knowledge plus linked tools to reply to questions, finish tasks and take over repetitive work."
+source_url: "https://tryopentag.com/"
+featured: false
+category:
+  - "team-collaboration"
+  - "workflow-automation"
+  - "productivity-tools"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/tryopentag.com.ico"
+markdown: "## Overview\n\nOpenTag is an AI teammate in Slack that draws on company knowledge plus linked tools to reply to questions, finish tasks and take over repetitive work.\n\n## Links\n\n- Website: <https://tryopentag.com/>\n\nListed under Team Collaboration, Workflow Automation, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Basalt"
+description: "Basalt collects how customers behave with your AI features so agents can improve from it, and gives teams a no-code place to build, test and monitor prompts."
+source_url: "https://getbasalt.ai/"
+featured: false
+category:
+  - "llmops-observability"
+  - "prompt-tools"
+tags:
+  - "no-code"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/getbasalt.ai.ico"
+markdown: "## Overview\n\nBasalt collects how customers behave with your AI features so agents can improve from it, and gives teams a no-code place to build, test and monitor prompts.\n\n## Links\n\n- Website: <https://getbasalt.ai/>\n\nListed under LLM Ops & Evaluation, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

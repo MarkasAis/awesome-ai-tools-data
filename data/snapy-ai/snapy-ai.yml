@@ -1,0 +1,14 @@
+name: "Snapy AI"
+description: "Snapy edits video and audio in the browser: it removes backgrounds, blurs faces and plates, cleans noise, trims silences and dubs into other languages."
+source_url: "https://snapy.ai/"
+featured: false
+category:
+  - "video-editors"
+  - "short-clips"
+  - "audio-editing"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/snapy.ai.ico"
+markdown: "## Overview\n\nSnapy edits video and audio in the browser: it removes backgrounds, blurs faces and plates, cleans noise, trims silences and dubs into other languages.\n\n## Links\n\n- Website: <https://snapy.ai/>\n\nListed under AI Video Editors, Short Clips & Repurposing, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

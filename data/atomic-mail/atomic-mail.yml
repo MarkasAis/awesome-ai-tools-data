@@ -1,0 +1,14 @@
+name: "Atomic Mail"
+description: "Atomic Mail is private email that encrypts messages from sender to recipient, supports aliases, keeps storage unreadable to the provider, shows no ads or tracking, and includes AI writing helpers."
+source_url: "https://atomicmail.io/"
+featured: false
+category:
+  - "email-assistants"
+  - "writing-assistants"
+tags:
+  - "privacy-focused"
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/atomicmail.io.ico"
+markdown: "## Overview\n\nAtomic Mail is private email that encrypts messages from sender to recipient, supports aliases, keeps storage unreadable to the provider, shows no ads or tracking, and includes AI writing helpers.\n\n## Links\n\n- Website: <https://atomicmail.io/>\n\nListed under Email Assistants, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Onfido"
+description: "Onfido, now part of Entrust, verifies customer identity with AI, automating onboarding checks and helping businesses prevent fraud."
+source_url: "https://www.entrust.com/products/identity-verification?edc_redirect=Onfido-Redirect"
+featured: false
+category:
+  - "image-recognition"
+  - "document-extraction"
+tags:
+  - "enterprise"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/entrust.com.ico"
+markdown: "## Overview\n\nOnfido, now part of Entrust, verifies customer identity with AI, automating onboarding checks and helping businesses prevent fraud.\n\n## Links\n\n- Website: <https://www.entrust.com/products/identity-verification?edc_redirect=Onfido-Redirect>\n\nListed under Image Recognition & Vision, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

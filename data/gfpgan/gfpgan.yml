@@ -1,0 +1,13 @@
+name: "GFPGAN"
+description: "A face restoration model from tencentarc, runnable on Replicate, for repairing old photos and AI-generated faces."
+source_url: "https://replicate.com/tencentarc/gfpgan"
+featured: false
+category:
+  - "photo-restoration"
+  - "image-enhancers"
+tags:
+  - "api"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/replicate.com.ico"
+markdown: "## Overview\n\nA face restoration model from tencentarc, runnable on Replicate, for repairing old photos and AI-generated faces.\n\n## Links\n\n- Website: <https://replicate.com/tencentarc/gfpgan>\n\nListed under Photo Restoration, Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

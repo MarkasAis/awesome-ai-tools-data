@@ -1,0 +1,15 @@
+name: "TwelveLabs"
+description: "TwelveLabs offers a video understanding platform and search API that lets developers build programs that see, hear and analyze video libraries."
+source_url: "https://twelvelabs.io/"
+featured: false
+category:
+  - "image-recognition"
+  - "model-apis-hosting"
+  - "vector-databases"
+tags:
+  - "api"
+  - "enterprise"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/twelvelabs.io.ico"
+markdown: "## Overview\n\nTwelveLabs offers a video understanding platform and search API that lets developers build programs that see, hear and analyze video libraries.\n\n## Links\n\n- Website: <https://twelvelabs.io/>\n\nListed under Image Recognition & Vision, Model APIs & Hosting, Vector Databases & Search.\n"
+updated_at: "2026-12-07 19:52"

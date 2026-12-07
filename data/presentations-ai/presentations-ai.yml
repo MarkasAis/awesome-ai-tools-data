@@ -1,0 +1,12 @@
+name: "Presentations.AI"
+description: "Presentations.AI builds branded slide decks from a topic, a document or a URL, and exports them to PowerPoint. A free trial is offered."
+source_url: "https://presentations.ai/"
+featured: false
+category:
+  - "presentations"
+tags:
+  - "free-trial"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/presentations.ai.ico"
+markdown: "## Overview\n\nPresentations.AI builds branded slide decks from a topic, a document or a URL, and exports them to PowerPoint. A free trial is offered.\n\n## Links\n\n- Website: <https://presentations.ai/>\n\nListed under Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

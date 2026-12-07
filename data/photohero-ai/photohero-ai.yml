@@ -1,0 +1,13 @@
+name: "PhotoHero AI"
+description: "An AI studio for swapping faces in pictures and clips, generating images, animating photos and upscaling, with 100 free credits to begin."
+source_url: "https://photohero.ai/"
+featured: false
+category:
+  - "photo-editors"
+  - "image-generators"
+tags:
+  - "free-trial"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/photohero.ai.ico"
+markdown: "## Overview\n\nAn AI studio for swapping faces in pictures and clips, generating images, animating photos and upscaling, with 100 free credits to begin.\n\n## Links\n\n- Website: <https://photohero.ai/>\n\nListed under AI Photo Editors, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Scene.io"
+description: "Scene writes and voices a narrated deck in your brand. After you share the link, it reports how far into the deck each viewer listened."
+source_url: "https://scene.io/"
+featured: false
+category:
+  - "presentations"
+  - "text-to-speech"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/scene.io.ico"
+markdown: "## Overview\n\nScene writes and voices a narrated deck in your brand. After you share the link, it reports how far into the deck each viewer listened.\n\n## Links\n\n- Website: <https://scene.io/>\n\nListed under Presentation Makers, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

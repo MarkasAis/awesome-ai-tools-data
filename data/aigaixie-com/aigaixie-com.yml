@@ -1,0 +1,13 @@
+name: "爱改写"
+description: "Rewrites text to lower AI-detection scores and false flags, rebuilding sentences while keeping the meaning, data and terminology. Handles mixed Chinese and English, with jobs queued in the background."
+source_url: "https://aigaixie.com/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "rewriting-paraphrasing"
+tags:
+  - "multilingual"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/aigaixie.com.ico"
+markdown: "## Overview\n\nRewrites text to lower AI-detection scores and false flags, rebuilding sentences while keeping the meaning, data and terminology. Handles mixed Chinese and English, with jobs queued in the background.\n\n## Links\n\n- Website: <https://aigaixie.com/>\n\nListed under AI Humanizers, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

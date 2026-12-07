@@ -1,0 +1,12 @@
+name: "yardstick"
+description: "An R package from the tidymodels ecosystem for computing performance metrics for classification and regression models."
+source_url: "https://github.com/tidymodels/yardstick"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nyardstick is an R package from the tidymodels ecosystem for computing performance metrics.\r\n\r\n## Features\r\n\r\n- Performance metrics\r\n- Classification evaluation\r\n- Regression evaluation\r\n- tidymodels integration\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

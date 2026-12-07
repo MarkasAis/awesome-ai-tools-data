@@ -1,0 +1,15 @@
+name: "JobAppAgent"
+description: "JobAppAgent is a free CLI and agent skill that applies to jobs for you on Lever, Ashby and Greenhouse, working from a single checked resume, following your rules and logging confirmed submissions."
+source_url: "https://github.com/vaibhavarora14/job-application-agent"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+tags:
+  - "open-source"
+  - "cli"
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nJobAppAgent is a free CLI and agent skill that applies to jobs for you on Lever, Ashby and Greenhouse, working from a single checked resume, following your rules and logging confirmed submissions.\n\n## Links\n\n- Repository: <https://github.com/vaibhavarora14/job-application-agent>\n\nLicense: MIT.\n\nListed under Job Search, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

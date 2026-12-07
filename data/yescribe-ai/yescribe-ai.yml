@@ -1,0 +1,14 @@
+name: "Yescribe.ai"
+description: "Upload audio or video and get a text transcript back quickly, with support for 98 languages and a free online option."
+source_url: "https://yescribe.ai/"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+tags:
+  - "multilingual"
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/yescribe.ai.ico"
+markdown: "## Overview\n\nUpload audio or video and get a text transcript back quickly, with support for 98 languages and a free online option.\n\n## Links\n\n- Website: <https://yescribe.ai/>\n\nListed under Transcription, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

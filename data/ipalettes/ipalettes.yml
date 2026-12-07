@@ -1,0 +1,13 @@
+name: "IPalettes"
+description: "IPalettes is a free AI color tool: describe a mood or place and it returns a set of four to six hues with hex values and real color names. No sign-up."
+source_url: "https://ipalettes.com/"
+featured: false
+category:
+  - "design-assistants"
+  - "graphic-design"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/ipalettes.com.ico"
+markdown: "## Overview\n\nIPalettes is a free AI color tool: describe a mood or place and it returns a set of four to six hues with hex values and real color names. No sign-up.\n\n## Links\n\n- Website: <https://ipalettes.com/>\n\nListed under Design Assistants, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

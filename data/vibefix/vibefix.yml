@@ -1,0 +1,14 @@
+name: "VibeFix"
+description: "VibeFix first sends an agent through your live web app as a new user would, to see what breaks; if you ask, it then repairs problems with login, email, payments or Supabase in your code and retests."
+source_url: "https://vibe-fixer.com/"
+featured: false
+category:
+  - "testing-qa"
+  - "code-assistants"
+tags:
+  - "free-trial"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/vibe-fixer.com.ico"
+markdown: "## Overview\n\nVibeFix first sends an agent through your live web app as a new user would, to see what breaks; if you ask, it then repairs problems with login, email, payments or Supabase in your code and retests.\n\n## Links\n\n- Website: <https://vibe-fixer.com/>\n\nListed under Testing & QA, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

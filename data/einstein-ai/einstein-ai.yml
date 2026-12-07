@@ -1,0 +1,12 @@
+name: "Einstein AI"
+description: "AI blockchain intelligence with 23 x402 endpoints. Covers whale tracking, smart money, launchpad monitoring, and security audits for AI agents."
+source_url: "https://emc2ai.io/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/emc2ai.io.ico"
+markdown: "## Overview\r\n\r\nEinstein AI is an AI blockchain intelligence platform with 23 x402 endpoints for AI agents. It covers whale tracking, smart money monitoring, launchpad tracking, and security audits.\r\n\r\n## Features\r\n\r\n- AI blockchain intelligence\r\n- 23 x402 endpoints\r\n- Whale tracking\r\n- Smart money monitoring\r\n- Launchpad monitoring\r\n- Security audits\r\n- USDC on Base\r\n\r\n## Pricing\r\n\r\n- Pay-per-call via x402 USDC\r\n\r\n## Deployment\r\n\r\nCloud-hosted at emc2ai.io\r\n\r\n## Integrations\r\n\r\n- x402 payment protocol\r\n- Base mainnet USDC\n"
+updated_at: "2026-12-07 19:52"

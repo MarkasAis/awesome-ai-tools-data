@@ -1,0 +1,13 @@
+name: "ruvector-cli"
+description: "Command-line interface for RuVector vector database, supporting initialization, insert, search, and hooks for AI coding assistants."
+source_url: "https://crates.io/crates/ruvector-cli"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "cli"
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nCLI tool for managing RuVector databases and integrations like hooks for self-learning AI.\r\n\r\n## Features\r\n\r\n- Database init, insert, search\r\n- Hooks for Claude Code integration\r\n- Shell completions\r\n- PostgreSQL support\r\n\r\n## Usage\r\n\r\n```bash\r\ncargo install ruvector-cli\r\nruvector init mydb --dim 1536\r\nruvector insert mydb --file embeddings.json\r\nruvector search mydb --query \"[0.1, 0.2, ...]\" --limit 10\r\nruvector hooks init\r\n```\r\n\r\n## Pricing\r\n\r\nOpen-source, free.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Mockerito"
+description: "Free mock REST API service providing realistic data across 9 domains (e-commerce, finance, healthcare, education, recruitment, social media, stock markets, weather, and aviation). No mandatory signup, no API keys, unlimited requests."
+source_url: "https://mockerito.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/mockerito.com.ico"
+markdown: "## Overview\r\n\r\nMockerito is a free mock REST API service providing realistic data.\r\n\r\n## Features\r\n\r\n- Mock REST API service\r\n- Realistic data across 9 domains\r\n- No mandatory signup\r\n- No API keys required\r\n- Unlimited requests\r\n- Perfect for frontend prototyping, API testing, learning and teaching web development\r\n\r\n## Pricing\r\n\r\nFree: unlimited requests, no signup or API keys required.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "StylePile"
+description: "StylePile is a helper script for the AUTOMATIC1111 Stable Diffusion web UI that mixes and matches style terms to build prompts quickly."
+source_url: "https://github.com/some9000/StylePile"
+featured: false
+category:
+  - "prompt-tools"
+  - "text-to-image"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nStylePile is a helper script for the AUTOMATIC1111 Stable Diffusion web UI that mixes and matches style terms to build prompts quickly.\n\n## Links\n\n- Repository: <https://github.com/some9000/StylePile>\n\nLicense: GPL-3.0.\n\nListed under Prompt Tools, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

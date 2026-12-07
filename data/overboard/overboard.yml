@@ -1,0 +1,14 @@
+name: "Overboard"
+description: "Overboard is a Mac app that keeps Claude Code agents working around the clock. You set up departments with captains who aim at goals like blog posts, demo videos and code review, on your own Claude plan."
+source_url: "https://tryoverboard.com/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "code-assistants"
+tags:
+  - "desktop-app"
+  - "local"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/tryoverboard.com.ico"
+markdown: "## Overview\n\nOverboard is a Mac app that keeps Claude Code agents working around the clock. You set up departments with captains who aim at goals like blog posts, demo videos and code review, on your own Claude plan.\n\n## Links\n\n- Website: <https://tryoverboard.com/>\n\nListed under Autonomous Agents, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

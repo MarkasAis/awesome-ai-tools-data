@@ -1,0 +1,11 @@
+name: "MaxSim"
+description: "Maximum Similarity late interaction function introduced by ColBERT for ranking. Calculates cosine similarity between query and document token embeddings, keeping maximum score per query token for highly effective long-document retrieval."
+source_url: "https://blog.vespa.ai/announcing-long-context-colbert-in-vespa"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/blog.vespa.ai.ico"
+markdown: "## Overview\r\n\r\nMaxSim (Maximum Similarity) is ColBERT's late interaction similarity function that enables precise, token-level matching between queries and documents. It's particularly effective for long-document datasets.\r\n\r\n## How MaxSim Works\r\n\r\n1. Calculate cosine similarity between every query token embedding and all document token embeddings\r\n2. Keep track of each query token embedding's maximum score\r\n3. Sum these maximum scores to get the total query-document score\r\n\r\n## Performance on Long Documents\r\n\r\nOn long-document datasets, the context-level MaxSim is by a large margin the most effective scoring function, with cross-context MaxSim as a solid second place.\r\n\r\n## Comparison with Traditional Methods\r\n\r\nTraditional dense retrieval compresses entire documents into single vectors, losing fine-grained information. MaxSim preserves token-level interactions while remaining computationally efficient.\r\n\r\n## Use Cases\r\n\r\n- Long-document retrieval\r\n- Legal document search\r\n- Scientific paper matching\r\n- Code search\r\n- Technical documentation retrieval\r\n\r\n## Implementation in RAG\r\n\r\nMaxSim is used as a re-ranking stage after initial retrieval:\r\n1. Initial retrieval with BM25 and/or dense vectors\r\n2. Candidate fusion via RRF\r\n3. MaxSim re-ranking over top-k candidates\r\n\r\n## Performance Benefits\r\n\r\nLate interaction ranking models deliver high-quality ranking results on large-scale datasets, which is crucial for RAG systems.\r\n\r\n## Platform Support\r\n\r\nVespa announced Long-Context ColBERT support with MaxSim in 2026, enabling efficient ColBERT search at scale.\n"
+updated_at: "2026-12-07 19:52"

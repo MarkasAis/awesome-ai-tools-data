@@ -1,0 +1,12 @@
+name: "Google"
+description: "Google's AI search features including AI Overviews and AI Mode, providing conversational AI answers with citations integrated into search results, with deep integration with Maps, Shopping, and YouTube. Free to use."
+source_url: "https://google.com/"
+featured: false
+category:
+  - "ai-search-engines"
+tags:
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/google.com.ico"
+markdown: "## Overview\r\n\r\nGoogle is the world's most widely used search engine and now offers AI search features including AI Overviews and AI Mode. AI Overviews appear at the top of regular search results, while AI Mode provides a conversational, Perplexity-style interface in a separate tab powered by a custom version of Gemini.\r\n\r\n## Features\r\n\r\n- AI Overviews: AI-generated summaries at the top of search results with source citations\r\n- AI Mode: Conversational AI search interface with follow-up questions and cited answers\r\n- Deep integration with Maps, Shopping, and YouTube\r\n- Instant translation of summaries into regional languages\r\n- Follow-up question support in AI Mode\r\n\r\n## Pricing\r\n\r\nFree.\r\n\r\n## Deployment\r\n\r\nCloud-hosted web and mobile applications (Web, iOS, Android).\r\n\r\n## Integrations\r\n\r\nIntegrated with Google Maps, Google Shopping, YouTube, and the broader Google ecosystem.\n"
+updated_at: "2026-12-07 19:52"

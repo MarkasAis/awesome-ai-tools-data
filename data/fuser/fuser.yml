@@ -1,0 +1,13 @@
+name: "Fuser"
+description: "Fuser gives creative teams a node-based canvas to chain AI models into workflows that produce images, video, audio and 3D assets side by side."
+source_url: "https://fuser.studio/"
+featured: false
+category:
+  - "design-assistants"
+  - "image-generators"
+  - "video-generators"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/fuser.studio.ico"
+markdown: "## Overview\n\nFuser gives creative teams a node-based canvas to chain AI models into workflows that produce images, video, audio and 3D assets side by side.\n\n## Links\n\n- Website: <https://fuser.studio/>\n\nListed under Design Assistants, AI Image Generators, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

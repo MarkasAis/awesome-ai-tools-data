@@ -1,0 +1,12 @@
+name: "SocialFinder.ai"
+description: "A face search engine that matches an uploaded photo against social media, dating apps and thousands of other sites to find where a person appears online."
+source_url: "https://socialfinder.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "ai-search-engines"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/socialfinder.ai.ico"
+markdown: "## Overview\n\nA face search engine that matches an uploaded photo against social media, dating apps and thousands of other sites to find where a person appears online.\n\n## Links\n\n- Website: <https://socialfinder.ai/>\n\nListed under Image Recognition & Vision, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

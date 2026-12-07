@@ -1,0 +1,13 @@
+name: "Vedika"
+description: "Vedika is a developer API for astrology apps, covering KP, Vedic and Western charts, kundali matching and AI-generated answers to free-form questions."
+source_url: "https://vedika.io/"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "fun-tools"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/vedika.io.ico"
+markdown: "## Overview\n\nVedika is a developer API for astrology apps, covering KP, Vedic and Western charts, kundali matching and AI-generated answers to free-form questions.\n\n## Links\n\n- Website: <https://vedika.io/>\n\nListed under Model APIs & Hosting, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

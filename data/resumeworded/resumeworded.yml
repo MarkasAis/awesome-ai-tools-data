@@ -1,0 +1,13 @@
+name: "ResumeWorded"
+description: "ResumeWorded reviews resumes and LinkedIn profiles with AI, giving a score and targeted advice to improve job applications."
+source_url: "https://resumeworded.com/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "linkedin-tools"
+  - "job-search"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/resumeworded.com.ico"
+markdown: "## Overview\n\nResumeWorded reviews resumes and LinkedIn profiles with AI, giving a score and targeted advice to improve job applications.\n\n## Links\n\n- Website: <https://resumeworded.com/>\n\nListed under Resumes & Cover Letters, LinkedIn Tools, Job Search.\n"
+updated_at: "2026-12-07 19:52"

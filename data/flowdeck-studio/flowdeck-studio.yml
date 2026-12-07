@@ -1,0 +1,13 @@
+name: "FlowDeck Studio"
+description: "FlowDeck Studio is a native macOS workspace where Cursor, Codex and Claude Code agents compile, launch and check apps for iOS and macOS inside your existing Xcode projects, with a free 14-day trial."
+source_url: "https://flowdeck.studio/"
+featured: false
+category:
+  - "code-assistants"
+  - "testing-qa"
+tags:
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/flowdeck.studio.ico"
+markdown: "## Overview\n\nFlowDeck Studio is a native macOS workspace where Cursor, Codex and Claude Code agents compile, launch and check apps for iOS and macOS inside your existing Xcode projects, with a free 14-day trial.\n\n## Links\n\n- Website: <https://flowdeck.studio/>\n\nListed under Code Assistants, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

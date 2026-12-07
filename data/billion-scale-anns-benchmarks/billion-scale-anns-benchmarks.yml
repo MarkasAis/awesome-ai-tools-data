@@ -1,0 +1,12 @@
+name: "Billion-scale ANNS Benchmarks"
+description: "Billion-scale ANNS Benchmarks provides tools for preparing datasets and evaluating approximate nearest neighbor algorithms on billion-point data, reporting throughput, latency and recall, as an extension of ANN-Benchmarks."
+source_url: "https://github.com/harsha-simhadri/big-ann-benchmarks"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Billion-scale ANNS Benchmarks\r\n\r\nA benchmarking framework for evaluating approximate nearest neighbor search (ANNS) algorithms on billion-scale datasets. It is designed to assess the scalability and performance of vector databases and ANNS methods on very large datasets.\r\n\r\n## Features\r\n- Provides a framework for benchmarking ANNS algorithms at the billion-scale level\r\n- Supports evaluation of both algorithms and hardware for scalability and performance\r\n- Includes datasets suitable for billion-scale benchmarking (details available on the project website)\r\n- Resources and guides for running benchmarks and interpreting results\r\n- Historical results and documentation for NeurIPS 2021 and NeurIPS 2023 competitions\r\n- Tools for dataset preparation, evaluation, and result visualization\r\n- Open-source and extensible for new datasets or algorithms\r\n\r\n## Pricing\r\n\r\n- No pricing information provided (open source project).\n"
+updated_at: "2026-12-07 19:52"

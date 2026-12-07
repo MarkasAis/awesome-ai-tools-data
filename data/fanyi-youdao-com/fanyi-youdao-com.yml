@@ -1,0 +1,15 @@
+name: "有道翻译"
+description: "有道翻译 translates text, documents, web pages and PDFs between Chinese, English, Japanese, Korean and many other languages, with free instant results."
+source_url: "https://fanyi.youdao.com/"
+featured: false
+category:
+  - "translation"
+  - "voice-translation"
+  - "image-translators"
+tags:
+  - "multilingual"
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/fanyi.youdao.com.ico"
+markdown: "## Overview\n\n有道翻译 translates text, documents, web pages and PDFs between Chinese, English, Japanese, Korean and many other languages, with free instant results.\n\n## Links\n\n- Website: <https://fanyi.youdao.com/>\n\nListed under Translation, Voice Translation, Image Translators.\n"
+updated_at: "2026-12-07 19:52"

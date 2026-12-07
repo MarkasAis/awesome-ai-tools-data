@@ -1,0 +1,13 @@
+name: "Fish Speech"
+description: "Fish Speech is an SOTA multilingual, multi-speaker text-to-speech model with superior naturalness. It is implemented in Python and designed for high-quality speech synthesis across languages."
+source_url: "https://github.com/fishaudio/fish-speech"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nFish Speech is a state-of-the-art multilingual, multi-speaker TTS model known for superior naturalness in speech synthesis.\r\n\r\n## License\r\n\r\nOpen source\r\n\r\n## Deployment\r\n\r\nSelf-hosted, local\r\n\r\n## Repository\r\n\r\nhttps://github.com/fishaudio/fish-speech\n"
+updated_at: "2026-12-07 19:52"

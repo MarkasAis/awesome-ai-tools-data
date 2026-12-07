@@ -1,0 +1,13 @@
+name: "Phrase"
+description: "Phrase is localization software for international companies, automating translation workflows and managing content across languages, with checks before anything goes live."
+source_url: "https://phrase.com/"
+featured: false
+category:
+  - "translation"
+tags:
+  - "enterprise"
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/phrase.com.ico"
+markdown: "## Overview\n\nPhrase is localization software for international companies, automating translation workflows and managing content across languages, with checks before anything goes live.\n\n## Links\n\n- Website: <https://phrase.com/>\n\nListed under Translation.\n"
+updated_at: "2026-12-07 19:52"

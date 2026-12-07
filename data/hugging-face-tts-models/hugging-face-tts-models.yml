@@ -1,0 +1,12 @@
+name: "Hugging Face TTS Models"
+description: "A central ecosystem for sharing, discovering, and experimenting with pretrained Text-to-Speech models, hosting a vast collection of community and research models across many languages and architectures."
+source_url: "https://huggingface.co/models?pipeline_tag=text-to-speech"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "open-source"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nHugging Face hosts a large collection of pretrained Text-to-Speech models available through the Hugging Face Hub. Models can be browsed, downloaded, and used for inference via the Transformers library or the Hugging Face Inference API.\r\n\r\n## Features\r\n\r\n- Thousands of pretrained TTS models from the community and research labs\r\n- Model cards with usage examples and inference code\r\n- Support for multiple languages and speaker styles\r\n- Integration with the Transformers library and Inference API\r\n- Community discussions and model reviews\r\n\r\n## Pricing\r\n\r\nFree to browse and download models. Some models may have usage restrictions based on their individual licenses. Inference via Hugging Face Inference API may have associated costs depending on usage tier.\n"
+updated_at: "2026-12-07 19:52"

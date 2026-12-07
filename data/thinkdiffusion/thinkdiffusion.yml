@@ -1,0 +1,14 @@
+name: "ThinkDiffusion"
+description: "ThinkDiffusion rents cloud workspaces preloaded with Flux, ComfyUI, Automatic1111, Stable Diffusion and video generation apps, ready to use within about 90 seconds."
+source_url: "https://thinkdiffusion.com/"
+featured: false
+category:
+  - "image-generators"
+  - "art-generators"
+  - "model-apis-hosting"
+tags:
+  - "open-source"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/thinkdiffusion.com.ico"
+markdown: "## Overview\n\nThinkDiffusion rents cloud workspaces preloaded with Flux, ComfyUI, Automatic1111, Stable Diffusion and video generation apps, ready to use within about 90 seconds.\n\n## Links\n\n- Website: <https://thinkdiffusion.com/>\n\nListed under AI Image Generators, AI Art Generators, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

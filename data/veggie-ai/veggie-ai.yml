@@ -1,0 +1,12 @@
+name: "Veggie AI"
+description: "Veggie AI creates videos you can steer closely, starting from photos of your character, clips showing the action, or written prompts."
+source_url: "https://veggieai.net/"
+featured: false
+category:
+  - "video-generators"
+  - "image-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/veggieai.net.ico"
+markdown: "## Overview\n\nVeggie AI creates videos you can steer closely, starting from photos of your character, clips showing the action, or written prompts.\n\n## Links\n\n- Website: <https://veggieai.net/>\n\nListed under AI Video Generators, Image to Video.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Vertex AI Gen AI Evaluation Service"
+description: "Google Cloud's agent evaluation service with scalable evaluation infrastructure, pre-built evaluation templates, integration with Google Cloud services, and custom metric support. Paid cloud service."
+source_url: "https://cloud.google.com/vertex-ai"
+featured: false
+category:
+  - "llmops-observability"
+  - "llm-gateways"
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cloud.google.com.ico"
+markdown: "## Overview\r\n\r\nVertex AI Gen AI Evaluation Service is Google Cloud's agent evaluation platform with scalable infrastructure and pre-built templates.\r\n\r\n## Features\r\n\r\n- Scalable evaluation infrastructure\r\n- Pre-built evaluation templates\r\n- Integration with Google Cloud services\r\n- Custom metric support\r\n- Managed evaluation pipeline\r\n\r\n## Pricing\r\n\r\nPaid Google Cloud service. Pricing based on usage and evaluation volume.\n"
+updated_at: "2026-12-07 19:52"

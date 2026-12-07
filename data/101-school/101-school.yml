@@ -1,0 +1,12 @@
+name: "101.school"
+description: "101.school recommends personalized courses on many subjects based on what you are curious about, so you can teach yourself nearly anything."
+source_url: "https://101.school/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/101.school.ico"
+markdown: "## Overview\n\n101.school recommends personalized courses on many subjects based on what you are curious about, so you can teach yourself nearly anything.\n\n## Links\n\n- Website: <https://101.school/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

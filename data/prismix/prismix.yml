@@ -1,0 +1,11 @@
+name: "Prismix"
+description: "Prismix is an AI hub that gathers status updates, news and MCP servers into one control panel for builders."
+source_url: "https://prismix.dev/"
+featured: false
+category:
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/prismix.dev.ico"
+markdown: "## Overview\n\nPrismix is an AI hub that gathers status updates, news and MCP servers into one control panel for builders.\n\n## Links\n\n- Website: <https://prismix.dev/>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

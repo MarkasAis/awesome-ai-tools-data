@@ -1,0 +1,13 @@
+name: "Examino"
+description: "Examino marks teachers' papers across subjects, handwritten or typed, using their own rubric. Teachers check feedback, adjust grades and export, with ten free papers monthly."
+source_url: "https://examino.ai/"
+featured: false
+category:
+  - "essay-checkers"
+  - "ocr"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/examino.ai.ico"
+markdown: "## Overview\n\nExamino marks teachers' papers across subjects, handwritten or typed, using their own rubric. Teachers check feedback, adjust grades and export, with ten free papers monthly.\n\n## Links\n\n- Website: <https://examino.ai/>\n\nListed under Essay Graders & Feedback, OCR.\n"
+updated_at: "2026-12-07 19:52"

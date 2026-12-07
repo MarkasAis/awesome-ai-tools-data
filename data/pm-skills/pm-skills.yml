@@ -1,0 +1,15 @@
+name: "PM Skills"
+description: "PM Skills is a marketplace of more than 100 agent skills, commands and plugins for product managers, from discovery and strategy through launch and growth."
+source_url: "https://github.com/phuryn/pm-skills"
+featured: false
+category:
+  - "project-management"
+  - "business-strategy"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPM Skills is a marketplace of more than 100 agent skills, commands and plugins for product managers, from discovery and strategy through launch and growth.\n\n## Links\n\n- Repository: <https://github.com/phuryn/pm-skills>\n\nLicense: MIT.\n\nListed under Project Management, Business Ideas & Strategy, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

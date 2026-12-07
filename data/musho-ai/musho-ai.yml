@@ -1,0 +1,14 @@
+name: "Musho.ai"
+description: "Musho.ai is a Figma plugin that converts simple prompts into website designs and visuals that developers can pick up and build from."
+source_url: "https://musho.ai/"
+featured: false
+category:
+  - "design-assistants"
+  - "ui-ux-design"
+  - "graphic-design"
+tags:
+  - "plugin"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/musho.ai.ico"
+markdown: "## Overview\n\nMusho.ai is a Figma plugin that converts simple prompts into website designs and visuals that developers can pick up and build from.\n\n## Links\n\n- Website: <https://musho.ai/>\n\nListed under Design Assistants, UI & UX Design, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

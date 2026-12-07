@@ -1,0 +1,13 @@
+name: "Freshworks"
+description: "Freshworks provides business software with AI features for support, IT service, sales and marketing departments."
+source_url: "https://freshworks.com/"
+featured: false
+category:
+  - "customer-support"
+  - "crm"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/freshworks.com.ico"
+markdown: "## Overview\n\nFreshworks provides business software with AI features for support, IT service, sales and marketing departments.\n\n## Links\n\n- Website: <https://freshworks.com/>\n\nListed under Customer Support, CRM.\n"
+updated_at: "2026-12-07 19:52"

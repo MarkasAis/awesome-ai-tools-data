@@ -1,0 +1,14 @@
+name: "Unabyss"
+description: "Unabyss keeps one up-to-date memory drawn from your email, chat and notes apps, which Claude, ChatGPT and Cursor can read over MCP so each tool already knows your context."
+source_url: "https://unabyss.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "agent-infrastructure"
+  - "personal-assistants"
+tags:
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/unabyss.com.ico"
+markdown: "## Overview\n\nUnabyss keeps one up-to-date memory drawn from your email, chat and notes apps, which Claude, ChatGPT and Cursor can read over MCP so each tool already knows your context.\n\n## Links\n\n- Website: <https://unabyss.com/>\n\nListed under Knowledge Bases, Agent Infrastructure, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

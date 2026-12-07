@@ -1,0 +1,12 @@
+name: "Qwen3.5-122B-A10B"
+description: "Alibaba's largest Qwen3.5 model with 122B total and 10B activated parameters, designed for server-grade GPUs with 80GB VRAM. Supports over 1 million context tokens with enterprise capabilities."
+source_url: "https://huggingface.co/Qwen/Qwen3.5-122B-A10B"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nQwen3.5-122B-A10B is Alibaba's high-capacity model in the Qwen3.5 series, bridging small models and frontier-scale systems. Designed specifically for organizations with server-grade infrastructure.\r\n\r\n## Model Architecture\r\n\r\n- **Total Parameters**: 122 billion\r\n- **Activated Parameters**: 10 billion per token\r\n- **Architecture**: Sparse Mixture-of-Experts\r\n- **Efficiency**: ~12:1 ratio\r\n\r\n## Hardware Requirements\r\n\r\n- **GPU Tier**: Server-grade (H100, A100)\r\n- **VRAM Needed**: 80GB per GPU\r\n- **Multi-GPU**: Distributed inference supported\r\n- **Quantization**: Reduces requirements\r\n\r\n## Context & Performance\r\n\r\n- **Context Window**: 1,000,000+ tokens (1M tokens)\r\n- **Long Document Processing**: Entire books, codebases, knowledge bases\r\n- **Performance**: Enterprise-grade quality\r\n- **Speed**: Reasonable throughput\r\n\r\n## Capabilities\r\n\r\n- Ultra-long context understanding\r\n- Complex document analysis\r\n- Knowledge base synthesis\r\n- Advanced reasoning\r\n- Enterprise-grade reliability\r\n\r\n## Use Cases\r\n\r\n- Enterprise document processing\r\n- Legal and financial analysis\r\n- Knowledge base search\r\n- Research acceleration\r\n- Complex reasoning tasks\r\n- Large-scale information synthesis\r\n\r\n## Technical Features\r\n\r\n- **Gated Delta Networks**: Advanced MoE\r\n- **Sparse Activation**: Efficient computation\r\n- **4-bit Quantization**: Maintains accuracy\r\n- **Tool Calling**: Function-based agent support\r\n\r\n## Deployment\r\n\r\n- Multi-GPU inference required\r\n- Enterprise deployment\r\n- Cloud provider support\r\n- Quantization for optimization\r\n- Distributed inference\r\n\r\n## Licensing\r\n\r\nApache 2.0 for commercial and research use.\r\n\r\n## Comparison\r\n\r\nLarger than Qwen3.5-27B and 35B, smaller than frontier 235B models, providing ideal scaling for most enterprises.\n"
+updated_at: "2026-12-07 19:52"

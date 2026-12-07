@@ -1,0 +1,13 @@
+name: "Rephrasy"
+description: "Rewrites text from ChatGPT, Gemini or DeepSeek so it reads as human and passes checkers such as Turnitin and GPTZero, for students and professionals."
+source_url: "https://rephrasy.ai/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "ai-detectors"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/rephrasy.ai.ico"
+markdown: "## Overview\n\nRewrites text from ChatGPT, Gemini or DeepSeek so it reads as human and passes checkers such as Turnitin and GPTZero, for students and professionals.\n\n## Links\n\n- Website: <https://rephrasy.ai/>\n\nListed under AI Humanizers, AI Content Detectors.\n"
+updated_at: "2026-12-07 19:52"

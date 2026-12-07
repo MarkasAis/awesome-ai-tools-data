@@ -1,0 +1,13 @@
+name: "SkyReels AI"
+description: "An open-source video generation platform centered on people, suited to cinematic short dramas and lifelike facial animation."
+source_url: "https://skyreels.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+tags:
+  - "open-source"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/skyreels.ai.ico"
+markdown: "## Overview\n\nAn open-source video generation platform centered on people, suited to cinematic short dramas and lifelike facial animation.\n\n## Links\n\n- Website: <https://skyreels.ai/>\n\nListed under AI Video Generators, Text to Video.\n"
+updated_at: "2026-12-07 19:52"

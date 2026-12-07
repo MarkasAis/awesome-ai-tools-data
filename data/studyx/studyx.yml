@@ -1,0 +1,14 @@
+name: "StudyX"
+description: "StudyX helps students with homework answers, notes, flashcards, quizzes and test revision in a single AI app. It costs nothing to begin and needs no account."
+source_url: "https://studyx.ai/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+  - "quizzes-flashcards"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/studyx.ai.ico"
+markdown: "## Overview\n\nStudyX helps students with homework answers, notes, flashcards, quizzes and test revision in a single AI app. It costs nothing to begin and needs no account.\n\n## Links\n\n- Website: <https://studyx.ai/>\n\nListed under Homework Help, Learning Assistants, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Pico"
+description: "Pico is a text-to-app platform where AI builds a small app from your description."
+source_url: "https://picoapps.xyz/"
+featured: false
+category:
+  - "app-builders"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/picoapps.xyz.ico"
+markdown: "## Overview\n\nPico is a text-to-app platform where AI builds a small app from your description.\n\n## Links\n\n- Website: <https://picoapps.xyz/>\n\nListed under AI App Builders, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

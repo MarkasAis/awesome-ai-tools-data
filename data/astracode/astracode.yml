@@ -1,0 +1,13 @@
+name: "AstraCode"
+description: "AstraCode is an AI code editor whose agents write plans, code, tests and reviews of their own output, while AstraOne picks the model. A command line version works in CI, JetBrains, Zed and plain terminals."
+source_url: "https://astracode.io/"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "free-plan"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/astracode.io.ico"
+markdown: "## Overview\n\nAstraCode is an AI code editor whose agents write plans, code, tests and reviews of their own output, while AstraOne picks the model. A command line version works in CI, JetBrains, Zed and plain terminals.\n\n## Links\n\n- Website: <https://astracode.io/>\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

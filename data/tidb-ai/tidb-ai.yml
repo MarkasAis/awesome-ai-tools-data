@@ -1,0 +1,13 @@
+name: "tidb.ai"
+description: "tidb.ai is an assistant for questions about TiDB, built as retrieval over a knowledge graph on TiDB's vector storage."
+source_url: "https://tidb.ai/"
+featured: false
+category:
+  - "sql-database"
+  - "ai-search-engines"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/tidb.ai.ico"
+markdown: "## Overview\n\ntidb.ai is an assistant for questions about TiDB, built as retrieval over a knowledge graph on TiDB's vector storage.\n\n## Links\n\n- Website: <https://tidb.ai/>\n\nListed under SQL & Database Assistants, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

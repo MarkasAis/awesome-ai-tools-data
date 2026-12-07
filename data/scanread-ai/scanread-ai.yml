@@ -1,0 +1,13 @@
+name: "ScanRead.ai"
+description: "ScanRead.ai is a free OCR tool that pulls copyable text from photos, screenshots, PDFs and handwriting in over 100 languages, with no signup needed."
+source_url: "https://scanread.ai/"
+featured: false
+category:
+  - "ocr"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/scanread.ai.ico"
+markdown: "## Overview\n\nScanRead.ai is a free OCR tool that pulls copyable text from photos, screenshots, PDFs and handwriting in over 100 languages, with no signup needed.\n\n## Links\n\n- Website: <https://scanread.ai/>\n\nListed under OCR.\n"
+updated_at: "2026-12-07 19:52"

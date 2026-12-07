@@ -1,0 +1,14 @@
+name: "LingShu"
+description: "LingShu is a macOS agent that works with the model you bring and delivers checked code, documents, slides and authorized computer actions."
+source_url: "https://github.com/RoyZhao1991/LingShu"
+featured: false
+category:
+  - "autonomous-agents"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLingShu is a macOS agent that works with the model you bring and delivers checked code, documents, slides and authorized computer actions.\n\n## Links\n\n- Repository: <https://github.com/RoyZhao1991/LingShu>\n\nLicense: Apache-2.0.\n\nListed under Autonomous Agents, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

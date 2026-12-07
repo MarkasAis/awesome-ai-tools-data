@@ -1,0 +1,14 @@
+name: "Knit"
+description: "Knit provides a unified API for SaaS integrations, MCP servers for AI agents and an AI-native iPaaS for internal workflow automation."
+source_url: "https://getknit.dev/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-builders"
+  - "api-docs"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/getknit.dev.ico"
+markdown: "## Overview\n\nKnit provides a unified API for SaaS integrations, MCP servers for AI agents and an AI-native iPaaS for internal workflow automation.\n\n## Links\n\n- Website: <https://getknit.dev/>\n\nListed under Developer Tools, Agent Builders & Frameworks, API Design & Documentation.\n"
+updated_at: "2026-12-07 19:52"

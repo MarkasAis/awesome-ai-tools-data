@@ -1,0 +1,14 @@
+name: "Dataiku"
+description: "Dataiku is an enterprise AI platform bringing together data preparation, machine learning, AI agents and governance, with an LLM Mesh for generative AI."
+source_url: "https://dataiku.com/"
+featured: false
+category:
+  - "ml-platforms"
+  - "data-analysis"
+  - "ai-governance"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/dataiku.com.ico"
+markdown: "## Overview\n\nDataiku is an enterprise AI platform bringing together data preparation, machine learning, AI agents and governance, with an LLM Mesh for generative AI.\n\n## Links\n\n- Website: <https://dataiku.com/>\n\nListed under ML Platforms & Training, Data Analysis & BI, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

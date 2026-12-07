@@ -1,0 +1,13 @@
+name: "Praesidia"
+description: "Governance control plane for supported agent and MCP actions routed through Praesidia, with tool permissions, human approvals and signed decision records; proprietary platform with a free Developer plan and open-source SDKs and audit verifier."
+source_url: "https://praesidia.ai/"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "api"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/praesidia.ai.ico"
+markdown: "## Overview\r\n\r\nPraesidia is a governance control plane for agent and MCP actions.\r\n\r\n## Features\r\n\r\n- Tool permissions\r\n- Human approvals\r\n- Signed decision records\r\n- Open-source SDKs\r\n- Open-source audit verifier\r\n- Free Developer plan\r\n\r\n## Deployment\r\n\r\nHosted (cloud)\r\n\r\n## Pricing\r\n\r\nProprietary platform; free Developer plan; paid plans not specified\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "TextFlip AI"
+description: "TextFlip rewrites pasted text to your instructions, and also humanizes AI text, detects AI writing and offers PDF tools. The free plan gives 3 credits a day."
+source_url: "https://textflip.ai/"
+featured: false
+category:
+  - "rewriting-paraphrasing"
+  - "ai-humanizers"
+  - "ai-detectors"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/textflip.ai.ico"
+markdown: "## Overview\n\nTextFlip rewrites pasted text to your instructions, and also humanizes AI text, detects AI writing and offers PDF tools. The free plan gives 3 credits a day.\n\n## Links\n\n- Website: <https://textflip.ai/>\n\nListed under Rewriting & Paraphrasing, AI Humanizers, AI Content Detectors.\n"
+updated_at: "2026-12-07 19:52"

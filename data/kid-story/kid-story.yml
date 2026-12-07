@@ -1,0 +1,12 @@
+name: "Kid Story"
+description: "Kid Story is an AI tool for parents that makes a personalized children's picture book, converting a favorite toy's photo into a recurring illustrated character and exporting the result as a PDF."
+source_url: "https://aikidstory.app/"
+featured: false
+category:
+  - "creative-writing"
+  - "illustration"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/aikidstory.app.ico"
+markdown: "## Overview\n\nKid Story is an AI tool for parents that makes a personalized children's picture book, converting a favorite toy's photo into a recurring illustrated character and exporting the result as a PDF.\n\n## Links\n\n- Website: <https://aikidstory.app/>\n\nListed under Story & Book Writing, Illustration Generators.\n"
+updated_at: "2026-12-07 19:52"

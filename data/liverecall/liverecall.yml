@@ -1,0 +1,14 @@
+name: "LiveRecall"
+description: "LiveRecall takes screenshots of your desktop, encrypts them and lets you find past moments by describing them in plain language; it is released as open source, in place of Microsoft's Recall."
+source_url: "https://github.com/VedankPurohit/LiveRecall"
+featured: false
+category:
+  - "productivity-tools"
+  - "knowledge-management"
+tags:
+  - "open-source"
+  - "privacy-focused"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLiveRecall takes screenshots of your desktop, encrypts them and lets you find past moments by describing them in plain language; it is released as open source, in place of Microsoft's Recall.\n\n## Links\n\n- Repository: <https://github.com/VedankPurohit/LiveRecall>\n\nLicense: MIT.\n\nListed under Productivity Tools, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

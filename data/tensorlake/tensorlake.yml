@@ -1,0 +1,12 @@
+name: "Tensorlake"
+description: "Tensorlake gives agents isolated Firecracker microVM sandboxes for running untrusted LLM code, from one instance to thousands, with snapshots, suspend and resume, and durable orchestration."
+source_url: "https://tensorlake.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/tensorlake.ai.ico"
+markdown: "## Overview\n\nTensorlake gives agents isolated Firecracker microVM sandboxes for running untrusted LLM code, from one instance to thousands, with snapshots, suspend and resume, and durable orchestration.\n\n## Links\n\n- Website: <https://tensorlake.ai/>\n\nListed under Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

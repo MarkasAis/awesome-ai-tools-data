@@ -1,0 +1,13 @@
+name: "Kapwing"
+description: "Kapwing is an online video editor that can draft a whole video project from one prompt, and is used for editing, captions and repurposing across channels."
+source_url: "https://kapwing.com/"
+featured: false
+category:
+  - "video-editors"
+  - "captions-subtitles"
+  - "video-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/kapwing.com.ico"
+markdown: "## Overview\n\nKapwing is an online video editor that can draft a whole video project from one prompt, and is used for editing, captions and repurposing across channels.\n\n## Links\n\n- Website: <https://kapwing.com/>\n\nListed under AI Video Editors, Captions & Subtitles, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

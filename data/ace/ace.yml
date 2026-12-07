@@ -1,0 +1,13 @@
+name: "Ace"
+description: "Ace deploys cloud agents that diagnose outages on AWS, Google Cloud and Kubernetes, prepare a fix for a person to approve, then confirm the original alert has cleared."
+source_url: "https://tryace.dev/"
+featured: false
+category:
+  - "devops-cloud"
+  - "monitoring-logs"
+  - "autonomous-agents"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/tryace.dev.ico"
+markdown: "## Overview\n\nAce deploys cloud agents that diagnose outages on AWS, Google Cloud and Kubernetes, prepare a fix for a person to approve, then confirm the original alert has cleared.\n\n## Links\n\n- Website: <https://tryace.dev/>\n\nListed under DevOps & Cloud, Monitoring & Logs, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

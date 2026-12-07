@@ -1,0 +1,12 @@
+name: "Rezonant"
+description: "Rezonant carries a product's intent through tasks, agents and finished code, so a product vision ends up as work engineers can build."
+source_url: "https://rezonant.app/"
+featured: false
+category:
+  - "project-management"
+  - "code-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/rezonant.app.ico"
+markdown: "## Overview\n\nRezonant carries a product's intent through tasks, agents and finished code, so a product vision ends up as work engineers can build.\n\n## Links\n\n- Website: <https://rezonant.app/>\n\nListed under Project Management, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Mode"
+description: "Mode is a collaborative analytics platform where teams combine SQL, Python, R and visual analytics to analyze and share data."
+source_url: "https://mode.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "sql-database"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/mode.com.ico"
+markdown: "## Overview\n\nMode is a collaborative analytics platform where teams combine SQL, Python, R and visual analytics to analyze and share data.\n\n## Links\n\n- Website: <https://mode.com/>\n\nListed under Data Analysis & BI, SQL & Database Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Hatchet"
+description: "Hatchet is a scalable platform that orchestrates AI agents, multi-step workflows and distributed apps, built on a durable, fault-tolerant task queue."
+source_url: "https://hatchet.run/"
+featured: false
+category:
+  - "workflow-automation"
+  - "agent-builders"
+  - "developer-tools"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/hatchet.run.ico"
+markdown: "## Overview\n\nHatchet is a scalable platform that orchestrates AI agents, multi-step workflows and distributed apps, built on a durable, fault-tolerant task queue.\n\n## Links\n\n- Website: <https://hatchet.run/>\n\nListed under Workflow Automation, Agent Builders & Frameworks, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

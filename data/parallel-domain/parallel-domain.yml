@@ -1,0 +1,13 @@
+name: "Parallel Domain"
+description: "Parallel Domain creates lifelike synthetic data and simulated sensor feeds that teams use to train and test perception for self-driving cars and robots."
+source_url: "https://paralleldomain.com/"
+featured: false
+category:
+  - "ml-platforms"
+  - "data-analysis"
+  - "image-recognition"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/paralleldomain.com.ico"
+markdown: "## Overview\n\nParallel Domain creates lifelike synthetic data and simulated sensor feeds that teams use to train and test perception for self-driving cars and robots.\n\n## Links\n\n- Website: <https://paralleldomain.com/>\n\nListed under ML Platforms & Training, Data Analysis & BI, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

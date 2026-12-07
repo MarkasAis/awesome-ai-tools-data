@@ -1,0 +1,12 @@
+name: "Cradle Bio"
+description: "Cradle gives scientists an AI system that proposes protein candidates and improves their properties, learning from the lab's own experimental results to cut the number of experiments needed."
+source_url: "https://cradle.bio/"
+featured: false
+category:
+  - "research-tools"
+  - "health-medicine"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/cradle.bio.ico"
+markdown: "## Overview\n\nCradle gives scientists an AI system that proposes protein candidates and improves their properties, learning from the lab's own experimental results to cut the number of experiments needed.\n\n## Links\n\n- Website: <https://cradle.bio/>\n\nListed under Research Tools, Health & Medicine.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "David AI"
+description: "David AI helps AI labs and enterprises improve voice models through evaluations and curated audio data."
+source_url: "https://withdavid.ai/"
+featured: false
+category:
+  - "ml-platforms"
+  - "speech-to-text"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/withdavid.ai.ico"
+markdown: "## Overview\n\nDavid AI helps AI labs and enterprises improve voice models through evaluations and curated audio data.\n\n## Links\n\n- Website: <https://withdavid.ai/>\n\nListed under ML Platforms & Training, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

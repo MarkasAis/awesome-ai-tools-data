@@ -1,0 +1,14 @@
+name: "Higress.ai"
+description: "Higress is an open-source AI gateway, built on Istio and Envoy, giving LLM APIs, agents and MCP servers shared access, traffic control, security and observability."
+source_url: "https://higress.ai/"
+featured: false
+category:
+  - "llm-gateways"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/higress.ai.ico"
+markdown: "## Overview\n\nHigress is an open-source AI gateway, built on Istio and Envoy, giving LLM APIs, agents and MCP servers shared access, traffic control, security and observability.\n\n## Links\n\n- Website: <https://higress.ai/>\n\nListed under LLM Gateways & Routers, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

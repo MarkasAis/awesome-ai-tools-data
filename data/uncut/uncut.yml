@@ -1,0 +1,14 @@
+name: "UNCUT"
+description: "UNCUT is a headless coding agent harness shipped as one small static binary, passing complete tool output with no truncation and keeping sessions resumable as JSONL files."
+source_url: "https://github.com/Balanov/uncut"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nUNCUT is a headless coding agent harness shipped as one small static binary, passing complete tool output with no truncation and keeping sessions resumable as JSONL files.\n\n## Links\n\n- Repository: <https://github.com/Balanov/uncut>\n\nLicense: MIT.\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Spiky"
+description: "Spiky records sales calls, identifies the behaviors that close deals and coaches reps in real time during the conversation, with automated summaries for managers."
+source_url: "https://spiky.ai/"
+featured: false
+category:
+  - "sales-assistants"
+  - "meeting-assistants"
+  - "coaching"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/spiky.ai.ico"
+markdown: "## Overview\n\nSpiky records sales calls, identifies the behaviors that close deals and coaches reps in real time during the conversation, with automated summaries for managers.\n\n## Links\n\n- Website: <https://spiky.ai/>\n\nListed under Sales Assistants, Meeting Assistants, Coaching.\n"
+updated_at: "2026-12-07 19:52"

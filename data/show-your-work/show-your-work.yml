@@ -1,0 +1,15 @@
+name: "show-your-work"
+description: "This Claude Code plugin shows what an agent produced, as screenshots and Playwright recordings, directly in the terminal, with before and after views to support visual QA."
+source_url: "https://github.com/iamumeransari/claude-show-your-work"
+featured: false
+category:
+  - "testing-qa"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "plugin"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThis Claude Code plugin shows what an agent produced, as screenshots and Playwright recordings, directly in the terminal, with before and after views to support visual QA.\n\n## Links\n\n- Repository: <https://github.com/iamumeransari/claude-show-your-work>\n\nLicense: MIT.\n\nListed under Testing & QA, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

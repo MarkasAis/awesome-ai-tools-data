@@ -1,0 +1,12 @@
+name: "TheChecker.AI"
+description: "TheChecker.AI estimates whether a piece of writing came from an AI model, covering more than 40 of them, and marks the suspicious paragraphs. A free demo is available."
+source_url: "https://thechecker.ai/"
+featured: false
+category:
+  - "ai-detectors"
+tags:
+  - "free-trial"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/thechecker.ai.ico"
+markdown: "## Overview\n\nTheChecker.AI estimates whether a piece of writing came from an AI model, covering more than 40 of them, and marks the suspicious paragraphs. A free demo is available.\n\n## Links\n\n- Website: <https://thechecker.ai/>\n\nListed under AI Content Detectors.\n"
+updated_at: "2026-12-07 19:52"

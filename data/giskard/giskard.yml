@@ -1,0 +1,14 @@
+name: "Giskard"
+description: "Giskard is an open-source testing framework for AI/ML models, focusing on bias, resilience, and reliability. It is used by data scientists and QA teams to evaluate models before deployment. Pricing is open source."
+source_url: "https://giskard.ai/"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/giskard.ai.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://giskard.ai/>\r\n- Repository: <https://github.com/Giskard-AI/giskard>\r\n\r\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 19:52"

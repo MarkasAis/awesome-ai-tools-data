@@ -1,0 +1,14 @@
+name: "PlayDrop"
+description: "PlayDrop makes 2D and 3D browser games from a text description, with no code or download needed. You can also publish a game made elsewhere and share any of them with a single link."
+source_url: "https://www.playdrop.ai/create"
+featured: false
+category:
+  - "games-game-dev"
+  - "app-builders"
+tags:
+  - "no-code"
+  - "free-plan"
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/playdrop.ai.ico"
+markdown: "## Overview\n\nPlayDrop makes 2D and 3D browser games from a text description, with no code or download needed. You can also publish a game made elsewhere and share any of them with a single link.\n\n## Links\n\n- Website: <https://www.playdrop.ai/create>\n\nListed under Games & Game Development, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

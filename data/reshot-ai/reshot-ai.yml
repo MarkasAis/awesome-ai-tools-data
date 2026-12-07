@@ -1,0 +1,12 @@
+name: "Reshot AI"
+description: "Reshot AI edits faces in photos, letting users adjust head pose, eye direction, expression and lighting to retouch portraits and headshots."
+source_url: "https://reshot.ai/"
+featured: false
+category:
+  - "photo-editors"
+  - "avatar-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/reshot.ai.ico"
+markdown: "## Overview\n\nReshot AI edits faces in photos, letting users adjust head pose, eye direction, expression and lighting to retouch portraits and headshots.\n\n## Links\n\n- Website: <https://reshot.ai/>\n\nListed under AI Photo Editors, Avatars & Headshots.\n"
+updated_at: "2026-12-07 19:52"

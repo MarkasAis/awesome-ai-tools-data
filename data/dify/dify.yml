@@ -1,0 +1,17 @@
+name: "Dify"
+description: "Dify is an open-source platform for developing LLM applications and AI agents. It provides a visual interface for prompt orchestration and API integration. Users can self-host or use the managed cloud service."
+source_url: "https://dify.ai/"
+featured: false
+category:
+  - "llms"
+  - "agent-builders"
+  - "app-builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/dify.ai.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://dify.ai/>\r\n- Repository: <https://github.com/langgenius/dify>\r\n\r\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 19:52"

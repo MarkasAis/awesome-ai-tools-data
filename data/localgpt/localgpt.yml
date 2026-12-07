@@ -1,0 +1,16 @@
+name: "LocalGPT"
+description: "LocalGPT answers questions about your files using GPT models running on your own computer, so nothing is sent elsewhere, with embeddings, a RAG API and a GUI option."
+source_url: "https://github.com/PromtEngineer/localGPT"
+featured: false
+category:
+  - "document-assistants"
+  - "local-ai"
+tags:
+  - "open-source"
+  - "local"
+  - "privacy-focused"
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLocalGPT answers questions about your files using GPT models running on your own computer, so nothing is sent elsewhere, with embeddings, a RAG API and a GUI option.\n\n## Links\n\n- Repository: <https://github.com/PromtEngineer/localGPT>\n\nLicense: MIT.\n\nListed under Document Assistants, Local AI.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Vast.ai"
+description: "Decentralized GPU marketplace connecting users with idle compute capacity from hosts worldwide. Suitable for cost-sensitive AI training and inference jobs. Pricing is usage-based, paid."
+source_url: "https://vast.ai/"
+featured: false
+category:
+  - "developer-tools"
+  - "llms"
+  - "gpu-cloud"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/vast.ai.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://vast.ai/>\n"
+updated_at: "2026-12-07 19:52"

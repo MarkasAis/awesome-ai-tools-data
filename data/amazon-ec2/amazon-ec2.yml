@@ -1,0 +1,13 @@
+name: "Amazon EC2"
+description: "Amazon's resizable cloud compute service, with GPU instances that teams use to train and run machine learning workloads."
+source_url: "https://aws.amazon.com/ec2"
+featured: false
+category:
+  - "gpu-cloud"
+  - "devops-cloud"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Overview\n\nAmazon's resizable cloud compute service, with GPU instances that teams use to train and run machine learning workloads.\n\n## Links\n\n- Website: <https://aws.amazon.com/ec2>\n\nListed under GPU Cloud, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

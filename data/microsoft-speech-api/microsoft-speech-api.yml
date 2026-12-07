@@ -1,0 +1,11 @@
+name: "Microsoft Speech API"
+description: "Microsoft Speech API (SAPI) is Microsoft's text-to-speech voice system, first released in 1995 with the latest version in 2012. It is bundled with Windows and provides system-level speech synthesis for Windows applications."
+source_url: "https://www.microsoft.com/"
+featured: false
+category:
+  - "text-to-speech"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/microsoft.com.ico"
+markdown: "## Overview\r\n\r\nMicrosoft Speech API (SAPI) is Microsoft's text-to-speech voice system bundled with Windows.\r\n\r\n## Technical Details\r\n\r\n- **First public release date**: 1995\r\n- **Latest stable version**: 2012\r\n- **License**: Bundled with Windows (Proprietary)\r\n- **Operating system(s)**: Microsoft Windows\r\n\r\n## Technical Voice Details\r\n\r\n- SSML support: 5.x only\r\n- SAPI version: 4.x/5.x\n"
+updated_at: "2026-12-07 19:52"

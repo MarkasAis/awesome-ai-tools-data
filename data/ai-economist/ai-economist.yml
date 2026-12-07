@@ -1,0 +1,13 @@
+name: "AI Economist"
+description: "An installable agent skill that nowcasts GDP and analyzes monetary policy for the US and Canada, using statistical baselines calibrated with machine learning and backtested out of sample."
+source_url: "https://github.com/garroshub/ai-economist-skill"
+featured: false
+category:
+  - "data-analysis"
+  - "research-tools"
+tags:
+  - "open-source"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAn installable agent skill that nowcasts GDP and analyzes monetary policy for the US and Canada, using statistical baselines calibrated with machine learning and backtested out of sample.\n\n## Links\n\n- Repository: <https://github.com/garroshub/ai-economist-skill>\n\nLicense: MIT.\n\nListed under Data Analysis & BI, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

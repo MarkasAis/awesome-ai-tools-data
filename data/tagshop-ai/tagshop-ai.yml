@@ -1,0 +1,14 @@
+name: "Tagshop AI"
+description: "Tagshop AI generates creator-style video ads for brands: enter a product URL, choose from 300+ avatars and receive an ad in minutes, in 75+ languages."
+source_url: "https://tagshop.ai/"
+featured: false
+category:
+  - "ugc-ad-videos"
+  - "ai-avatars-video"
+  - "advertising"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/tagshop.ai.ico"
+markdown: "## Overview\n\nTagshop AI generates creator-style video ads for brands: enter a product URL, choose from 300+ avatars and receive an ad in minutes, in 75+ languages.\n\n## Links\n\n- Website: <https://tagshop.ai/>\n\nListed under UGC & Ad Videos, AI Avatars & Talking Heads, Advertising.\n"
+updated_at: "2026-12-07 19:52"

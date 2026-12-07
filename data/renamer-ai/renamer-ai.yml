@@ -1,0 +1,12 @@
+name: "Renamer.ai"
+description: "Renamer.ai reads the contents of PDFs, photos and other files and renames them automatically, with a free trial available."
+source_url: "https://renamer.ai/"
+featured: false
+category:
+  - "document-assistants"
+tags:
+  - "free-trial"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/renamer.ai.ico"
+markdown: "## Overview\n\nRenamer.ai reads the contents of PDFs, photos and other files and renames them automatically, with a free trial available.\n\n## Links\n\n- Website: <https://renamer.ai/>\n\nListed under Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

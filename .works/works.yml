@@ -1,0 +1,49 @@
+company_name: "Awesome AI Tools"
+content_table: true
+item_name: Tool
+items_name: Tools
+paging_mode: paging
+copyright_year: 2026
+name: "Awesome AI Tools"
+initial_prompt: "A curated directory of AI tools: chatbots and assistants, writing, image, video, voice and music generators, coding assistants and app builders, AI agents and automation, AI for work and business, marketing and sales, education and research, and the models, APIs and infrastructure behind them."
+providers:
+  ai: openrouter
+  search: tavily
+  pipeline: agent-pipeline
+  contentExtractor: local-content-extractor
+website_repo: "ever-works/awesome-ai-tools-website"
+company_website: "https://ai-tools.ever.works"
+settings:
+  categories_enabled: true
+  companies_enabled: true
+  tags_enabled: true
+  collections_enabled: true
+  surveys_enabled: true
+  import_enabled: false
+  export_enabled: false
+  import_max_rows: 500
+  homepage:
+    hero_enabled: true
+    hero_badge_text: "AI Tools Directory"
+    hero_title: "Find the Right"
+    hero_title_gradient: "AI Tool"
+    hero_description: "11,143 AI tools in 170 categories, from chatbots, writing and image generators to coding assistants, agents, AI for work and the models and infrastructure behind them."
+    search_enabled: true
+    default_view: grid
+logo:
+  logo_image: https://raw.githubusercontent.com/ever-works/awesome-ai-tools-data/master/pages/logo-light.png
+  logo_image_dark: https://raw.githubusercontent.com/ever-works/awesome-ai-tools-data/master/pages/logo-dark.png
+pagination:
+  type: standard
+  itemsPerPage: 24
+custom_menu:
+  header: []
+  footer: []
+metadata:
+  last_request_data:
+    website_repository_creation_method: create-using-template
+    name: "Awesome AI Tools"
+    prompt: "A curated directory of AI tools: chatbots and assistants, writing, image, video, voice and music generators, coding assistants and app builders, AI agents and automation, AI for work and business, marketing and sales, education and research, and the models, APIs and infrastructure behind them."
+version: 0.1.0
+activity_sync:
+  mode: pull

@@ -1,0 +1,12 @@
+name: "Lightning AI"
+description: "Lightning AI is a cloud platform for developers, offering on-demand GPUs, clusters and AI coding agents to train and serve custom models."
+source_url: "https://lightning.ai/"
+featured: false
+category:
+  - "gpu-cloud"
+  - "ml-platforms"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/lightning.ai.ico"
+markdown: "## Overview\n\nLightning AI is a cloud platform for developers, offering on-demand GPUs, clusters and AI coding agents to train and serve custom models.\n\n## Links\n\n- Website: <https://lightning.ai/>\n\nListed under GPU Cloud, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

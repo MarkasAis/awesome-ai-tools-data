@@ -1,0 +1,13 @@
+name: "Reclaim AI"
+description: "Reclaim is an AI calendar that auto-schedules tasks, habits, meetings and breaks for teams, working with Google Calendar and Outlook Calendar."
+source_url: "https://reclaim.ai/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "productivity-tools"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/reclaim.ai.ico"
+markdown: "## Overview\n\nReclaim is an AI calendar that auto-schedules tasks, habits, meetings and breaks for teams, working with Google Calendar and Outlook Calendar.\n\n## Links\n\n- Website: <https://reclaim.ai/>\n\nListed under Calendar & Scheduling, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

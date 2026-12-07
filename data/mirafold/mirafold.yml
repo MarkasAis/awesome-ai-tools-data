@@ -1,0 +1,13 @@
+name: "Mirafold"
+description: "Mirafold is a browser front end for the Gemini CLI, Codex and Claude Code terminals: the agent draws live charts, diffs and checklists as it works, and one view covers every session, with encrypted phone pairing."
+source_url: "https://github.com/mirafold/mirafold"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMirafold is a browser front end for the Gemini CLI, Codex and Claude Code terminals: the agent draws live charts, diffs and checklists as it works, and one view covers every session, with encrypted phone pairing.\n\n## Links\n\n- Repository: <https://github.com/mirafold/mirafold>\n\nLicense: MIT.\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

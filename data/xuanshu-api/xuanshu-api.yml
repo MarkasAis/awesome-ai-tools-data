@@ -1,0 +1,14 @@
+name: "XuanShu API"
+description: "A Chinese-language gateway that connects Claude Code, Codex and Gemini CLI to one API entry point, with live model and price views and usage-based or monthly billing."
+source_url: "https://www.xuanshuapi.com/"
+featured: false
+category:
+  - "llm-gateways"
+  - "model-apis-hosting"
+tags:
+  - "api"
+  - "cli"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/xuanshuapi.com.ico"
+markdown: "## Overview\n\nA Chinese-language gateway that connects Claude Code, Codex and Gemini CLI to one API entry point, with live model and price views and usage-based or monthly billing.\n\n## Links\n\n- Website: <https://www.xuanshuapi.com/>\n\nListed under LLM Gateways & Routers, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

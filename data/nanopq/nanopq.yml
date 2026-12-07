@@ -1,0 +1,12 @@
+name: "nanopq"
+description: "nanopq is a lightweight product quantization library for efficient vector compression and similarity search, which is an important feature for vector databases that need to store and query large-scale vector data efficiently."
+source_url: "https://github.com/matsui528/nanopq"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# nanopq\r\n\r\n[Source Code](https://github.com/matsui528/nanopq)\r\n\r\n## Description\r\nnanopq is a lightweight library providing a pure Python implementation of Product Quantization (PQ) and Optimized Product Quantization (OPQ) for efficient vector compression and similarity search. It is designed for use cases that require handling large-scale vector data, such as vector databases and nearest neighbor search, and does not depend on any third-party libraries.\r\n\r\n## Features\r\n- Pure Python implementation (no third-party dependencies)\r\n- Implements both Product Quantization (PQ) and Optimized Product Quantization (OPQ)\r\n- Suitable for nearest neighbor search\r\n- Efficient vector compression for large-scale data\r\n- Compatible with Python 3.5+ on Linux\r\n- Easy installation via pip\r\n\r\n## Pricing\r\n- Open source and free to use (MIT License)\r\n\r\n## Tags\r\nopen-source, quantization, vector-compression, similarity-search\n"
+updated_at: "2026-12-07 19:52"

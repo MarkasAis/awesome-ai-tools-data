@@ -1,0 +1,11 @@
+name: "ruvector-graph"
+description: "ruvector-graph is a Rust crate for graph-enhanced vector search, combining graph and vector queries for knowledge-graph RAG with Cypher support and HNSW vector indexes for multi-hop retrieval."
+source_url: "https://crates.io/crates/ruvector-graph"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nHypergraph storage with Cypher query language inside RuVector.\r\n\r\n## Features\r\n- Neo4j-style Cypher queries with GNN scoring\r\n- Hyperedge relationships\r\n- Vector embeddings per node/edge\r\n\r\n## Use Cases\r\n- Knowledge graphs\r\n- KG-RAG\r\n- Product recommendations\r\n\r\n## Comparisons\r\nVs pure vector: Hypergraph relationships.\r\n\r\n## Pricing\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

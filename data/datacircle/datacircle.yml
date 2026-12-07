@@ -1,0 +1,12 @@
+name: "Datacircle"
+description: "Datacircle benchmarks go-to-market APIs across more than a thousand providers and publishes accuracy, speed and pricing comparisons, with a keyless MCP server for agents."
+source_url: "https://datacircle.dev/"
+featured: false
+category:
+  - "lead-generation"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/datacircle.dev.ico"
+markdown: "## Overview\n\nDatacircle benchmarks go-to-market APIs across more than a thousand providers and publishes accuracy, speed and pricing comparisons, with a keyless MCP server for agents.\n\n## Links\n\n- Website: <https://datacircle.dev/>\n\nListed under Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

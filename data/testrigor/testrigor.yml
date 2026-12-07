@@ -1,0 +1,13 @@
+name: "testRigor"
+description: "testRigor allows users to write automated tests in plain English using generative AI. It supports web, mobile, and desktop testing with self-healing and minimal maintenance for QA teams."
+source_url: "https://testrigor.com/"
+featured: false
+category:
+  - "testing-qa"
+  - "no-code-low-code"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/testrigor.com.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://testrigor.com/>\n"
+updated_at: "2026-12-07 19:52"

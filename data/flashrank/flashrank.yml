@@ -1,0 +1,12 @@
+name: "FlashRank"
+description: "Ultra-lite and super-fast Python reranking library based on SoTA cross-encoders and LLMs, running on CPU with the tiniest reranking model in the world at ~4MB with no PyTorch dependency."
+source_url: "https://github.com/PrithivirajDamodaran/FlashRank"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nFlashRank is an ultra-lite and super-fast Python library to add re-ranking to your existing search & retrieval pipelines. It is based on SoTA LLMs and cross-encoders, created by Prithiviraj Damodaran.\r\n\r\n## Key Features\r\n\r\n### Lightweight Design\r\n\r\n- No Torch or Transformers needed\r\n- Runs on CPU\r\n- Boasts the tiniest reranking model in the world, ~4MB\r\n- ONNX-optimized for very fast performance on CPU\r\n\r\n### Model Support\r\n\r\nSupports SoTA Listwise and Pairwise reranking:\r\n- Cross-encoder based pairwise/pointwise rerankers (Max tokens = 512)\r\n- LLM-based listwise rerankers (Max tokens = 8192)\r\n\r\n## Performance Benefits\r\n\r\n- Designed as a very lightweight and fast reranking library\r\n- Leverages smaller, optimized transformer models (often distilled or pruned versions)\r\n- Lowest $ per invocation for serverless deployments\r\n- Shorter cold start times and quicker re-deployments\r\n- Smaller package size reduces Lambda/serverless costs\r\n\r\n## Integration\r\n\r\nFlashRank integrates with various frameworks including:\r\n- LangChain\r\n- The rerankers library\r\n- Custom search pipelines\r\n\r\n## Use Cases\r\n\r\n- Improving search relevance in RAG systems\r\n- Re-ranking retrieval results\r\n- Production deployments where cost and latency matter\r\n- Serverless and edge computing environments\r\n\r\n## Pricing\r\n\r\nFree and open-source, available on GitHub and PyPI.\n"
+updated_at: "2026-12-07 19:52"

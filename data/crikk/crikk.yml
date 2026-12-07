@@ -1,0 +1,14 @@
+name: "Crikk"
+description: "Crikk reads aloud your text, books, PDFs and photos using 910+ AI voices covering 80 languages, in the browser, on iPhone or Android, or through an API and MCP server."
+source_url: "https://crikk.com/"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "api"
+  - "mobile-app"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/crikk.com.ico"
+markdown: "## Overview\n\nCrikk reads aloud your text, books, PDFs and photos using 910+ AI voices covering 80 languages, in the browser, on iPhone or Android, or through an API and MCP server.\n\n## Links\n\n- Website: <https://crikk.com/>\n\nListed under Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

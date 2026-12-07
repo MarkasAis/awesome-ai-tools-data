@@ -1,0 +1,13 @@
+name: "FLUX.1 on Replicate"
+description: "Run the FLUX family of image models through Replicate's API for generation and editing, including fine-tuning on your own data and Fill, Depth and Canny tools."
+source_url: "https://replicate.com/collections/flux"
+featured: false
+category:
+  - "image-generators"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/replicate.com.ico"
+markdown: "## Overview\n\nRun the FLUX family of image models through Replicate's API for generation and editing, including fine-tuning on your own data and Fill, Depth and Canny tools.\n\n## Links\n\n- Website: <https://replicate.com/collections/flux>\n\nListed under AI Image Generators, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

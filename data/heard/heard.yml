@@ -1,0 +1,16 @@
+name: "Heard"
+description: "Heard makes Parrot, a Mac voice layer that narrates the work of Claude Code and Codex aloud and accepts spoken replies, with an open-source engine and local voices."
+source_url: "https://heardlabs.ai/parrot"
+featured: false
+category:
+  - "voice-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "local"
+  - "free-trial"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/heardlabs.ai.ico"
+markdown: "## Overview\n\nHeard makes Parrot, a Mac voice layer that narrates the work of Claude Code and Codex aloud and accepts spoken replies, with an open-source engine and local voices.\n\n## Links\n\n- Website: <https://heardlabs.ai/parrot>\n\nListed under Voice Assistants & Voice Agents, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

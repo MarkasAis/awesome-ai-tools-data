@@ -1,0 +1,14 @@
+name: "AutoCut"
+description: "AutoCut is an AI add-on for DaVinci Resolve and Premiere Pro that cuts silences and inserts captions, B-roll and zooms right on the timeline."
+source_url: "https://autocut.com/"
+featured: false
+category:
+  - "video-editors"
+  - "captions-subtitles"
+  - "podcast-tools"
+tags:
+  - "plugin"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/autocut.com.ico"
+markdown: "## Overview\n\nAutoCut is an AI add-on for DaVinci Resolve and Premiere Pro that cuts silences and inserts captions, B-roll and zooms right on the timeline.\n\n## Links\n\n- Website: <https://autocut.com/>\n\nListed under AI Video Editors, Captions & Subtitles, Podcast Tools.\n"
+updated_at: "2026-12-07 19:52"

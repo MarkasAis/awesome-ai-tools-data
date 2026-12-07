@@ -1,0 +1,14 @@
+name: "ScrapeGraphAI"
+description: "ScrapeGraphAI offers a scraping API that returns structured data from any site, using language models and graph pipelines, with no proxies or selectors to look after."
+source_url: "https://scrapegraphai.com/"
+featured: false
+category:
+  - "web-scraping"
+  - "data-analysis"
+tags:
+  - "api"
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/scrapegraphai.com.ico"
+markdown: "## Overview\n\nScrapeGraphAI offers a scraping API that returns structured data from any site, using language models and graph pipelines, with no proxies or selectors to look after.\n\n## Links\n\n- Website: <https://scrapegraphai.com/>\n\nListed under Web Scraping & Data Extraction, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

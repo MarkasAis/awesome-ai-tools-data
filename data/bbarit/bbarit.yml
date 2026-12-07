@@ -1,0 +1,15 @@
+name: "BBARIT"
+description: "BBARIT is a free desktop IDE and terminal written in Rust with a built-in coding agent, multi-agent panes, Office file editing and support for local Ollama models."
+source_url: "https://github.com/bbarit/terminal"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "desktop-app"
+  - "free-plan"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nBBARIT is a free desktop IDE and terminal written in Rust with a built-in coding agent, multi-agent panes, Office file editing and support for local Ollama models.\n\n## Links\n\n- Repository: <https://github.com/bbarit/terminal>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

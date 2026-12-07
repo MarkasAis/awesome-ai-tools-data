@@ -1,0 +1,13 @@
+name: "Hotdog"
+description: "Coding agent that runs straight from source on bun, no install"
+source_url: "https://github.com/devoidfury/hotdog"
+featured: false
+category:
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "local"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nHotdog is a coding agent that runs straight from source on bun, with no install step, fully auditable source, and an extension system.\r\n\r\n## Features\r\n\r\n- Source-direct execution\r\n- Bun runtime\r\n- No install step required\r\n- Fully auditable source code\r\n- Extension system\r\n\r\n## Deployment\r\n\r\n- Runs locally\r\n\r\n## License\r\n\r\nMIT License\n"
+updated_at: "2026-12-07 19:52"

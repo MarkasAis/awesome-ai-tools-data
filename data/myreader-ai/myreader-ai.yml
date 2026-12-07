@@ -1,0 +1,14 @@
+name: "Myreader AI"
+description: "Myreader lets you upload textbooks, papers and documents, then ask questions across them and get answers pointing to the source page, plus summaries and read-aloud."
+source_url: "https://myreader.ai/"
+featured: false
+category:
+  - "document-assistants"
+  - "pdf-tools"
+  - "research-tools"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/myreader.ai.ico"
+markdown: "## Overview\n\nMyreader lets you upload textbooks, papers and documents, then ask questions across them and get answers pointing to the source page, plus summaries and read-aloud.\n\n## Links\n\n- Website: <https://myreader.ai/>\n\nListed under Document Assistants, PDF Tools, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

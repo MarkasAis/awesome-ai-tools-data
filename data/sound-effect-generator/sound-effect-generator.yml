@@ -1,0 +1,12 @@
+name: "Sound Effect Generator"
+description: "Sound Effect Generator makes audio effects from a text prompt or a video clip, lets you tweak them in an in-browser editor, and converts files between MP3, WAV and FLAC."
+source_url: "https://soundeffectgenerator.org/"
+featured: false
+category:
+  - "audio-editing"
+  - "games-game-dev"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/soundeffectgenerator.org.ico"
+markdown: "## Overview\n\nSound Effect Generator makes audio effects from a text prompt or a video clip, lets you tweak them in an in-browser editor, and converts files between MP3, WAV and FLAC.\n\n## Links\n\n- Website: <https://soundeffectgenerator.org/>\n\nListed under Audio Editing & Enhancement, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

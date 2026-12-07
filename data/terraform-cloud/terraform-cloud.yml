@@ -1,0 +1,11 @@
+name: "Terraform Cloud"
+description: "Terraform Cloud is HashiCorp's infrastructure-as-code platform for managing cloud resources, with AI-generated suggestions for writing policies."
+source_url: "https://hashicorp.com/products/terraform"
+featured: false
+category:
+  - "devops-cloud"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/hashicorp.com.ico"
+markdown: "## Overview\n\nTerraform Cloud is HashiCorp's infrastructure-as-code platform for managing cloud resources, with AI-generated suggestions for writing policies.\n\n## Links\n\n- Website: <https://hashicorp.com/products/terraform>\n\nListed under DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

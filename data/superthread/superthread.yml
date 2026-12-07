@@ -1,0 +1,13 @@
+name: "Superthread"
+description: "Superthread combines project management, shared docs and meeting transcription from a European team, with the service hosted in London."
+source_url: "https://superthread.com/"
+featured: false
+category:
+  - "project-management"
+  - "team-collaboration"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/superthread.com.ico"
+markdown: "## Overview\n\nSuperthread combines project management, shared docs and meeting transcription from a European team, with the service hosted in London.\n\n## Links\n\n- Website: <https://superthread.com/>\n\nListed under Project Management, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

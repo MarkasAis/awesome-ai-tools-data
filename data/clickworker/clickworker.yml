@@ -1,0 +1,11 @@
+name: "Clickworker"
+description: "Clickworker is a crowdsourcing marketplace where businesses order data services such as surveys, store checks, tagging and list building from a global workforce."
+source_url: "https://clickworker.com/"
+featured: false
+category:
+  - "data-analysis"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/clickworker.com.ico"
+markdown: "## Overview\n\nClickworker is a crowdsourcing marketplace where businesses order data services such as surveys, store checks, tagging and list building from a global workforce.\n\n## Links\n\n- Website: <https://clickworker.com/>\n\nListed under Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

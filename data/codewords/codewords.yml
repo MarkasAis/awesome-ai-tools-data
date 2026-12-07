@@ -1,0 +1,13 @@
+name: "CodeWords"
+description: "Tell CodeWords which chore you keep repeating and its assistant Cody builds the automation, connects your apps and runs it on a timer or trigger, no code involved."
+source_url: "https://codewords.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/codewords.ai.ico"
+markdown: "## Overview\n\nTell CodeWords which chore you keep repeating and its assistant Cody builds the automation, connects your apps and runs it on a timer or trigger, no code involved.\n\n## Links\n\n- Website: <https://codewords.ai/>\n\nListed under Workflow Automation, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

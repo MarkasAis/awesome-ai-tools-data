@@ -1,0 +1,14 @@
+name: "BrainSoup"
+description: "BrainSoup is a desktop client for building a team of custom AI agents that use several LLMs, your own data and tools, with an emphasis on privacy."
+source_url: "https://www.nurgo-software.com/products/brainsoup"
+featured: false
+category:
+  - "agent-builders"
+  - "productivity-tools"
+tags:
+  - "desktop-app"
+  - "privacy-focused"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/nurgo-software.com.ico"
+markdown: "## Overview\n\nBrainSoup is a desktop client for building a team of custom AI agents that use several LLMs, your own data and tools, with an emphasis on privacy.\n\n## Links\n\n- Website: <https://www.nurgo-software.com/products/brainsoup>\n\nListed under Agent Builders & Frameworks, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

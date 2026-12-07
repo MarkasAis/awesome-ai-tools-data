@@ -1,0 +1,14 @@
+name: "GPTutor"
+description: "GPTutor is a VS Code extension that uses LLMs to explain code in more than 120 languages, helping developers understand unfamiliar code as they work."
+source_url: "https://gptutor.tools/"
+featured: false
+category:
+  - "code-assistants"
+  - "learning-assistants"
+tags:
+  - "plugin"
+  - "multilingual"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/gptutor.tools.ico"
+markdown: "## Overview\n\nGPTutor is a VS Code extension that uses LLMs to explain code in more than 120 languages, helping developers understand unfamiliar code as they work.\n\n## Links\n\n- Website: <https://gptutor.tools/>\n\nListed under Code Assistants, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

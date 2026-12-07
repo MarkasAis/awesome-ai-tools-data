@@ -1,0 +1,13 @@
+name: "Open LLM Leaderboard"
+description: "This Hugging Face Space hosts an interactive leaderboard ranking open source language models on tests like IFEval, BBH, MATH, GPQA and MMLU-Pro, so you can filter and compare results."
+source_url: "https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard"
+featured: false
+category:
+  - "llmops-observability"
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nThis Hugging Face Space hosts an interactive leaderboard ranking open source language models on tests like IFEval, BBH, MATH, GPQA and MMLU-Pro, so you can filter and compare results.\n\n## Links\n\n- Website: <https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard>\n\nListed under LLM Ops & Evaluation, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

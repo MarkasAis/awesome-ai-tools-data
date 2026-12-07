@@ -1,0 +1,16 @@
+name: "Soca AI"
+description: "Soca AI is for enterprises that want full data privacy: build agents and automate workflows on-premise, in a private cloud or on air-gapped systems."
+source_url: "https://soca.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "voice-assistants"
+  - "customer-support"
+tags:
+  - "enterprise"
+  - "self-hosted"
+  - "privacy-focused"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/soca.ai.ico"
+markdown: "## Overview\n\nSoca AI is for enterprises that want full data privacy: build agents and automate workflows on-premise, in a private cloud or on air-gapped systems.\n\n## Links\n\n- Website: <https://soca.ai/>\n\nListed under Agent Builders & Frameworks, Voice Assistants & Voice Agents, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

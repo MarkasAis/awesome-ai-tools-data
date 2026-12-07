@@ -1,0 +1,13 @@
+name: "harness-starter-kit"
+description: "harness-starter-kit is a prompt-first starter kit that turns instructions you give coding agents again and again into lasting repo rules, stores of knowledge, loops for feedback and checks for drift."
+source_url: "https://github.com/harnessworks/harness-starter-kit"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nharness-starter-kit is a prompt-first starter kit that turns instructions you give coding agents again and again into lasting repo rules, stores of knowledge, loops for feedback and checks for drift.\n\n## Links\n\n- Repository: <https://github.com/harnessworks/harness-starter-kit>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

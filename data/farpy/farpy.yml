@@ -1,0 +1,12 @@
+name: "Farpy"
+description: "Farpy renders Blender and Octane files on distributed GPUs, fixing the price before the job starts and charging only when a verified result is delivered."
+source_url: "https://farpy.com/"
+featured: false
+category:
+  - "3d-generators"
+  - "gpu-cloud"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/farpy.com.ico"
+markdown: "## Overview\n\nFarpy renders Blender and Octane files on distributed GPUs, fixing the price before the job starts and charging only when a verified result is delivered.\n\n## Links\n\n- Website: <https://farpy.com/>\n\nListed under 3D Model Generators, GPU Cloud.\n"
+updated_at: "2026-12-07 19:52"

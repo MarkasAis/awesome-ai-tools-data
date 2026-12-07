@@ -1,0 +1,14 @@
+name: "Codex"
+description: "Codex is OpenAI's lightweight coding agent that you run from the terminal, released under the Apache-2.0 license."
+source_url: "https://github.com/openai/codex"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCodex is OpenAI's lightweight coding agent that you run from the terminal, released under the Apache-2.0 license.\n\n## Links\n\n- Repository: <https://github.com/openai/codex>\n\nLicense: Apache-2.0.\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

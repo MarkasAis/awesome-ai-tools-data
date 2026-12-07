@@ -1,0 +1,15 @@
+name: "Understand Anything"
+description: "Understand Anything is an MIT-licensed tool that maps a codebase into a graph of knowledge you can browse and query, and it works with coding agents such as Claude Code, Cursor, Codex, Copilot and Gemini CLI."
+source_url: "https://github.com/Egonex-AI/Understand-Anything"
+featured: false
+category:
+  - "code-assistants"
+  - "knowledge-management"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nUnderstand Anything is an MIT-licensed tool that maps a codebase into a graph of knowledge you can browse and query, and it works with coding agents such as Claude Code, Cursor, Codex, Copilot and Gemini CLI.\n\n## Links\n\n- Repository: <https://github.com/Egonex-AI/Understand-Anything>\n\nLicense: MIT.\n\nListed under Code Assistants, Knowledge Bases, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

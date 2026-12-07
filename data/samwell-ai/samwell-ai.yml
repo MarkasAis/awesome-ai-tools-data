@@ -1,0 +1,13 @@
+name: "Samwell AI"
+description: "Samwell AI writes academic essays with citations, and its free essay writer covers many types of papers."
+source_url: "https://samwell.ai/"
+featured: false
+category:
+  - "academic-writing"
+  - "research-tools"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/samwell.ai.ico"
+markdown: "## Overview\n\nSamwell AI writes academic essays with citations, and its free essay writer covers many types of papers.\n\n## Links\n\n- Website: <https://samwell.ai/>\n\nListed under Essay & Academic Writing, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

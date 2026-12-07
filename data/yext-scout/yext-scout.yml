@@ -1,0 +1,13 @@
+name: "Yext Scout"
+description: "Yext Scout is a local AI visibility tracking platform that monitors brand appearance in AI search engines by business location, with competitor tracking, sentiment analysis and citation tracking."
+source_url: "https://www.yext.com/"
+featured: false
+category:
+  - "ai-search-visibility"
+tags:
+  - "enterprise"
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/yext.com.ico"
+markdown: "## Overview\r\n\r\nYext Scout is an AI visibility platform designed for enterprises with multiple locations. Unlike national-level AI visibility trackers, Scout breaks down AI brand monitoring by individual location, showing how each branch appears in AI search results.\r\n\r\n## Features\r\n\r\n- AI visibility by individual brand location\r\n- Map showing visibility per location based on engine data from ChatGPT, Gemini, Claude, and Perplexity\r\n- Tracks performance against 20 closest competitors per scan based on location and trends\r\n- Sentiment analysis, identifies recurring themes in AI outputs related to your brand\r\n- Citation tracking, shows which sources AI answers use\r\n- Agents that perform actions across Yext's marketing tools (requires the full Yext platform)\r\n- Connects to a broader suite of brand visibility tools\r\n\r\n## Pricing\r\n\r\n- By request\r\n- Third-party pricing info suggests at least $199/month\r\n- Designed for enterprises with hundreds to thousands of locations\n"
+updated_at: "2026-12-07 19:52"

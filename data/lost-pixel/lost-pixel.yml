@@ -1,0 +1,13 @@
+name: "Lost Pixel"
+description: "Holistic visual regression testing for Storybook, Ladle, Histoire stories and web applications. Unlimited team members, totally free for open-source projects, with 7,000 snapshots per month."
+source_url: "https://lost-pixel.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "free-plan"
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/lost-pixel.com.ico"
+markdown: "## Overview\r\n\r\nLost Pixel provides holistic visual regression testing for Storybook, Ladle, Histoire stories, and web applications.\r\n\r\n## Features\r\n\r\n- Visual regression testing for Storybook\r\n- Visual regression testing for Ladle\r\n- Visual regression testing for Histoire\r\n- Visual regression testing for web applications\r\n- Unlimited team members\r\n- Totally free for open-source projects\r\n- 7,000 snapshots per month\r\n\r\n## Pricing\r\n\r\nFree for open-source projects.\n"
+updated_at: "2026-12-07 19:52"

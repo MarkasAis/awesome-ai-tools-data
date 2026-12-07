@@ -1,0 +1,13 @@
+name: "PollyReach"
+description: "PollyReach assigns each AI agent a dedicated phone number so it can place and answer real calls for lead qualification, support and appointment booking."
+source_url: "https://pollyreach.ai/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+  - "calendar-scheduling"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/pollyreach.ai.ico"
+markdown: "## Overview\n\nPollyReach assigns each AI agent a dedicated phone number so it can place and answer real calls for lead qualification, support and appointment booking.\n\n## Links\n\n- Website: <https://pollyreach.ai/>\n\nListed under Voice Assistants & Voice Agents, Customer Support, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

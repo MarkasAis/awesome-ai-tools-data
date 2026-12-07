@@ -1,0 +1,12 @@
+name: "LifeShack"
+description: "Openbar is an open-source Mac app that shows coding agent sessions from Claude Code, Codex and others in the notch, letting you review diffs, approve tool use, answer questions and reply."
+source_url: "https://lifeshack.com/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/lifeshack.com.ico"
+markdown: "## Overview\n\nOpenbar is an open-source Mac app that shows coding agent sessions from Claude Code, Codex and others in the notch, letting you review diffs, approve tool use, answer questions and reply.\n\n## Links\n\n- Website: <https://lifeshack.com/>\n\nListed under Job Search, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

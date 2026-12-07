@@ -1,0 +1,14 @@
+name: "Guidde"
+description: "Guidde records a software workflow and produces a stepwise video guide with an AI narrator, helping staff and customers pick up tools faster and raise fewer support tickets."
+source_url: "https://guidde.com/"
+featured: false
+category:
+  - "video-generators"
+  - "knowledge-management"
+  - "screen-recording"
+tags:
+  - "browser-extension"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/guidde.com.ico"
+markdown: "## Overview\n\nGuidde records a software workflow and produces a stepwise video guide with an AI narrator, helping staff and customers pick up tools faster and raise fewer support tickets.\n\n## Links\n\n- Website: <https://guidde.com/>\n\nListed under AI Video Generators, Knowledge Bases, Screen & Video Recording.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "waifu2x"
+description: "An image upscaler built for anime-style art that uses neural networks to enlarge pictures and reduce noise."
+source_url: "https://www.waifu2x.net/"
+featured: false
+category:
+  - "image-enhancers"
+  - "anime-comics"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/waifu2x.net.ico"
+markdown: "## Overview\n\nAn image upscaler built for anime-style art that uses neural networks to enlarge pictures and reduce noise.\n\n## Links\n\n- Website: <https://www.waifu2x.net/>\n\nListed under Image Upscalers & Enhancers, Anime & Comics.\n"
+updated_at: "2026-12-07 19:52"

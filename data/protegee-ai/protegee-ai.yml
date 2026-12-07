@@ -1,0 +1,13 @@
+name: "Protegee AI"
+description: "Protegee AI lets AI voice agents take card payments securely, with a simple API that developers add to their calling and support agents."
+source_url: "https://protegee.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "voice-assistants"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/protegee.ai.ico"
+markdown: "## Overview\n\nProtegee AI lets AI voice agents take card payments securely, with a simple API that developers add to their calling and support agents.\n\n## Links\n\n- Website: <https://protegee.ai/>\n\nListed under Agent Infrastructure, Voice Assistants & Voice Agents.\n"
+updated_at: "2026-12-07 19:52"

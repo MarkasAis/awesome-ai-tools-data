@@ -1,0 +1,17 @@
+name: "EKHOS AI"
+description: "EKHOS AI is a Windows application for converting audio and video to text without going online, in 98 languages with no cloud upload, plus live recording and a proofreading editor. A free plan is available."
+source_url: "https://ekhos.ai/"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+tags:
+  - "desktop-app"
+  - "local"
+  - "privacy-focused"
+  - "multilingual"
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/ekhos.ai.ico"
+markdown: "## Overview\n\nEKHOS AI is a Windows application for converting audio and video to text without going online, in 98 languages with no cloud upload, plus live recording and a proofreading editor. A free plan is available.\n\n## Links\n\n- Website: <https://ekhos.ai/>\n\nListed under Transcription, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

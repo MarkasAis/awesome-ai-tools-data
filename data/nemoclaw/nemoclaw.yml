@@ -1,0 +1,13 @@
+name: "NemoClaw"
+description: "NemoClaw from NVIDIA runs agents such as OpenClaw, Hermes and LangChain Deep Agents with added security inside OpenShell, and supplies managed inference."
+source_url: "https://github.com/NVIDIA/NemoClaw"
+featured: false
+category:
+  - "ai-security"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nNemoClaw from NVIDIA runs agents such as OpenClaw, Hermes and LangChain Deep Agents with added security inside OpenShell, and supplies managed inference.\n\n## Links\n\n- Repository: <https://github.com/NVIDIA/NemoClaw>\n\nLicense: Apache-2.0.\n\nListed under AI Security, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

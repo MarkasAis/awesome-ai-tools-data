@@ -1,0 +1,12 @@
+name: "KServe"
+description: "A Kubernetes-native serverless inference platform for deploying and managing ML and LLM models at scale. Provides model serving, autoscaling, and gateway-style API access for inference workloads."
+source_url: "https://kserve.github.io/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/kserve.github.io.ico"
+markdown: "## Overview\r\n\r\nKServe is a Kubernetes-native serverless inference platform for deploying and managing ML and LLM models at scale. It provides model serving, autoscaling, and gateway-style API access for inference workloads, built on Knative and Kubernetes.\r\n\r\n## Features\r\n\r\n- Kubernetes-native model serving\r\n- Serverless inference with autoscaling\r\n- Multi-framework support (TensorFlow, PyTorch, XGBoost, etc.)\r\n- Canary rollouts and traffic splitting\r\n- Gateway-style API for inference\r\n- Open-source CNCF project\r\n\r\n## Pricing\r\n\r\nFree and open-source under the Apache 2.0 license. Self-hosted on Kubernetes; infrastructure costs borne by the operator.\r\n\r\n## Deployment\r\n\r\nSelf-hosted (Kubernetes)\n"
+updated_at: "2026-12-07 19:52"

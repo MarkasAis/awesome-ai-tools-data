@@ -1,0 +1,14 @@
+name: "AnyToSpeech"
+description: "AnyToSpeech generates natural speech from text in many formats and also transcribes, translates and analyzes voice, with a free way to try it."
+source_url: "https://anytospeech.com/"
+featured: false
+category:
+  - "text-to-speech"
+  - "transcription"
+  - "translation"
+tags:
+  - "free-trial"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/anytospeech.com.ico"
+markdown: "## Overview\n\nAnyToSpeech generates natural speech from text in many formats and also transcribes, translates and analyzes voice, with a free way to try it.\n\n## Links\n\n- Website: <https://anytospeech.com/>\n\nListed under Text to Speech, Transcription, Translation.\n"
+updated_at: "2026-12-07 19:52"

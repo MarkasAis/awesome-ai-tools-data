@@ -1,0 +1,11 @@
+name: "Le Chat"
+description: "LocalAI serves open-source models locally, covering text chat, image generation, speech and video, with team features for chats, files and documents, and an assistant that can write and execute code."
+source_url: "https://chat.mistral.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/chat.mistral.ai.ico"
+markdown: "## Overview\n\nLocalAI serves open-source models locally, covering text chat, image generation, speech and video, with team features for chats, files and documents, and an assistant that can write and execute code.\n\n## Links\n\n- Website: <https://chat.mistral.ai/>\n\nListed under AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

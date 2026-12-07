@@ -1,0 +1,13 @@
+name: "IP Geolocation API - Abstract"
+description: "IP Geolocation API from Abstract - Allows 1,000 free requests."
+source_url: "https://www.abstractapi.com/api/ip-geolocation-api"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/abstractapi.com.ico"
+markdown: "## Overview\r\n\r\nIP Geolocation API from Abstract provides IP geolocation data.\r\n\r\n## Features\r\n\r\n- IP geolocation API\r\n- 1,000 free requests\r\n\r\n## Pricing\r\n\r\nAllows 1,000 free requests.\n"
+updated_at: "2026-12-07 19:52"

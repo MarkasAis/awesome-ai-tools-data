@@ -1,0 +1,14 @@
+name: "World ID"
+description: "Digital identity protocol providing proof of personhood and anonymous verification. Helps establish trust for AI agent operators and users."
+source_url: "https://world.org/"
+featured: false
+category:
+  - "ai-detectors"
+  - "agent-infrastructure"
+tags:
+  - "free-plan"
+  - "api"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/world.org.ico"
+markdown: "## Pricing\r\n\r\nFree.\r\n\r\n## Links\r\n\r\n- Website: <https://worldcoin.org/>\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "SmolLM2"
+description: "A family of compact, state-of-the-art small language models from Hugging Face available in 135M, 360M, and 1.7B parameters, overtrained on 11 trillion tokens for exceptional on-device AI performance."
+source_url: "https://huggingface.co/HuggingFaceTB"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "local"
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nSmolLM2 is a family of compact language models available in three sizes: 135M, 360M, and 1.7B parameters. Developed by Hugging Face, these models are designed to be lightweight enough to run on-device while delivering state-of-the-art performance for their size class.\r\n\r\n## Architecture\r\n\r\nSmolLM2 uses a transformer-based architecture and was overtrained on massive amounts of data using a multi-stage training process:\r\n- **1.7B model**: Trained on 11 trillion tokens\r\n- **360M model**: Trained on 4 trillion tokens\r\n- **135M model**: Trained on 2 trillion tokens\r\n\r\nThe training combines web text with specialized math, code, and instruction-following datasets, including FineWeb-Edu, DCLM, The Stack, and new mathematics and coding datasets.\r\n\r\n## Benchmark Performance\r\n\r\n### HellaSwag\r\n- SmolLM2-1.7B: **68.7%**\r\n\r\n### General Performance\r\n- Outperforms Meta's Llama-1B across multiple benchmarks\r\n- Outperforms Qwen2.5-1.5B and Llama3.2-1B\r\n- Significant improvements over SmolLM1-1.7B in instruction following, knowledge, reasoning, and mathematics\r\n\r\n## Capabilities\r\n\r\n- Text rewriting\r\n- Summarization\r\n- Function calling (instruct models)\r\n- Code generation\r\n- Mathematical reasoning\r\n- On-device inference\r\n\r\n## Training Data\r\n\r\nTrained on 11 trillion tokens using:\r\n- FineWeb-Edu\r\n- DCLM\r\n- The Stack\r\n- New mathematics datasets\r\n- New coding datasets\r\n- Instruction-following datasets from Argilla (Synth-APIGen-v0.1)\r\n\r\n## Deployment Options\r\n\r\n- Runs efficiently on consumer devices including laptops and mobile phones\r\n- Available through Hugging Face Hub\r\n- Supports standard transformer inference frameworks\r\n- Optimized for edge deployment scenarios\r\n\r\n## Licensing\r\n\r\nApache 2.0 license - fully open source with permissive commercial use.\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

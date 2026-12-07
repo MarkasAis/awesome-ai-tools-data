@@ -1,0 +1,13 @@
+name: "Durable AI"
+description: "Durable uses generative AI to build custom business software and automations from a described problem, without the user writing code."
+source_url: "https://durable.ai/"
+featured: false
+category:
+  - "no-code-low-code"
+  - "app-builders"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/durable.ai.ico"
+markdown: "## Overview\n\nDurable uses generative AI to build custom business software and automations from a described problem, without the user writing code.\n\n## Links\n\n- Website: <https://durable.ai/>\n\nListed under No-Code & Low-Code, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

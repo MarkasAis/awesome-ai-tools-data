@@ -1,0 +1,12 @@
+name: "Upsampler"
+description: "Upsampler generates, edits and upscales images and videos with AI, producing output at the resolution users need."
+source_url: "https://upsampler.com/"
+featured: false
+category:
+  - "image-enhancers"
+  - "image-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/upsampler.com.ico"
+markdown: "## Overview\n\nUpsampler generates, edits and upscales images and videos with AI, producing output at the resolution users need.\n\n## Links\n\n- Website: <https://upsampler.com/>\n\nListed under Image Upscalers & Enhancers, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

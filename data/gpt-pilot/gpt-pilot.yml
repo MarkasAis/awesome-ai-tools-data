@@ -1,0 +1,12 @@
+name: "GPT Pilot"
+description: "GPT Pilot is a developer tool that builds a scalable app from scratch while a human developer supervises the implementation."
+source_url: "https://github.com/Pythagora-io/gpt-pilot"
+featured: false
+category:
+  - "app-builders"
+  - "autonomous-agents"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGPT Pilot is a developer tool that builds a scalable app from scratch while a human developer supervises the implementation.\n\n## Links\n\n- Repository: <https://github.com/Pythagora-io/gpt-pilot>\n\nListed under AI App Builders, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

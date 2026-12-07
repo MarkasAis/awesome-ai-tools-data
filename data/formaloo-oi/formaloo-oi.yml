@@ -1,0 +1,12 @@
+name: "Formaloo OI"
+description: "Formaloo OI takes a business process you describe and builds a secure AI system to run it, with a team that helps set it up."
+source_url: "https://formaloo.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "app-builders"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/formaloo.com.ico"
+markdown: "## Overview\n\nFormaloo OI takes a business process you describe and builds a secure AI system to run it, with a team that helps set it up.\n\n## Links\n\n- Website: <https://formaloo.com/>\n\nListed under Workflow Automation, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

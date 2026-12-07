@@ -1,0 +1,15 @@
+name: "ElevenReader"
+description: "ElevenReader reads PDFs, ebooks, articles and narrated audiobooks aloud in lifelike AI voices, supporting about 32 languages."
+source_url: "https://elevenreader.io/"
+featured: false
+category:
+  - "text-to-speech"
+  - "language-learning"
+tags:
+  - "mobile-app"
+  - "multilingual"
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/elevenreader.io.ico"
+markdown: "## Overview\n\nElevenReader reads PDFs, ebooks, articles and narrated audiobooks aloud in lifelike AI voices, supporting about 32 languages.\n\n## Links\n\n- Website: <https://elevenreader.io/>\n\nListed under Text to Speech, Language Learning.\n"
+updated_at: "2026-12-07 19:52"

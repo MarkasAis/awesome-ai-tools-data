@@ -1,0 +1,13 @@
+name: "BAND"
+description: "BAND is infrastructure for real-time collaboration between AI agents and people through a shared layer with governance built in, aimed at enterprise multi-agent systems."
+source_url: "https://band.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "team-collaboration"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/band.ai.ico"
+markdown: "## Overview\n\nBAND is infrastructure for real-time collaboration between AI agents and people through a shared layer with governance built in, aimed at enterprise multi-agent systems.\n\n## Links\n\n- Website: <https://band.ai/>\n\nListed under Agent Infrastructure, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

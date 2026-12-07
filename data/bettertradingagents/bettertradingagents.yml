@@ -1,0 +1,12 @@
+name: "BetterTradingAgents"
+description: "BetterTradingAgents is a multi-agent platform for researching stocks and paper trading, with a backtesting interface to compare research against simulated results."
+source_url: "https://github.com/kingabzpro/BetterTradingAgents"
+featured: false
+category:
+  - "investing-trading"
+tags:
+  - "open-source"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nBetterTradingAgents is a multi-agent platform for researching stocks and paper trading, with a backtesting interface to compare research against simulated results.\n\n## Links\n\n- Repository: <https://github.com/kingabzpro/BetterTradingAgents>\n\nLicense: MIT.\n\nListed under Investing & Trading.\n"
+updated_at: "2026-12-07 19:52"

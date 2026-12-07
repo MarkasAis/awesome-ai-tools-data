@@ -1,0 +1,14 @@
+name: "Kerlig"
+description: "Kerlig is a Mac writing app that drafts emails, Slack answers and Jira tickets matching your voice, and proofreads text. You can chat over documents, and agent mode operates apps by reading the screen."
+source_url: "https://kerlig.com/"
+featured: false
+category:
+  - "writing-assistants"
+  - "email-assistants"
+  - "grammar-checkers"
+tags:
+  - "desktop-app"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/kerlig.com.ico"
+markdown: "## Overview\n\nKerlig is a Mac writing app that drafts emails, Slack answers and Jira tickets matching your voice, and proofreads text. You can chat over documents, and agent mode operates apps by reading the screen.\n\n## Links\n\n- Website: <https://kerlig.com/>\n\nListed under Writing Assistants, Email Assistants, Grammar & Spelling Checkers.\n"
+updated_at: "2026-12-07 19:52"

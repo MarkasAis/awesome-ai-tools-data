@@ -1,0 +1,14 @@
+name: "Klaviyo"
+description: "Klaviyo combines email and SMS marketing with AI agents to build personalized campaigns across WhatsApp, ecommerce and other channels."
+source_url: "https://klaviyo.com/"
+featured: false
+category:
+  - "marketing-content"
+  - "crm"
+  - "marketing-analytics"
+tags:
+  - "multilingual"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/klaviyo.com.ico"
+markdown: "## Overview\n\nKlaviyo combines email and SMS marketing with AI agents to build personalized campaigns across WhatsApp, ecommerce and other channels.\n\n## Links\n\n- Website: <https://klaviyo.com/>\n\nListed under Marketing Content & Plans, CRM, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Tunesona"
+description: "Tunesona works as a music agent in a chat window: it plans, generates and revises original royalty-free songs from everyday requests, so instruments and production skills are unnecessary."
+source_url: "https://tunesona.com/"
+featured: false
+category:
+  - "music-generators"
+  - "ai-chatbots"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/tunesona.com.ico"
+markdown: "## Overview\n\nTunesona works as a music agent in a chat window: it plans, generates and revises original royalty-free songs from everyday requests, so instruments and production skills are unnecessary.\n\n## Links\n\n- Website: <https://tunesona.com/>\n\nListed under Music Generators, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

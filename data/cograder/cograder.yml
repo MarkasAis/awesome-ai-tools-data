@@ -1,0 +1,13 @@
+name: "CoGrader"
+description: "Teachers get rubric-based essay grading and detailed feedback reports from AI, cutting the time spent marking by up to 80 percent. Free for teachers."
+source_url: "https://cograder.com/"
+featured: false
+category:
+  - "essay-checkers"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/cograder.com.ico"
+markdown: "## Overview\n\nTeachers get rubric-based essay grading and detailed feedback reports from AI, cutting the time spent marking by up to 80 percent. Free for teachers.\n\n## Links\n\n- Website: <https://cograder.com/>\n\nListed under Essay Graders & Feedback, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

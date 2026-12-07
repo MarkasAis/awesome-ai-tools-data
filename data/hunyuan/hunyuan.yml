@@ -1,0 +1,12 @@
+name: "Hunyuan"
+description: "Hunyuan is Tencent's family of large AI models, presented on its main product site for chat and other generation tasks."
+source_url: "https://hunyuan.tencent.com/"
+featured: false
+category:
+  - "llms"
+  - "ai-chatbots"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/hunyuan.tencent.com.ico"
+markdown: "## Overview\n\nHunyuan is Tencent's family of large AI models, presented on its main product site for chat and other generation tasks.\n\n## Links\n\n- Website: <https://hunyuan.tencent.com/>\n\nListed under Large Language Models, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

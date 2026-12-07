@@ -1,0 +1,12 @@
+name: "DeepCode AI"
+description: "DeepCode AI is Snyk's engine for reviewing code and suggesting automatic fixes to security issues found by static analysis."
+source_url: "https://snyk.io/platform/deepcode-ai"
+featured: false
+category:
+  - "code-review"
+  - "ai-security"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/snyk.io.ico"
+markdown: "## Overview\n\nDeepCode AI is Snyk's engine for reviewing code and suggesting automatic fixes to security issues found by static analysis.\n\n## Links\n\n- Website: <https://snyk.io/platform/deepcode-ai>\n\nListed under Code Review, AI Security.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Gong"
+description: "Gong is a revenue intelligence platform that records and analyzes sales calls using AI. It provides conversation analytics, deal insights, and coaching tools for enterprise sales teams. Pricing is enterprise-grade and not publicly listed."
+source_url: "https://gong.io/"
+featured: false
+category:
+  - "sales-assistants"
+  - "meeting-assistants"
+  - "recorders-note-takers"
+tags:
+  - "enterprise"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/gong.io.ico"
+markdown: "## Pricing\r\n\r\nEnterprise.\r\n\r\n## Links\r\n\r\n- Website: <https://gong.io/>\n"
+updated_at: "2026-12-07 19:52"

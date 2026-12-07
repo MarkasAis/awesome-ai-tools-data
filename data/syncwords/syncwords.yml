@@ -1,0 +1,14 @@
+name: "SyncWords"
+description: "SyncWords produces live captions, subtitles in other languages and AI-voiced dubs from a single live feed, serving broadcasters, streaming services and event organizers."
+source_url: "https://syncwords.com/"
+featured: false
+category:
+  - "captions-subtitles"
+  - "video-translation-dubbing"
+  - "transcription"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/syncwords.com.ico"
+markdown: "## Overview\n\nSyncWords produces live captions, subtitles in other languages and AI-voiced dubs from a single live feed, serving broadcasters, streaming services and event organizers.\n\n## Links\n\n- Website: <https://syncwords.com/>\n\nListed under Captions & Subtitles, Video Translation & Dubbing, Transcription.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Cleanup.pictures"
+description: "Cleanup.pictures wipes unwanted objects, people, text and blemishes out of a photo for free, filling the gap so the image looks untouched."
+source_url: "https://cleanup.pictures/"
+featured: false
+category:
+  - "photo-editors"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/cleanup.pictures.ico"
+markdown: "## Overview\n\nCleanup.pictures wipes unwanted objects, people, text and blemishes out of a photo for free, filling the gap so the image looks untouched.\n\n## Links\n\n- Website: <https://cleanup.pictures/>\n\nListed under AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

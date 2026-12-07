@@ -1,0 +1,13 @@
+name: "Muzaic AI"
+description: "Muzaic produces a complete video soundtrack within seconds, combining background music, sound effects and narration, with a license certificate. Trying it costs nothing."
+source_url: "https://muzaic.ai/"
+featured: false
+category:
+  - "music-generators"
+  - "video-editors"
+tags:
+  - "free-trial"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/muzaic.ai.ico"
+markdown: "## Overview\n\nMuzaic produces a complete video soundtrack within seconds, combining background music, sound effects and narration, with a license certificate. Trying it costs nothing.\n\n## Links\n\n- Website: <https://muzaic.ai/>\n\nListed under Music Generators, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "TiDB Vector Search"
+description: "Open-source distributed SQL database with integrated vector search for storing embeddings alongside relational data, offering strong SQL-based filtering, hybrid search, and high scalability for production RAG and AI applications."
+source_url: "https://www.pingcap.com/"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/pingcap.com.ico"
+markdown: "## Overview\r\n\r\nTiDB Vector Search is an extension of TiDB, an open-source distributed SQL database, adding support for vector embeddings and similarity search within the same platform.\r\n\r\n## Key Features\r\n\r\n- Store vectors alongside relational data to simplify RAG stacks\r\n- SQL-based metadata filtering and joins\r\n- HNSW vector indexing combined with SQL indexes\r\n- Hybrid search (keyword + vector)\r\n- Distributed scale-out for high workloads\r\n- High availability, backups, and observability\r\n- Integrations: LangChain, LlamaIndex\r\n\r\n## Deployment\r\n\r\n- Managed (TiDB Cloud)\r\n- Self-hosted\r\n\r\n## Pricing\r\n\r\n- Cloud: usage-based\r\n- Self-hosted: infrastructure costs\n"
+updated_at: "2026-12-07 19:52"

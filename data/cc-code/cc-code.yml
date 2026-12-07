@@ -1,0 +1,14 @@
+name: "cc-code"
+description: "cc-code is a terminal coding agent written in Rust that reads Claude Code config and works with DeepSeek, MiMo and GLM models while using little memory."
+source_url: "https://github.com/cc-claws/cc-code"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ncc-code is a terminal coding agent written in Rust that reads Claude Code config and works with DeepSeek, MiMo and GLM models while using little memory.\n\n## Links\n\n- Repository: <https://github.com/cc-claws/cc-code>\n\nLicense: Apache-2.0.\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

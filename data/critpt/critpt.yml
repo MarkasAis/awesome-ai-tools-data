@@ -1,0 +1,11 @@
+name: "CritPt"
+description: "A Python benchmark for AI evaluation, part of the LLM Evaluations and Benchmarks section."
+source_url: "https://critpt.com/"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/critpt.com.ico"
+markdown: "## Overview\r\n\r\nCritPt is a Python benchmark for AI evaluation. Part of the LLM Evaluations and Benchmarks section.\r\n\r\n## Language\r\n\r\nPython\r\n\r\n## Category\r\n\r\nLLM Evaluations and Benchmarks\r\n\r\n## Website\r\n\r\nhttps://critpt.com\n"
+updated_at: "2026-12-07 19:52"

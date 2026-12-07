@@ -1,0 +1,13 @@
+name: "Plainly"
+description: "Plainly automates video production by filling After Effects templates with data, so marketers can render thousands of personalized videos."
+source_url: "https://plainlyvideos.com/"
+featured: false
+category:
+  - "video-generators"
+  - "advertising"
+tags:
+  - "api"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/plainlyvideos.com.ico"
+markdown: "## Overview\n\nPlainly automates video production by filling After Effects templates with data, so marketers can render thousands of personalized videos.\n\n## Links\n\n- Website: <https://plainlyvideos.com/>\n\nListed under AI Video Generators, Advertising.\n"
+updated_at: "2026-12-07 19:52"

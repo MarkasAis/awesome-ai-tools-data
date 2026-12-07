@@ -1,0 +1,13 @@
+name: "forms.app"
+description: "forms.app is a form builder for teams that collects unlimited responses and lets unlimited members join, with a free tier."
+source_url: "https://forms.app/"
+featured: false
+category:
+  - "forms-surveys"
+  - "quizzes-flashcards"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/forms.app.ico"
+markdown: "## Overview\n\nforms.app is a form builder for teams that collects unlimited responses and lets unlimited members join, with a free tier.\n\n## Links\n\n- Website: <https://forms.app/>\n\nListed under Forms & Surveys, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

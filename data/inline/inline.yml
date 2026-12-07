@@ -1,0 +1,12 @@
+name: "Inline"
+description: "Inline is a chat app organized in threads, used for all kinds of work with colleagues and AI agents together."
+source_url: "https://inline.chat/"
+featured: false
+category:
+  - "team-collaboration"
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/inline.chat.ico"
+markdown: "## Overview\n\nInline is a chat app organized in threads, used for all kinds of work with colleagues and AI agents together.\n\n## Links\n\n- Website: <https://inline.chat/>\n\nListed under Team Collaboration, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

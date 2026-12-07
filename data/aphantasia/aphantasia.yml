@@ -1,0 +1,13 @@
+name: "Aphantasia"
+description: "Aphantasia is a library that combines CLIP with FFT, DWT and RGB parameterizations to make images and video from text."
+source_url: "https://github.com/eps696/aphantasia"
+featured: false
+category:
+  - "text-to-image"
+  - "text-to-video"
+tags:
+  - "open-source"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAphantasia is a library that combines CLIP with FFT, DWT and RGB parameterizations to make images and video from text.\n\n## Links\n\n- Repository: <https://github.com/eps696/aphantasia>\n\nLicense: MIT.\n\nListed under Text to Image, Text to Video.\n"
+updated_at: "2026-12-07 19:52"

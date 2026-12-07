@@ -1,0 +1,13 @@
+name: "Scale AI"
+description: "Scale supplies labeled data, model evaluations and enterprise generative AI solutions for AI labs, government agencies and large corporations."
+source_url: "https://scale.com/"
+featured: false
+category:
+  - "ml-platforms"
+  - "data-analysis"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/scale.com.ico"
+markdown: "## Overview\n\nScale supplies labeled data, model evaluations and enterprise generative AI solutions for AI labs, government agencies and large corporations.\n\n## Links\n\n- Website: <https://scale.com/>\n\nListed under ML Platforms & Training, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

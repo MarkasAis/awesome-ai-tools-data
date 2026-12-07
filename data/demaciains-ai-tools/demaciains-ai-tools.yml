@@ -1,0 +1,13 @@
+name: "Demaciains AI Tools"
+description: "19 pay-per-use API tools for AI agents: AI content detection,"
+source_url: "https://xpay-server.vercel.app/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/xpay-server.vercel.app.ico"
+markdown: "## Overview\r\n\r\nDemaciains AI Tools provides 19 pay-per-use API tools for AI agents, including content detection, email verification, SEO audit, and more. It uses manual x402 v2 protocol on Base and includes an MCP server.\r\n\r\n## Features\r\n\r\n- 19 pay-per-use API tools for AI agents\r\n- AI content detection\r\n- Email verification (DNS/MX)\r\n- Company enrichment (web search)\r\n- SEO audit\r\n- Tech stack detection\r\n- Plagiarism check\r\n- Lead scoring\r\n- Social audit\r\n- Market analysis\r\n- Prompt optimization\r\n- Premium tools: $2.44, standard: $1.39\r\n- Manual x402 v2 protocol on Base\r\n- MCP server included\r\n- Agent discovery via .well-known/agent.json\r\n- Open source on GitHub\r\n\r\n## Pricing\r\n\r\n- Premium tools: $2.44 USDC\r\n- Standard tools: $1.39 USDC\r\n\r\n## License\r\n\r\nOpen source (see GitHub)\r\n\r\n## Deployment\r\n\r\nCloud-hosted on Vercel\r\n\r\n## Integrations\r\n\r\n- x402 v2 payment protocol\r\n- Base mainnet USDC\r\n- MCP server\r\n- .well-known/agent.json discovery\r\n- GitHub repository: github.com/DrGalio/demaciains-paywall\n"
+updated_at: "2026-12-07 19:52"

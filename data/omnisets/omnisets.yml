@@ -1,0 +1,12 @@
+name: "OmniSets"
+description: "OmniSets creates flashcards with AI and adds spaced review, mock tests and study games. It presents itself as a Quizlet alternative."
+source_url: "https://omnisets.com/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/omnisets.com.ico"
+markdown: "## Overview\n\nOmniSets creates flashcards with AI and adds spaced review, mock tests and study games. It presents itself as a Quizlet alternative.\n\n## Links\n\n- Website: <https://omnisets.com/>\n\nListed under Quizzes & Flashcards, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

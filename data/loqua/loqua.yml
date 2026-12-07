@@ -1,0 +1,13 @@
+name: "Loqua"
+description: "Loqua is a voice typing app for Mac and Windows that uses context to understand intent, so spoken text lands in your documents as you meant it."
+source_url: "https://theloqua.ai/"
+featured: false
+category:
+  - "speech-to-text"
+  - "productivity-tools"
+tags:
+  - "desktop-app"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/theloqua.ai.ico"
+markdown: "## Overview\n\nLoqua is a voice typing app for Mac and Windows that uses context to understand intent, so spoken text lands in your documents as you meant it.\n\n## Links\n\n- Website: <https://theloqua.ai/>\n\nListed under Speech to Text, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

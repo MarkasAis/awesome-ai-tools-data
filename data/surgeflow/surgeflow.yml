@@ -1,0 +1,14 @@
+name: "SurgeFlow"
+description: "SurgeFlow is a Chrome extension where you describe a request and it carries out the web actions for you. It is free for a limited time with no credit card."
+source_url: "https://surgeflow.ai/"
+featured: false
+category:
+  - "browser-assistants"
+  - "workflow-automation"
+tags:
+  - "browser-extension"
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/surgeflow.ai.ico"
+markdown: "## Overview\n\nSurgeFlow is a Chrome extension where you describe a request and it carries out the web actions for you. It is free for a limited time with no credit card.\n\n## Links\n\n- Website: <https://surgeflow.ai/>\n\nListed under Browser Assistants & Extensions, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

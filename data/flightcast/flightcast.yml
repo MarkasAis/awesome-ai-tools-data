@@ -1,0 +1,12 @@
+name: "Flightcast"
+description: "Flightcast hosts podcasts that include video, distributing episodes to Apple Podcasts, Spotify, YouTube and RSS, with analytics comparing audio and video performance on each platform."
+source_url: "https://flightcast.com/"
+featured: false
+category:
+  - "podcast-tools"
+  - "marketing-analytics"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/flightcast.com.ico"
+markdown: "## Overview\n\nFlightcast hosts podcasts that include video, distributing episodes to Apple Podcasts, Spotify, YouTube and RSS, with analytics comparing audio and video performance on each platform.\n\n## Links\n\n- Website: <https://flightcast.com/>\n\nListed under Podcast Tools, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,17 @@
+name: "AppFlowy"
+description: "AppFlowy is an open-source workspace that companies can host themselves, combining projects, wikis and databases with a private AI assistant so teams keep control of their data."
+source_url: "https://appflowy.com/"
+featured: false
+category:
+  - "team-collaboration"
+  - "project-management"
+  - "note-taking"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "enterprise"
+  - "privacy-focused"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/appflowy.com.ico"
+markdown: "## Overview\n\nAppFlowy is an open-source workspace that companies can host themselves, combining projects, wikis and databases with a private AI assistant so teams keep control of their data.\n\n## Links\n\n- Website: <https://appflowy.com/>\n\nListed under Team Collaboration, Project Management, Notes.\n"
+updated_at: "2026-12-07 19:52"

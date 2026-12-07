@@ -1,0 +1,13 @@
+name: "Canvy"
+description: "Canvy is a single app for artists to manage an artwork library, create room mockups, host a portfolio site and print QR codes and link-in-bio pages for art fairs; free to start."
+source_url: "https://canvy.com/"
+featured: false
+category:
+  - "graphic-design"
+  - "ecommerce"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/canvy.com.ico"
+markdown: "## Overview\n\nCanvy is a single app for artists to manage an artwork library, create room mockups, host a portfolio site and print QR codes and link-in-bio pages for art fairs; free to start.\n\n## Links\n\n- Website: <https://canvy.com/>\n\nListed under Graphic Design, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

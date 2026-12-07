@@ -1,0 +1,15 @@
+name: "CassetteAI"
+description: "CassetteAI provides small music, sound effect and speech models built to run on edge devices with very low delay, which app developers integrate through one SDK."
+source_url: "https://cassetteai.com/"
+featured: false
+category:
+  - "music-generators"
+  - "text-to-speech"
+  - "audio-editing"
+tags:
+  - "local"
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/cassetteai.com.ico"
+markdown: "## Overview\n\nCassetteAI provides small music, sound effect and speech models built to run on edge devices with very low delay, which app developers integrate through one SDK.\n\n## Links\n\n- Website: <https://cassetteai.com/>\n\nListed under Music Generators, Text to Speech, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "epub_to_audiobook"
+description: "Converts EPUB books into spoken audiobooks with text-to-speech, tuned for Audiobookshelf libraries and including a web interface for running conversions."
+source_url: "https://github.com/p0n1/epub_to_audiobook"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "open-source"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nConverts EPUB books into spoken audiobooks with text-to-speech, tuned for Audiobookshelf libraries and including a web interface for running conversions.\n\n## Links\n\n- Repository: <https://github.com/p0n1/epub_to_audiobook>\n\nLicense: MIT.\n\nListed under Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

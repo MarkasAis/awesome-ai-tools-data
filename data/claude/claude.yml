@@ -1,0 +1,14 @@
+name: "Claude"
+description: "Claude is Anthropic's AI assistant with Claude Cowork (agentic"
+source_url: "https://claude.ai/"
+featured: false
+category:
+  - "llms"
+  - "code-assistants"
+  - "content-generators"
+tags:
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/claude.ai.ico"
+markdown: "## Overview\r\n\r\nClaude is Anthropic's AI assistant with agentic capabilities (Claude Cowork) built into the main chat experience. Users tell Claude what they want done, and it decides how to approach it: planning work, using files and connected apps, and checking in before sensitive actions.\r\n\r\n## Features\r\n\r\n- Claude Cowork: agentic mode where Claude plans and executes multi-step tasks\r\n- File and app connectivity: access to connected data and applications\r\n- Scheduled tasks: turn a process into a recurring hourly, daily, weekly, or weekday task\r\n- Skills: package instructions for how a job should be done so Claude repeats it consistently\r\n- Projects: hold files and context for Claude to reference\r\n- Shared projects and admin controls (Team plan): organization-wide skills deployment\r\n- Claude Code: developer tool for building software with Claude\r\n\r\n## Pricing\r\n\r\n- Free: includes skills, connectors, and projects; scheduled tasks need a paid plan\r\n- Pro: $17/month billed annually, includes Claude Code and scheduled tasks\r\n- Max: starting at $100/month for heavier use\r\n- Team: $20/seat/month billed annually for 2 to 150 seats\r\n- Enterprise: $20/seat/month plus usage at API rates, 20-seat minimum\r\n\r\n## Deployment\r\n\r\nCloud-based (Anthropic's servers); desktop app available for local file tasks.\n"
+updated_at: "2026-12-07 19:52"

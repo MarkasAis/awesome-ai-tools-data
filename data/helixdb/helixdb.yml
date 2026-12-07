@@ -1,0 +1,12 @@
+name: "HelixDB"
+description: "HelixDB is an open-source graph-enhanced vector database written in Rust, combining graph queries with vector similarity search for knowledge graph RAG and multi-hop retrieval."
+source_url: "https://github.com/HelixDB/helix-db"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nGraph-vector database in Rust for RAG and AI apps.\r\n\r\n## Features\r\n- Graph + vector search\r\n- High performance Rust implementation\r\n- Open-source (AGPL-3.0)\r\n\r\n## Use Cases\r\n- Knowledge graphs\r\n- KG-RAG\r\n- AI/ML workflows with relational data\r\n\r\n## Comparisons\r\nVs pure vector DBs: Built-in graph capabilities for relationship traversal.\r\n\r\n## Pricing\r\nFree open-source.\n"
+updated_at: "2026-12-07 19:52"

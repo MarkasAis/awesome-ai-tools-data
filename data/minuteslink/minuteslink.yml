@@ -1,0 +1,13 @@
+name: "MinutesLink"
+description: "An AI note taker that joins Zoom and Google Meet calls, then records, transcribes and summarizes them. A free version is offered."
+source_url: "https://minuteslink.com/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "recorders-note-takers"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/minuteslink.com.ico"
+markdown: "## Overview\n\nAn AI note taker that joins Zoom and Google Meet calls, then records, transcribes and summarizes them. A free version is offered.\n\n## Links\n\n- Website: <https://minuteslink.com/>\n\nListed under Meeting Assistants, Recorders & Note Takers.\n"
+updated_at: "2026-12-07 19:52"

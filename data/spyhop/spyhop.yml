@@ -1,0 +1,14 @@
+name: "Spyhop"
+description: "Spyhop is a macOS dashboard that shows every active coding-agent session and its progress across terminals such as iTerm2, Ghostty and WezTerm."
+source_url: "https://github.com/leeleelee3264/spyhop"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSpyhop is a macOS dashboard that shows every active coding-agent session and its progress across terminals such as iTerm2, Ghostty and WezTerm.\n\n## Links\n\n- Repository: <https://github.com/leeleelee3264/spyhop>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

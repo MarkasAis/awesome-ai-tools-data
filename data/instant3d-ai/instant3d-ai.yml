@@ -1,0 +1,12 @@
+name: "Instant3D.AI"
+description: "Instant3D.AI generates 3D models from a text prompt or a flat image and offers built-in editing and optimization."
+source_url: "https://instant3d.ai/"
+featured: false
+category:
+  - "3d-generators"
+  - "games-game-dev"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/instant3d.ai.ico"
+markdown: "## Overview\n\nInstant3D.AI generates 3D models from a text prompt or a flat image and offers built-in editing and optimization.\n\n## Links\n\n- Website: <https://instant3d.ai/>\n\nListed under 3D Model Generators, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

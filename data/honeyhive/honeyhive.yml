@@ -1,0 +1,13 @@
+name: "HoneyHive"
+description: "HoneyHive lets enterprise teams trace calls, evaluate quality and monitor AI agents live in production, then improve them, even in environments holding sensitive data."
+source_url: "https://honeyhive.ai/"
+featured: false
+category:
+  - "llmops-observability"
+  - "agent-builders"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/honeyhive.ai.ico"
+markdown: "## Overview\n\nHoneyHive lets enterprise teams trace calls, evaluate quality and monitor AI agents live in production, then improve them, even in environments holding sensitive data.\n\n## Links\n\n- Website: <https://honeyhive.ai/>\n\nListed under LLM Ops & Evaluation, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Noiz AI"
+description: "Voice tool for cloning a voice, steering emotion and producing lifelike speech, with multilingual dubbing, a voice library and developer APIs."
+source_url: "https://noiz.ai/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-cloning"
+  - "video-translation-dubbing"
+tags:
+  - "api"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/noiz.ai.ico"
+markdown: "## Overview\n\nVoice tool for cloning a voice, steering emotion and producing lifelike speech, with multilingual dubbing, a voice library and developer APIs.\n\n## Links\n\n- Website: <https://noiz.ai/>\n\nListed under Text to Speech, Voice Cloning, Video Translation & Dubbing.\n"
+updated_at: "2026-12-07 19:52"

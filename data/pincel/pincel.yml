@@ -1,0 +1,13 @@
+name: "Pincel"
+description: "Pincel is a set of 50-plus browser-based AI tools for business content, covering audio and video work, portraits, ads and product pictures, with nothing to install."
+source_url: "https://pincel.app/"
+featured: false
+category:
+  - "photo-editors"
+  - "image-enhancers"
+  - "background-removers"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/pincel.app.ico"
+markdown: "## Overview\n\nPincel is a set of 50-plus browser-based AI tools for business content, covering audio and video work, portraits, ads and product pictures, with nothing to install.\n\n## Links\n\n- Website: <https://pincel.app/>\n\nListed under AI Photo Editors, Image Upscalers & Enhancers, Background Removers.\n"
+updated_at: "2026-12-07 19:52"

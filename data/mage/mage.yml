@@ -1,0 +1,13 @@
+name: "MAGE"
+description: "MAGE uses GPT to generate a full-stack web app from a title and short description, built on the Wasp framework with React, Node and Prisma."
+source_url: "https://usemage.ai/"
+featured: false
+category:
+  - "app-builders"
+  - "code-assistants"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/usemage.ai.ico"
+markdown: "## Overview\n\nMAGE uses GPT to generate a full-stack web app from a title and short description, built on the Wasp framework with React, Node and Prisma.\n\n## Links\n\n- Website: <https://usemage.ai/>\n\nListed under AI App Builders, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

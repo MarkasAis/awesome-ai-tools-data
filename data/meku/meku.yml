@@ -1,0 +1,14 @@
+name: "Meku"
+description: "Meku builds full-stack sites and web apps from prompts, and bundles hosting, your own domain names and export to GitHub."
+source_url: "https://meku.dev/"
+featured: false
+category:
+  - "app-builders"
+  - "website-builders"
+  - "code-assistants"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/meku.dev.ico"
+markdown: "## Overview\n\nMeku builds full-stack sites and web apps from prompts, and bundles hosting, your own domain names and export to GitHub.\n\n## Links\n\n- Website: <https://meku.dev/>\n\nListed under AI App Builders, AI Website Builders, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

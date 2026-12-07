@@ -1,0 +1,13 @@
+name: "Handwriting OCR"
+description: "Handwriting OCR converts handwritten documents, including messy and cursive writing, into editable digital text in many languages."
+source_url: "https://handwritingocr.com/"
+featured: false
+category:
+  - "ocr"
+  - "document-extraction"
+tags:
+  - "multilingual"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/handwritingocr.com.ico"
+markdown: "## Overview\n\nHandwriting OCR converts handwritten documents, including messy and cursive writing, into editable digital text in many languages.\n\n## Links\n\n- Website: <https://handwritingocr.com/>\n\nListed under OCR, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

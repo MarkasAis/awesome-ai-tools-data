@@ -1,0 +1,14 @@
+name: "Video Highlight"
+description: "Video Highlight summarizes and transcribes videos, including YouTube links, meetings and lectures, and keeps everything searchable in one archive with chat and timestamps."
+source_url: "https://videohighlight.com/"
+featured: false
+category:
+  - "summarizers"
+  - "transcription"
+  - "research-tools"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/videohighlight.com.ico"
+markdown: "## Overview\n\nVideo Highlight summarizes and transcribes videos, including YouTube links, meetings and lectures, and keeps everything searchable in one archive with chat and timestamps.\n\n## Links\n\n- Website: <https://videohighlight.com/>\n\nListed under Summarizers, Transcription, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

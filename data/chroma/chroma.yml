@@ -1,0 +1,13 @@
+name: "Chroma"
+description: "Chroma is an AI-native open-source embedding database for LLM apps with simple Python API and persistent storage using HNSW. It includes DuckDB integration and auto-embedding features. Great for prototyping RAG; vs Pinecone easier local dev but less scalable managed."
+source_url: "https://www.trychroma.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "ai-search-engines"
+  - "developer-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/trychroma.com.ico"
+markdown: "## Overview\r\n\r\nChroma is a Python-native, open-source embedding database designed for LLM applications, focusing on simplicity for local prototyping.\r\n\r\n## Features\r\n\r\n- HNSW indexing for efficient similarity search\r\n- Metadata filtering\r\n- Persistent storage options (in-memory or disk)\r\n- Simple Python API with client-server support\r\n\r\n## Use Cases\r\n\r\n- Local RAG (Retrieval-Augmented Generation) development\r\n- Agent memory and state management\r\n\r\n## Pricing\r\n\r\nFree and open-source under Apache 2.0 license.\n"
+updated_at: "2026-12-07 19:52"

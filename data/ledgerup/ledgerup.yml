@@ -1,0 +1,12 @@
+name: "LedgerUp"
+description: "LedgerUp supplies software agents for accounts receivable: drafting invoices from contracts, running collections, filing in customer portals and matching incoming payments to invoices."
+source_url: "https://ledgerup.ai/"
+featured: false
+category:
+  - "accounting"
+  - "workflow-automation"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/ledgerup.ai.ico"
+markdown: "## Overview\n\nLedgerUp supplies software agents for accounts receivable: drafting invoices from contracts, running collections, filing in customer portals and matching incoming payments to invoices.\n\n## Links\n\n- Website: <https://ledgerup.ai/>\n\nListed under Accounting & Bookkeeping, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Picsman"
+description: "Picsman is an online AI photo editor that removes backgrounds and objects, enhances photos and edits images in batches, and also generates images."
+source_url: "https://picsman.ai/"
+featured: false
+category:
+  - "photo-editors"
+  - "background-removers"
+  - "image-enhancers"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/picsman.ai.ico"
+markdown: "## Overview\n\nPicsman is an online AI photo editor that removes backgrounds and objects, enhances photos and edits images in batches, and also generates images.\n\n## Links\n\n- Website: <https://picsman.ai/>\n\nListed under AI Photo Editors, Background Removers, Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

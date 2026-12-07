@@ -1,0 +1,14 @@
+name: "Autodesk Flow Studio"
+description: "Autodesk Flow Studio, formerly Wonder Dynamics, converts camera footage into CG characters, markerless motion capture and 3D scenes, which you can send to Maya, Blender or Unreal."
+source_url: "https://www.autodesk.com/products/flow-studio/overview"
+featured: false
+category:
+  - "video-to-video"
+  - "3d-generators"
+  - "animation"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/autodesk.com.ico"
+markdown: "## Overview\n\nAutodesk Flow Studio, formerly Wonder Dynamics, converts camera footage into CG characters, markerless motion capture and 3D scenes, which you can send to Maya, Blender or Unreal.\n\n## Links\n\n- Website: <https://www.autodesk.com/products/flow-studio/overview>\n\nListed under Video to Video, 3D Model Generators, Animation & Cartoons.\n"
+updated_at: "2026-12-07 19:52"

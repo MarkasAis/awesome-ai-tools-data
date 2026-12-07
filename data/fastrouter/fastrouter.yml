@@ -1,0 +1,14 @@
+name: "FastRouter"
+description: "FastRouter gives enterprise AI teams one OpenAI-compatible API to route traffic across, compare and operate more than 200 models, with no markup."
+source_url: "https://fastrouter.ai/"
+featured: false
+category:
+  - "llm-gateways"
+  - "model-apis-hosting"
+tags:
+  - "api"
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/fastrouter.ai.ico"
+markdown: "## Overview\n\nFastRouter gives enterprise AI teams one OpenAI-compatible API to route traffic across, compare and operate more than 200 models, with no markup.\n\n## Links\n\n- Website: <https://fastrouter.ai/>\n\nListed under LLM Gateways & Routers, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

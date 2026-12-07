@@ -1,0 +1,14 @@
+name: "aigent-os"
+description: "aigent-os is a harness for long, multi-agent Claude Code sessions that writes a verified summary at 80% context, clears, and resumes, keeping memory as markdown files in git."
+source_url: "https://github.com/wrg32786/aigent-os"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\naigent-os is a harness for long, multi-agent Claude Code sessions that writes a verified summary at 80% context, clears, and resumes, keeping memory as markdown files in git.\n\n## Links\n\n- Repository: <https://github.com/wrg32786/aigent-os>\n\nLicense: MIT.\n\nListed under Developer Tools, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

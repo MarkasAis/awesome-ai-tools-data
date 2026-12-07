@@ -1,0 +1,13 @@
+name: "Vocal Image"
+description: "Vocal Image is an AI speaking coach that identifies your accent and voice type with a free 30-second test, then guides daily practice for clearer communication."
+source_url: "https://vocalimage.app/"
+featured: false
+category:
+  - "coaching"
+tags:
+  - "free-trial"
+  - "mobile-app"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/vocalimage.app.ico"
+markdown: "## Overview\n\nVocal Image is an AI speaking coach that identifies your accent and voice type with a free 30-second test, then guides daily practice for clearer communication.\n\n## Links\n\n- Website: <https://vocalimage.app/>\n\nListed under Coaching.\n"
+updated_at: "2026-12-07 19:52"

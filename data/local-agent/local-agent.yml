@@ -1,0 +1,16 @@
+name: "Local Agent"
+description: "Local Agent runs a local MLX model on Apple Silicon to drive the browser through the Chrome DevTools Protocol, handling cross-origin iframes and Shadow DOM, with no cloud."
+source_url: "https://github.com/nicedreamzapp/browser-agent"
+featured: false
+category:
+  - "autonomous-agents"
+  - "browser-assistants"
+  - "local-ai"
+tags:
+  - "open-source"
+  - "local"
+  - "privacy-focused"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLocal Agent runs a local MLX model on Apple Silicon to drive the browser through the Chrome DevTools Protocol, handling cross-origin iframes and Shadow DOM, with no cloud.\n\n## Links\n\n- Repository: <https://github.com/nicedreamzapp/browser-agent>\n\nLicense: MIT.\n\nListed under Autonomous Agents, Browser Assistants & Extensions, Local AI.\n"
+updated_at: "2026-12-07 19:52"

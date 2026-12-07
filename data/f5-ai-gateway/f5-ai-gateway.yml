@@ -1,0 +1,12 @@
+name: "F5 AI Gateway"
+description: "Control plane that combines a model gateway, an MCP gateway, and guardrails under one policy model for model, agent, and tool traffic. Proprietary commercial product offered by F5."
+source_url: "https://www.f5.com/products/ai-gateway"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/f5.com.ico"
+markdown: "## Overview\r\n\r\nF5 AI Gateway is a control plane that combines a model gateway, an MCP gateway, and guardrails under one policy model for model, agent, and tool traffic.\r\n\r\n## Features\r\n\r\n- Model gateway for model traffic\r\n- MCP gateway for tool traffic\r\n- Guardrails for security and policy enforcement\r\n- Unified policy model across model, agent, and tool traffic\r\n\r\n## Pricing Model\r\n\r\nCommercial/Enterprise pricing.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://www.f5.com/products/ai-gateway\n"
+updated_at: "2026-12-07 19:52"

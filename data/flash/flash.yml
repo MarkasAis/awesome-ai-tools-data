@@ -1,0 +1,14 @@
+name: "Flash"
+description: "A shopping assistant that gathered order tracking, spending summaries and rewards in one place. Its site says the app, website and extension closed on 5 December 2026."
+source_url: "https://flash.co/"
+featured: false
+category:
+  - "ecommerce"
+  - "personal-assistants"
+tags:
+  - "browser-extension"
+  - "mobile-app"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/flash.co.ico"
+markdown: "## Overview\n\nA shopping assistant that gathered order tracking, spending summaries and rewards in one place. Its site says the app, website and extension closed on 5 December 2026.\n\n## Links\n\n- Website: <https://flash.co/>\n\nListed under E-commerce, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "PipeANN"
+description: "Low-latency, billion-scale updatable graph-based vector store on SSD. Achieves <1ms search latency with 10x less memory than in-memory indexes through alignment of best-first search with SSD characteristics."
+source_url: "https://github.com/thustorage/PipeANN"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nPipeANN is a low-latency, billion-scale, and updatable graph-based vector store (vector database) on SSD developed by Tsinghua University's Storage Research Group.\r\n\r\n## Key Features\r\n\r\n### Search Performance\r\n- Extremely low search latency of <1ms in billion-scale vectors (top-10, 90% recall)\r\n- Only 1.14x-2.02x latency of in-memory graph-based index\r\n- More than 10x less memory usage (e.g., 40GB for billion-scale datasets)\r\n- High search throughput of 20K QPS in billion-scale vectors\r\n- Higher throughput than DiskANN with beam_width=8 (latency-optimal) and SPANN\r\n\r\n### Update Support\r\n- Efficient vector updates: insert and delete operations\r\n- Minimal interference with concurrent search (fluctuates only 1.07x)\r\n- Reduced memory usage (less than 90GB for billion-scale datasets)\r\n\r\n## Technical Approach\r\n\r\nPipeANN is an on-disk graph-based approximate nearest neighbor search (ANNS) system that bridges the latency gap with in-memory systems by aligning the best-first search algorithm with SSD characteristics, avoiding strict compute-I/O order across search steps.\r\n\r\n## Publications\r\n\r\n- \"Achieving Low-Latency Graph-Based Vector Search via Aligning Best-First Search Algorithm with SSD\" - OSDI '25 (2025)\r\n- \"OdinANN: Direct Insert for Consistently Stable Performance in Billion-Scale Graph-Based Vector Search\" - FAST '26 (2026)\r\n\r\n## Availability\r\n\r\nOpen-source code available on GitHub from Tsinghua University and UIUC.\n"
+updated_at: "2026-12-07 19:52"

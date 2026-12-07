@@ -1,0 +1,13 @@
+name: "PolySuite"
+description: "PolySuite gives Blender artists AI generators for PBR materials, HDRIs, gobos, sound and addons, plus over 130 premium 3D resources."
+source_url: "https://polysuite.app/"
+featured: false
+category:
+  - "3d-generators"
+  - "graphic-design"
+tags:
+  - "plugin"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/polysuite.app.ico"
+markdown: "## Overview\n\nPolySuite gives Blender artists AI generators for PBR materials, HDRIs, gobos, sound and addons, plus over 130 premium 3D resources.\n\n## Links\n\n- Website: <https://polysuite.app/>\n\nListed under 3D Model Generators, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

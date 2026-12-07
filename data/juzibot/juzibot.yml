@@ -1,0 +1,14 @@
+name: "JuziBot"
+description: "JuziBot deploys AI employees for Chinese companies, placing agents inside their sales, customer service, compliance and data work."
+source_url: "https://juzibot.com/"
+featured: false
+category:
+  - "customer-support"
+  - "sales-assistants"
+  - "crm"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/juzibot.com.ico"
+markdown: "## Overview\n\nJuziBot deploys AI employees for Chinese companies, placing agents inside their sales, customer service, compliance and data work.\n\n## Links\n\n- Website: <https://juzibot.com/>\n\nListed under Customer Support, Sales Assistants, CRM.\n"
+updated_at: "2026-12-07 19:52"

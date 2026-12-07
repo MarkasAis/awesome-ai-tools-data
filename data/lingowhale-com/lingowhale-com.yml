@@ -1,0 +1,12 @@
+name: "语鲸"
+description: "语鲸 gathers subscriptions from WeChat official accounts and RSS in one place, uses AI to pull out key points, follow topics and compile industry briefings, cutting reading time."
+source_url: "https://lingowhale.com/"
+featured: false
+category:
+  - "summarizers"
+  - "research-tools"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/lingowhale.com.ico"
+markdown: "## Overview\n\n语鲸 gathers subscriptions from WeChat official accounts and RSS in one place, uses AI to pull out key points, follow topics and compile industry briefings, cutting reading time.\n\n## Links\n\n- Website: <https://lingowhale.com/>\n\nListed under Summarizers, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

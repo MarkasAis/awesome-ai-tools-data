@@ -1,0 +1,13 @@
+name: "Heal"
+description: "Heal creates a sandbox mirroring production and runs the product to report reproducible bugs and runtime security holes, each paired with a failing test. It works on your machine or in the cloud."
+source_url: "https://heal.dev/"
+featured: false
+category:
+  - "testing-qa"
+  - "ai-security"
+tags:
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/heal.dev.ico"
+markdown: "## Overview\n\nHeal creates a sandbox mirroring production and runs the product to report reproducible bugs and runtime security holes, each paired with a failing test. It works on your machine or in the cloud.\n\n## Links\n\n- Website: <https://heal.dev/>\n\nListed under Testing & QA, AI Security.\n"
+updated_at: "2026-12-07 19:52"

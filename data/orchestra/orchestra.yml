@@ -1,0 +1,13 @@
+name: "Orchestra"
+description: "Orchestra is a declarative platform to coordinate data pipelines and AI jobs, with monitoring built in, giving data teams a single control plane."
+source_url: "https://getorchestra.io/"
+featured: false
+category:
+  - "workflow-automation"
+  - "monitoring-logs"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/getorchestra.io.ico"
+markdown: "## Overview\n\nOrchestra is a declarative platform to coordinate data pipelines and AI jobs, with monitoring built in, giving data teams a single control plane.\n\n## Links\n\n- Website: <https://getorchestra.io/>\n\nListed under Workflow Automation, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

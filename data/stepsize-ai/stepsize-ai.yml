@@ -1,0 +1,12 @@
+name: "Stepsize AI"
+description: "Stepsize AI builds engineering dashboards and reports on its own from Linear teams or Jira boards and adds AI-written commentary on the numbers."
+source_url: "https://stepsize.com/"
+featured: false
+category:
+  - "project-management"
+  - "data-analysis"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/stepsize.com.ico"
+markdown: "## Overview\n\nStepsize AI builds engineering dashboards and reports on its own from Linear teams or Jira boards and adds AI-written commentary on the numbers.\n\n## Links\n\n- Website: <https://stepsize.com/>\n\nListed under Project Management, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

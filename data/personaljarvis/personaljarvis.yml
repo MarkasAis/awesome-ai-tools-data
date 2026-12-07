@@ -1,0 +1,15 @@
+name: "PersonalJarvis"
+description: "PersonalJarvis is an open source desktop assistant and agentic IDE that places coding agents like Claude Code, Codex and OpenCode in side-by-side terminal panes, with voice control and verified diffs."
+source_url: "https://github.com/Dodaios/Dodaios"
+featured: false
+category:
+  - "personal-assistants"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "local"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPersonalJarvis is an open source desktop assistant and agentic IDE that places coding agents like Claude Code, Codex and OpenCode in side-by-side terminal panes, with voice control and verified diffs.\n\n## Links\n\n- Repository: <https://github.com/Dodaios/Dodaios>\n\nLicense: Apache-2.0.\n\nListed under Personal Assistants, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

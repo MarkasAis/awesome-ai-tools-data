@@ -1,0 +1,13 @@
+name: "Pl@ntNet"
+description: "Pl@ntNet recognizes a plant from a photo and invites users to take part in a citizen science effort tracking plant biodiversity."
+source_url: "https://plantnet.org/"
+featured: false
+category:
+  - "image-recognition"
+  - "research-tools"
+tags:
+  - "mobile-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/plantnet.org.ico"
+markdown: "## Overview\n\nPl@ntNet recognizes a plant from a photo and invites users to take part in a citizen science effort tracking plant biodiversity.\n\n## Links\n\n- Website: <https://plantnet.org/>\n\nListed under Image Recognition & Vision, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Microsoft MCP Gateway"
+description: "Stateless reverse proxy and management layer for MCP servers on Kubernetes, with request routing, authorization, and server lifecycle management. Open source under MIT, implemented in C#."
+source_url: "https://github.com/microsoft/mcp-gateway"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nMicrosoft MCP Gateway is a stateless reverse proxy and management layer for MCP servers on Kubernetes, with request routing, authorization, and server lifecycle management.\r\n\r\n## Features\r\n\r\n- Stateless reverse proxy\r\n- Management layer for MCP servers on Kubernetes\r\n- Request routing\r\n- Authorization\r\n- Server lifecycle management\r\n\r\n## License\r\n\r\nMIT\r\n\r\n## Implementation Language\r\n\r\nC#\r\n\r\n## Repository\r\n\r\nhttps://github.com/microsoft/mcp-gateway\n"
+updated_at: "2026-12-07 19:52"

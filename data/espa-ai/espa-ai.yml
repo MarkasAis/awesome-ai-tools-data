@@ -1,0 +1,13 @@
+name: "Espa AI"
+description: "Espa is a personal assistant you message to coordinate meetings, organize email and handle everyday tasks."
+source_url: "https://espa.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "calendar-scheduling"
+  - "email-assistants"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/espa.ai.ico"
+markdown: "## Overview\n\nEspa is a personal assistant you message to coordinate meetings, organize email and handle everyday tasks.\n\n## Links\n\n- Website: <https://espa.ai/>\n\nListed under Personal Assistants, Calendar & Scheduling, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Civitai"
+description: "Civitai is a community site for sharing and downloading AI image models and related resources."
+source_url: "https://civitai.com/"
+featured: false
+category:
+  - "image-generators"
+  - "open-source-models"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/civitai.com.ico"
+markdown: "## Overview\n\nCivitai is a community site for sharing and downloading AI image models and related resources.\n\n## Links\n\n- Website: <https://civitai.com/>\n\nListed under AI Image Generators, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

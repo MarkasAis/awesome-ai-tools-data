@@ -1,0 +1,12 @@
+name: "MixAudio"
+description: "A music agent that makes new versions of songs inspired by artists you like, with text, image or audio input, stem separation and mixing tools."
+source_url: "https://mix.audio/"
+featured: false
+category:
+  - "music-generators"
+  - "audio-editing"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/mix.audio.ico"
+markdown: "## Overview\n\nA music agent that makes new versions of songs inspired by artists you like, with text, image or audio input, stem separation and mixing tools.\n\n## Links\n\n- Website: <https://mix.audio/>\n\nListed under Music Generators, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

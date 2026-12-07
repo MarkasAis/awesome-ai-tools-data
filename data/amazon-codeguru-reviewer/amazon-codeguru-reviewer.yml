@@ -1,0 +1,12 @@
+name: "Amazon CodeGuru Reviewer"
+description: "Amazon CodeGuru uses machine learning to review code and, through its Profiler, find the most expensive lines of an application so developers can remove inefficiencies. It integrates with AWS."
+source_url: "https://aws.amazon.com/codeguru"
+featured: false
+category:
+  - "code-review"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Overview\n\nAmazon CodeGuru uses machine learning to review code and, through its Profiler, find the most expensive lines of an application so developers can remove inefficiencies. It integrates with AWS.\n\n## Links\n\n- Website: <https://aws.amazon.com/codeguru>\n\nListed under Code Review, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

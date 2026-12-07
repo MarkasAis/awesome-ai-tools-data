@@ -1,0 +1,13 @@
+name: "Soro"
+description: "Soro runs keyword research, writes SEO articles and publishes them on its own, aiming at Google and ChatGPT rankings."
+source_url: "https://trysoro.com/"
+featured: false
+category:
+  - "seo-writing"
+  - "blog-writing"
+  - "seo-tools"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/trysoro.com.ico"
+markdown: "## Overview\n\nSoro runs keyword research, writes SEO articles and publishes them on its own, aiming at Google and ChatGPT rankings.\n\n## Links\n\n- Website: <https://trysoro.com/>\n\nListed under SEO Writing, Blog Writing, SEO.\n"
+updated_at: "2026-12-07 19:52"

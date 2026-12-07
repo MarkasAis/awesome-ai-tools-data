@@ -1,0 +1,14 @@
+name: "Muxflow"
+description: "Muxflow is a tmux-based IDE built for remote work with coding agents, sending alerts to your desktop and phone, supporting spoken replies, several hosts, forwarded ports, files and Git."
+source_url: "https://gal064.github.io/muxflow"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "mobile-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/gal064.github.io.ico"
+markdown: "## Overview\n\nMuxflow is a tmux-based IDE built for remote work with coding agents, sending alerts to your desktop and phone, supporting spoken replies, several hosts, forwarded ports, files and Git.\n\n## Links\n\n- Website: <https://gal064.github.io/muxflow>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Fyxer AI"
+description: "Fyxer works across your inbox, chat, calendar and meetings to keep you on top of priorities, preparing briefings and client spaces and getting you ready for calls."
+source_url: "https://www.fyxer.com/"
+featured: false
+category:
+  - "email-assistants"
+  - "personal-assistants"
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/fyxer.com.ico"
+markdown: "## Overview\n\nFyxer works across your inbox, chat, calendar and meetings to keep you on top of priorities, preparing briefings and client spaces and getting you ready for calls.\n\n## Links\n\n- Website: <https://www.fyxer.com/>\n\nListed under Email Assistants, Personal Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

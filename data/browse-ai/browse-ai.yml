@@ -1,0 +1,15 @@
+name: "Browse AI"
+description: "Extracting and monitoring data on the web. 1k credits per month for free, equals 1k concurrent requests."
+source_url: "https://www.browse.ai/"
+featured: false
+category:
+  - "web-scraping"
+  - "no-code-low-code"
+  - "lead-generation"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/browse.ai.ico"
+markdown: "## Overview\r\n\r\nBrowse AI is a tool for extracting and monitoring data on the web.\r\n\r\n## Features\r\n\r\n- Web data extraction\r\n- Web monitoring\r\n- 1k credits per month for free\r\n- 1k concurrent requests\r\n\r\n## Pricing\r\n\r\nFree tier: 1k credits per month.\n"
+updated_at: "2026-12-07 19:52"

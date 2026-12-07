@@ -1,0 +1,13 @@
+name: "ZHangZHengEric Sage"
+description: "Sage is a Python runtime that runs, evaluates and evolves agents, giving them skills, tools and MCP, plus persistent state, multi-agent workflows and both desktop and web front ends."
+source_url: "https://github.com/ZHangZHengEric/Sage"
+featured: false
+category:
+  - "agent-builders"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSage is a Python runtime that runs, evaluates and evolves agents, giving them skills, tools and MCP, plus persistent state, multi-agent workflows and both desktop and web front ends.\n\n## Links\n\n- Repository: <https://github.com/ZHangZHengEric/Sage>\n\nLicense: MIT.\n\nListed under Agent Builders & Frameworks, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Zernio"
+description: "Zernio puts social posting, advertising, inbox, WhatsApp, SMS and phone calling behind one API key, plus an MCP server, so agents can run marketing work."
+source_url: "https://zernio.com/"
+featured: false
+category:
+  - "social-media"
+  - "advertising"
+  - "agent-infrastructure"
+tags:
+  - "api"
+  - "free-plan"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/zernio.com.ico"
+markdown: "## Overview\n\nZernio puts social posting, advertising, inbox, WhatsApp, SMS and phone calling behind one API key, plus an MCP server, so agents can run marketing work.\n\n## Links\n\n- Website: <https://zernio.com/>\n\nListed under Social Media Management, Advertising, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

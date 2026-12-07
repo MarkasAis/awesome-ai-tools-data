@@ -1,0 +1,13 @@
+name: "Shogo"
+description: "Shogo is an AI assistant that runs team chat, remembers meetings, builds software and gives access to frontier models for work and personal use."
+source_url: "https://shogo.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "agent-builders"
+  - "productivity-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/shogo.ai.ico"
+markdown: "## Overview\n\nShogo is an AI assistant that runs team chat, remembers meetings, builds software and gives access to frontier models for work and personal use.\n\n## Links\n\n- Website: <https://shogo.ai/>\n\nListed under AI Chatbots, Agent Builders & Frameworks, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

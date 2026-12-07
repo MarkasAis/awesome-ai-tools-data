@@ -1,0 +1,12 @@
+name: "ruvector-gnn"
+description: "Rust crate for Graph Neural Network layers and training integrated with vector search. Powers GNN-enhanced HNSW reranking and semantic routing in RuVector. Supports browser and edge deployment via WASM."
+source_url: "https://crates.io/crates/ruvector-gnn"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nGraph Neural Networks for enhancing vector retrieval and agent routing.\r\n\r\n## Features\r\n\r\n- GNN-backed HNSW reranking\r\n- 8 graph transformer modules (physics, bio, temporal, etc.)\r\n- Node.js and WASM bindings\r\n- Real-time adaptation\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

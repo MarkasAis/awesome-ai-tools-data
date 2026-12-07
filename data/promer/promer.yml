@@ -1,0 +1,14 @@
+name: "Promer"
+description: "Promer creates static and video ads for ecommerce brands from a product URL or image, and helps research campaigns that already work."
+source_url: "https://promer.ai/"
+featured: false
+category:
+  - "advertising"
+  - "ecommerce"
+  - "image-generators"
+tags:
+  - "free-trial"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/promer.ai.ico"
+markdown: "## Overview\n\nPromer creates static and video ads for ecommerce brands from a product URL or image, and helps research campaigns that already work.\n\n## Links\n\n- Website: <https://promer.ai/>\n\nListed under Advertising, E-commerce, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

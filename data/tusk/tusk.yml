@@ -1,0 +1,11 @@
+name: "Tusk"
+description: "AI agent that auto-generates and runs tests for pull requests."
+source_url: "https://www.usetusk.ai/"
+featured: false
+category:
+  - "testing-qa"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/usetusk.ai.ico"
+markdown: "# Tusk\r\n\r\n## Overview\r\n\r\nTusk is an AI agent that auto-generates and runs tests for pull requests.\r\n\r\n## Features\r\n\r\n- AI agent for test generation\r\n- Pull request testing\r\n- Auto test generation\r\n- Test execution\r\n\r\n## Pricing\r\n\r\nCommercial (paid).\n"
+updated_at: "2026-12-07 19:52"

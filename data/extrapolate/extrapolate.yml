@@ -1,0 +1,13 @@
+name: "Extrapolate"
+description: "Extrapolate takes a face photo and shows how the person might look when older, using AI to simulate the aging process, with a focus on keeping photos private."
+source_url: "https://extrapolate.app/"
+featured: false
+category:
+  - "image-to-image"
+  - "fun-tools"
+tags:
+  - "privacy-focused"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/extrapolate.app.ico"
+markdown: "## Overview\n\nExtrapolate takes a face photo and shows how the person might look when older, using AI to simulate the aging process, with a focus on keeping photos private.\n\n## Links\n\n- Website: <https://extrapolate.app/>\n\nListed under Image to Image, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

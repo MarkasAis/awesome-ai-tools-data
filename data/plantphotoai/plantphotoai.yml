@@ -1,0 +1,12 @@
+name: "PlantPhotoAI"
+description: "PlantPhotoAI generates free plant pictures with a model trained on botanical subjects, aiming for accurate-looking leaves, flowers and growth habits."
+source_url: "https://www.plantphotoai.com/"
+featured: false
+category:
+  - "image-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/plantphotoai.com.ico"
+markdown: "## Overview\n\nPlantPhotoAI generates free plant pictures with a model trained on botanical subjects, aiming for accurate-looking leaves, flowers and growth habits.\n\n## Links\n\n- Website: <https://www.plantphotoai.com/>\n\nListed under AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "America.gov"
+description: "America.gov answers questions using official U.S. government sources and points people to the next steps for the public services they need."
+source_url: "https://america.gov/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "personal-assistants"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/america.gov.ico"
+markdown: "## Overview\n\nAmerica.gov answers questions using official U.S. government sources and points people to the next steps for the public services they need.\n\n## Links\n\n- Website: <https://america.gov/>\n\nListed under AI Search Engines, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

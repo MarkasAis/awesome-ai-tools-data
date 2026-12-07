@@ -1,0 +1,14 @@
+name: "C3 AI"
+description: "C3 AI sells software for large organizations, and its C3 Code builder converts a description written in everyday language into a production-ready AI application using a company's own data."
+source_url: "https://c3.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "app-builders"
+  - "data-analysis"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/c3.ai.ico"
+markdown: "## Overview\n\nC3 AI sells software for large organizations, and its C3 Code builder converts a description written in everyday language into a production-ready AI application using a company's own data.\n\n## Links\n\n- Website: <https://c3.ai/>\n\nListed under Agent Builders & Frameworks, AI App Builders, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

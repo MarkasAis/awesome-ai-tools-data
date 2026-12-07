@@ -1,0 +1,14 @@
+name: "Hyperfocus"
+description: "Hyperfocus is a free Mac planner that starts from your goals and helps you choose priorities, then arrange weeks and days around them for focused progress."
+source_url: "https://hyperfocus.in/"
+featured: false
+category:
+  - "productivity-tools"
+  - "project-management"
+tags:
+  - "desktop-app"
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/hyperfocus.in.ico"
+markdown: "## Overview\n\nHyperfocus is a free Mac planner that starts from your goals and helps you choose priorities, then arrange weeks and days around them for focused progress.\n\n## Links\n\n- Website: <https://hyperfocus.in/>\n\nListed under Productivity Tools, Project Management.\n"
+updated_at: "2026-12-07 19:52"

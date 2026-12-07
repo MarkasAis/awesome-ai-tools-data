@@ -1,0 +1,12 @@
+name: "Mailcoach"
+description: "Mailcoach sends newsletters, drip campaigns and transactional email for creators, developers and companies, charging a predictable rate per message."
+source_url: "https://mailcoach.app/"
+featured: false
+category:
+  - "newsletters"
+  - "email-assistants"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/mailcoach.app.ico"
+markdown: "## Overview\n\nMailcoach sends newsletters, drip campaigns and transactional email for creators, developers and companies, charging a predictable rate per message.\n\n## Links\n\n- Website: <https://mailcoach.app/>\n\nListed under Newsletter Tools, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

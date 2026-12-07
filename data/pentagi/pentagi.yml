@@ -1,0 +1,15 @@
+name: "PentAGI"
+description: "PentAGI is a self-hosted, open source system of cooperating AI agents that carries out penetration tests autonomously, working inside an isolated sandbox. It also offers enterprise features."
+source_url: "https://pentagi.com/"
+featured: false
+category:
+  - "ai-security"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/pentagi.com.ico"
+markdown: "## Overview\n\nPentAGI is a self-hosted, open source system of cooperating AI agents that carries out penetration tests autonomously, working inside an isolated sandbox. It also offers enterprise features.\n\n## Links\n\n- Website: <https://pentagi.com/>\n\nListed under AI Security, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

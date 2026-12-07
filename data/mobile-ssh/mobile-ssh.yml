@@ -1,0 +1,14 @@
+name: "Mobile SSH"
+description: "Mobile SSH is a phone app for Android and iOS that connects to remote machines to supervise Gemini CLI, Codex and Claude Code sessions, offering tmux controls, SFTP, VNC and alerts when an agent needs you."
+source_url: "https://mobile-ssh.github.io/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "mobile-app"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/mobile-ssh.github.io.ico"
+markdown: "## Overview\n\nMobile SSH is a phone app for Android and iOS that connects to remote machines to supervise Gemini CLI, Codex and Claude Code sessions, offering tmux controls, SFTP, VNC and alerts when an agent needs you.\n\n## Links\n\n- Website: <https://mobile-ssh.github.io/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Face++"
+description: "Face++ is a computer vision platform with cloud APIs plus SDKs that run on the device for matching faces, checking that a person is live, analyzing bodies, verifying identity and reading text."
+source_url: "https://www.faceplusplus.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "ocr"
+tags:
+  - "api"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/faceplusplus.com.ico"
+markdown: "## Overview\n\nFace++ is a computer vision platform with cloud APIs plus SDKs that run on the device for matching faces, checking that a person is live, analyzing bodies, verifying identity and reading text.\n\n## Links\n\n- Website: <https://www.faceplusplus.com/>\n\nListed under Image Recognition & Vision, OCR.\n"
+updated_at: "2026-12-07 19:52"

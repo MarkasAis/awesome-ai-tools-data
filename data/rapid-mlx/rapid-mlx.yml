@@ -1,0 +1,14 @@
+name: "Rapid-MLX"
+description: "Rapid-MLX serves LLMs on Macs with Apple chips through local APIs that mimic OpenAI and Anthropic, with tool support for coding agents. Its makers claim a speedup of up to four times over Apple's MLX."
+source_url: "https://rapidmlx.com/"
+featured: false
+category:
+  - "local-ai"
+  - "model-apis-hosting"
+tags:
+  - "api"
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/rapidmlx.com.ico"
+markdown: "## Overview\n\nRapid-MLX serves LLMs on Macs with Apple chips through local APIs that mimic OpenAI and Anthropic, with tool support for coding agents. Its makers claim a speedup of up to four times over Apple's MLX.\n\n## Links\n\n- Website: <https://rapidmlx.com/>\n\nListed under Local AI, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

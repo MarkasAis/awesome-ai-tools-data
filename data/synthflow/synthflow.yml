@@ -1,0 +1,15 @@
+name: "Synthflow"
+description: "Synthflow is a no-code platform for creating AI voice assistants for outbound calling, lead qualification, and appointment setting. It targets sales and marketing teams. Offers subscription plans with a free trial."
+source_url: "https://synthflow.ai/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+  - "lead-generation"
+tags:
+  - "no-code"
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/synthflow.ai.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://synthflow.ai/>\n"
+updated_at: "2026-12-07 19:52"

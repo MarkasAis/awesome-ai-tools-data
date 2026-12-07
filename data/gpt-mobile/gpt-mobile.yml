@@ -1,0 +1,13 @@
+name: "GPT Mobile"
+description: "On Android, GPT Mobile sends your question to several models together, among them models from Anthropic, Google, OpenAI and Ollama, using API keys you supply."
+source_url: "https://github.com/Taewan-P/gpt_mobile"
+featured: false
+category:
+  - "ai-chatbots"
+tags:
+  - "open-source"
+  - "mobile-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOn Android, GPT Mobile sends your question to several models together, among them models from Anthropic, Google, OpenAI and Ollama, using API keys you supply.\n\n## Links\n\n- Repository: <https://github.com/Taewan-P/gpt_mobile>\n\nLicense: GPL-3.0.\n\nListed under AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

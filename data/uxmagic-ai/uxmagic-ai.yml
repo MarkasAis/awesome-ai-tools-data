@@ -1,0 +1,13 @@
+name: "UXMagic.ai"
+description: "UXMagic uses AI to draft interface screens from text prompts, copy existing sites, and convert screenshots into Figma designs that can be edited or exported as HTML or React."
+source_url: "https://uxmagic.ai/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "design-assistants"
+tags:
+  - "plugin"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/uxmagic.ai.ico"
+markdown: "## Overview\n\nUXMagic uses AI to draft interface screens from text prompts, copy existing sites, and convert screenshots into Figma designs that can be edited or exported as HTML or React.\n\n## Links\n\n- Website: <https://uxmagic.ai/>\n\nListed under UI & UX Design, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

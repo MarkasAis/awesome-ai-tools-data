@@ -1,0 +1,13 @@
+name: "Haptik"
+description: "Haptik, part of Jio, builds conversational AI agents and virtual assistants that handle customer conversations for large companies."
+source_url: "https://www.haptik.ai/"
+featured: false
+category:
+  - "customer-support"
+  - "chatbot-builders"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/haptik.ai.ico"
+markdown: "## Overview\n\nHaptik, part of Jio, builds conversational AI agents and virtual assistants that handle customer conversations for large companies.\n\n## Links\n\n- Website: <https://www.haptik.ai/>\n\nListed under Customer Support, Chatbot Builders.\n"
+updated_at: "2026-12-07 19:52"

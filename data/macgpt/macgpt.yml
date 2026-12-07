@@ -1,0 +1,13 @@
+name: "MacGPT"
+description: "MacGPT is a native Mac app that puts ChatGPT in the menu bar so you can ask questions and get writing help without opening a browser."
+source_url: "https://macgpt.com/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "productivity-tools"
+tags:
+  - "desktop-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/macgpt.com.ico"
+markdown: "## Overview\n\nMacGPT is a native Mac app that puts ChatGPT in the menu bar so you can ask questions and get writing help without opening a browser.\n\n## Links\n\n- Website: <https://macgpt.com/>\n\nListed under AI Chatbots, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

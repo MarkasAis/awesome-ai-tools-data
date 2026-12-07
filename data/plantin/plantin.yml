@@ -1,0 +1,12 @@
+name: "PlantIn"
+description: "PlantIn recognizes plants from a photo, diagnoses ailments, and schedules care and reminders across 17,000+ species, with real botanists available. Use it on web, iOS or Android."
+source_url: "https://myplantin.com/"
+featured: false
+category:
+  - "image-recognition"
+tags:
+  - "mobile-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/myplantin.com.ico"
+markdown: "## Overview\n\nPlantIn recognizes plants from a photo, diagnoses ailments, and schedules care and reminders across 17,000+ species, with real botanists available. Use it on web, iOS or Android.\n\n## Links\n\n- Website: <https://myplantin.com/>\n\nListed under Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

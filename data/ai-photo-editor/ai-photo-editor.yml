@@ -1,0 +1,14 @@
+name: "AI Photo Editor"
+description: "AI Photo Editor offers cleanup, background removal, upscaling and text-to-image tools, and several of them are free without an account."
+source_url: "https://photoeditor.ai/"
+featured: false
+category:
+  - "photo-editors"
+  - "background-removers"
+  - "image-enhancers"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/photoeditor.ai.ico"
+markdown: "## Overview\n\nAI Photo Editor offers cleanup, background removal, upscaling and text-to-image tools, and several of them are free without an account.\n\n## Links\n\n- Website: <https://photoeditor.ai/>\n\nListed under AI Photo Editors, Background Removers, Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

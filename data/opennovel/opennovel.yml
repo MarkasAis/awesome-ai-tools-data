@@ -1,0 +1,13 @@
+name: "OpenNovel"
+description: "OpenNovel translates Korean, Chinese and Japanese web novels and ePub files into English, Spanish, French or German, on both desktop and phone."
+source_url: "https://opennovel.co/"
+featured: false
+category:
+  - "translation"
+tags:
+  - "multilingual"
+  - "mobile-app"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/opennovel.co.ico"
+markdown: "## Overview\n\nOpenNovel translates Korean, Chinese and Japanese web novels and ePub files into English, Spanish, French or German, on both desktop and phone.\n\n## Links\n\n- Website: <https://opennovel.co/>\n\nListed under Translation.\n"
+updated_at: "2026-12-07 19:52"

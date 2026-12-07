@@ -1,0 +1,13 @@
+name: "HiDream.ai"
+description: "Chinese-language creation platform and community built on the company's own multimodal model, with text or image to picture and video, repainting, canvas extension and video editing."
+source_url: "https://hidreamai.com/"
+featured: false
+category:
+  - "image-generators"
+  - "video-generators"
+  - "text-to-image"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/hidreamai.com.ico"
+markdown: "## Overview\n\nChinese-language creation platform and community built on the company's own multimodal model, with text or image to picture and video, repainting, canvas extension and video editing.\n\n## Links\n\n- Website: <https://hidreamai.com/>\n\nListed under AI Image Generators, AI Video Generators, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

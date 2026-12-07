@@ -1,0 +1,14 @@
+name: "PromptLoop"
+description: "PromptLoop uses AI agents to scrape the web, run deep research and enrich CRM records, so B2B sales teams can build and fill datasets quickly."
+source_url: "https://promptloop.com/"
+featured: false
+category:
+  - "web-scraping"
+  - "lead-generation"
+  - "research-tools"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/promptloop.com.ico"
+markdown: "## Overview\n\nPromptLoop uses AI agents to scrape the web, run deep research and enrich CRM records, so B2B sales teams can build and fill datasets quickly.\n\n## Links\n\n- Website: <https://promptloop.com/>\n\nListed under Web Scraping & Data Extraction, Lead Generation, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

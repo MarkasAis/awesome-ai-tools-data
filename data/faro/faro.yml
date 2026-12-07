@@ -1,0 +1,12 @@
+name: "Faro"
+description: "Verify-before-pay trust API for AI agents. Red/yellow/green verdicts for URLs, payees, and x402/AP2/ACP payment counterparties before settlement (advisory; keyed REST + hosted MCP). Ed25519 trust receipts with a Base-anchored transparency log."
+source_url: "https://farofinance.app/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/farofinance.app.ico"
+markdown: "## Overview\r\n\r\nFaro is a verify-before-pay trust API for AI agents. It provides red/yellow/green verdicts for URLs, payees, and payment counterparties before settlement, with Ed25519 trust receipts anchored on Base.\r\n\r\n## Features\r\n\r\n- Verify-before-pay trust API for AI agents\r\n- Red/yellow/green verdicts for URLs, payees, and counterparties\r\n- Supports x402, AP2, and ACP payment counterparties\r\n- Advisory service (pre-settlement)\r\n- Keyed REST API\r\n- Hosted MCP server\r\n- Ed25519 trust receipts\r\n- Base-anchored transparency log\r\n\r\n## Pricing\r\n\r\n- Pay-per-use via x402\r\n\r\n## Deployment\r\n\r\nAPI at api.farofinance.app\r\n- MCP at mcp.farofinance.app\r\n\r\n## Integrations\r\n\r\n- x402 payment protocol\r\n- AP2 protocol\r\n- ACP protocol\r\n- Base mainnet\r\n- REST API\r\n- MCP server\n"
+updated_at: "2026-12-07 19:52"

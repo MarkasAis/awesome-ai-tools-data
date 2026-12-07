@@ -1,0 +1,12 @@
+name: "nunu.ai"
+description: "nunu.ai tests games and apps with AI agents that behave like human players, running on over sixty physical iPhones, Android handsets and PCs to cut manual QA work."
+source_url: "https://nunu.ai/"
+featured: false
+category:
+  - "testing-qa"
+  - "games-game-dev"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/nunu.ai.ico"
+markdown: "## Overview\n\nnunu.ai tests games and apps with AI agents that behave like human players, running on over sixty physical iPhones, Android handsets and PCs to cut manual QA work.\n\n## Links\n\n- Website: <https://nunu.ai/>\n\nListed under Testing & QA, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

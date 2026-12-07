@@ -1,0 +1,13 @@
+name: "Imagelator"
+description: "Imagelator translates the text inside pictures while keeping the original fonts and layout, lets you fix typos afterward, and can be tried online without signing up."
+source_url: "https://imagelator.com/"
+featured: false
+category:
+  - "image-translators"
+  - "ocr"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/imagelator.com.ico"
+markdown: "## Overview\n\nImagelator translates the text inside pictures while keeping the original fonts and layout, lets you fix typos afterward, and can be tried online without signing up.\n\n## Links\n\n- Website: <https://imagelator.com/>\n\nListed under Image Translators, OCR.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Velo"
+description: "Produces video from company context for demos, explainers, training and support replies, including avatar presenters."
+source_url: "https://usevelo.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "ai-avatars-video"
+  - "ugc-ad-videos"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/usevelo.ai.ico"
+markdown: "## Overview\n\nProduces video from company context for demos, explainers, training and support replies, including avatar presenters.\n\n## Links\n\n- Website: <https://usevelo.ai/>\n\nListed under AI Video Generators, AI Avatars & Talking Heads, UGC & Ad Videos.\n"
+updated_at: "2026-12-07 19:52"

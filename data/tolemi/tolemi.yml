@@ -1,0 +1,12 @@
+name: "Tolemi"
+description: "Tolemi offers software for city and county governments that joins up datasets, maps spatial patterns and automates workflows, aimed at tenant protection and neighborhood renewal."
+source_url: "https://tolemi.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "workflow-automation"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/tolemi.com.ico"
+markdown: "## Overview\n\nTolemi offers software for city and county governments that joins up datasets, maps spatial patterns and automates workflows, aimed at tenant protection and neighborhood renewal.\n\n## Links\n\n- Website: <https://tolemi.com/>\n\nListed under Data Analysis & BI, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

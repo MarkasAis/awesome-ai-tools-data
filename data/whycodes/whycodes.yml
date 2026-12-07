@@ -1,0 +1,14 @@
+name: "WhyCodes"
+description: "WhyCodes is a Rust terminal coding agent that works with any provider, offering a fullscreen TUI and a one-shot CLI mode, plus support for LSP, MCP and AGENTS.md files."
+source_url: "https://github.com/whycorporation/whycodes"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nWhyCodes is a Rust terminal coding agent that works with any provider, offering a fullscreen TUI and a one-shot CLI mode, plus support for LSP, MCP and AGENTS.md files.\n\n## Links\n\n- Repository: <https://github.com/whycorporation/whycodes>\n\nLicense: MIT.\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

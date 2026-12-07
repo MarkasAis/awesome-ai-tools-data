@@ -1,0 +1,11 @@
+name: "QwQ-32B"
+description: "Alibaba's specialized 32B reasoning model delivering high performance on complex problem-solving with significantly reduced compute requirements. Achieves comparable performance to DeepSeek-R1 (671B) while using one-tenth the parameters."
+source_url: "https://huggingface.co/Qwen/QwQ-32B"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nQwQ-32B is Alibaba's compact reasoning model released on March 5, 2025. Specializing in complex problem-solving, it delivers frontier reasoning capabilities while requiring dramatically less computational power than larger competitors.\r\n\r\n## Key Achievement\r\n\r\nAchieves performance comparable to DeepSeek-R1 (671B parameters) with only 32 billion parameters, representing a 20x efficiency advantage.\r\n\r\n## Technical Specifications\r\n\r\n- Parameters: 32 billion\r\n- Context Window: 131,072 tokens (approximately 300 pages of text)\r\n- Architecture: Optimized for reasoning workloads\r\n- Training: Multi-stage reinforcement learning\r\n\r\n## Focus Areas\r\n\r\nPrimary focus on:\r\n- Logical reasoning and structured thinking\r\n- Mathematical problem-solving\r\n- Code generation and programming tasks\r\n- Multi-step task decomposition\r\n\r\n## Performance Benchmarks\r\n\r\nExcels across multiple reasoning benchmarks:\r\n- AIME 24: Advanced mathematical reasoning\r\n- Live CodeBench: Coding proficiency\r\n- LiveBench: Objective evaluation\r\n- IFEval: Instruction-following ability\r\n- BFCL: Tool and function-calling capabilities\r\n\r\n## Training Approach\r\n\r\nMulti-stage reinforcement learning process that iteratively improves outputs, resulting in a model excelling in domains requiring structured thinking and systematic problem-solving.\r\n\r\n## Licensing\r\n\r\nAvailable on Hugging Face and Model Scope under Apache 2.0 license for free download and use.\n"
+updated_at: "2026-12-07 19:52"

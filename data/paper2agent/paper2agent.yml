@@ -1,0 +1,12 @@
+name: "Paper2Agent"
+description: "Sandscale runs every coding agent in its own isolated cloud box, a Firecracker microVM, keeping agent workloads off your laptop; it offers a TypeScript SDK, MCP access for Cursor, Codex and Claude Code, and a free plan."
+source_url: "https://paper2agent.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "agent-builders"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/paper2agent.ai.ico"
+markdown: "## Overview\n\nSandscale runs every coding agent in its own isolated cloud box, a Firecracker microVM, keeping agent workloads off your laptop; it offers a TypeScript SDK, MCP access for Cursor, Codex and Claude Code, and a free plan.\n\n## Links\n\n- Website: <https://paper2agent.ai/>\n\nListed under Research Tools, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

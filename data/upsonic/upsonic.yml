@@ -1,0 +1,12 @@
+name: "Upsonic"
+description: "Upsonic lets Python developers build autonomous agents, and includes workflow support, MCP integration and ways to evaluate agent behavior."
+source_url: "https://github.com/Upsonic/Upsonic"
+featured: false
+category:
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nUpsonic lets Python developers build autonomous agents, and includes workflow support, MCP integration and ways to evaluate agent behavior.\n\n## Links\n\n- Repository: <https://github.com/Upsonic/Upsonic>\n\nLicense: MIT.\n\nListed under Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

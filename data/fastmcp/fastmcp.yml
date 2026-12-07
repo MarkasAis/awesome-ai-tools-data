@@ -1,0 +1,13 @@
+name: "FastMCP"
+description: "FastMCP is a Python framework for creating MCP servers and clients plus interactive apps. It handles the protocol details so you only write your own logic."
+source_url: "https://gofastmcp.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/gofastmcp.com.ico"
+markdown: "## Overview\n\nFastMCP is a Python framework for creating MCP servers and clients plus interactive apps. It handles the protocol details so you only write your own logic.\n\n## Links\n\n- Website: <https://gofastmcp.com/>\n\nListed under Developer Tools, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

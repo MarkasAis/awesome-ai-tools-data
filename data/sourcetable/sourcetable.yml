@@ -1,0 +1,12 @@
+name: "Sourcetable"
+description: "An AI spreadsheet that analyzes data, builds financial models and produces charts, reports and Excel templates from plain-language requests."
+source_url: "https://sourcetable.com/"
+featured: false
+category:
+  - "spreadsheets"
+  - "data-analysis"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/sourcetable.com.ico"
+markdown: "## Overview\n\nAn AI spreadsheet that analyzes data, builds financial models and produces charts, reports and Excel templates from plain-language requests.\n\n## Links\n\n- Website: <https://sourcetable.com/>\n\nListed under Spreadsheets, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

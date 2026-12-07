@@ -1,0 +1,12 @@
+name: "NewRoom"
+description: "Interior design assistant for room makeovers, virtual staging and furniture placement, with 3D visualizations for homeowners and designers."
+source_url: "https://newroom.io/"
+featured: false
+category:
+  - "interior-architecture"
+  - "3d-generators"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/newroom.io.ico"
+markdown: "## Overview\n\nInterior design assistant for room makeovers, virtual staging and furniture placement, with 3D visualizations for homeowners and designers.\n\n## Links\n\n- Website: <https://newroom.io/>\n\nListed under Interior & Architecture, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

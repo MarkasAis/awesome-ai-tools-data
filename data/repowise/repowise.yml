@@ -1,0 +1,13 @@
+name: "Repowise"
+description: "Repowise turns a repository into graphs of dependencies, history from git and generated docs, scores code health, finds dead code, and makes all of it available to AI agents via seven MCP tools."
+source_url: "https://github.com/repowise-dev/repowise"
+featured: false
+category:
+  - "api-docs"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nRepowise turns a repository into graphs of dependencies, history from git and generated docs, scores code health, finds dead code, and makes all of it available to AI agents via seven MCP tools.\n\n## Links\n\n- Repository: <https://github.com/repowise-dev/repowise>\n\nLicense: AGPL-3.0.\n\nListed under API Design & Documentation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

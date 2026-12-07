@@ -1,0 +1,13 @@
+name: "Vid.ai"
+description: "Vid.ai makes faceless videos from an idea: it writes the script, adds a voice and edits clips for YouTube, Shorts, TikTok and Reels, then can post them to YouTube."
+source_url: "https://vid.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "short-clips"
+  - "youtube-tools"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/vid.ai.ico"
+markdown: "## Overview\n\nVid.ai makes faceless videos from an idea: it writes the script, adds a voice and edits clips for YouTube, Shorts, TikTok and Reels, then can post them to YouTube.\n\n## Links\n\n- Website: <https://vid.ai/>\n\nListed under AI Video Generators, Short Clips & Repurposing, YouTube Tools.\n"
+updated_at: "2026-12-07 19:52"

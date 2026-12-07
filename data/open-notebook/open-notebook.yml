@@ -1,0 +1,14 @@
+name: "Open Notebook"
+description: "token-optimizer trims the context and token cost of AI coding agents, spotting hidden dead weight and keeping sessions coherent through compaction, with plugins for OpenClaw, OpenCode, Codex and Claude Code."
+source_url: "https://www.open-notebook.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "note-taking"
+tags:
+  - "open-source"
+  - "privacy-focused"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/open-notebook.ai.ico"
+markdown: "## Overview\n\ntoken-optimizer trims the context and token cost of AI coding agents, spotting hidden dead weight and keeping sessions coherent through compaction, with plugins for OpenClaw, OpenCode, Codex and Claude Code.\n\n## Links\n\n- Website: <https://www.open-notebook.ai/>\n\nListed under Research Tools, Notes.\n"
+updated_at: "2026-12-07 19:52"

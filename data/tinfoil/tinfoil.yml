@@ -1,0 +1,15 @@
+name: "Tinfoil"
+description: "Tinfoil runs a private AI cloud designed so even the operator cannot read your prompts, and you can check this yourself. It includes chat, an inference API, containers and agent sandboxes."
+source_url: "https://tinfoil.sh/"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "agent-infrastructure"
+  - "ai-chatbots"
+tags:
+  - "api"
+  - "privacy-focused"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/tinfoil.sh.ico"
+markdown: "## Overview\n\nTinfoil runs a private AI cloud designed so even the operator cannot read your prompts, and you can check this yourself. It includes chat, an inference API, containers and agent sandboxes.\n\n## Links\n\n- Website: <https://tinfoil.sh/>\n\nListed under Model APIs & Hosting, Agent Infrastructure, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

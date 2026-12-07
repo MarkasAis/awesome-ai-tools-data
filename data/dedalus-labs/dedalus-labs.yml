@@ -1,0 +1,14 @@
+name: "Dedalus Labs"
+description: "Dedalus Labs runs always-on virtual machines for agents and gives a single API tying any language model to managed MCP servers."
+source_url: "https://dedaluslabs.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "agent-builders"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/dedaluslabs.ai.ico"
+markdown: "## Overview\n\nDedalus Labs runs always-on virtual machines for agents and gives a single API tying any language model to managed MCP servers.\n\n## Links\n\n- Website: <https://dedaluslabs.ai/>\n\nListed under Agent Infrastructure, Agent Builders & Frameworks, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

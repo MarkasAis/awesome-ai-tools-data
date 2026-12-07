@@ -1,0 +1,12 @@
+name: "Productboard"
+description: "Productboard is an agentic product management system that pulls together revenue figures, customer feedback and usage data so teams can choose what to build."
+source_url: "https://productboard.com/"
+featured: false
+category:
+  - "project-management"
+  - "data-analysis"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/productboard.com.ico"
+markdown: "## Overview\n\nProductboard is an agentic product management system that pulls together revenue figures, customer feedback and usage data so teams can choose what to build.\n\n## Links\n\n- Website: <https://productboard.com/>\n\nListed under Project Management, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

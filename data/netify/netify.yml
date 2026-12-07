@@ -1,0 +1,12 @@
+name: "Netify"
+description: "Netify provides deep packet inspection to identify applications and extract traffic metadata, with live data feeds serving security and analytics."
+source_url: "https://netify.ai/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "data-analysis"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/netify.ai.ico"
+markdown: "## Overview\n\nNetify provides deep packet inspection to identify applications and extract traffic metadata, with live data feeds serving security and analytics.\n\n## Links\n\n- Website: <https://netify.ai/>\n\nListed under Monitoring & Logs, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

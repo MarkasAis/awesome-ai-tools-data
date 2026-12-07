@@ -1,0 +1,13 @@
+name: "AuditZap"
+description: "AuditZap checks a website for SEO, speed and AI visibility problems, then writes code-level fixes ordered by their probable effect on revenue. You can start free."
+source_url: "https://auditzap.io/"
+featured: false
+category:
+  - "seo-tools"
+  - "ai-search-visibility"
+tags:
+  - "free-plan"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/auditzap.io.ico"
+markdown: "## Overview\n\nAuditZap checks a website for SEO, speed and AI visibility problems, then writes code-level fixes ordered by their probable effect on revenue. You can start free.\n\n## Links\n\n- Website: <https://auditzap.io/>\n\nListed under SEO, AI Search Visibility (GEO).\n"
+updated_at: "2026-12-07 19:52"

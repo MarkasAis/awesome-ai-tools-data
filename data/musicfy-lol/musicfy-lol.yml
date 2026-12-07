@@ -1,0 +1,12 @@
+name: "Musicfy LOL"
+description: "Musicfy makes song covers in the voice of a chosen singer, from a catalog of over 100,000 voices or a clone of your own."
+source_url: "https://musicfy.lol/"
+featured: false
+category:
+  - "music-generators"
+  - "voice-cloning"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/musicfy.lol.ico"
+markdown: "## Overview\n\nMusicfy makes song covers in the voice of a chosen singer, from a catalog of over 100,000 voices or a clone of your own.\n\n## Links\n\n- Website: <https://musicfy.lol/>\n\nListed under Music Generators, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

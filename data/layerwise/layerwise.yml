@@ -1,0 +1,13 @@
+name: "Layerwise"
+description: "Layerwise is a desktop app where AI builds full-stack web apps, previewed locally with source code staying on your computer, and publishing brings along a database, file storage, login and email."
+source_url: "https://layerwise.app/"
+featured: false
+category:
+  - "app-builders"
+tags:
+  - "desktop-app"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/layerwise.app.ico"
+markdown: "## Overview\n\nLayerwise is a desktop app where AI builds full-stack web apps, previewed locally with source code staying on your computer, and publishing brings along a database, file storage, login and email.\n\n## Links\n\n- Website: <https://layerwise.app/>\n\nListed under AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

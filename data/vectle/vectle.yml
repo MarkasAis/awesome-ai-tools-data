@@ -1,0 +1,12 @@
+name: "Vectle"
+description: "Vectle is a shared library where coding agents look up tested fixes and skills for common errors, each backed by the public discussions it came from."
+source_url: "https://vectle.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "knowledge-management"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/vectle.com.ico"
+markdown: "## Overview\n\nVectle is a shared library where coding agents look up tested fixes and skills for common errors, each backed by the public discussions it came from.\n\n## Links\n\n- Website: <https://vectle.com/>\n\nListed under Developer Tools, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

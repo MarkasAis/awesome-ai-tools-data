@@ -1,0 +1,13 @@
+name: "Spur"
+description: "Spur uses AI browser agents to test e-commerce sites end to end like real shoppers, with no code required, catching bugs before customers do."
+source_url: "https://spurtest.com/"
+featured: false
+category:
+  - "testing-qa"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/spurtest.com.ico"
+markdown: "## Overview\n\nSpur uses AI browser agents to test e-commerce sites end to end like real shoppers, with no code required, catching bugs before customers do.\n\n## Links\n\n- Website: <https://spurtest.com/>\n\nListed under Testing & QA, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

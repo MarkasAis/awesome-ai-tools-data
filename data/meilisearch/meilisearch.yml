@@ -1,0 +1,16 @@
+name: "MeiliSearch"
+description: "Ultra relevant, instant and typo-tolerant full-text search API. Open source under the MIT license."
+source_url: "https://meilisearch.com/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "ecommerce"
+  - "knowledge-management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/meilisearch.com.ico"
+markdown: "# MeiliSearch\r\n\r\nMeiliSearch is an ultra relevant, instant and typo-tolerant full-text search API.\r\n\r\n## Deployment\r\n\r\nSupports Rust, Docker, deb deployment.\r\n\r\n## License\r\n\r\nMIT License.\r\n\r\n## Repository\r\n\r\nSource code available on GitHub.\n"
+updated_at: "2026-12-07 19:52"

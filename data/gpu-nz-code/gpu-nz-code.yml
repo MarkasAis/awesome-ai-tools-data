@@ -1,0 +1,15 @@
+name: "gpu.nz Code"
+description: "A free open-source desktop agent for coding, built on OpenCode, that edits files and runs tests while an open model like Qwen runs on a cloud GPU billed per minute."
+source_url: "https://gpu.nz/en/code"
+featured: false
+category:
+  - "code-assistants"
+  - "gpu-cloud"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/gpu.nz.ico"
+markdown: "## Overview\n\nA free open-source desktop agent for coding, built on OpenCode, that edits files and runs tests while an open model like Qwen runs on a cloud GPU billed per minute.\n\n## Links\n\n- Website: <https://gpu.nz/en/code>\n\nListed under Code Assistants, GPU Cloud.\n"
+updated_at: "2026-12-07 19:52"

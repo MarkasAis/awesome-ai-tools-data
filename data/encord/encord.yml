@@ -1,0 +1,14 @@
+name: "Encord"
+description: "Encord is a data platform for AI teams to manage, curate and annotate large sets of video, sensor, image and text data used to train and evaluate models."
+source_url: "https://encord.com/"
+featured: false
+category:
+  - "ml-platforms"
+  - "image-recognition"
+  - "health-medicine"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/encord.com.ico"
+markdown: "## Overview\n\nEncord is a data platform for AI teams to manage, curate and annotate large sets of video, sensor, image and text data used to train and evaluate models.\n\n## Links\n\n- Website: <https://encord.com/>\n\nListed under ML Platforms & Training, Image Recognition & Vision, Health & Medicine.\n"
+updated_at: "2026-12-07 19:52"

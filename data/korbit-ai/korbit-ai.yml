@@ -1,0 +1,14 @@
+name: "Korbit AI"
+description: "Korbit reviews pull requests on GitHub and Bitbucket with context-aware AI, finding bugs and suggesting fixes so reviews finish sooner. A 14-day trial is offered."
+source_url: "https://korbit.ai/"
+featured: false
+category:
+  - "code-review"
+  - "developer-tools"
+tags:
+  - "free-trial"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/korbit.ai.ico"
+markdown: "## Overview\n\nKorbit reviews pull requests on GitHub and Bitbucket with context-aware AI, finding bugs and suggesting fixes so reviews finish sooner. A 14-day trial is offered.\n\n## Links\n\n- Website: <https://korbit.ai/>\n\nListed under Code Review, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Qodana"
+description: "Qodana is a static analysis engine from JetBrains that brings IDE inspections into CI pipelines to keep code quality up, with a free try-out."
+source_url: "https://www.jetbrains.com/qodana"
+featured: false
+category:
+  - "code-review"
+  - "developer-tools"
+tags:
+  - "free-trial"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/jetbrains.com.ico"
+markdown: "## Overview\n\nQodana is a static analysis engine from JetBrains that brings IDE inspections into CI pipelines to keep code quality up, with a free try-out.\n\n## Links\n\n- Website: <https://www.jetbrains.com/qodana>\n\nListed under Code Review, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

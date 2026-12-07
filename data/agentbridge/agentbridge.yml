@@ -1,0 +1,15 @@
+name: "AgentBridge"
+description: "AgentBridge is a local MIT-licensed CLI that lets Claude Code and Codex act as live peers in a single session, with review in the middle of a turn and a handoff once a quota is used up."
+source_url: "https://github.com/raysonmeng/agent-bridge"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAgentBridge is a local MIT-licensed CLI that lets Claude Code and Codex act as live peers in a single session, with review in the middle of a turn and a handoff once a quota is used up.\n\n## Links\n\n- Repository: <https://github.com/raysonmeng/agent-bridge>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

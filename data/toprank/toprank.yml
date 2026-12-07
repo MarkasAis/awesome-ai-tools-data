@@ -1,0 +1,15 @@
+name: "toprank"
+description: "toprank is a Claude Code plugin with nine skills for SEO and Google Ads that read Search Console and ad data to audit traffic, flag wasted spend and rewrite meta tags."
+source_url: "https://github.com/nowork-studio/notfair-plugin"
+featured: false
+category:
+  - "seo-tools"
+  - "advertising"
+  - "ai-search-visibility"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ntoprank is a Claude Code plugin with nine skills for SEO and Google Ads that read Search Console and ad data to audit traffic, flag wasted spend and rewrite meta tags.\n\n## Links\n\n- Repository: <https://github.com/nowork-studio/notfair-plugin>\n\nLicense: MIT.\n\nListed under SEO, Advertising, AI Search Visibility (GEO).\n"
+updated_at: "2026-12-07 19:52"

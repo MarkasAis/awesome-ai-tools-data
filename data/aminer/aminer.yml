@@ -1,0 +1,13 @@
+name: "AMiner"
+description: "AMiner is a research assistant built on Zhipu's GLM models, indexing over 300 million papers and 60 million scholars for search, deep investigation, AI reading and literature reviews with real citations."
+source_url: "https://aminer.cn/"
+featured: false
+category:
+  - "research-tools"
+  - "ai-search-engines"
+  - "academic-writing"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/aminer.cn.ico"
+markdown: "## Overview\n\nAMiner is a research assistant built on Zhipu's GLM models, indexing over 300 million papers and 60 million scholars for search, deep investigation, AI reading and literature reviews with real citations.\n\n## Links\n\n- Website: <https://aminer.cn/>\n\nListed under Research Tools, AI Search Engines, Essay & Academic Writing.\n"
+updated_at: "2026-12-07 19:52"

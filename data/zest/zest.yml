@@ -1,0 +1,13 @@
+name: "Zest"
+description: "Zest is a hosted, closed-source analytics service for engineering teams that shows spend, models, tokens and skills used by each developer per coding-agent session, tied to the pull requests that resulted."
+source_url: "https://meetzest.com/"
+featured: false
+category:
+  - "llmops-observability"
+  - "developer-tools"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/meetzest.com.ico"
+markdown: "## Overview\n\nZest is a hosted, closed-source analytics service for engineering teams that shows spend, models, tokens and skills used by each developer per coding-agent session, tied to the pull requests that resulted.\n\n## Links\n\n- Website: <https://meetzest.com/>\n\nListed under LLM Ops & Evaluation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Kling AI"
+description: "Kling is a creative studio that converts text prompts, images and reference material into AI videos and images, adding audio, dialogue and avatars."
+source_url: "https://kling.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "image-generators"
+  - "text-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/kling.ai.ico"
+markdown: "## Overview\n\nKling is a creative studio that converts text prompts, images and reference material into AI videos and images, adding audio, dialogue and avatars.\n\n## Links\n\n- Website: <https://kling.ai/>\n\nListed under AI Video Generators, AI Image Generators, Text to Video.\n"
+updated_at: "2026-12-07 19:52"

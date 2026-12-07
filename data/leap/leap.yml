@@ -1,0 +1,13 @@
+name: "Leap"
+description: "Leap is an AI developer agent that creates apps from a description and deploys them to your own AWS or GCP cloud, so you keep ownership of the code."
+source_url: "https://leap.new/"
+featured: false
+category:
+  - "app-builders"
+  - "code-assistants"
+  - "devops-cloud"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/leap.new.ico"
+markdown: "## Overview\n\nLeap is an AI developer agent that creates apps from a description and deploys them to your own AWS or GCP cloud, so you keep ownership of the code.\n\n## Links\n\n- Website: <https://leap.new/>\n\nListed under AI App Builders, Code Assistants, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

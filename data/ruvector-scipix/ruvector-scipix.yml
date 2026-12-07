@@ -1,0 +1,12 @@
+name: "ruvector-scipix"
+description: "Rust OCR engine for scientific documents, extracting text and mathematical equations to LaTeX, MathML, or plain text. Supports batch processing, content detection for equations/tables/diagrams, confidence scoring, and PDF support. Includes TypeScript client (@ruvector/scipix) and CLI (scipix-cli)."
+source_url: "https://crates.io/crates/ruvector-scipix"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nScientific OCR specialized for equations and technical content.\r\n\r\n## Features\r\n\r\n- Multi-format output: LaTeX, MathML, AsciiMath, plain text, JSON\r\n- Batch processing with parallelism\r\n- Content detection: equations, tables, diagrams\r\n- Confidence scoring per region\r\n- PDF multi-page support\r\n- CLI: scipix-cli ocr/serve/mcp\r\n\r\n## Usage\r\n\r\n```rust\r\n// Rust integration via crate\r\ncargo add ruvector-scipix\r\n```\r\n\r\n```javascript\r\nimport { SciPixClient } from '@ruvector/scipix';\r\nconst client = new SciPixClient({ baseUrl: 'http://localhost:8080' });\r\nconst result = await client.ocrFile('./equation.png', { formats: ['LaTeX'] });\r\n```\r\n\r\n```bash\r\nscipix-cli ocr --input equation.png --format latex\r\n```\r\n\r\n## Pricing\r\n\r\nOpen-source, free.\n"
+updated_at: "2026-12-07 19:52"

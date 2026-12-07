@@ -1,0 +1,14 @@
+name: "ISSEN"
+description: "ISSEN is an AI tutor you talk to for speaking practice across 59 languages: you speak aloud, receive corrections right away and pick up later on web or mobile."
+source_url: "https://issen.com/"
+featured: false
+category:
+  - "language-learning"
+  - "voice-assistants"
+tags:
+  - "multilingual"
+  - "mobile-app"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/issen.com.ico"
+markdown: "## Overview\n\nISSEN is an AI tutor you talk to for speaking practice across 59 languages: you speak aloud, receive corrections right away and pick up later on web or mobile.\n\n## Links\n\n- Website: <https://issen.com/>\n\nListed under Language Learning, Voice Assistants & Voice Agents.\n"
+updated_at: "2026-12-07 19:52"

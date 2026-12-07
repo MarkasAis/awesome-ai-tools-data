@@ -1,0 +1,13 @@
+name: "Ingestro"
+description: "Ingestro, formerly nuvo, has AI agents clean customer data from any file type and set up reusable workflows that run on every new file."
+source_url: "https://ingestro.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "workflow-automation"
+tags:
+  - "no-code"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/ingestro.com.ico"
+markdown: "## Overview\n\nIngestro, formerly nuvo, has AI agents clean customer data from any file type and set up reusable workflows that run on every new file.\n\n## Links\n\n- Website: <https://ingestro.com/>\n\nListed under Document Extraction, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

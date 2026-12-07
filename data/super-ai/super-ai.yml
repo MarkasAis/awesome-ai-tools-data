@@ -1,0 +1,13 @@
+name: "super.AI"
+description: "super.AI lets operations teams describe the document tasks they handle by hand, builds an automated flow for them, and allows human review steps to be added."
+source_url: "https://super.ai/"
+featured: false
+category:
+  - "document-extraction"
+  - "document-assistants"
+  - "workflow-automation"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/super.ai.ico"
+markdown: "## Overview\n\nsuper.AI lets operations teams describe the document tasks they handle by hand, builds an automated flow for them, and allows human review steps to be added.\n\n## Links\n\n- Website: <https://super.ai/>\n\nListed under Document Extraction, Document Assistants, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Otio"
+description: "Otio is a research assistant. Gather papers, web pages, clips and transcripts, put a single question to every source at once, and verify each answer against the page it came from."
+source_url: "https://otio.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "summarizers"
+  - "pdf-tools"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/otio.ai.ico"
+markdown: "## Overview\n\nOtio is a research assistant. Gather papers, web pages, clips and transcripts, put a single question to every source at once, and verify each answer against the page it came from.\n\n## Links\n\n- Website: <https://otio.ai/>\n\nListed under Research Tools, Summarizers, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

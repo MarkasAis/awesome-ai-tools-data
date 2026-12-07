@@ -1,0 +1,13 @@
+name: "知乎直答"
+description: "Zhihu Zhida is the answer search from Zhihu, the Chinese question-and-answer community where professionals and creators share knowledge and experience."
+source_url: "https://zhida.zhihu.com/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "research-tools"
+  - "knowledge-management"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/zhida.zhihu.com.ico"
+markdown: "## Overview\n\nZhihu Zhida is the answer search from Zhihu, the Chinese question-and-answer community where professionals and creators share knowledge and experience.\n\n## Links\n\n- Website: <https://zhida.zhihu.com/>\n\nListed under AI Search Engines, Research Tools, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

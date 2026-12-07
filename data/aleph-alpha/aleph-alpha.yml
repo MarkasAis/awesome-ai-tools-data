@@ -1,0 +1,14 @@
+name: "Aleph Alpha"
+description: "Aleph Alpha builds specialized language models and AI solutions for European companies and public institutions that want sovereign, transparent control of their AI."
+source_url: "https://aleph-alpha.com/"
+featured: false
+category:
+  - "llms"
+  - "document-assistants"
+  - "knowledge-management"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aleph-alpha.com.ico"
+markdown: "## Overview\n\nAleph Alpha builds specialized language models and AI solutions for European companies and public institutions that want sovereign, transparent control of their AI.\n\n## Links\n\n- Website: <https://aleph-alpha.com/>\n\nListed under Large Language Models, Document Assistants, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

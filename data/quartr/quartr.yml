@@ -1,0 +1,15 @@
+name: "Quartr"
+description: "Quartr supplies company earnings calls, transcripts and slide decks along with other filings, structured and delivered live for investment firms and AI products."
+source_url: "https://quartr.com/"
+featured: false
+category:
+  - "research-tools"
+  - "investing-trading"
+  - "transcription"
+tags:
+  - "api"
+  - "enterprise"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/quartr.com.ico"
+markdown: "## Overview\n\nQuartr supplies company earnings calls, transcripts and slide decks along with other filings, structured and delivered live for investment firms and AI products.\n\n## Links\n\n- Website: <https://quartr.com/>\n\nListed under Research Tools, Investing & Trading, Transcription.\n"
+updated_at: "2026-12-07 19:52"

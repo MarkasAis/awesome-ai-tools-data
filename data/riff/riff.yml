@@ -1,0 +1,12 @@
+name: "Riff"
+description: "Riff provides agents for industrial operations that learn how a business runs, act across its systems and work alongside staff."
+source_url: "https://riff.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "autonomous-agents"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/riff.ai.ico"
+markdown: "## Overview\n\nRiff provides agents for industrial operations that learn how a business runs, act across its systems and work alongside staff.\n\n## Links\n\n- Website: <https://riff.ai/>\n\nListed under Agent Builders & Frameworks, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

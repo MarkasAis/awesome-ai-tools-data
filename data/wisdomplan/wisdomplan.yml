@@ -1,0 +1,13 @@
+name: "WisdomPlan"
+description: "WisdomPlan is a community-based learning platform for adults, with personalized learning paths toward mastering skills, especially AI, and advancing a career."
+source_url: "https://wisdomplan.ai/"
+featured: false
+category:
+  - "learning-assistants"
+  - "courses-tutorials"
+  - "coaching"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/wisdomplan.ai.ico"
+markdown: "## Overview\n\nWisdomPlan is a community-based learning platform for adults, with personalized learning paths toward mastering skills, especially AI, and advancing a career.\n\n## Links\n\n- Website: <https://wisdomplan.ai/>\n\nListed under Learning Assistants, Courses & Tutorials, Coaching.\n"
+updated_at: "2026-12-07 19:52"

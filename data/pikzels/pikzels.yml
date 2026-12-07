@@ -1,0 +1,13 @@
+name: "Pikzels"
+description: "Pikzels is an AI thumbnail maker for YouTube that generates designs and scores them, so creators can fix them before publishing."
+source_url: "https://pikzels.com/"
+featured: false
+category:
+  - "thumbnail-makers"
+  - "youtube-tools"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/pikzels.com.ico"
+markdown: "## Overview\n\nPikzels is an AI thumbnail maker for YouTube that generates designs and scores them, so creators can fix them before publishing.\n\n## Links\n\n- Website: <https://pikzels.com/>\n\nListed under Thumbnail Makers, YouTube Tools.\n"
+updated_at: "2026-12-07 19:52"

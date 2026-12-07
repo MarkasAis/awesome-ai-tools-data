@@ -1,0 +1,13 @@
+name: "Figma"
+description: "Figma is a shared canvas where teams move from idea to shipped product, joining design, code and AI features in a single place."
+source_url: "https://figma.com/"
+featured: false
+category:
+  - "design-assistants"
+  - "ui-ux-design"
+  - "team-collaboration"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/figma.com.ico"
+markdown: "## Overview\n\nFigma is a shared canvas where teams move from idea to shipped product, joining design, code and AI features in a single place.\n\n## Links\n\n- Website: <https://figma.com/>\n\nListed under Design Assistants, UI & UX Design, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

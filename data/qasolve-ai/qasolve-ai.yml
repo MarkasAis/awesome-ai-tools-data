@@ -1,0 +1,11 @@
+name: "QASolve.ai"
+description: "QASolve uses AI to test SaaS applications, discovering flows on its own, repairing broken automation and re-checking regressions continuously."
+source_url: "https://qasolve.com/"
+featured: false
+category:
+  - "testing-qa"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/qasolve.com.ico"
+markdown: "## Overview\n\nQASolve uses AI to test SaaS applications, discovering flows on its own, repairing broken automation and re-checking regressions continuously.\n\n## Links\n\n- Website: <https://qasolve.com/>\n\nListed under Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

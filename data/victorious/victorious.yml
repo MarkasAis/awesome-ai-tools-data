@@ -1,0 +1,11 @@
+name: "Victorious"
+description: "Victorious is an award-winning generative engine optimization (GEO) agency known for technical precision. The agency specializes in structured content, rich snippets, and prompt-based optimizations for AI search visibility."
+source_url: "https://victorious.com/"
+featured: false
+category:
+  - "ai-search-visibility"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/victorious.com.ico"
+markdown: "## Overview\r\n\r\nVictorious is an award-winning GEO agency known for technical precision.\r\n\r\n## Services\r\n\r\n- Structured content optimization\r\n- Rich snippets\r\n- Prompt-based optimizations\r\n- Technical GEO\r\n\r\n## Pricing Model\r\n\r\nPaid agency services. Contact for custom pricing.\r\n\r\n## Deployment\r\n\r\nCloud-based agency service.\n"
+updated_at: "2026-12-07 19:52"

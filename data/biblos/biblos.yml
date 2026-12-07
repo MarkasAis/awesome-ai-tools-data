@@ -1,0 +1,13 @@
+name: "Biblos"
+description: "Biblos is a semantic search app for the Bible that retrieves passages by meaning and summarizes them, built as an example of a retrieval architecture."
+source_url: "https://github.com/dssjon/biblos"
+featured: false
+category:
+  - "religion-spirituality"
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nBiblos is a semantic search app for the Bible that retrieves passages by meaning and summarizes them, built as an example of a retrieval architecture.\n\n## Links\n\n- Repository: <https://github.com/dssjon/biblos>\n\nListed under Religion & Spirituality, Vector Databases & Search.\n"
+updated_at: "2026-12-07 19:52"

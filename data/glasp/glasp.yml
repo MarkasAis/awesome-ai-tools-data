@@ -1,0 +1,14 @@
+name: "Glasp"
+description: "Glasp lets people highlight web pages and PDFs, keep and organize what they capture, share it with others, and get AI summaries to support learning."
+source_url: "https://glasp.co/"
+featured: false
+category:
+  - "knowledge-management"
+  - "research-tools"
+  - "note-taking"
+tags:
+  - "browser-extension"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/glasp.co.ico"
+markdown: "## Overview\n\nGlasp lets people highlight web pages and PDFs, keep and organize what they capture, share it with others, and get AI summaries to support learning.\n\n## Links\n\n- Website: <https://glasp.co/>\n\nListed under Knowledge Bases, Research Tools, Notes.\n"
+updated_at: "2026-12-07 19:52"

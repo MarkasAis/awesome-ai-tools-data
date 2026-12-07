@@ -1,0 +1,15 @@
+name: "yoink"
+description: "yoink is a CLI, with a macOS menu bar companion, that switches between logins for Claude Code, Codex, Kimi, Gemini and Copilot, and links API-key providers to thirteen coding agents. Open source."
+source_url: "https://yoink.codes/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/yoink.codes.ico"
+markdown: "## Overview\n\nyoink is a CLI, with a macOS menu bar companion, that switches between logins for Claude Code, Codex, Kimi, Gemini and Copilot, and links API-key providers to thirteen coding agents. Open source.\n\n## Links\n\n- Website: <https://yoink.codes/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

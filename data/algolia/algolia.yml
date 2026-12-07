@@ -1,0 +1,13 @@
+name: "Algolia"
+description: "Search platform with vector search capabilities for fast and relevant AI-powered recommendations and discovery."
+source_url: "https://www.algolia.com/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "ecommerce"
+  - "vector-databases"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/algolia.com.ico"
+markdown: "## Overview\r\n\r\nAlgolia provides vector search integrated with full-text and faceted search.\r\n\r\n## Features\r\n\r\n- Hybrid vector and keyword search\r\n- AI recommendations\r\n- Global replication\r\n\r\n## Pricing\r\n\r\nFreemium model with pay-as-you-go.\n"
+updated_at: "2026-12-07 19:52"

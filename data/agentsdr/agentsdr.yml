@@ -1,0 +1,15 @@
+name: "AgentSDR"
+description: "AgentSDR is an open-source, self-hosted AI sales rep that runs email sequences, outreach on LinkedIn and WhatsApp calling, plus a CRM that sorts each reply and drafts the response."
+source_url: "https://agentsdr.ai/"
+featured: false
+category:
+  - "sales-assistants"
+  - "crm"
+  - "lead-generation"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/agentsdr.ai.ico"
+markdown: "## Overview\n\nAgentSDR is an open-source, self-hosted AI sales rep that runs email sequences, outreach on LinkedIn and WhatsApp calling, plus a CRM that sorts each reply and drafts the response.\n\n## Links\n\n- Website: <https://agentsdr.ai/>\n\nListed under Sales Assistants, CRM, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

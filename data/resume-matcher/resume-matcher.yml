@@ -1,0 +1,15 @@
+name: "Resume Matcher"
+description: "A free open-source resume tool that rewrites your resume for a pasted job posting, scoring ATS fit and drafting a cover letter. It can run locally through Ollama or another AI provider."
+source_url: "https://resumematcher.fyi/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "local"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/resumematcher.fyi.ico"
+markdown: "## Overview\n\nA free open-source resume tool that rewrites your resume for a pasted job posting, scoring ATS fit and drafting a cover letter. It can run locally through Ollama or another AI provider.\n\n## Links\n\n- Website: <https://resumematcher.fyi/>\n\nListed under Resumes & Cover Letters, Job Search.\n"
+updated_at: "2026-12-07 19:52"

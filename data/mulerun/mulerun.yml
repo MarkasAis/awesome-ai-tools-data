@@ -1,0 +1,11 @@
+name: "MuleRun"
+description: "MuleRun is a global marketplace for finding, running and earning from autonomous agents that automate work, creative and finance tasks."
+source_url: "https://mulerun.com/"
+featured: false
+category:
+  - "autonomous-agents"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/mulerun.com.ico"
+markdown: "## Overview\n\nMuleRun is a global marketplace for finding, running and earning from autonomous agents that automate work, creative and finance tasks.\n\n## Links\n\n- Website: <https://mulerun.com/>\n\nListed under Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

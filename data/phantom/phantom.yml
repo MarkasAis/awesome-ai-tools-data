@@ -1,0 +1,15 @@
+name: "Phantom"
+description: "Phantom is a local proxy plus MCP server that hands AI coding agents stand-in tokens instead of your real API keys, letting Codex, Windsurf, Cursor and Claude Code work on a codebase without seeing secrets. Open source."
+source_url: "https://github.com/ashlrai/phantom-secrets"
+featured: false
+category:
+  - "ai-security"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "local"
+  - "privacy-focused"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPhantom is a local proxy plus MCP server that hands AI coding agents stand-in tokens instead of your real API keys, letting Codex, Windsurf, Cursor and Claude Code work on a codebase without seeing secrets. Open source.\n\n## Links\n\n- Repository: <https://github.com/ashlrai/phantom-secrets>\n\nLicense: MIT.\n\nListed under AI Security, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

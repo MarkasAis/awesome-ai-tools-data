@@ -1,0 +1,13 @@
+name: "TEN Framework"
+description: "TEN Framework is an open-source toolkit for building voice AI agents that hold real-time, multimodal conversations."
+source_url: "https://github.com/TEN-framework/ten-framework"
+featured: false
+category:
+  - "agent-builders"
+  - "voice-assistants"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTEN Framework is an open-source toolkit for building voice AI agents that hold real-time, multimodal conversations.\n\n## Links\n\n- Repository: <https://github.com/TEN-framework/ten-framework>\n\nListed under Agent Builders & Frameworks, Voice Assistants & Voice Agents.\n"
+updated_at: "2026-12-07 19:52"

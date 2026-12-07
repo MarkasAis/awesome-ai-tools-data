@@ -1,0 +1,14 @@
+name: "Tabstack"
+description: "Tabstack gives AI models web access through managed research, data extraction and browser automation, keeping user data private and never using it for training."
+source_url: "https://tabstack.ai/"
+featured: false
+category:
+  - "web-scraping"
+  - "agent-infrastructure"
+tags:
+  - "api"
+  - "privacy-focused"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/tabstack.ai.ico"
+markdown: "## Overview\n\nTabstack gives AI models web access through managed research, data extraction and browser automation, keeping user data private and never using it for training.\n\n## Links\n\n- Website: <https://tabstack.ai/>\n\nListed under Web Scraping & Data Extraction, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Genesis World"
+description: "Genesis World is a simulation platform for training general-purpose robots and other embodied AI."
+source_url: "https://github.com/Genesis-Embodied-AI/genesis-world"
+featured: false
+category:
+  - "ai-devices-robots"
+  - "ml-platforms"
+tags:
+  - "open-source"
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGenesis World is a simulation platform for training general-purpose robots and other embodied AI.\n\n## Links\n\n- Repository: <https://github.com/Genesis-Embodied-AI/genesis-world>\n\nLicense: Apache-2.0.\n\nListed under AI Devices & Robots, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

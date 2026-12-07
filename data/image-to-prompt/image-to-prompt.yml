@@ -1,0 +1,13 @@
+name: "Image to Prompt"
+description: "Upload a picture and get a detailed text prompt describing it, usable with Midjourney, Flux, Stable Diffusion and similar generators. Free and unlimited."
+source_url: "https://imagetoprompt.org/"
+featured: false
+category:
+  - "image-to-prompt"
+  - "prompt-tools"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/imagetoprompt.org.ico"
+markdown: "## Overview\n\nUpload a picture and get a detailed text prompt describing it, usable with Midjourney, Flux, Stable Diffusion and similar generators. Free and unlimited.\n\n## Links\n\n- Website: <https://imagetoprompt.org/>\n\nListed under Image to Prompt, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

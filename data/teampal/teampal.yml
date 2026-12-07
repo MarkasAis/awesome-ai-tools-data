@@ -1,0 +1,14 @@
+name: "TeamPal"
+description: "TeamPal lets businesses create and manage custom AI assistants without code, serving both staff and customers, to automate work in different departments."
+source_url: "https://teampal.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "chatbot-builders"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/teampal.ai.ico"
+markdown: "## Overview\n\nTeamPal lets businesses create and manage custom AI assistants without code, serving both staff and customers, to automate work in different departments.\n\n## Links\n\n- Website: <https://teampal.ai/>\n\nListed under Agent Builders & Frameworks, Chatbot Builders, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

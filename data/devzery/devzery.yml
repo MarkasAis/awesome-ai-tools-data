@@ -1,0 +1,12 @@
+name: "Devzery"
+description: "An API testing platform that runs regression, integration and load tests inside CI/CD pipelines to catch bugs before release."
+source_url: "https://devzery.com/"
+featured: false
+category:
+  - "testing-qa"
+  - "api-docs"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/devzery.com.ico"
+markdown: "## Overview\n\nAn API testing platform that runs regression, integration and load tests inside CI/CD pipelines to catch bugs before release.\n\n## Links\n\n- Website: <https://devzery.com/>\n\nListed under Testing & QA, API Design & Documentation.\n"
+updated_at: "2026-12-07 19:52"

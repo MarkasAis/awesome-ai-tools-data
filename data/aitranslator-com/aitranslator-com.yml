@@ -1,0 +1,13 @@
+name: "AITranslator.com"
+description: "AITranslator.com shows translations from several AI engines side by side in over 330 languages, and adds human expertise for higher accuracy."
+source_url: "https://aitranslator.com/"
+featured: false
+category:
+  - "translation"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/aitranslator.com.ico"
+markdown: "## Overview\n\nAITranslator.com shows translations from several AI engines side by side in over 330 languages, and adds human expertise for higher accuracy.\n\n## Links\n\n- Website: <https://aitranslator.com/>\n\nListed under Translation.\n"
+updated_at: "2026-12-07 19:52"

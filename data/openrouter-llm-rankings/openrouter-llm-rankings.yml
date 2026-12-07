@@ -1,0 +1,12 @@
+name: "OpenRouter LLM Rankings"
+description: "A leaderboard ranking language models by actual usage, measured in tokens processed through OpenRouter, showing which models developers choose."
+source_url: "https://openrouter.ai/rankings"
+featured: false
+category:
+  - "llms"
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/openrouter.ai.ico"
+markdown: "## Overview\n\nA leaderboard ranking language models by actual usage, measured in tokens processed through OpenRouter, showing which models developers choose.\n\n## Links\n\n- Website: <https://openrouter.ai/rankings>\n\nListed under Large Language Models, LLM Gateways & Routers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Belva"
+description: "Builds AI assistants and tools for organizations and individuals, covering software development, communication and everyday tasks."
+source_url: "https://www.belva.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "personal-assistants"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/belva.com.ico"
+markdown: "## Overview\n\nBuilds AI assistants and tools for organizations and individuals, covering software development, communication and everyday tasks.\n\n## Links\n\n- Website: <https://www.belva.com/>\n\nListed under Code Assistants, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

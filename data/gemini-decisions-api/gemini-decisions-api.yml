@@ -1,0 +1,14 @@
+name: "Gemini Decisions API"
+description: "Google's Gemini Decisions API returns fast, calibrated multimodal decisions and can evaluate a thousand questions in a single pass. A free tier is available."
+source_url: "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "llms"
+tags:
+  - "api"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/blog.google.ico"
+markdown: "## Overview\n\nGoogle's Gemini Decisions API returns fast, calibrated multimodal decisions and can evaluate a thousand questions in a single pass. A free tier is available.\n\n## Links\n\n- Website: <https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api>\n\nListed under Model APIs & Hosting, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

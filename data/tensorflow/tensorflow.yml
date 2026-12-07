@@ -1,0 +1,13 @@
+name: "TensorFlow"
+description: "TensorFlow is Google's open-source framework for machine learning, giving developers libraries and tools to build, train and deploy models in many environments."
+source_url: "https://tensorflow.org/"
+featured: false
+category:
+  - "ml-platforms"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/tensorflow.org.ico"
+markdown: "## Overview\n\nTensorFlow is Google's open-source framework for machine learning, giving developers libraries and tools to build, train and deploy models in many environments.\n\n## Links\n\n- Website: <https://tensorflow.org/>\n\nListed under ML Platforms & Training, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

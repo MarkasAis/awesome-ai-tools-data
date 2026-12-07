@@ -1,0 +1,13 @@
+name: "Luciq"
+description: "Luciq, previously Instabug, is observability made only for mobile apps, capturing each session and giving teams and AI tools the context to act on bugs and crashes."
+source_url: "https://www.luciq.ai/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "testing-qa"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/luciq.ai.ico"
+markdown: "## Overview\n\nLuciq, previously Instabug, is observability made only for mobile apps, capturing each session and giving teams and AI tools the context to act on bugs and crashes.\n\n## Links\n\n- Website: <https://www.luciq.ai/>\n\nListed under Monitoring & Logs, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

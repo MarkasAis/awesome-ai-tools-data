@@ -1,0 +1,15 @@
+name: "LogLens"
+description: "LogLens is an open-source command-line tool with a web interface and live monitoring that gives your production logs to a language model (DeepSeek or an OpenAI-style API) and replies with likely root causes and fixes."
+source_url: "https://github.com/YaBoom/loglens-zyt"
+featured: false
+category:
+  - "monitoring-logs"
+  - "devops-cloud"
+tags:
+  - "open-source"
+  - "cli"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLogLens is an open-source command-line tool with a web interface and live monitoring that gives your production logs to a language model (DeepSeek or an OpenAI-style API) and replies with likely root causes and fixes.\n\n## Links\n\n- Repository: <https://github.com/YaBoom/loglens-zyt>\n\nLicense: MIT.\n\nListed under Monitoring & Logs, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

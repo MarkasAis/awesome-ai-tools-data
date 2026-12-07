@@ -1,0 +1,11 @@
+name: "RescueTime"
+description: "RescueTime tracks how you spend time automatically and offers AI insights, goals and guided focus sessions for freelancers, small teams and employees."
+source_url: "https://www.rescuetime.com/"
+featured: false
+category:
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/rescuetime.com.ico"
+markdown: "## Overview\n\nRescueTime tracks how you spend time automatically and offers AI insights, goals and guided focus sessions for freelancers, small teams and employees.\n\n## Links\n\n- Website: <https://www.rescuetime.com/>\n\nListed under Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

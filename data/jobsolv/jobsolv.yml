@@ -1,0 +1,12 @@
+name: "Jobsolv"
+description: "Jobsolv is a job board that automates the search for well-paid remote and hybrid roles, tailors resumes to each posting and handles the applications for the job seeker."
+source_url: "https://jobsolv.com/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/jobsolv.com.ico"
+markdown: "## Overview\n\nJobsolv is a job board that automates the search for well-paid remote and hybrid roles, tailors resumes to each posting and handles the applications for the job seeker.\n\n## Links\n\n- Website: <https://jobsolv.com/>\n\nListed under Job Search, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

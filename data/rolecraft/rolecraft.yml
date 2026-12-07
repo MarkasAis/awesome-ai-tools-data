@@ -1,0 +1,14 @@
+name: "RoleCraft"
+description: "RoleCraft is a zero-dependency command-line skill manager that installs agent skills and MCP servers across dozens of coding agents, running a security scan on every install."
+source_url: "https://github.com/rolecraft-sh/rolecraft"
+featured: false
+category:
+  - "developer-tools"
+  - "ai-security"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nRoleCraft is a zero-dependency command-line skill manager that installs agent skills and MCP servers across dozens of coding agents, running a security scan on every install.\n\n## Links\n\n- Repository: <https://github.com/rolecraft-sh/rolecraft>\n\nLicense: MIT.\n\nListed under Developer Tools, AI Security.\n"
+updated_at: "2026-12-07 19:52"

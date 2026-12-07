@@ -1,0 +1,13 @@
+name: "sync."
+description: "sync. offers lipsync and visual dubbing for films, ads and other video, through a web studio or an API, so dialogue can be changed without reshooting."
+source_url: "https://sync.so/"
+featured: false
+category:
+  - "lip-sync"
+  - "video-translation-dubbing"
+tags:
+  - "api"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/sync.so.ico"
+markdown: "## Overview\n\nsync. offers lipsync and visual dubbing for films, ads and other video, through a web studio or an API, so dialogue can be changed without reshooting.\n\n## Links\n\n- Website: <https://sync.so/>\n\nListed under Lip Sync, Video Translation & Dubbing.\n"
+updated_at: "2026-12-07 19:52"

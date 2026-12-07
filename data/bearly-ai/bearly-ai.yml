@@ -1,0 +1,13 @@
+name: "Bearly AI"
+description: "Bearly lets you chat with Anthropic, OpenAI, Google and xAI models from a single app. Chats are encrypted, anonymous toward the model makers and kept out of training data."
+source_url: "https://bearly.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "productivity-tools"
+tags:
+  - "privacy-focused"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/bearly.ai.ico"
+markdown: "## Overview\n\nBearly lets you chat with Anthropic, OpenAI, Google and xAI models from a single app. Chats are encrypted, anonymous toward the model makers and kept out of training data.\n\n## Links\n\n- Website: <https://bearly.ai/>\n\nListed under AI Chatbots, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Frontman"
+description: "Frontman is an AI coding agent that lives in the browser, reads your running app for context and changes frontend code with hot reload, with Vite, Astro and Next.js support."
+source_url: "https://github.com/frontman-ai/frontman"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFrontman is an AI coding agent that lives in the browser, reads your running app for context and changes frontend code with hot reload, with Vite, Astro and Next.js support.\n\n## Links\n\n- Repository: <https://github.com/frontman-ai/frontman>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

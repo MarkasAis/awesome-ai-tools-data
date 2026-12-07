@@ -1,0 +1,14 @@
+name: "Textero AI"
+description: "Textero drafts structured essays with real citations for students, and also offers PDF uploads and a plagiarism check. A free trial is available."
+source_url: "https://textero.io/"
+featured: false
+category:
+  - "academic-writing"
+  - "research-tools"
+  - "plagiarism-checkers"
+tags:
+  - "free-trial"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/textero.io.ico"
+markdown: "## Overview\n\nTextero drafts structured essays with real citations for students, and also offers PDF uploads and a plagiarism check. A free trial is available.\n\n## Links\n\n- Website: <https://textero.io/>\n\nListed under Essay & Academic Writing, Research Tools, Plagiarism Checkers.\n"
+updated_at: "2026-12-07 19:52"

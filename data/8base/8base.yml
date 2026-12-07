@@ -1,0 +1,13 @@
+name: "8base"
+description: "8base is an AI-first low-code platform that takes a team from an idea to a working application, with a managed backend and GraphQL API."
+source_url: "https://8base.com/"
+featured: false
+category:
+  - "app-builders"
+  - "no-code-low-code"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/8base.com.ico"
+markdown: "## Overview\n\n8base is an AI-first low-code platform that takes a team from an idea to a working application, with a managed backend and GraphQL API.\n\n## Links\n\n- Website: <https://8base.com/>\n\nListed under AI App Builders, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

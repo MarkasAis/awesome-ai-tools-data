@@ -1,0 +1,13 @@
+name: "Clarity AI"
+description: "Clarity AI is an AI-native platform offering sustainability and investment analysis, built around data beyond traditional financial figures."
+source_url: "https://clarity.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "investing-trading"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/clarity.ai.ico"
+markdown: "## Overview\n\nClarity AI is an AI-native platform offering sustainability and investment analysis, built around data beyond traditional financial figures.\n\n## Links\n\n- Website: <https://clarity.ai/>\n\nListed under Data Analysis & BI, Investing & Trading.\n"
+updated_at: "2026-12-07 19:52"

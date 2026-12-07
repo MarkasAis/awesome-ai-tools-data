@@ -1,0 +1,14 @@
+name: "Normain"
+description: "Normain analyzes documents for teams in audit, governance and risk, and M&A, attaching a source citation to each answer so experts can verify it."
+source_url: "https://normain.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "legal"
+  - "document-assistants"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/normain.com.ico"
+markdown: "## Overview\n\nNormain analyzes documents for teams in audit, governance and risk, and M&A, attaching a source citation to each answer so experts can verify it.\n\n## Links\n\n- Website: <https://normain.com/>\n\nListed under Document Extraction, Legal & Contracts, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

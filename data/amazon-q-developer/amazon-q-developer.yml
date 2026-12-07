@@ -1,0 +1,13 @@
+name: "Amazon Q Developer"
+description: "Amazon Q Developer is an AI coding assistant for IDEs like VS Code and IntelliJ that offers chat and agentic workflows for large projects."
+source_url: "https://aws.amazon.com/q/developer/build/?trk=fd6bb27a-13b0-4286-8269-c7b1cfaa29f0&sc_channel=el"
+featured: false
+category:
+  - "code-assistants"
+  - "devops-cloud"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Overview\n\nAmazon Q Developer is an AI coding assistant for IDEs like VS Code and IntelliJ that offers chat and agentic workflows for large projects.\n\n## Links\n\n- Website: <https://aws.amazon.com/q/developer/build/?trk=fd6bb27a-13b0-4286-8269-c7b1cfaa29f0&sc_channel=el>\n\nListed under Code Assistants, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "RUMMY"
+description: "GPU-accelerated vector query processing system using CUDA to handle datasets larger than GPU memory via reordered pipelining and cluster-based retrofitting. Supports batch queries with up to 135x speedup over traditional GPU methods and 23x vs CPU-only for large-scale similarity search and MIPS."
+source_url: "https://github.com/pkusys/Rummy"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nRUMMY is the first GPU-accelerated vector query processing system that achieves high performance and supports large vector datasets beyond GPU memory. Developed by researchers from Peking University, the system was presented at USENIX NSDI '24.\r\n\r\n## Key Features\r\n\r\n- **Reordered Pipelining**: Exploits characteristics of vector query processing to efficiently pipeline data transmission from host memory to GPU memory and query processing in GPU\r\n- **Cluster-Based Retrofitting**: Eliminates redundant data transmission across queries in a batch\r\n- **Dynamic Kernel Padding**: Maximizes spatial and temporal GPU utilization for GPU computation with cluster balancing\r\n- **Query-Aware Optimization**: Reorders and groups queries to optimally overlap transmission and computation\r\n\r\n## Performance\r\n\r\n- Outperforms IVF-GPU with CUDA unified memory by up to 135×\r\n- Achieves up to 23.1× better performance compared to CPU-based solutions (with 64 vCPUs)\r\n- Up to 37.7× more cost-effective than CPU implementations\r\n\r\n## Use Cases\r\n\r\n- Billion-scale vector similarity search\r\n- Maximum inner product search (MIPS)\r\n- Large-scale semantic search applications\r\n- GPU-accelerated RAG systems\r\n\r\n## Technical Architecture\r\n\r\nRUMMY addresses the challenge of processing vector queries on datasets that exceed GPU memory capacity. The core innovation is a novel reordered pipelining technique that leverages three key ideas to achieve optimal performance with limited GPU memory.\r\n\r\n## Availability\r\n\r\nRUMMY is open-source and available on GitHub at pkusys/Rummy.\n"
+updated_at: "2026-12-07 19:52"

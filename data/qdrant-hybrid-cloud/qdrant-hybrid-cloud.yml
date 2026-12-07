@@ -1,0 +1,12 @@
+name: "Qdrant Hybrid Cloud"
+description: "Industry-first managed vector database deployable in any environment - cloud, on-premise, or edge. Kubernetes-native with complete data sovereignty while maintaining managed service convenience."
+source_url: "https://qdrant.tech/hybrid-cloud"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/qdrant.tech.ico"
+markdown: "## Overview\r\n\r\nQdrant Hybrid Cloud is the industry's first managed vector database that can be deployed in any environment - cloud, on-premise, or edge. It integrates Kubernetes clusters from any setting into a unified, enterprise-grade managed service.\r\n\r\n## Key Innovation\r\n\r\nBring Your Own Cloud (BYOC) approach:\r\n- Deploy Qdrant as a managed service on your infrastructure\r\n- Maintain complete data sovereignty\r\n- Benefit from managed service convenience\r\n- No vendor lock-in for infrastructure\r\n\r\n## Deployment Flexibility\r\n\r\n### Supported Platforms\r\n\r\n**Cloud Providers**:\r\n- Amazon Web Services (AWS)\r\n- Google Cloud Platform (GCP)\r\n- Microsoft Azure\r\n- Oracle Cloud Infrastructure (OCI)\r\n- Vultr\r\n- DigitalOcean\r\n- Scaleway\r\n- STACKIT\r\n- Civo\r\n- OVHcloud\r\n\r\n**On-Premise & Edge**:\r\n- Red Hat OpenShift\r\n- VMware vSphere\r\n- Custom Kubernetes clusters\r\n- Edge environments\r\n\r\n**Architectures**:\r\n- x86_64 (Intel/AMD)\r\n- ARM64 (Apple Silicon, Graviton)\r\n\r\n## Pricing\r\n\r\nAvailable as part of Qdrant Enterprise plan.\n"
+updated_at: "2026-12-07 19:52"

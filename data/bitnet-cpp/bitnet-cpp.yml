@@ -1,0 +1,13 @@
+name: "bitnet.cpp"
+description: "bitnet.cpp is Microsoft's official inference framework for running 1-bit large language models efficiently."
+source_url: "https://github.com/microsoft/BitNet"
+featured: false
+category:
+  - "local-ai"
+  - "model-apis-hosting"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nbitnet.cpp is Microsoft's official inference framework for running 1-bit large language models efficiently.\n\n## Links\n\n- Repository: <https://github.com/microsoft/BitNet>\n\nLicense: MIT.\n\nListed under Local AI, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

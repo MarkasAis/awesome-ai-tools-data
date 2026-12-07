@@ -1,0 +1,12 @@
+name: "MeMemo"
+description: "A JavaScript library that brings vector search and RAG (Retrieval-Augmented Generation) to browser environments, enabling efficient searching through millions of vectors using HNSW algorithm with IndexedDB and Web Workers."
+source_url: "https://github.com/poloclub/mememo"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nMeMemo is a JavaScript library that brings RAG and vector search to browser environments. MeMemo adapts the state-of-the-art approximate nearest neighbor search technique HNSW to browser environments.\r\n\r\n## Key Features\r\n\r\n- **Browser-Native**: Developed with modern Web technologies like IndexedDB and Web Workers\r\n- **Client-Side Processing**: Leverages client-side hardware capabilities to efficiently search through millions of high-dimensional vectors in browsers\r\n- **Easy Integration**: Install with a single command `npm install mememo` and import into any web app\r\n- **Framework Agnostic**: Works with JavaScript, TypeScript, React, Svelte, or Lit\r\n- **HNSW Algorithm**: Uses state-of-the-art approximate nearest neighbor search\r\n\r\n## Purpose\r\n\r\nMeMemo is the first JavaScript toolkit that offloads vector storage and dense retrieval to the client, empowering a broader range of audiences to leverage cutting-edge retrieval techniques to enhance their LLM experiences.\r\n\r\n## Applications\r\n\r\nEnables private, on-device RAG for personalized text generation without sending data to external servers. Includes RAG Playground demo application.\r\n\r\n## Resources\r\n\r\n- GitHub: https://github.com/poloclub/mememo\r\n- NPM Package: https://www.npmjs.com/package/mememo\r\n- Website: https://poloclub.github.io/mememo/\n"
+updated_at: "2026-12-07 19:52"

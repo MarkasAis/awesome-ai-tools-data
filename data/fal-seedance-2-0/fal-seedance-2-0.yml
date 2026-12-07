@@ -1,0 +1,13 @@
+name: "fal Seedance 2.0"
+description: "fal serves ByteDance's Seedance 2.0 through a serverless API, a video model with film-style visuals, built-in sound, realistic physics and camera direction."
+source_url: "https://fal.ai/seedance-2.0"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "text-to-video"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/fal.ai.ico"
+markdown: "## Overview\n\nfal serves ByteDance's Seedance 2.0 through a serverless API, a video model with film-style visuals, built-in sound, realistic physics and camera direction.\n\n## Links\n\n- Website: <https://fal.ai/seedance-2.0>\n\nListed under Model APIs & Hosting, Text to Video.\n"
+updated_at: "2026-12-07 19:52"

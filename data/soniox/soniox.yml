@@ -1,0 +1,15 @@
+name: "Soniox"
+description: "Soniox offers a single speech API covering live transcription, speech synthesis and translation across 60+ languages, tuned for low-latency voice products."
+source_url: "https://soniox.com/"
+featured: false
+category:
+  - "speech-to-text"
+  - "voice-translation"
+  - "text-to-speech"
+tags:
+  - "api"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/soniox.com.ico"
+markdown: "## Overview\n\nSoniox offers a single speech API covering live transcription, speech synthesis and translation across 60+ languages, tuned for low-latency voice products.\n\n## Links\n\n- Website: <https://soniox.com/>\n\nListed under Speech to Text, Voice Translation, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

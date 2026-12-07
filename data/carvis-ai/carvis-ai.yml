@@ -1,0 +1,12 @@
+name: "Carvis.AI"
+description: "Carvis.AI is an assistant for auto repair shops that helps service advisors go from vehicle inspection to a repair estimate within seconds, with AI agents finishing the remaining tasks."
+source_url: "https://carvis.ai/"
+featured: false
+category:
+  - "productivity-tools"
+  - "data-analysis"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/carvis.ai.ico"
+markdown: "## Overview\n\nCarvis.AI is an assistant for auto repair shops that helps service advisors go from vehicle inspection to a repair estimate within seconds, with AI agents finishing the remaining tasks.\n\n## Links\n\n- Website: <https://carvis.ai/>\n\nListed under Productivity Tools, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

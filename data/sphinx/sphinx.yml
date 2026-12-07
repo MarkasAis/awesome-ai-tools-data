@@ -1,0 +1,13 @@
+name: "Sphinx"
+description: "Sphinx applies AI agents to financial operations, covering case resolution, investigations and customer onboarding, and is certified under ISO 27001 and SOC 2 Type II."
+source_url: "https://sphinxhq.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "agent-builders"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/sphinxhq.com.ico"
+markdown: "## Overview\n\nSphinx applies AI agents to financial operations, covering case resolution, investigations and customer onboarding, and is certified under ISO 27001 and SOC 2 Type II.\n\n## Links\n\n- Website: <https://sphinxhq.com/>\n\nListed under Workflow Automation, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Solo"
+description: "Solo is a programmable control layer where coding agents such as Claude, Codex and OpenCode run next to your local dev stack, connected by MCP, HTTP or a CLI."
+source_url: "https://soloterm.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-builders"
+tags:
+  - "cli"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/soloterm.com.ico"
+markdown: "## Overview\n\nSolo is a programmable control layer where coding agents such as Claude, Codex and OpenCode run next to your local dev stack, connected by MCP, HTTP or a CLI.\n\n## Links\n\n- Website: <https://soloterm.com/>\n\nListed under Developer Tools, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

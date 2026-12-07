@@ -1,0 +1,13 @@
+name: "度加创作工具"
+description: "Baidu's Dujia is a content creation platform that turns text or images into finished videos and offers AI digital humans, gathering Baidu's generative AI features."
+source_url: "https://aigc.baidu.com/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+  - "ai-avatars-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/aigc.baidu.com.ico"
+markdown: "## Overview\n\nBaidu's Dujia is a content creation platform that turns text or images into finished videos and offers AI digital humans, gathering Baidu's generative AI features.\n\n## Links\n\n- Website: <https://aigc.baidu.com/>\n\nListed under AI Video Generators, Text to Video, AI Avatars & Talking Heads.\n"
+updated_at: "2026-12-07 19:52"

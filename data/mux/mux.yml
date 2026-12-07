@@ -1,0 +1,12 @@
+name: "Mux"
+description: "Mux is a video API for developers, helping teams ship video quickly and cost-effectively, including video used in AI workflows."
+source_url: "https://mux.com/"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/mux.com.ico"
+markdown: "## Overview\n\nMux is a video API for developers, helping teams ship video quickly and cost-effectively, including video used in AI workflows.\n\n## Links\n\n- Website: <https://mux.com/>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

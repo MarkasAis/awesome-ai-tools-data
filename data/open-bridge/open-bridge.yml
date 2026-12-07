@@ -1,0 +1,13 @@
+name: "open-bridge"
+description: "open-bridge keeps a git repository of text files, written in markdown and YAML, covering your clients, repos, to-dos, journal and reusable skills, so Copilot CLI, Codex and Claude Code begin each session already informed."
+source_url: "https://github.com/bks-lab/open-bridge"
+featured: false
+category:
+  - "developer-tools"
+  - "knowledge-management"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nopen-bridge keeps a git repository of text files, written in markdown and YAML, covering your clients, repos, to-dos, journal and reusable skills, so Copilot CLI, Codex and Claude Code begin each session already informed.\n\n## Links\n\n- Repository: <https://github.com/bks-lab/open-bridge>\n\nLicense: MIT.\n\nListed under Developer Tools, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Pixazo"
+description: "Pixazo is a creative studio for images, video and audio, with one API reaching top visual models and an agent that helps build faster."
+source_url: "https://www.pixazo.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "video-generators"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/pixazo.ai.ico"
+markdown: "## Overview\n\nPixazo is a creative studio for images, video and audio, with one API reaching top visual models and an agent that helps build faster.\n\n## Links\n\n- Website: <https://www.pixazo.ai/>\n\nListed under AI Image Generators, AI Video Generators, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

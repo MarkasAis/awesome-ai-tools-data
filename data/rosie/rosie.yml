@@ -1,0 +1,12 @@
+name: "Rosie"
+description: "Rosie is an AI call answering service for small businesses that picks up calls around the clock instead of sending callers to voicemail."
+source_url: "https://heyrosie.com/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/heyrosie.com.ico"
+markdown: "## Overview\n\nRosie is an AI call answering service for small businesses that picks up calls around the clock instead of sending callers to voicemail.\n\n## Links\n\n- Website: <https://heyrosie.com/>\n\nListed under Voice Assistants & Voice Agents, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

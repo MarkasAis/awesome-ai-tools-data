@@ -1,0 +1,12 @@
+name: "Zibra AI"
+description: "Zibra AI develops a GPU-native storage format for volumetric 3D and 4D content, shrinking simulation output, effects assets and datasets for physics AI so they remain streamable."
+source_url: "https://zibra.ai/"
+featured: false
+category:
+  - "3d-generators"
+  - "developer-tools"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/zibra.ai.ico"
+markdown: "## Overview\n\nZibra AI develops a GPU-native storage format for volumetric 3D and 4D content, shrinking simulation output, effects assets and datasets for physics AI so they remain streamable.\n\n## Links\n\n- Website: <https://zibra.ai/>\n\nListed under 3D Model Generators, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

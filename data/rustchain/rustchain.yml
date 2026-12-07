@@ -1,0 +1,14 @@
+name: "RustChain"
+description: "Decentralized proof-of-stake blockchain with x402 payment integration for AI agent micropayments. Features attestation-based consensus, hardware-bound validators, and RTC token economy with native x402 support for autonomous agent transactions."
+source_url: "https://github.com/Scottcjn/Rustchain"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "api"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nRustChain is a decentralized proof-of-stake blockchain with x402 payment integration for AI agent micropayments.\r\n\r\n## Features\r\n\r\n- Decentralized proof-of-stake blockchain\r\n- x402 payment integration for AI agent micropayments\r\n- Attestation-based consensus\r\n- Hardware-bound validators\r\n- RTC token economy\r\n- Native x402 support for autonomous agent transactions\r\n\r\n## Pricing\r\n\r\nNot specified.\n"
+updated_at: "2026-12-07 19:52"

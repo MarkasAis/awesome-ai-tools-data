@@ -1,0 +1,12 @@
+name: "hnswlib-node"
+description: "hnswlib-node provides Node.js bindings for the HNSWLib C++ library, enabling fast ANN vector search from JavaScript and TypeScript with file persistence, filtering and LangChain integration."
+source_url: "https://github.com/yoshoku/hnswlib-node"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nhnswlib-node is a JavaScript/TypeScript SDK providing Node.js bindings to HNSWLib for approximate nearest-neighbor vector search.\r\n\r\n## SDK Features\r\n\r\n- Async operations for non-blocking queries\r\n- Multi-threading support\r\n- Distance metrics: L2 (Euclidean), Cosine, Inner Product\r\n- File persistence: save/load indices to disk\r\n- Custom filter functions\r\n- LangChain vector store integration\r\n\r\n## Use Cases\r\n\r\n- Integrate vector search into Node.js web apps\r\n- Serverless RAG pipelines\r\n- Real-time recommendation systems\r\n- Semantic search backends\r\n\r\n## Comparisons\r\n\r\n- Official community JS bindings vs. Python hnswlib\r\n- Lighter than full DBs (e.g., Chroma, LanceDB) for JS stacks\r\n\r\n## Installation\r\n\r\n```bash\r\nnpm install hnswlib-node\r\n```\r\n\r\n## Pricing\r\n\r\nFree and open-source (Apache 2.0).\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Boltic.io"
+description: "Boltic, from Fynd, is an enterprise automation platform that uses AI to run workflows across finance, ecommerce, healthcare and support teams."
+source_url: "https://boltic.io/"
+featured: false
+category:
+  - "workflow-automation"
+  - "no-code-low-code"
+tags:
+  - "enterprise"
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/boltic.io.ico"
+markdown: "## Overview\n\nBoltic, from Fynd, is an enterprise automation platform that uses AI to run workflows across finance, ecommerce, healthcare and support teams.\n\n## Links\n\n- Website: <https://boltic.io/>\n\nListed under Workflow Automation, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Rovai AI"
+description: "Rovai AI is a desktop and web workspace that turns coding agents, among them Claude Code and Codex CLI, into persistent teams that share chats, hand off tasks and keep shared memory."
+source_url: "https://github.com/murray17/rovai-ai"
+featured: false
+category:
+  - "code-assistants"
+  - "team-collaboration"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nRovai AI is a desktop and web workspace that turns coding agents, among them Claude Code and Codex CLI, into persistent teams that share chats, hand off tasks and keep shared memory.\n\n## Links\n\n- Repository: <https://github.com/murray17/rovai-ai>\n\nLicense: MIT.\n\nListed under Code Assistants, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

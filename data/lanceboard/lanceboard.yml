@@ -1,0 +1,12 @@
+name: "Lanceboard"
+description: "Lanceboard is a freelance marketplace: write your tasks as a checklist and AI matches each one with a suitable freelancer."
+source_url: "https://lanceboard.com/"
+featured: false
+category:
+  - "project-management"
+  - "recruiting-hr"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/lanceboard.com.ico"
+markdown: "## Overview\n\nLanceboard is a freelance marketplace: write your tasks as a checklist and AI matches each one with a suitable freelancer.\n\n## Links\n\n- Website: <https://lanceboard.com/>\n\nListed under Project Management, Recruiting & HR.\n"
+updated_at: "2026-12-07 19:52"

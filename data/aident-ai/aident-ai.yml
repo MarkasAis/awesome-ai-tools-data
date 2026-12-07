@@ -1,0 +1,12 @@
+name: "Aident AI"
+description: "Aident Loadout offers apps for AI agents: connect an app once and give an agent working capabilities without a lengthy setup."
+source_url: "https://aident.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "workflow-automation"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aident.ai.ico"
+markdown: "## Overview\n\nAident Loadout offers apps for AI agents: connect an app once and give an agent working capabilities without a lengthy setup.\n\n## Links\n\n- Website: <https://aident.ai/>\n\nListed under Agent Infrastructure, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

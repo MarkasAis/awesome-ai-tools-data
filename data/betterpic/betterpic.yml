@@ -1,0 +1,12 @@
+name: "BetterPic"
+description: "BetterPic generates professional-looking AI headshots for people who need work photos without a photo shoot."
+source_url: "https://betterpic.io/"
+featured: false
+category:
+  - "avatar-generators"
+  - "photo-editors"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/betterpic.io.ico"
+markdown: "## Overview\n\nBetterPic generates professional-looking AI headshots for people who need work photos without a photo shoot.\n\n## Links\n\n- Website: <https://betterpic.io/>\n\nListed under Avatars & Headshots, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

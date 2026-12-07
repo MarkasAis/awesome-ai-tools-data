@@ -1,0 +1,14 @@
+name: "Payo"
+description: "Payo asks about your stack in one interview, then produces AGENTS.md, project skills, git hooks and agent hooks that stop any push where the agent ignored your rules; it fits Claude Code, Cursor and others."
+source_url: "https://github.com/uttam-gelot/payo"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPayo asks about your stack in one interview, then produces AGENTS.md, project skills, git hooks and agent hooks that stop any push where the agent ignored your rules; it fits Claude Code, Cursor and others.\n\n## Links\n\n- Repository: <https://github.com/uttam-gelot/payo>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

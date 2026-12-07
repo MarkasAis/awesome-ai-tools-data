@@ -1,0 +1,13 @@
+name: "CoreViz Studio"
+description: "CoreViz Studio helps organizations organize, search, analyze and edit large photo and video collections with AI, and needs no coding."
+source_url: "https://coreviz.io/"
+featured: false
+category:
+  - "image-recognition"
+  - "photo-editors"
+tags:
+  - "no-code"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/coreviz.io.ico"
+markdown: "## Overview\n\nCoreViz Studio helps organizations organize, search, analyze and edit large photo and video collections with AI, and needs no coding.\n\n## Links\n\n- Website: <https://coreviz.io/>\n\nListed under Image Recognition & Vision, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

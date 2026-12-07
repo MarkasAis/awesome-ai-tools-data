@@ -1,0 +1,12 @@
+name: "Lemonaide"
+description: "Melody and chord generator for music producers, built with input from established hit makers. It outputs MIDI or audio and connects with DAW software."
+source_url: "https://lemonaide.ai/"
+featured: false
+category:
+  - "music-generators"
+tags:
+  - "plugin"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/lemonaide.ai.ico"
+markdown: "## Overview\n\nMelody and chord generator for music producers, built with input from established hit makers. It outputs MIDI or audio and connects with DAW software.\n\n## Links\n\n- Website: <https://lemonaide.ai/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

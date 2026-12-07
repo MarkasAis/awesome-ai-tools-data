@@ -1,0 +1,13 @@
+name: "cvbuilder.me"
+description: "A Persian-language online resume maker that uses AI to build job or academic resumes and exports them as PDF in 32 templates or Word in 7."
+source_url: "https://cvbuilder.me/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+tags:
+  - "multilingual"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/cvbuilder.me.ico"
+markdown: "## Overview\n\nA Persian-language online resume maker that uses AI to build job or academic resumes and exports them as PDF in 32 templates or Word in 7.\n\n## Links\n\n- Website: <https://cvbuilder.me/>\n\nListed under Resumes & Cover Letters, Job Search.\n"
+updated_at: "2026-12-07 19:52"

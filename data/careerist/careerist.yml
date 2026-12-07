@@ -1,0 +1,12 @@
+name: "Careerist"
+description: "Online, mentor-led training for people without a tech background, followed by job placement help toward roles such as software testing in the U.S."
+source_url: "https://careerist.cc/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "job-search"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/careerist.cc.ico"
+markdown: "## Overview\n\nOnline, mentor-led training for people without a tech background, followed by job placement help toward roles such as software testing in the U.S.\n\n## Links\n\n- Website: <https://careerist.cc/>\n\nListed under Courses & Tutorials, Job Search.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Kickresume"
+description: "Kickresume helps job seekers write resumes and cover letters with AI, using recruiter-reviewed templates and suggestions that match a target job."
+source_url: "https://kickresume.com/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/kickresume.com.ico"
+markdown: "## Overview\n\nKickresume helps job seekers write resumes and cover letters with AI, using recruiter-reviewed templates and suggestions that match a target job.\n\n## Links\n\n- Website: <https://kickresume.com/>\n\nListed under Resumes & Cover Letters, Job Search.\n"
+updated_at: "2026-12-07 19:52"

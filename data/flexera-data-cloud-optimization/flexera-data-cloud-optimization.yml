@@ -1,0 +1,14 @@
+name: "Flexera Data Cloud Optimization"
+description: "This Flexera product, previously Chaos Genius, tunes queries, workloads and instances and cuts wasted storage to lower Databricks and Snowflake spending."
+source_url: "https://www.flexera.com/products/flexera-one/data-cloud-optimization"
+featured: false
+category:
+  - "data-analysis"
+  - "monitoring-logs"
+  - "devops-cloud"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/flexera.com.ico"
+markdown: "## Overview\n\nThis Flexera product, previously Chaos Genius, tunes queries, workloads and instances and cuts wasted storage to lower Databricks and Snowflake spending.\n\n## Links\n\n- Website: <https://www.flexera.com/products/flexera-one/data-cloud-optimization>\n\nListed under Data Analysis & BI, Monitoring & Logs, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

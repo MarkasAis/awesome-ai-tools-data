@@ -1,0 +1,14 @@
+name: "tldraw"
+description: "A free whiteboard for instant collaboration with no signup, on any device, built on an open-source canvas SDK for React developers."
+source_url: "https://tldraw.com/"
+featured: false
+category:
+  - "team-collaboration"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/tldraw.com.ico"
+markdown: "## Overview\n\nA free whiteboard for instant collaboration with no signup, on any device, built on an open-source canvas SDK for React developers.\n\n## Links\n\n- Website: <https://tldraw.com/>\n\nListed under Team Collaboration, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

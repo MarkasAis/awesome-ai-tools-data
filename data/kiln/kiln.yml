@@ -1,0 +1,16 @@
+name: "Kiln"
+description: "Kiln is a free desktop app, backed by an open-source library, for assembling AI systems: it covers evaluation, retrieval-augmented generation, agents, synthetic training data, prompt optimization and fine-tuning."
+source_url: "https://kiln.app/"
+featured: false
+category:
+  - "ml-platforms"
+  - "llmops-observability"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "no-code"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/kiln.app.ico"
+markdown: "## Overview\n\nKiln is a free desktop app, backed by an open-source library, for assembling AI systems: it covers evaluation, retrieval-augmented generation, agents, synthetic training data, prompt optimization and fine-tuning.\n\n## Links\n\n- Website: <https://kiln.app/>\n\nListed under ML Platforms & Training, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

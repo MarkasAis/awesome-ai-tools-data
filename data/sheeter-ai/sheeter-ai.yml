@@ -1,0 +1,12 @@
+name: "Sheeter.ai"
+description: "Sheeter.ai generates formulas for Excel and Google Sheets from plain descriptions, saving users the work of writing them by hand."
+source_url: "https://sheeter.ai/"
+featured: false
+category:
+  - "spreadsheets"
+  - "code-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/sheeter.ai.ico"
+markdown: "## Overview\n\nSheeter.ai generates formulas for Excel and Google Sheets from plain descriptions, saving users the work of writing them by hand.\n\n## Links\n\n- Website: <https://sheeter.ai/>\n\nListed under Spreadsheets, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

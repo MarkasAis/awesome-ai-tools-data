@@ -1,0 +1,13 @@
+name: "audiocraft"
+description: "Audiocraft is a deep learning library for audio generation and processing, including the EnCodec compressor and the MusicGen music model."
+source_url: "https://github.com/facebookresearch/audiocraft"
+featured: false
+category:
+  - "music-generators"
+  - "audio-editing"
+tags:
+  - "open-source"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAudiocraft is a deep learning library for audio generation and processing, including the EnCodec compressor and the MusicGen music model.\n\n## Links\n\n- Repository: <https://github.com/facebookresearch/audiocraft>\n\nLicense: MIT.\n\nListed under Music Generators, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

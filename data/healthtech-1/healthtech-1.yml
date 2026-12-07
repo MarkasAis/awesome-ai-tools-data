@@ -1,0 +1,12 @@
+name: "Healthtech-1"
+description: "Healthtech-1 builds tools for NHS primary care that remove repetitive admin work and help patients find the right service on their first attempt."
+source_url: "https://healthtech1.uk/"
+featured: false
+category:
+  - "health-medicine"
+  - "workflow-automation"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/healthtech1.uk.ico"
+markdown: "## Overview\n\nHealthtech-1 builds tools for NHS primary care that remove repetitive admin work and help patients find the right service on their first attempt.\n\n## Links\n\n- Website: <https://healthtech1.uk/>\n\nListed under Health & Medicine, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

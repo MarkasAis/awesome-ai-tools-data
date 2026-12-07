@@ -1,0 +1,12 @@
+name: "Vimcal"
+description: "Vimcal is a calendar app for people with packed schedules: share availability by dragging, plan across time zones and view Outlook and Google calendars together."
+source_url: "https://vimcal.com/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/vimcal.com.ico"
+markdown: "## Overview\n\nVimcal is a calendar app for people with packed schedules: share availability by dragging, plan across time zones and view Outlook and Google calendars together.\n\n## Links\n\n- Website: <https://vimcal.com/>\n\nListed under Calendar & Scheduling, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

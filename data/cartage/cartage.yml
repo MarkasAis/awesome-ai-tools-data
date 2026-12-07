@@ -1,0 +1,12 @@
+name: "Cartage"
+description: "Cartage offers Wilson, an AI agent that does logistics work for manufacturers and distributors: freight quotes, bookings and tracking, carrier follow-ups, paperwork and invoice payments."
+source_url: "https://cartage.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "autonomous-agents"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/cartage.ai.ico"
+markdown: "## Overview\n\nCartage offers Wilson, an AI agent that does logistics work for manufacturers and distributors: freight quotes, bookings and tracking, carrier follow-ups, paperwork and invoice payments.\n\n## Links\n\n- Website: <https://cartage.ai/>\n\nListed under Workflow Automation, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

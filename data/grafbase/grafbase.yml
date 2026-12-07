@@ -1,0 +1,14 @@
+name: "Grafbase"
+description: "Grafbase unifies several APIs behind one GraphQL endpoint with governance and observability, offers self-hosted deployment, and also helps control AI access."
+source_url: "https://grafbase.com/"
+featured: false
+category:
+  - "api-docs"
+  - "developer-tools"
+tags:
+  - "self-hosted"
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/grafbase.com.ico"
+markdown: "## Overview\n\nGrafbase unifies several APIs behind one GraphQL endpoint with governance and observability, offers self-hosted deployment, and also helps control AI access.\n\n## Links\n\n- Website: <https://grafbase.com/>\n\nListed under API Design & Documentation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Cycles"
+description: "Cycles is a server you host that acts as the final authority over AI agents, capping spend, limiting risk and gating which tool actions may run, with isolation between tenants."
+source_url: "https://github.com/runcycles/cycles-server"
+featured: false
+category:
+  - "ai-governance"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCycles is a server you host that acts as the final authority over AI agents, capping spend, limiting risk and gating which tool actions may run, with isolation between tenants.\n\n## Links\n\n- Repository: <https://github.com/runcycles/cycles-server>\n\nLicense: Apache-2.0.\n\nListed under AI Governance & Safety, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

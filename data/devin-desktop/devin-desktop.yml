@@ -1,0 +1,13 @@
+name: "Devin Desktop"
+description: "Devin Desktop acts as mission control for coding agents, whether they run on your machine or in the cloud, so developers can plan, review and ship together with a fleet of agents. It replaces the Windsurf address."
+source_url: "https://devin.ai/desktop"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/devin.ai.ico"
+markdown: "## Overview\n\nDevin Desktop acts as mission control for coding agents, whether they run on your machine or in the cloud, so developers can plan, review and ship together with a fleet of agents. It replaces the Windsurf address.\n\n## Links\n\n- Website: <https://devin.ai/desktop>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

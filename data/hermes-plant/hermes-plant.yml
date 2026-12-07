@@ -1,0 +1,13 @@
+name: "Hermes Plant"
+description: "Hermes Plant is a deterministic validation and finance math service for AI agents, covering email and contact validation, wallet AML screening, DCF, IRR and bond analytics. Pay in USDC on Base or use a free API key."
+source_url: "https://hermesplant.com/agent-services"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/hermesplant.com.ico"
+markdown: "## Overview\r\n\r\nHermes Plant offers deterministic per-record validation and finance math for AI agents, ensuring same input always produces the same answer with per-rule evidence.\r\n\r\n## Features\r\n\r\n- Email/contact validation and normalization (loop a whole list; MCP batch tool included)\r\n- Wallet AML screening\r\n- x402 payment-policy preflight\r\n- DCF, IRR/XIRR calculations\r\n- LP/GP waterfalls\r\n- Black-Scholes Greeks\r\n- Bond analytics\r\n- Deterministic: same input, same answer\r\n- Per-rule evidence, no data feed\r\n- $0.02-$2.00 USDC on Base via CDP facilitator\r\n- Free API key: 250 calls/month, no wallet required\r\n\r\n## Integrations\r\n\r\n- MCP available\r\n- OpenAPI spec available\r\n- x402 manifest at `.well-known/x402`\r\n- Agent Card at `.well-known/agent.json`\r\n- llms.txt available\r\n\r\n## Pricing\r\n\r\n- $0.02-$2.00 USDC per call via CDP facilitator\r\n- Free API key: 250 calls/month, no wallet required\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Prompt Token Counter"
+description: "This web tool counts how many tokens a prompt uses for OpenAI models, so you can confirm it stays inside the model's context limit."
+source_url: "https://prompttokencounter.com/"
+featured: false
+category:
+  - "prompt-tools"
+tags:
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/prompttokencounter.com.ico"
+markdown: "## Overview\n\nThis web tool counts how many tokens a prompt uses for OpenAI models, so you can confirm it stays inside the model's context limit.\n\n## Links\n\n- Website: <https://prompttokencounter.com/>\n\nListed under Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

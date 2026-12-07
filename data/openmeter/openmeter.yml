@@ -1,0 +1,14 @@
+name: "OpenMeter"
+description: "OpenMeter, from Kong, meters usage in real time for AI and API products and handles entitlements and flexible pricing for usage-based billing."
+source_url: "https://openmeter.io/"
+featured: false
+category:
+  - "developer-tools"
+  - "marketing-analytics"
+tags:
+  - "open-source"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/openmeter.io.ico"
+markdown: "## Overview\n\nOpenMeter, from Kong, meters usage in real time for AI and API products and handles entitlements and flexible pricing for usage-based billing.\n\n## Links\n\n- Website: <https://openmeter.io/>\n\nListed under Developer Tools, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "KickBot"
+description: "KickBot is a free cloud bot for streamers on Kick.com: chat commands, alerts, overlays, widgets, a VOD downloader, quick clips and AI voices for text-to-speech (3,000+)."
+source_url: "https://kickbot.com/"
+featured: false
+category:
+  - "text-to-speech"
+  - "social-media"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/kickbot.com.ico"
+markdown: "## Overview\n\nKickBot is a free cloud bot for streamers on Kick.com: chat commands, alerts, overlays, widgets, a VOD downloader, quick clips and AI voices for text-to-speech (3,000+).\n\n## Links\n\n- Website: <https://kickbot.com/>\n\nListed under Text to Speech, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "CloudHypervisor"
+description: "Open-source virtual machine monitor optimized for cloud workloads, supporting KVM and modern hardware virtualization features. Designed for lightweight, secure microVMs in cloud-native environments."
+source_url: "https://cloudhypervisor.org/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cloudhypervisor.org.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://cloudhypervisor.org/>\r\n- Repository: <https://github.com/cloud-hypervisor/cloud-hypervisor>\r\n\r\nLicense: Apache 2.0.\n"
+updated_at: "2026-12-07 19:52"

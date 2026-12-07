@@ -1,0 +1,14 @@
+name: "Deforum"
+description: "Deforum is an extension for the AUTOMATIC1111 Stable Diffusion web UI that creates animations from prompts."
+source_url: "https://github.com/deforum/sd-webui-deforum"
+featured: false
+category:
+  - "animation"
+  - "text-to-video"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDeforum is an extension for the AUTOMATIC1111 Stable Diffusion web UI that creates animations from prompts.\n\n## Links\n\n- Repository: <https://github.com/deforum/sd-webui-deforum>\n\nListed under Animation & Cartoons, Text to Video.\n"
+updated_at: "2026-12-07 19:52"

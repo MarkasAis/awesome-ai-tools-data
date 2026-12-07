@@ -1,0 +1,11 @@
+name: "SkillsMP"
+description: "SkillsMP is a marketplace for finding and sharing agent skills that work with the main AI coding assistants."
+source_url: "https://skillsmp.com/"
+featured: false
+category:
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/skillsmp.com.ico"
+markdown: "## Overview\n\nSkillsMP is a marketplace for finding and sharing agent skills that work with the main AI coding assistants.\n\n## Links\n\n- Website: <https://skillsmp.com/>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Tessl"
+description: "Tessl helps teams run software factories by versioning context and agent skills, so coding agents follow repeatable workflows and produce dependable code, guided by specs."
+source_url: "https://tessl.io/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-builders"
+  - "code-assistants"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/tessl.io.ico"
+markdown: "## Overview\n\nTessl helps teams run software factories by versioning context and agent skills, so coding agents follow repeatable workflows and produce dependable code, guided by specs.\n\n## Links\n\n- Website: <https://tessl.io/>\n\nListed under Developer Tools, Agent Builders & Frameworks, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

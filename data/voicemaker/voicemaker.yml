@@ -1,0 +1,13 @@
+name: "Voicemaker"
+description: "Voicemaker turns written text into speech with more than 2,000 AI voices across 130 languages and lets you download MP3 or WAV audio for videos and presentations."
+source_url: "https://voicemaker.in/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-cloning"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/voicemaker.in.ico"
+markdown: "## Overview\n\nVoicemaker turns written text into speech with more than 2,000 AI voices across 130 languages and lets you download MP3 or WAV audio for videos and presentations.\n\n## Links\n\n- Website: <https://voicemaker.in/>\n\nListed under Text to Speech, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

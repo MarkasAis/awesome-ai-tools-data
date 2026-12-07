@@ -1,0 +1,16 @@
+name: "Monica AI"
+description: "Monica brings several top AI models together in one assistant for chat, writing, translation and research, available on the web, as a browser extension, and in desktop and mobile apps."
+source_url: "https://monica.im/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "browser-assistants"
+  - "writing-assistants"
+tags:
+  - "browser-extension"
+  - "desktop-app"
+  - "mobile-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/monica.im.ico"
+markdown: "## Overview\n\nMonica brings several top AI models together in one assistant for chat, writing, translation and research, available on the web, as a browser extension, and in desktop and mobile apps.\n\n## Links\n\n- Website: <https://monica.im/>\n\nListed under AI Chatbots, Browser Assistants & Extensions, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

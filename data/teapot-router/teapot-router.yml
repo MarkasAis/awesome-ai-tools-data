@@ -1,0 +1,11 @@
+name: "Teapot Router"
+description: "Hosted gateway for coding agents that speaks the Anthropic and OpenAI protocols on one key, with per-request cost, token, and latency logging, public machine-readable pricing, multi-upstream failover, and credit that never expires. Proprietary commercial product."
+source_url: "https://teapotrouter.com/"
+featured: false
+category:
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/teapotrouter.com.ico"
+markdown: "## Overview\r\n\r\nTeapot Router is a hosted gateway for coding agents that speaks the Anthropic and OpenAI protocols on one key. It provides per-request cost, token, and latency logging, public machine-readable pricing, multi-upstream failover, and credit that never expires.\r\n\r\n## Features\r\n\r\n- Anthropic and OpenAI protocols on one key\r\n- Per-request cost, token, and latency logging\r\n- Public machine-readable pricing\r\n- Multi-upstream failover\r\n- Credit that never expires\r\n\r\n## Pricing Model\r\n\r\nCommercial/Per-request billing.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://teapotrouter.com\n"
+updated_at: "2026-12-07 19:52"

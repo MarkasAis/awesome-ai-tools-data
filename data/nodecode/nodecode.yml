@@ -1,0 +1,13 @@
+name: "nodecode"
+description: "nodecode is an agent written in Lisp that is described as a living organism, becoming yours and evolving over time as you use it."
+source_url: "https://github.com/nodecode-ai/nodecode"
+featured: false
+category:
+  - "autonomous-agents"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nnodecode is an agent written in Lisp that is described as a living organism, becoming yours and evolving over time as you use it.\n\n## Links\n\n- Repository: <https://github.com/nodecode-ai/nodecode>\n\nLicense: MIT.\n\nListed under Autonomous Agents, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

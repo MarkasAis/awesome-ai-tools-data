@@ -1,0 +1,15 @@
+name: "Transcri.io"
+description: "Transcri converts audio into text and creates subtitles for videos, supporting over 100 languages. Getting started is free."
+source_url: "https://transcri.io/"
+featured: false
+category:
+  - "transcription"
+  - "captions-subtitles"
+  - "speech-to-text"
+tags:
+  - "multilingual"
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/transcri.io.ico"
+markdown: "## Overview\n\nTranscri converts audio into text and creates subtitles for videos, supporting over 100 languages. Getting started is free.\n\n## Links\n\n- Website: <https://transcri.io/>\n\nListed under Transcription, Captions & Subtitles, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

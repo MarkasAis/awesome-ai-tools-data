@@ -1,0 +1,12 @@
+name: "pgvectorscale"
+description: "Timescale extension for pgvector introducing StreamingDiskANN for disk-optimized, high-recall ANN search (28x lower p95 latency vs Pinecone), with hybrid SQL+vector capabilities. Supports binary quantization, filtered queries; scales RAG/analytics to billions on existing Postgres without sharding."
+source_url: "https://github.com/timescale/pgvectorscale"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\npgvectorscale supercharges pgvector with DiskANN for massive-scale vector search in Postgres.\r\n\r\n## Features\r\n\r\n- **StreamingDiskANN**: Disk-based, high-recall index\r\n- **Hybrid Search**: SQL filters + vector ANN\r\n- **Optimizations**: Binary quant, filtered search\r\n- **Performance**: 16x throughput, 75% cost savings vs Pinecone\r\n\r\n## Use Cases\r\n\r\n- **Enterprise RAG**: Billion-vector retrieval\r\n- **Analytics**: Large-scale embedding ops\r\n- **Production Search**: Low-latency, high QPS\r\n\r\n## Comparisons\r\n\r\n**vs Dedicated DBs (Weaviate/Pinecone)**: Unified Postgres stack, no ETL/sync, ACID txns, mature ecosystem.\r\n**vs pgvector**: Dramatically better scale/latency.\r\n\r\n## Pricing\r\n\r\nFree open-source (Timescale License).\n"
+updated_at: "2026-12-07 19:52"

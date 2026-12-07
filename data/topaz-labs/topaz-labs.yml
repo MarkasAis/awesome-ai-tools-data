@@ -1,0 +1,14 @@
+name: "Topaz Labs"
+description: "Topaz Labs makes deep-learning software for photos and video that reduces noise, sharpens and upscales footage and pictures."
+source_url: "https://topazlabs.com/"
+featured: false
+category:
+  - "image-enhancers"
+  - "video-enhancers"
+  - "photo-restoration"
+tags:
+  - "desktop-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/topazlabs.com.ico"
+markdown: "## Overview\n\nTopaz Labs makes deep-learning software for photos and video that reduces noise, sharpens and upscales footage and pictures.\n\n## Links\n\n- Website: <https://topazlabs.com/>\n\nListed under Image Upscalers & Enhancers, Video Enhancers, Photo Restoration.\n"
+updated_at: "2026-12-07 19:52"

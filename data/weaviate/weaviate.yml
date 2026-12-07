@@ -1,0 +1,11 @@
+name: "Weaviate"
+description: "Weaviate is an open-source, cloud-native vector database with GraphQL API, supporting hybrid search (vector+keyword), modules for ML integrations. It features HNSW indexing and auto-vectorization. Excels in knowledge graphs and multimodal RAG; vs Qdrant more schema-aware and modular."
+source_url: "https://weaviate.io/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/weaviate.io.ico"
+markdown: "## Overview\r\n\r\nOpen-source AI-native vector database designed for scalable semantic search and knowledge graphs, with GraphQL API and modular extensions.\r\n\r\n## Features\r\n\r\n- GraphQL API for querying\r\n- Hybrid search: vector similarity + keyword (BM25)\r\n- Modules ecosystem for ML integrations (e.g., text2vec, auto-classification)\r\n- Multi-tenancy support\r\n- Deployment flexibility: self-hosted, cloud (Weaviate Cloud), embedded/serverless\r\n- HNSW indexing, structured filtering\r\n\r\n## Use Cases\r\n\r\n- Semantic search applications\r\n- Knowledge graphs and RAG pipelines\r\n- Multimodal data retrieval\r\n\r\n## Pricing\r\n\r\nFree and open-source (BSD-3-Clause license). Enterprise support via Weaviate Cloud.\n"
+updated_at: "2026-12-07 19:52"

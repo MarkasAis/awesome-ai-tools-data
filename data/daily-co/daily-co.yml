@@ -1,0 +1,16 @@
+name: "Daily.co"
+description: "Daily provides developers with low-latency voice and video APIs and open-source SDKs, and is behind the Pipecat framework for realtime voice AI agents."
+source_url: "https://daily.co/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "voice-assistants"
+  - "developer-tools"
+tags:
+  - "api"
+  - "open-source"
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/daily.co.ico"
+markdown: "## Overview\n\nDaily provides developers with low-latency voice and video APIs and open-source SDKs, and is behind the Pipecat framework for realtime voice AI agents.\n\n## Links\n\n- Website: <https://daily.co/>\n\nListed under Agent Infrastructure, Voice Assistants & Voice Agents, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

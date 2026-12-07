@@ -1,0 +1,14 @@
+name: "MixerBox AI"
+description: "MixerBox AI is a super-app combining GPT chat with 20-plus plugins to create content, translate and look up live information."
+source_url: "https://mixerbox.com/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "personal-assistants"
+  - "productivity-tools"
+tags:
+  - "plugin"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/mixerbox.com.ico"
+markdown: "## Overview\n\nMixerBox AI is a super-app combining GPT chat with 20-plus plugins to create content, translate and look up live information.\n\n## Links\n\n- Website: <https://mixerbox.com/>\n\nListed under AI Chatbots, Personal Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

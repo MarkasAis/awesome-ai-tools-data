@@ -1,0 +1,13 @@
+name: "Gleeday"
+description: "Free event planner covering personalized invitations, RSVP tracking, automatic reminders and gift registries for hosts organizing a party or gathering."
+source_url: "https://gleeday.com/"
+featured: false
+category:
+  - "personal-assistants"
+  - "graphic-design"
+tags:
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/gleeday.com.ico"
+markdown: "## Overview\n\nFree event planner covering personalized invitations, RSVP tracking, automatic reminders and gift registries for hosts organizing a party or gathering.\n\n## Links\n\n- Website: <https://gleeday.com/>\n\nListed under Personal Assistants, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

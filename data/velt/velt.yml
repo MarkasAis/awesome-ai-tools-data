@@ -1,0 +1,13 @@
+name: "Velt"
+description: "Velt is a developer SDK that adds review and sign-off to AI-native software, with threaded comments, approval workflows, a review agent, memory and an audit log."
+source_url: "https://velt.dev/"
+featured: false
+category:
+  - "developer-tools"
+  - "team-collaboration"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/velt.dev.ico"
+markdown: "## Overview\n\nVelt is a developer SDK that adds review and sign-off to AI-native software, with threaded comments, approval workflows, a review agent, memory and an audit log.\n\n## Links\n\n- Website: <https://velt.dev/>\n\nListed under Developer Tools, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

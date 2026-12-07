@@ -1,0 +1,12 @@
+name: "Anduril Industries"
+description: "Anduril develops defense technology and autonomous systems that protect American and allied forces, using AI and robotics for national security."
+source_url: "https://anduril.com/"
+featured: false
+category:
+  - "ai-devices-robots"
+  - "image-recognition"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/anduril.com.ico"
+markdown: "## Overview\n\nAnduril develops defense technology and autonomous systems that protect American and allied forces, using AI and robotics for national security.\n\n## Links\n\n- Website: <https://anduril.com/>\n\nListed under AI Devices & Robots, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

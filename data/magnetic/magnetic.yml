@@ -1,0 +1,14 @@
+name: "Magnetic"
+description: "Tax software for CPA firms that drafts 1040 returns from client documents, after which a licensed US EA or CPA reviews each one, with turnaround in two to four days."
+source_url: "https://magnetictax.com/"
+featured: false
+category:
+  - "tax"
+  - "document-extraction"
+  - "accounting"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/magnetictax.com.ico"
+markdown: "## Overview\n\nTax software for CPA firms that drafts 1040 returns from client documents, after which a licensed US EA or CPA reviews each one, with turnaround in two to four days.\n\n## Links\n\n- Website: <https://magnetictax.com/>\n\nListed under Tax, Document Extraction, Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

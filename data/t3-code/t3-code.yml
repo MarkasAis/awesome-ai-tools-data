@@ -1,0 +1,14 @@
+name: "T3 Code"
+description: "T3 Code is an open-source desktop and web control panel for running coding agents side by side, supporting Cursor, Codex, Grok, OpenCode and Claude Code."
+source_url: "https://t3.codes/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/t3.codes.ico"
+markdown: "## Overview\n\nT3 Code is an open-source desktop and web control panel for running coding agents side by side, supporting Cursor, Codex, Grok, OpenCode and Claude Code.\n\n## Links\n\n- Website: <https://t3.codes/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

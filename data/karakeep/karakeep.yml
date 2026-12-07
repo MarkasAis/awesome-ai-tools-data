@@ -1,0 +1,15 @@
+name: "Karakeep"
+description: "Karakeep, which used to be Hoarder, saves web links, notes, pictures and PDFs in a self-hostable app, applies AI tags and finds items by text or meaning on web and mobile."
+source_url: "https://karakeep.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "note-taking"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "mobile-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/karakeep.com.ico"
+markdown: "## Overview\n\nKarakeep, which used to be Hoarder, saves web links, notes, pictures and PDFs in a self-hostable app, applies AI tags and finds items by text or meaning on web and mobile.\n\n## Links\n\n- Website: <https://karakeep.com/>\n\nListed under Knowledge Bases, Notes.\n"
+updated_at: "2026-12-07 19:52"

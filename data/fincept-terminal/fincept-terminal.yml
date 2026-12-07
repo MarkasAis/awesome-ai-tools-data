@@ -1,0 +1,14 @@
+name: "Fincept Terminal"
+description: "Fincept Terminal is a desktop finance app for studying markets, researching investments and browsing economic indicators, aimed at people who base choices on numbers."
+source_url: "https://github.com/Fincept-Corporation/FinceptTerminal"
+featured: false
+category:
+  - "investing-trading"
+  - "data-analysis"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFincept Terminal is a desktop finance app for studying markets, researching investments and browsing economic indicators, aimed at people who base choices on numbers.\n\n## Links\n\n- Repository: <https://github.com/Fincept-Corporation/FinceptTerminal>\n\nLicense: AGPL-3.0.\n\nListed under Investing & Trading, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

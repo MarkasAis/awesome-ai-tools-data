@@ -1,0 +1,14 @@
+name: "Eden AI"
+description: "Eden AI is a European gateway where developers reach roughly a thousand models through one OpenAI-compatible API, with routing by cost, spending limits and team-level model permissions."
+source_url: "https://edenai.co/"
+featured: false
+category:
+  - "llm-gateways"
+  - "model-apis-hosting"
+tags:
+  - "api"
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/edenai.co.ico"
+markdown: "## Overview\n\nEden AI is a European gateway where developers reach roughly a thousand models through one OpenAI-compatible API, with routing by cost, spending limits and team-level model permissions.\n\n## Links\n\n- Website: <https://edenai.co/>\n\nListed under LLM Gateways & Routers, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

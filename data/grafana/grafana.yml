@@ -1,0 +1,13 @@
+name: "Grafana"
+description: "Grafana offers one observability platform that rests on open standards and combines business data with traces, logs, metrics and profiles, and uses AI for alerting, including observability for AI systems."
+source_url: "https://grafana.com/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "data-analysis"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/grafana.com.ico"
+markdown: "## Overview\n\nGrafana offers one observability platform that rests on open standards and combines business data with traces, logs, metrics and profiles, and uses AI for alerting, including observability for AI systems.\n\n## Links\n\n- Website: <https://grafana.com/>\n\nListed under Monitoring & Logs, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

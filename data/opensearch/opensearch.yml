@@ -1,0 +1,14 @@
+name: "OpenSearch"
+description: "Distributed and RESTful search engine. Open source under the Apache-2.0 license."
+source_url: "https://opensearch.org/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "vector-databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/opensearch.org.ico"
+markdown: "# OpenSearch\r\n\r\nOpenSearch is a distributed and RESTful search engine.\r\n\r\n## Deployment\r\n\r\nSupports Java, Docker, Kubernetes, deb deployment.\r\n\r\n## License\r\n\r\nApache-2.0 License.\r\n\r\n## Repository\r\n\r\nSource code available on GitHub.\n"
+updated_at: "2026-12-07 19:52"

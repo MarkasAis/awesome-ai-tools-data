@@ -1,0 +1,13 @@
+name: "Peakflo"
+description: "Peakflo uses AI agents to run finance back-office work such as data entry, invoice matching, and reconciling vendors and cash application."
+source_url: "https://peakflo.co/"
+featured: false
+category:
+  - "accounting"
+  - "document-extraction"
+  - "workflow-automation"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/peakflo.co.ico"
+markdown: "## Overview\n\nPeakflo uses AI agents to run finance back-office work such as data entry, invoice matching, and reconciling vendors and cash application.\n\n## Links\n\n- Website: <https://peakflo.co/>\n\nListed under Accounting & Bookkeeping, Document Extraction, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

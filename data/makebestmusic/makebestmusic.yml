@@ -1,0 +1,12 @@
+name: "MakeBestMusic"
+description: "MakeBestMusic generates songs with vocals or instrumentals from an idea, and gives new users free credits to try it."
+source_url: "https://makebestmusic.com/"
+featured: false
+category:
+  - "music-generators"
+tags:
+  - "free-trial"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/makebestmusic.com.ico"
+markdown: "## Overview\n\nMakeBestMusic generates songs with vocals or instrumentals from an idea, and gives new users free credits to try it.\n\n## Links\n\n- Website: <https://makebestmusic.com/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

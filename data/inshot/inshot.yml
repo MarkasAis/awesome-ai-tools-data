@@ -1,0 +1,13 @@
+name: "InShot"
+description: "InShot is a video and photo editor for creators, with AI tools built into its editing features."
+source_url: "https://inshot.com/"
+featured: false
+category:
+  - "video-editors"
+  - "photo-editors"
+  - "social-media"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/inshot.com.ico"
+markdown: "## Overview\n\nInShot is a video and photo editor for creators, with AI tools built into its editing features.\n\n## Links\n\n- Website: <https://inshot.com/>\n\nListed under AI Video Editors, AI Photo Editors, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

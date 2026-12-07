@@ -1,0 +1,12 @@
+name: "Seekter"
+description: "Seekter is a Claude Code job-search agent that checks job sources daily, filters postings by your rules, completes application forms in your Chrome and logs each application and skip in Markdown."
+source_url: "https://github.com/selfishprimate/seekter"
+featured: false
+category:
+  - "job-search"
+tags:
+  - "open-source"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSeekter is a Claude Code job-search agent that checks job sources daily, filters postings by your rules, completes application forms in your Chrome and logs each application and skip in Markdown.\n\n## Links\n\n- Repository: <https://github.com/selfishprimate/seekter>\n\nLicense: MIT.\n\nListed under Job Search.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "PDF-API.io"
+description: "PDF Automation API, visual template editor or HTML to PDF, dynamic data integration, and PDF rendering with an API. The free plan comes with one template, 100 PDFs/month."
+source_url: "https://pdf-api.io/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/pdf-api.io.ico"
+markdown: "## Overview\r\n\r\nPDF-API.io is a PDF Automation API.\r\n\r\n## Features\r\n\r\n- PDF automation API\r\n- Visual template editor\r\n- HTML to PDF\r\n- Dynamic data integration\r\n- PDF rendering with API\r\n- Free plan: one template, 100 PDFs/month\r\n\r\n## Pricing\r\n\r\nFree plan comes with one template, 100 PDFs/month.\n"
+updated_at: "2026-12-07 19:52"

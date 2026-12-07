@@ -1,0 +1,12 @@
+name: "Gistly"
+description: "Gistly summarizes YouTube videos with AI so you can grab the main points of long content without watching it all."
+source_url: "https://gist.ly/"
+featured: false
+category:
+  - "summarizers"
+  - "youtube-tools"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/gist.ly.ico"
+markdown: "## Overview\n\nGistly summarizes YouTube videos with AI so you can grab the main points of long content without watching it all.\n\n## Links\n\n- Website: <https://gist.ly/>\n\nListed under Summarizers, YouTube Tools.\n"
+updated_at: "2026-12-07 19:52"

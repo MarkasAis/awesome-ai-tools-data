@@ -1,0 +1,13 @@
+name: "Readdle"
+description: "Readdle makes productivity apps for Mac, iPhone and iPad, covering documents and PDFs for individuals and teams."
+source_url: "https://readdle.com/"
+featured: false
+category:
+  - "document-assistants"
+  - "pdf-tools"
+tags:
+  - "mobile-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/readdle.com.ico"
+markdown: "## Overview\n\nReaddle makes productivity apps for Mac, iPhone and iPad, covering documents and PDFs for individuals and teams.\n\n## Links\n\n- Website: <https://readdle.com/>\n\nListed under Document Assistants, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Impakt"
+description: "Impakt is a fitness app that follows your workouts as you do them, with personal AI coaching, nutrition insights and tailored workout programs."
+source_url: "https://impakt.com/"
+featured: false
+category:
+  - "sports-fitness"
+  - "coaching"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/impakt.com.ico"
+markdown: "## Overview\n\nImpakt is a fitness app that follows your workouts as you do them, with personal AI coaching, nutrition insights and tailored workout programs.\n\n## Links\n\n- Website: <https://impakt.com/>\n\nListed under Sports & Fitness, Coaching.\n"
+updated_at: "2026-12-07 19:52"

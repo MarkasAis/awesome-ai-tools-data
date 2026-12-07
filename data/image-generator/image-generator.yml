@@ -1,0 +1,13 @@
+name: "Image Generator"
+description: "Image Generator is a free online tool that creates pictures from text descriptions, with a choice of styles and aspect ratios."
+source_url: "https://image-generator.com/"
+featured: false
+category:
+  - "text-to-image"
+  - "image-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/image-generator.com.ico"
+markdown: "## Overview\n\nImage Generator is a free online tool that creates pictures from text descriptions, with a choice of styles and aspect ratios.\n\n## Links\n\n- Website: <https://image-generator.com/>\n\nListed under Text to Image, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

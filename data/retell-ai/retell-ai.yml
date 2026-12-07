@@ -1,0 +1,14 @@
+name: "Retell AI"
+description: "Retell AI is a platform for creating conversational voice AI agents. It offers APIs for integrating voice agents into applications and handling phone calls. It provides a free trial and paid usage plans."
+source_url: "https://www.retellai.com/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+  - "text-to-speech"
+tags:
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/retellai.com.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://www.retellai.com/>\n"
+updated_at: "2026-12-07 19:52"

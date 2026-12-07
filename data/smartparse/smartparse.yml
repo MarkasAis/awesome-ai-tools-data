@@ -1,0 +1,13 @@
+name: "SmartParse"
+description: "SmartParse is a data migration and CSV to API platform that offers time- and cost-saving developer tools. The Free tier includes 300 Processing Units per month, Browser uploads, Data quarantining, Circuit breakers, and Job Alerts."
+source_url: "https://smartparse.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/smartparse.com.ico"
+markdown: "## Overview\r\n\r\nSmartParse is a data migration and CSV to API platform.\r\n\r\n## Features\r\n\r\n- Data migration\r\n- CSV to API platform\r\n- Free tier: 300 Processing Units per month\r\n- Browser uploads\r\n- Data quarantining\r\n- Circuit breakers\r\n- Job Alerts\r\n\r\n## Pricing\r\n\r\nFree tier includes 300 Processing Units per month.\n"
+updated_at: "2026-12-07 19:52"

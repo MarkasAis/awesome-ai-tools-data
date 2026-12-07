@@ -1,0 +1,13 @@
+name: "FileGPT"
+description: "FileGPT lets you ask questions in everyday language about your own files, from text documents to audio, video and web pages, using GPT to answer from that material."
+source_url: "https://filegpt.app/"
+featured: false
+category:
+  - "document-assistants"
+  - "knowledge-management"
+  - "pdf-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/filegpt.app.ico"
+markdown: "## Overview\n\nFileGPT lets you ask questions in everyday language about your own files, from text documents to audio, video and web pages, using GPT to answer from that material.\n\n## Links\n\n- Website: <https://filegpt.app/>\n\nListed under Document Assistants, Knowledge Bases, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

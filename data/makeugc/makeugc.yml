@@ -1,0 +1,14 @@
+name: "MakeUGC"
+description: "MakeUGC builds video ads using over 1,000 lifelike AI actors, footage of people holding your product and cinematic clips from Seedance, Veo and Kling, plus still ads and an API."
+source_url: "https://makeugc.ai/"
+featured: false
+category:
+  - "ugc-ad-videos"
+  - "video-generators"
+  - "advertising"
+tags:
+  - "api"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/makeugc.ai.ico"
+markdown: "## Overview\n\nMakeUGC builds video ads using over 1,000 lifelike AI actors, footage of people holding your product and cinematic clips from Seedance, Veo and Kling, plus still ads and an API.\n\n## Links\n\n- Website: <https://makeugc.ai/>\n\nListed under UGC & Ad Videos, AI Video Generators, Advertising.\n"
+updated_at: "2026-12-07 19:52"

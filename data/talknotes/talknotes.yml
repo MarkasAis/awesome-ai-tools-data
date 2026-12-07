@@ -1,0 +1,13 @@
+name: "TalkNotes"
+description: "Speak for a minute or for hours and TalkNotes turns it into tidy notes such as meeting recaps, emails and to-do lists."
+source_url: "https://talknotes.io/"
+featured: false
+category:
+  - "recorders-note-takers"
+  - "speech-to-text"
+  - "note-taking"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/talknotes.io.ico"
+markdown: "## Overview\n\nSpeak for a minute or for hours and TalkNotes turns it into tidy notes such as meeting recaps, emails and to-do lists.\n\n## Links\n\n- Website: <https://talknotes.io/>\n\nListed under Recorders & Note Takers, Speech to Text, Notes.\n"
+updated_at: "2026-12-07 19:52"

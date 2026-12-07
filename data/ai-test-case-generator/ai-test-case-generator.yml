@@ -1,0 +1,12 @@
+name: "AI Test Case Generator"
+description: "The AI Test Case Generator converts plain-language needs into QA test cases with structure, covering manual, negative and edge scenarios plus Gherkin BDD, and lets testing teams download a CSV."
+source_url: "https://aitestcasegenerator-six.vercel.app/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/aitestcasegenerator-six.vercel.app.ico"
+markdown: "## Overview\n\nThe AI Test Case Generator converts plain-language needs into QA test cases with structure, covering manual, negative and edge scenarios plus Gherkin BDD, and lets testing teams download a CSV.\n\n## Links\n\n- Website: <https://aitestcasegenerator-six.vercel.app/>\n\nListed under Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

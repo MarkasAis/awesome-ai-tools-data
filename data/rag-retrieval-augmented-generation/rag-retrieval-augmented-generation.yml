@@ -1,0 +1,11 @@
+name: "RAG (Retrieval-Augmented Generation)"
+description: "AI technique combining information retrieval with LLM generation. Retrieves relevant context from knowledge base before generating responses, reducing hallucinations and enabling grounded answers."
+source_url: "https://aws.amazon.com/what-is/retrieval-augmented-generation"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Overview\r\n\r\nRAG (Retrieval-Augmented Generation) enhances LLMs by retrieving relevant information from external knowledge bases before generating responses.\r\n\r\n## How RAG Works\r\n\r\n### 1. Indexing Phase\r\n- Split documents into chunks\r\n- Generate embeddings\r\n- Store in vector database\r\n\r\n### 2. Retrieval Phase\r\n- Convert query to embedding\r\n- Search vector database\r\n- Retrieve top-k relevant chunks\r\n\r\n### 3. Generation Phase\r\n- Combine query + retrieved context\r\n- Send to LLM\r\n- Generate grounded response\r\n\r\n## Benefits\r\n\r\n- **Reduces Hallucinations**: Grounds responses in facts\r\n- **Current Information**: No retraining needed\r\n- **Citations**: Can reference sources\r\n- **Domain Expertise**: Access specialized knowledge\r\n- **Cost-Effective**: vs fine-tuning LLMs\r\n\r\n## Components\r\n\r\n- **Document Store**: Original documents\r\n- **Vector Database**: Embedded chunks\r\n- **Embedding Model**: Text to vectors\r\n- **LLM**: Response generation\r\n- **Orchestration**: Pipeline management\r\n\r\n## Best Practices\r\n\r\n- Quality chunking strategies\r\n- Good embedding models\r\n- Hybrid search (keyword + semantic)\r\n- Reranking for precision\r\n- Contextual retrieval techniques\r\n\r\n## Popular Frameworks\r\n\r\n- LangChain\r\n- LlamaIndex\r\n- Haystack\r\n- Semantic Kernel\r\n\r\n## Use Cases\r\n\r\n- Customer support chatbots\r\n- Document Q&A\r\n- Knowledge management\r\n- Research assistants\r\n- Internal documentation\r\n\r\n## Pricing\r\n\r\nTechnique, costs from vector DB + LLM + embeddings.\n"
+updated_at: "2026-12-07 19:52"

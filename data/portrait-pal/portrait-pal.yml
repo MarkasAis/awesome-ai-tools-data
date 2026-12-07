@@ -1,0 +1,14 @@
+name: "Portrait Pal"
+description: "Portrait Pal creates realistic professional headshots from your own selfies, replacing a photographer session."
+source_url: "https://portraitpal.ai/"
+featured: false
+category:
+  - "avatar-generators"
+  - "image-generators"
+  - "linkedin-tools"
+tags:
+  - "privacy-focused"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/portraitpal.ai.ico"
+markdown: "## Overview\n\nPortrait Pal creates realistic professional headshots from your own selfies, replacing a photographer session.\n\n## Links\n\n- Website: <https://portraitpal.ai/>\n\nListed under Avatars & Headshots, AI Image Generators, LinkedIn Tools.\n"
+updated_at: "2026-12-07 19:52"

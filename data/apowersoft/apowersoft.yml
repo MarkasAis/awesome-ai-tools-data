@@ -1,0 +1,15 @@
+name: "Apowersoft"
+description: "Apowersoft offers multimedia software for recording screens, editing and converting video, managing PDFs and handling photos on computers, web and mobile."
+source_url: "https://apowersoft.com/"
+featured: false
+category:
+  - "screen-recording"
+  - "video-editors"
+  - "pdf-tools"
+tags:
+  - "desktop-app"
+  - "mobile-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/apowersoft.com.ico"
+markdown: "## Overview\n\nApowersoft offers multimedia software for recording screens, editing and converting video, managing PDFs and handling photos on computers, web and mobile.\n\n## Links\n\n- Website: <https://apowersoft.com/>\n\nListed under Screen & Video Recording, AI Video Editors, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

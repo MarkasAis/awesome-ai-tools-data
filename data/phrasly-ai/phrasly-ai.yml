@@ -1,0 +1,12 @@
+name: "Phrasly.AI"
+description: "Phrasly.AI takes text drafted by AI and rewrites it to sound like a person wrote it, helping it pass detector checks, for students and writers."
+source_url: "https://phrasly.ai/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "ai-detectors"
+tags: []
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/phrasly.ai.ico"
+markdown: "## Overview\n\nPhrasly.AI takes text drafted by AI and rewrites it to sound like a person wrote it, helping it pass detector checks, for students and writers.\n\n## Links\n\n- Website: <https://phrasly.ai/>\n\nListed under AI Humanizers, AI Content Detectors.\n"
+updated_at: "2026-12-07 19:52"

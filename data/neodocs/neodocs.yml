@@ -1,0 +1,13 @@
+name: "Neodocs"
+description: "Neodocs lets you check hemoglobin and other health markers with a smartphone-based test and get personalized wellness insights."
+source_url: "https://neodocs.in/"
+featured: false
+category:
+  - "health-medicine"
+  - "image-recognition"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/neodocs.in.ico"
+markdown: "## Overview\n\nNeodocs lets you check hemoglobin and other health markers with a smartphone-based test and get personalized wellness insights.\n\n## Links\n\n- Website: <https://neodocs.in/>\n\nListed under Health & Medicine, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "BlueLM"
+description: "Open-source large language model developed by Vivo, a major Chinese consumer electronics company. Designed for both Chinese and English tasks, BlueLM demonstrates Vivo's investment in foundational AI research and its contributions to the open-source LLM ecosystem."
+source_url: "https://github.com/vivo-ai-lab/BlueLM"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nBlueLM is an open-source large language model developed by Vivo, a leading Chinese consumer electronics manufacturer. It represents Vivo's entry into foundational AI model development, contributing to the broader Chinese open-source LLM market.\r\n\r\n## Capabilities\r\n\r\n- Bilingual Chinese-English language understanding and generation\r\n- General-purpose text generation and reasoning\r\n- Instruction following and conversational AI\r\n- Integration potential with Vivo's consumer device ecosystem\r\n\r\n## Architecture\r\n\r\n- Transformer-based language model\r\n- Open weights published on GitHub and Hugging Face\r\n- Licensed under permissive open-source terms\r\n\r\n## Context\r\n\r\nBlueLM is part of the broader trend of Chinese technology companies, beyond traditional tech firms, releasing open-source language models. Alongside models from other device manufacturers like Xiaomi (MiMo), it represents cross-industry AI investment in China.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "MuopDB"
+description: "MuopDB is an open-source, self-hosted vector database for fast similarity search with multi-user support and efficient storage. Key features include HTTP API, configurable collections, and free license. Great for RAG prototypes with user-specific indexes, cost-free self-hosting vs Pinecone."
+source_url: "https://github.com/hicder/muopdb"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nMuopDB for scalable vector similarity search.\r\n\r\n## Features\r\n\r\n- Multi-user indexes\r\n- HTTP API\r\n- Docker deployment\r\n- Python/Rust impl\r\n\r\n## Pricing\r\n\r\nFree open-source.\n"
+updated_at: "2026-12-07 19:52"

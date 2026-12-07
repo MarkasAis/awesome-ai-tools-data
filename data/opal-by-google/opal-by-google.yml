@@ -1,0 +1,13 @@
+name: "Opal by Google"
+description: "Opal lets people create, modify and share small AI-powered apps by describing what they want in plain language, with no programming needed."
+source_url: "https://developers.google.com/opal/faq"
+featured: false
+category:
+  - "app-builders"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/developers.google.com.ico"
+markdown: "## Overview\n\nOpal lets people create, modify and share small AI-powered apps by describing what they want in plain language, with no programming needed.\n\n## Links\n\n- Website: <https://developers.google.com/opal/faq>\n\nListed under AI App Builders, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

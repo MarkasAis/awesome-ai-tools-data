@@ -1,0 +1,13 @@
+name: "Diffbot"
+description: "Diffbot is an automatic web extraction API that turns pages into structured JSON using AI. It is used for article, product, and image extraction at scale. Freemium with paid plans."
+source_url: "https://diffbot.com/"
+featured: false
+category:
+  - "web-scraping"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/diffbot.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://diffbot.com/>\n"
+updated_at: "2026-12-07 19:52"

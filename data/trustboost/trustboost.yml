@@ -1,0 +1,13 @@
+name: "TrustBoost"
+description: "TrustBoost is a PII sanitization layer for AI agent pipelines. It detects and redacts emails, phone numbers, IDs, private keys and financial data before text reaches LLMs, with on-chain proof and an MCP server."
+source_url: "https://api.trustboost.dev/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/api.trustboost.dev.ico"
+markdown: "## Overview\r\n\r\nTrustBoost is a PII sanitization layer for autonomous AI agent pipelines. It detects and redacts sensitive data before text reaches LLMs, with on-chain proof of sanitization verifiable on Solana.\r\n\r\n## Features\r\n\r\n- PII sanitization layer for autonomous AI agent pipelines\r\n- Detects and redacts: emails, phone numbers, national IDs, private keys, financial data\r\n- Protects text before it reaches LLMs\r\n- Only PII sanitizer with on-chain proof of sanitization\r\n- Verifiable at /verify/{anchor_tx} on Solana\r\n- Supports: EN, ES (LATAM), PT (BR/PT), DE, JA\r\n- Pay-per-call: $0.01 USDC on Base/Solana\r\n- Bundle: $149/10k calls\r\n- MCP server at /mcp\r\n- Open source on GitHub\r\n\r\n## Pricing\r\n\r\n- Pay-per-call: $0.01 USDC on Base/Solana\r\n- Bundle: $149 per 10k calls\r\n\r\n## License\r\n\r\nOpen source (see GitHub)\r\n\r\n## Deployment\r\n\r\nAPI at api.trustboost.dev\r\n- MCP at /mcp\r\n\r\n## Integrations\r\n\r\n- x402 payment protocol\r\n- Base and Solana USDC\r\n- MCP server\r\n- GitHub repository: github.com/teodorofodocrispin-cmyk/trustboost-api\r\n- agent-card at /.well-known/agent-card.json\r\n- llms.txt available\n"
+updated_at: "2026-12-07 19:52"

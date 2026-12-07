@@ -1,0 +1,14 @@
+name: "v0"
+description: "A generative AI tool that creates React code and UI components from text prompts. It is developed by Vercel."
+source_url: "https://v0.app/"
+featured: false
+category:
+  - "app-builders"
+  - "code-assistants"
+  - "ui-ux-design"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/v0.app.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://v0.dev/>\r\n\r\nLicense: Proprietary.\n"
+updated_at: "2026-12-07 19:52"

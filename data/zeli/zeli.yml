@@ -1,0 +1,12 @@
+name: "Zeli"
+description: "Zeli summarizes each Hacker News front-page post as it lands, adds standout comments, and brings in the day's AI papers from HuggingFace so readers can pick what deserves attention."
+source_url: "https://zeli.app/"
+featured: false
+category:
+  - "summarizers"
+  - "research-tools"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/zeli.app.ico"
+markdown: "## Overview\n\nZeli summarizes each Hacker News front-page post as it lands, adds standout comments, and brings in the day's AI papers from HuggingFace so readers can pick what deserves attention.\n\n## Links\n\n- Website: <https://zeli.app/>\n\nListed under Summarizers, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

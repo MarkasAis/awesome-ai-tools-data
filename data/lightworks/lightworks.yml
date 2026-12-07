@@ -1,0 +1,14 @@
+name: "Lightworks"
+description: "Lightworks is a professional video editor for Windows, macOS and Linux covering import, editing, color grading and delivery, with free and paid tiers."
+source_url: "https://lwks.com/"
+featured: false
+category:
+  - "video-editors"
+  - "audio-editing"
+tags:
+  - "desktop-app"
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/lwks.com.ico"
+markdown: "## Overview\n\nLightworks is a professional video editor for Windows, macOS and Linux covering import, editing, color grading and delivery, with free and paid tiers.\n\n## Links\n\n- Website: <https://lwks.com/>\n\nListed under AI Video Editors, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

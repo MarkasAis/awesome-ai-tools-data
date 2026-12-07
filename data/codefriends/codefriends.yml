@@ -1,0 +1,13 @@
+name: "CodeFriends"
+description: "CodeFriends teaches coding and AI through hands-on projects in the browser, with instant AI feedback as you work and one-step deployment of what you build."
+source_url: "https://codefriends.net/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+  - "code-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/codefriends.net.ico"
+markdown: "## Overview\n\nCodeFriends teaches coding and AI through hands-on projects in the browser, with instant AI feedback as you work and one-step deployment of what you build.\n\n## Links\n\n- Website: <https://codefriends.net/>\n\nListed under Courses & Tutorials, Learning Assistants, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

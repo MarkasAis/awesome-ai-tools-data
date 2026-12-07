@@ -1,0 +1,13 @@
+name: "Amazon Comprehend"
+description: "Amazon Comprehend is an AWS natural language processing service that applies machine learning to find insights in unstructured text and documents."
+source_url: "https://aws.amazon.com/comprehend"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "document-extraction"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Overview\n\nAmazon Comprehend is an AWS natural language processing service that applies machine learning to find insights in unstructured text and documents.\n\n## Links\n\n- Website: <https://aws.amazon.com/comprehend>\n\nListed under Model APIs & Hosting, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

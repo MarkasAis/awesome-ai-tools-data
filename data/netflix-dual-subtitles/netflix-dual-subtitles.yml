@@ -1,0 +1,15 @@
+name: "Netflix Dual Subtitles"
+description: "A free Chrome extension showing two subtitle languages at once on Netflix, with adjustable styling, draggable position and subtitle download."
+source_url: "https://nfdualsubtitles.com/"
+featured: false
+category:
+  - "captions-subtitles"
+  - "language-learning"
+  - "translation"
+tags:
+  - "browser-extension"
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/nfdualsubtitles.com.ico"
+markdown: "## Overview\n\nA free Chrome extension showing two subtitle languages at once on Netflix, with adjustable styling, draggable position and subtitle download.\n\n## Links\n\n- Website: <https://nfdualsubtitles.com/>\n\nListed under Captions & Subtitles, Language Learning, Translation.\n"
+updated_at: "2026-12-07 19:52"

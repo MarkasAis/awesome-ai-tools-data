@@ -1,0 +1,11 @@
+name: "ezJobs"
+description: "ezJobs automates job searching and applications so job seekers can find openings and apply quickly."
+source_url: "https://www.getezjobs.com/"
+featured: false
+category:
+  - "job-search"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/getezjobs.com.ico"
+markdown: "## Overview\n\nezJobs automates job searching and applications so job seekers can find openings and apply quickly.\n\n## Links\n\n- Website: <https://www.getezjobs.com/>\n\nListed under Job Search.\n"
+updated_at: "2026-12-07 19:52"

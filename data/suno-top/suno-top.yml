@@ -1,0 +1,12 @@
+name: "Suno-Top"
+description: "A free downloader that saves music made with Suno, providing the mp3, the lyrics, the cover image and the prompt behind each song."
+source_url: "https://suno-top.com/"
+featured: false
+category:
+  - "music-generators"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/suno-top.com.ico"
+markdown: "## Overview\n\nA free downloader that saves music made with Suno, providing the mp3, the lyrics, the cover image and the prompt behind each song.\n\n## Links\n\n- Website: <https://suno-top.com/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "My AI Front Desk"
+description: "Frontdesk is an AI receptionist that picks up calls around the clock, screens leads, schedules appointments and updates your CRM over voice, text and chat. Starting is free."
+source_url: "https://myaifrontdesk.com/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+  - "calendar-scheduling"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/myaifrontdesk.com.ico"
+markdown: "## Overview\n\nFrontdesk is an AI receptionist that picks up calls around the clock, screens leads, schedules appointments and updates your CRM over voice, text and chat. Starting is free.\n\n## Links\n\n- Website: <https://myaifrontdesk.com/>\n\nListed under Voice Assistants & Voice Agents, Customer Support, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "HeiChat"
+description: "HeiChat is an assistant for Shopify stores that guides shoppers to suitable products, answers questions and looks up order status."
+source_url: "https://heichat.net/"
+featured: false
+category:
+  - "customer-support"
+  - "ecommerce"
+  - "ai-chatbots"
+tags:
+  - "plugin"
+  - "multilingual"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/heichat.net.ico"
+markdown: "## Overview\n\nHeiChat is an assistant for Shopify stores that guides shoppers to suitable products, answers questions and looks up order status.\n\n## Links\n\n- Website: <https://heichat.net/>\n\nListed under Customer Support, E-commerce, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "onomeo"
+description: "onomeo is an OpenAI-compatible gateway with one key for Claude, GPT and Gemini plus about 20 free models like DeepSeek and Qwen, with guides for Cline, OpenCode and Aider; paid models are billed per use."
+source_url: "https://onomeo.com/"
+featured: false
+category:
+  - "llm-gateways"
+  - "model-apis-hosting"
+tags:
+  - "api"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/onomeo.com.ico"
+markdown: "## Overview\n\nonomeo is an OpenAI-compatible gateway with one key for Claude, GPT and Gemini plus about 20 free models like DeepSeek and Qwen, with guides for Cline, OpenCode and Aider; paid models are billed per use.\n\n## Links\n\n- Website: <https://onomeo.com/>\n\nListed under LLM Gateways & Routers, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

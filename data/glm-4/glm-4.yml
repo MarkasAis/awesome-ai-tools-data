@@ -1,0 +1,12 @@
+name: "GLM-4"
+description: "Open multilingual multimodal chat model from Zhipu AI with exceptional coding and reasoning capabilities. GLM-4.7 achieves 94.2 on HumanEval and 95.7 on AIME 2025, making it one of the most well-rounded open-source models available."
+source_url: "https://github.com/zai-org/GLM-4"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nGLM-4 is an open-source family of large language models developed by Zhipu AI and Tsinghua University. The models are pre-trained on ten trillions of tokens mostly in Chinese and English, along with a small set of corpus from 24 languages.\r\n\r\n## Model Variants\r\n\r\n### GLM-4.7\r\nThe most well-rounded variant with exceptional performance across multiple domains:\r\n- **HumanEval**: 94.2 (best of any model listed)\r\n- **AIME 2025**: 95.7\r\n- **GPQA Diamond**: 85.7\r\n- **LiveCodeBench**: 84.9\r\n- **IFEval**: 88.0\r\n- **Context Window**: 200K tokens\r\n\r\n### GLM-5 (Reasoning)\r\nLeads the February 2026 rankings with:\r\n- **Quality Index**: 49.64\r\n- **Intelligence Index**: 50\r\n- **Chatbot Arena ELO**: 1445-1451 range\r\n\r\n### GLM-4.5 and GLM-4.5-Air\r\nLarger variants with 355B and 106B parameters respectively.\r\n\r\n## Architecture\r\n\r\n- Pre-trained on 10 trillion tokens\r\n- Multilingual support (primarily Chinese and English, plus 24 other languages)\r\n- Multimodal capabilities\r\n- Long context support (up to 200K tokens)\r\n\r\n## Performance Highlights\r\n\r\n**Coding Excellence**: GLM-4.7 scores 94.2 on HumanEval, the best of any open-source model.\r\n\r\n**Mathematical Reasoning**: Achieves 95.7% on AIME 2025, matching proprietary Gemini 2.0 Pro Thinking.\r\n\r\n**Scientific Reasoning**: Leads open-source models on PhD-level scientific reasoning (GPQA Diamond: 85.7).\r\n\r\n**Software Engineering**: 77.8% on SWE-Bench Verified.\r\n\r\n## Key Features\r\n\r\n- Strong instruction-following capabilities\r\n- Excellent coding performance across multiple programming languages\r\n- Advanced mathematical and scientific reasoning\r\n- Multilingual and multimodal understanding\r\n- Long context processing\r\n\r\n## Licensing\r\n\r\nOpen-source with permissive licensing for research and commercial use.\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

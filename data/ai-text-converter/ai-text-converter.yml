@@ -1,0 +1,13 @@
+name: "AI Text Converter"
+description: "A free online tool that rewrites machine-written text so it reads like a person wrote it, meant to slip past AI detectors and polish the quality of your writing."
+source_url: "https://aitextconverter.com/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "rewriting-paraphrasing"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/aitextconverter.com.ico"
+markdown: "## Overview\n\nA free online tool that rewrites machine-written text so it reads like a person wrote it, meant to slip past AI detectors and polish the quality of your writing.\n\n## Links\n\n- Website: <https://aitextconverter.com/>\n\nListed under AI Humanizers, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

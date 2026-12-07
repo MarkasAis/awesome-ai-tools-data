@@ -1,0 +1,13 @@
+name: "Factorial"
+description: "Factorial joins HR, finance and IT in one AI-assisted system that works from the company's own context, covering admin tasks such as payroll and time tracking."
+source_url: "https://factorial.com/"
+featured: false
+category:
+  - "recruiting-hr"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/factorial.com.ico"
+markdown: "## Overview\n\nFactorial joins HR, finance and IT in one AI-assisted system that works from the company's own context, covering admin tasks such as payroll and time tracking.\n\n## Links\n\n- Website: <https://factorial.com/>\n\nListed under Recruiting & HR, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

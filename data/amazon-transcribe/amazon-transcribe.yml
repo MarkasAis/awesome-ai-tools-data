@@ -1,0 +1,13 @@
+name: "Amazon Transcribe"
+description: "Amazon Transcribe is an automatic speech recognition service that converts speech to text with features like speaker identification and custom vocabularies. Part of AWS, pay-as-you-go with free tier."
+source_url: "https://aws.amazon.com/transcribe"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "api"
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://aws.amazon.com/transcribe>\n"
+updated_at: "2026-12-07 19:52"

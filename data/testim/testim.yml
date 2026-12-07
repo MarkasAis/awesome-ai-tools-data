@@ -1,0 +1,13 @@
+name: "Testim"
+description: "Testim uses AI to author, execute, and maintain automated end-to-end tests. It features smart locators that self-heal when UI changes and supports code-based and codeless test creation."
+source_url: "https://www.testim.io/"
+featured: false
+category:
+  - "testing-qa"
+  - "developer-tools"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/testim.io.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://www.testim.io/>\n"
+updated_at: "2026-12-07 19:52"

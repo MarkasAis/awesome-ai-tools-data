@@ -1,0 +1,13 @@
+name: "Riley"
+description: "A baby tracker and parenting assistant that learns about your family and gives personalized, data-backed guidance on child development."
+source_url: "https://rileyapp.com/"
+featured: false
+category:
+  - "personal-assistants"
+  - "coaching"
+tags:
+  - "mobile-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/rileyapp.com.ico"
+markdown: "## Overview\n\nA baby tracker and parenting assistant that learns about your family and gives personalized, data-backed guidance on child development.\n\n## Links\n\n- Website: <https://rileyapp.com/>\n\nListed under Personal Assistants, Coaching.\n"
+updated_at: "2026-12-07 19:52"

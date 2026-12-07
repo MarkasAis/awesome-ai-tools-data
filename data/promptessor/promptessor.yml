@@ -1,0 +1,12 @@
+name: "PrompTessor"
+description: "PrompTessor writes, analyzes, tightens and reverse-engineers prompts for many chat models, including ChatGPT, Claude and Gemini, and keeps them in a searchable prompt library."
+source_url: "https://promptessor.com/"
+featured: false
+category:
+  - "prompt-tools"
+  - "image-to-prompt"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/promptessor.com.ico"
+markdown: "## Overview\n\nPrompTessor writes, analyzes, tightens and reverse-engineers prompts for many chat models, including ChatGPT, Claude and Gemini, and keeps them in a searchable prompt library.\n\n## Links\n\n- Website: <https://promptessor.com/>\n\nListed under Prompt Tools, Image to Prompt.\n"
+updated_at: "2026-12-07 19:52"

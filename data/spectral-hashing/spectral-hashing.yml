@@ -1,0 +1,11 @@
+name: "Spectral Hashing"
+description: "Spectral Hashing is a method for approximate nearest neighbor search that uses spectral graph theory to generate compact binary codes, often applied in vector databases to enhance retrieval efficiency on large-scale, high-dimensional data."
+source_url: "https://beta.iopscience.iop.org/article/10.1088/1742-6596/2506/1/012001/pdf"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/beta.iopscience.iop.org.ico"
+markdown: "## Overview\n\nSpectral Hashing is a method for approximate nearest neighbor search that uses spectral graph theory to generate compact binary codes, often applied in vector databases to enhance retrieval efficiency on large-scale, high-dimensional data.\n\n## Links\n\n- Website: <https://beta.iopscience.iop.org/article/10.1088/1742-6596/2506/1/012001/pdf>\n\nListed under Vector Databases & Search.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Quick, Draw!"
+description: "Quick, Draw! is a Google game where a neural network tries to recognize your doodles, and your drawings help teach it."
+source_url: "https://quickdraw.withgoogle.com/"
+featured: false
+category:
+  - "fun-tools"
+  - "image-recognition"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/quickdraw.withgoogle.com.ico"
+markdown: "## Overview\n\nQuick, Draw! is a Google game where a neural network tries to recognize your doodles, and your drawings help teach it.\n\n## Links\n\n- Website: <https://quickdraw.withgoogle.com/>\n\nListed under Fun Tools, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

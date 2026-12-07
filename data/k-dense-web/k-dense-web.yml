@@ -1,0 +1,16 @@
+name: "K-Dense Web"
+description: "K-Dense builds research agents for science and industry, including a web app, an enterprise edition, an open-source bring-your-own-key version and free tools."
+source_url: "https://k-dense.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "data-analysis"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "enterprise"
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/k-dense.ai.ico"
+markdown: "## Overview\n\nK-Dense builds research agents for science and industry, including a web app, an enterprise edition, an open-source bring-your-own-key version and free tools.\n\n## Links\n\n- Website: <https://k-dense.ai/>\n\nListed under Research Tools, Data Analysis & BI, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

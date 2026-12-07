@@ -1,0 +1,12 @@
+name: "ExecuteAutomation Playwright MCP"
+description: "Community Playwright MCP server with API testing support and 143 device emulation profiles."
+source_url: "https://github.com/executeautomation/mcp-playwright"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# ExecuteAutomation Playwright MCP\r\n\r\n## Overview\r\n\r\nExecuteAutomation Playwright MCP is a community Playwright MCP server with API testing support and 143 device emulation profiles.\r\n\r\n## Features\r\n\r\n- MCP server for Playwright\r\n- API testing support\r\n- 143 device emulation profiles\r\n- Community project\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

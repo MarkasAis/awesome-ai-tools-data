@@ -1,0 +1,14 @@
+name: "Knowt"
+description: "Knowt gives students and teachers AI study tools, including flashcards and a learn mode, as a free alternative to other flashcard apps."
+source_url: "https://knowt.com/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+  - "note-taking"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/knowt.com.ico"
+markdown: "## Overview\n\nKnowt gives students and teachers AI study tools, including flashcards and a learn mode, as a free alternative to other flashcard apps.\n\n## Links\n\n- Website: <https://knowt.com/>\n\nListed under Quizzes & Flashcards, Learning Assistants, Notes.\n"
+updated_at: "2026-12-07 19:52"

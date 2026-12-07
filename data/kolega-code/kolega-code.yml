@@ -1,0 +1,13 @@
+name: "Kolega Code"
+description: "Kolega Code is a coding agent for the terminal in which the model composes multi-agent workflows by itself. It supports over 15 model providers and MCP."
+source_url: "https://github.com/kolega-ai/kolega-code"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nKolega Code is a coding agent for the terminal in which the model composes multi-agent workflows by itself. It supports over 15 model providers and MCP.\n\n## Links\n\n- Repository: <https://github.com/kolega-ai/kolega-code>\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

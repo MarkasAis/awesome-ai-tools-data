@@ -1,0 +1,12 @@
+name: "Backflip AI"
+description: "Backflip AI is a copilot for computer-aided design that helps people model objects and reduces the manual steps in their work."
+source_url: "https://backflip.ai/"
+featured: false
+category:
+  - "3d-generators"
+  - "design-assistants"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/backflip.ai.ico"
+markdown: "## Overview\n\nBackflip AI is a copilot for computer-aided design that helps people model objects and reduces the manual steps in their work.\n\n## Links\n\n- Website: <https://backflip.ai/>\n\nListed under 3D Model Generators, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

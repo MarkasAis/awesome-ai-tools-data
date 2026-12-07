@@ -1,0 +1,13 @@
+name: "Nexa AI"
+description: "Nexa AI supplies compact, quantized models for running AI on devices, and has now joined Qualcomm AI Hub."
+source_url: "https://aihub.qualcomm.com/genai"
+featured: false
+category:
+  - "local-ai"
+  - "model-apis-hosting"
+tags:
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aihub.qualcomm.com.ico"
+markdown: "## Overview\n\nNexa AI supplies compact, quantized models for running AI on devices, and has now joined Qualcomm AI Hub.\n\n## Links\n\n- Website: <https://aihub.qualcomm.com/genai>\n\nListed under Local AI, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

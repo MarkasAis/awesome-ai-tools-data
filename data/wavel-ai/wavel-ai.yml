@@ -1,0 +1,14 @@
+name: "Wavel AI"
+description: "Wavel AI is a platform for dubbing, transcription, voice cloning, speech generation from text and the translation of videos into several languages."
+source_url: "https://wavel.ai/"
+featured: false
+category:
+  - "video-translation-dubbing"
+  - "text-to-speech"
+  - "voice-cloning"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/wavel.ai.ico"
+markdown: "## Overview\n\nWavel AI is a platform for dubbing, transcription, voice cloning, speech generation from text and the translation of videos into several languages.\n\n## Links\n\n- Website: <https://wavel.ai/>\n\nListed under Video Translation & Dubbing, Text to Speech, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

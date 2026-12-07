@@ -1,0 +1,11 @@
+name: "all-mpnet-base-v2"
+description: "A popular sentence-transformers embedding model using MPNet's pre-training method, trained on over 1 billion sentence pairs. It maps sentences and paragraphs into a 768-dimensional dense vector space, ideal for clustering, semantic search, and NLP tasks. Released under Apache 2.0 license."
+source_url: "https://huggingface.co/sentence-transformers/all-mpnet-base-v2"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nall-mpnet-base-v2 is a sentence embedding model based on MPNet, a pre-training method that addresses limitations of masked language modeling (MLM) in BERT and permuted language modeling (PLM) in XLNet. It uses a contrastive learning objective to map sentences and paragraphs into a 768-dimensional dense vector space and is one of the most downloaded embedding models on Hugging Face.\r\n\r\n## Features\r\n\r\n- **Extensive training**: Trained on over 1 billion sentence pairs to capture fine-grained semantic relationships\r\n- **Highly adaptable**: Supports fine-tuning for specific tasks with 149 fine-tuned versions available on Hugging Face\r\n- **768-dimensional output**: Ideal for clustering, semantic search, and other NLP tasks\r\n- **Apache 2.0 license**: Supports both personal and commercial use under the license terms\r\n\r\n## Usage Considerations\r\n\r\n- Default input truncation at 384 word pieces, which may lead to context loss for longer text\r\n- Moderate benchmark performance: does not rank particularly high on the MTEB leaderboard for certain tasks\r\n\r\n## Related Models\r\n\r\n- all-MiniLM-L6-v2 is a similar sentence-transformers model and a good starting point for beginners\r\n- The BentoML deployment example in the source uses a similar model (all-MiniLM-L6-v2) for scalable serving\n"
+updated_at: "2026-12-07 19:52"

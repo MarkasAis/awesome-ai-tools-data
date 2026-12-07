@@ -1,0 +1,13 @@
+name: "AppZen"
+description: "AppZen supplies finance teams with AI agents that process payables and expenses, and each decision can be audited."
+source_url: "https://appzen.com/"
+featured: false
+category:
+  - "accounting"
+  - "document-extraction"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/appzen.com.ico"
+markdown: "## Overview\n\nAppZen supplies finance teams with AI agents that process payables and expenses, and each decision can be audited.\n\n## Links\n\n- Website: <https://appzen.com/>\n\nListed under Accounting & Bookkeeping, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

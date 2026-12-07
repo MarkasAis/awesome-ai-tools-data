@@ -1,0 +1,12 @@
+name: "Antimetal"
+description: "Antimetal describes itself as an autonomous system for production, surfacing issues such as a checkout failing after a new deploy."
+source_url: "https://antimetal.com/"
+featured: false
+category:
+  - "devops-cloud"
+  - "monitoring-logs"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/antimetal.com.ico"
+markdown: "## Overview\n\nAntimetal describes itself as an autonomous system for production, surfacing issues such as a checkout failing after a new deploy.\n\n## Links\n\n- Website: <https://antimetal.com/>\n\nListed under DevOps & Cloud, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

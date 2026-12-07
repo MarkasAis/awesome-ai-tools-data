@@ -1,0 +1,13 @@
+name: "Oxolo"
+description: "Oxolo is an AI agent for construction sites that records documentation by voice and drafts the reports, tasks and protocols from what you say."
+source_url: "https://oxolo.com/"
+featured: false
+category:
+  - "document-assistants"
+  - "speech-to-text"
+tags:
+  - "free-trial"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/oxolo.com.ico"
+markdown: "## Overview\n\nOxolo is an AI agent for construction sites that records documentation by voice and drafts the reports, tasks and protocols from what you say.\n\n## Links\n\n- Website: <https://oxolo.com/>\n\nListed under Document Assistants, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

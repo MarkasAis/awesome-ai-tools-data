@@ -1,0 +1,15 @@
+name: "Hypit"
+description: "An open-source tool where coding agents copy a viral video into a workflow you can edit and rerun to produce many variants. Bring your own keys; it is free."
+source_url: "https://hypit.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "ugc-ad-videos"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "cli"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/hypit.ai.ico"
+markdown: "## Overview\n\nAn open-source tool where coding agents copy a viral video into a workflow you can edit and rerun to produce many variants. Bring your own keys; it is free.\n\n## Links\n\n- Website: <https://hypit.ai/>\n\nListed under AI Video Generators, UGC & Ad Videos.\n"
+updated_at: "2026-12-07 19:52"

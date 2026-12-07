@@ -1,0 +1,13 @@
+name: "LangAI"
+description: "Practice a new language by chatting or speaking with an AI in over 20 languages and receive live corrections to build fluency."
+source_url: "https://langai.io/"
+featured: false
+category:
+  - "language-learning"
+  - "learning-assistants"
+tags:
+  - "multilingual"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/langai.io.ico"
+markdown: "## Overview\n\nPractice a new language by chatting or speaking with an AI in over 20 languages and receive live corrections to build fluency.\n\n## Links\n\n- Website: <https://langai.io/>\n\nListed under Language Learning, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

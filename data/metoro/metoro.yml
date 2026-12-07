@@ -1,0 +1,12 @@
+name: "Metoro"
+description: "Metoro is an autonomous SRE agent for Kubernetes: it verifies deployments, detects problems, traces root causes and fixes them, with no code changes required."
+source_url: "https://metoro.io/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "devops-cloud"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/metoro.io.ico"
+markdown: "## Overview\n\nMetoro is an autonomous SRE agent for Kubernetes: it verifies deployments, detects problems, traces root causes and fixes them, with no code changes required.\n\n## Links\n\n- Website: <https://metoro.io/>\n\nListed under Monitoring & Logs, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "GetWhys"
+description: "GetWhys uses AI built from real first-person accounts to answer research questions about SaaS products, helping teams make sure AI-written content actually converts."
+source_url: "https://www.getwhys.io/compass"
+featured: false
+category:
+  - "research-tools"
+  - "marketing-analytics"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/getwhys.io.ico"
+markdown: "## Overview\n\nGetWhys uses AI built from real first-person accounts to answer research questions about SaaS products, helping teams make sure AI-written content actually converts.\n\n## Links\n\n- Website: <https://www.getwhys.io/compass>\n\nListed under Research Tools, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

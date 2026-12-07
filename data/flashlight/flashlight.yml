@@ -1,0 +1,12 @@
+name: "flashlight"
+description: "An R package for explaining machine learning models, with tools to inspect what drives their predictions."
+source_url: "https://github.com/mayer79/flashlight"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAn R package for explaining machine learning models, with tools to inspect what drives their predictions.\n\n## Links\n\n- Repository: <https://github.com/mayer79/flashlight>\n\nLicense: GPL-2.0.\n\nListed under AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

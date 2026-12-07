@@ -1,0 +1,13 @@
+name: "MagicBuddy"
+description: "A ChatGPT-powered bot inside Telegram that answers questions and helps with tasks in chat."
+source_url: "https://magicbuddy.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "personal-assistants"
+tags:
+  - "multilingual"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/magicbuddy.ai.ico"
+markdown: "## Overview\n\nA ChatGPT-powered bot inside Telegram that answers questions and helps with tasks in chat.\n\n## Links\n\n- Website: <https://magicbuddy.ai/>\n\nListed under AI Chatbots, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

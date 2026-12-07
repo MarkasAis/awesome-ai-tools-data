@@ -1,0 +1,14 @@
+name: "Conifer"
+description: "Conifer is a gateway and router for AI agents that picks a model for each request from a live market of options, aimed at government and enterprise users."
+source_url: "https://conifer.build/"
+featured: false
+category:
+  - "llm-gateways"
+  - "agent-infrastructure"
+tags:
+  - "enterprise"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/conifer.build.ico"
+markdown: "## Overview\n\nConifer is a gateway and router for AI agents that picks a model for each request from a live market of options, aimed at government and enterprise users.\n\n## Links\n\n- Website: <https://conifer.build/>\n\nListed under LLM Gateways & Routers, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Chat University"
+description: "Chat University is a UCAS dashboard for UK applicants to track A-Level grades, compare real university offers and build a personal statement, with AI-guided strategy."
+source_url: "https://chatuniversity.co.uk/"
+featured: false
+category:
+  - "learning-assistants"
+  - "coaching"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/chatuniversity.co.uk.ico"
+markdown: "## Overview\n\nChat University is a UCAS dashboard for UK applicants to track A-Level grades, compare real university offers and build a personal statement, with AI-guided strategy.\n\n## Links\n\n- Website: <https://chatuniversity.co.uk/>\n\nListed under Learning Assistants, Coaching.\n"
+updated_at: "2026-12-07 19:52"

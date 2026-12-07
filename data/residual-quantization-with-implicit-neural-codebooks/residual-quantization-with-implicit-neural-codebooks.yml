@@ -1,0 +1,11 @@
+name: "Residual Quantization with Implicit Neural Codebooks"
+description: "ICML 2024 paper presenting a novel residual quantization approach using implicit neural codebooks for vector compression in high-dimensional similarity search, replacing traditional fixed codebooks with learned representations."
+source_url: "https://proceedings.mlr.press/v235/huijben24a"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/proceedings.mlr.press.ico"
+markdown: "## Overview\r\n\r\nProposes residual quantization with implicit neural codebooks as an alternative to traditional product quantization.\r\n\r\n## Key Contributions\r\n\r\n- Neural codebooks replace quantization lookup tables\r\n- Residual encoding with learned implicit representations\r\n- Improved compression accuracy for vector search\r\n- Published in ICML 2024\r\n\r\n## Publication\r\n\r\n- **Venue**: ICML 2024\r\n- **Authors**: Huijben et al.\n"
+updated_at: "2026-12-07 19:52"

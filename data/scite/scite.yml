@@ -1,0 +1,13 @@
+name: "Scite"
+description: "Scite searches over 300 million scholarly articles and answers with citations, showing whether later papers support or dispute each claim."
+source_url: "https://scite.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "ai-search-engines"
+  - "academic-writing"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/scite.ai.ico"
+markdown: "## Overview\n\nScite searches over 300 million scholarly articles and answers with citations, showing whether later papers support or dispute each claim.\n\n## Links\n\n- Website: <https://scite.ai/>\n\nListed under Research Tools, AI Search Engines, Essay & Academic Writing.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Open Knowledge Maps"
+description: "Open Knowledge Maps draws a visual map of a research field, helping users find relevant papers and key concepts during a literature search."
+source_url: "https://openknowledgemaps.org/"
+featured: false
+category:
+  - "research-tools"
+  - "ai-search-engines"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/openknowledgemaps.org.ico"
+markdown: "## Overview\n\nOpen Knowledge Maps draws a visual map of a research field, helping users find relevant papers and key concepts during a literature search.\n\n## Links\n\n- Website: <https://openknowledgemaps.org/>\n\nListed under Research Tools, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

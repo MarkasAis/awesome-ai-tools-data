@@ -1,0 +1,11 @@
+name: "MITRE ATLAS"
+description: "MITRE ATLAS (Adversarial Threat Landscape for Artificial-Intelligence Systems) is a knowledge base of adversary tactics, techniques, and procedures for AI systems."
+source_url: "https://atlas.mitre.org/"
+featured: false
+category:
+  - "ai-security"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/atlas.mitre.org.ico"
+markdown: "## Overview\r\n\r\nMITRE ATLAS (Adversarial Threat Landscape for Artificial-Intelligence Systems) is a knowledge base of adversary tactics, techniques, and procedures for AI systems.\r\n\r\n## Features\r\n\r\n- Adversary tactics and techniques for AI\r\n- AI threat picture knowledge base\r\n- Adversarial AI security framework\r\n\r\n## Pricing\r\n\r\nFree access.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "ChordCreate"
+description: "ChordCreate is a web tool that generates chord progressions across genres and lets you customize them, for songwriters short on ideas."
+source_url: "https://chordcreate.com/"
+featured: false
+category:
+  - "music-generators"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/chordcreate.com.ico"
+markdown: "## Overview\n\nChordCreate is a web tool that generates chord progressions across genres and lets you customize them, for songwriters short on ideas.\n\n## Links\n\n- Website: <https://chordcreate.com/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Contadu"
+description: "Contadu plans and writes SEO content with NLP-based semantic models and an editor, aimed at ranking in Google search and AI overviews."
+source_url: "https://contadu.com/"
+featured: false
+category:
+  - "seo-writing"
+  - "seo-tools"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/contadu.com.ico"
+markdown: "## Overview\n\nContadu plans and writes SEO content with NLP-based semantic models and an editor, aimed at ranking in Google search and AI overviews.\n\n## Links\n\n- Website: <https://contadu.com/>\n\nListed under SEO Writing, SEO.\n"
+updated_at: "2026-12-07 19:52"

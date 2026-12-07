@@ -1,0 +1,14 @@
+name: "Voiskey"
+description: "A dictation app that turns loose speech into polished text for chats, email, notes and prompts, available for iOS, Android, Windows and Mac."
+source_url: "https://voiskey.ai/"
+featured: false
+category:
+  - "speech-to-text"
+  - "note-taking"
+tags:
+  - "desktop-app"
+  - "mobile-app"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/voiskey.ai.ico"
+markdown: "## Overview\n\nA dictation app that turns loose speech into polished text for chats, email, notes and prompts, available for iOS, Android, Windows and Mac.\n\n## Links\n\n- Website: <https://voiskey.ai/>\n\nListed under Speech to Text, Notes.\n"
+updated_at: "2026-12-07 19:52"

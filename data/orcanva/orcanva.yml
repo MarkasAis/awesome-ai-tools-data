@@ -1,0 +1,15 @@
+name: "Orcanva"
+description: "A free design editor with open code, made for video thumbnails and posts on social networks, offering canvas sizes from Story up to 4K, filters, fonts, background removal and shared editing."
+source_url: "https://orcanva.app/"
+featured: false
+category:
+  - "thumbnail-makers"
+  - "graphic-design"
+  - "background-removers"
+tags:
+  - "open-source"
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/orcanva.app.ico"
+markdown: "## Overview\n\nA free design editor with open code, made for video thumbnails and posts on social networks, offering canvas sizes from Story up to 4K, filters, fonts, background removal and shared editing.\n\n## Links\n\n- Website: <https://orcanva.app/>\n\nListed under Thumbnail Makers, Graphic Design, Background Removers.\n"
+updated_at: "2026-12-07 19:52"

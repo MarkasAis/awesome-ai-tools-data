@@ -1,0 +1,12 @@
+name: "Gemini by Example"
+description: "Gemini by Example teaches developers the Gemini API and SDK through short annotated code examples."
+source_url: "https://geminibyexample.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/geminibyexample.com.ico"
+markdown: "## Overview\n\nGemini by Example teaches developers the Gemini API and SDK through short annotated code examples.\n\n## Links\n\n- Website: <https://geminibyexample.com/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

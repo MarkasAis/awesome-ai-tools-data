@@ -1,0 +1,12 @@
+name: "Clearbit"
+description: "Clearbit, now part of HubSpot, enriches customer records, scores and routes leads, and shows buying intent from website visitors."
+source_url: "https://clearbit.com/"
+featured: false
+category:
+  - "lead-generation"
+  - "crm"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/clearbit.com.ico"
+markdown: "## Overview\n\nClearbit, now part of HubSpot, enriches customer records, scores and routes leads, and shows buying intent from website visitors.\n\n## Links\n\n- Website: <https://clearbit.com/>\n\nListed under Lead Generation, CRM.\n"
+updated_at: "2026-12-07 19:52"

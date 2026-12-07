@@ -1,0 +1,12 @@
+name: "Krotos Studio"
+description: "Sound design software for building royalty-free effects, customizing them and performing them live next to a DAW or editors such as Premiere Pro."
+source_url: "https://krotos.studio/"
+featured: false
+category:
+  - "audio-editing"
+tags:
+  - "plugin"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/krotos.studio.ico"
+markdown: "## Overview\n\nSound design software for building royalty-free effects, customizing them and performing them live next to a DAW or editors such as Premiere Pro.\n\n## Links\n\n- Website: <https://krotos.studio/>\n\nListed under Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

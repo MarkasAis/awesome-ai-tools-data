@@ -1,0 +1,12 @@
+name: "Go Legal AI"
+description: "Go Legal AI helps people and businesses in the UK draft, edit and review contracts and legal documents, and ask legal questions, in minutes."
+source_url: "https://go-legal.ai/"
+featured: false
+category:
+  - "legal"
+  - "document-assistants"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/go-legal.ai.ico"
+markdown: "## Overview\n\nGo Legal AI helps people and businesses in the UK draft, edit and review contracts and legal documents, and ask legal questions, in minutes.\n\n## Links\n\n- Website: <https://go-legal.ai/>\n\nListed under Legal & Contracts, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

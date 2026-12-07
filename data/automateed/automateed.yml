@@ -1,0 +1,13 @@
+name: "Automateed"
+description: "Automateed helps authors write, format, publish and sell ebooks, plus paperback prints, audiobooks, courses and author sites, with a free preview."
+source_url: "https://automateed.com/"
+featured: false
+category:
+  - "creative-writing"
+  - "content-generators"
+tags:
+  - "free-trial"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/automateed.com.ico"
+markdown: "## Overview\n\nAutomateed helps authors write, format, publish and sell ebooks, plus paperback prints, audiobooks, courses and author sites, with a free preview.\n\n## Links\n\n- Website: <https://automateed.com/>\n\nListed under Story & Book Writing, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

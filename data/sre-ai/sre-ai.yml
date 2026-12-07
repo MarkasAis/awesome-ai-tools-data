@@ -1,0 +1,13 @@
+name: "SRE.ai"
+description: "SRE.ai integrates systems for large organizations with AI-driven automation, speeding up enterprise delivery so engineers can concentrate on what comes next."
+source_url: "https://sre.ai/"
+featured: false
+category:
+  - "devops-cloud"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/sre.ai.ico"
+markdown: "## Overview\n\nSRE.ai integrates systems for large organizations with AI-driven automation, speeding up enterprise delivery so engineers can concentrate on what comes next.\n\n## Links\n\n- Website: <https://sre.ai/>\n\nListed under DevOps & Cloud, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

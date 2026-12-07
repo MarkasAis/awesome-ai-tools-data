@@ -1,0 +1,13 @@
+name: "OpenClaw"
+description: "Assistant that connects models, tools, messaging channels, and"
+source_url: "https://github.com/openclaw/openclaw"
+featured: false
+category:
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nOpenClaw is an assistant that connects AI models, tools, messaging channels, and companion applications through a single gateway interface.\r\n\r\n## Features\r\n\r\n- Model connectivity\r\n- Tool integration\r\n- Messaging channel integration\r\n- Companion application connectivity\r\n- Unified gateway\r\n\r\n## Deployment\r\n\r\n- Self-hosted on a device or server\r\n\r\n## License\r\n\r\nMIT License\n"
+updated_at: "2026-12-07 19:52"

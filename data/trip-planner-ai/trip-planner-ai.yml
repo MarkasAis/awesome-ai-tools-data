@@ -1,0 +1,11 @@
+name: "Trip Planner AI"
+description: "Trip Planner AI creates travel itineraries built around what each traveler wants and keeps their flights, hotels and activities together instead of in many browser tabs."
+source_url: "https://tripplanner.ai/"
+featured: false
+category:
+  - "travel-planning"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/tripplanner.ai.ico"
+markdown: "## Overview\n\nTrip Planner AI creates travel itineraries built around what each traveler wants and keeps their flights, hotels and activities together instead of in many browser tabs.\n\n## Links\n\n- Website: <https://tripplanner.ai/>\n\nListed under Travel Planning.\n"
+updated_at: "2026-12-07 19:52"

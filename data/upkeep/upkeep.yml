@@ -1,0 +1,12 @@
+name: "UpKeep"
+description: "UpKeep is maintenance management software that tracks assets, preventive tasks and work orders for maintenance teams, with AI features."
+source_url: "https://upkeep.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "project-management"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/upkeep.com.ico"
+markdown: "## Overview\n\nUpKeep is maintenance management software that tracks assets, preventive tasks and work orders for maintenance teams, with AI features.\n\n## Links\n\n- Website: <https://upkeep.com/>\n\nListed under Workflow Automation, Project Management.\n"
+updated_at: "2026-12-07 19:52"

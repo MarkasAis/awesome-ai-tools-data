@@ -1,0 +1,15 @@
+name: "Cherry Studio"
+description: "Cherry Studio is a desktop AI workspace where you chat with many models, run agents and organize everyday productivity work."
+source_url: "https://github.com/CherryHQ/cherry-studio"
+featured: false
+category:
+  - "ai-chatbots"
+  - "productivity-tools"
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCherry Studio is a desktop AI workspace where you chat with many models, run agents and organize everyday productivity work.\n\n## Links\n\n- Repository: <https://github.com/CherryHQ/cherry-studio>\n\nLicense: AGPL-3.0.\n\nListed under AI Chatbots, Productivity Tools, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "FitnessAI"
+description: "FitnessAI creates personalized weightlifting workouts using data from millions of logged sets, to help users build muscle and lose fat without guessing."
+source_url: "https://fitnessai.com/"
+featured: false
+category:
+  - "sports-fitness"
+  - "coaching"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/fitnessai.com.ico"
+markdown: "## Overview\n\nFitnessAI creates personalized weightlifting workouts using data from millions of logged sets, to help users build muscle and lose fat without guessing.\n\n## Links\n\n- Website: <https://fitnessai.com/>\n\nListed under Sports & Fitness, Coaching.\n"
+updated_at: "2026-12-07 19:52"

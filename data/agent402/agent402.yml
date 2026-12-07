@@ -1,0 +1,13 @@
+name: "Agent402"
+description: "500+ pay-per-call web tools + 100 skill packs for AI agents: live"
+source_url: "https://agent402.tools/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/agent402.tools.ico"
+markdown: "## Overview\r\n\r\nAgent402 provides 500+ pay-per-call web tools + 100 skill packs for AI agents.\r\n\r\n## Features\r\n\r\n- 500+ pay-per-call web tools\r\n- 100 skill packs\r\n- Live web search & answers with citations\r\n- Headless-browser rendering & screenshots\r\n- PDF extraction & OCR\r\n- URL-to-markdown\r\n- Live financial/crypto/macro data (Yahoo, CoinGecko, FRED, ECB, World Bank)\r\n- SEC EDGAR filings\r\n- DNS/TLS/WHOIS\r\n- Wallet-keyed durable memory\r\n- 200+ pure-CPU utilities\r\n\r\n## Pricing\r\n\r\n- $0.001–$0.05 per call\r\n- USDC on Base, Solana, Polygon, Arbitrum, Monad, Celo, Avalanche, Stellar, Algorand, or USDG on Robinhood Chain (10 chains)\r\n- 200+ pure-CPU tools free via proof-of-work\r\n- Open source (MIT), self-hostable, MCP-native\r\n- Runs an x402 Index + Smart Order Router\r\n\r\n## Deployment\r\n\r\nSelf-hostable, Cloud API\n"
+updated_at: "2026-12-07 19:52"

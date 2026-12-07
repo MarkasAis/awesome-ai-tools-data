@@ -1,0 +1,13 @@
+name: "ChartDB"
+description: "A web-based tool that draws database schemas as ER diagrams from a single query, lets you edit and share them, and exports DDL scripts."
+source_url: "https://chartdb.io/"
+featured: false
+category:
+  - "sql-database"
+  - "diagrams-flowcharts"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/chartdb.io.ico"
+markdown: "## Overview\n\nA web-based tool that draws database schemas as ER diagrams from a single query, lets you edit and share them, and exports DDL scripts.\n\n## Links\n\n- Website: <https://chartdb.io/>\n\nListed under SQL & Database Assistants, Diagrams & Flowcharts.\n"
+updated_at: "2026-12-07 19:52"

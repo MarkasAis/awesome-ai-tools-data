@@ -1,0 +1,13 @@
+name: "Aleph"
+description: "Tool for indexing large amounts of both documents (PDF, Word, HTML) and structured (CSV, XLS, SQL) data for easy browsing and search. Built with investigative reporting as a primary use case. Open source under the MIT license."
+source_url: "https://aleph.occrp.org/"
+featured: false
+category:
+  - "ai-search-engines"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/aleph.occrp.org.ico"
+markdown: "# Aleph\r\n\r\nAleph is a tool for indexing large amounts of both documents (PDF, Word, HTML) and structured (CSV, XLS, SQL) data for easy browsing and search. It is built with investigative reporting as a primary use case.\r\n\r\n## Deployment\r\n\r\nSupports Docker and Kubernetes deployment.\r\n\r\n## License\r\n\r\nMIT License.\r\n\r\n## Repository\r\n\r\nSource code available on GitHub.\n"
+updated_at: "2026-12-07 19:52"

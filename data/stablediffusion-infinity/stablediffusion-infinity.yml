@@ -1,0 +1,13 @@
+name: "stablediffusion-infinity"
+description: "This tool outpaints with Stable Diffusion on a boundless canvas, letting you grow a picture outward in any direction."
+source_url: "https://github.com/lkwq007/stablediffusion-infinity"
+featured: false
+category:
+  - "photo-editors"
+  - "image-to-image"
+tags:
+  - "open-source"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThis tool outpaints with Stable Diffusion on a boundless canvas, letting you grow a picture outward in any direction.\n\n## Links\n\n- Repository: <https://github.com/lkwq007/stablediffusion-infinity>\n\nLicense: Apache-2.0.\n\nListed under AI Photo Editors, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

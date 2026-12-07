@@ -1,0 +1,13 @@
+name: "BlueCargo"
+description: "BlueCargo audits freight invoices for large shippers by working out what each charge should be and flagging billing errors that standard audits overlook."
+source_url: "https://bluecargo.io/"
+featured: false
+category:
+  - "data-analysis"
+  - "accounting"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/bluecargo.io.ico"
+markdown: "## Overview\n\nBlueCargo audits freight invoices for large shippers by working out what each charge should be and flagging billing errors that standard audits overlook.\n\n## Links\n\n- Website: <https://bluecargo.io/>\n\nListed under Data Analysis & BI, Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

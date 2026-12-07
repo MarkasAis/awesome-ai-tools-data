@@ -1,0 +1,13 @@
+name: "Language Reactor"
+description: "Language Reactor is a language learning toolbox that adds translations and learning aids to native-language material on Netflix and YouTube."
+source_url: "https://languagereactor.com/"
+featured: false
+category:
+  - "language-learning"
+  - "captions-subtitles"
+tags:
+  - "browser-extension"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/languagereactor.com.ico"
+markdown: "## Overview\n\nLanguage Reactor is a language learning toolbox that adds translations and learning aids to native-language material on Netflix and YouTube.\n\n## Links\n\n- Website: <https://languagereactor.com/>\n\nListed under Language Learning, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

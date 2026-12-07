@@ -1,0 +1,14 @@
+name: "Mailbutler"
+description: "Mailbutler plugs into Gmail, Outlook and Apple's Mail app to add read tracking, send-later scheduling, shared tasks and marketing-style signatures for senders."
+source_url: "https://mailbutler.io/"
+featured: false
+category:
+  - "email-assistants"
+  - "calendar-scheduling"
+tags:
+  - "browser-extension"
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/mailbutler.io.ico"
+markdown: "## Overview\n\nMailbutler plugs into Gmail, Outlook and Apple's Mail app to add read tracking, send-later scheduling, shared tasks and marketing-style signatures for senders.\n\n## Links\n\n- Website: <https://mailbutler.io/>\n\nListed under Email Assistants, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

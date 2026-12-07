@@ -1,0 +1,11 @@
+name: "TravelPal"
+description: "TravelPal plans trips with AI, producing custom itineraries in minutes along with recommendations, live maps and travel tips."
+source_url: "https://travelpal.ai/"
+featured: false
+category:
+  - "travel-planning"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/travelpal.ai.ico"
+markdown: "## Overview\n\nTravelPal plans trips with AI, producing custom itineraries in minutes along with recommendations, live maps and travel tips.\n\n## Links\n\n- Website: <https://travelpal.ai/>\n\nListed under Travel Planning.\n"
+updated_at: "2026-12-07 19:52"

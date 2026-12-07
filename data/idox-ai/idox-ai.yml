@@ -1,0 +1,13 @@
+name: "iDox.ai"
+description: "iDox.ai helps organizations use AI tools safely by blocking sensitive data leaks, keeping agents within set rules and producing compliance evidence for regulated sectors such as healthcare and finance."
+source_url: "https://idox.ai/"
+featured: false
+category:
+  - "ai-governance"
+  - "ai-security"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/idox.ai.ico"
+markdown: "## Overview\n\niDox.ai helps organizations use AI tools safely by blocking sensitive data leaks, keeping agents within set rules and producing compliance evidence for regulated sectors such as healthcare and finance.\n\n## Links\n\n- Website: <https://idox.ai/>\n\nListed under AI Governance & Safety, AI Security.\n"
+updated_at: "2026-12-07 19:52"

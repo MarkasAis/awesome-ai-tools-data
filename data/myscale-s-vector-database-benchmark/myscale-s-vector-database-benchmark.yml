@@ -1,0 +1,12 @@
+name: "MyScale's Vector Database Benchmark"
+description: "Benchmark results and tools by MyScale aimed at measuring the performance of vector databases in various search and retrieval tasks."
+source_url: "https://github.com/myscale/vector-db-benchmark"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# MyScale's Vector Database Benchmark\r\n\r\n**Category:** Benchmarks & Evaluation  \r\n**Source:** [GitHub Repository](https://github.com/myscale/vector-db-benchmark)\r\n\r\n## Description\r\nMyScale's Vector Database Benchmark is an open-source framework designed to assess the performance of fully-managed vector databases across various search and retrieval tasks. It provides tools and datasets for benchmarking and delivers comparative results for different vector database solutions.\r\n\r\n## Features\r\n- **Benchmarking Framework:** Tools to run standardized performance benchmarks on fully-managed vector databases.\r\n- **Supported Databases:** Includes out-of-the-box support for popular vector databases such as Pinecone, Weaviate, Milvus, Qdrant, and MyScale.\r\n- **Workload Types:** Measures throughput and cost-performance for both standard vector search and filtered vector search workloads.\r\n- **Cost-Performance Analysis:** Calculates cost-performance ratio by dividing monthly cost by queries per second (QPS), enabling cost-effectiveness comparisons.\r\n- **Dataset Management:** Provides scripts and modules for dataset preparation and upload optimization.\r\n- **Experiment Management:** Organizes and automates experiments for reproducible benchmarking across multiple services.\r\n- **Results Visualization:** Supports visualization of benchmark results for easier comparison and analysis.\r\n- **Open Source:** Licensed under Apache-2.0 and extensible for custom needs.\r\n- **Hybrid Search Support:** Includes support for hybrid search scenarios in MyScale.\r\n- **Docker Support:** Includes Dockerfiles for containerized environments.\r\n\r\n## Pricing\r\nNot applicable. This is an open-source tool available for free under the Apache-2.0 license.\r\n\r\n## Tags\r\n`benchmark` `vector-databases` `performance` `retrieval`\n"
+updated_at: "2026-12-07 19:52"

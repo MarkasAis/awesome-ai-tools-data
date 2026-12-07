@@ -1,0 +1,13 @@
+name: "Azure AI"
+description: "Azure AI is Microsoft's cloud service for building apps and agents, with a catalog of more than 11,000 models and security features for enterprise customers."
+source_url: "https://azure.microsoft.com/en-us/overview/ai-platform"
+featured: false
+category:
+  - "agent-builders"
+  - "model-apis-hosting"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/azure.microsoft.com.ico"
+markdown: "## Overview\n\nAzure AI is Microsoft's cloud service for building apps and agents, with a catalog of more than 11,000 models and security features for enterprise customers.\n\n## Links\n\n- Website: <https://azure.microsoft.com/en-us/overview/ai-platform>\n\nListed under Agent Builders & Frameworks, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

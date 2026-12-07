@@ -1,0 +1,13 @@
+name: "HiNoter"
+description: "HiNoter transcribes meetings, audio, video and YouTube, writes summaries and organizes team notes, with integrations such as Notion."
+source_url: "https://hinoter.com/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "transcription"
+  - "recorders-note-takers"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/hinoter.com.ico"
+markdown: "## Overview\n\nHiNoter transcribes meetings, audio, video and YouTube, writes summaries and organizes team notes, with integrations such as Notion.\n\n## Links\n\n- Website: <https://hinoter.com/>\n\nListed under Meeting Assistants, Transcription, Recorders & Note Takers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "PromptBox"
+description: "PromptBox is a browser extension for saving, organizing and quickly reusing AI prompts and other frequently pasted text."
+source_url: "https://promptbox.ai/"
+featured: false
+category:
+  - "prompt-tools"
+tags:
+  - "browser-extension"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/promptbox.ai.ico"
+markdown: "## Overview\n\nPromptBox is a browser extension for saving, organizing and quickly reusing AI prompts and other frequently pasted text.\n\n## Links\n\n- Website: <https://promptbox.ai/>\n\nListed under Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

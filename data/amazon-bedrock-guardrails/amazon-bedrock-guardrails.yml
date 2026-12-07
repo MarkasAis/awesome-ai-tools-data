@@ -1,0 +1,11 @@
+name: "Amazon Bedrock Guardrails"
+description: "AWS-managed guardrail service for LLM applications deployed on Amazon Bedrock, offering denied topics, custom word filters, PII detection, and configurable content sensitivity thresholds."
+source_url: "https://aws.amazon.com/bedrock/guardrails"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Overview\r\n\r\nAmazon Bedrock Guardrails is a managed safety service that integrates with Amazon Bedrock's model invocation pipeline to enforce content policies, detect sensitive information, and block topics that violate organizational requirements.\r\n\r\n## Features\r\n\r\n- **Denied topics**: Define entire categories that an application should avoid (e.g., medical advice, financial recommendations)\r\n- **Custom word filters**: Block specific words or phrases tailored to business needs (slurs, competitor names, internal restricted terms)\r\n- **PII/sensitive information filters**: Automatically detect personal data (emails, SSNs, etc.) and either block or redact it in outputs\r\n- **Configurable sensitivity thresholds**: Tune content category severity levels independently (e.g., decide whether mild profanity is acceptable)\r\n- **Sub-second latency**: Deterministic policy checks operate in under a second\r\n- **Integrated with Bedrock**: Intercepts calls within the AWS Bedrock service fabric, no separate network round-trip needed\r\n\r\n## Use Cases\r\n\r\n- Enterprise applications on AWS requiring compliance with internal policies\r\n- Customer-facing chatbots needing PII protection\r\n- Applications in regulated industries (finance, healthcare) requiring topic restrictions\r\n\r\n## Pricing\r\n\r\nPriced per text moderation request as part of Amazon Bedrock's usage-based pricing model. See AWS pricing pages for current rates.\n"
+updated_at: "2026-12-07 19:52"

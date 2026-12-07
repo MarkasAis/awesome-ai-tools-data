@@ -1,0 +1,12 @@
+name: "Foyr Neo"
+description: "Foyr Neo is a cloud design tool for interior professionals, with 2D and 3D floorplans, rendering and visual presentations."
+source_url: "https://foyr.com/"
+featured: false
+category:
+  - "interior-architecture"
+  - "3d-generators"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/foyr.com.ico"
+markdown: "## Overview\n\nFoyr Neo is a cloud design tool for interior professionals, with 2D and 3D floorplans, rendering and visual presentations.\n\n## Links\n\n- Website: <https://foyr.com/>\n\nListed under Interior & Architecture, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

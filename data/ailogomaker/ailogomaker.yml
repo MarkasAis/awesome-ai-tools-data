@@ -1,0 +1,13 @@
+name: "AILogoMaker"
+description: "AILogoMaker generates custom logo options from your business name and style preferences using machine learning, and it is free to use."
+source_url: "https://ailogomaker.io/"
+featured: false
+category:
+  - "logo-icon-makers"
+  - "text-to-image"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/ailogomaker.io.ico"
+markdown: "## Overview\n\nAILogoMaker generates custom logo options from your business name and style preferences using machine learning, and it is free to use.\n\n## Links\n\n- Website: <https://ailogomaker.io/>\n\nListed under Logo & Icon Makers, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

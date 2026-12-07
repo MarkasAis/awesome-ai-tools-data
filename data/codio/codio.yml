@@ -1,0 +1,12 @@
+name: "Codio"
+description: "Codio is a cloud platform for teaching programming, AI literacy and data science with an online IDE and hands-on curriculum."
+source_url: "https://codio.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/codio.com.ico"
+markdown: "## Overview\n\nCodio is a cloud platform for teaching programming, AI literacy and data science with an online IDE and hands-on curriculum.\n\n## Links\n\n- Website: <https://codio.com/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

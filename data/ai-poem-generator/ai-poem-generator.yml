@@ -1,0 +1,12 @@
+name: "AI Poem Generator"
+description: "AI Poem Generator writes rhyming poems on any subject you give it as a text prompt, and it is free to use online."
+source_url: "https://www.aipoemgenerator.org/"
+featured: false
+category:
+  - "poetry-lyrics"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/aipoemgenerator.org.ico"
+markdown: "## Overview\n\nAI Poem Generator writes rhyming poems on any subject you give it as a text prompt, and it is free to use online.\n\n## Links\n\n- Website: <https://www.aipoemgenerator.org/>\n\nListed under Poetry & Lyrics.\n"
+updated_at: "2026-12-07 19:52"

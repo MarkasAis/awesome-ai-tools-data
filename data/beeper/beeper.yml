@@ -1,0 +1,14 @@
+name: "Beeper"
+description: "Beeper, the successor to the Texts app, gathers your chat accounts from many messengers into one inbox with AI-assisted productivity features and a focus on privacy."
+source_url: "https://texts.com/"
+featured: false
+category:
+  - "productivity-tools"
+  - "team-collaboration"
+  - "personal-assistants"
+tags:
+  - "privacy-focused"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/texts.com.ico"
+markdown: "## Overview\n\nBeeper, the successor to the Texts app, gathers your chat accounts from many messengers into one inbox with AI-assisted productivity features and a focus on privacy.\n\n## Links\n\n- Website: <https://texts.com/>\n\nListed under Productivity Tools, Team Collaboration, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

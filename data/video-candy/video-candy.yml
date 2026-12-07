@@ -1,0 +1,12 @@
+name: "Video Candy"
+description: "Online video editor with dozens of small tools for merging, trimming and compressing clips right in the browser. The site says it is free, with paid plans too."
+source_url: "https://videocandy.com/"
+featured: false
+category:
+  - "video-editors"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/videocandy.com.ico"
+markdown: "## Overview\n\nOnline video editor with dozens of small tools for merging, trimming and compressing clips right in the browser. The site says it is free, with paid plans too.\n\n## Links\n\n- Website: <https://videocandy.com/>\n\nListed under AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

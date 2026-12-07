@@ -1,0 +1,14 @@
+name: "notabene"
+description: "notabene is a docs viewer you host yourself, with comments in the style of Google Docs: you annotate the repo's docs in the margin, then your AI agent turns the notes into edits, resolves threads and journals the change."
+source_url: "https://github.com/z29k/notabene"
+featured: false
+category:
+  - "api-docs"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nnotabene is a docs viewer you host yourself, with comments in the style of Google Docs: you annotate the repo's docs in the margin, then your AI agent turns the notes into edits, resolves threads and journals the change.\n\n## Links\n\n- Repository: <https://github.com/z29k/notabene>\n\nLicense: MIT.\n\nListed under API Design & Documentation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Weld"
+description: "L2Cache is a free browser calculator that scans your local Claude Code session files and reports the share of your spend and quota lost to cold cache restarts, as a shareable card. Everything stays on your device."
+source_url: "https://weld.app/"
+featured: false
+category:
+  - "data-analysis"
+  - "sql-database"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/weld.app.ico"
+markdown: "## Overview\n\nL2Cache is a free browser calculator that scans your local Claude Code session files and reports the share of your spend and quota lost to cold cache restarts, as a shareable card. Everything stays on your device.\n\n## Links\n\n- Website: <https://weld.app/>\n\nListed under Data Analysis & BI, SQL & Database Assistants.\n"
+updated_at: "2026-12-07 19:52"

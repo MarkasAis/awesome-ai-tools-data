@@ -1,0 +1,12 @@
+name: "Waldium"
+description: "Waldium publishes AI-written blogs designed so that assistants such as ChatGPT, Claude and Perplexity cite and recommend your product in their answers."
+source_url: "https://waldium.com/"
+featured: false
+category:
+  - "blog-writing"
+  - "ai-search-visibility"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/waldium.com.ico"
+markdown: "## Overview\n\nWaldium publishes AI-written blogs designed so that assistants such as ChatGPT, Claude and Perplexity cite and recommend your product in their answers.\n\n## Links\n\n- Website: <https://waldium.com/>\n\nListed under Blog Writing, AI Search Visibility (GEO).\n"
+updated_at: "2026-12-07 19:52"

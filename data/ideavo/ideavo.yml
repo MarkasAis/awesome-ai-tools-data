@@ -1,0 +1,14 @@
+name: "Ideavo"
+description: "Chat with an AI to produce deployable sites, phone apps, games and in-house business tools without paying."
+source_url: "https://ideavo.ai/"
+featured: false
+category:
+  - "app-builders"
+  - "website-builders"
+tags:
+  - "free-plan"
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/ideavo.ai.ico"
+markdown: "## Overview\n\nChat with an AI to produce deployable sites, phone apps, games and in-house business tools without paying.\n\n## Links\n\n- Website: <https://ideavo.ai/>\n\nListed under AI App Builders, AI Website Builders.\n"
+updated_at: "2026-12-07 19:52"

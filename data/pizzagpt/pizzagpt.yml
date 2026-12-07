@@ -1,0 +1,14 @@
+name: "PizzaGPT"
+description: "PizzaGPT is a ChatGPT-like assistant made for Italian users, with stronger privacy, text and image creation, and help ordering food."
+source_url: "https://pizzagpt.it/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "content-generators"
+  - "image-generators"
+tags:
+  - "privacy-focused"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/pizzagpt.it.ico"
+markdown: "## Overview\n\nPizzaGPT is a ChatGPT-like assistant made for Italian users, with stronger privacy, text and image creation, and help ordering food.\n\n## Links\n\n- Website: <https://pizzagpt.it/>\n\nListed under AI Chatbots, Content Generators, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

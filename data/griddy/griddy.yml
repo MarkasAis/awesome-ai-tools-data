@@ -1,0 +1,13 @@
+name: "Griddy"
+description: "Griddy acts as a data analyst for finance and ops people: it gathers figures from your sheets and company systems, says why they shifted, and delivers a workbook for you to verify."
+source_url: "https://getgriddy.ai/"
+featured: false
+category:
+  - "spreadsheets"
+  - "data-analysis"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/getgriddy.ai.ico"
+markdown: "## Overview\n\nGriddy acts as a data analyst for finance and ops people: it gathers figures from your sheets and company systems, says why they shifted, and delivers a workbook for you to verify.\n\n## Links\n\n- Website: <https://getgriddy.ai/>\n\nListed under Spreadsheets, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

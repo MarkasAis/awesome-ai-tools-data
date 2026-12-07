@@ -1,0 +1,12 @@
+name: "Cosmos"
+description: "Cosmos creates a short video essay from a typed idea, about half a minute long, with fact-checked sources, archive pictures, narration and original music."
+source_url: "https://meetcosmos.com/"
+featured: false
+category:
+  - "video-generators"
+  - "content-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/meetcosmos.com.ico"
+markdown: "## Overview\n\nCosmos creates a short video essay from a typed idea, about half a minute long, with fact-checked sources, archive pictures, narration and original music.\n\n## Links\n\n- Website: <https://meetcosmos.com/>\n\nListed under AI Video Generators, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

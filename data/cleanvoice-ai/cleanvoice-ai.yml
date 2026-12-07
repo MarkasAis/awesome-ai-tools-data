@@ -1,0 +1,12 @@
+name: "Cleanvoice AI"
+description: "Cleanvoice removes background noise, filler words, mouth sounds and silence from podcasts and video recordings automatically."
+source_url: "https://cleanvoice.ai/"
+featured: false
+category:
+  - "podcast-tools"
+  - "audio-editing"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/cleanvoice.ai.ico"
+markdown: "## Overview\n\nCleanvoice removes background noise, filler words, mouth sounds and silence from podcasts and video recordings automatically.\n\n## Links\n\n- Website: <https://cleanvoice.ai/>\n\nListed under Podcast Tools, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Predis AI"
+description: "Predis AI generates ads and video ads from text prompts for social media marketers, with a free option."
+source_url: "https://predis.ai/"
+featured: false
+category:
+  - "advertising"
+  - "social-media"
+  - "content-generators"
+tags:
+  - "free-plan"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/predis.ai.ico"
+markdown: "## Overview\n\nPredis AI generates ads and video ads from text prompts for social media marketers, with a free option.\n\n## Links\n\n- Website: <https://predis.ai/>\n\nListed under Advertising, Social Media Management, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

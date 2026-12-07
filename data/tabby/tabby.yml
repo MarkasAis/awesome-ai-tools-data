@@ -1,0 +1,13 @@
+name: "Tabby"
+description: "Tabby is an AI coding assistant you host yourself, on your own infrastructure, and is open source. TabbyML also inspects agent runs to spot recurring failures and check fixes."
+source_url: "https://tabby.tabbyml.com/"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/tabby.tabbyml.com.ico"
+markdown: "## Overview\n\nTabby is an AI coding assistant you host yourself, on your own infrastructure, and is open source. TabbyML also inspects agent runs to spot recurring failures and check fixes.\n\n## Links\n\n- Website: <https://tabby.tabbyml.com/>\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

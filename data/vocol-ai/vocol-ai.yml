@@ -1,0 +1,14 @@
+name: "Vocol AI"
+description: "Vocol AI uses GPT to turn spoken audio into text with action items, summaries and topic highlights, and can translate transcripts into another language."
+source_url: "https://vocol.ai/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "transcription"
+  - "recorders-note-takers"
+tags:
+  - "multilingual"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/vocol.ai.ico"
+markdown: "## Overview\n\nVocol AI uses GPT to turn spoken audio into text with action items, summaries and topic highlights, and can translate transcripts into another language.\n\n## Links\n\n- Website: <https://vocol.ai/>\n\nListed under Meeting Assistants, Transcription, Recorders & Note Takers.\n"
+updated_at: "2026-12-07 19:52"

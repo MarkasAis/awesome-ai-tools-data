@@ -1,0 +1,13 @@
+name: "Kudos"
+description: "Kudos is a smart wallet and browser add-on that picks the credit card with the best rewards at checkout and surfaces perks you might miss when shopping online."
+source_url: "https://joinkudos.com/"
+featured: false
+category:
+  - "personal-assistants"
+  - "ecommerce"
+tags:
+  - "browser-extension"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/joinkudos.com.ico"
+markdown: "## Overview\n\nKudos is a smart wallet and browser add-on that picks the credit card with the best rewards at checkout and surfaces perks you might miss when shopping online.\n\n## Links\n\n- Website: <https://joinkudos.com/>\n\nListed under Personal Assistants, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

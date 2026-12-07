@@ -1,0 +1,12 @@
+name: "Generate:Biomedicines"
+description: "Generate:Biomedicines is a therapeutics company that joins biology, machine learning and bioengineering to create new medicines."
+source_url: "https://generatebiomedicines.com/"
+featured: false
+category:
+  - "health-medicine"
+  - "ml-platforms"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/generatebiomedicines.com.ico"
+markdown: "## Overview\n\nGenerate:Biomedicines is a therapeutics company that joins biology, machine learning and bioengineering to create new medicines.\n\n## Links\n\n- Website: <https://generatebiomedicines.com/>\n\nListed under Health & Medicine, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Flixier"
+description: "An online video editor that cuts, captions in over 130 languages and renders in the cloud, with an AI assistant that can draft a first cut."
+source_url: "https://flixier.com/"
+featured: false
+category:
+  - "video-editors"
+  - "captions-subtitles"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/flixier.com.ico"
+markdown: "## Overview\n\nAn online video editor that cuts, captions in over 130 languages and renders in the cloud, with an AI assistant that can draft a first cut.\n\n## Links\n\n- Website: <https://flixier.com/>\n\nListed under AI Video Editors, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

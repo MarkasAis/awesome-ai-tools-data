@@ -1,0 +1,11 @@
+name: "Wirestock"
+description: "Wirestock pays freelance creators in photography, design and video to make training data for AI companies."
+source_url: "https://wirestock.io/"
+featured: false
+category:
+  - "ml-platforms"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/wirestock.io.ico"
+markdown: "## Overview\n\nWirestock pays freelance creators in photography, design and video to make training data for AI companies.\n\n## Links\n\n- Website: <https://wirestock.io/>\n\nListed under ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Rezi AI"
+description: "Rezi is an AI resume builder that produces ATS-friendly resumes and cover letters and gives live feedback, plus interview preparation."
+source_url: "https://rezi.ai/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+  - "interview-prep"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/rezi.ai.ico"
+markdown: "## Overview\n\nRezi is an AI resume builder that produces ATS-friendly resumes and cover letters and gives live feedback, plus interview preparation.\n\n## Links\n\n- Website: <https://rezi.ai/>\n\nListed under Resumes & Cover Letters, Job Search, Interview Prep.\n"
+updated_at: "2026-12-07 19:52"

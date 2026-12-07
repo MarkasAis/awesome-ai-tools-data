@@ -1,0 +1,13 @@
+name: "Alteryx"
+description: "Alteryx is a data analytics and automation platform that prepares disorganized data so AI can give dependable answers and run repeatable actions, with its AiDIN assistant, across major cloud data platforms."
+source_url: "https://www.alteryx.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/alteryx.com.ico"
+markdown: "## Overview\n\nAlteryx is a data analytics and automation platform that prepares disorganized data so AI can give dependable answers and run repeatable actions, with its AiDIN assistant, across major cloud data platforms.\n\n## Links\n\n- Website: <https://www.alteryx.com/>\n\nListed under Data Analysis & BI, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

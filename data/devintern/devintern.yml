@@ -1,0 +1,13 @@
+name: "DevIntern"
+description: "DevIntern runs on your own infrastructure, picks up ready tickets from Jira, Linear and other trackers, hands them to the coding agent you prefer, and opens pull requests in your repo."
+source_url: "https://devintern.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags:
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/devintern.com.ico"
+markdown: "## Overview\n\nDevIntern runs on your own infrastructure, picks up ready tickets from Jira, Linear and other trackers, hands them to the coding agent you prefer, and opens pull requests in your repo.\n\n## Links\n\n- Website: <https://devintern.com/>\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

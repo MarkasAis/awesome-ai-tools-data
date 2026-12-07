@@ -1,0 +1,14 @@
+name: "Pangeanic"
+description: "Mobile SSH is a phone client for Android and iOS offering SSH, SFTP and VNC, and it lets you watch remote coding agent sessions (Gemini CLI, Codex, Claude Code), with tmux controls and attention alerts."
+source_url: "https://pangeanic.com/"
+featured: false
+category:
+  - "translation"
+  - "ml-platforms"
+tags:
+  - "enterprise"
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/pangeanic.com.ico"
+markdown: "## Overview\n\nMobile SSH is a phone client for Android and iOS offering SSH, SFTP and VNC, and it lets you watch remote coding agent sessions (Gemini CLI, Codex, Claude Code), with tmux controls and attention alerts.\n\n## Links\n\n- Website: <https://pangeanic.com/>\n\nListed under Translation, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

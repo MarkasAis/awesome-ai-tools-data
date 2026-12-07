@@ -1,0 +1,11 @@
+name: "TreeAH"
+description: "Vector index type based on Google's ScaNN algorithm combining tree-like structure with Asymmetric Hashing quantization, optimized for batch queries with 10x faster index generation and smaller memory footprint."
+source_url: "https://cloud.google.com/bigquery/docs/vector-index"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cloud.google.com.ico"
+markdown: "## Overview\r\n\r\nThe TreeAH index is based on Google's ScaNN (Scalable Nearest Neighbors) algorithm, which is used in a multitude of Google services for similarity search. The TreeAH index type is named for its combination of a tree-like structure and its use of Asymmetric Hashing (AH), a core quantization technique from the underlying ScaNN algorithm.\r\n\r\n## Asymmetric Hashing (AH)\r\n\r\nThe main difference with the IVF index is the use of asymmetric hashing (the \"AH\" in TreeAH), which uses product quantization to compress embeddings. The \"asymmetric\" aspect refers to the fact that:\r\n- The query vector is kept in its full-precision form\r\n- The database vectors are compared in their compressed, quantized form\r\n\r\n## How TreeAH Works\r\n\r\n### Compression\r\n\r\nThe vectors are compressed with product quantization, a technique that reduces their memory usage. The compressed vectors are then stored in the index tables instead of the original vectors, thus reducing vector index sizes.\r\n\r\n### Search Process\r\n\r\nWhen the VECTOR_SEARCH or AI.SEARCH function runs:\r\n1. A candidate list for each query vector is efficiently computed using asymmetric hashing\r\n2. Hardware-optimized approximate distance calculations are performed\r\n3. Candidates are re-scored and re-ranked using exact embeddings\r\n\r\n## Performance Benefits\r\n\r\nCoupled with a CPU-optimized distance computation algorithm, vector search using TreeAH can be:\r\n- Orders of magnitude faster than IVF\r\n- More cost-efficient\r\n- 10x faster index generation\r\n- Smaller memory footprint (only compressed embeddings stored)\r\n\r\n## Optimization\r\n\r\nThe TreeAH algorithm is optimized for batch queries that process hundreds or more query vectors.\r\n\r\n## Pricing\r\n\r\nAvailable as part of Google Cloud BigQuery and Vertex AI services.\n"
+updated_at: "2026-12-07 19:52"

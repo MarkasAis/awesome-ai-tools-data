@@ -1,0 +1,14 @@
+name: "Fonada"
+description: "Fonada is a no-code communications platform as a service that gives businesses messaging and voice connectivity, including voice agents for customer contact."
+source_url: "https://fonada.com/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+tags:
+  - "no-code"
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/fonada.com.ico"
+markdown: "## Overview\n\nFonada is a no-code communications platform as a service that gives businesses messaging and voice connectivity, including voice agents for customer contact.\n\n## Links\n\n- Website: <https://fonada.com/>\n\nListed under Voice Assistants & Voice Agents, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

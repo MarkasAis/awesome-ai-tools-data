@@ -1,0 +1,12 @@
+name: "AWQ"
+description: "Activation-aware Weight Quantization method that preserves model accuracy at 4-bit quantization by identifying and skipping important weights. Maintains 99%+ of original performance with moderate inference speed improvements."
+source_url: "https://github.com/mit-han-lab/llm-awq"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nAWQ (Activation-aware Weight Quantization) is an advanced quantization technique that recognizes not all weights are equally important for LLM performance. It selectively preserves critical weights while quantizing others to 4-bit precision.\r\n\r\n## Features\r\n\r\n- **Activation-Aware**: Identifies important weights based on activation patterns\r\n- **Selective Quantization**: Skips critical weights to preserve accuracy\r\n- **4-Bit Compression**: Reduces model size to 25% of original\r\n- **High Accuracy**: Typically maintains 99%+ of original model performance\r\n- **GPU-Friendly**: Optimized for GPU inference\r\n- **Better Preservation**: Often outperforms GPTQ on accuracy metrics\r\n\r\n## Performance\r\n\r\nAWQ excels at preserving model accuracy at 4-bit quantization, with recent benchmarks showing it retains 95% quality compared to GPTQ's lower retention. Marlin-AWQ achieves 741 tok/s throughput with 51.8% Pass@1 on coding tasks.\r\n\r\n## Use Cases\r\n\r\n- Applications where accuracy is critical\r\n- Production deployments requiring quality preservation\r\n- Running larger models on limited GPU memory\r\n- Balanced speed-accuracy tradeoffs\r\n\r\n## Comparison\r\n\r\n- **vs GPTQ**: Better accuracy preservation, slightly slower\r\n- **vs GGUF**: GPU-focused, higher quality retention\r\n- **vs Full Precision**: 4x smaller with minimal quality loss\r\n\r\n## Integration\r\n\r\nSupported by vLLM, TGI (Text Generation Inference), and Hugging Face Transformers. Pre-quantized AWQ models readily available.\r\n\r\n## Pricing\r\n\r\nFree and open-source. Many pre-quantized models available on Hugging Face.\n"
+updated_at: "2026-12-07 19:52"

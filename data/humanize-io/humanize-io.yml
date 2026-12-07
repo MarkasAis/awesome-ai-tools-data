@@ -1,0 +1,13 @@
+name: "Humanize.io"
+description: "Humanize.io is a free tool with no sign-up that rewrites AI-generated text so it sounds human and can slip past AI detectors."
+source_url: "https://humanize.io/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "rewriting-paraphrasing"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/humanize.io.ico"
+markdown: "## Overview\n\nHumanize.io is a free tool with no sign-up that rewrites AI-generated text so it sounds human and can slip past AI detectors.\n\n## Links\n\n- Website: <https://humanize.io/>\n\nListed under AI Humanizers, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

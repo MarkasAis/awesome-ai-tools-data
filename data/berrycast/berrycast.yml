@@ -1,0 +1,15 @@
+name: "Berrycast"
+description: "Berrycast records your screen and sends video messages, with AI note taking, a meeting recorder and transcript summaries, positioned as a free option for Windows and Mac."
+source_url: "https://berrycast.com/"
+featured: false
+category:
+  - "screen-recording"
+  - "meeting-assistants"
+  - "transcription"
+tags:
+  - "free-plan"
+  - "desktop-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/berrycast.com.ico"
+markdown: "## Overview\n\nBerrycast records your screen and sends video messages, with AI note taking, a meeting recorder and transcript summaries, positioned as a free option for Windows and Mac.\n\n## Links\n\n- Website: <https://berrycast.com/>\n\nListed under Screen & Video Recording, Meeting Assistants, Transcription.\n"
+updated_at: "2026-12-07 19:52"

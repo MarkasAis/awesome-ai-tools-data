@@ -1,0 +1,13 @@
+name: "Stigg"
+description: "Stigg gives software teams a runtime for pricing and packaging AI products: it counts consumption, controls who gets which features and monetizes usage without custom billing code."
+source_url: "https://stigg.io/"
+featured: false
+category:
+  - "ecommerce"
+  - "accounting"
+tags:
+  - "api"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/stigg.io.ico"
+markdown: "## Overview\n\nStigg gives software teams a runtime for pricing and packaging AI products: it counts consumption, controls who gets which features and monetizes usage without custom billing code.\n\n## Links\n\n- Website: <https://stigg.io/>\n\nListed under E-commerce, Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

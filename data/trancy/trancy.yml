@@ -1,0 +1,14 @@
+name: "Trancy"
+description: "Trancy adds bilingual subtitles to YouTube, Netflix, Coursera and other sites, plus AI word and sentence translation for web pages, to help language learners."
+source_url: "https://trancy.org/"
+featured: false
+category:
+  - "language-learning"
+  - "captions-subtitles"
+  - "translation"
+tags:
+  - "browser-extension"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/trancy.org.ico"
+markdown: "## Overview\n\nTrancy adds bilingual subtitles to YouTube, Netflix, Coursera and other sites, plus AI word and sentence translation for web pages, to help language learners.\n\n## Links\n\n- Website: <https://trancy.org/>\n\nListed under Language Learning, Captions & Subtitles, Translation.\n"
+updated_at: "2026-12-07 19:52"

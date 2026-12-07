@@ -1,0 +1,14 @@
+name: "1min.AI"
+description: "1min.AI gathers many AI tools for text, images, audio and video in a single app aimed at work, business and daily life. It has a free option."
+source_url: "https://1min.ai/"
+featured: false
+category:
+  - "productivity-tools"
+  - "content-generators"
+  - "ai-chatbots"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/1min.ai.ico"
+markdown: "## Overview\n\n1min.AI gathers many AI tools for text, images, audio and video in a single app aimed at work, business and daily life. It has a free option.\n\n## Links\n\n- Website: <https://1min.ai/>\n\nListed under Productivity Tools, Content Generators, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "IBM mcp-context-forge"
+description: "Enterprise MCP gateway with context-aware guardrails, request routing, and compliance controls."
+source_url: "https://github.com/IBM/mcp-context-forge"
+featured: false
+category:
+  - "ai-governance"
+  - "llm-gateways"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nIBM mcp-context-forge is an enterprise MCP gateway.\r\n\r\n## Features\r\n\r\n- Context-aware guardrails\r\n- Request routing\r\n- Compliance controls\r\n- MCP gateway\r\n\r\n## Deployment\r\n\r\nSelf-hosted\r\n\r\n## License\r\n\r\nNot specified\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Coqui TTS"
+description: "Coqui TTS is a community-maintained open-source text-to-speech library supporting 1100+ languages, zero-shot voice cloning, and fine-tuning. The original company shut down in late 2023; it is actively maintained by the community at idiap/coqui-ai-TTS."
+source_url: "https://github.com/idiap/coqui-ai-TTS"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nCoqui TTS is an open-source text-to-speech library supporting 1100+ languages, zero-shot voice cloning, and fine-tuning. Originally developed by Coqui AI, it is now community-maintained after the company shut down in late 2023.\r\n\r\n## License\r\n\r\nCommunity-maintained (originally under Coqui AI)\r\n\r\n## Deployment\r\n\r\nSelf-hosted, local\r\n\r\n## Repository\r\n\r\nhttps://github.com/idiap/coqui-ai-TTS\n"
+updated_at: "2026-12-07 19:52"

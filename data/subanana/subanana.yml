@@ -1,0 +1,14 @@
+name: "Subanana"
+description: "Subanana creates subtitles, transcripts and meeting notes in over 95 languages and also offers live captions for events."
+source_url: "https://subanana.com/"
+featured: false
+category:
+  - "captions-subtitles"
+  - "transcription"
+  - "meeting-assistants"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/subanana.com.ico"
+markdown: "## Overview\n\nSubanana creates subtitles, transcripts and meeting notes in over 95 languages and also offers live captions for events.\n\n## Links\n\n- Website: <https://subanana.com/>\n\nListed under Captions & Subtitles, Transcription, Meeting Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Orange Slice"
+description: "Orange Slice gives people and their agents a way to find target companies and contacts, add sourced data and reach out, charging only for the results it finds."
+source_url: "https://orangeslice.ai/"
+featured: false
+category:
+  - "lead-generation"
+  - "sales-assistants"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/orangeslice.ai.ico"
+markdown: "## Overview\n\nOrange Slice gives people and their agents a way to find target companies and contacts, add sourced data and reach out, charging only for the results it finds.\n\n## Links\n\n- Website: <https://orangeslice.ai/>\n\nListed under Lead Generation, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "ScoutOS"
+description: "Scout lets companies create AI agents that obey their own rules, link to their systems and carry out processes with a full audit trail, with setup taking minutes."
+source_url: "https://scoutos.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+  - "customer-support"
+tags:
+  - "enterprise"
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/scoutos.com.ico"
+markdown: "## Overview\n\nScout lets companies create AI agents that obey their own rules, link to their systems and carry out processes with a full audit trail, with setup taking minutes.\n\n## Links\n\n- Website: <https://scoutos.com/>\n\nListed under Agent Builders & Frameworks, Workflow Automation, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

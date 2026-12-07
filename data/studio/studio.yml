@@ -1,0 +1,14 @@
+name: "必剪Studio"
+description: "必剪Studio from Bilibili is a free tool for content creators to build a digital avatar and give it a synthesized voice for videos."
+source_url: "https://member.bilibili.com/"
+featured: false
+category:
+  - "avatar-generators"
+  - "text-to-speech"
+  - "video-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/member.bilibili.com.ico"
+markdown: "## Overview\n\n必剪Studio from Bilibili is a free tool for content creators to build a digital avatar and give it a synthesized voice for videos.\n\n## Links\n\n- Website: <https://member.bilibili.com/>\n\nListed under Avatars & Headshots, Text to Speech, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

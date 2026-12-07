@@ -1,0 +1,14 @@
+name: "豆包语音输入法"
+description: "Doubao Input is a ByteDance keyboard with voice dictation that recognizes many dialects, corrects errors automatically and offers context-aware suggestions."
+source_url: "https://shurufa.doubao.com/"
+featured: false
+category:
+  - "speech-to-text"
+  - "productivity-tools"
+tags:
+  - "mobile-app"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/shurufa.doubao.com.ico"
+markdown: "## Overview\n\nDoubao Input is a ByteDance keyboard with voice dictation that recognizes many dialects, corrects errors automatically and offers context-aware suggestions.\n\n## Links\n\n- Website: <https://shurufa.doubao.com/>\n\nListed under Speech to Text, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

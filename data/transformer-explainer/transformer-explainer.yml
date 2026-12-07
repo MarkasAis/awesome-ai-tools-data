@@ -1,0 +1,12 @@
+name: "Transformer Explainer"
+description: "Transformer Explainer is an interactive visualization that shows step by step how transformer language models such as GPT process text, aimed at learners."
+source_url: "https://poloclub.github.io/transformer-explainer"
+featured: false
+category:
+  - "learning-assistants"
+  - "llms"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/poloclub.github.io.ico"
+markdown: "## Overview\n\nTransformer Explainer is an interactive visualization that shows step by step how transformer language models such as GPT process text, aimed at learners.\n\n## Links\n\n- Website: <https://poloclub.github.io/transformer-explainer>\n\nListed under Learning Assistants, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

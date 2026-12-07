@@ -1,0 +1,12 @@
+name: "AIAgentStore.ai"
+description: "Insights for founders with x402 payments. Provides marketplace analytics and insights for AI agent founders using x402 payment rails."
+source_url: "https://aiagentstore.ai/developer"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aiagentstore.ai.ico"
+markdown: "## Overview\r\n\r\nAIAgentStore.ai provides insights and analytics for AI agent founders, with payment support via x402 rails.\r\n\r\n## Features\r\n\r\n- Insights for AI agent founders\r\n- Marketplace analytics\r\n- x402 payment support\r\n\r\n## Pricing\r\n\r\n- Pay-per-use via x402\r\n\r\n## Deployment\r\n\r\nCloud-hosted at aiagentstore.ai\r\n\r\n## Integrations\r\n\r\n- x402 payment protocol\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Automagical Apps"
+description: "Automagical Apps publishes add-ons and browser extensions for Google Docs, Sheets and other Workspace tools, adding AI help with translating, converting files and automating chores."
+source_url: "https://automagicalapps.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "translation"
+  - "productivity-tools"
+tags:
+  - "plugin"
+  - "browser-extension"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/automagicalapps.com.ico"
+markdown: "## Overview\n\nAutomagical Apps publishes add-ons and browser extensions for Google Docs, Sheets and other Workspace tools, adding AI help with translating, converting files and automating chores.\n\n## Links\n\n- Website: <https://automagicalapps.com/>\n\nListed under Workflow Automation, Translation, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

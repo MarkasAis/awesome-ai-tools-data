@@ -1,0 +1,11 @@
+name: "Crusoe Cloud Managed Kubernetes"
+description: "Managed Kubernetes service for GPU and CPU workloads with InfiniBand-backed clusters, offered by Crusoe Energy for AI training and inference."
+source_url: "https://www.crusoe.ai/cloud"
+featured: false
+category:
+  - "gpu-cloud"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crusoe.ai.ico"
+markdown: "## Overview\r\n\r\nCrusoe Cloud Managed Kubernetes is a managed Kubernetes service for GPU and CPU workloads, featuring InfiniBand-backed clusters for AI and HPC workloads.\r\n\r\n## Features\r\n\r\n- Managed Kubernetes for GPU and CPU workloads\r\n- InfiniBand-backed clusters\r\n- AI training and inference workloads\r\n- Stranded and renewable energy-powered infrastructure\r\n\r\n## Pricing\r\n\r\nPaid. Pricing varies by cluster configuration, GPU type, and usage duration.\n"
+updated_at: "2026-12-07 19:52"

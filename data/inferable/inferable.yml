@@ -1,0 +1,14 @@
+name: "Inferable"
+description: "Inferable is an open-source platform for developers building reliable, distributed LLM agents, with execution that can stay on your own servers and SDKs for several languages."
+source_url: "https://inferable.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/inferable.ai.ico"
+markdown: "## Overview\n\nInferable is an open-source platform for developers building reliable, distributed LLM agents, with execution that can stay on your own servers and SDKs for several languages.\n\n## Links\n\n- Website: <https://inferable.ai/>\n\nListed under Agent Builders & Frameworks, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

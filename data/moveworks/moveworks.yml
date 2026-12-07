@@ -1,0 +1,14 @@
+name: "Moveworks"
+description: "Moveworks provides an AI assistant for large companies that answers employee questions and handles requests for facilities, HR and IT inside the business apps staff already use."
+source_url: "https://moveworks.com/"
+featured: false
+category:
+  - "customer-support"
+  - "agent-builders"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/moveworks.com.ico"
+markdown: "## Overview\n\nMoveworks provides an AI assistant for large companies that answers employee questions and handles requests for facilities, HR and IT inside the business apps staff already use.\n\n## Links\n\n- Website: <https://moveworks.com/>\n\nListed under Customer Support, Agent Builders & Frameworks, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

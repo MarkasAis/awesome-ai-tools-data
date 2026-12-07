@@ -1,0 +1,13 @@
+name: "ReadKidz"
+description: "ReadKidz helps you create a children's picture book from an idea. Writing the story and a concept preview are free, while the finished book requires a subscription."
+source_url: "https://readkidz.com/"
+featured: false
+category:
+  - "creative-writing"
+  - "illustration"
+tags:
+  - "free-trial"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/readkidz.com.ico"
+markdown: "## Overview\n\nReadKidz helps you create a children's picture book from an idea. Writing the story and a concept preview are free, while the finished book requires a subscription.\n\n## Links\n\n- Website: <https://readkidz.com/>\n\nListed under Story & Book Writing, Illustration Generators.\n"
+updated_at: "2026-12-07 19:52"

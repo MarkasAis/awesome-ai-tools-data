@@ -1,0 +1,14 @@
+name: "SciFig"
+description: "SciFig produces editable scientific figures, illustrations and diagrams for research papers, starting from prose, sketches, PDFs or photographs, and exports SVG and PPTX."
+source_url: "https://scifig.ai/"
+featured: false
+category:
+  - "illustration"
+  - "research-tools"
+  - "charts-infographics"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/scifig.ai.ico"
+markdown: "## Overview\n\nSciFig produces editable scientific figures, illustrations and diagrams for research papers, starting from prose, sketches, PDFs or photographs, and exports SVG and PPTX.\n\n## Links\n\n- Website: <https://scifig.ai/>\n\nListed under Illustration Generators, Research Tools, Charts & Infographics.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Vestige"
+description: "Vestige is a memory server over MCP for coding agents, local-first, adding memory across sessions, signed audit logs and guardrails, so agents neither forget decisions nor damage a repo."
+source_url: "https://github.com/samvallad33/vestige"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "ai-governance"
+tags:
+  - "open-source"
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nVestige is a memory server over MCP for coding agents, local-first, adding memory across sessions, signed audit logs and guardrails, so agents neither forget decisions nor damage a repo.\n\n## Links\n\n- Repository: <https://github.com/samvallad33/vestige>\n\nLicense: AGPL-3.0.\n\nListed under Agent Infrastructure, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

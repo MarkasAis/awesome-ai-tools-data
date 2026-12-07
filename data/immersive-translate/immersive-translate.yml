@@ -1,0 +1,15 @@
+name: "Immersive Translate"
+description: "Immersive Translate does bilingual website, PDF, video subtitle, manga and image translation, drawing on more than 20 AI engines including ChatGPT, DeepL and Gemini."
+source_url: "https://immersivetranslate.com/"
+featured: false
+category:
+  - "translation"
+  - "image-translators"
+  - "video-translation-dubbing"
+tags:
+  - "browser-extension"
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/immersivetranslate.com.ico"
+markdown: "## Overview\n\nImmersive Translate does bilingual website, PDF, video subtitle, manga and image translation, drawing on more than 20 AI engines including ChatGPT, DeepL and Gemini.\n\n## Links\n\n- Website: <https://immersivetranslate.com/>\n\nListed under Translation, Image Translators, Video Translation & Dubbing.\n"
+updated_at: "2026-12-07 19:52"

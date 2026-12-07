@@ -1,0 +1,14 @@
+name: "uPresenter"
+description: "uPresenter converts documents into interactive lessons with AI, publishes them anywhere and follows each learner through xAPI or SCORM. You can start free without a card."
+source_url: "https://upresenter.ai/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "presentations"
+  - "quizzes-flashcards"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/upresenter.ai.ico"
+markdown: "## Overview\n\nuPresenter converts documents into interactive lessons with AI, publishes them anywhere and follows each learner through xAPI or SCORM. You can start free without a card.\n\n## Links\n\n- Website: <https://upresenter.ai/>\n\nListed under Courses & Tutorials, Presentation Makers, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

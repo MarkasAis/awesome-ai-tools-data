@@ -1,0 +1,13 @@
+name: "Sorcero"
+description: "Sorcero is an enterprise platform for life sciences companies that produces insights and content with AI tuned for medical and scientific use."
+source_url: "https://www.sorcero.com/"
+featured: false
+category:
+  - "health-medicine"
+  - "data-analysis"
+tags:
+  - "enterprise"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/sorcero.com.ico"
+markdown: "## Overview\n\nSorcero is an enterprise platform for life sciences companies that produces insights and content with AI tuned for medical and scientific use.\n\n## Links\n\n- Website: <https://www.sorcero.com/>\n\nListed under Health & Medicine, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

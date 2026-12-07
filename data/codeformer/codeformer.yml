@@ -1,0 +1,13 @@
+name: "CodeFormer"
+description: "CodeFormer repairs faces in aging photographs and AI-made pictures, and Replicate offers it behind an API."
+source_url: "https://replicate.com/sczhou/codeformer"
+featured: false
+category:
+  - "photo-restoration"
+  - "image-enhancers"
+tags:
+  - "api"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/replicate.com.ico"
+markdown: "## Overview\n\nCodeFormer repairs faces in aging photographs and AI-made pictures, and Replicate offers it behind an API.\n\n## Links\n\n- Website: <https://replicate.com/sczhou/codeformer>\n\nListed under Photo Restoration, Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

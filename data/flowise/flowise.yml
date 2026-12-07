@@ -1,0 +1,17 @@
+name: "Flowise"
+description: "Flowise is an open-source UI tool for building LLM flows and agent applications. It offers a drag-and-drop interface for connecting LangChain components. The platform can be self-hosted or deployed to cloud."
+source_url: "https://flowiseai.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "no-code-low-code"
+  - "customer-support"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/flowiseai.com.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://flowiseai.com/>\r\n- Repository: <https://github.com/FlowiseAI/Flowise>\r\n\r\nLicense: MIT.\n"
+updated_at: "2026-12-07 19:52"

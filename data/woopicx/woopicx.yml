@@ -1,0 +1,13 @@
+name: "Woopicx"
+description: "A library of AI-made stock photos, 3D icons, illustrations and mockups that you can browse for free and edit with AI."
+source_url: "https://woopicx.com/"
+featured: false
+category:
+  - "image-generators"
+  - "illustration"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/woopicx.com.ico"
+markdown: "## Overview\n\nA library of AI-made stock photos, 3D icons, illustrations and mockups that you can browse for free and edit with AI.\n\n## Links\n\n- Website: <https://woopicx.com/>\n\nListed under AI Image Generators, Illustration Generators.\n"
+updated_at: "2026-12-07 19:52"

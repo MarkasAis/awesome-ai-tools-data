@@ -1,0 +1,15 @@
+name: "ProWritingAid"
+description: "ProWritingAid is a grammar and style checker for writers and editors. It provides in-depth reports on readability, overused words, and sentence structure. A free version is available, with premium and business licenses."
+source_url: "https://prowritingaid.com/"
+featured: false
+category:
+  - "grammar-checkers"
+  - "writing-assistants"
+  - "creative-writing"
+tags:
+  - "free-plan"
+  - "api"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/prowritingaid.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://prowritingaid.com/>\n"
+updated_at: "2026-12-07 19:52"

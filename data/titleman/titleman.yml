@@ -1,0 +1,14 @@
+name: "Titleman"
+description: "Titleman is a self-driving operating system for commercial property companies: it hunts fresh opportunities and handles acquisitions, upkeep, legal, accounting and staffing."
+source_url: "https://titleman.ai/"
+featured: false
+category:
+  - "real-estate"
+  - "autonomous-agents"
+  - "data-analysis"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/titleman.ai.ico"
+markdown: "## Overview\n\nTitleman is a self-driving operating system for commercial property companies: it hunts fresh opportunities and handles acquisitions, upkeep, legal, accounting and staffing.\n\n## Links\n\n- Website: <https://titleman.ai/>\n\nListed under Real Estate, Autonomous Agents, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

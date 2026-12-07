@@ -1,0 +1,16 @@
+name: "Crawl4AI"
+description: "Crawl4AI is a web crawler and scraper that outputs clean data for language models and agents, available as a hosted API or as a self-hosted open source project."
+source_url: "https://github.com/unclecode/crawl4ai"
+featured: false
+category:
+  - "web-scraping"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCrawl4AI is a web crawler and scraper that outputs clean data for language models and agents, available as a hosted API or as a self-hosted open source project.\n\n## Links\n\n- Repository: <https://github.com/unclecode/crawl4ai>\n\nLicense: Apache-2.0.\n\nListed under Web Scraping & Data Extraction, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Vectra"
+description: "Local vector database for Node.js with features similar to Pinecone but built using local files. Provides predictable local performance with full in-memory scans delivering sub-millisecond to low-millisecond latency for small/medium corpora."
+source_url: "https://github.com/Stevenic/vectra"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "local"
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nVectra is a local vector database for Node.js with features similar to Pinecone but built using local files.\r\n\r\n## Key Features\r\n\r\n### File-Based Architecture\r\nEach Vectra index is a folder on disk, with an index.json file in the folder that contains all the vectors for the index along with any indexed metadata.\r\n\r\n### Pinecone-Style Filtering\r\nIncludes Pinecone-style filtering using a familiar subset of MongoDB query operators to filter by metadata before similarity ranking.\r\n\r\n### Predictable Performance\r\nFull in-memory scans with pre-normalized cosine similarity deliver sub-millisecond to low-millisecond latency for small/medium corpora.\r\n\r\n### Cross-Platform Support\r\nSince Vectra is file based, any language binding can be used to read or write a Vectra index, which means you can build a Vectra index using JavaScript and then read it using Python.\r\n\r\n## Best Use Cases\r\n\r\nVectra is intended to be used in scenarios where you have a small corpus of mostly static data that you'd like to include in your prompt, such as:\r\n- Infinite few shot examples\r\n- Single document question answering\r\n- Local development and testing\r\n- Embedded applications requiring vector search\r\n\r\n## Installation & Availability\r\n\r\nVectra is available as an npm package and is open-source on GitHub.\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

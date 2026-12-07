@@ -1,0 +1,13 @@
+name: "Google Skills"
+description: "Google Skills is a learning site with free training and certifications on Google Cloud and AI, aimed at beginners and partners."
+source_url: "https://skills.google/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/skills.google.ico"
+markdown: "## Overview\n\nGoogle Skills is a learning site with free training and certifications on Google Cloud and AI, aimed at beginners and partners.\n\n## Links\n\n- Website: <https://skills.google/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

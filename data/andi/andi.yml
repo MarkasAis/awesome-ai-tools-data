@@ -1,0 +1,13 @@
+name: "Andi"
+description: "Andi is a search engine that replies with answers rather than lists of links, in a chat style, with a privacy-minded approach and real-time data."
+source_url: "https://andisearch.com/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "ai-chatbots"
+tags:
+  - "privacy-focused"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/andisearch.com.ico"
+markdown: "## Overview\n\nAndi is a search engine that replies with answers rather than lists of links, in a chat style, with a privacy-minded approach and real-time data.\n\n## Links\n\n- Website: <https://andisearch.com/>\n\nListed under AI Search Engines, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

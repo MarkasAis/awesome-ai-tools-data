@@ -1,0 +1,14 @@
+name: "REX"
+description: "REX is a free Windows coding agent that controls the whole PC rather than just a terminal: speak or type a request and it writes code, uses your installed apps and verifies the result."
+source_url: "https://classeve.com/rex"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags:
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/classeve.com.ico"
+markdown: "## Overview\n\nREX is a free Windows coding agent that controls the whole PC rather than just a terminal: speak or type a request and it writes code, uses your installed apps and verifies the result.\n\n## Links\n\n- Website: <https://classeve.com/rex>\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

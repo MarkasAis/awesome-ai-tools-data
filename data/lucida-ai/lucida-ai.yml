@@ -1,0 +1,13 @@
+name: "Lucida AI"
+description: "Lucida AI is a speaking tutor covering six languages, from English to Arabic, that corrects pronunciation, grammar and fluency on the spot."
+source_url: "https://getlucida.com/"
+featured: false
+category:
+  - "language-learning"
+  - "coaching"
+tags:
+  - "multilingual"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/getlucida.com.ico"
+markdown: "## Overview\n\nLucida AI is a speaking tutor covering six languages, from English to Arabic, that corrects pronunciation, grammar and fluency on the spot.\n\n## Links\n\n- Website: <https://getlucida.com/>\n\nListed under Language Learning, Coaching.\n"
+updated_at: "2026-12-07 19:52"

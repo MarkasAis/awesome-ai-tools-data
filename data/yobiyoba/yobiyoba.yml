@@ -1,0 +1,13 @@
+name: "YobiYoba"
+description: "A speech recognition service that transcribes audio and video recordings, with an editor, real-time processing and an API for developers."
+source_url: "https://www.yobiyoba.com/en"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+tags:
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/yobiyoba.com.ico"
+markdown: "## Overview\n\nA speech recognition service that transcribes audio and video recordings, with an editor, real-time processing and an API for developers.\n\n## Links\n\n- Website: <https://www.yobiyoba.com/en>\n\nListed under Transcription, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

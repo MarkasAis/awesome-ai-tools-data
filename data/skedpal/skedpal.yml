@@ -1,0 +1,13 @@
+name: "SkedPal"
+description: "SkedPal is an AI calendar that converts a task list into a working schedule, ranking items by priority and syncing with your calendars. Free to start."
+source_url: "https://skedpal.com/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "productivity-tools"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/skedpal.com.ico"
+markdown: "## Overview\n\nSkedPal is an AI calendar that converts a task list into a working schedule, ranking items by priority and syncing with your calendars. Free to start.\n\n## Links\n\n- Website: <https://skedpal.com/>\n\nListed under Calendar & Scheduling, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

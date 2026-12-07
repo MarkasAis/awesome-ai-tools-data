@@ -1,0 +1,12 @@
+name: "Otari"
+description: "OpenAI-compatible gateway from Mozilla.ai that routes one endpoint to 40+ providers, issues virtual keys, enforces budgets, and tracks usage. Open source under Apache-2.0, implemented in Python."
+source_url: "https://github.com/mozilla-ai/otari"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nOtari is an OpenAI-compatible gateway from Mozilla.ai that routes one endpoint to 40+ providers. It issues virtual keys, enforces budgets, and tracks usage.\r\n\r\n## Features\r\n\r\n- OpenAI-compatible gateway\r\n- Routes to 40+ providers\r\n- Virtual keys\r\n- Budget enforcement\r\n- Usage tracking\r\n\r\n## License\r\n\r\nApache-2.0\r\n\r\n## Implementation Language\r\n\r\nPython\r\n\r\n## Repository\r\n\r\nhttps://github.com/mozilla-ai/otari\n"
+updated_at: "2026-12-07 19:52"

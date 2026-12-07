@@ -1,0 +1,12 @@
+name: "minimi"
+description: "minimi is an AI agent that works as a smaller copy of you, keeping track of context across tasks, meetings and follow-ups so you honor your commitments."
+source_url: "https://projectminimi.com/"
+featured: false
+category:
+  - "personal-assistants"
+  - "productivity-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/projectminimi.com.ico"
+markdown: "## Overview\n\nminimi is an AI agent that works as a smaller copy of you, keeping track of context across tasks, meetings and follow-ups so you honor your commitments.\n\n## Links\n\n- Website: <https://projectminimi.com/>\n\nListed under Personal Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

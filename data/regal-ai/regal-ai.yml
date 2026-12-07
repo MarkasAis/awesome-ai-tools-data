@@ -1,0 +1,13 @@
+name: "Regal AI"
+description: "Regal is a platform for building AI agents that automate and personalize customer conversations for sales, support and operations teams."
+source_url: "https://regal.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "customer-support"
+  - "sales-assistants"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/regal.ai.ico"
+markdown: "## Overview\n\nRegal is a platform for building AI agents that automate and personalize customer conversations for sales, support and operations teams.\n\n## Links\n\n- Website: <https://regal.ai/>\n\nListed under Agent Builders & Frameworks, Customer Support, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

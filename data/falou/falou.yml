@@ -1,0 +1,14 @@
+name: "Falou"
+description: "Falou is a language learning app built around practicing real conversations, with lessons tailored to each learner across more than thirty languages."
+source_url: "https://falou.app/"
+featured: false
+category:
+  - "language-learning"
+  - "speech-to-text"
+tags:
+  - "mobile-app"
+  - "multilingual"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/falou.app.ico"
+markdown: "## Overview\n\nFalou is a language learning app built around practicing real conversations, with lessons tailored to each learner across more than thirty languages.\n\n## Links\n\n- Website: <https://falou.app/>\n\nListed under Language Learning, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

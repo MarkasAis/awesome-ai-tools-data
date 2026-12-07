@@ -1,0 +1,13 @@
+name: "Kita"
+description: "Kita supports lenders in emerging markets by reading disorganized borrower paperwork and producing fraud-screened signals for credit decisions, cutting underwriting to minutes."
+source_url: "https://www.kita.ai/"
+featured: false
+category:
+  - "document-extraction"
+  - "ocr"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/kita.ai.ico"
+markdown: "## Overview\n\nKita supports lenders in emerging markets by reading disorganized borrower paperwork and producing fraud-screened signals for credit decisions, cutting underwriting to minutes.\n\n## Links\n\n- Website: <https://www.kita.ai/>\n\nListed under Document Extraction, OCR.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Maze Guru"
+description: "Maze Guru is a chat-based photo studio for product images: describe an edit and the agent applies it within seconds, with free access to try."
+source_url: "https://maze.guru/"
+featured: false
+category:
+  - "photo-editors"
+  - "image-generators"
+  - "ecommerce"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/maze.guru.ico"
+markdown: "## Overview\n\nMaze Guru is a chat-based photo studio for product images: describe an edit and the agent applies it within seconds, with free access to try.\n\n## Links\n\n- Website: <https://maze.guru/>\n\nListed under AI Photo Editors, AI Image Generators, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "readywhen"
+description: "readywhen is an assistant for owner-operators that you call, message, email or send voice notes to. It notices promises you make and drafts what should happen next, awaiting your approval."
+source_url: "https://readywhen.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "productivity-tools"
+  - "email-assistants"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/readywhen.ai.ico"
+markdown: "## Overview\n\nreadywhen is an assistant for owner-operators that you call, message, email or send voice notes to. It notices promises you make and drafts what should happen next, awaiting your approval.\n\n## Links\n\n- Website: <https://readywhen.ai/>\n\nListed under Personal Assistants, Productivity Tools, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

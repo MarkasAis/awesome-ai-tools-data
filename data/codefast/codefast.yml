@@ -1,0 +1,12 @@
+name: "CodeFast"
+description: "CodeFast is an online coding course for beginners who want to build software products and launch an online business quickly."
+source_url: "https://codefa.st/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/codefa.st.ico"
+markdown: "## Overview\n\nCodeFast is an online coding course for beginners who want to build software products and launch an online business quickly.\n\n## Links\n\n- Website: <https://codefa.st/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

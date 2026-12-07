@@ -1,0 +1,13 @@
+name: "Visual Maker AI"
+description: "A web workspace for creating images from text, animating photos into brief videos and dividing a script into separate scenes, with models like Kling, Seedance and Veo."
+source_url: "https://visualmakerai.com/"
+featured: false
+category:
+  - "video-generators"
+  - "image-generators"
+  - "image-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/visualmakerai.com.ico"
+markdown: "## Overview\n\nA web workspace for creating images from text, animating photos into brief videos and dividing a script into separate scenes, with models like Kling, Seedance and Veo.\n\n## Links\n\n- Website: <https://visualmakerai.com/>\n\nListed under AI Video Generators, AI Image Generators, Image to Video.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "Qwen3.5-0.8B"
+description: "Qwen3.5-0.8B is Alibaba's small Apache 2.0 multimodal model, handling text, images and video with thinking and non-thinking modes. It supports up to 262K tokens and 200+ languages."
+source_url: "https://huggingface.co/Qwen/Qwen3-0.8B"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nQwen3.5-0.8B is a lightweight multimodal model from Alibaba’s Qwen family, released under the Apache 2.0 license. It combines a 0.8B causal language model with a vision encoder and supports both thinking and non-thinking modes.\r\n\r\n## Features\r\n\r\n- Multimodal at a very small scale: handles text, images, and video in one compact model\r\n- Long context: native support for up to 262K tokens\r\n- Broad language coverage: supports 200+ languages and dialects\r\n- Thinking and non-thinking modes\r\n- Apache 2.0 license\r\n\r\n## Use Cases\r\n\r\n- Lightweight multimodal assistants\r\n- Document understanding\r\n- Screenshot Q&A\r\n- Simple video summarization\r\n\r\n## Considerations\r\n\r\n- Small-model limits: more suitable for lightweight multimodal and general assistant tasks than for deep reasoning, complex coding, or high-stakes knowledge work\r\n- Thinking mode can be unstable: prone to entering thinking loops; requires careful sampling tuning and guardrails for production deployments\r\n\r\n## Recommendation\r\n\r\nIf you can afford a bit more compute, consider Qwen3.5-2B and Qwen3.5-4B, which keep the same multimodal design and offer comparable or better performance than models like GPT-OSS-120B.\n"
+updated_at: "2026-12-07 19:52"

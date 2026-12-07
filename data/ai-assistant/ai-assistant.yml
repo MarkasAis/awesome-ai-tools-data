@@ -1,0 +1,13 @@
+name: "AI Assistant"
+description: "AI Assistant bundles Gemini, ChatGPT, Claude, Grok and other models in one app for research, document handling and content writing."
+source_url: "https://aichat.fm/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "research-tools"
+  - "document-assistants"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/aichat.fm.ico"
+markdown: "## Overview\n\nAI Assistant bundles Gemini, ChatGPT, Claude, Grok and other models in one app for research, document handling and content writing.\n\n## Links\n\n- Website: <https://aichat.fm/>\n\nListed under AI Chatbots, Research Tools, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

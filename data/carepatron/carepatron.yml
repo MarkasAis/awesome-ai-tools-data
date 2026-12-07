@@ -1,0 +1,14 @@
+name: "Carepatron"
+description: "Carepatron is a free electronic health record and practice manager for therapy and wellness clinics, with scheduling, billing, telehealth, HIPAA compliance and an AI scribe."
+source_url: "https://carepatron.com/"
+featured: false
+category:
+  - "health-medicine"
+  - "calendar-scheduling"
+  - "note-taking"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/carepatron.com.ico"
+markdown: "## Overview\n\nCarepatron is a free electronic health record and practice manager for therapy and wellness clinics, with scheduling, billing, telehealth, HIPAA compliance and an AI scribe.\n\n## Links\n\n- Website: <https://carepatron.com/>\n\nListed under Health & Medicine, Calendar & Scheduling, Notes.\n"
+updated_at: "2026-12-07 19:52"

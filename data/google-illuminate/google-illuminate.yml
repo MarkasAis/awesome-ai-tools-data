@@ -1,0 +1,13 @@
+name: "Google Illuminate"
+description: "Google Illuminate converts research papers into spoken audio summaries made by AI, helping people grasp dense material faster by listening."
+source_url: "https://illuminate.google.com/"
+featured: false
+category:
+  - "research-tools"
+  - "podcast-tools"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/illuminate.google.com.ico"
+markdown: "## Overview\n\nGoogle Illuminate converts research papers into spoken audio summaries made by AI, helping people grasp dense material faster by listening.\n\n## Links\n\n- Website: <https://illuminate.google.com/>\n\nListed under Research Tools, Podcast Tools, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

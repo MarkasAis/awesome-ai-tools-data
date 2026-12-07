@@ -1,0 +1,12 @@
+name: "PolitePost"
+description: "PolitePost rewrites an email draft full of slang or expletives into professional workplace language in seconds."
+source_url: "https://politepost.net/"
+featured: false
+category:
+  - "email-assistants"
+  - "rewriting-paraphrasing"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/politepost.net.ico"
+markdown: "## Overview\n\nPolitePost rewrites an email draft full of slang or expletives into professional workplace language in seconds.\n\n## Links\n\n- Website: <https://politepost.net/>\n\nListed under Email Assistants, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

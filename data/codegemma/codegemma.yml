@@ -1,0 +1,12 @@
+name: "CodeGemma"
+description: "Google's lightweight open model collection for coding tasks including code completion, generation, and understanding. Built on Gemma architecture with instruction-following capabilities for programming."
+source_url: "https://deepmind.google/models/gemma"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/deepmind.google.ico"
+markdown: "## Overview\r\n\r\nCodeGemma is a collection of lightweight, open models from Google designed specifically for coding tasks. Built on the proven Gemma architecture, these models emphasize efficiency and effectiveness for programming applications.\r\n\r\n## Model Purpose\r\n\r\nCodeGemma is designed for:\r\n- Code completion\r\n- Code generation\r\n- Code understanding and analysis\r\n- Instruction-following for programming tasks\r\n\r\n## Capabilities\r\n\r\n- Fast code completion suggestions\r\n- Multi-language code generation\r\n- Bug detection and explanation\r\n- Code refactoring suggestions\r\n- Documentation generation\r\n\r\n## Design Philosophy\r\n\r\n- Lightweight and efficient\r\n- Open weights for transparency\r\n- Built on proven Gemma foundation\r\n- Optimized for coding domains\r\n- Easy to fine-tune\r\n\r\n## Use Cases\r\n\r\n- IDE integrations\r\n- Code review assistance\r\n- Developer tools\r\n- Educational coding platforms\r\n- Documentation systems\r\n- Code quality tools\r\n\r\n## Deployment\r\n\r\n- Local inference support\r\n- IDE plugin integration\r\n- Cloud and edge deployment\r\n- Fine-tuning support\r\n\r\n## Integration\r\n\r\nPart of the broader Gemma ecosystem with strong integration with other Google AI tools and platforms.\n"
+updated_at: "2026-12-07 19:52"

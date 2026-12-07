@@ -1,0 +1,13 @@
+name: "Sumazon"
+description: "Sumazon helps students study by summarizing uploaded videos and documents and generating practice exams, flashcards and true or false quizzes."
+source_url: "https://sumazon.com/"
+featured: false
+category:
+  - "summarizers"
+  - "quizzes-flashcards"
+  - "learning-assistants"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/sumazon.com.ico"
+markdown: "## Overview\n\nSumazon helps students study by summarizing uploaded videos and documents and generating practice exams, flashcards and true or false quizzes.\n\n## Links\n\n- Website: <https://sumazon.com/>\n\nListed under Summarizers, Quizzes & Flashcards, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

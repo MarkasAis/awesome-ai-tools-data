@@ -1,0 +1,14 @@
+name: "Sand AI"
+description: "Sand AI develops Magi, an autoregressive video generation model, and offers a free generator that makes videos from text and images."
+source_url: "https://sand.ai/"
+featured: false
+category:
+  - "text-to-video"
+  - "image-to-video"
+  - "video-generators"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/sand.ai.ico"
+markdown: "## Overview\n\nSand AI develops Magi, an autoregressive video generation model, and offers a free generator that makes videos from text and images.\n\n## Links\n\n- Website: <https://sand.ai/>\n\nListed under Text to Video, Image to Video, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

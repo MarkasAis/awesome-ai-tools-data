@@ -1,0 +1,14 @@
+name: "Sanas AI"
+description: "Sanas is a speech platform that adjusts accents and reduces noise during live calls, helping contact centers and global teams understand each other more clearly."
+source_url: "https://sanas.ai/"
+featured: false
+category:
+  - "voice-changers"
+  - "audio-editing"
+  - "customer-support"
+tags:
+  - "enterprise"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/sanas.ai.ico"
+markdown: "## Overview\n\nSanas is a speech platform that adjusts accents and reduces noise during live calls, helping contact centers and global teams understand each other more clearly.\n\n## Links\n\n- Website: <https://sanas.ai/>\n\nListed under Voice Changers, Audio Editing & Enhancement, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

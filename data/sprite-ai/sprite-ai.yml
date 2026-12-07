@@ -1,0 +1,14 @@
+name: "Sprite AI"
+description: "Sprite AI draws game-ready pixel characters, props and monsters from a typed prompt, in sizes suited to Unity, Godot and GameMaker. The free tier needs no card."
+source_url: "https://sprite-ai.art/"
+featured: false
+category:
+  - "pixel-art"
+  - "games-game-dev"
+  - "text-to-image"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/sprite-ai.art.ico"
+markdown: "## Overview\n\nSprite AI draws game-ready pixel characters, props and monsters from a typed prompt, in sizes suited to Unity, Godot and GameMaker. The free tier needs no card.\n\n## Links\n\n- Website: <https://sprite-ai.art/>\n\nListed under Pixel Art, Games & Game Development, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

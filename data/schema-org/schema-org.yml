@@ -1,0 +1,12 @@
+name: "Schema.org"
+description: "Structured data standards for marking up web content so it can be understood by search engines and AI models. Provides the vocabulary used for schema markup that helps AI search engines interpret page content."
+source_url: "https://schema.org/"
+featured: false
+category:
+  - "ai-search-visibility"
+tags:
+  - "free-plan"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/schema.org.ico"
+markdown: "## Overview\r\n\r\nSchema.org is a collaborative community standard for structured data markup on web pages, providing a shared vocabulary that helps search engines and AI models understand page content.\r\n\r\n## Features\r\n\r\n- Structured data standards and vocabulary\r\n- Schema markup definitions for web content\r\n- Community-driven standard adopted by major search engines\r\n- AI-readable content markup support\r\n\r\n## Pricing\r\n\r\nFree and open standard.\n"
+updated_at: "2026-12-07 19:52"

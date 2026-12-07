@@ -1,0 +1,12 @@
+name: "Prefactor"
+description: "Prefactor measures and improves AI agents while they run, tracking live agents on output quality, risk and spend, with runtime controls that enforce policy."
+source_url: "https://prefactor.tech/"
+featured: false
+category:
+  - "llmops-observability"
+  - "testing-qa"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/prefactor.tech.ico"
+markdown: "## Overview\n\nPrefactor measures and improves AI agents while they run, tracking live agents on output quality, risk and spend, with runtime controls that enforce policy.\n\n## Links\n\n- Website: <https://prefactor.tech/>\n\nListed under LLM Ops & Evaluation, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

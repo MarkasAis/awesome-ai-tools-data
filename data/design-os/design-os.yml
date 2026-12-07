@@ -1,0 +1,14 @@
+name: "DESIGN:OS"
+description: "DESIGN:OS is a free CLI for Antigravity, Codex and Claude Code that turns a plain-language interface description into output for the web, Figma and SwiftUI, screened by deterministic quality gates."
+source_url: "https://github.com/jangtrinh/design-os"
+featured: false
+category:
+  - "ui-ux-design"
+  - "developer-tools"
+tags:
+  - "cli"
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDESIGN:OS is a free CLI for Antigravity, Codex and Claude Code that turns a plain-language interface description into output for the web, Figma and SwiftUI, screened by deterministic quality gates.\n\n## Links\n\n- Repository: <https://github.com/jangtrinh/design-os>\n\nListed under UI & UX Design, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

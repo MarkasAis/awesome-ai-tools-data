@@ -1,0 +1,13 @@
+name: "AX"
+description: "AX, short for Agent Executor, is an open source runtime from Google that coordinates and schedules AI agents."
+source_url: "https://github.com/google/ax"
+featured: false
+category:
+  - "agent-builders"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAX, short for Agent Executor, is an open source runtime from Google that coordinates and schedules AI agents.\n\n## Links\n\n- Repository: <https://github.com/google/ax>\n\nLicense: Apache-2.0.\n\nListed under Agent Builders & Frameworks, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

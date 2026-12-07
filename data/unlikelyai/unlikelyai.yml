@@ -1,0 +1,13 @@
+name: "UnlikelyAI"
+description: "UnlikelyAI is a London startup whose decision layer converts written policies into logic, giving consistent, explainable decisions where mistakes are costly."
+source_url: "https://unlikely.ai/"
+featured: false
+category:
+  - "ai-governance"
+  - "business-strategy"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/unlikely.ai.ico"
+markdown: "## Overview\n\nUnlikelyAI is a London startup whose decision layer converts written policies into logic, giving consistent, explainable decisions where mistakes are costly.\n\n## Links\n\n- Website: <https://unlikely.ai/>\n\nListed under AI Governance & Safety, Business Ideas & Strategy.\n"
+updated_at: "2026-12-07 19:52"

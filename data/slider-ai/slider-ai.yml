@@ -1,0 +1,11 @@
+name: "Slider AI"
+description: "Slider AI builds presentations in seconds from a prompt, a video, a website or uploaded files."
+source_url: "https://sliderai.com/"
+featured: false
+category:
+  - "presentations"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/sliderai.com.ico"
+markdown: "## Overview\n\nSlider AI builds presentations in seconds from a prompt, a video, a website or uploaded files.\n\n## Links\n\n- Website: <https://sliderai.com/>\n\nListed under Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

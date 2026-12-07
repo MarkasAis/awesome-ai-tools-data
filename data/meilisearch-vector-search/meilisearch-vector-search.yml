@@ -1,0 +1,11 @@
+name: "Meilisearch Vector Search"
+description: "Vector search extension for Meilisearch engine, supporting hybrid"
+source_url: "https://www.meilisearch.com/solutions/vector-search"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/meilisearch.com.ico"
+markdown: "## Overview\r\n\r\nMeilisearch Vector Search integrates vector capabilities into its search engine for hybrid and semantic search in AI applications.\r\n\r\n## Features\r\n\r\n- **Hybrid Search**: Combines keyword with vector search.\r\n- **Semantic Search**: Natural language understanding.\r\n- **Multi-format**: Text, images, audio, video.\r\n- **Integrations**: OpenAI, Cohere, LangChain, Hugging Face.\r\n- **Filters & Facets**: Advanced filtering.\r\n- **Deployment**: Self-hosted or cloud.\r\n\r\n## Use Cases\r\n\r\n- Q&A bots\r\n- Product recommendations\r\n- Contextual search\r\n\r\n## Pricing\r\n\r\n14-day free trial for Meilisearch Cloud.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "RSS.com"
+description: "RSS.com hosts podcasts for free with unlimited episodes, an RSS feed, analytics, distribution to major directories and ways to monetize a show."
+source_url: "https://rss.com/"
+featured: false
+category:
+  - "podcast-tools"
+  - "transcription"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/rss.com.ico"
+markdown: "## Overview\n\nRSS.com hosts podcasts for free with unlimited episodes, an RSS feed, analytics, distribution to major directories and ways to monetize a show.\n\n## Links\n\n- Website: <https://rss.com/>\n\nListed under Podcast Tools, Transcription.\n"
+updated_at: "2026-12-07 19:52"

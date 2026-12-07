@@ -1,0 +1,14 @@
+name: "OpenDesign"
+description: "OpenDesign is a free, open-source studio for vibe design. Connect your own coding agent to produce prototypes, landing pages, dashboards, slide decks and HTML video, as a rival to Claude Design."
+source_url: "https://open-design.ai/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "design-assistants"
+  - "presentations"
+tags:
+  - "open-source"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/open-design.ai.ico"
+markdown: "## Overview\n\nOpenDesign is a free, open-source studio for vibe design. Connect your own coding agent to produce prototypes, landing pages, dashboards, slide decks and HTML video, as a rival to Claude Design.\n\n## Links\n\n- Website: <https://open-design.ai/>\n\nListed under UI & UX Design, Design Assistants, Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "OpenResume"
+description: "The free OpenResume builder, which is open source, creates a polished professional resume in three steps, and a parser tests whether ATS systems can read an existing one."
+source_url: "https://open-resume.com/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "privacy-focused"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/open-resume.com.ico"
+markdown: "## Overview\n\nThe free OpenResume builder, which is open source, creates a polished professional resume in three steps, and a parser tests whether ATS systems can read an existing one.\n\n## Links\n\n- Website: <https://open-resume.com/>\n\nListed under Resumes & Cover Letters, Job Search.\n"
+updated_at: "2026-12-07 19:52"

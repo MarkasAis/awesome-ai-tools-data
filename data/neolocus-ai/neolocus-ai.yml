@@ -1,0 +1,13 @@
+name: "Neolocus AI"
+description: "Neolocus generates 3D-style renders for interior designers and architects at scale, with a free try, turning sketches into realistic views."
+source_url: "https://neolocus.ai/"
+featured: false
+category:
+  - "interior-architecture"
+  - "image-to-image"
+tags:
+  - "free-trial"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/neolocus.ai.ico"
+markdown: "## Overview\n\nNeolocus generates 3D-style renders for interior designers and architects at scale, with a free try, turning sketches into realistic views.\n\n## Links\n\n- Website: <https://neolocus.ai/>\n\nListed under Interior & Architecture, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

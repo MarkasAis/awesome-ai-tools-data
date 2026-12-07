@@ -1,0 +1,13 @@
+name: "Kakiyo"
+description: "Kakiyo is an AI agent for B2B outbound that finds leads, chats with them on X, Gmail and LinkedIn, and books the meeting itself."
+source_url: "https://kakiyo.com/"
+featured: false
+category:
+  - "sales-assistants"
+  - "linkedin-tools"
+  - "lead-generation"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/kakiyo.com.ico"
+markdown: "## Overview\n\nKakiyo is an AI agent for B2B outbound that finds leads, chats with them on X, Gmail and LinkedIn, and books the meeting itself.\n\n## Links\n\n- Website: <https://kakiyo.com/>\n\nListed under Sales Assistants, LinkedIn Tools, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

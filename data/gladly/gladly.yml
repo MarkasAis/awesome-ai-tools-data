@@ -1,0 +1,13 @@
+name: "Gladly"
+description: "Gladly is a customer service platform focused on lifelong conversations, with AI features that route inquiries and assist agents across voice, email, and messaging."
+source_url: "https://www.gladly.ai/"
+featured: false
+category:
+  - "customer-support"
+tags:
+  - "enterprise"
+  - "api"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/gladly.ai.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://www.gladly.com/>\n"
+updated_at: "2026-12-07 19:52"

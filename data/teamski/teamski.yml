@@ -1,0 +1,14 @@
+name: "Teamski"
+description: "Teamski gives each channel of a team chat one shared AI agent, backed by memory, connected apps and sign-off controls, hosted by you or by the vendor."
+source_url: "https://github.com/janakrathi/Teamski"
+featured: false
+category:
+  - "team-collaboration"
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTeamski gives each channel of a team chat one shared AI agent, backed by memory, connected apps and sign-off controls, hosted by you or by the vendor.\n\n## Links\n\n- Repository: <https://github.com/janakrathi/Teamski>\n\nLicense: AGPL-3.0.\n\nListed under Team Collaboration, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

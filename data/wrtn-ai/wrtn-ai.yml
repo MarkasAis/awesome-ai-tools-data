@@ -1,0 +1,15 @@
+name: "Wrtn.ai"
+description: "A Korean AI service for writing and image generation that also offers real-time AI search, giving free access to recent models."
+source_url: "https://wrtn.ai/"
+featured: false
+category:
+  - "writing-assistants"
+  - "content-generators"
+  - "ai-search-engines"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/wrtn.ai.ico"
+markdown: "## Overview\n\nA Korean AI service for writing and image generation that also offers real-time AI search, giving free access to recent models.\n\n## Links\n\n- Website: <https://wrtn.ai/>\n\nListed under Writing Assistants, Content Generators, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

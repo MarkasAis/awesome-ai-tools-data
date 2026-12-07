@@ -1,0 +1,12 @@
+name: "Soundraw"
+description: "Soundraw generates royalty-free music where you adjust mood, style and each instrument, then download stems for videos or your own releases."
+source_url: "https://soundraw.io/"
+featured: false
+category:
+  - "music-generators"
+tags:
+  - "free-trial"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/soundraw.io.ico"
+markdown: "## Overview\n\nSoundraw generates royalty-free music where you adjust mood, style and each instrument, then download stems for videos or your own releases.\n\n## Links\n\n- Website: <https://soundraw.io/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

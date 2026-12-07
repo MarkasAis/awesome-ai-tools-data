@@ -1,0 +1,12 @@
+name: "Moises"
+description: "Moises is an app for musicians that removes vocals, splits tracks into instruments, detects chords and tempo, changes speed and masters songs."
+source_url: "https://moises.ai/"
+featured: false
+category:
+  - "audio-editing"
+  - "music-generators"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/moises.ai.ico"
+markdown: "## Overview\n\nMoises is an app for musicians that removes vocals, splits tracks into instruments, detects chords and tempo, changes speed and masters songs.\n\n## Links\n\n- Website: <https://moises.ai/>\n\nListed under Audio Editing & Enhancement, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

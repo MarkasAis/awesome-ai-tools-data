@@ -1,0 +1,12 @@
+name: "PicPicAI"
+description: "PicPicAI reworks pictures from a text prompt: a sketch becomes an illustration, or a product shot gets a different backdrop."
+source_url: "https://picpicai.com/"
+featured: false
+category:
+  - "image-to-image"
+  - "photo-editors"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/picpicai.com.ico"
+markdown: "## Overview\n\nPicPicAI reworks pictures from a text prompt: a sketch becomes an illustration, or a product shot gets a different backdrop.\n\n## Links\n\n- Website: <https://picpicai.com/>\n\nListed under Image to Image, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

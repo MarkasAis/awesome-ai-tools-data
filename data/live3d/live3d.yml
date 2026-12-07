@@ -1,0 +1,12 @@
+name: "Live3D"
+description: "Live3D is a VTuber software suite for building avatars and animations so streamers and creators can appear as virtual characters."
+source_url: "https://live3d.io/"
+featured: false
+category:
+  - "avatar-generators"
+  - "3d-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/live3d.io.ico"
+markdown: "## Overview\n\nLive3D is a VTuber software suite for building avatars and animations so streamers and creators can appear as virtual characters.\n\n## Links\n\n- Website: <https://live3d.io/>\n\nListed under Avatars & Headshots, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

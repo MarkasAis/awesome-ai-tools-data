@@ -1,0 +1,12 @@
+name: "TrustHawk"
+description: "TrustHawk gives free trust ratings to 154 AI firms such as Anthropic, OpenAI and Google DeepMind, scoring openness, safety, data security and privacy from published material, with every score linked to its source."
+source_url: "https://trusthawk.ai/"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/trusthawk.ai.ico"
+markdown: "## Overview\n\nTrustHawk gives free trust ratings to 154 AI firms such as Anthropic, OpenAI and Google DeepMind, scoring openness, safety, data security and privacy from published material, with every score linked to its source.\n\n## Links\n\n- Website: <https://trusthawk.ai/>\n\nListed under AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Supernormal"
+description: "Supernormal is an AI notetaker that creates meeting transcripts and formatted notes for Google Meet, Zoom, and Teams. It is designed for teams that want structured notes sent to CRM and project tools. Freemium with paid business tiers."
+source_url: "https://supernormal.com/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "recorders-note-takers"
+  - "team-collaboration"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/supernormal.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://supernormal.com/>\n"
+updated_at: "2026-12-07 19:52"

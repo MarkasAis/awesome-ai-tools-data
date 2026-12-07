@@ -1,0 +1,14 @@
+name: "Papers AI"
+description: "A research workspace by the Overleaf team for writing, data and code, with shared editing of Word, LaTeX and Markdown files and AI aware of your entire project."
+source_url: "https://papers.ai/"
+featured: false
+category:
+  - "academic-writing"
+  - "research-tools"
+  - "document-assistants"
+tags:
+  - "plugin"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/papers.ai.ico"
+markdown: "## Overview\n\nA research workspace by the Overleaf team for writing, data and code, with shared editing of Word, LaTeX and Markdown files and AI aware of your entire project.\n\n## Links\n\n- Website: <https://papers.ai/>\n\nListed under Essay & Academic Writing, Research Tools, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

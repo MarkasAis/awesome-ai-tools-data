@@ -1,0 +1,12 @@
+name: "QuizGecko"
+description: "QuizGecko generates quizzes from text, documents and other sources, with many question types that teachers and students can customize and share."
+source_url: "https://quizgecko.com/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/quizgecko.com.ico"
+markdown: "## Overview\n\nQuizGecko generates quizzes from text, documents and other sources, with many question types that teachers and students can customize and share.\n\n## Links\n\n- Website: <https://quizgecko.com/>\n\nListed under Quizzes & Flashcards, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

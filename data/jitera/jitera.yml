@@ -1,0 +1,13 @@
+name: "Jitera"
+description: "Jitera is a shared AI workspace where a whole team works alongside agents that pick up the organization's code, documents and decisions as context."
+source_url: "https://jitera.com/"
+featured: false
+category:
+  - "team-collaboration"
+  - "agent-builders"
+  - "knowledge-management"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/jitera.com.ico"
+markdown: "## Overview\n\nJitera is a shared AI workspace where a whole team works alongside agents that pick up the organization's code, documents and decisions as context.\n\n## Links\n\n- Website: <https://jitera.com/>\n\nListed under Team Collaboration, Agent Builders & Frameworks, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

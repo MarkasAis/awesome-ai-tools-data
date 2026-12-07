@@ -1,0 +1,16 @@
+name: "LayerMap"
+description: "LayerMap runs locally as an MCP server with Claude Code and Codex plugins, giving coding agents a layered view of who calls what and what a change would affect in Go, Java, Python, JavaScript and TypeScript."
+source_url: "https://github.com/coffeecoproject/layermap"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "local"
+  - "plugin"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLayerMap runs locally as an MCP server with Claude Code and Codex plugins, giving coding agents a layered view of who calls what and what a change would affect in Go, Java, Python, JavaScript and TypeScript.\n\n## Links\n\n- Repository: <https://github.com/coffeecoproject/layermap>\n\nLicense: Apache-2.0.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

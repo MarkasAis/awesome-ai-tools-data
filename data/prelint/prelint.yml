@@ -1,0 +1,12 @@
+name: "Prelint"
+description: "Prelint checks each pull request against product specifications, catching drift and inconsistencies before the change ships."
+source_url: "https://prelint.com/"
+featured: false
+category:
+  - "code-review"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/prelint.com.ico"
+markdown: "## Overview\n\nPrelint checks each pull request against product specifications, catching drift and inconsistencies before the change ships.\n\n## Links\n\n- Website: <https://prelint.com/>\n\nListed under Code Review, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

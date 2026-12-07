@@ -1,0 +1,12 @@
+name: "ruvector-exotic-wasm"
+description: "WASM crate with exotic AI primitives like strange loops and time crystals for advanced vector computations in novel AI architectures."
+source_url: "https://crates.io/crates/ruvector-exotic-wasm"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nExotic AI primitives in WASM.\r\n\r\n## Features\r\n\r\n- Strange loops, time crystals\r\n- For cutting-edge vector AI\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

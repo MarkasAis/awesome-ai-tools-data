@@ -1,0 +1,14 @@
+name: "CodeSignal"
+description: "CodeSignal is a skills platform for teams that want to measure and build technical ability, using coding tasks plus individualized learning paths."
+source_url: "https://codesignal.com/"
+featured: false
+category:
+  - "recruiting-hr"
+  - "learning-assistants"
+  - "interview-prep"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/codesignal.com.ico"
+markdown: "## Overview\n\nCodeSignal is a skills platform for teams that want to measure and build technical ability, using coding tasks plus individualized learning paths.\n\n## Links\n\n- Website: <https://codesignal.com/>\n\nListed under Recruiting & HR, Learning Assistants, Interview Prep.\n"
+updated_at: "2026-12-07 19:52"

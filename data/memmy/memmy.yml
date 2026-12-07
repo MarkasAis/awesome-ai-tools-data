@@ -1,0 +1,15 @@
+name: "Memmy"
+description: "Memmy is an AI agent that runs locally and keeps a memory that evolves on its own, shared among its desktop app, command-line tool and other agents."
+source_url: "https://memmy.bot/"
+featured: false
+category:
+  - "personal-assistants"
+  - "agent-infrastructure"
+tags:
+  - "local"
+  - "desktop-app"
+  - "cli"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/memmy.bot.ico"
+markdown: "## Overview\n\nMemmy is an AI agent that runs locally and keeps a memory that evolves on its own, shared among its desktop app, command-line tool and other agents.\n\n## Links\n\n- Website: <https://memmy.bot/>\n\nListed under Personal Assistants, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

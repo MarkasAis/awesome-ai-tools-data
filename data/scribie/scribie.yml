@@ -1,0 +1,13 @@
+name: "Scribie"
+description: "Scribie combines automatic speech recognition with human proofreaders, turning audio into transcripts for lawyers, researchers, media teams and companies."
+source_url: "https://scribie.com/"
+featured: false
+category:
+  - "transcription"
+  - "legal"
+  - "captions-subtitles"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/scribie.com.ico"
+markdown: "## Overview\n\nScribie combines automatic speech recognition with human proofreaders, turning audio into transcripts for lawyers, researchers, media teams and companies.\n\n## Links\n\n- Website: <https://scribie.com/>\n\nListed under Transcription, Legal & Contracts, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

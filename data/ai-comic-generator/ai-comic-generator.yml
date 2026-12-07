@@ -1,0 +1,14 @@
+name: "AI Comic Generator"
+description: "AI Comic Generator is a free online tool that builds comic pages from text prompts with selectable styles, using the AI Comic Factory model on Hugging Face."
+source_url: "https://aicomicgenerator.net/"
+featured: false
+category:
+  - "anime-comics"
+  - "text-to-image"
+  - "illustration"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/aicomicgenerator.net.ico"
+markdown: "## Overview\n\nAI Comic Generator is a free online tool that builds comic pages from text prompts with selectable styles, using the AI Comic Factory model on Hugging Face.\n\n## Links\n\n- Website: <https://aicomicgenerator.net/>\n\nListed under Anime & Comics, Text to Image, Illustration Generators.\n"
+updated_at: "2026-12-07 19:52"

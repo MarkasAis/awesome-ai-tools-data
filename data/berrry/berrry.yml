@@ -1,0 +1,12 @@
+name: "Berrry"
+description: "Berrry builds small standalone web apps with AI from ideas shared on social platforms, with advanced editing, version history and export."
+source_url: "https://berrry.io/"
+featured: false
+category:
+  - "app-builders"
+  - "website-builders"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/berrry.io.ico"
+markdown: "## Overview\n\nBerrry builds small standalone web apps with AI from ideas shared on social platforms, with advanced editing, version history and export.\n\n## Links\n\n- Website: <https://berrry.io/>\n\nListed under AI App Builders, AI Website Builders.\n"
+updated_at: "2026-12-07 19:52"

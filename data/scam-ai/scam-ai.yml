@@ -1,0 +1,11 @@
+name: "Scam AI"
+description: "Scam AI judges whether a message, link, number or email looks fraudulent, explains why and suggests next steps. It also checks images and covers deepfakes and forged documents."
+source_url: "https://scam.ai/"
+featured: false
+category:
+  - "ai-detectors"
+tags: []
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/scam.ai.ico"
+markdown: "## Overview\n\nScam AI judges whether a message, link, number or email looks fraudulent, explains why and suggests next steps. It also checks images and covers deepfakes and forged documents.\n\n## Links\n\n- Website: <https://scam.ai/>\n\nListed under AI Content Detectors.\n"
+updated_at: "2026-12-07 19:52"

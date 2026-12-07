@@ -1,0 +1,12 @@
+name: "DTiQ"
+description: "DTiQ sells surveillance video and loss prevention software to restaurants, retailers and convenience stores, with video analysis that flags service disruptions live."
+source_url: "https://dtiq.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "monitoring-logs"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/dtiq.com.ico"
+markdown: "## Overview\n\nDTiQ sells surveillance video and loss prevention software to restaurants, retailers and convenience stores, with video analysis that flags service disruptions live.\n\n## Links\n\n- Website: <https://dtiq.com/>\n\nListed under Image Recognition & Vision, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

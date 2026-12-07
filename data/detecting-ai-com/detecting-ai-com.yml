@@ -1,0 +1,13 @@
+name: "Detecting-AI.com"
+description: "Detecting-AI checks text for patterns tied to ChatGPT, Claude and Gemini and highlights the whole passage. It is free and asks for no signup."
+source_url: "https://detecting-ai.com/"
+featured: false
+category:
+  - "ai-detectors"
+  - "essay-checkers"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/detecting-ai.com.ico"
+markdown: "## Overview\n\nDetecting-AI checks text for patterns tied to ChatGPT, Claude and Gemini and highlights the whole passage. It is free and asks for no signup.\n\n## Links\n\n- Website: <https://detecting-ai.com/>\n\nListed under AI Content Detectors, Essay Graders & Feedback.\n"
+updated_at: "2026-12-07 19:52"

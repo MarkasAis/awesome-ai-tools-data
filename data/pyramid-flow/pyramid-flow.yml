@@ -1,0 +1,13 @@
+name: "Pyramid Flow"
+description: "Pyramid Flow is an open-source video generation model that uses pyramidal flow matching to produce video more efficiently."
+source_url: "https://pyramid-flow.github.io/"
+featured: false
+category:
+  - "video-generators"
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/pyramid-flow.github.io.ico"
+markdown: "## Overview\n\nPyramid Flow is an open-source video generation model that uses pyramidal flow matching to produce video more efficiently.\n\n## Links\n\n- Website: <https://pyramid-flow.github.io/>\n\nListed under AI Video Generators, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

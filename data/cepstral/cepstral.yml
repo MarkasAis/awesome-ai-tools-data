@@ -1,0 +1,12 @@
+name: "Cepstral"
+description: "Cepstral is a proprietary text-to-speech system by Cepstral LLC, first released in 2000 with the latest version in 2013. It supports English, Italian, French, German, Spanish and other languages with 25+ voices across multiple platforms."
+source_url: "https://www.cepstral.com/"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "enterprise"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/cepstral.com.ico"
+markdown: "## Overview\r\n\r\nCepstral is a proprietary text-to-speech system developed by Cepstral LLC.\r\n\r\n## Technical Details\r\n\r\n- **First public release date**: 2000\r\n- **Latest stable version**: 2013\r\n- **License**: Proprietary\r\n- **Available languages**: English (British), English (US), Italian, French (Canadian), German, Spanish (American), ...\r\n- **Available voices**: 25+\r\n- **Programming language**: C/C++\r\n- **Operating system(s)**: Mac OS X, Windows, i386-Linux, x86-64-Linux, Sparc-Solaris, i386-Solaris\r\n\r\n## Technical Voice Details\r\n\r\n- SSML support: Yes\r\n- SAPI version: 5.x\r\n- WS support: Yes\r\n- PLS support: Yes\r\n- CLI support: Yes\n"
+updated_at: "2026-12-07 19:52"

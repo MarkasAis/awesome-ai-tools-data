@@ -1,0 +1,11 @@
+name: "Cloud Humans"
+description: "Cloud Humans deploys an AI agent that handles customer service across several channels, aiming to cut support costs and lift satisfaction scores for Portuguese-speaking businesses."
+source_url: "https://cloudhumans.com/"
+featured: false
+category:
+  - "customer-support"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/cloudhumans.com.ico"
+markdown: "## Overview\n\nCloud Humans deploys an AI agent that handles customer service across several channels, aiming to cut support costs and lift satisfaction scores for Portuguese-speaking businesses.\n\n## Links\n\n- Website: <https://cloudhumans.com/>\n\nListed under Customer Support.\n"
+updated_at: "2026-12-07 19:52"

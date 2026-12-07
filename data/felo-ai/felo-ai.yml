@@ -1,0 +1,15 @@
+name: "Felo AI"
+description: "A free multilingual AI platform for asking questions, searching across many languages and creating slides, mind maps, documents, images and webpages."
+source_url: "https://felo.ai/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "presentations"
+  - "research-tools"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/felo.ai.ico"
+markdown: "## Overview\n\nA free multilingual AI platform for asking questions, searching across many languages and creating slides, mind maps, documents, images and webpages.\n\n## Links\n\n- Website: <https://felo.ai/>\n\nListed under AI Search Engines, Presentation Makers, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

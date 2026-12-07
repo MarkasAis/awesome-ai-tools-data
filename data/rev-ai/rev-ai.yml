@@ -1,0 +1,14 @@
+name: "Rev AI"
+description: "Rev AI offers developers a speech-to-text API covering transcription, captions and live recognition."
+source_url: "https://rev.ai/"
+featured: false
+category:
+  - "speech-to-text"
+  - "transcription"
+  - "captions-subtitles"
+tags:
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/rev.ai.ico"
+markdown: "## Overview\n\nRev AI offers developers a speech-to-text API covering transcription, captions and live recognition.\n\n## Links\n\n- Website: <https://rev.ai/>\n\nListed under Speech to Text, Transcription, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

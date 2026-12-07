@@ -1,0 +1,30 @@
+- id: open-source
+  name: "Open Source"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: api
+  name: "API"
+- id: browser-extension
+  name: "Browser Extension"
+- id: mobile-app
+  name: "Mobile App"
+- id: desktop-app
+  name: "Desktop App"
+- id: cli
+  name: "CLI"
+- id: free-plan
+  name: "Free Plan"
+- id: free-trial
+  name: "Free Trial"
+- id: enterprise
+  name: "Enterprise"
+- id: local
+  name: "Runs Locally"
+- id: multilingual
+  name: "Multilingual"
+- id: no-code
+  name: "No-Code"
+- id: plugin
+  name: "Plugin"
+- id: privacy-focused
+  name: "Privacy-Focused"

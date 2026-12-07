@@ -1,0 +1,12 @@
+name: "Close CRM"
+description: "Close is a sales CRM with an AI teammate that calls leads, qualifies prospects, books meetings and keeps records current for the sales team."
+source_url: "https://close.com/"
+featured: false
+category:
+  - "crm"
+  - "sales-assistants"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/close.com.ico"
+markdown: "## Overview\n\nClose is a sales CRM with an AI teammate that calls leads, qualifies prospects, books meetings and keeps records current for the sales team.\n\n## Links\n\n- Website: <https://close.com/>\n\nListed under CRM, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

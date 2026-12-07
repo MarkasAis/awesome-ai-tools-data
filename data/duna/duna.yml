@@ -1,0 +1,13 @@
+name: "Duna"
+description: "Duna is a platform for business identity checks, covering KYB, KYC and AML plus ongoing compliance, with agents that speed up onboarding for enterprise clients."
+source_url: "https://duna.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "document-extraction"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/duna.com.ico"
+markdown: "## Overview\n\nDuna is a platform for business identity checks, covering KYB, KYC and AML plus ongoing compliance, with agents that speed up onboarding for enterprise clients.\n\n## Links\n\n- Website: <https://duna.com/>\n\nListed under Agent Builders & Frameworks, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

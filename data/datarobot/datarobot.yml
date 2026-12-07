@@ -1,0 +1,14 @@
+name: "DataRobot"
+description: "DataRobot is an enterprise platform for building and running AI applications and agent workforces, with automated machine learning for model development and deployment."
+source_url: "https://datarobot.com/"
+featured: false
+category:
+  - "ml-platforms"
+  - "agent-builders"
+  - "data-analysis"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/datarobot.com.ico"
+markdown: "## Overview\n\nDataRobot is an enterprise platform for building and running AI applications and agent workforces, with automated machine learning for model development and deployment.\n\n## Links\n\n- Website: <https://datarobot.com/>\n\nListed under ML Platforms & Training, Agent Builders & Frameworks, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

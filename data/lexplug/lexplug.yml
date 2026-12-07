@@ -1,0 +1,12 @@
+name: "Lexplug"
+description: "Lexplug is a study platform made by law students for law students, with AI-assisted case briefs, interactive study aids and tailored learning materials."
+source_url: "https://lexplug.com/"
+featured: false
+category:
+  - "learning-assistants"
+  - "legal"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/lexplug.com.ico"
+markdown: "## Overview\n\nLexplug is a study platform made by law students for law students, with AI-assisted case briefs, interactive study aids and tailored learning materials.\n\n## Links\n\n- Website: <https://lexplug.com/>\n\nListed under Learning Assistants, Legal & Contracts.\n"
+updated_at: "2026-12-07 19:52"

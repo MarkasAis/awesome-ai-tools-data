@@ -1,0 +1,13 @@
+name: "文心一言"
+description: "文心一言 is Baidu's AI assistant for office and study work, offering text and image creation, document reading and a wide set of agent apps."
+source_url: "https://yiyan.baidu.com/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "content-generators"
+  - "creative-writing"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/yiyan.baidu.com.ico"
+markdown: "## Overview\n\n文心一言 is Baidu's AI assistant for office and study work, offering text and image creation, document reading and a wide set of agent apps.\n\n## Links\n\n- Website: <https://yiyan.baidu.com/>\n\nListed under AI Chatbots, Content Generators, Story & Book Writing.\n"
+updated_at: "2026-12-07 19:52"

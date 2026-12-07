@@ -1,0 +1,13 @@
+name: "text2image-prompt-generator"
+description: "This Hugging Face model is a GPT-2 fine-tuned on about 250,000 prompts people sent to Midjourney, and it writes fresh prompts for text-to-image tools."
+source_url: "https://huggingface.co/succinctly/text2image-prompt-generator"
+featured: false
+category:
+  - "prompt-tools"
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nThis Hugging Face model is a GPT-2 fine-tuned on about 250,000 prompts people sent to Midjourney, and it writes fresh prompts for text-to-image tools.\n\n## Links\n\n- Website: <https://huggingface.co/succinctly/text2image-prompt-generator>\n\nListed under Prompt Tools, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

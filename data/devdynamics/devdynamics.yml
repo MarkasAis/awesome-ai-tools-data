@@ -1,0 +1,13 @@
+name: "DevDynamics"
+description: "DevDynamics tracks engineering metrics and puts all initiatives in one view, helping managers run development teams and processes."
+source_url: "https://devdynamics.ai/"
+featured: false
+category:
+  - "developer-tools"
+  - "project-management"
+  - "data-analysis"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/devdynamics.ai.ico"
+markdown: "## Overview\n\nDevDynamics tracks engineering metrics and puts all initiatives in one view, helping managers run development teams and processes.\n\n## Links\n\n- Website: <https://devdynamics.ai/>\n\nListed under Developer Tools, Project Management, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

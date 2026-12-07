@@ -1,0 +1,12 @@
+name: "ruvllm"
+description: "Local LLM inference engine supporting GGUF models with hardware acceleration on Metal, CUDA, ANE, WebGPU. Features Flash Attention, MicroLoRA, RoPE, quantization (Q4-Q8, π-Quantization), MoE routing, and streaming tokens for browser and edge deployment."
+source_url: "https://crates.io/crates/ruvllm"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nruvllm enables local AI without cloud APIs.\r\n\r\n## Features\r\n\r\n- ruvllm-wasm: Browser WASM runtime (435 KB)\r\n- Hardware: Metal/CUDA/ANE/WebGPU\r\n- Quantization: Q4, Q5, Q8, π-Quantization (2-bit weights)\r\n- MoE Memory-Aware Routing\r\n- Streaming tokens, KV cache\r\n\r\n## Installation\r\n\r\n```sh\r\nnpm install @ruvector/ruvllm\r\nnpm install @ruvector/ruvllm-wasm\r\ncargo add ruvllm\r\n```\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

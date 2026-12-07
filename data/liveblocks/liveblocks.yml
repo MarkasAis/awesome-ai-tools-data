@@ -1,0 +1,13 @@
+name: "Liveblocks"
+description: "Developer infrastructure for real-time collaboration that resolves simultaneous changes to shared data, letting humans and AI agents co-work inside one app."
+source_url: "https://liveblocks.io/"
+featured: false
+category:
+  - "developer-tools"
+  - "team-collaboration"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/liveblocks.io.ico"
+markdown: "## Overview\n\nDeveloper infrastructure for real-time collaboration that resolves simultaneous changes to shared data, letting humans and AI agents co-work inside one app.\n\n## Links\n\n- Website: <https://liveblocks.io/>\n\nListed under Developer Tools, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

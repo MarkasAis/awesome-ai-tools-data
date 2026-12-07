@@ -1,0 +1,14 @@
+name: "Tennr"
+description: "Tennr automates the administrative steps from referral intake through to care, processing documents so healthcare providers convert more patients."
+source_url: "https://tennr.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "health-medicine"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/tennr.com.ico"
+markdown: "## Overview\n\nTennr automates the administrative steps from referral intake through to care, processing documents so healthcare providers convert more patients.\n\n## Links\n\n- Website: <https://tennr.com/>\n\nListed under Document Extraction, Health & Medicine, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

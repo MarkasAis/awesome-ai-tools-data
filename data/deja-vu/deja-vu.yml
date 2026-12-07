@@ -1,0 +1,16 @@
+name: "deja-vu"
+description: "deja-vu is a local command-line tool and MCP server that makes the chat logs saved by 53 coding agents searchable from your own disk, with no cloud involved."
+source_url: "https://github.com/vshulcz/deja-vu"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "local"
+  - "cli"
+  - "privacy-focused"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ndeja-vu is a local command-line tool and MCP server that makes the chat logs saved by 53 coding agents searchable from your own disk, with no cloud involved.\n\n## Links\n\n- Repository: <https://github.com/vshulcz/deja-vu>\n\nLicense: MIT.\n\nListed under Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

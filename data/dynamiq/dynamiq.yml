@@ -1,0 +1,15 @@
+name: "Dynamiq"
+description: "Dynamiq is an enterprise platform for building workflow, chat and voice agents, deployed inside your own cloud or data center and aligned with SOC 2, HIPAA and GDPR."
+source_url: "https://getdynamiq.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+  - "no-code-low-code"
+tags:
+  - "enterprise"
+  - "self-hosted"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/getdynamiq.ai.ico"
+markdown: "## Overview\n\nDynamiq is an enterprise platform for building workflow, chat and voice agents, deployed inside your own cloud or data center and aligned with SOC 2, HIPAA and GDPR.\n\n## Links\n\n- Website: <https://getdynamiq.ai/>\n\nListed under Agent Builders & Frameworks, Workflow Automation, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

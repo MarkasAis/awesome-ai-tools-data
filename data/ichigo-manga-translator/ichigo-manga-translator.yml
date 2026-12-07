@@ -1,0 +1,14 @@
+name: "Ichigo Manga Translator"
+description: "Ichigo is an AI manga translator: send it pages in Japanese, Chinese or Korean and it returns versions in your own language within seconds."
+source_url: "https://ichigo.moe/"
+featured: false
+category:
+  - "image-translators"
+  - "anime-comics"
+  - "translation"
+tags:
+  - "mobile-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/ichigo.moe.ico"
+markdown: "## Overview\n\nIchigo is an AI manga translator: send it pages in Japanese, Chinese or Korean and it returns versions in your own language within seconds.\n\n## Links\n\n- Website: <https://ichigo.moe/>\n\nListed under Image Translators, Anime & Comics, Translation.\n"
+updated_at: "2026-12-07 19:52"

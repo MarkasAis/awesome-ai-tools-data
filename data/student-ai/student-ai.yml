@@ -1,0 +1,13 @@
+name: "Student AI"
+description: "AI helpers and tutors for learners at every stage, from students to working adults, covering paper writing, exam preparation and around-the-clock tutoring."
+source_url: "https://studentai.app/"
+featured: false
+category:
+  - "learning-assistants"
+  - "homework-help"
+  - "academic-writing"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/studentai.app.ico"
+markdown: "## Overview\n\nAI helpers and tutors for learners at every stage, from students to working adults, covering paper writing, exam preparation and around-the-clock tutoring.\n\n## Links\n\n- Website: <https://studentai.app/>\n\nListed under Learning Assistants, Homework Help, Essay & Academic Writing.\n"
+updated_at: "2026-12-07 19:52"

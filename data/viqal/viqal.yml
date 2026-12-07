@@ -1,0 +1,12 @@
+name: "Viqal"
+description: "Viqal is an AI assistant for hotels that answers guest questions, offers upsells and handles service requests over WhatsApp."
+source_url: "https://viqal.com/"
+featured: false
+category:
+  - "customer-support"
+  - "ai-chatbots"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/viqal.com.ico"
+markdown: "## Overview\n\nViqal is an AI assistant for hotels that answers guest questions, offers upsells and handles service requests over WhatsApp.\n\n## Links\n\n- Website: <https://viqal.com/>\n\nListed under Customer Support, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

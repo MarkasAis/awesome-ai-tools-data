@@ -1,0 +1,12 @@
+name: "Grok"
+description: "Grok is a language model from xAI, listed in curated directories as open-weight."
+source_url: "https://grok.x.ai/"
+featured: false
+category:
+  - "llms"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/grok.x.ai.ico"
+markdown: "## Overview\n\nGrok is a language model from xAI, listed in curated directories as open-weight.\n\n## Links\n\n- Website: <https://grok.x.ai/>\n\nListed under Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

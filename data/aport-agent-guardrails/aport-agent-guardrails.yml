@@ -1,0 +1,13 @@
+name: "APort Agent Guardrails"
+description: "APort checks each tool action an agent wants to take against authorization policies before it executes, so prompt injection cannot slip past the rules."
+source_url: "https://github.com/aporthq/aport-agent-guardrails"
+featured: false
+category:
+  - "ai-security"
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAPort checks each tool action an agent wants to take against authorization policies before it executes, so prompt injection cannot slip past the rules.\n\n## Links\n\n- Repository: <https://github.com/aporthq/aport-agent-guardrails>\n\nListed under AI Security, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

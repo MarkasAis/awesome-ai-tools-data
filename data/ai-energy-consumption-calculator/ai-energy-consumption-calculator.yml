@@ -1,0 +1,11 @@
+name: "AI Energy Consumption Calculator"
+description: "A web-based calculator for estimating AI energy consumption, helping organizations understand the environmental impact of AI workloads."
+source_url: "https://aienergycalculator.com/"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aienergycalculator.com.ico"
+markdown: "## Overview\r\n\r\nAI Energy Consumption Calculator is a web-based tool for estimating AI energy consumption.\r\n\r\n## Features\r\n\r\n- AI energy consumption estimation\r\n- Environmental impact assessment\r\n- AI workload analysis\r\n\r\n## Pricing\r\n\r\nPricing information not available.\n"
+updated_at: "2026-12-07 19:52"

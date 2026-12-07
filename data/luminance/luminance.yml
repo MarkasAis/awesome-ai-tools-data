@@ -1,0 +1,13 @@
+name: "Luminance"
+description: "Luminance is an enterprise contract intelligence platform that reads and reviews agreements to surface risk for legal teams and other business functions."
+source_url: "https://luminance.com/"
+featured: false
+category:
+  - "legal"
+  - "document-extraction"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/luminance.com.ico"
+markdown: "## Overview\n\nLuminance is an enterprise contract intelligence platform that reads and reviews agreements to surface risk for legal teams and other business functions.\n\n## Links\n\n- Website: <https://luminance.com/>\n\nListed under Legal & Contracts, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Otomatic AI"
+description: "Otomatic is a French-language platform for assembling a team of AI agents that produce text, images and video for WordPress sites."
+source_url: "https://otomatic.ai/"
+featured: false
+category:
+  - "content-generators"
+  - "blog-writing"
+  - "seo-writing"
+tags:
+  - "plugin"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/otomatic.ai.ico"
+markdown: "## Overview\n\nOtomatic is a French-language platform for assembling a team of AI agents that produce text, images and video for WordPress sites.\n\n## Links\n\n- Website: <https://otomatic.ai/>\n\nListed under Content Generators, Blog Writing, SEO Writing.\n"
+updated_at: "2026-12-07 19:52"

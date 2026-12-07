@@ -1,0 +1,12 @@
+name: "Liyagent"
+description: "Liyagent is a hosted or self-hosted agent platform where agents run as the requesting user, writes wait for human approval, budgets are enforced and every action goes to a hash-chained, signed audit log. Commercial."
+source_url: "https://liyagent.com/"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/liyagent.com.ico"
+markdown: "## Overview\r\n\r\nLiyagent is an agent platform with governance features, available hosted or self-hosted.\r\n\r\n## Features\r\n\r\n- Agents run as requesting user\r\n- Tool calls checked against agent and user permissions\r\n- Agent writes wait for human approval by default\r\n- Per-agent budgets\r\n- Hash-chained audit log\r\n- Ed25519-signed evidence bundles\r\n- Apache-2.0 CLI\r\n- Offline audit verifier\r\n\r\n## Deployment\r\n\r\nHosted or self-hosted\r\n\r\n## Pricing\r\n\r\nCommercial\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "AStudio"
+description: "iFlytek's workspace where AI plans and carries out tasks, delivering documents, spreadsheets, web pages and code, beyond simple chat."
+source_url: "https://agent.xfyun.cn/"
+featured: false
+category:
+  - "agent-builders"
+  - "autonomous-agents"
+  - "productivity-tools"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/agent.xfyun.cn.ico"
+markdown: "## Overview\n\niFlytek's workspace where AI plans and carries out tasks, delivering documents, spreadsheets, web pages and code, beyond simple chat.\n\n## Links\n\n- Website: <https://agent.xfyun.cn/>\n\nListed under Agent Builders & Frameworks, Autonomous Agents, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

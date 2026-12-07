@@ -1,0 +1,14 @@
+name: "abliteration.ai"
+description: "abliteration.ai is an LLM API for developers in high-risk industries, serving open-weight models without content restrictions or data retention, compatible with OpenAI SDKs."
+source_url: "https://abliteration.ai/"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "open-source-models"
+tags:
+  - "api"
+  - "privacy-focused"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/abliteration.ai.ico"
+markdown: "## Overview\n\nabliteration.ai is an LLM API for developers in high-risk industries, serving open-weight models without content restrictions or data retention, compatible with OpenAI SDKs.\n\n## Links\n\n- Website: <https://abliteration.ai/>\n\nListed under Model APIs & Hosting, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

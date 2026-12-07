@@ -1,0 +1,16 @@
+name: "GhostCut"
+description: "GhostCut by JollyToday removes burned-in subtitles from videos, then translates, dubs and re-subtitles them in over 100 languages, with an API for bulk work."
+source_url: "https://jollytoday.com/"
+featured: false
+category:
+  - "video-translation-dubbing"
+  - "image-translators"
+  - "video-editors"
+tags:
+  - "api"
+  - "multilingual"
+  - "free-trial"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/jollytoday.com.ico"
+markdown: "## Overview\n\nGhostCut by JollyToday removes burned-in subtitles from videos, then translates, dubs and re-subtitles them in over 100 languages, with an API for bulk work.\n\n## Links\n\n- Website: <https://jollytoday.com/>\n\nListed under Video Translation & Dubbing, Image Translators, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

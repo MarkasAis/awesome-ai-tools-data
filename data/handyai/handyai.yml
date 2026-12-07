@@ -1,0 +1,13 @@
+name: "HandyAI"
+description: "HandyAI offers free single-purpose utilities for LLM developers, such as counting tokens and estimating API costs for Claude, GPT and Gemini, running client-side with no sign-up."
+source_url: "https://handyai.tools/"
+featured: false
+category:
+  - "developer-tools"
+  - "prompt-tools"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/handyai.tools.ico"
+markdown: "## Overview\n\nHandyAI offers free single-purpose utilities for LLM developers, such as counting tokens and estimating API costs for Claude, GPT and Gemini, running client-side with no sign-up.\n\n## Links\n\n- Website: <https://handyai.tools/>\n\nListed under Developer Tools, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

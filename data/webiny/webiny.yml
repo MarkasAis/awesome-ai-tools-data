@@ -1,0 +1,15 @@
+name: "Webiny"
+description: "Webiny is a self-hosted, open-source headless CMS for enterprises, with multi-tenancy, customization and an AI-programmable setup that keeps the data under your control."
+source_url: "https://webiny.com/"
+featured: false
+category:
+  - "website-builders"
+  - "no-code-low-code"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/webiny.com.ico"
+markdown: "## Overview\n\nWebiny is a self-hosted, open-source headless CMS for enterprises, with multi-tenancy, customization and an AI-programmable setup that keeps the data under your control.\n\n## Links\n\n- Website: <https://webiny.com/>\n\nListed under AI Website Builders, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

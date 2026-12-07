@@ -1,0 +1,12 @@
+name: "Martini"
+description: "Martini is a shared workspace for making AI video, where human professionals and AI agents work on generating, directing, cutting and delivering projects."
+source_url: "https://martini.film/"
+featured: false
+category:
+  - "video-generators"
+  - "video-editors"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/martini.film.ico"
+markdown: "## Overview\n\nMartini is a shared workspace for making AI video, where human professionals and AI agents work on generating, directing, cutting and delivering projects.\n\n## Links\n\n- Website: <https://martini.film/>\n\nListed under AI Video Generators, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

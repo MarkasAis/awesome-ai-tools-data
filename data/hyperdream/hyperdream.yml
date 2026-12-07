@@ -1,0 +1,14 @@
+name: "Hyperdream"
+description: "Hyperdream is a film studio built on AI, with scripts, cast, storyboards, shots and edits in one project so characters match from shot to shot. Free to start."
+source_url: "https://hyperdream.co/"
+featured: false
+category:
+  - "video-generators"
+  - "script-writing"
+  - "video-editors"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/hyperdream.co.ico"
+markdown: "## Overview\n\nHyperdream is a film studio built on AI, with scripts, cast, storyboards, shots and edits in one project so characters match from shot to shot. Free to start.\n\n## Links\n\n- Website: <https://hyperdream.co/>\n\nListed under AI Video Generators, Script Writing, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

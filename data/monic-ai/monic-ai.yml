@@ -1,0 +1,13 @@
+name: "Monic.ai"
+description: "Monic.ai takes a student's notes or readings and produces flashcards, quizzes, summaries and mock exams so revision goes faster."
+source_url: "https://monic.ai/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+  - "summarizers"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/monic.ai.ico"
+markdown: "## Overview\n\nMonic.ai takes a student's notes or readings and produces flashcards, quizzes, summaries and mock exams so revision goes faster.\n\n## Links\n\n- Website: <https://monic.ai/>\n\nListed under Quizzes & Flashcards, Learning Assistants, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

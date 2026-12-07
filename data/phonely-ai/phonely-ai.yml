@@ -1,0 +1,13 @@
+name: "Phonely AI"
+description: "Phonely supplies voice agents that pick up every incoming call, schedule appointments and handle support questions for businesses, day and night."
+source_url: "https://phonely.ai/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+  - "calendar-scheduling"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/phonely.ai.ico"
+markdown: "## Overview\n\nPhonely supplies voice agents that pick up every incoming call, schedule appointments and handle support questions for businesses, day and night.\n\n## Links\n\n- Website: <https://phonely.ai/>\n\nListed under Voice Assistants & Voice Agents, Customer Support, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

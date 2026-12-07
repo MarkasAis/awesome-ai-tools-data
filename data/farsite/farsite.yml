@@ -1,0 +1,13 @@
+name: "FARSITE"
+description: "FARSITE is compliance software for US government contractors that assesses FAR and DFARS clauses in contracts and shares requirements across the organization."
+source_url: "https://far.site/"
+featured: false
+category:
+  - "legal"
+  - "document-assistants"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/far.site.ico"
+markdown: "## Overview\n\nFARSITE is compliance software for US government contractors that assesses FAR and DFARS clauses in contracts and shares requirements across the organization.\n\n## Links\n\n- Website: <https://far.site/>\n\nListed under Legal & Contracts, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

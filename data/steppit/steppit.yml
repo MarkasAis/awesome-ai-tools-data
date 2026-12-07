@@ -1,0 +1,12 @@
+name: "Steppit"
+description: "Steppit helps teachers plan, film and run online courses step by step with AI help, and lets them enroll students or sell seats in classes."
+source_url: "https://steppit.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/steppit.com.ico"
+markdown: "## Overview\n\nSteppit helps teachers plan, film and run online courses step by step with AI help, and lets them enroll students or sell seats in classes.\n\n## Links\n\n- Website: <https://steppit.com/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

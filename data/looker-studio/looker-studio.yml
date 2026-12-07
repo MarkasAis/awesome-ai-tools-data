@@ -1,0 +1,12 @@
+name: "Looker Studio"
+description: "Looker Studio is Google's tool for building interactive dashboards and reports from your data, with Gemini AI integration to help interpret it."
+source_url: "https://lookerstudio.google.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "charts-infographics"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/lookerstudio.google.com.ico"
+markdown: "## Overview\n\nLooker Studio is Google's tool for building interactive dashboards and reports from your data, with Gemini AI integration to help interpret it.\n\n## Links\n\n- Website: <https://lookerstudio.google.com/>\n\nListed under Data Analysis & BI, Charts & Infographics.\n"
+updated_at: "2026-12-07 19:52"

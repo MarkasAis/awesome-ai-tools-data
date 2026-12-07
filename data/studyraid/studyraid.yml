@@ -1,0 +1,13 @@
+name: "StudyRaid"
+description: "StudyRaid writes AI courses on many subjects, each including lessons, quizzes and exams, so people can learn at their own speed."
+source_url: "https://studyraid.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+  - "quizzes-flashcards"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/studyraid.com.ico"
+markdown: "## Overview\n\nStudyRaid writes AI courses on many subjects, each including lessons, quizzes and exams, so people can learn at their own speed.\n\n## Links\n\n- Website: <https://studyraid.com/>\n\nListed under Courses & Tutorials, Learning Assistants, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

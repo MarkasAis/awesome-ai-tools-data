@@ -1,0 +1,12 @@
+name: "VerifyWise"
+description: "An AI governance tool focused on verification and trust, part of the Agent/AI Governance Frameworks subsection."
+source_url: "https://github.com/verifywise-ai/verifywise"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nVerifyWise is an AI governance tool included in the Agent/AI Governance Frameworks subsection.\r\n\r\n## License\r\n\r\nOpen source\r\n\r\n## Repository\r\n\r\nhttps://github.com/verifywise-ai/verifywise\n"
+updated_at: "2026-12-07 19:52"

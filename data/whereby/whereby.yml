@@ -1,0 +1,13 @@
+name: "Whereby"
+description: "Browser video meeting service for instant calls, with an API and SDK for embedding customizable video into your own product."
+source_url: "https://whereby.com/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "team-collaboration"
+tags:
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/whereby.com.ico"
+markdown: "## Overview\n\nBrowser video meeting service for instant calls, with an API and SDK for embedding customizable video into your own product.\n\n## Links\n\n- Website: <https://whereby.com/>\n\nListed under Meeting Assistants, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

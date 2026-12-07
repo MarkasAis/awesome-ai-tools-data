@@ -1,0 +1,14 @@
+name: "LiveClaude"
+description: "LiveClaude is an open-source background supervisor with a desktop app and embedded terminal that revives Remote Control sessions of Claude Code and My Machines sessions of Cursor after a crash or reboot."
+source_url: "https://github.com/LeandroCannizzaro/LiveClaude"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLiveClaude is an open-source background supervisor with a desktop app and embedded terminal that revives Remote Control sessions of Claude Code and My Machines sessions of Cursor after a crash or reboot.\n\n## Links\n\n- Repository: <https://github.com/LeandroCannizzaro/LiveClaude>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

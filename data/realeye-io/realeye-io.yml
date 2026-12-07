@@ -1,0 +1,12 @@
+name: "RealEye.io"
+description: "Researchers set up studies and track where remote participants look using only a webcam, then analyze the eye-tracking results in the browser."
+source_url: "https://realeye.io/"
+featured: false
+category:
+  - "research-tools"
+  - "image-recognition"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/realeye.io.ico"
+markdown: "## Overview\n\nResearchers set up studies and track where remote participants look using only a webcam, then analyze the eye-tracking results in the browser.\n\n## Links\n\n- Website: <https://realeye.io/>\n\nListed under Research Tools, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

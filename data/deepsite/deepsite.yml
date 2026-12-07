@@ -1,0 +1,14 @@
+name: "DeepSite"
+description: "DeepSite builds websites and web apps from plain-language instructions using DeepSeek V3, with live previews and fast deployment."
+source_url: "https://deepsite.site/"
+featured: false
+category:
+  - "website-builders"
+  - "no-code-low-code"
+  - "code-assistants"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/deepsite.site.ico"
+markdown: "## Overview\n\nDeepSite builds websites and web apps from plain-language instructions using DeepSeek V3, with live previews and fast deployment.\n\n## Links\n\n- Website: <https://deepsite.site/>\n\nListed under AI Website Builders, No-Code & Low-Code, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

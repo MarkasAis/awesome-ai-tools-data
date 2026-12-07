@@ -1,0 +1,12 @@
+name: "npmscan"
+description: "npmscan is a read-only MCP server and set of agent skills that report malware, known vulnerabilities, maintainer takeovers and install scripts for npm packages, with a PASS, WARN or FAIL verdict."
+source_url: "https://github.com/salemalem/npmscan-mcp-plugin"
+featured: false
+category:
+  - "ai-security"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nnpmscan is a read-only MCP server and agent skills that reports security issues for npm packages an AI agent is about to install.\r\n\r\n## Features\r\n\r\n- Read-only MCP server and agent skills\r\n- Reports confirmed malware\r\n- Reports known vulnerabilities\r\n- Reports maintainer takeovers\r\n- Reports install scripts for npm packages\r\n- PASS/WARN/FAIL verdict on dependency changes\r\n- Does not block installs itself\r\n\r\n## Pricing\r\n\r\nOpen source. Repository: https://github.com/salemalem/npmscan-mcp-plugin\n"
+updated_at: "2026-12-07 19:52"

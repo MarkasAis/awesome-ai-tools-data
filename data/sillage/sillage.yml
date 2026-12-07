@@ -1,0 +1,15 @@
+name: "Sillage"
+description: "Sillage gathers Claude Code, Codex, OpenCode and other coding agents into one workspace, available as a desktop app or a self-hosted, mobile-friendly web interface with searchable sessions."
+source_url: "https://github.com/MarlBurroW/sillage"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSillage gathers Claude Code, Codex, OpenCode and other coding agents into one workspace, available as a desktop app or a self-hosted, mobile-friendly web interface with searchable sessions.\n\n## Links\n\n- Repository: <https://github.com/MarlBurroW/sillage>\n\nLicense: MIT.\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

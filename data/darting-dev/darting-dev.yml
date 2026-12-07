@@ -1,0 +1,12 @@
+name: "darting.dev"
+description: "Darting is a cloud workspace where teams run autonomous coding agents inside isolated sandboxes, combining chat, pull requests, CI and deploy steps that proceed after approval."
+source_url: "https://darting.dev/"
+featured: false
+category:
+  - "code-assistants"
+  - "team-collaboration"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/darting.dev.ico"
+markdown: "## Overview\n\nDarting is a cloud workspace where teams run autonomous coding agents inside isolated sandboxes, combining chat, pull requests, CI and deploy steps that proceed after approval.\n\n## Links\n\n- Website: <https://darting.dev/>\n\nListed under Code Assistants, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

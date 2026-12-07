@@ -1,0 +1,13 @@
+name: "Trace"
+description: "Trace is an orchestration layer that sends work to either team members or AI agents, with people staying in charge of the outcome."
+source_url: "https://trace.so/"
+featured: false
+category:
+  - "workflow-automation"
+  - "agent-builders"
+  - "project-management"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/trace.so.ico"
+markdown: "## Overview\n\nTrace is an orchestration layer that sends work to either team members or AI agents, with people staying in charge of the outcome.\n\n## Links\n\n- Website: <https://trace.so/>\n\nListed under Workflow Automation, Agent Builders & Frameworks, Project Management.\n"
+updated_at: "2026-12-07 19:52"

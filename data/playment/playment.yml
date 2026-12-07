@@ -1,0 +1,13 @@
+name: "Playment"
+description: "Playment is a fully managed labeling service that prepares annotated image data for building and testing computer vision models. It is now part of TELUS."
+source_url: "https://www.telusinternational.com/solutions/ai-data-solutions?INTCMP=ti_playment"
+featured: false
+category:
+  - "ml-platforms"
+  - "image-recognition"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/telusinternational.com.ico"
+markdown: "## Overview\n\nPlayment is a fully managed labeling service that prepares annotated image data for building and testing computer vision models. It is now part of TELUS.\n\n## Links\n\n- Website: <https://www.telusinternational.com/solutions/ai-data-solutions?INTCMP=ti_playment>\n\nListed under ML Platforms & Training, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Composum AI"
+description: "Composum AI is a plugin for Adobe Experience Manager and the Composum Pages CMS that helps editors write, revise, translate and analyze content."
+source_url: "https://github.com/ist-dresden/composum-AI"
+featured: false
+category:
+  - "writing-assistants"
+  - "translation"
+  - "content-generators"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nComposum AI is a plugin for Adobe Experience Manager and the Composum Pages CMS that helps editors write, revise, translate and analyze content.\n\n## Links\n\n- Repository: <https://github.com/ist-dresden/composum-AI>\n\nLicense: MIT.\n\nListed under Writing Assistants, Translation, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

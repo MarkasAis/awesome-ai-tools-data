@@ -1,0 +1,14 @@
+name: "PaperRed"
+description: "PaperRed is a Chinese academic platform offering free plagiarism and AIGC checks, AI thesis drafting and a rewriting tool that lowers similarity scores."
+source_url: "https://paperred.com/"
+featured: false
+category:
+  - "plagiarism-checkers"
+  - "academic-writing"
+  - "ai-detectors"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/paperred.com.ico"
+markdown: "## Overview\n\nPaperRed is a Chinese academic platform offering free plagiarism and AIGC checks, AI thesis drafting and a rewriting tool that lowers similarity scores.\n\n## Links\n\n- Website: <https://paperred.com/>\n\nListed under Plagiarism Checkers, Essay & Academic Writing, AI Content Detectors.\n"
+updated_at: "2026-12-07 19:52"

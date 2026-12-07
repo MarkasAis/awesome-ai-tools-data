@@ -1,0 +1,14 @@
+name: "NeuralWriter"
+description: "NeuralWriter is a free paraphrasing tool with eight writing styles and several plain-language standards, working in 30 languages without sign-up."
+source_url: "https://neuralwriter.com/"
+featured: false
+category:
+  - "rewriting-paraphrasing"
+  - "writing-assistants"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/neuralwriter.com.ico"
+markdown: "## Overview\n\nNeuralWriter is a free paraphrasing tool with eight writing styles and several plain-language standards, working in 30 languages without sign-up.\n\n## Links\n\n- Website: <https://neuralwriter.com/>\n\nListed under Rewriting & Paraphrasing, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

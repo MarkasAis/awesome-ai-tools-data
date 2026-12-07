@@ -1,0 +1,14 @@
+name: "Eclipse Che"
+description: "Developer workspace server and cloud IDE that provides multi-user, container-based workspaces for teams. Supports Kubernetes-native workspaces and custom machine images."
+source_url: "https://eclipse.dev/che"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/eclipse.dev.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://www.eclipse.org/che>\r\n- Repository: <https://github.com/eclipse/che>\r\n\r\nLicense: EPL-2.0.\n"
+updated_at: "2026-12-07 19:52"

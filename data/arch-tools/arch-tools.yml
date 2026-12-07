@@ -1,0 +1,13 @@
+name: "Arch Tools"
+description: "Arch Tools bundles dozens of agent tools such as web search, scraping, OCR and generation behind one API key, usable with LangChain and MCP and paid per call."
+source_url: "https://archtools.dev/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/archtools.dev.ico"
+markdown: "## Overview\n\nArch Tools bundles dozens of agent tools such as web search, scraping, OCR and generation behind one API key, usable with LangChain and MCP and paid per call.\n\n## Links\n\n- Website: <https://archtools.dev/>\n\nListed under Agent Infrastructure, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

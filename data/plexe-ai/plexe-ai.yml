@@ -1,0 +1,15 @@
+name: "Plexe AI"
+description: "Plexe is an enterprise AI platform with a team that deploys it, placing models and agents in your product inside your own cloud. It builds ML models from plain-English requests."
+source_url: "https://plexe.ai/"
+featured: false
+category:
+  - "ml-platforms"
+  - "agent-builders"
+  - "no-code-low-code"
+tags:
+  - "enterprise"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/plexe.ai.ico"
+markdown: "## Overview\n\nPlexe is an enterprise AI platform with a team that deploys it, placing models and agents in your product inside your own cloud. It builds ML models from plain-English requests.\n\n## Links\n\n- Website: <https://plexe.ai/>\n\nListed under ML Platforms & Training, Agent Builders & Frameworks, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

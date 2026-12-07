@@ -1,0 +1,13 @@
+name: "cto.new"
+description: "cto.new is a no-cost AI coding agent that lets developers use Google, Anthropic and OpenAI models and plugs into their development tools."
+source_url: "https://cto.new/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/cto.new.ico"
+markdown: "## Overview\n\ncto.new is a no-cost AI coding agent that lets developers use Google, Anthropic and OpenAI models and plugs into their development tools.\n\n## Links\n\n- Website: <https://cto.new/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

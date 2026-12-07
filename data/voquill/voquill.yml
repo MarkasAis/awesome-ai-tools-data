@@ -1,0 +1,13 @@
+name: "Voquill"
+description: "Voquill Lab is an agentic system for medical labs, covering OCR-based accessioning, hands-free grossing and dictated sign-out, with interfaces that assemble themselves."
+source_url: "https://voquill.com/"
+featured: false
+category:
+  - "health-medicine"
+  - "speech-to-text"
+  - "ocr"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/voquill.com.ico"
+markdown: "## Overview\n\nVoquill Lab is an agentic system for medical labs, covering OCR-based accessioning, hands-free grossing and dictated sign-out, with interfaces that assemble themselves.\n\n## Links\n\n- Website: <https://voquill.com/>\n\nListed under Health & Medicine, Speech to Text, OCR.\n"
+updated_at: "2026-12-07 19:52"

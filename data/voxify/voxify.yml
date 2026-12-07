@@ -1,0 +1,13 @@
+name: "Voxify"
+description: "Voxify converts text to speech with over 450 voices in 120-plus languages, letting you adjust pitch, speed and emotion for narration and audio content."
+source_url: "https://voxify.ai/"
+featured: false
+category:
+  - "text-to-speech"
+  - "podcast-tools"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/voxify.ai.ico"
+markdown: "## Overview\n\nVoxify converts text to speech with over 450 voices in 120-plus languages, letting you adjust pitch, speed and emotion for narration and audio content.\n\n## Links\n\n- Website: <https://voxify.ai/>\n\nListed under Text to Speech, Podcast Tools.\n"
+updated_at: "2026-12-07 19:52"

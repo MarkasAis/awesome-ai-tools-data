@@ -1,0 +1,12 @@
+name: "Digits"
+description: "Digits is accounting software built around AI, offering round-the-clock automated bookkeeping, live financial statements, invoicing and bill payment."
+source_url: "https://digits.com/"
+featured: false
+category:
+  - "accounting"
+tags:
+  - "free-trial"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/digits.com.ico"
+markdown: "## Overview\n\nDigits is accounting software built around AI, offering round-the-clock automated bookkeeping, live financial statements, invoicing and bill payment.\n\n## Links\n\n- Website: <https://digits.com/>\n\nListed under Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

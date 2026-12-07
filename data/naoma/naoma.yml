@@ -1,0 +1,13 @@
+name: "Naoma"
+description: "AI sales agent that gives website visitors a live personalized product demo in over 80 languages, qualifying leads around the clock."
+source_url: "https://naoma.ai/"
+featured: false
+category:
+  - "sales-assistants"
+  - "lead-generation"
+tags:
+  - "multilingual"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/naoma.ai.ico"
+markdown: "## Overview\n\nAI sales agent that gives website visitors a live personalized product demo in over 80 languages, qualifying leads around the clock.\n\n## Links\n\n- Website: <https://naoma.ai/>\n\nListed under Sales Assistants, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

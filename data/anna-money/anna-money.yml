@@ -1,0 +1,13 @@
+name: "ANNA Money"
+description: "ANNA is a UK business account that handles bookkeeping and files tax returns with HMRC automatically, for sole traders, startups and limited companies."
+source_url: "https://anna.money/"
+featured: false
+category:
+  - "accounting"
+  - "tax"
+tags:
+  - "mobile-app"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/anna.money.ico"
+markdown: "## Overview\n\nANNA is a UK business account that handles bookkeeping and files tax returns with HMRC automatically, for sole traders, startups and limited companies.\n\n## Links\n\n- Website: <https://anna.money/>\n\nListed under Accounting & Bookkeeping, Tax.\n"
+updated_at: "2026-12-07 19:52"

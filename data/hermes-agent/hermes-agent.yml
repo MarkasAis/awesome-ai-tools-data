@@ -1,0 +1,13 @@
+name: "Hermes Agent"
+description: "Personal agent with memory, skills, tools, scheduled jobs, and"
+source_url: "https://github.com/NousResearch/hermes-agent"
+featured: false
+category:
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nHermes Agent is a personal AI agent with memory, skills, tools, scheduled jobs, and messaging channels for autonomous task execution.\r\n\r\n## Features\r\n\r\n- Agent memory and context retention\r\n- Skills system\r\n- Tool integration\r\n- Scheduled job execution\r\n- Messaging channels\r\n\r\n## Deployment\r\n\r\n- Self-hosted\r\n- Desktop application available\r\n\r\n## License\r\n\r\nMIT License\n"
+updated_at: "2026-12-07 19:52"

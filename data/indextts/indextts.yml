@@ -1,0 +1,13 @@
+name: "IndexTTS"
+description: "IndexTTS is a text-to-speech system that clones a voice from one sample, without extra training, giving control over how the output sounds and generating speech efficiently."
+source_url: "https://github.com/index-tts/index-tts"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-cloning"
+tags:
+  - "open-source"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nIndexTTS is a text-to-speech system that clones a voice from one sample, without extra training, giving control over how the output sounds and generating speech efficiently.\n\n## Links\n\n- Repository: <https://github.com/index-tts/index-tts>\n\nListed under Text to Speech, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

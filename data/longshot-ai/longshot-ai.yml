@@ -1,0 +1,12 @@
+name: "LongShot AI"
+description: "A long-form SEO content writer with fact-checking that served roughly 200,000 users. Its homepage says it was discontinued in mid 2025."
+source_url: "https://longshot.ai/"
+featured: false
+category:
+  - "seo-writing"
+  - "content-generators"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/longshot.ai.ico"
+markdown: "## Overview\n\nA long-form SEO content writer with fact-checking that served roughly 200,000 users. Its homepage says it was discontinued in mid 2025.\n\n## Links\n\n- Website: <https://longshot.ai/>\n\nListed under SEO Writing, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

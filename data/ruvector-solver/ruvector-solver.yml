@@ -1,0 +1,11 @@
+name: "ruvector-solver"
+description: "ruvector-solver is a library of sublinear-time solvers for large math problems such as PageRank, graph Laplacians and AI attention, using 8 algorithms, with WASM and NAPI bindings."
+source_url: "https://crates.io/crates/ruvector-solver"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nSolves problems faster as data grows, powering real-time self-learning.\r\n\r\n## Algorithms\r\n\r\n| Algorithm | Complexity | Best For |\r\n|-|-|-|\r\n| Neumann Series | O(k · nnz) | Diagonally dominant |\r\n| Conjugate Gradient | O(√κ · log(1/ε) · nnz) | SPD systems |\r\n| Forward Push | O(1/ε) | Single-source PageRank |\r\n| Backward Push | O(1/ε) | Reverse relevance |\r\n| Hybrid Random Walk | O(√n/ε) | Pairwise relevance |\r\n| TRUE | O(log n) amortized | Laplacian systems |\r\n| BMSSP | O(nnz · log n) | Multigrid solve |\r\n| Auto Router | Automatic | Optimal selection |\r\n\r\nKey optimizations: AVX2 SIMD, fused residuals, bounds-check elimination.\r\n\r\n## Installation\r\n\r\n```sh\r\ncargo add ruvector-solver --features all-algorithms\r\n```\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

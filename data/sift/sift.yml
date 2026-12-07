@@ -1,0 +1,13 @@
+name: "Sift"
+description: "Sift stops payment fraud, account takeovers and fake signups in real time, using AI agents and shared global data so brands can approve more trustworthy customers."
+source_url: "https://sift.com/"
+featured: false
+category:
+  - "ai-security"
+  - "ecommerce"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/sift.com.ico"
+markdown: "## Overview\n\nSift stops payment fraud, account takeovers and fake signups in real time, using AI agents and shared global data so brands can approve more trustworthy customers.\n\n## Links\n\n- Website: <https://sift.com/>\n\nListed under AI Security, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

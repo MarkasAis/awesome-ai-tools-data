@@ -1,0 +1,14 @@
+name: "Roll"
+description: "Roll lets you record professional-looking videos and remote calls from a phone, then add effects, edit and publish with AI help in minutes."
+source_url: "https://roll.ai/"
+featured: false
+category:
+  - "video-editors"
+  - "screen-recording"
+  - "podcast-tools"
+tags:
+  - "mobile-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/roll.ai.ico"
+markdown: "## Overview\n\nRoll lets you record professional-looking videos and remote calls from a phone, then add effects, edit and publish with AI help in minutes.\n\n## Links\n\n- Website: <https://roll.ai/>\n\nListed under AI Video Editors, Screen & Video Recording, Podcast Tools.\n"
+updated_at: "2026-12-07 19:52"

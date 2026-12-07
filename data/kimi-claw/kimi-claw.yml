@@ -1,0 +1,12 @@
+name: "Kimi Claw"
+description: "Kimi Claw hosts OpenClaw, an assistant with its own personality and memory, in the cloud after one click. It stays up around the clock and needs no setup."
+source_url: "https://www.kimi.com/bot"
+featured: false
+category:
+  - "personal-assistants"
+  - "autonomous-agents"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/kimi.com.ico"
+markdown: "## Overview\n\nKimi Claw hosts OpenClaw, an assistant with its own personality and memory, in the cloud after one click. It stays up around the clock and needs no setup.\n\n## Links\n\n- Website: <https://www.kimi.com/bot>\n\nListed under Personal Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

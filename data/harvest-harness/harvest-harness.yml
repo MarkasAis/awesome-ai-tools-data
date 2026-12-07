@@ -1,0 +1,14 @@
+name: "Harvest Harness"
+description: "Harvest Harness is a method for Claude Code that converts finished sessions into reusable skills, shipped with four free skills and installed by a one-line curl command under the MIT license."
+source_url: "https://harvest-harness.vercel.app/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/harvest-harness.vercel.app.ico"
+markdown: "## Overview\n\nHarvest Harness is a method for Claude Code that converts finished sessions into reusable skills, shipped with four free skills and installed by a one-line curl command under the MIT license.\n\n## Links\n\n- Website: <https://harvest-harness.vercel.app/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

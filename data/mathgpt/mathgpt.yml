@@ -1,0 +1,12 @@
+name: "MathGPT"
+description: "MathGPT is an AI solver that handles statistics, calculus, geometry and algebra questions, accepting a typed problem or a photo and showing worked answers."
+source_url: "https://math-gpt.org/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/math-gpt.org.ico"
+markdown: "## Overview\n\nMathGPT is an AI solver that handles statistics, calculus, geometry and algebra questions, accepting a typed problem or a photo and showing worked answers.\n\n## Links\n\n- Website: <https://math-gpt.org/>\n\nListed under Homework Help, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

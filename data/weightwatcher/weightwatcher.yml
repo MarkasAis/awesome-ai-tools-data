@@ -1,0 +1,12 @@
+name: "WeightWatcher"
+description: "A Python library for analyzing deep neural network weights without training data, providing insights into model quality and generalization."
+source_url: "https://github.com/CalculatedContent/WeightWatcher"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nWeightWatcher is a Python library for analyzing deep neural network weights without training data.\r\n\r\n## Features\r\n\r\n- Weight analysis\r\n- Model quality insights\r\n- Generalization assessment\r\n- No training data required\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

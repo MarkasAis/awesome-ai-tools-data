@@ -1,0 +1,12 @@
+name: "Mediktor"
+description: "Mediktor is a clinically validated AI assistant that assesses patient symptoms and triages them to the right level of care for healthcare providers and insurers."
+source_url: "https://mediktor.com/"
+featured: false
+category:
+  - "health-medicine"
+tags:
+  - "enterprise"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/mediktor.com.ico"
+markdown: "## Overview\n\nMediktor is a clinically validated AI assistant that assesses patient symptoms and triages them to the right level of care for healthcare providers and insurers.\n\n## Links\n\n- Website: <https://mediktor.com/>\n\nListed under Health & Medicine.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Rizzle"
+description: "Rizzle converts text, podcasts and long written content into finished videos, aimed at fast video production."
+source_url: "https://rizzle.com/"
+featured: false
+category:
+  - "text-to-video"
+  - "video-generators"
+  - "short-clips"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/rizzle.com.ico"
+markdown: "## Overview\n\nRizzle converts text, podcasts and long written content into finished videos, aimed at fast video production.\n\n## Links\n\n- Website: <https://rizzle.com/>\n\nListed under Text to Video, AI Video Generators, Short Clips & Repurposing.\n"
+updated_at: "2026-12-07 19:52"

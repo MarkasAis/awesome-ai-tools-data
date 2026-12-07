@@ -1,0 +1,12 @@
+name: "Promptstacks"
+description: "Promptstacks is a prompt engineering community that sends out a newsletter every two weeks, filled with practical tools, ideas and workflows for getting more from AI."
+source_url: "https://www.promptstacks.com/"
+featured: false
+category:
+  - "newsletters"
+  - "prompt-tools"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/promptstacks.com.ico"
+markdown: "## Overview\n\nPromptstacks is a prompt engineering community that sends out a newsletter every two weeks, filled with practical tools, ideas and workflows for getting more from AI.\n\n## Links\n\n- Website: <https://www.promptstacks.com/>\n\nListed under Newsletter Tools, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

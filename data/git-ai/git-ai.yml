@@ -1,0 +1,14 @@
+name: "Git AI"
+description: "Git AI is a Git extension that tracks which lines in a repository were written by AI, along with the prompts behind each one."
+source_url: "https://github.com/git-ai-project/git-ai"
+featured: false
+category:
+  - "developer-tools"
+  - "code-review"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGit AI is a Git extension that tracks which lines in a repository were written by AI, along with the prompts behind each one.\n\n## Links\n\n- Repository: <https://github.com/git-ai-project/git-ai>\n\nLicense: Apache-2.0.\n\nListed under Developer Tools, Code Review.\n"
+updated_at: "2026-12-07 19:52"

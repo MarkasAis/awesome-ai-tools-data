@@ -1,0 +1,14 @@
+name: "IBM watsonx.ai"
+description: "IBM watsonx.ai lets teams create, deploy and grow predictive and generative AI apps in hybrid setups, with conversation, language and speech capabilities."
+source_url: "https://www.ibm.com/products/watsonx-ai"
+featured: false
+category:
+  - "ml-platforms"
+  - "model-apis-hosting"
+tags:
+  - "enterprise"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ibm.com.ico"
+markdown: "## Overview\n\nIBM watsonx.ai lets teams create, deploy and grow predictive and generative AI apps in hybrid setups, with conversation, language and speech capabilities.\n\n## Links\n\n- Website: <https://www.ibm.com/products/watsonx-ai>\n\nListed under ML Platforms & Training, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

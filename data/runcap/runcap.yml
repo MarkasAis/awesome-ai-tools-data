@@ -1,0 +1,16 @@
+name: "Runcap"
+description: "Runcap is a local command-line layer for governing AI coding agents: it estimates and caps spending, restricts task scope, and demands a CI replay before a generated pull request may be merged."
+source_url: "https://github.com/kirder24-code/ai-agent-manager"
+featured: false
+category:
+  - "developer-tools"
+  - "ai-governance"
+tags:
+  - "open-source"
+  - "cli"
+  - "local"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nRuncap is a local command-line layer for governing AI coding agents: it estimates and caps spending, restricts task scope, and demands a CI replay before a generated pull request may be merged.\n\n## Links\n\n- Repository: <https://github.com/kirder24-code/ai-agent-manager>\n\nLicense: MIT.\n\nListed under Developer Tools, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

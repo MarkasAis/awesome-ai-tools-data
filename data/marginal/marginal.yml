@@ -1,0 +1,13 @@
+name: "MARGINAL"
+description: "Local-first runtime governor for AI coding agents that starts in Shadow Mode, records evidence for proven no-progress repetition, and enables narrow Codex tool enforcement only after repository-local evidence; Claude Code and OpenCode integrations are observe-only."
+source_url: "https://github.com/SignalLayerLabs/Marginal"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nMARGINAL is a local-first runtime governor for AI coding agents.\r\n\r\n## Features\r\n\r\n- Shadow Mode\r\n- Evidence recording for no-progress repetition\r\n- Narrow Codex tool enforcement\r\n- Claude Code and OpenCode integrations (observe-only)\r\n\r\n## Deployment\r\n\r\nLocal-first (self-hosted)\r\n\r\n## License\r\n\r\nNot specified\n"
+updated_at: "2026-12-07 19:52"

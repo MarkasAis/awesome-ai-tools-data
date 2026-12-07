@@ -1,0 +1,13 @@
+name: "SendFame"
+description: "SendFame turns photos into AI videos, applies viral effects, generates images and makes custom songs, including personalized celebrity-style video messages."
+source_url: "https://sendfame.com/"
+featured: false
+category:
+  - "fun-tools"
+  - "video-generators"
+  - "music-generators"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/sendfame.com.ico"
+markdown: "## Overview\n\nSendFame turns photos into AI videos, applies viral effects, generates images and makes custom songs, including personalized celebrity-style video messages.\n\n## Links\n\n- Website: <https://sendfame.com/>\n\nListed under Fun Tools, AI Video Generators, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

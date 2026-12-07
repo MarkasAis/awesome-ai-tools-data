@@ -1,0 +1,13 @@
+name: "10Web"
+description: "10Web builds websites, online shops and web apps from an idea, your files or a link, then hosts them. It is free to start."
+source_url: "https://10web.io/"
+featured: false
+category:
+  - "website-builders"
+  - "app-builders"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/10web.io.ico"
+markdown: "## Overview\n\n10Web builds websites, online shops and web apps from an idea, your files or a link, then hosts them. It is free to start.\n\n## Links\n\n- Website: <https://10web.io/>\n\nListed under AI Website Builders, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

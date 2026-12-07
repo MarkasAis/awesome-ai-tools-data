@@ -1,0 +1,12 @@
+name: "Carrick"
+description: "Carrick indexes TypeScript code across services and repositories, letting AI coding agents look up what already exists by intent and see each route, type and consumer prior to writing anything new."
+source_url: "https://carrick.tools/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-infrastructure"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/carrick.tools.ico"
+markdown: "## Overview\n\nCarrick indexes TypeScript code across services and repositories, letting AI coding agents look up what already exists by intent and see each route, type and consumer prior to writing anything new.\n\n## Links\n\n- Website: <https://carrick.tools/>\n\nListed under Developer Tools, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

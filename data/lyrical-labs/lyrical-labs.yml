@@ -1,0 +1,13 @@
+name: "Lyrical Labs"
+description: "Lyrical Labs writes lyrics from an idea with AI and turns them into full songs with singing voices. Free to begin, with no card."
+source_url: "https://lyricallabs.io/"
+featured: false
+category:
+  - "poetry-lyrics"
+  - "music-generators"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/lyricallabs.io.ico"
+markdown: "## Overview\n\nLyrical Labs writes lyrics from an idea with AI and turns them into full songs with singing voices. Free to begin, with no card.\n\n## Links\n\n- Website: <https://lyricallabs.io/>\n\nListed under Poetry & Lyrics, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "ColorMagic"
+description: "ColorMagic creates color palettes from a word, mood, brand name, hex code or image, so designers can start from matching colors."
+source_url: "https://colormagic.app/"
+featured: false
+category:
+  - "graphic-design"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/colormagic.app.ico"
+markdown: "## Overview\n\nColorMagic creates color palettes from a word, mood, brand name, hex code or image, so designers can start from matching colors.\n\n## Links\n\n- Website: <https://colormagic.app/>\n\nListed under Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

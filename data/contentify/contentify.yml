@@ -1,0 +1,13 @@
+name: "Contentify"
+description: "Contentify offers AI marketing agents that adapt content to your brand and publish tailored posts on the main platforms, and can also write articles from YouTube videos."
+source_url: "https://contentify.app/"
+featured: false
+category:
+  - "content-generators"
+  - "youtube-tools"
+  - "blog-writing"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/contentify.app.ico"
+markdown: "## Overview\n\nContentify offers AI marketing agents that adapt content to your brand and publish tailored posts on the main platforms, and can also write articles from YouTube videos.\n\n## Links\n\n- Website: <https://contentify.app/>\n\nListed under Content Generators, YouTube Tools, Blog Writing.\n"
+updated_at: "2026-12-07 19:52"

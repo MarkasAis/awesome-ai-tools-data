@@ -1,0 +1,14 @@
+name: "Slashspace"
+description: "Slashspace is a desktop canvas where you split any AI chat into branches, working with local models, Gemini, Claude or ChatGPT using your own keys or plan; it was known earlier as RabbitHoles AI."
+source_url: "https://slashspace.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "research-tools"
+tags:
+  - "desktop-app"
+  - "local"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/slashspace.ai.ico"
+markdown: "## Overview\n\nSlashspace is a desktop canvas where you split any AI chat into branches, working with local models, Gemini, Claude or ChatGPT using your own keys or plan; it was known earlier as RabbitHoles AI.\n\n## Links\n\n- Website: <https://slashspace.ai/>\n\nListed under AI Chatbots, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

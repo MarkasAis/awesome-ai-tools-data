@@ -1,0 +1,13 @@
+name: "ChatUML"
+description: "ChatUML is a desktop-only assistant for drawing UML diagrams and working through system design interactively."
+source_url: "https://chatuml.com/"
+featured: false
+category:
+  - "diagrams-flowcharts"
+  - "code-assistants"
+tags:
+  - "desktop-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/chatuml.com.ico"
+markdown: "## Overview\n\nChatUML is a desktop-only assistant for drawing UML diagrams and working through system design interactively.\n\n## Links\n\n- Website: <https://chatuml.com/>\n\nListed under Diagrams & Flowcharts, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "PNG Maker"
+description: "PNG Maker is a free online tool that renders typed text as transparent-background PNG images, with adjustable options for designers and creators."
+source_url: "https://pngmaker.io/"
+featured: false
+category:
+  - "image-generators"
+  - "graphic-design"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/pngmaker.io.ico"
+markdown: "## Overview\n\nPNG Maker is a free online tool that renders typed text as transparent-background PNG images, with adjustable options for designers and creators.\n\n## Links\n\n- Website: <https://pngmaker.io/>\n\nListed under AI Image Generators, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

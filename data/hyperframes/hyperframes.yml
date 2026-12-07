@@ -1,0 +1,15 @@
+name: "HyperFrames"
+description: "HyperFrames is a free open source skill that lets an AI agent produce videos by coding them in HTML, CSS and JavaScript, installed with a single command."
+source_url: "https://hyperframes.heygen.com/"
+featured: false
+category:
+  - "video-generators"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "cli"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/hyperframes.heygen.com.ico"
+markdown: "## Overview\n\nHyperFrames is a free open source skill that lets an AI agent produce videos by coding them in HTML, CSS and JavaScript, installed with a single command.\n\n## Links\n\n- Website: <https://hyperframes.heygen.com/>\n\nListed under AI Video Generators, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

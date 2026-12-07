@@ -1,0 +1,14 @@
+name: "Supercut"
+description: "Supercut records your screen using native Mac and Windows applications and produces a neat, shareable video within seconds, for business communication."
+source_url: "https://supercut.ai/"
+featured: false
+category:
+  - "screen-recording"
+  - "team-collaboration"
+tags:
+  - "desktop-app"
+  - "free-trial"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/supercut.ai.ico"
+markdown: "## Overview\n\nSupercut records your screen using native Mac and Windows applications and produces a neat, shareable video within seconds, for business communication.\n\n## Links\n\n- Website: <https://supercut.ai/>\n\nListed under Screen & Video Recording, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

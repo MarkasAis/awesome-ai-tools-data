@@ -1,0 +1,12 @@
+name: "agent-kit"
+description: "With agent-kit, TypeScript developers deploy AI agents for many tenants at once, with sandboxed execution, carefully curated memory and learning gated by human approval."
+source_url: "https://github.com/socialrobot-io/agent-kit"
+featured: false
+category:
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nWith agent-kit, TypeScript developers deploy AI agents for many tenants at once, with sandboxed execution, carefully curated memory and learning gated by human approval.\n\n## Links\n\n- Repository: <https://github.com/socialrobot-io/agent-kit>\n\nLicense: MIT.\n\nListed under Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

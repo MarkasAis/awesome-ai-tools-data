@@ -1,0 +1,14 @@
+name: "Chrome Relay"
+description: "Chrome Relay lets AI agents use your own signed-in Chrome through background tabs, via a command-line tool and a browser bridge."
+source_url: "https://github.com/aindeev/agent-chrome-relay"
+featured: false
+category:
+  - "browser-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "cli"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nChrome Relay lets AI agents use your own signed-in Chrome through background tabs, via a command-line tool and a browser bridge.\n\n## Links\n\n- Repository: <https://github.com/aindeev/agent-chrome-relay>\n\nLicense: MIT.\n\nListed under Browser Assistants & Extensions, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

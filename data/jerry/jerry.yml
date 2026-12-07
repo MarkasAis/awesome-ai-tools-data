@@ -1,0 +1,11 @@
+name: "Jerry"
+description: "Jerry compares over 100 car and home insurers, follows repairs and recalls, and offers roadside help for vehicle owners."
+source_url: "https://jerry.ai/"
+featured: false
+category:
+  - "personal-assistants"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/jerry.ai.ico"
+markdown: "## Overview\n\nJerry compares over 100 car and home insurers, follows repairs and recalls, and offers roadside help for vehicle owners.\n\n## Links\n\n- Website: <https://jerry.ai/>\n\nListed under Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

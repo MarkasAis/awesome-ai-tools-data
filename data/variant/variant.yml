@@ -1,0 +1,12 @@
+name: "Variant"
+description: "Describe an app or site idea to Variant and it fills a scrolling feed with design variations to choose from."
+source_url: "https://variant.com/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "graphic-design"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/variant.com.ico"
+markdown: "## Overview\n\nDescribe an app or site idea to Variant and it fills a scrolling feed with design variations to choose from.\n\n## Links\n\n- Website: <https://variant.com/>\n\nListed under UI & UX Design, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

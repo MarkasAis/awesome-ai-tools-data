@@ -1,0 +1,11 @@
+name: "SEODesignLab SEO Intelligence"
+description: "Full-stack SEO intelligence API for AI agents: POP content briefs"
+source_url: "https://seodesignlab-paywall.seodesignlab.workers.dev/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/seodesignlab-paywall.seodesignlab.workers.dev.ico"
+markdown: "## Overview\r\n\r\nSEODesignLab SEO Intelligence is a full-stack SEO intelligence API built for AI agents. It provides actionable SEO data including content briefs, keyword research, SERP analysis, backlink profiles, and on-page audits, delivered as intelligence agents can use to write ranking content.\r\n\r\n## Features\r\n\r\n- POP content briefs\r\n- Keyword research\r\n- SERP analysis\r\n- Backlink profiles\r\n- On-page audits\r\n- MCP server for Claude, Cursor, and Windsurf\r\n- USDC on Base via x402\r\n- No API keys required\r\n- No signup required\r\n- npx @seodesignlab/mcp-server installation\r\n\r\n## Pricing\r\n\r\n- POP content briefs: $2.00\r\n- Keyword research: $1.50\r\n- SERP analysis: $2.00\r\n- Backlink profiles: $3.00\r\n- On-page audits: $2.50\r\n- All pricing in USDC on Base\r\n\r\n## Deployment\r\n\r\nCloud-hosted (Cloudflare Workers)\n"
+updated_at: "2026-12-07 19:52"

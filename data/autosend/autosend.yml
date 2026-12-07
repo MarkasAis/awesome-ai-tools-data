@@ -1,0 +1,13 @@
+name: "AutoSend"
+description: "AutoSend is a lightweight email service for developers and marketers, sending transactional and marketing messages as an alternative to SendGrid."
+source_url: "https://autosend.com/"
+featured: false
+category:
+  - "email-assistants"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/autosend.com.ico"
+markdown: "## Overview\n\nAutoSend is a lightweight email service for developers and marketers, sending transactional and marketing messages as an alternative to SendGrid.\n\n## Links\n\n- Website: <https://autosend.com/>\n\nListed under Email Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

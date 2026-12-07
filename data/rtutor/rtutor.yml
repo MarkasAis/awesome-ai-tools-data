@@ -1,0 +1,12 @@
+name: "RTutor"
+description: "RTutor writes R and Python code from plain-language questions, so people can run statistics and make charts without programming."
+source_url: "https://rtutor.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "code-assistants"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/rtutor.ai.ico"
+markdown: "## Overview\n\nRTutor writes R and Python code from plain-language questions, so people can run statistics and make charts without programming.\n\n## Links\n\n- Website: <https://rtutor.ai/>\n\nListed under Data Analysis & BI, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

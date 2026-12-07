@@ -1,0 +1,14 @@
+name: "codex-plugin-cc"
+description: "This plugin brings Codex into Claude Code so you can have it review code or take on delegated tasks."
+source_url: "https://github.com/openai/codex-plugin-cc"
+featured: false
+category:
+  - "code-review"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThis plugin brings Codex into Claude Code so you can have it review code or take on delegated tasks.\n\n## Links\n\n- Repository: <https://github.com/openai/codex-plugin-cc>\n\nLicense: Apache-2.0.\n\nListed under Code Review, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

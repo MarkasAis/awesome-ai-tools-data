@@ -1,0 +1,14 @@
+name: "Together AI"
+description: "Serverless GPU platform for training, fine-tuning, and inference of open-source models. Provides API access to GPU compute and model endpoints. Pricing is paid with usage-based billing."
+source_url: "https://together.ai/"
+featured: false
+category:
+  - "llms"
+  - "developer-tools"
+  - "ai-chatbots"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/together.ai.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://together.ai/>\n"
+updated_at: "2026-12-07 19:52"

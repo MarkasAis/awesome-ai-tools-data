@@ -1,0 +1,12 @@
+name: "SuperDeck"
+description: "SuperDeck takes a one-sentence startup description and returns an investor deck, then helps record the pitch with slides and captions added."
+source_url: "https://superdeck.xyz/"
+featured: false
+category:
+  - "presentations"
+  - "business-strategy"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/superdeck.xyz.ico"
+markdown: "## Overview\n\nSuperDeck takes a one-sentence startup description and returns an investor deck, then helps record the pitch with slides and captions added.\n\n## Links\n\n- Website: <https://superdeck.xyz/>\n\nListed under Presentation Makers, Business Ideas & Strategy.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "ClawsGO"
+description: "ClawsGO takes a single-sentence research request, then spends hours on cloud compute searching, reading, analyzing and drafting a citable document."
+source_url: "https://clawsgo.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "academic-writing"
+  - "data-analysis"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/clawsgo.ai.ico"
+markdown: "## Overview\n\nClawsGO takes a single-sentence research request, then spends hours on cloud compute searching, reading, analyzing and drafting a citable document.\n\n## Links\n\n- Website: <https://clawsgo.ai/>\n\nListed under Research Tools, Essay & Academic Writing, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

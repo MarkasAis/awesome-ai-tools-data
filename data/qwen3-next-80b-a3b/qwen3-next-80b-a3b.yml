@@ -1,0 +1,12 @@
+name: "Qwen3-Next-80B-A3B"
+description: "Qwen3-Next-80B-A3B is an ultra-sparse mixture-of-experts model with 3 billion active parameters out of 80 billion. It is built for high throughput on limited memory, including single consumer GPUs."
+source_url: "https://github.com/QwenLM/Qwen3.8"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nQwen3-Next is Alibaba's next-gen open model series emphasizing both scale and efficiency. The 80B-A3B-Thinking variant is specially designed for complex reasoning with a striking efficiency profile: 80B total parameters but only ~3B active.\r\n\r\n## Architecture\r\n\r\n- **Type**: Hybrid MoE with hybrid attention (linearized + sparse mechanisms)\r\n- **Total Parameters**: 80B\r\n- **Active Parameters**: ~3B (512 experts with 10 active)\r\n- **Layers**: 48\r\n- **Layout**: Hybrid\r\n- **Native Context**: 262K tokens\r\n- **Training**: Multi-token prediction (MTP) for speed\r\n\r\n## Benchmarks\r\n\r\n| Benchmark | Score |\r\n|-----------|------|\r\n| AIME25 (math) | ~87.8% |\r\n| HMMT25 | ~73.9% |\r\n| MMLU | Strong performance |\r\n| Coding benchmarks | Strong performance |\r\n\r\nOutperforms Gemini-2.5-Flash (72.0% on AIME25, 73.9% on HMMT25) on several benchmarks, and surpasses earlier Qwen-30B and Qwen-32B thinking models.\r\n\r\n## Features\r\n\r\n- Thinking mode: automatically generates <think> block\r\n- 10x speedup for contexts over 32K compared to older Qwens\r\n- Excellent reasoning and coding performance per compute\r\n- Large native context window\r\n\r\n## Strengths\r\n\r\n- Excellent reasoning and coding performance per compute, beats larger models on many tasks\r\n- Huge native context (262K)\r\n- Extremely efficient, 10x speedup for >32K context vs older Qwens\r\n- Fully Apache-2.0 licensed\r\n\r\n## Weaknesses\r\n\r\n- May require specific MoE runtime support\r\n- Thinking mode adds complexity, always generates a <think> block and requires specific prompting\r\n- Documentation primarily in Chinese with English materials still developing\r\n\r\n## Licensing\r\n\r\nFully Apache-2.0 licensed.\n"
+updated_at: "2026-12-07 19:52"

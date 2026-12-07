@@ -1,0 +1,12 @@
+name: "getimg.ai"
+description: "getimg.ai is one workspace for generating and editing images and video, and for producing music, voice and sound effects, letting you pick among several AI models."
+source_url: "https://getimg.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "video-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/getimg.ai.ico"
+markdown: "## Overview\n\ngetimg.ai is one workspace for generating and editing images and video, and for producing music, voice and sound effects, letting you pick among several AI models.\n\n## Links\n\n- Website: <https://getimg.ai/>\n\nListed under AI Image Generators, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

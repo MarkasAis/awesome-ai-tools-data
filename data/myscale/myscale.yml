@@ -1,0 +1,13 @@
+name: "MyScale"
+description: "Cloud-native vector database built on ClickHouse for high-performance vector search and analytics."
+source_url: "https://myscale.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "sql-database"
+  - "ai-search-engines"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/myscale.com.ico"
+markdown: "## Overview\r\n\r\nMyScale is a scalable vector database optimized for AI workloads using ClickHouse engine.\r\n\r\n## Features\r\n\r\n- SQL queries with vector similarity\r\n- High-speed ingestion and search\r\n- Cloud managed service\r\n\r\n## Pricing\r\n\r\nPay-as-you-go cloud pricing.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,16 @@
+name: "DataSquirrel.ai"
+description: "Data analysis for business managers without technical skills: ask in plain English and it cleans data and builds charts, without uploading data to ChatGPT."
+source_url: "https://datasquirrel.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "charts-infographics"
+  - "spreadsheets"
+tags:
+  - "api"
+  - "privacy-focused"
+  - "no-code"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/datasquirrel.ai.ico"
+markdown: "## Overview\n\nData analysis for business managers without technical skills: ask in plain English and it cleans data and builds charts, without uploading data to ChatGPT.\n\n## Links\n\n- Website: <https://datasquirrel.ai/>\n\nListed under Data Analysis & BI, Charts & Infographics, Spreadsheets.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Marvin"
+description: "Marvin offers developers open-source tools for improving AI agents, including natural-language interfaces and image and audio generation."
+source_url: "https://github.com/PrefectHQ/marvin"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMarvin offers developers open-source tools for improving AI agents, including natural-language interfaces and image and audio generation.\n\n## Links\n\n- Repository: <https://github.com/PrefectHQ/marvin>\n\nLicense: Apache-2.0.\n\nListed under Developer Tools, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

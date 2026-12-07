@@ -1,0 +1,13 @@
+name: "Dessix"
+description: "Dessix is a notebook where you gather and organize ideas with an AI partner that works from the shared context of your notes."
+source_url: "https://dessix.io/"
+featured: false
+category:
+  - "note-taking"
+  - "knowledge-management"
+  - "research-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/dessix.io.ico"
+markdown: "## Overview\n\nDessix is a notebook where you gather and organize ideas with an AI partner that works from the shared context of your notes.\n\n## Links\n\n- Website: <https://dessix.io/>\n\nListed under Notes, Knowledge Bases, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

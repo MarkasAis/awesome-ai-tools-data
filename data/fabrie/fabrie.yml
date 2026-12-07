@@ -1,0 +1,14 @@
+name: "Fabrie"
+description: "Fabrie is a digital whiteboard for designers that works offline with files stored on the device, or online with teammates, and includes AI features."
+source_url: "https://fabrie.com/"
+featured: false
+category:
+  - "team-collaboration"
+  - "mind-maps"
+  - "design-assistants"
+tags:
+  - "local"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/fabrie.com.ico"
+markdown: "## Overview\n\nFabrie is a digital whiteboard for designers that works offline with files stored on the device, or online with teammates, and includes AI features.\n\n## Links\n\n- Website: <https://fabrie.com/>\n\nListed under Team Collaboration, Mind Maps, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

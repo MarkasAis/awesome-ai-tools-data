@@ -1,0 +1,13 @@
+name: "ScreenApp"
+description: "ScreenApp records screens, audio and video, then produces transcripts and summaries so you can search and review what was said."
+source_url: "https://screenapp.io/"
+featured: false
+category:
+  - "recorders-note-takers"
+  - "transcription"
+  - "screen-recording"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/screenapp.io.ico"
+markdown: "## Overview\n\nScreenApp records screens, audio and video, then produces transcripts and summaries so you can search and review what was said.\n\n## Links\n\n- Website: <https://screenapp.io/>\n\nListed under Recorders & Note Takers, Transcription, Screen & Video Recording.\n"
+updated_at: "2026-12-07 19:52"

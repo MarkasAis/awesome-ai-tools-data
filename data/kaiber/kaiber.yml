@@ -1,0 +1,11 @@
+name: "Kaiber"
+description: "Kaiber is a tool for generating video with artificial intelligence, letting people turn their ideas into moving clips."
+source_url: "https://kaiber.ai/"
+featured: false
+category:
+  - "video-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/kaiber.ai.ico"
+markdown: "## Overview\n\nKaiber is a tool for generating video with artificial intelligence, letting people turn their ideas into moving clips.\n\n## Links\n\n- Website: <https://kaiber.ai/>\n\nListed under AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

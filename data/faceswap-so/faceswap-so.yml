@@ -1,0 +1,14 @@
+name: "FaceSwap.so"
+description: "An online face swapper for photos and videos that handles several people at once and returns results immediately. Free to use."
+source_url: "https://faceswap.so/"
+featured: false
+category:
+  - "photo-editors"
+  - "video-to-video"
+  - "fun-tools"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/faceswap.so.ico"
+markdown: "## Overview\n\nAn online face swapper for photos and videos that handles several people at once and returns results immediately. Free to use.\n\n## Links\n\n- Website: <https://faceswap.so/>\n\nListed under AI Photo Editors, Video to Video, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

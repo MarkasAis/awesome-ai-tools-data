@@ -1,0 +1,14 @@
+name: "Vidtoon"
+description: "Vidtoon is a drag-and-drop 2D animation program for making explainer and promo videos, with built-in characters, backgrounds and sounds."
+source_url: "https://vidtoon.com/"
+featured: false
+category:
+  - "animation"
+  - "marketing-content"
+  - "video-editors"
+tags:
+  - "desktop-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/vidtoon.com.ico"
+markdown: "## Overview\n\nVidtoon is a drag-and-drop 2D animation program for making explainer and promo videos, with built-in characters, backgrounds and sounds.\n\n## Links\n\n- Website: <https://vidtoon.com/>\n\nListed under Animation & Cartoons, Marketing Content & Plans, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Lockpaw"
+description: "Lockpaw is an open-source Mac menu-bar tool that hides the display behind a cover with one hotkey while your coding agents keep working, even with the lid shut."
+source_url: "https://getlockpaw.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "productivity-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/getlockpaw.com.ico"
+markdown: "## Overview\n\nLockpaw is an open-source Mac menu-bar tool that hides the display behind a cover with one hotkey while your coding agents keep working, even with the lid shut.\n\n## Links\n\n- Website: <https://getlockpaw.com/>\n\nListed under Developer Tools, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

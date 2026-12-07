@@ -1,0 +1,12 @@
+name: "Secoda"
+description: "Data teams use Secoda to catalog their data, trace lineage, check quality and document tables, with AI that draws on that business context."
+source_url: "https://secoda.co/"
+featured: false
+category:
+  - "knowledge-management"
+  - "data-analysis"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/secoda.co.ico"
+markdown: "## Overview\n\nData teams use Secoda to catalog their data, trace lineage, check quality and document tables, with AI that draws on that business context.\n\n## Links\n\n- Website: <https://secoda.co/>\n\nListed under Knowledge Bases, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

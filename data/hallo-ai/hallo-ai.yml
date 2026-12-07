@@ -1,0 +1,13 @@
+name: "Hallo AI"
+description: "Hallo runs AI-led assessments and interviews in over 100 languages that gauge language skill, job skills and readiness for hiring and education."
+source_url: "https://hallo.ai/"
+featured: false
+category:
+  - "recruiting-hr"
+  - "language-learning"
+tags:
+  - "multilingual"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/hallo.ai.ico"
+markdown: "## Overview\n\nHallo runs AI-led assessments and interviews in over 100 languages that gauge language skill, job skills and readiness for hiring and education.\n\n## Links\n\n- Website: <https://hallo.ai/>\n\nListed under Recruiting & HR, Language Learning.\n"
+updated_at: "2026-12-07 19:52"

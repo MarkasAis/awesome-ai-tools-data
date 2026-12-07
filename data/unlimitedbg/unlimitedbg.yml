@@ -1,0 +1,14 @@
+name: "UnlimitedBG"
+description: "UnlimitedBG strips backgrounds from photos automatically for Sparkbooth users, with unlimited images for a flat fee and no internet connection needed."
+source_url: "https://unlimitedbg.com/"
+featured: false
+category:
+  - "background-removers"
+  - "photo-editors"
+tags:
+  - "local"
+  - "desktop-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/unlimitedbg.com.ico"
+markdown: "## Overview\n\nUnlimitedBG strips backgrounds from photos automatically for Sparkbooth users, with unlimited images for a flat fee and no internet connection needed.\n\n## Links\n\n- Website: <https://unlimitedbg.com/>\n\nListed under Background Removers, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

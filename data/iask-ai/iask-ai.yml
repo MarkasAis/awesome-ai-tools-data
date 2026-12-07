@@ -1,0 +1,13 @@
+name: "iAsk.Ai"
+description: "A free AI search engine where you type a question in natural language and get a direct answer, also useful for homework help."
+source_url: "https://iask.ai/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "homework-help"
+tags:
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/iask.ai.ico"
+markdown: "## Overview\n\nA free AI search engine where you type a question in natural language and get a direct answer, also useful for homework help.\n\n## Links\n\n- Website: <https://iask.ai/>\n\nListed under AI Search Engines, Homework Help.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Describe Picture"
+description: "Describe Picture writes detailed descriptions of an uploaded image, turns pictures into reusable prompts, pulls out text and can chat about what the image shows."
+source_url: "https://describepicture.org/"
+featured: false
+category:
+  - "image-to-prompt"
+  - "image-recognition"
+  - "ocr"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/describepicture.org.ico"
+markdown: "## Overview\n\nDescribe Picture writes detailed descriptions of an uploaded image, turns pictures into reusable prompts, pulls out text and can chat about what the image shows.\n\n## Links\n\n- Website: <https://describepicture.org/>\n\nListed under Image to Prompt, Image Recognition & Vision, OCR.\n"
+updated_at: "2026-12-07 19:52"

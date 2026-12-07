@@ -1,0 +1,13 @@
+name: "CardYard"
+description: "CardYard offers party games you can play free in the browser, with AI dealing fresh cards each round for games like Red Flag Green Flag and Wavelength."
+source_url: "https://cardyard.ai/"
+featured: false
+category:
+  - "fun-tools"
+  - "games-game-dev"
+tags:
+  - "free-plan"
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/cardyard.ai.ico"
+markdown: "## Overview\n\nCardYard offers party games you can play free in the browser, with AI dealing fresh cards each round for games like Red Flag Green Flag and Wavelength.\n\n## Links\n\n- Website: <https://cardyard.ai/>\n\nListed under Fun Tools, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

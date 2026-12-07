@@ -1,0 +1,13 @@
+name: "Namely"
+description: "Namely is a phone app that generates baby name ideas with AI, taking sibling names and preferences, and lets partners swipe to see which names match."
+source_url: "https://namelyapp.com/"
+featured: false
+category:
+  - "naming-domains"
+  - "fun-tools"
+tags:
+  - "mobile-app"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/namelyapp.com.ico"
+markdown: "## Overview\n\nNamely is a phone app that generates baby name ideas with AI, taking sibling names and preferences, and lets partners swipe to see which names match.\n\n## Links\n\n- Website: <https://namelyapp.com/>\n\nListed under Naming & Domains, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

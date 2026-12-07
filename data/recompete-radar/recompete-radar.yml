@@ -1,0 +1,12 @@
+name: "Recompete Radar"
+description: "Recompete Radar is an evidence service for research agents on U.S. federal contract expirations. It returns period-of-performance end dates, agency and recipient context, obligations and award links from USAspending.gov."
+source_url: "https://recompete.melchiorlabs.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/recompete.melchiorlabs.com.ico"
+markdown: "## Overview\r\n\r\nRecompete Radar provides source-linked U.S. federal contract award expiration evidence from USAspending.gov for research agents.\r\n\r\n## Features\r\n\r\n- Returns recorded period-of-performance end dates\r\n- Agency and recipient context\r\n- Obligations data\r\n- Official award links\r\n- $0.03 USDC per successful request\r\n- Settles on Base or Solana via x402 v2\r\n- Reports public records; does not predict recompetes\r\n\r\n## Integrations\r\n\r\n- OpenAPI spec available\r\n- x402 discovery at `.well-known/x402`\r\n- llms.txt available\r\n\r\n## Pricing\r\n\r\n- $0.03 USDC per successful request\r\n- Settlement: USDC on Base or Solana via x402 v2\n"
+updated_at: "2026-12-07 19:52"

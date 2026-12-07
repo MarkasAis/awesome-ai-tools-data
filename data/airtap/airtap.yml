@@ -1,0 +1,12 @@
+name: "Airtap"
+description: "Airtap is a personal AI you text to get everyday jobs done: it operates apps for you and runs recurring routines from simple written instructions."
+source_url: "https://airtap.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "productivity-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/airtap.ai.ico"
+markdown: "## Overview\n\nAirtap is a personal AI you text to get everyday jobs done: it operates apps for you and runs recurring routines from simple written instructions.\n\n## Links\n\n- Website: <https://airtap.ai/>\n\nListed under Personal Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

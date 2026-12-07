@@ -1,0 +1,14 @@
+name: "JobEmerge"
+description: "JobEmerge is an AI job search workspace that optimizes resumes, matches jobs, tracks applications and offers interview practice, plus a fit test for each role, a resume translator in 19 languages and a Markdown editor."
+source_url: "https://www.jobemerge.work/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+  - "interview-prep"
+tags:
+  - "multilingual"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/jobemerge.work.ico"
+markdown: "## Overview\n\nJobEmerge is an AI job search workspace that optimizes resumes, matches jobs, tracks applications and offers interview practice, plus a fit test for each role, a resume translator in 19 languages and a Markdown editor.\n\n## Links\n\n- Website: <https://www.jobemerge.work/>\n\nListed under Job Search, Resumes & Cover Letters, Interview Prep.\n"
+updated_at: "2026-12-07 19:52"

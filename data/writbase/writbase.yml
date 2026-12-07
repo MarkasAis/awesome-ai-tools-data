@@ -1,0 +1,13 @@
+name: "WritBase"
+description: "Task management built for fleets of AI agents, using MCP so agents can read and update shared work items."
+source_url: "https://github.com/Writbase/writbase"
+featured: false
+category:
+  - "project-management"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTask management built for fleets of AI agents, using MCP so agents can read and update shared work items.\n\n## Links\n\n- Repository: <https://github.com/Writbase/writbase>\n\nLicense: Apache-2.0.\n\nListed under Project Management, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

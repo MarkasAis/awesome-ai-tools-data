@@ -1,0 +1,13 @@
+name: "Coachify AI"
+description: "Coachify is a fitness app acting as a personal trainer: it builds workout plans, logs each set and tracks nutrition and progress."
+source_url: "https://coachify.ai/"
+featured: false
+category:
+  - "sports-fitness"
+  - "coaching"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/coachify.ai.ico"
+markdown: "## Overview\n\nCoachify is a fitness app acting as a personal trainer: it builds workout plans, logs each set and tracks nutrition and progress.\n\n## Links\n\n- Website: <https://coachify.ai/>\n\nListed under Sports & Fitness, Coaching.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Ghostwriter AI"
+description: "Ghostwriter AI makes add-ins that put AI writing assistance inside Microsoft Office, right in the documents people already use."
+source_url: "https://ghostwriter-ai.com/"
+featured: false
+category:
+  - "writing-assistants"
+  - "document-assistants"
+tags:
+  - "plugin"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/ghostwriter-ai.com.ico"
+markdown: "## Overview\n\nGhostwriter AI makes add-ins that put AI writing assistance inside Microsoft Office, right in the documents people already use.\n\n## Links\n\n- Website: <https://ghostwriter-ai.com/>\n\nListed under Writing Assistants, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

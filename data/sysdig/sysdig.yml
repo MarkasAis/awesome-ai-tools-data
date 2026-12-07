@@ -1,0 +1,13 @@
+name: "Sysdig"
+description: "Sysdig is a cloud security platform that watches workloads at runtime, prioritizes risks, detects threats as they happen and uses AI for threat detection and response."
+source_url: "https://sysdig.com/"
+featured: false
+category:
+  - "devops-cloud"
+  - "ai-security"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/sysdig.com.ico"
+markdown: "## Overview\n\nSysdig is a cloud security platform that watches workloads at runtime, prioritizes risks, detects threats as they happen and uses AI for threat detection and response.\n\n## Links\n\n- Website: <https://sysdig.com/>\n\nListed under DevOps & Cloud, AI Security.\n"
+updated_at: "2026-12-07 19:52"

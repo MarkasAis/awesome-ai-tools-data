@@ -1,0 +1,12 @@
+name: "如果相机"
+description: "如果相机 builds lifestyle portrait photos in many scenes from one uploaded picture of you."
+source_url: "https://ifshot.com/"
+featured: false
+category:
+  - "avatar-generators"
+  - "image-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/ifshot.com.ico"
+markdown: "## Overview\n\n如果相机 builds lifestyle portrait photos in many scenes from one uploaded picture of you.\n\n## Links\n\n- Website: <https://ifshot.com/>\n\nListed under Avatars & Headshots, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

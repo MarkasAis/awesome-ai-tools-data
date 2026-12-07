@@ -1,0 +1,12 @@
+name: "fixa"
+description: "fixa acts as an AI engineer with a cloud computer of its own: hand it a repo, an idea, or a GitHub, Slack or Linear task, and it codes, tests the UI and submits a pull request."
+source_url: "https://fixa.dev/"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/fixa.dev.ico"
+markdown: "## Overview\n\nfixa acts as an AI engineer with a cloud computer of its own: hand it a repo, an idea, or a GitHub, Slack or Linear task, and it codes, tests the UI and submits a pull request.\n\n## Links\n\n- Website: <https://fixa.dev/>\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

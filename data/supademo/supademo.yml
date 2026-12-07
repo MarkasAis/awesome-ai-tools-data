@@ -1,0 +1,14 @@
+name: "Supademo"
+description: "Supademo lets teams build interactive product demos and step-by-step guides with AI, used for sales, customer onboarding and internal training."
+source_url: "https://supademo.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "screen-recording"
+  - "sales-assistants"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/supademo.com.ico"
+markdown: "## Overview\n\nSupademo lets teams build interactive product demos and step-by-step guides with AI, used for sales, customer onboarding and internal training.\n\n## Links\n\n- Website: <https://supademo.com/>\n\nListed under Courses & Tutorials, Screen & Video Recording, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

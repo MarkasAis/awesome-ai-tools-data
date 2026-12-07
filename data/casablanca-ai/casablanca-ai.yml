@@ -1,0 +1,14 @@
+name: "Casablanca.AI"
+description: "Casablanca shifts a person's gaze toward the camera in real time during video calls, giving eye contact in Teams, Zoom and Meet. It is software only and runs locally."
+source_url: "https://casablanca.ai/"
+featured: false
+category:
+  - "video-enhancers"
+  - "meeting-assistants"
+tags:
+  - "local"
+  - "desktop-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/casablanca.ai.ico"
+markdown: "## Overview\n\nCasablanca shifts a person's gaze toward the camera in real time during video calls, giving eye contact in Teams, Zoom and Meet. It is software only and runs locally.\n\n## Links\n\n- Website: <https://casablanca.ai/>\n\nListed under Video Enhancers, Meeting Assistants.\n"
+updated_at: "2026-12-07 19:52"

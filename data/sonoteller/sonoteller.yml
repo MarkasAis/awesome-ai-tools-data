@@ -1,0 +1,12 @@
+name: "SONOTELLER"
+description: "Sonoteller analyzes a song's lyrics and music with AI, reporting what it is about, plus genres and moods through automatic tagging."
+source_url: "https://sonoteller.ai/"
+featured: false
+category:
+  - "audio-editing"
+  - "research-tools"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/sonoteller.ai.ico"
+markdown: "## Overview\n\nSonoteller analyzes a song's lyrics and music with AI, reporting what it is about, plus genres and moods through automatic tagging.\n\n## Links\n\n- Website: <https://sonoteller.ai/>\n\nListed under Audio Editing & Enhancement, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Capy AI"
+description: "Capy orchestrates very large numbers of agents, on whichever model you choose, in the cloud and on local machines, so engineering teams can write, test, review and repair code together."
+source_url: "https://capy.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+  - "testing-qa"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/capy.ai.ico"
+markdown: "## Overview\n\nCapy orchestrates very large numbers of agents, on whichever model you choose, in the cloud and on local machines, so engineering teams can write, test, review and repair code together.\n\n## Links\n\n- Website: <https://capy.ai/>\n\nListed under Code Assistants, Developer Tools, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

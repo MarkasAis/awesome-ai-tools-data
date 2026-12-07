@@ -1,0 +1,12 @@
+name: "Tuilink"
+description: "An AI agent that finds the hiring team behind a job and contacts them to seek referrals, helping job seekers land more interviews."
+source_url: "https://tuilink.io/"
+featured: false
+category:
+  - "job-search"
+  - "recruiting-hr"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/tuilink.io.ico"
+markdown: "## Overview\n\nAn AI agent that finds the hiring team behind a job and contacts them to seek referrals, helping job seekers land more interviews.\n\n## Links\n\n- Website: <https://tuilink.io/>\n\nListed under Job Search, Recruiting & HR.\n"
+updated_at: "2026-12-07 19:52"

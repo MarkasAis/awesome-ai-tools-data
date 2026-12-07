@@ -1,0 +1,13 @@
+name: "小艺"
+description: "Huawei's own AI assistant for answering questions, drafting text, reading documents, helping with code and recognizing images, built to run across its HarmonyOS devices."
+source_url: "https://xiaoyi.huawei.com/"
+featured: false
+category:
+  - "personal-assistants"
+  - "voice-assistants"
+  - "ai-chatbots"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/xiaoyi.huawei.com.ico"
+markdown: "## Overview\n\nHuawei's own AI assistant for answering questions, drafting text, reading documents, helping with code and recognizing images, built to run across its HarmonyOS devices.\n\n## Links\n\n- Website: <https://xiaoyi.huawei.com/>\n\nListed under Personal Assistants, Voice Assistants & Voice Agents, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

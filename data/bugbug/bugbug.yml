@@ -1,0 +1,13 @@
+name: "BugBug"
+description: "Lightweight test automation tool for web applications. Easy to learn and doesn't require coding. You can run unlimited tests on your own computer for free, with cloud monitoring and CI/CD integration available for an additional monthly fee."
+source_url: "https://bugbug.io/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "no-code"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/bugbug.io.ico"
+markdown: "## Overview\r\n\r\nBugBug is a lightweight test automation tool for web applications that doesn't require coding knowledge.\r\n\r\n## Features\r\n\r\n- Lightweight test automation for web applications\r\n- Easy to learn, no coding required\r\n- Run unlimited tests on your own computer for free\r\n- Cloud monitoring available\r\n- CI/CD integration available\r\n- Additional monthly fee for cloud features\r\n\r\n## Pricing\r\n\r\nFree for local test execution. Paid plans for cloud monitoring and CI/CD integration.\n"
+updated_at: "2026-12-07 19:52"

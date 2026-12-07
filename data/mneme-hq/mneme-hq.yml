@@ -1,0 +1,13 @@
+name: "Mneme HQ"
+description: "Mneme makes AI coding assistants follow architectural decisions on every call, retrieving them deterministically and running pre-flight checks for Cursor, Claude Code and other agent workflows to prevent drift."
+source_url: "https://github.com/MnemeHQ/mneme"
+featured: false
+category:
+  - "ai-governance"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMneme makes AI coding assistants follow architectural decisions on every call, retrieving them deterministically and running pre-flight checks for Cursor, Claude Code and other agent workflows to prevent drift.\n\n## Links\n\n- Repository: <https://github.com/MnemeHQ/mneme>\n\nLicense: MIT.\n\nListed under AI Governance & Safety, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "HeyGen"
+description: "HeyGen makes videos starring a personal avatar with your face and voice, so you skip filming each one. It has a free tier to try."
+source_url: "https://heygen.com/"
+featured: false
+category:
+  - "ai-avatars-video"
+  - "text-to-video"
+  - "video-generators"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/heygen.com.ico"
+markdown: "## Overview\n\nHeyGen makes videos starring a personal avatar with your face and voice, so you skip filming each one. It has a free tier to try.\n\n## Links\n\n- Website: <https://heygen.com/>\n\nListed under AI Avatars & Talking Heads, Text to Video, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

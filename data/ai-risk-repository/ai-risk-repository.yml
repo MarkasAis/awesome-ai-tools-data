@@ -1,0 +1,11 @@
+name: "AI Risk Repository"
+description: "The AI Risk Repository is a comprehensive living database of over 1600 AI risks categorized by their cause and risk domain, maintained by MIT."
+source_url: "https://airisk.mit.edu/"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/airisk.mit.edu.ico"
+markdown: "## Overview\r\n\r\nThe AI Risk Repository is a comprehensive living database of over 1600 AI risks categorized by their cause and risk domain, maintained by MIT.\r\n\r\n## Features\r\n\r\n- Over 1600 categorized AI risks\r\n- Risk taxonomy by cause and domain\r\n- Living database with ongoing updates\r\n\r\n## Pricing\r\n\r\nFree access.\n"
+updated_at: "2026-12-07 19:52"

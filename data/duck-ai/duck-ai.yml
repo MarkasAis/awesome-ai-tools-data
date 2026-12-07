@@ -1,0 +1,14 @@
+name: "Duck.ai"
+description: "DuckDuckGo's private AI chat that lets you use models like ChatGPT and Claude without an account, keeping conversations confidential. Free."
+source_url: "https://duck.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "ai-search-engines"
+tags:
+  - "free-plan"
+  - "privacy-focused"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/duck.ai.ico"
+markdown: "## Overview\n\nDuckDuckGo's private AI chat that lets you use models like ChatGPT and Claude without an account, keeping conversations confidential. Free.\n\n## Links\n\n- Website: <https://duck.ai/>\n\nListed under AI Chatbots, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

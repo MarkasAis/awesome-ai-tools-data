@@ -1,0 +1,16 @@
+name: "Vibe"
+description: "Vibe transcribes audio and video files, web links and recordings on your own computer, adds AI summaries and handles multiple languages, with processing designed for privacy."
+source_url: "https://thewh1teagle.github.io/vibe"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+tags:
+  - "local"
+  - "multilingual"
+  - "desktop-app"
+  - "privacy-focused"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/thewh1teagle.github.io.ico"
+markdown: "## Overview\n\nVibe transcribes audio and video files, web links and recordings on your own computer, adds AI summaries and handles multiple languages, with processing designed for privacy.\n\n## Links\n\n- Website: <https://thewh1teagle.github.io/vibe>\n\nListed under Transcription, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

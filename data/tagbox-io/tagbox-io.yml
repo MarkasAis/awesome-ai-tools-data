@@ -1,0 +1,12 @@
+name: "Tagbox.io"
+description: "Tagbox is a searchable media library for photos and video that tags files with AI, so teams find assets by describing them instead of remembering where they are."
+source_url: "https://tagbox.io/"
+featured: false
+category:
+  - "document-assistants"
+  - "image-recognition"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/tagbox.io.ico"
+markdown: "## Overview\n\nTagbox is a searchable media library for photos and video that tags files with AI, so teams find assets by describing them instead of remembering where they are.\n\n## Links\n\n- Website: <https://tagbox.io/>\n\nListed under Document Assistants, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

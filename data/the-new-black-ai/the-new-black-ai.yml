@@ -1,0 +1,13 @@
+name: "The New Black AI"
+description: "The New Black helps fashion brands create clothing designs, model images and virtual try-ons with AI, along with product photos."
+source_url: "https://thenewblack.ai/"
+featured: false
+category:
+  - "fashion-try-on"
+  - "text-to-image"
+  - "design-assistants"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/thenewblack.ai.ico"
+markdown: "## Overview\n\nThe New Black helps fashion brands create clothing designs, model images and virtual try-ons with AI, along with product photos.\n\n## Links\n\n- Website: <https://thenewblack.ai/>\n\nListed under Fashion & Virtual Try-On, Text to Image, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "NameSnack"
+description: "NameSnack is a free business name generator that suggests over a hundred short, brandable names at once, checks domain availability and offers logo design."
+source_url: "https://namesnack.com/"
+featured: false
+category:
+  - "naming-domains"
+  - "logo-icon-makers"
+tags:
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/namesnack.com.ico"
+markdown: "## Overview\n\nNameSnack is a free business name generator that suggests over a hundred short, brandable names at once, checks domain availability and offers logo design.\n\n## Links\n\n- Website: <https://namesnack.com/>\n\nListed under Naming & Domains, Logo & Icon Makers.\n"
+updated_at: "2026-12-07 19:52"

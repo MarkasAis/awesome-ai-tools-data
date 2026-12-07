@@ -1,0 +1,14 @@
+name: "Typeless"
+description: "Typeless is a dictation tool that works in any app, converting rambling speech into tidy written text and adjusting the edit to the surrounding context, in multiple languages."
+source_url: "https://typeless.com/"
+featured: false
+category:
+  - "speech-to-text"
+  - "productivity-tools"
+  - "writing-assistants"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/typeless.com.ico"
+markdown: "## Overview\n\nTypeless is a dictation tool that works in any app, converting rambling speech into tidy written text and adjusting the edit to the surrounding context, in multiple languages.\n\n## Links\n\n- Website: <https://typeless.com/>\n\nListed under Speech to Text, Productivity Tools, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

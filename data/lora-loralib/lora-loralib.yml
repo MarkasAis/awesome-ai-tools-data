@@ -1,0 +1,13 @@
+name: "LoRA (loralib)"
+description: "loralib is Microsoft's code for low-rank adaptation, a method that fine-tunes large language models by training a small number of added weights."
+source_url: "https://github.com/microsoft/LoRA"
+featured: false
+category:
+  - "ml-platforms"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nloralib is Microsoft's code for low-rank adaptation, a method that fine-tunes large language models by training a small number of added weights.\n\n## Links\n\n- Repository: <https://github.com/microsoft/LoRA>\n\nLicense: MIT.\n\nListed under ML Platforms & Training, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

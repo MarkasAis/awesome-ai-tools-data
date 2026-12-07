@@ -1,0 +1,13 @@
+name: "Topaz Photo AI"
+description: "Topaz Photo sharpens, denoises and upscales pictures, aimed at professionals, creatives and enthusiasts who want better shots."
+source_url: "https://www.topazlabs.com/topaz-photo-ai"
+featured: false
+category:
+  - "image-enhancers"
+  - "photo-editors"
+tags:
+  - "desktop-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/topazlabs.com.ico"
+markdown: "## Overview\n\nTopaz Photo sharpens, denoises and upscales pictures, aimed at professionals, creatives and enthusiasts who want better shots.\n\n## Links\n\n- Website: <https://www.topazlabs.com/topaz-photo-ai>\n\nListed under Image Upscalers & Enhancers, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

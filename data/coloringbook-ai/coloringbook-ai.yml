@@ -1,0 +1,14 @@
+name: "ColoringBook AI"
+description: "ColoringBook AI makes printable coloring pages from text prompts or photos, which users can download as PDF or PNG files."
+source_url: "https://coloringbook.ai/"
+featured: false
+category:
+  - "illustration"
+  - "text-to-image"
+  - "image-to-image"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/coloringbook.ai.ico"
+markdown: "## Overview\n\nColoringBook AI makes printable coloring pages from text prompts or photos, which users can download as PDF or PNG files.\n\n## Links\n\n- Website: <https://coloringbook.ai/>\n\nListed under Illustration Generators, Text to Image, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

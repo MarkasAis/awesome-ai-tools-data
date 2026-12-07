@@ -1,0 +1,13 @@
+name: "Swarm Orchestrator"
+description: "Swarm Orchestrator audits AI-written pull requests for eleven cheating patterns, like loosened tests and swallowed errors. It only advises by default, with an opt-in merge gate."
+source_url: "https://github.com/moonrunnerkc/swarm-orchestrator"
+featured: false
+category:
+  - "code-review"
+  - "testing-qa"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSwarm Orchestrator audits AI-written pull requests for eleven cheating patterns, like loosened tests and swallowed errors. It only advises by default, with an opt-in merge gate.\n\n## Links\n\n- Repository: <https://github.com/moonrunnerkc/swarm-orchestrator>\n\nLicense: ISC.\n\nListed under Code Review, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

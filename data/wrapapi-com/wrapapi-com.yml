@@ -1,0 +1,13 @@
+name: "wrapapi.com"
+description: "Turn any website into a parameterized API. 30k API calls per month."
+source_url: "https://wrapapi.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/wrapapi.com.ico"
+markdown: "## Overview\r\n\r\nwrapapi.com turns any website into a parameterized API.\r\n\r\n## Features\r\n\r\n- Turn any website into parameterized API\r\n- 30k API calls per month\r\n\r\n## Pricing\r\n\r\n30k API calls per month.\n"
+updated_at: "2026-12-07 19:52"

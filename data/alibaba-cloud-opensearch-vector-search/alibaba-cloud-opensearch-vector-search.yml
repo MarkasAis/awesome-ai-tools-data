@@ -1,0 +1,11 @@
+name: "Alibaba Cloud OpenSearch Vector Search"
+description: "Alibaba Cloud OpenSearch provides managed vector search with approximate nearest neighbor (ANN) algorithms. It integrates with DingTalk AI for intelligent search and retrieval in enterprise applications."
+source_url: "https://www.alibabacloud.com/product/opensearch"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/alibabacloud.com.ico"
+markdown: "# Alibaba Cloud OpenSearch Vector Search\r\n\r\nAlibaba Cloud OpenSearch is a fully managed intelligent search platform supporting vector search, semantic understanding, and multimodal retrieval. It integrates with DingTalk AI and uses ANN algorithms for high-performance similarity search.\r\n\r\n## Features\r\n\r\n- Approximate nearest neighbor (ANN) algorithms for vector search\r\n- Integration with DingTalk AI\r\n- Managed service with millisecond latency\r\n- Support for text, image, audio, and video retrieval\r\n\r\n## Pricing\r\n\r\nRefer to the official product page for current pricing and billing models.\n"
+updated_at: "2026-12-07 19:52"

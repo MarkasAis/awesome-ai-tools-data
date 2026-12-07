@@ -1,0 +1,12 @@
+name: "Award Scholar"
+description: "Students upload their profile once, and Award Scholar finds scholarships they qualify for, drafts the application essays and helps them submit in minutes."
+source_url: "https://awardscholar.com/"
+featured: false
+category:
+  - "academic-writing"
+  - "learning-assistants"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/awardscholar.com.ico"
+markdown: "## Overview\n\nStudents upload their profile once, and Award Scholar finds scholarships they qualify for, drafts the application essays and helps them submit in minutes.\n\n## Links\n\n- Website: <https://awardscholar.com/>\n\nListed under Essay & Academic Writing, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

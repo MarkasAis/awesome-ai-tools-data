@@ -1,0 +1,13 @@
+name: "Hypertype"
+description: "Hypertype is an AI agent for industrial companies that drafts context-aware email replies using your own company data and documents."
+source_url: "https://hypertype.ai/"
+featured: false
+category:
+  - "email-assistants"
+  - "customer-support"
+  - "writing-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/hypertype.ai.ico"
+markdown: "## Overview\n\nHypertype is an AI agent for industrial companies that drafts context-aware email replies using your own company data and documents.\n\n## Links\n\n- Website: <https://hypertype.ai/>\n\nListed under Email Assistants, Customer Support, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

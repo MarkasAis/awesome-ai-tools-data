@@ -1,0 +1,12 @@
+name: "arroy"
+description: "Rust library for low-latency on-device vector similarity search using random projection trees and LMDB storage, enabling efficient ANN on edge devices. Supports concurrent multi-process access for real-time AI apps. Ideal for IoT and embedded systems vs cloud alternatives like Qdrant."
+source_url: "https://github.com/meilisearch/arroy"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\nArroy provides efficient on-device vector search with low-latency ANN using LMDB backend.\r\n\r\n## Features\r\n- Low-latency ANN search with random projection trees\r\n- LMDB for concurrent read/write access\r\n- Configurable n_trees and search_k for latency/accuracy trade-off\r\n- Multi-threaded queries\r\n\r\n## Use Cases\r\n- IoT real-time similarity search\r\n- On-device AI embeddings management\r\n- CV inference on edge hardware\r\n\r\n## Comparisons\r\n- On-device low-latency vs cloud Qdrant servers\r\n- Lower memory than Annoy, persistent unlike in-memory only libs\r\n\r\n## Pricing\r\nFree open-source (MIT).\n"
+updated_at: "2026-12-07 19:52"

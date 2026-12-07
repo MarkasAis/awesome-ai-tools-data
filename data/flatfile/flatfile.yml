@@ -1,0 +1,12 @@
+name: "Flatfile"
+description: "Flatfile is data migration software that uses AI to extract, map, prepare and validate messy customer data before it enters your system."
+source_url: "https://flatfile.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "data-analysis"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/flatfile.com.ico"
+markdown: "## Overview\n\nFlatfile is data migration software that uses AI to extract, map, prepare and validate messy customer data before it enters your system.\n\n## Links\n\n- Website: <https://flatfile.com/>\n\nListed under Document Extraction, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

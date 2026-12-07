@@ -1,0 +1,11 @@
+name: "Graph-based Methods"
+description: "A category of vector database solutions and algorithms leveraging graph-based approaches for efficient similarity search and vector indexing, which are core to many vector database implementations in AI applications."
+source_url: "https://awesome.ecosyste.ms/lists/dangkhoasdc/awesome-vector-database"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/awesome.ecosyste.ms.ico"
+markdown: "## Graph-based Methods\r\n\r\n**Category:** Research Papers & Surveys\r\n\r\n**Description:**\r\nGraph-based Methods refer to a set of vector database solutions and algorithms that utilize graph structures for efficient similarity search and vector indexing. These methods are fundamental to many vector database implementations, especially in AI applications where finding similar items in large, high-dimensional datasets is required.\r\n\r\n**Features:**\r\n- Employ graph-based approaches for vector indexing and similarity search\r\n- Enhance efficiency in high-dimensional data retrieval\r\n- Widely used in AI and machine learning applications for nearest neighbor search\r\n- Form the basis for several state-of-the-art vector database systems\r\n\r\n**Tags:** graph-database, similarity-search, vector-indexing, ai\r\n\r\n**Source:** [awesome-vector-database: Graph-based Methods](https://awesome.ecosyste.ms/lists/dangkhoasdc/awesome-vector-database#category-Graph-based%20Methods)\n"
+updated_at: "2026-12-07 19:52"

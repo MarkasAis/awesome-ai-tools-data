@@ -1,0 +1,12 @@
+name: "pgvector-elixir"
+description: "pgvector-elixir is the Elixir client for pgvector, enabling vector similarity search from Elixir and Phoenix apps on Postgres, with Ecto integration and HNSW and IVF index support."
+source_url: "https://github.com/pgvector/pgvector-elixir"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# pgvector-elixir\r\n\r\nElixir wrapper for the pgvector PostgreSQL extension, providing vector types and similarity search support for Elixir applications using Ecto and Postgrex.\r\n\r\n---\r\n\r\n## Overview\r\n- **Type**: SDK / Library\r\n- **Ecosystem**: Elixir, PostgreSQL (pgvector)\r\n- **Category**: sdks-libraries\r\n- **License**: MIT\r\n- **Source**: https://github.com/pgvector/pgvector-elixir\r\n\r\n---\r\n\r\n## Features\r\n\r\n### Core Functionality\r\n- Elixir support for the [pgvector](https://github.com/pgvector/pgvector) PostgreSQL extension\r\n- Integration with:\r\n  - [Ecto](https://github.com/elixir-ecto/ecto)\r\n  - [Postgrex](https://github.com/elixir-ecto/postrex)\r\n- Provides vector column support for PostgreSQL-backed Elixir applications\r\n- Enables similarity / vector search workflows via pgvector from Elixir code\r\n\r\n### Usage & Integration\r\n- Distributed as a Hex dependency for Elixir projects\r\n- Simple dependency declaration in `mix.exs`:\r\n  ```elixir\r\n  {:pgvector, \"~> 0.3.0\"}\r\n  ```\r\n- Separate setup instructions for:\r\n  - Ecto-based applications\r\n  - Postgrex-based usage without Ecto\r\n- Includes an `examples` directory demonstrating practical usage patterns\r\n\r\n### Development & Maintenance\r\n- Changelog (`CHANGELOG.md`) documenting releases and changes\r\n- Automated workflows under `.github/workflows` (e.g., CI) for testing/quality\r\n- Test suite under `test/` for reliability\r\n\r\n---\r\n\r\n## Pricing\r\n- Open-source library available under the **MIT License**\r\n- No paid plans mentioned; free to use under the terms of the MIT license.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Nily AI"
+description: "Nily AI gathers over 20 assistants and models, such as ChatGPT-4o, Gemini, Llama and Claude, in one interface for writing, coding, design and summaries."
+source_url: "https://nily.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "llms"
+  - "content-generators"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/nily.ai.ico"
+markdown: "## Overview\n\nNily AI gathers over 20 assistants and models, such as ChatGPT-4o, Gemini, Llama and Claude, in one interface for writing, coding, design and summaries.\n\n## Links\n\n- Website: <https://nily.ai/>\n\nListed under AI Chatbots, Large Language Models, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

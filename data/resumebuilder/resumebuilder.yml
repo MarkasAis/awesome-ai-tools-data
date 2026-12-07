@@ -1,0 +1,13 @@
+name: "ResumeBuilder"
+description: "ResumeBuilder is a free online resume maker with over 30 templates that works on phone, tablet or computer, and uses AI with ATS-friendly layouts."
+source_url: "https://resumebuilder.com/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/resumebuilder.com.ico"
+markdown: "## Overview\n\nResumeBuilder is a free online resume maker with over 30 templates that works on phone, tablet or computer, and uses AI with ATS-friendly layouts.\n\n## Links\n\n- Website: <https://resumebuilder.com/>\n\nListed under Resumes & Cover Letters, Job Search.\n"
+updated_at: "2026-12-07 19:52"

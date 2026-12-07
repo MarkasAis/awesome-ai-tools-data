@@ -1,0 +1,12 @@
+name: "PaladinFi"
+description: "Pre-trade trust verification + swap router for AI agents on Base"
+source_url: "https://paladinfi.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/paladinfi.com.ico"
+markdown: "## Overview\r\n\r\nPaladinFi provides pre-trade trust verification and swap router services for AI agents on Base (8453).\r\n\r\n## Features\r\n\r\n- Pre-trade trust verification via POST /v1/trust-check\r\n- Live OFAC SDN screening (refreshed daily from U.S. Treasury XML)\r\n- GoPlus token security\r\n- Etherscan source verification\r\n- Anomaly heuristics\r\n- Free /v1/trust-check/preview returns sample fixtures for client testing\r\n- Swap router via /v1/quote\r\n- MCP-native swap router via 0x Settler\r\n- 10bps integrated fee\r\n- Non-custodial\r\n\r\n## Pricing\r\n\r\n$0.001 USDC per call for trust-check on Base mainnet.\r\n\r\n## Integrations\r\n\r\n- Swap MCP: https://swap.paladinfi.com/mcp\r\n- GitHub: https://github.com/paladinfi/paladin-swap-mcp\r\n- Health: https://swap.paladinfi.com/health\r\n- x402 payment protocol on Base (eip155:8453)\n"
+updated_at: "2026-12-07 19:52"

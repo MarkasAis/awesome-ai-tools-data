@@ -1,0 +1,15 @@
+name: "Copy.ai"
+description: "Copy.ai generates marketing copy, social media posts, and email content using AI. It includes workflow automation and multilingual support. A free plan with limited credits is offered, alongside paid subscriptions."
+source_url: "https://www.copy.ai/"
+featured: false
+category:
+  - "content-generators"
+  - "copywriting"
+  - "blog-writing"
+tags:
+  - "free-plan"
+  - "api"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/copy.ai.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://www.copy.ai/>\n"
+updated_at: "2026-12-07 19:52"

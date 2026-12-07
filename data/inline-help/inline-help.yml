@@ -1,0 +1,12 @@
+name: "Inline Help"
+description: "Inline Help is a no-code, AI-driven assistance tool for users that answers customer questions before they are asked."
+source_url: "https://inlinehelp.com/"
+featured: false
+category:
+  - "customer-support"
+tags:
+  - "no-code"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/inlinehelp.com.ico"
+markdown: "## Overview\n\nInline Help is a no-code, AI-driven assistance tool for users that answers customer questions before they are asked.\n\n## Links\n\n- Website: <https://inlinehelp.com/>\n\nListed under Customer Support.\n"
+updated_at: "2026-12-07 19:52"

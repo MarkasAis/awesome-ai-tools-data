@@ -1,0 +1,12 @@
+name: "uPass AI"
+description: "Students paste in AI-written text and uPass AI checks it with a detector and rewrites it so it reads as human, aimed at school and college assignments."
+source_url: "https://upass.ai/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "ai-detectors"
+tags: []
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/upass.ai.ico"
+markdown: "## Overview\n\nStudents paste in AI-written text and uPass AI checks it with a detector and rewrites it so it reads as human, aimed at school and college assignments.\n\n## Links\n\n- Website: <https://upass.ai/>\n\nListed under AI Humanizers, AI Content Detectors.\n"
+updated_at: "2026-12-07 19:52"

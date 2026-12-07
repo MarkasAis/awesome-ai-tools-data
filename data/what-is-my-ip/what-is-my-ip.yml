@@ -1,0 +1,13 @@
+name: "What Is My IP"
+description: "A free service to check your public IPv4 and IPv6 address and related request data through an API with different output formats for automation, scripts, and network troubleshooting."
+source_url: "https://www.whatismyip.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/whatismyip.com.ico"
+markdown: "## Overview\r\n\r\nWhat Is My IP is a free service to check public IP addresses.\r\n\r\n## Features\r\n\r\n- Check public IPv4 and IPv6 address\r\n- Related request data\r\n- API with different output formats\r\n- For automation, scripts, and network troubleshooting\r\n\r\n## Pricing\r\n\r\nFree.\n"
+updated_at: "2026-12-07 19:52"

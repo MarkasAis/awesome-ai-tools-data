@@ -1,0 +1,14 @@
+name: "CastReader"
+description: "CastReader is a free Chrome extension that reads any webpage aloud in natural AI voices across 40 or more languages while highlighting each paragraph."
+source_url: "https://castreader.ai/"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "browser-extension"
+  - "free-plan"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/castreader.ai.ico"
+markdown: "## Overview\n\nCastReader is a free Chrome extension that reads any webpage aloud in natural AI voices across 40 or more languages while highlighting each paragraph.\n\n## Links\n\n- Website: <https://castreader.ai/>\n\nListed under Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

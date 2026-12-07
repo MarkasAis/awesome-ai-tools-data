@@ -1,0 +1,12 @@
+name: "WebShop"
+description: "E-commerce environment for grounded language agents, providing a simulated web shopping environment for testing agent capabilities."
+source_url: "https://webshop-pnlp.github.io/"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/webshop-pnlp.github.io.ico"
+markdown: "## Overview\r\n\r\nWebShop is an e-commerce environment designed for grounded language agents, providing a simulated web shopping environment for testing agent capabilities.\r\n\r\n## Features\r\n\r\n- E-commerce simulation environment\r\n- Grounded language agent testing\r\n- Web shopping scenario simulation\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "Price Per Token"
+description: "Price Per Token lets you compare what language model APIs cost across 300+ models and over 30 providers, with token counting, cost calculators and benchmark figures."
+source_url: "https://pricepertoken.com/"
+featured: false
+category:
+  - "llms"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/pricepertoken.com.ico"
+markdown: "## Overview\n\nPrice Per Token lets you compare what language model APIs cost across 300+ models and over 30 providers, with token counting, cost calculators and benchmark figures.\n\n## Links\n\n- Website: <https://pricepertoken.com/>\n\nListed under Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

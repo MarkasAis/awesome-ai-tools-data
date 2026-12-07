@@ -1,0 +1,13 @@
+name: "Snowpixel"
+description: "Snowpixel animates still images into short videos and offers a playground and an API, plus generation of images, audio, music and 3D objects. Video starts at 2 credits."
+source_url: "https://snowpixel.app/"
+featured: false
+category:
+  - "image-to-video"
+  - "video-generators"
+tags:
+  - "api"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/snowpixel.app.ico"
+markdown: "## Overview\n\nSnowpixel animates still images into short videos and offers a playground and an API, plus generation of images, audio, music and 3D objects. Video starts at 2 credits.\n\n## Links\n\n- Website: <https://snowpixel.app/>\n\nListed under Image to Video, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

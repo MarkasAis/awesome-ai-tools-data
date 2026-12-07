@@ -1,0 +1,13 @@
+name: "Theneo"
+description: "Theneo is an API documentation tool where people and AI agents co-author docs, offering private developer portals, simultaneous editing, release notes and an in-docs AI assistant."
+source_url: "https://theneo.io/"
+featured: false
+category:
+  - "api-docs"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/theneo.io.ico"
+markdown: "## Overview\n\nTheneo is an API documentation tool where people and AI agents co-author docs, offering private developer portals, simultaneous editing, release notes and an in-docs AI assistant.\n\n## Links\n\n- Website: <https://theneo.io/>\n\nListed under API Design & Documentation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

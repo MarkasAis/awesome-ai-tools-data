@@ -1,0 +1,14 @@
+name: "FluxPro AI"
+description: "FluxPro AI is a web image generator built on the FLUX.1 Pro, Dev and Schnell models, producing photorealistic pictures, artwork and concept designs from text."
+source_url: "https://fluxpro.ai/"
+featured: false
+category:
+  - "text-to-image"
+  - "image-generators"
+  - "art-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/fluxpro.ai.ico"
+markdown: "## Overview\n\nFluxPro AI is a web image generator built on the FLUX.1 Pro, Dev and Schnell models, producing photorealistic pictures, artwork and concept designs from text.\n\n## Links\n\n- Website: <https://fluxpro.ai/>\n\nListed under Text to Image, AI Image Generators, AI Art Generators.\n"
+updated_at: "2026-12-07 19:52"

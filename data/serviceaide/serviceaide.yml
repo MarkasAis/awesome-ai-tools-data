@@ -1,0 +1,13 @@
+name: "Serviceaide"
+description: "Enterprise service management software that uses virtual agents and automation to handle IT and business requests and manage knowledge."
+source_url: "https://serviceaide.com/"
+featured: false
+category:
+  - "customer-support"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/serviceaide.com.ico"
+markdown: "## Overview\n\nEnterprise service management software that uses virtual agents and automation to handle IT and business requests and manage knowledge.\n\n## Links\n\n- Website: <https://serviceaide.com/>\n\nListed under Customer Support, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

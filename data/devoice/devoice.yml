@@ -1,0 +1,15 @@
+name: "DeVoice"
+description: "DeVoice transcribes audio and video into timestamped text in over a hundred languages and cleans up recordings by removing background noise."
+source_url: "https://devoice.io/"
+featured: false
+category:
+  - "transcription"
+  - "audio-editing"
+  - "speech-to-text"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/devoice.io.ico"
+markdown: "## Overview\n\nDeVoice transcribes audio and video into timestamped text in over a hundred languages and cleans up recordings by removing background noise.\n\n## Links\n\n- Website: <https://devoice.io/>\n\nListed under Transcription, Audio Editing & Enhancement, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

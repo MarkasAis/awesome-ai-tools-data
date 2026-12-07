@@ -1,0 +1,13 @@
+name: "Barrion"
+description: "Barrion runs AI-driven penetration tests against web apps and APIs, either continuously or whenever you ask, and confirms each finding against the live app before reporting it."
+source_url: "https://barrion.io/ai-pentesting"
+featured: false
+category:
+  - "ai-security"
+  - "testing-qa"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/barrion.io.ico"
+markdown: "## Overview\n\nBarrion runs AI-driven penetration tests against web apps and APIs, either continuously or whenever you ask, and confirms each finding against the live app before reporting it.\n\n## Links\n\n- Website: <https://barrion.io/ai-pentesting>\n\nListed under AI Security, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Feroot"
+description: "Feroot uses AI agents to watch scripts and trackers on websites and mobile apps around the clock, helping teams meet PCI DSS, HIPAA, GDPR and similar privacy and security rules."
+source_url: "https://feroot.com/"
+featured: false
+category:
+  - "ai-security"
+  - "monitoring-logs"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/feroot.com.ico"
+markdown: "## Overview\n\nFeroot uses AI agents to watch scripts and trackers on websites and mobile apps around the clock, helping teams meet PCI DSS, HIPAA, GDPR and similar privacy and security rules.\n\n## Links\n\n- Website: <https://feroot.com/>\n\nListed under AI Security, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

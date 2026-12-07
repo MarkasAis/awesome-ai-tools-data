@@ -1,0 +1,11 @@
+name: "b0x402"
+description: "AI-powered crypto intelligence API: meme coin signals, DeFi"
+source_url: "https://x402-cf-worker.mulberry-boar.workers.dev/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/x402-cf-worker.mulberry-boar.workers.dev.ico"
+markdown: "## Overview\r\n\r\nb0x402 is an AI-powered crypto intelligence API that provides meme coin signals, DeFi sentiment analysis, market equilibrium analysis, and wallet profiling on the Base network.\r\n\r\n## Features\r\n\r\n- Meme coin signals\r\n- DeFi sentiment analysis\r\n- Market equilibrium analysis\r\n- Wallet profiling\r\n- x402 USDC payment on Base\r\n- Pay-per-call pricing model\r\n\r\n## Pricing\r\n\r\n- $0.01–0.10 USDC per call\r\n\r\n## Deployment\r\n\r\nCloud-hosted (Cloudflare Workers)\n"
+updated_at: "2026-12-07 19:52"

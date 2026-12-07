@@ -1,0 +1,15 @@
+name: "Solenta"
+description: "Solenta is a free desktop app for running coding agents such as Grok, Kimi, OpenCode, Cursor, Codex and Claude Code in parallel, with a worktree per thread and shared memory."
+source_url: "https://github.com/currentbits/solenta"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSolenta is a free desktop app for running coding agents such as Grok, Kimi, OpenCode, Cursor, Codex and Claude Code in parallel, with a worktree per thread and shared memory.\n\n## Links\n\n- Repository: <https://github.com/currentbits/solenta>\n\nLicense: MIT.\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

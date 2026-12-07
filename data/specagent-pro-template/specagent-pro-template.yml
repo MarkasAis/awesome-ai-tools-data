@@ -1,0 +1,13 @@
+name: "SpecAgent Pro Template"
+description: "SpecAgent Pro Template is a starting project, rather than a plugin, that coordinates multiple Claude Code sessions in separate roles for complex multi-package software."
+source_url: "https://github.com/ghvinashvili/specagent"
+featured: false
+category:
+  - "code-assistants"
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSpecAgent Pro Template is a starting project, rather than a plugin, that coordinates multiple Claude Code sessions in separate roles for complex multi-package software.\n\n## Links\n\n- Repository: <https://github.com/ghvinashvili/specagent>\n\nLicense: Apache-2.0.\n\nListed under Code Assistants, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

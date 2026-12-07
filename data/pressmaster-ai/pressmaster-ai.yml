@@ -1,0 +1,13 @@
+name: "Pressmaster.ai"
+description: "Pressmaster helps founders and executives publish thought leadership that sounds like them, building a personal knowledge base the AI draws on for posts and articles."
+source_url: "https://pressmaster.ai/"
+featured: false
+category:
+  - "content-generators"
+  - "social-media"
+  - "marketing-content"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/pressmaster.ai.ico"
+markdown: "## Overview\n\nPressmaster helps founders and executives publish thought leadership that sounds like them, building a personal knowledge base the AI draws on for posts and articles.\n\n## Links\n\n- Website: <https://pressmaster.ai/>\n\nListed under Content Generators, Social Media Management, Marketing Content & Plans.\n"
+updated_at: "2026-12-07 19:52"

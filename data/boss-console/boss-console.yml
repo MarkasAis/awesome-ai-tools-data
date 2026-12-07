@@ -1,0 +1,14 @@
+name: "BOSS Console"
+description: "BOSS Console is a small operating system for always-on agents, letting you build an agent with real tools and open live sessions from the command line."
+source_url: "https://bossconsole.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "desktop-app"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/bossconsole.ai.ico"
+markdown: "## Overview\n\nBOSS Console is a small operating system for always-on agents, letting you build an agent with real tools and open live sessions from the command line.\n\n## Links\n\n- Website: <https://bossconsole.ai/>\n\nListed under Agent Builders & Frameworks, Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

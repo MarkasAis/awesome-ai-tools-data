@@ -1,0 +1,12 @@
+name: "QuickSilver Pro"
+description: "An aggregator-type OpenAI-compatible gateway offering one key for frontier and open models (Claude, GPT, Gemini, DeepSeek, Qwen, Kimi, GLM). Pay-as-you-go pricing. Public pricing JSON at /pricing.json. Operated by MachineFi Labs (claimed). Card payment accepted."
+source_url: "https://quicksilverpro.io/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/quicksilverpro.io.ico"
+markdown: "## Overview\r\n\r\nQuickSilver Pro is an aggregator-type OpenAI-compatible gateway providing one key for frontier and open models including Claude, GPT, Gemini, DeepSeek, Qwen, Kimi, and GLM.\r\n\r\n## Features\r\n\r\n- Aggregator-type gateway\r\n- OpenAI-compatible\r\n- One key for frontier and open models (Claude, GPT, Gemini, DeepSeek, Qwen, Kimi, GLM)\r\n- Pay-as-you-go pricing\r\n- Public pricing JSON at /pricing.json\r\n- Operated by MachineFi Labs (claimed)\r\n- Card payment accepted\r\n\r\n## Pricing\r\n\r\nPaid service with pay-as-you-go pricing. Card payment accepted. Prices change frequently; verify on-site.\r\n\r\n## Deployment\r\n\r\nCloud-hosted aggregator service.\n"
+updated_at: "2026-12-07 19:52"

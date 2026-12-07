@@ -1,0 +1,12 @@
+name: "GigRadar"
+description: "An AI agent for agencies on Upwork that sends job alerts, writes personalized proposals, places bids automatically and reports on conversions."
+source_url: "https://gigradar.io/"
+featured: false
+category:
+  - "lead-generation"
+  - "sales-assistants"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/gigradar.io.ico"
+markdown: "## Overview\n\nAn AI agent for agencies on Upwork that sends job alerts, writes personalized proposals, places bids automatically and reports on conversions.\n\n## Links\n\n- Website: <https://gigradar.io/>\n\nListed under Lead Generation, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "NVIDIA cuDF"
+description: "NVIDIA cuDF is an open-source Python GPU DataFrame library built on Apache Arrow. It speeds up data engines such as Apache Spark, pandas and Polars on NVIDIA hardware."
+source_url: "https://github.com/NVIDIA/cudf"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nNVIDIA cuDF is an open-source GPU DataFrame library that provides pandas-like APIs for data processing accelerated by NVIDIA GPUs. Built on Apache Arrow, it utilizes GPU parallelism and memory bandwidth to accelerate data processing and analytics workflows.\r\n\r\n## Key Capabilities\r\n\r\n- Accelerates popular data engines including Apache Spark, pandas, and Polars\r\n- Built on Apache Arrow columnar memory format\r\n- Utilizes GPU parallelism and memory bandwidth for high-throughput processing\r\n- Native compatibility with DuckDB\r\n- Serves as the data-processing foundation of the Sirius GPU-accelerated database\r\n\r\n## Use Cases\r\n\r\n- Large-scale data processing and analytics\r\n- Real-time data transformation pipelines\r\n- GPU-accelerated SQL query execution\r\n- Data preprocessing for machine learning and AI workloads\r\n\r\n## Licensing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

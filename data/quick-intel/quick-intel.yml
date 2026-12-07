@@ -1,0 +1,12 @@
+name: "Quick Intel"
+description: "A security suite for crypto projects that analyzes smart contract risk in real time and flags scams across multiple blockchains."
+source_url: "https://quickintel.io/"
+featured: false
+category:
+  - "ai-security"
+  - "investing-trading"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/quickintel.io.ico"
+markdown: "## Overview\n\nA security suite for crypto projects that analyzes smart contract risk in real time and flags scams across multiple blockchains.\n\n## Links\n\n- Website: <https://quickintel.io/>\n\nListed under AI Security, Investing & Trading.\n"
+updated_at: "2026-12-07 19:52"

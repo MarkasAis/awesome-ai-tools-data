@@ -1,0 +1,15 @@
+name: "Imagine"
+description: "Imagine is a free Mac app for vibe coding, open source. You supply your own coding-agent subscription and backend, and it produces apps for iOS, Android and the web with a full stack."
+source_url: "https://imagine.dev/"
+featured: false
+category:
+  - "app-builders"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/imagine.dev.ico"
+markdown: "## Overview\n\nImagine is a free Mac app for vibe coding, open source. You supply your own coding-agent subscription and backend, and it produces apps for iOS, Android and the web with a full stack.\n\n## Links\n\n- Website: <https://imagine.dev/>\n\nListed under AI App Builders, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "agent-runbook"
+description: "This Python CLI compiles contract-based runbooks, written in YAML, into agent skill files that Claude Code and Codex can run, so you can define workflows of many steps using loops, branches, parallelism and checkpoints."
+source_url: "https://github.com/KnoxOps/agent-runbook"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+tags:
+  - "open-source"
+  - "cli"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThis Python CLI compiles contract-based runbooks, written in YAML, into agent skill files that Claude Code and Codex can run, so you can define workflows of many steps using loops, branches, parallelism and checkpoints.\n\n## Links\n\n- Repository: <https://github.com/KnoxOps/agent-runbook>\n\nLicense: Apache-2.0.\n\nListed under Agent Builders & Frameworks, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

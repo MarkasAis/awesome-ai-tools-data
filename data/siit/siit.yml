@@ -1,0 +1,13 @@
+name: "Siit"
+description: "Siit is a service desk with AI for IT and internal ops, pulling company data together to automate business processes."
+source_url: "https://siit.io/"
+featured: false
+category:
+  - "customer-support"
+  - "workflow-automation"
+tags:
+  - "plugin"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/siit.io.ico"
+markdown: "## Overview\n\nSiit is a service desk with AI for IT and internal ops, pulling company data together to automate business processes.\n\n## Links\n\n- Website: <https://siit.io/>\n\nListed under Customer Support, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

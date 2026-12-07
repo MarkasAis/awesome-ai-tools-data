@@ -1,0 +1,11 @@
+name: "Chroma Explorer"
+description: "Chroma Explorer is a macOS desktop app with a graphical interface for ChromaDB, used to manage collections and embeddings. It offers batch operations and real-time queries, useful for visual debugging."
+source_url: "https://www.chroma-explorer.com/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/chroma-explorer.com.ico"
+markdown: "## Overview\r\n\r\nChroma Explorer is a native macOS desktop application that provides a graphical user interface for managing ChromaDB vector databases locally or remotely.\r\n\r\n## Features\r\n\r\n- Native macOS application with intuitive interface\r\n- Browse and manage ChromaDB collections\r\n- View and edit documents and metadata\r\n- Inspect vector embeddings\r\n- Query testing and debugging\r\n- Local and remote database support\r\n- Real-time data visualization\r\n- Export and import capabilities\r\n\r\n## Key Capabilities\r\n\r\n- **Collection Management**: Create, delete, and modify collections with ease\r\n- **Document Browser**: View documents with their embeddings and metadata\r\n- **Query Interface**: Test similarity searches and view results\r\n- **Metadata Editor**: Edit document metadata directly in the UI\r\n- **Connection Manager**: Connect to multiple ChromaDB instances\r\n\r\n## System Requirements\r\n\r\n- macOS 11.0 or later\r\n- ChromaDB instance (local or remote)\r\n\r\n## Use Cases\r\n\r\n- Development and debugging of ChromaDB applications\r\n- Data exploration and analysis\r\n- Database administration tasks\r\n- Educational purposes for learning vector databases\r\n\r\n## Pricing\r\n\r\nCommercial desktop application with free trial available.\n"
+updated_at: "2026-12-07 19:52"

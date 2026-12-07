@@ -1,0 +1,14 @@
+name: "mnml.ai"
+description: "An AI studio for architects: feed it a sketch, photo or a view from Rhino, Revit, SketchUp or Archicad and get a render ready to show clients, then refine it. Free credits are included."
+source_url: "https://mnml.ai/"
+featured: false
+category:
+  - "interior-architecture"
+  - "image-to-image"
+  - "design-assistants"
+tags:
+  - "free-trial"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/mnml.ai.ico"
+markdown: "## Overview\n\nAn AI studio for architects: feed it a sketch, photo or a view from Rhino, Revit, SketchUp or Archicad and get a render ready to show clients, then refine it. Free credits are included.\n\n## Links\n\n- Website: <https://mnml.ai/>\n\nListed under Interior & Architecture, Image to Image, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

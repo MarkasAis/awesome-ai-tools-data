@@ -1,0 +1,13 @@
+name: "TemplateFox"
+description: "PDF generation API with a visual template editor, dynamic data merging, and SDKs for 7 languages. Free plan includes 60 PDFs/month and 3 templates."
+source_url: "https://templatefox.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/templatefox.com.ico"
+markdown: "## Overview\r\n\r\nTemplateFox is a PDF generation API with a visual template editor.\r\n\r\n## Features\r\n\r\n- PDF generation API\r\n- Visual template editor\r\n- Dynamic data merging\r\n- SDKs for 7 languages\r\n- Free plan: 60 PDFs/month and 3 templates\r\n\r\n## Pricing\r\n\r\nFree plan includes 60 PDFs/month and 3 templates.\n"
+updated_at: "2026-12-07 19:52"

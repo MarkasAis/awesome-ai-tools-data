@@ -1,0 +1,13 @@
+name: "Astryx"
+description: "Astryx is a customizable design system for React, released as open source, with more than 160 accessible components, theming, templates and tooling that coding agents can work with."
+source_url: "https://astryx.atmeta.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "ui-ux-design"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/astryx.atmeta.com.ico"
+markdown: "## Overview\n\nAstryx is a customizable design system for React, released as open source, with more than 160 accessible components, theming, templates and tooling that coding agents can work with.\n\n## Links\n\n- Website: <https://astryx.atmeta.com/>\n\nListed under Developer Tools, UI & UX Design.\n"
+updated_at: "2026-12-07 19:52"

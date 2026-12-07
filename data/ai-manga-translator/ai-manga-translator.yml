@@ -1,0 +1,13 @@
+name: "AI Manga Translator"
+description: "AI Manga Translator reads the text on uploaded manga pages and renders it in another language, leaving the original artwork untouched. Readers and scanlators can convert pages in a click."
+source_url: "https://aimangatranslator.com/"
+featured: false
+category:
+  - "image-translators"
+  - "translation"
+  - "ocr"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/aimangatranslator.com.ico"
+markdown: "## Overview\n\nAI Manga Translator reads the text on uploaded manga pages and renders it in another language, leaving the original artwork untouched. Readers and scanlators can convert pages in a click.\n\n## Links\n\n- Website: <https://aimangatranslator.com/>\n\nListed under Image Translators, Translation, OCR.\n"
+updated_at: "2026-12-07 19:52"

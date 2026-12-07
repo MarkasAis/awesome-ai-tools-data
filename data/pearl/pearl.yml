@@ -1,0 +1,13 @@
+name: "Pearl"
+description: "FDA-cleared dental AI software that spots disease on radiographs for dentists and dental groups, and surfaces practice performance data."
+source_url: "https://hellopearl.com/"
+featured: false
+category:
+  - "health-medicine"
+  - "image-recognition"
+tags:
+  - "enterprise"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/hellopearl.com.ico"
+markdown: "## Overview\n\nFDA-cleared dental AI software that spots disease on radiographs for dentists and dental groups, and surfaces practice performance data.\n\n## Links\n\n- Website: <https://hellopearl.com/>\n\nListed under Health & Medicine, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

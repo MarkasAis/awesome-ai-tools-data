@@ -1,0 +1,12 @@
+name: "Meta-World"
+description: "Benchmark for multi-task and meta reinforcement learning, providing a suite of manipulation tasks for testing RL agents."
+source_url: "https://meta-world.github.io/"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/meta-world.github.io.ico"
+markdown: "## Overview\r\n\r\nMeta-World is a benchmark for multi-task and meta reinforcement learning, providing a suite of manipulation tasks for testing RL agents.\r\n\r\n## Features\r\n\r\n- Multi-task RL benchmark\r\n- Manipulation task suite\r\n- Meta reinforcement learning testing\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "MindStudio"
+description: "MindStudio is a visual builder for AI agents that individuals, teams and enterprises can use without coding, with over 100 templates and optional code extensions."
+source_url: "https://mindstudio.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/mindstudio.ai.ico"
+markdown: "## Overview\n\nMindStudio is a visual builder for AI agents that individuals, teams and enterprises can use without coding, with over 100 templates and optional code extensions.\n\n## Links\n\n- Website: <https://mindstudio.ai/>\n\nListed under Agent Builders & Frameworks, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

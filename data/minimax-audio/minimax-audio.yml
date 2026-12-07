@@ -1,0 +1,13 @@
+name: "MiniMax Audio"
+description: "MiniMax generates lifelike voices and music with its Speech 2.6 and Music 2.0 models, and the site notes a limited-time free offer. It was formerly Hailuo Audio."
+source_url: "https://www.minimax.io/audio"
+featured: false
+category:
+  - "text-to-speech"
+  - "music-generators"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/minimax.io.ico"
+markdown: "## Overview\n\nMiniMax generates lifelike voices and music with its Speech 2.6 and Music 2.0 models, and the site notes a limited-time free offer. It was formerly Hailuo Audio.\n\n## Links\n\n- Website: <https://www.minimax.io/audio>\n\nListed under Text to Speech, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

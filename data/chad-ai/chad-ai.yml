@@ -1,0 +1,13 @@
+name: "Chad AI"
+description: "Chad AI is a Russian-language chatbot site giving access to ChatGPT-style models without a VPN to write text, produce code and answer questions."
+source_url: "https://chadgpt.ru/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "content-generators"
+tags:
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/chadgpt.ru.ico"
+markdown: "## Overview\n\nChad AI is a Russian-language chatbot site giving access to ChatGPT-style models without a VPN to write text, produce code and answer questions.\n\n## Links\n\n- Website: <https://chadgpt.ru/>\n\nListed under AI Chatbots, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

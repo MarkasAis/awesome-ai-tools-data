@@ -1,0 +1,11 @@
+name: "Checksum"
+description: "Checksum automatically generates end-to-end tests from user sessions and production traffic using AI. It integrates with Playwright and Cypress to keep tests in sync with application changes."
+source_url: "https://checksum.ai/"
+featured: false
+category:
+  - "testing-qa"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/checksum.ai.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://checksum.ai/>\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "unpkg.ai"
+description: "unpkg.ai generates JavaScript modules on request through a URL, using LLMs and including TypeScript signatures, so you can prototype quickly without signing up or using keys."
+source_url: "https://unpkg.ai/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/unpkg.ai.ico"
+markdown: "## Overview\n\nunpkg.ai generates JavaScript modules on request through a URL, using LLMs and including TypeScript signatures, so you can prototype quickly without signing up or using keys.\n\n## Links\n\n- Website: <https://unpkg.ai/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

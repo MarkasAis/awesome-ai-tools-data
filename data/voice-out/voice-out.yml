@@ -1,0 +1,15 @@
+name: "Voice Out"
+description: "Voice Out is a Chrome extension that reads Google Docs, PDFs, webpages and books aloud in over 60 languages and 100 voices. It can be used free."
+source_url: "https://voiceout.app/"
+featured: false
+category:
+  - "text-to-speech"
+  - "browser-assistants"
+tags:
+  - "browser-extension"
+  - "free-plan"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/voiceout.app.ico"
+markdown: "## Overview\n\nVoice Out is a Chrome extension that reads Google Docs, PDFs, webpages and books aloud in over 60 languages and 100 voices. It can be used free.\n\n## Links\n\n- Website: <https://voiceout.app/>\n\nListed under Text to Speech, Browser Assistants & Extensions.\n"
+updated_at: "2026-12-07 19:52"

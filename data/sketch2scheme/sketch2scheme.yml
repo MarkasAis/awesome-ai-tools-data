@@ -1,0 +1,12 @@
+name: "Sketch2Scheme"
+description: "Sketch2Scheme reads hand-drawn diagrams, including flowcharts, wiring layouts, floor plans and whiteboard notes, and rebuilds them as editable files for draw.io, PNG or SVG."
+source_url: "https://sketch2scheme.com/"
+featured: false
+category:
+  - "diagrams-flowcharts"
+  - "image-recognition"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/sketch2scheme.com.ico"
+markdown: "## Overview\n\nSketch2Scheme reads hand-drawn diagrams, including flowcharts, wiring layouts, floor plans and whiteboard notes, and rebuilds them as editable files for draw.io, PNG or SVG.\n\n## Links\n\n- Website: <https://sketch2scheme.com/>\n\nListed under Diagrams & Flowcharts, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

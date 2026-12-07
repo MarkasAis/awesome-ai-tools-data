@@ -1,0 +1,12 @@
+name: "Schema Markup Generator"
+description: "Free structured data generator from TechnicalSEO.com that creates schema.org JSON-LD markup for web pages. Supports multiple schema types for improving content machine-readability by AI search engines."
+source_url: "https://technicalseo.com/tools/schema-markup-generator"
+featured: false
+category:
+  - "ai-search-visibility"
+tags:
+  - "free-plan"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/technicalseo.com.ico"
+markdown: "## Overview\r\n\r\nSchema Markup Generator is a free tool from TechnicalSEO.com that generates schema.org JSON-LD structured data markup for web pages to improve machine-readability by search engines and AI models.\r\n\r\n## Features\r\n\r\n- Free structured data generation\r\n- schema.org JSON-LD markup creation\r\n- Multiple schema type support\r\n- AI search machine-readability improvement\r\n\r\n## Pricing\r\n\r\nFree.\n"
+updated_at: "2026-12-07 19:52"

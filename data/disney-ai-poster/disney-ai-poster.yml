@@ -1,0 +1,13 @@
+name: "Disney AI Poster"
+description: "Makes animated-movie style posters from a photo or a text prompt, with options to customize the result."
+source_url: "https://disneyaiposter.com/"
+featured: false
+category:
+  - "posters-banners"
+  - "image-to-image"
+  - "art-generators"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/disneyaiposter.com.ico"
+markdown: "## Overview\n\nMakes animated-movie style posters from a photo or a text prompt, with options to customize the result.\n\n## Links\n\n- Website: <https://disneyaiposter.com/>\n\nListed under Posters, Banners & Covers, Image to Image, AI Art Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "FluentDB"
+description: "A Mac-native app for working with databases, with an AI assistant. Ask questions in plain English and receive SQL for PostgreSQL, MySQL and SQLite."
+source_url: "https://fluentdb.ai/"
+featured: false
+category:
+  - "sql-database"
+  - "developer-tools"
+tags:
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/fluentdb.ai.ico"
+markdown: "## Overview\n\nA Mac-native app for working with databases, with an AI assistant. Ask questions in plain English and receive SQL for PostgreSQL, MySQL and SQLite.\n\n## Links\n\n- Website: <https://fluentdb.ai/>\n\nListed under SQL & Database Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

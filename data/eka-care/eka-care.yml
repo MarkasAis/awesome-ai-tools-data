@@ -1,0 +1,13 @@
+name: "Eka Care"
+description: "Eka Care is an Indian health platform offering doctors an AI-driven electronic medical records system, plus tools for running hospitals, ABHA connectivity and APIs for developers."
+source_url: "https://eka.care/"
+featured: false
+category:
+  - "health-medicine"
+  - "document-assistants"
+tags:
+  - "api"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/eka.care.ico"
+markdown: "## Overview\n\nEka Care is an Indian health platform offering doctors an AI-driven electronic medical records system, plus tools for running hospitals, ABHA connectivity and APIs for developers.\n\n## Links\n\n- Website: <https://eka.care/>\n\nListed under Health & Medicine, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

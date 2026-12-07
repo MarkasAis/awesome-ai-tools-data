@@ -1,0 +1,14 @@
+name: "Studyable"
+description: "Studyable is a free study app that gives step-by-step help on any school subject, AI tutors that handle math and images, flashcards, and essay feedback from a grader."
+source_url: "https://studyable.app/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+  - "essay-checkers"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/studyable.app.ico"
+markdown: "## Overview\n\nStudyable is a free study app that gives step-by-step help on any school subject, AI tutors that handle math and images, flashcards, and essay feedback from a grader.\n\n## Links\n\n- Website: <https://studyable.app/>\n\nListed under Homework Help, Learning Assistants, Essay Graders & Feedback.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "讯飞翻译"
+description: "讯飞翻译 translates PDF, Word, Excel and PPT files across 22 formats and over 60 languages with Chinese, keeping the original layout, and also reads text in images."
+source_url: "https://fanyi.xfyun.cn/"
+featured: false
+category:
+  - "translation"
+  - "image-translators"
+  - "ocr"
+tags:
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/fanyi.xfyun.cn.ico"
+markdown: "## Overview\n\n讯飞翻译 translates PDF, Word, Excel and PPT files across 22 formats and over 60 languages with Chinese, keeping the original layout, and also reads text in images.\n\n## Links\n\n- Website: <https://fanyi.xfyun.cn/>\n\nListed under Translation, Image Translators, OCR.\n"
+updated_at: "2026-12-07 19:52"

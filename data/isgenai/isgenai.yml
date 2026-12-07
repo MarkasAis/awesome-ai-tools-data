@@ -1,0 +1,13 @@
+name: "isGenAI"
+description: "isGenAI is a free checker that looks for recorded signs of AI use in an image, text, file or link, such as C2PA provenance data, IPTC labels and stored prompts, plus an MCP server and a REST API that needs no key."
+source_url: "https://isgenai.com/"
+featured: false
+category:
+  - "ai-detectors"
+tags:
+  - "free-plan"
+  - "api"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/isgenai.com.ico"
+markdown: "## Overview\n\nisGenAI is a free checker that looks for recorded signs of AI use in an image, text, file or link, such as C2PA provenance data, IPTC labels and stored prompts, plus an MCP server and a REST API that needs no key.\n\n## Links\n\n- Website: <https://isgenai.com/>\n\nListed under AI Content Detectors.\n"
+updated_at: "2026-12-07 19:52"

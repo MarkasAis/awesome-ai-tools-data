@@ -1,0 +1,14 @@
+name: "System One API"
+description: "System One API is a decision service for AI agents that returns classifications, scores and probabilities for yes-or-no questions as structured answers over HTTP, with an open-source TypeScript SDK for typed clients."
+source_url: "https://system-one.dev/en/api"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "model-apis-hosting"
+tags:
+  - "api"
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/system-one.dev.ico"
+markdown: "## Overview\n\nSystem One API is a decision service for AI agents that returns classifications, scores and probabilities for yes-or-no questions as structured answers over HTTP, with an open-source TypeScript SDK for typed clients.\n\n## Links\n\n- Website: <https://system-one.dev/en/api>\n\nListed under Agent Infrastructure, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

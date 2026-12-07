@@ -1,0 +1,12 @@
+name: "Lambda Cloud"
+description: "Lambda Cloud rents out NVIDIA GPU instances, from older V100 cards up to the newest Blackwell systems, for teams training and running deep learning models."
+source_url: "https://lambda.com/cloud"
+featured: false
+category:
+  - "gpu-cloud"
+  - "ml-platforms"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/lambda.com.ico"
+markdown: "## Overview\n\nLambda Cloud rents out NVIDIA GPU instances, from older V100 cards up to the newest Blackwell systems, for teams training and running deep learning models.\n\n## Links\n\n- Website: <https://lambda.com/cloud>\n\nListed under GPU Cloud, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

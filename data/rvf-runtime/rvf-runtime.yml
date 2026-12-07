@@ -1,0 +1,12 @@
+name: "rvf-runtime"
+description: "Runtime engine for RVF including store API, copy-on-write, and compaction features. Powers persistent and efficient vector data management in RuVector applications."
+source_url: "https://crates.io/crates/rvf-runtime"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nRVF runtime provides the core execution environment for RVF containers.\r\n\r\n## Features\r\n\r\n- Store API\r\n- Copy-on-write (COW) engine\r\n- Automatic compaction\r\n- High-performance vector storage\r\n\r\n## Pricing\r\n\r\nOpen source under MIT license.\n"
+updated_at: "2026-12-07 19:52"

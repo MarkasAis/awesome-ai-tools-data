@@ -1,0 +1,15 @@
+name: "Credal.ai"
+description: "Credal builds governed MCP servers out of your business systems, so people can ask questions about company knowledge from Cursor, Claude, ChatGPT or in-house apps, with access rules enforced."
+source_url: "https://credal.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "knowledge-management"
+  - "agent-builders"
+tags:
+  - "enterprise"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/credal.ai.ico"
+markdown: "## Overview\n\nCredal builds governed MCP servers out of your business systems, so people can ask questions about company knowledge from Cursor, Claude, ChatGPT or in-house apps, with access rules enforced.\n\n## Links\n\n- Website: <https://credal.ai/>\n\nListed under Agent Infrastructure, Knowledge Bases, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

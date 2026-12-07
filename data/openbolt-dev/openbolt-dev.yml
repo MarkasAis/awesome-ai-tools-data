@@ -1,0 +1,13 @@
+name: "OpenBolt.dev"
+description: "OpenBolt is an open-source builder that generates, edits and deploys full-stack projects from prompts."
+source_url: "https://openbolt.dev/"
+featured: false
+category:
+  - "app-builders"
+  - "code-assistants"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/openbolt.dev.ico"
+markdown: "## Overview\n\nOpenBolt is an open-source builder that generates, edits and deploys full-stack projects from prompts.\n\n## Links\n\n- Website: <https://openbolt.dev/>\n\nListed under AI App Builders, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

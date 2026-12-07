@@ -1,0 +1,12 @@
+name: "Kino"
+description: "Kino is a video workspace where teams and agents store, search and edit footage together on a common timeline, and review comments land in a single spot."
+source_url: "https://kino.ai/"
+featured: false
+category:
+  - "video-editors"
+  - "team-collaboration"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/kino.ai.ico"
+markdown: "## Overview\n\nKino is a video workspace where teams and agents store, search and edit footage together on a common timeline, and review comments land in a single spot.\n\n## Links\n\n- Website: <https://kino.ai/>\n\nListed under AI Video Editors, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

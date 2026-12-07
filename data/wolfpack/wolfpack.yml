@@ -1,0 +1,15 @@
+name: "Wolfpack"
+description: "Wolfpack lets you control long-running shell and AI coding sessions on several machines from a browser or phone, self-hosted and reachable privately through Tailscale."
+source_url: "https://github.com/almogdepaz/wolfpack"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "mobile-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nWolfpack lets you control long-running shell and AI coding sessions on several machines from a browser or phone, self-hosted and reachable privately through Tailscale.\n\n## Links\n\n- Repository: <https://github.com/almogdepaz/wolfpack>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

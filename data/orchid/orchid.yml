@@ -1,0 +1,13 @@
+name: "Orchid"
+description: "Orchid is an assistant you message like a contact, which hooks into your apps and automates routine chores so you have more time for important work."
+source_url: "https://orchid.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "email-assistants"
+  - "productivity-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/orchid.ai.ico"
+markdown: "## Overview\n\nOrchid is an assistant you message like a contact, which hooks into your apps and automates routine chores so you have more time for important work.\n\n## Links\n\n- Website: <https://orchid.ai/>\n\nListed under Personal Assistants, Email Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

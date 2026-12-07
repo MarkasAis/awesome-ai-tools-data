@@ -1,0 +1,14 @@
+name: "ChatGDB"
+description: "ChatGDB brings ChatGPT into the GDB and LLDB debuggers, so programmers can ask for help with a failing program without leaving the debugging session."
+source_url: "https://github.com/pgosar/ChatGDB"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nChatGDB brings ChatGPT into the GDB and LLDB debuggers, so programmers can ask for help with a failing program without leaving the debugging session.\n\n## Links\n\n- Repository: <https://github.com/pgosar/ChatGDB>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

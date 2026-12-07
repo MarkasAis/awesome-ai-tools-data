@@ -1,0 +1,13 @@
+name: "PixCake"
+description: "Retouching software for photographers: drop in images and it handles raw conversion, color grading, skin smoothing and body reshaping in batches, aiming for a quick first pass."
+source_url: "https://pixcakeai.com/"
+featured: false
+category:
+  - "photo-editors"
+  - "image-enhancers"
+tags:
+  - "desktop-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/pixcakeai.com.ico"
+markdown: "## Overview\n\nRetouching software for photographers: drop in images and it handles raw conversion, color grading, skin smoothing and body reshaping in batches, aiming for a quick first pass.\n\n## Links\n\n- Website: <https://pixcakeai.com/>\n\nListed under AI Photo Editors, Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

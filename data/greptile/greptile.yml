@@ -1,0 +1,13 @@
+name: "Greptile"
+description: "Greptile reviews pull requests with an understanding of your whole codebase, helping teams catch bugs sooner and raise code quality. A free trial is available."
+source_url: "https://greptile.com/"
+featured: false
+category:
+  - "code-review"
+  - "developer-tools"
+tags:
+  - "free-trial"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/greptile.com.ico"
+markdown: "## Overview\n\nGreptile reviews pull requests with an understanding of your whole codebase, helping teams catch bugs sooner and raise code quality. A free trial is available.\n\n## Links\n\n- Website: <https://greptile.com/>\n\nListed under Code Review, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

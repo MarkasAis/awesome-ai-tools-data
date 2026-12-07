@@ -1,0 +1,14 @@
+name: "Webcam Effects"
+description: "This Chrome extension blurs, removes or swaps your webcam background in online calls, and it can capture a single source or an entire browser tab."
+source_url: "https://webcameffects.app/"
+featured: false
+category:
+  - "background-removers"
+  - "background-generators"
+  - "video-enhancers"
+tags:
+  - "browser-extension"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/webcameffects.app.ico"
+markdown: "## Overview\n\nThis Chrome extension blurs, removes or swaps your webcam background in online calls, and it can capture a single source or an entire browser tab.\n\n## Links\n\n- Website: <https://webcameffects.app/>\n\nListed under Background Removers, Background Generators, Video Enhancers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Court Rules"
+description: "Court Rules answers questions about filing rules in US federal and local courts from cited sources, through a hosted MCP server, including judge-specific requirements and court holidays."
+source_url: "https://github.com/foklepoint/court-rules-mcp"
+featured: false
+category:
+  - "legal"
+tags:
+  - "open-source"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCourt Rules answers questions about filing rules in US federal and local courts from cited sources, through a hosted MCP server, including judge-specific requirements and court holidays.\n\n## Links\n\n- Repository: <https://github.com/foklepoint/court-rules-mcp>\n\nLicense: MIT.\n\nListed under Legal & Contracts.\n"
+updated_at: "2026-12-07 19:52"

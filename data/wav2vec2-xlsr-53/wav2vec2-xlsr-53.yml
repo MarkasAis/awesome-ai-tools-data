@@ -1,0 +1,13 @@
+name: "Wav2Vec2 XLSR-53"
+description: "Wav2Vec2 XLSR-53 is a Facebook model for speech recognition across many languages, published on Hugging Face for developers to run or fine-tune."
+source_url: "https://huggingface.co/facebook/wav2vec2-large-xlsr-53"
+featured: false
+category:
+  - "speech-to-text"
+  - "open-source-models"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nWav2Vec2 XLSR-53 is a Facebook model for speech recognition across many languages, published on Hugging Face for developers to run or fine-tune.\n\n## Links\n\n- Website: <https://huggingface.co/facebook/wav2vec2-large-xlsr-53>\n\nListed under Speech to Text, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

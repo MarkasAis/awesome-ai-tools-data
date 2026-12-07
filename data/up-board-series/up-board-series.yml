@@ -1,0 +1,11 @@
+name: "UP Board Series"
+description: "UP Board Series is a range of edge computing devices for running AI close to the machines, used in industrial automation and similar settings."
+source_url: "https://up-board.org/"
+featured: false
+category:
+  - "ai-devices-robots"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/up-board.org.ico"
+markdown: "## Overview\n\nUP Board Series is a range of edge computing devices for running AI close to the machines, used in industrial automation and similar settings.\n\n## Links\n\n- Website: <https://up-board.org/>\n\nListed under AI Devices & Robots.\n"
+updated_at: "2026-12-07 19:52"

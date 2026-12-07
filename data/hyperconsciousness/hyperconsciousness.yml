@@ -1,0 +1,13 @@
+name: "Hyperconsciousness"
+description: "Hyperconsciousness is an alpha Rust knowledge store shared by people and AI agents, keeping records that are signed, encrypted and append-only, with scoped, expiring access."
+source_url: "https://github.com/louis030195/hyperconsciousness"
+featured: false
+category:
+  - "knowledge-management"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nHyperconsciousness is an alpha Rust knowledge store shared by people and AI agents, keeping records that are signed, encrypted and append-only, with scoped, expiring access.\n\n## Links\n\n- Repository: <https://github.com/louis030195/hyperconsciousness>\n\nLicense: MIT.\n\nListed under Knowledge Bases, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

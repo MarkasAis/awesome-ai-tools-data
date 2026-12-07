@@ -1,0 +1,13 @@
+name: "MiiTel"
+description: "MiiTel is a voice analysis AI that records and examines phone calls, web meetings and in-person business conversations, so companies can use the conversation data."
+source_url: "https://miitel.com/"
+featured: false
+category:
+  - "recorders-note-takers"
+  - "sales-assistants"
+  - "speech-to-text"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/miitel.com.ico"
+markdown: "## Overview\n\nMiiTel is a voice analysis AI that records and examines phone calls, web meetings and in-person business conversations, so companies can use the conversation data.\n\n## Links\n\n- Website: <https://miitel.com/>\n\nListed under Recorders & Note Takers, Sales Assistants, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

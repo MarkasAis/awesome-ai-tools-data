@@ -1,0 +1,14 @@
+name: "AIPRM"
+description: "AIPRM adds a shared collection of prompt templates to ChatGPT and similar models, aimed at SEO, copywriting and other repetitive writing work."
+source_url: "https://aiprm.com/"
+featured: false
+category:
+  - "prompt-tools"
+  - "seo-writing"
+  - "copywriting"
+tags:
+  - "browser-extension"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/aiprm.com.ico"
+markdown: "## Overview\n\nAIPRM adds a shared collection of prompt templates to ChatGPT and similar models, aimed at SEO, copywriting and other repetitive writing work.\n\n## Links\n\n- Website: <https://aiprm.com/>\n\nListed under Prompt Tools, SEO Writing, Copywriting.\n"
+updated_at: "2026-12-07 19:52"

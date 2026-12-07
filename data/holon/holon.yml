@@ -1,0 +1,14 @@
+name: "Holon"
+description: "Holon is a Rust workbench you run locally for long-lived agents, tracking explicit work items and relying on events to suspend and wake tasks."
+source_url: "https://github.com/holon-run/holon"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nHolon is a Rust workbench you run locally for long-lived agents, tracking explicit work items and relying on events to suspend and wake tasks.\n\n## Links\n\n- Repository: <https://github.com/holon-run/holon>\n\nLicense: Apache-2.0.\n\nListed under Agent Infrastructure, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "DevSpecs"
+description: "DevSpecs is a local CLI for AI-assisted work on existing codebases: it indexes plans, code, tests and Git history so coding agents can recover why a change was made."
+source_url: "https://www.devspecs.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "cli"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/devspecs.com.ico"
+markdown: "## Overview\n\nDevSpecs is a local CLI for AI-assisted work on existing codebases: it indexes plans, code, tests and Git history so coding agents can recover why a change was made.\n\n## Links\n\n- Website: <https://www.devspecs.com/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

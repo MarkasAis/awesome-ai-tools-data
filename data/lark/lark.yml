@@ -1,0 +1,14 @@
+name: "Lark"
+description: "Lark is a workspace that unites chat, documents, workflows and business systems, with AI that uses this shared context to automate tasks for teams."
+source_url: "https://www.larksuite.com/en_sg/?from_site=feishu"
+featured: false
+category:
+  - "team-collaboration"
+  - "document-assistants"
+  - "project-management"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/larksuite.com.ico"
+markdown: "## Overview\n\nLark is a workspace that unites chat, documents, workflows and business systems, with AI that uses this shared context to automate tasks for teams.\n\n## Links\n\n- Website: <https://www.larksuite.com/en_sg/?from_site=feishu>\n\nListed under Team Collaboration, Document Assistants, Project Management.\n"
+updated_at: "2026-12-07 19:52"

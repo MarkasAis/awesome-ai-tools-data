@@ -1,0 +1,12 @@
+name: "Aviro"
+description: "Aviro, once called Tropir, designs hard simulated environments where AI models practice solving problems, sold as reinforcement learning environments and training data."
+source_url: "https://www.aviro.ai/"
+featured: false
+category:
+  - "ml-platforms"
+  - "developer-tools"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aviro.ai.ico"
+markdown: "## Overview\n\nAviro, once called Tropir, designs hard simulated environments where AI models practice solving problems, sold as reinforcement learning environments and training data.\n\n## Links\n\n- Website: <https://www.aviro.ai/>\n\nListed under ML Platforms & Training, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

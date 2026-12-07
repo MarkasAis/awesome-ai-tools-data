@@ -1,0 +1,15 @@
+name: "E2B"
+description: "Secure cloud sandboxes for running AI-generated code, primarily Python, with SDKs for integrating code execution into AI agents. Offers persistent file systems and long-running sessions."
+source_url: "https://e2b.dev/"
+featured: false
+category:
+  - "agent-builders"
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "free-plan"
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/e2b.dev.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://e2b.dev/>\n"
+updated_at: "2026-12-07 19:52"

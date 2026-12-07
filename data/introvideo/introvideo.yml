@@ -1,0 +1,13 @@
+name: "IntroVideo"
+description: "IntroVideo produces a cinematic logo intro, 8 seconds long in widescreen 16:9 or vertical 9:16, from an uploaded logo, with no editing skills required."
+source_url: "https://introvideo.io/"
+featured: false
+category:
+  - "video-generators"
+  - "animation"
+  - "logo-icon-makers"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/introvideo.io.ico"
+markdown: "## Overview\n\nIntroVideo produces a cinematic logo intro, 8 seconds long in widescreen 16:9 or vertical 9:16, from an uploaded logo, with no editing skills required.\n\n## Links\n\n- Website: <https://introvideo.io/>\n\nListed under AI Video Generators, Animation & Cartoons, Logo & Icon Makers.\n"
+updated_at: "2026-12-07 19:52"

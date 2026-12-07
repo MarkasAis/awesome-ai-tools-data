@@ -1,0 +1,12 @@
+name: "BrainKey"
+description: "BrainKey turns brain MRI scans into a personal 3D dashboard, made by neuroscientists to help people and researchers understand brain health."
+source_url: "https://brainkey.ai/"
+featured: false
+category:
+  - "health-medicine"
+  - "3d-generators"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/brainkey.ai.ico"
+markdown: "## Overview\n\nBrainKey turns brain MRI scans into a personal 3D dashboard, made by neuroscientists to help people and researchers understand brain health.\n\n## Links\n\n- Website: <https://brainkey.ai/>\n\nListed under Health & Medicine, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

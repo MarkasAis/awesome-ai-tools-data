@@ -1,0 +1,13 @@
+name: "GaliChat"
+description: "GaliChat sets up AI agents that learn from your own knowledge base to handle support questions, engage visitors and collect leads at any hour."
+source_url: "https://galichat.com/"
+featured: false
+category:
+  - "customer-support"
+  - "chatbot-builders"
+  - "lead-generation"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/galichat.com.ico"
+markdown: "## Overview\n\nGaliChat sets up AI agents that learn from your own knowledge base to handle support questions, engage visitors and collect leads at any hour.\n\n## Links\n\n- Website: <https://galichat.com/>\n\nListed under Customer Support, Chatbot Builders, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

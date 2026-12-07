@@ -1,0 +1,13 @@
+name: "Wasmtime"
+description: "Standalone WebAssembly runtime for running Wasm modules securely outside the browser, developed by the Bytecode Alliance. Provides sandboxed execution with fine-grained capability-based security."
+source_url: "https://wasmtime.dev/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/wasmtime.dev.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://wasmtime.dev/>\r\n- Repository: <https://github.com/bytecodealliance/wasmtime>\r\n\r\nLicense: Apache 2.0.\n"
+updated_at: "2026-12-07 19:52"

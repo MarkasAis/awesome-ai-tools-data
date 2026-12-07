@@ -1,0 +1,11 @@
+name: "Coveo"
+description: "Coveo is a cloud-hosted platform for enterprise AI search and discovery with hybrid semantic and keyword retrieval, permissions and analytics. Aimed at enterprise RAG, knowledge bases and commerce search."
+source_url: "https://www.coveo.com/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/coveo.com.ico"
+markdown: "## Overview\r\n\r\nCoveo focuses on enterprise AI search and discovery. It combines keyword, semantic, and personalized retrieval with analytics, permissions, and governance, abstracting the complexity of vector databases for enterprise use cases.\r\n\r\n## Features\r\n\r\n- **Keyword + semantic + personalized retrieval**: unified search across multiple retrieval strategies\r\n- **Analytics**: built-in insights into search behavior and performance\r\n- **Permissions & governance**: access control and compliance features for enterprise environments\r\n- **Enterprise-ready**: designed for large knowledge bases and commerce catalogs\r\n- **Compliance support**: handles strict compliance requirements for regulated industries\r\n\r\n## Best For\r\n\r\nEnterprises with large knowledge bases, commerce catalogs, and strict compliance needs.\r\n\r\n## Pricing\r\n\r\nEnterprise pricing; contact sales for details.\n"
+updated_at: "2026-12-07 19:52"

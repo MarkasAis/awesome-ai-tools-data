@@ -1,0 +1,13 @@
+name: "BioRender"
+description: "BioRender helps researchers build scientific figures and illustrations for papers and presentations, with a free plan to start."
+source_url: "https://biorender.com/"
+featured: false
+category:
+  - "illustration"
+  - "research-tools"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/biorender.com.ico"
+markdown: "## Overview\n\nBioRender helps researchers build scientific figures and illustrations for papers and presentations, with a free plan to start.\n\n## Links\n\n- Website: <https://biorender.com/>\n\nListed under Illustration Generators, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Sendbird"
+description: "Sendbird gives enterprises video, voice and chat APIs for building AI-driven customer support and engagement experiences."
+source_url: "https://sendbird.com/"
+featured: false
+category:
+  - "customer-support"
+  - "ai-chatbots"
+tags:
+  - "api"
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/sendbird.com.ico"
+markdown: "## Overview\n\nSendbird gives enterprises video, voice and chat APIs for building AI-driven customer support and engagement experiences.\n\n## Links\n\n- Website: <https://sendbird.com/>\n\nListed under Customer Support, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

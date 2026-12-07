@@ -1,0 +1,13 @@
+name: "Pump.co"
+description: "Pump trims cloud bills at AWS, GCP and Azure, plus AI inference costs, by buying capacity together and routing workloads cleverly. Access is read-only and joining costs nothing."
+source_url: "https://pump.co/"
+featured: false
+category:
+  - "devops-cloud"
+  - "model-apis-hosting"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/pump.co.ico"
+markdown: "## Overview\n\nPump trims cloud bills at AWS, GCP and Azure, plus AI inference costs, by buying capacity together and routing workloads cleverly. Access is read-only and joining costs nothing.\n\n## Links\n\n- Website: <https://pump.co/>\n\nListed under DevOps & Cloud, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

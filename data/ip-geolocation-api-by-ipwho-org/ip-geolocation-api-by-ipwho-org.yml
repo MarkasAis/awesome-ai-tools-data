@@ -1,0 +1,13 @@
+name: "IP Geolocation API by ipwho.org"
+description: "2,000 free requests per day. Fast, enterprise grade API at non-enterprise prices. Trusted by developers, corporate, government and education clients. Servers in 12+ regions."
+source_url: "https://ipwho.org/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/ipwho.org.ico"
+markdown: "## Overview\r\n\r\nIP Geolocation API by ipwho.org provides IP geolocation data.\r\n\r\n## Features\r\n\r\n- IP geolocation API\r\n- 2,000 free requests per day\r\n- Enterprise grade API\r\n- Servers in 12+ regions\r\n\r\n## Pricing\r\n\r\nFree tier: 2,000 requests per day.\n"
+updated_at: "2026-12-07 19:52"

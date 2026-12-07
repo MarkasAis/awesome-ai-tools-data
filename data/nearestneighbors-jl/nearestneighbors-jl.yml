@@ -1,0 +1,11 @@
+name: "NearestNeighbors.jl"
+description: "NearestNeighbors.jl is a Julia package implementing various nearest neighbor search algorithms and index structures for high-dimensional vector data."
+source_url: "https://github.com/KristofferC/NearestNeighbors.jl"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## NearestNeighbors.jl\r\n\r\n**Category:** SDKs & Libraries  \r\n**Tags:** ann, julia, vector-search  \r\n**Source:** https://github.com/KristofferC/NearestNeighbors.jl\r\n\r\n### Description\r\nNearestNeighbors.jl is a Julia package providing high-performance nearest neighbor data structures and algorithms for high-dimensional vector data, including KDTree and BallTree implementations.\r\n\r\n### Features\r\n- High-performance nearest neighbor search for vector data\r\n- Support for high-dimensional spaces\r\n- KDTree index structure\r\n- BallTree index structure\r\n- Implementations of nearest neighbor search algorithms built on these trees\r\n- Example scripts and usage patterns (via `examples/` directory)\r\n- Benchmarking setup for performance evaluation (via `benchmark/` directory)\r\n- Test suite for reliability and correctness (via `test/` directory)\r\n\r\n### Technical Details\r\n- Implemented in Julia\r\n- Distributed as a Julia package (`Project.toml` based)\r\n- Open-source with a LICENSE file included in the repository\r\n\r\n### Pricing\r\n- Not specified; the project is open-source on GitHub (license details are in `LICENSE.md`).\n"
+updated_at: "2026-12-07 19:52"

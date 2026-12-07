@@ -1,0 +1,11 @@
+name: "Anthropic Claude (Constitutional AI)"
+description: "Anthropic's Constitutional AI approach embeds safety through the model's intrinsic alignment with a built-in constitution of ethical principles, rather than relying primarily on external filters. The model self-polices by generating critiques and revisions when outputs violate its rules."
+source_url: "https://claude.com/product/overview"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/claude.com.ico"
+markdown: "# Anthropic Claude (Constitutional AI)\r\n\r\nAnthropic's Constitutional AI approach embeds safety through the model's intrinsic alignment with a built-in constitution of ethical principles, rather than relying primarily on external filters. The model self-polices by generating critiques and revisions when outputs violate its rules.\r\n\r\n[https://www.anthropic.com/claude](https://www.anthropic.com/claude)\n"
+updated_at: "2026-12-07 19:52"

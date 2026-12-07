@@ -1,0 +1,14 @@
+name: "Deepset"
+description: "Deepset offers the Haystack Enterprise Platform for building agents and retrieval systems, with semantic search and question answering for regulated industries."
+source_url: "https://www.deepset.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "developer-tools"
+  - "knowledge-management"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/deepset.ai.ico"
+markdown: "## Overview\n\nDeepset offers the Haystack Enterprise Platform for building agents and retrieval systems, with semantic search and question answering for regulated industries.\n\n## Links\n\n- Website: <https://www.deepset.ai/>\n\nListed under Agent Builders & Frameworks, Developer Tools, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

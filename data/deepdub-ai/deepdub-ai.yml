@@ -1,0 +1,14 @@
+name: "Deepdub.ai"
+description: "Deepdub is a localization platform for voice production that helps studios dub films and series with AI voices, cheaper and faster than traditional dubbing."
+source_url: "https://deepdub.ai/"
+featured: false
+category:
+  - "video-translation-dubbing"
+  - "voice-cloning"
+  - "text-to-speech"
+tags:
+  - "enterprise"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/deepdub.ai.ico"
+markdown: "## Overview\n\nDeepdub is a localization platform for voice production that helps studios dub films and series with AI voices, cheaper and faster than traditional dubbing.\n\n## Links\n\n- Website: <https://deepdub.ai/>\n\nListed under Video Translation & Dubbing, Voice Cloning, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Flare"
+description: "Flare gives security teams threat intelligence centered on identities, detecting and ranking external cyber threats such as leaked credentials so they can act before an attack grows."
+source_url: "https://flare.io/"
+featured: false
+category:
+  - "ai-security"
+  - "monitoring-logs"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/flare.io.ico"
+markdown: "## Overview\n\nFlare gives security teams threat intelligence centered on identities, detecting and ranking external cyber threats such as leaked credentials so they can act before an attack grows.\n\n## Links\n\n- Website: <https://flare.io/>\n\nListed under AI Security, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

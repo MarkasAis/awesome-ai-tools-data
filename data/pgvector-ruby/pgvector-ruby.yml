@@ -1,0 +1,12 @@
+name: "pgvector-ruby"
+description: "Ruby client and examples for pgvector, integrating Ruby applications (including Rails) with PostgreSQL vector operations for AI use cases."
+source_url: "https://github.com/pgvector/pgvector-ruby"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# pgvector-ruby\r\n\r\n**Description**\r\n\r\npgvector-ruby is a Ruby library that adds support for the pgvector PostgreSQL extension, enabling vector types and similarity search from Ruby applications. It integrates with the `pg` gem and the Sequel ORM to support AI and embedding-based use cases on PostgreSQL.\r\n\r\n**Category:** SDKs & Libraries  \r\n**Tags:** sdk, pgvector, vector-store  \r\n**License:** MIT\r\n\r\n---\r\n\r\n## Features\r\n\r\n- **pgvector integration for Ruby**  \r\n  - Provides Ruby bindings for the pgvector PostgreSQL extension.  \r\n  - Enables storage and querying of vector (embedding) data directly in PostgreSQL.\r\n\r\n- **Database driver/ORM support**  \r\n  - Works with the [`pg` gem](https://github.com/ged/ruby-pg).  \r\n  - Supports [Sequel](https://github.com/jeremyevans/sequel) for ORM-style access.\r\n\r\n- **Vector operations in PostgreSQL**  \r\n  - Enables use of vector columns in Ruby apps.  \r\n  - Supports similarity search and distance-based queries via PostgreSQL + pgvector (e.g., for AI/ML embeddings, semantic search, recommendation use cases).\r\n\r\n- **Examples and reference code**  \r\n  - `examples/` directory demonstrating usage patterns from Ruby with pg and Sequel.  \r\n  - Helps integrate vector operations into existing Ruby/Rails-style stacks.\r\n\r\n- **Ruby gem packaging**  \r\n  - Distributed as a standard Ruby gem (`pgvector`).  \r\n  - Includes gemspec, tests, and changelog for version tracking.\r\n\r\n---\r\n\r\n## Pricing\r\n\r\n- Open-source under the MIT License; no commercial pricing tiers are listed.\r\n\r\n---\r\n\r\n## Source\r\n\r\n- GitHub: https://github.com/pgvector/pgvector-ruby\r\n- Main pgvector project: https://github.com/pgvector/pgvector\n"
+updated_at: "2026-12-07 19:52"

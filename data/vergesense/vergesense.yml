@@ -1,0 +1,13 @@
+name: "VergeSense"
+description: "VergeSense is a workplace AI platform that combines occupancy signals into live forecasts and scenario models to guide space planning."
+source_url: "https://vergesense.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "ai-devices-robots"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/vergesense.com.ico"
+markdown: "## Overview\n\nVergeSense is a workplace AI platform that combines occupancy signals into live forecasts and scenario models to guide space planning.\n\n## Links\n\n- Website: <https://vergesense.com/>\n\nListed under Data Analysis & BI, AI Devices & Robots.\n"
+updated_at: "2026-12-07 19:52"

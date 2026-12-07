@@ -1,0 +1,14 @@
+name: "OctoEverywhere"
+description: "OctoEverywhere is a cloud service for 3D printers from OctoPrint, Klipper, Bambu Lab and Elegoo, adding remote access, live streaming, alerts and AI print failure detection."
+source_url: "https://octoeverywhere.com/"
+featured: false
+category:
+  - "ai-devices-robots"
+  - "image-recognition"
+tags:
+  - "mobile-app"
+  - "free-plan"
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/octoeverywhere.com.ico"
+markdown: "## Overview\n\nOctoEverywhere is a cloud service for 3D printers from OctoPrint, Klipper, Bambu Lab and Elegoo, adding remote access, live streaming, alerts and AI print failure detection.\n\n## Links\n\n- Website: <https://octoeverywhere.com/>\n\nListed under AI Devices & Robots, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

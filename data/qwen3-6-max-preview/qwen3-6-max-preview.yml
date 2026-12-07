@@ -1,0 +1,13 @@
+name: "Qwen3.6-Max-Preview"
+description: "Qwen3.6 Max Preview is the top Qwen model on Alibaba Cloud Model Studio for demanding reasoning and complex agents, with a 1M context window, tools, coding and multimodal input."
+source_url: "https://www.alibabacloud.com/help/en/model-studio/models"
+featured: false
+category:
+  - "llms"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/alibabacloud.com.ico"
+markdown: "## Overview\n\nQwen3.6 Max Preview is the top Qwen model on Alibaba Cloud Model Studio for demanding reasoning and complex agents, with a 1M context window, tools, coding and multimodal input.\n\n## Links\n\n- Website: <https://www.alibabacloud.com/help/en/model-studio/models>\n\nListed under Large Language Models, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

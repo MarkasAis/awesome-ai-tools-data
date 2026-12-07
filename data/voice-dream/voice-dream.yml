@@ -1,0 +1,13 @@
+name: "Voice Dream"
+description: "Voice Dream Reader reads books, PDFs and web pages aloud on your phone or tablet using synthetic voices. A free trial is available."
+source_url: "https://www.voicedream.com/"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "mobile-app"
+  - "free-trial"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/voicedream.com.ico"
+markdown: "## Overview\n\nVoice Dream Reader reads books, PDFs and web pages aloud on your phone or tablet using synthetic voices. A free trial is available.\n\n## Links\n\n- Website: <https://www.voicedream.com/>\n\nListed under Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

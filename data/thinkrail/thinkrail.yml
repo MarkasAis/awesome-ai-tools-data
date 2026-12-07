@@ -1,0 +1,14 @@
+name: "ThinkRail"
+description: "ThinkRail is an open source IDE built around the Pi coding agent, with isolated git worktrees, Monaco editor tabs, terminals, diffs and parallel chats, plus a spec graph that the agent consults."
+source_url: "https://thinkrail.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/thinkrail.ai.ico"
+markdown: "## Overview\n\nThinkRail is an open source IDE built around the Pi coding agent, with isolated git worktrees, Monaco editor tabs, terminals, diffs and parallel chats, plus a spec graph that the agent consults.\n\n## Links\n\n- Website: <https://thinkrail.ai/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

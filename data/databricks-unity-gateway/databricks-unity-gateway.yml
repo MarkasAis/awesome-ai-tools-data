@@ -1,0 +1,11 @@
+name: "Databricks Unity Gateway"
+description: "Governance layer built on Unity Catalog for traffic between models, agents, MCP servers, and tools, with routing, service policies, and usage monitoring. Proprietary commercial product offered by Databricks."
+source_url: "https://docs.databricks.com/aws/en/ai-gateway"
+featured: false
+category:
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.databricks.com.ico"
+markdown: "## Overview\r\n\r\nDatabricks Unity Gateway is a governance layer built on Unity Catalog for traffic between models, agents, MCP servers, and tools. It provides routing, service policies, and usage monitoring.\r\n\r\n## Features\r\n\r\n- Governance layer built on Unity Catalog\r\n- Traffic between models, agents, MCP servers, and tools\r\n- Routing\r\n- Service policies\r\n- Usage monitoring\r\n\r\n## Pricing Model\r\n\r\nCommercial/Databricks pricing.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://docs.databricks.com/aws/en/ai-gateway/\n"
+updated_at: "2026-12-07 19:52"

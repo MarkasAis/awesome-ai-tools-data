@@ -1,0 +1,13 @@
+name: "UniRateAPI"
+description: "Real-time exchange rates for 590+ currencies and crypto. Unlimited API calls on the free plan, perfect for developers and finance apps."
+source_url: "https://unirateapi.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/unirateapi.com.ico"
+markdown: "## Overview\r\n\r\nUniRateAPI provides real-time exchange rates for currencies and crypto.\r\n\r\n## Features\r\n\r\n- Real-time exchange rates\r\n- 590+ currencies and crypto\r\n- Unlimited API calls on free plan\r\n\r\n## Pricing\r\n\r\nUnlimited API calls on the free plan.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Almanac"
+description: "Almanac is an agent that learns about your customers, relatives, company history and working habits, then acts on what needs doing."
+source_url: "https://usealmanac.com/"
+featured: false
+category:
+  - "personal-assistants"
+  - "knowledge-management"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/usealmanac.com.ico"
+markdown: "## Overview\n\nAlmanac is an agent that learns about your customers, relatives, company history and working habits, then acts on what needs doing.\n\n## Links\n\n- Website: <https://usealmanac.com/>\n\nListed under Personal Assistants, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

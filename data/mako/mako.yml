@@ -1,0 +1,11 @@
+name: "MAKO"
+description: "x402 trust layer (Verifier $0.25 + Pulse $0.02 + Pricing Index $0.02 + Reputation Score $0.03) on Base. Live at mako.pollinateresearch.com."
+source_url: "https://mako.pollinateresearch.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/mako.pollinateresearch.com.ico"
+markdown: "## Overview\r\n\r\nMAKO is an x402 trust layer on Base.\r\n\r\n## Features\r\n\r\n- Verifier: $0.25\r\n- Pulse: $0.02\r\n- Pricing Index: $0.02\r\n- Reputation Score: $0.03\r\n\r\n## Pricing\r\n\r\nPay-per-call via x402 USDC on Base.\n"
+updated_at: "2026-12-07 19:52"

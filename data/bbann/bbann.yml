@@ -1,0 +1,11 @@
+name: "BBANN"
+description: "BBANN is a disk-based out-of-core vector index that won the NeurIPS'21 billion-scale ANN competition. It reaches high query throughput on limited hardware, for large datasets that exceed RAM."
+source_url: "https://big-ann-benchmarks.com/neurips21.html"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/big-ann-benchmarks.com.ico"
+markdown: "## Overview\r\n\r\nBBANN was the Track 2 winner in the NeurIPS'21 Billion-Scale Approximate Nearest Neighbor Search Competition. Track 2 focuses on out-of-core indices where, in addition to limited DRAM, the index can use an SSD for search. The hardware uses Azure Standard_L8s_v2 VMs with 8 vCPUs, 64GB RAM, and a local SSD constrained to 1TB.\r\n\r\n## Competition Details\r\n\r\n| Property | Value |\r\n|----------|-------|\r\n| Track | T2 (Out-of-core indices) |\r\n| Baseline | DiskANN |\r\n| Target QPS | 1,500 queries/sec |\r\n| Hardware | Azure Standard_L8s_v2 (8 vCPUs + 64GB RAM + 1TB SSD) |\r\n\r\n## Team\r\n\r\nXiaomeng Yi, Xiaofan Luan, Weizhi Xu, Qianya Cheng, Jigao Luo, Xiangyu Wang, Jiquan Long, Xiao Yan, Zheng Bian, Jiarui Luo, Shengjun Li, Chengming Li from Zilliz and Southern University of Science and Technology.\n"
+updated_at: "2026-12-07 19:52"

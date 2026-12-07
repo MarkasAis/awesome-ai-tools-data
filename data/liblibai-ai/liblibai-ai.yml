@@ -1,0 +1,13 @@
+name: "LiblibAI·哩布哩布AI"
+description: "LiblibAI is a Chinese AI art community with over 100,000 downloadable models, online image tools based on webUI and ComfyUI, and online model training."
+source_url: "https://liblib.art/"
+featured: false
+category:
+  - "text-to-image"
+  - "art-generators"
+  - "image-to-image"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/liblib.art.ico"
+markdown: "## Overview\n\nLiblibAI is a Chinese AI art community with over 100,000 downloadable models, online image tools based on webUI and ComfyUI, and online model training.\n\n## Links\n\n- Website: <https://liblib.art/>\n\nListed under Text to Image, AI Art Generators, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

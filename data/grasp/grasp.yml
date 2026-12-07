@@ -1,0 +1,12 @@
+name: "Grasp"
+description: "Grasp builds a course around whatever you want to learn, so self-directed learners get material shaped to their goal."
+source_url: "https://grasp.study/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/grasp.study.ico"
+markdown: "## Overview\n\nGrasp builds a course around whatever you want to learn, so self-directed learners get material shaped to their goal.\n\n## Links\n\n- Website: <https://grasp.study/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

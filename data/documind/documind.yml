@@ -1,0 +1,12 @@
+name: "Documind"
+description: "Documind is a chat-with-PDF tool using GPT: ask questions, get summaries, and train a chatbot on your own documents."
+source_url: "https://documind.chat/"
+featured: false
+category:
+  - "pdf-tools"
+  - "document-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/documind.chat.ico"
+markdown: "## Overview\n\nDocumind is a chat-with-PDF tool using GPT: ask questions, get summaries, and train a chatbot on your own documents.\n\n## Links\n\n- Website: <https://documind.chat/>\n\nListed under PDF Tools, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

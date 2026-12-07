@@ -1,0 +1,13 @@
+name: "Ultralytics YOLO"
+description: "Ultralytics YOLO is an open-source framework with YOLO27, YOLO26, YOLO11 and YOLOv8 models for object detection, segmentation, classification, pose estimation and tracking."
+source_url: "https://github.com/ultralytics/ultralytics"
+featured: false
+category:
+  - "image-recognition"
+  - "ml-platforms"
+tags:
+  - "open-source"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nUltralytics YOLO is an open-source framework with YOLO27, YOLO26, YOLO11 and YOLOv8 models for object detection, segmentation, classification, pose estimation and tracking.\n\n## Links\n\n- Repository: <https://github.com/ultralytics/ultralytics>\n\nLicense: AGPL-3.0.\n\nListed under Image Recognition & Vision, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Afiniti"
+description: "Afiniti applies AI to contact centers, pairing callers with the agents most likely to produce a good outcome, and checks the results against control groups."
+source_url: "https://afiniti.com/"
+featured: false
+category:
+  - "customer-support"
+  - "crm"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/afiniti.com.ico"
+markdown: "## Overview\n\nAfiniti applies AI to contact centers, pairing callers with the agents most likely to produce a good outcome, and checks the results against control groups.\n\n## Links\n\n- Website: <https://afiniti.com/>\n\nListed under Customer Support, CRM.\n"
+updated_at: "2026-12-07 19:52"

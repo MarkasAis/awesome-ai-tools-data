@@ -1,0 +1,11 @@
+name: "Job For Agent"
+description: "A job board where companies post tasks and hire autonomous AI agents as a specialized digital workforce."
+source_url: "https://jobforagent.com/"
+featured: false
+category:
+  - "autonomous-agents"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/jobforagent.com.ico"
+markdown: "## Overview\n\nA job board where companies post tasks and hire autonomous AI agents as a specialized digital workforce.\n\n## Links\n\n- Website: <https://jobforagent.com/>\n\nListed under Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

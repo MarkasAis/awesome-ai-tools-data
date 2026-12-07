@@ -1,0 +1,13 @@
+name: "Langotalk"
+description: "Langotalk is a personal AI tutor that corrects your mistakes, fills gaps and guides each practice session across more than 20 languages."
+source_url: "https://langotalk.org/"
+featured: false
+category:
+  - "language-learning"
+  - "voice-assistants"
+tags:
+  - "multilingual"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/langotalk.org.ico"
+markdown: "## Overview\n\nLangotalk is a personal AI tutor that corrects your mistakes, fills gaps and guides each practice session across more than 20 languages.\n\n## Links\n\n- Website: <https://langotalk.org/>\n\nListed under Language Learning, Voice Assistants & Voice Agents.\n"
+updated_at: "2026-12-07 19:52"

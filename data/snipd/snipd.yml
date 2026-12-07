@@ -1,0 +1,14 @@
+name: "Snipd"
+description: "Snipd is a podcast player where tapping your headphones saves a note, with AI highlights, summaries, transcripts and the option to ask questions about episodes."
+source_url: "https://snipd.com/"
+featured: false
+category:
+  - "recorders-note-takers"
+  - "transcription"
+  - "summarizers"
+tags:
+  - "mobile-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/snipd.com.ico"
+markdown: "## Overview\n\nSnipd is a podcast player where tapping your headphones saves a note, with AI highlights, summaries, transcripts and the option to ask questions about episodes.\n\n## Links\n\n- Website: <https://snipd.com/>\n\nListed under Recorders & Note Takers, Transcription, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

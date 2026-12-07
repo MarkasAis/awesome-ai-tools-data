@@ -1,0 +1,14 @@
+name: "Originality.ai"
+description: "AI content detection and optimization tool that ensures content authenticity for AI search. Helps publishers verify content originality and optimize for AI search engine visibility."
+source_url: "https://originality.ai/"
+featured: false
+category:
+  - "ai-detectors"
+  - "plagiarism-checkers"
+  - "ai-search-visibility"
+tags:
+  - "api"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/originality.ai.ico"
+markdown: "## Overview\r\n\r\nOriginality.ai is an AI content detection and optimization platform focused on ensuring content authenticity for AI search visibility.\r\n\r\n## Features\r\n\r\n- AI content detection\r\n- Content authenticity verification\r\n- Content optimization for AI search\r\n- AI search visibility support\r\n\r\n## Pricing\r\n\r\nPaid platform; specific pricing not disclosed on the listing page.\n"
+updated_at: "2026-12-07 19:52"

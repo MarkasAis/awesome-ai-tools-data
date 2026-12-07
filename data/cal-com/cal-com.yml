@@ -1,0 +1,14 @@
+name: "Cal.com"
+description: "Automated scheduling with payments. Provides scheduling infrastructure that supports x402 payments for AI agent appointment booking."
+source_url: "https://cal.com/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "team-collaboration"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/cal.com.ico"
+markdown: "## Overview\r\n\r\nCal.com is an automated scheduling platform that supports payments, enabling AI agents to book appointments and handle scheduling with x402 payment integration.\r\n\r\n## Features\r\n\r\n- Automated scheduling with payments\r\n- Appointment booking for AI agents\r\n- x402 payment support\r\n\r\n## Pricing\r\n\r\n- Pay-per-use via x402\r\n\r\n## Deployment\r\n\r\nCloud-hosted at cal.com\r\n\r\n## Integrations\r\n\r\n- x402 payment protocol\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Dropstone"
+description: "Dropstone is a coding agent for the command line and IDE that keeps one memory per account, learning from a correction once and reusing it in chat, terminal and code."
+source_url: "https://dropstone.io/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/dropstone.io.ico"
+markdown: "## Overview\n\nDropstone is a coding agent for the command line and IDE that keeps one memory per account, learning from a correction once and reusing it in chat, terminal and code.\n\n## Links\n\n- Website: <https://dropstone.io/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

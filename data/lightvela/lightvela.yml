@@ -1,0 +1,12 @@
+name: "LightVela"
+description: "LightVela is an always-on personal AI companion with long-term memory and scheduled tasks, reachable through WeChat, QQ, WeCom, DingTalk and Feishu."
+source_url: "https://lightvela.com/"
+featured: false
+category:
+  - "personal-assistants"
+  - "productivity-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/lightvela.com.ico"
+markdown: "## Overview\n\nLightVela is an always-on personal AI companion with long-term memory and scheduled tasks, reachable through WeChat, QQ, WeCom, DingTalk and Feishu.\n\n## Links\n\n- Website: <https://lightvela.com/>\n\nListed under Personal Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

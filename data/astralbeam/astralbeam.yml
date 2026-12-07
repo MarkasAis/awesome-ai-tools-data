@@ -1,0 +1,14 @@
+name: "AstralBeam"
+description: "AstralBeam embeds an AI agent into an existing web app through React or JavaScript, adding host-app tools, inline widgets, file handling and conversation history."
+source_url: "https://github.com/AstralBeamAI/astralbeam"
+featured: false
+category:
+  - "chatbot-builders"
+  - "agent-builders"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAstralBeam embeds an AI agent into an existing web app through React or JavaScript, adding host-app tools, inline widgets, file handling and conversation history.\n\n## Links\n\n- Repository: <https://github.com/AstralBeamAI/astralbeam>\n\nLicense: AGPL-3.0.\n\nListed under Chatbot Builders, Agent Builders & Frameworks, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

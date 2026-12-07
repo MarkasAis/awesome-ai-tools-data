@@ -1,0 +1,13 @@
+name: "Allen Institute for AI (AI2)"
+description: "Ai2 is a nonprofit research institute founded by Paul Allen that does research and engineering on open AI, including language models."
+source_url: "https://allenai.org/"
+featured: false
+category:
+  - "research-tools"
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/allenai.org.ico"
+markdown: "## Overview\n\nAi2 is a nonprofit research institute founded by Paul Allen that does research and engineering on open AI, including language models.\n\n## Links\n\n- Website: <https://allenai.org/>\n\nListed under Research Tools, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Arc Search"
+description: "Arc Search is a mobile search browser with a Browse for Me feature that gathers answers for you. Its maker has announced Arc is being sunset on December 22, 2026, with users moving to Dia."
+source_url: "https://arc.net/search"
+featured: false
+category:
+  - "ai-search-engines"
+  - "browser-assistants"
+tags:
+  - "mobile-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/arc.net.ico"
+markdown: "## Overview\n\nArc Search is a mobile search browser with a Browse for Me feature that gathers answers for you. Its maker has announced Arc is being sunset on December 22, 2026, with users moving to Dia.\n\n## Links\n\n- Website: <https://arc.net/search>\n\nListed under AI Search Engines, Browser Assistants & Extensions.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "AiPrise"
+description: "AiPrise is a compliance platform covering business and identity verification (KYB and KYC) plus AI agents through one API in over 200 countries."
+source_url: "https://aiprise.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "ai-governance"
+tags:
+  - "api"
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/aiprise.com.ico"
+markdown: "## Overview\n\nAiPrise is a compliance platform covering business and identity verification (KYB and KYC) plus AI agents through one API in over 200 countries.\n\n## Links\n\n- Website: <https://aiprise.com/>\n\nListed under Document Extraction, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

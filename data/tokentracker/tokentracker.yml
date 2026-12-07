@@ -1,0 +1,17 @@
+name: "TokenTracker"
+description: "TokenTracker tracks AI token usage and cost across more than thirty coding tools, with a CLI, dashboard and native apps, keeping data local and never reading your prompts."
+source_url: "https://github.com/xiufengsun/TokenTracker"
+featured: false
+category:
+  - "developer-tools"
+  - "llmops-observability"
+tags:
+  - "open-source"
+  - "cli"
+  - "local"
+  - "desktop-app"
+  - "privacy-focused"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTokenTracker tracks AI token usage and cost across more than thirty coding tools, with a CLI, dashboard and native apps, keeping data local and never reading your prompts.\n\n## Links\n\n- Repository: <https://github.com/xiufengsun/TokenTracker>\n\nLicense: MIT.\n\nListed under Developer Tools, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Blotato"
+description: "Blotato offers a social posting interface and MCP server that lets AI agents, ChatGPT or Claude publish to 11 networks, read performance data and manage Instagram and Facebook DMs."
+source_url: "https://blotato.com/"
+featured: false
+category:
+  - "social-media"
+  - "content-generators"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/blotato.com.ico"
+markdown: "## Overview\n\nBlotato offers a social posting interface and MCP server that lets AI agents, ChatGPT or Claude publish to 11 networks, read performance data and manage Instagram and Facebook DMs.\n\n## Links\n\n- Website: <https://blotato.com/>\n\nListed under Social Media Management, Content Generators, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

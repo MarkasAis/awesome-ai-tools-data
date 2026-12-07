@@ -1,0 +1,11 @@
+name: "Redis"
+description: "Redis Stack with vector search via RediSearch module, HNSW/Flat"
+source_url: "https://redis.io/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/redis.io.ico"
+markdown: "## Overview\r\n\r\nRedis is an in-memory data store that provides vector search capabilities through its RediSearch module. It delivers sub-millisecond latency and supports hybrid search combining BM25 text search with vector similarity, alongside a fully managed Redis Cloud vector database offering.\r\n\r\n## Key Features\r\n\r\n- **Vector Search**: Native vector indexing and similarity search via RediSearch module using HNSW\r\n- **Sub-Millisecond Latency**: Ultra-fast query response powered by in-memory architecture\r\n- **Hybrid Search**: Combines BM25 text search with vector similarity and filtering in a single query\r\n- **Multiple Data Types**: Supports key-value, documents, streams, geospatial, and more alongside vectors\r\n- **Scalability**: Cluster support with replication and automatic failover\r\n- **Real-Time Data**: Immediate visibility of updates and inserts\r\n\r\n## Deployment Options\r\n\r\n### Redis Community Edition\r\n- Open source and free\r\n- Self-hosted\r\n\r\n### Redis Cloud\r\n- Fully managed service on AWS, Google Cloud, and Azure\r\n- Redis Vector Database offering\r\n- Usage-based pricing with scalable tiers\r\n- Enterprise-grade SLAs and support\r\n\r\n### Redis Enterprise\r\n- On-premises or hybrid deployment\r\n- Advanced features for production workloads\r\n\r\n## Use Cases\r\n\r\n- Semantic caching\r\n- Retrieval-augmented generation (RAG)\r\n- Real-time recommendation systems\r\n- Feature stores for ML\r\n- Session and context management for AI agents\r\n\r\n## Pricing\r\n\r\n### Community Edition\r\nFree and open source.\r\n\r\n### Redis Cloud\r\nUsage-based pricing varies by tier and configuration. Pricing details at redis.io/pricing.\r\n\r\n### Redis Enterprise\r\nAvailable upon request for on-premises deployments.\n"
+updated_at: "2026-12-07 19:52"

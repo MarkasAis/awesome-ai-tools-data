@@ -1,0 +1,12 @@
+name: "Pixelmatch"
+description: "Pixel-level image comparison library."
+source_url: "https://github.com/mapbox/pixelmatch"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Pixelmatch\r\n\r\n## Overview\r\n\r\nPixelmatch is a pixel-level image comparison library.\r\n\r\n## Features\r\n\r\n- Pixel-level image comparison\r\n- Image diff\r\n- Open source\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Axel"
+description: "Axel is a travel booking agent that secures flights and hotels at unusually low rates and monitors them to recover money if prices fall. Free to use, with an optional paid membership."
+source_url: "https://helloaxel.com/"
+featured: false
+category:
+  - "travel-planning"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/helloaxel.com.ico"
+markdown: "## Overview\n\nAxel is a travel booking agent that secures flights and hotels at unusually low rates and monitors them to recover money if prices fall. Free to use, with an optional paid membership.\n\n## Links\n\n- Website: <https://helloaxel.com/>\n\nListed under Travel Planning.\n"
+updated_at: "2026-12-07 19:52"

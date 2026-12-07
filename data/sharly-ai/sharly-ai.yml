@@ -1,0 +1,13 @@
+name: "Sharly AI"
+description: "Sharly is a research assistant for people and teams who need to condense, compare and cite documents, with secure shared workspaces and answers tied to their sources."
+source_url: "https://sharly.ai/"
+featured: false
+category:
+  - "document-assistants"
+  - "pdf-tools"
+  - "research-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/sharly.ai.ico"
+markdown: "## Overview\n\nSharly is a research assistant for people and teams who need to condense, compare and cite documents, with secure shared workspaces and answers tied to their sources.\n\n## Links\n\n- Website: <https://sharly.ai/>\n\nListed under Document Assistants, PDF Tools, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Qodex.ai"
+description: "Qodex turns testing knowledge into lasting scenarios that evolve alongside your product. They run inside GitHub pull requests and the command line, in chat, on a schedule or at deploy time."
+source_url: "https://qodex.ai/"
+featured: false
+category:
+  - "testing-qa"
+  - "api-docs"
+tags:
+  - "cli"
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/qodex.ai.ico"
+markdown: "## Overview\n\nQodex turns testing knowledge into lasting scenarios that evolve alongside your product. They run inside GitHub pull requests and the command line, in chat, on a schedule or at deploy time.\n\n## Links\n\n- Website: <https://qodex.ai/>\n\nListed under Testing & QA, API Design & Documentation.\n"
+updated_at: "2026-12-07 19:52"

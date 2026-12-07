@@ -1,0 +1,12 @@
+name: "Start.dev"
+description: "Start.dev teaches programming through building real software, using a browser-based IDE, immediate feedback and classes from experienced instructors."
+source_url: "https://start.dev/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "developer-tools"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/start.dev.ico"
+markdown: "## Overview\n\nStart.dev teaches programming through building real software, using a browser-based IDE, immediate feedback and classes from experienced instructors.\n\n## Links\n\n- Website: <https://start.dev/>\n\nListed under Courses & Tutorials, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

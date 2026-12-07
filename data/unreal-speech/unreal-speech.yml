@@ -1,0 +1,14 @@
+name: "Unreal Speech"
+description: "A low-cost text-to-speech API with 48 voices in 8 languages, streaming audio in about 300 ms, long-form output and per-word timestamps. 250K characters are free."
+source_url: "https://unrealspeech.com/"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "api"
+  - "free-plan"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/unrealspeech.com.ico"
+markdown: "## Overview\n\nA low-cost text-to-speech API with 48 voices in 8 languages, streaming audio in about 300 ms, long-form output and per-word timestamps. 250K characters are free.\n\n## Links\n\n- Website: <https://unrealspeech.com/>\n\nListed under Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

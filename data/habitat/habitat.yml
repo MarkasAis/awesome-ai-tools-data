@@ -1,0 +1,12 @@
+name: "Habitat"
+description: "Open-source embodied AI platform with photorealistic 3D environments, navigation and interaction tasks, and sim-to-real transfer evaluation. Licensed under MIT."
+source_url: "https://aihabitat.org/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/aihabitat.org.ico"
+markdown: "## Overview\r\n\r\nHabitat is an open-source embodied AI platform with photorealistic 3D environments for navigation and interaction testing.\r\n\r\n## Features\r\n\r\n- Photorealistic 3D environments\r\n- Navigation and interaction tasks\r\n- Sim-to-real transfer evaluation\r\n- High-performance simulator\r\n- Replica and HM3D datasets\r\n\r\n## Pricing\r\n\r\nFree and open-source under the MIT license.\n"
+updated_at: "2026-12-07 19:52"

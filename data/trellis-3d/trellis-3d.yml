@@ -1,0 +1,13 @@
+name: "TRELLIS 3D"
+description: "TRELLIS 3D is a free converter that makes 3D assets from a single image, giving game makers and designers models in several formats."
+source_url: "https://trellis3d.co/"
+featured: false
+category:
+  - "3d-generators"
+  - "games-game-dev"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/trellis3d.co.ico"
+markdown: "## Overview\n\nTRELLIS 3D is a free converter that makes 3D assets from a single image, giving game makers and designers models in several formats.\n\n## Links\n\n- Website: <https://trellis3d.co/>\n\nListed under 3D Model Generators, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

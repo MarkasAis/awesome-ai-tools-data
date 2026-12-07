@@ -1,0 +1,12 @@
+name: "Evolution AI"
+description: "Evolution AI reads financial documents such as statements, invoices and bank records straight from PDF and extracts their contents with human-level precision."
+source_url: "https://evolution.ai/"
+featured: false
+category:
+  - "document-extraction"
+  - "ocr"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/evolution.ai.ico"
+markdown: "## Overview\n\nEvolution AI reads financial documents such as statements, invoices and bank records straight from PDF and extracts their contents with human-level precision.\n\n## Links\n\n- Website: <https://evolution.ai/>\n\nListed under Document Extraction, OCR.\n"
+updated_at: "2026-12-07 19:52"

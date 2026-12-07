@@ -1,0 +1,12 @@
+name: "AI Explainability 360"
+description: "Open-source toolkit from IBM for interpretability and explainability of machine learning models. Supports tabular, text, image, and time series data with a comprehensive suite of explanation algorithms."
+source_url: "https://github.com/Trusted-AI/AIX360"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nAI Explainability 360 (AIX360) is an open-source toolkit from IBM that provides a comprehensive suite of algorithms for explainable AI. It supports interpretability across multiple data types including tabular, text, image, and time series data.\r\n\r\n## Features\r\n\r\n- Extensive collection of explainability algorithms\r\n- Support for tabular, text, image, and time series data\r\n- Interpretable models and post-hoc explanation methods\r\n- Metrics for evaluating explanation quality\r\n- Python library with extensible architecture\r\n\r\n## License\r\n\r\nApache 2.0\r\n\r\n## Repository\r\n\r\nhttps://github.com/Trusted-AI/AIX360\n"
+updated_at: "2026-12-07 19:52"

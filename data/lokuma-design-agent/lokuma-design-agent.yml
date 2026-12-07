@@ -1,0 +1,13 @@
+name: "Lokuma Design Agent"
+description: "Lokuma Design Agent connects to tools like Claude or Cursor to improve the layout, hierarchy and typography of AI-generated pages and interfaces."
+source_url: "https://agent.lokuma.ai/"
+featured: false
+category:
+  - "design-assistants"
+  - "ui-ux-design"
+tags:
+  - "plugin"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/agent.lokuma.ai.ico"
+markdown: "## Overview\n\nLokuma Design Agent connects to tools like Claude or Cursor to improve the layout, hierarchy and typography of AI-generated pages and interfaces.\n\n## Links\n\n- Website: <https://agent.lokuma.ai/>\n\nListed under Design Assistants, UI & UX Design.\n"
+updated_at: "2026-12-07 19:52"

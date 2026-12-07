@@ -1,0 +1,15 @@
+name: "AgenC Core"
+description: "AgenC Core is a framework, open source, for a terminal coding agent. It accepts any model provider, local ones too, and improves how the model plans, calls tools and verifies its results."
+source_url: "https://github.com/tetsuo-ai/agenc-core"
+featured: false
+category:
+  - "code-assistants"
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "cli"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAgenC Core is a framework, open source, for a terminal coding agent. It accepts any model provider, local ones too, and improves how the model plans, calls tools and verifies its results.\n\n## Links\n\n- Repository: <https://github.com/tetsuo-ai/agenc-core>\n\nLicense: MIT.\n\nListed under Code Assistants, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

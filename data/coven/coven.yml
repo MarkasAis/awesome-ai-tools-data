@@ -1,0 +1,15 @@
+name: "Coven"
+description: "Coven is a local-first daemon and CLI that runs Codex, Claude Code and further agent harnesses inside set project boundaries, keeping persistent sessions and a stored history."
+source_url: "https://github.com/OpenCoven/coven"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCoven is a local-first daemon and CLI that runs Codex, Claude Code and further agent harnesses inside set project boundaries, keeping persistent sessions and a stored history.\n\n## Links\n\n- Repository: <https://github.com/OpenCoven/coven>\n\nLicense: MIT.\n\nListed under Agent Infrastructure, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

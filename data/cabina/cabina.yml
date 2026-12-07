@@ -1,0 +1,14 @@
+name: "Cabina"
+description: "Cabina is one workspace that gives access to many chat, image and video models, with PDF chat, file analysis, transcription and side-by-side model comparison."
+source_url: "https://cabina.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "llms"
+  - "content-generators"
+tags:
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/cabina.ai.ico"
+markdown: "## Overview\n\nCabina is one workspace that gives access to many chat, image and video models, with PDF chat, file analysis, transcription and side-by-side model comparison.\n\n## Links\n\n- Website: <https://cabina.ai/>\n\nListed under AI Chatbots, Large Language Models, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

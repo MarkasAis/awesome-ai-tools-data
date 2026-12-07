@@ -1,0 +1,14 @@
+name: "MCPJam"
+description: "MCPJam helps developers try out, troubleshoot and grade MCP servers, with OAuth flow checks, LLM-driven evaluations and CI hooks. The code is public and runs on your machine."
+source_url: "https://mcpjam.com/"
+featured: false
+category:
+  - "testing-qa"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/mcpjam.com.ico"
+markdown: "## Overview\n\nMCPJam helps developers try out, troubleshoot and grade MCP servers, with OAuth flow checks, LLM-driven evaluations and CI hooks. The code is public and runs on your machine.\n\n## Links\n\n- Website: <https://mcpjam.com/>\n\nListed under Testing & QA, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

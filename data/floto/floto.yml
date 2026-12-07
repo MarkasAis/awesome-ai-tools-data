@@ -1,0 +1,14 @@
+name: "Floto"
+description: "Design feedback tool that runs AI audits, tests with synthetic personas and gathers feedback inside Figma or on any web page through Chrome."
+source_url: "https://floto.ai/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "design-assistants"
+tags:
+  - "plugin"
+  - "browser-extension"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/floto.ai.ico"
+markdown: "## Overview\n\nDesign feedback tool that runs AI audits, tests with synthetic personas and gathers feedback inside Figma or on any web page through Chrome.\n\n## Links\n\n- Website: <https://floto.ai/>\n\nListed under UI & UX Design, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

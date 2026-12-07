@@ -1,0 +1,11 @@
+name: "Happo"
+description: "Cross-browser screenshot testing with Playwright, Cypress, and Storybook integrations."
+source_url: "https://happo.io/"
+featured: false
+category:
+  - "testing-qa"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/happo.io.ico"
+markdown: "# Happo\r\n\r\n## Overview\r\n\r\nHappo provides cross-browser screenshot testing with Playwright, Cypress, and Storybook integrations.\r\n\r\n## Features\r\n\r\n- Cross-browser screenshot testing\r\n- Playwright integration\r\n- Cypress integration\r\n- Storybook integration\r\n\r\n## Pricing\r\n\r\nCommercial (paid).\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "orama"
+description: "Orama is a lightweight search engine that supports vector and hybrid search functionalities, suitable for browser, server, or edge environments."
+source_url: "https://github.com/oramasearch/orama"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Orama\r\n\r\n[Orama](https://github.com/oramasearch/orama) is a lightweight, open-source search engine supporting full-text, vector, and hybrid search. It is suitable for use in browsers, servers, or edge environments, with a very small footprint (less than 2kb).\r\n\r\n## Features\r\n- **Lightweight**: Core library is under 2kb, making it suitable for resource-constrained environments.\r\n- **Multi-environment support**: Can be used in browsers, on servers, or at the edge.\r\n- **Search Modes**:\r\n  - Full-text search\r\n  - Vector search\r\n  - Hybrid search (combines full-text and vector search)\r\n- **RAG Pipeline**: Supports Retrieval-Augmented Generation (RAG) workflows for building chat or search experiences similar to ChatGPT or Perplexity.\r\n- **Flexible Data Types**: Supports 10 data types in its indexing schema:\r\n  - `string`, `number`, `boolean`, `enum`, `geopoint`, `string[]`, `number[]`, `boolean[]`, `enum[]`, `vector[size]`\r\n- **Embeddings Support**: Ability to use text embeddings for vector and hybrid search. Plugins available for generating embeddings and proxying OpenAI embedding models securely from the client side.\r\n- **Plugin System**: Official plugins available and support for writing custom plugins.\r\n- **Open Source**: Licensed under the Apache 2.0 license.\r\n\r\n## Tags\r\nopen-source, vector-search, hybrid-search, lightweight\r\n\r\n## Category\r\nVector Database Engines\r\n\r\n## Pricing\r\nOrama is open-source software and free to use under the Apache 2.0 license.\n"
+updated_at: "2026-12-07 19:52"

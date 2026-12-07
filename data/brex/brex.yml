@@ -1,0 +1,11 @@
+name: "Brex"
+description: "Brex offers company cards, business banking and expense management in one finance platform, automating spend processes for growing companies."
+source_url: "https://brex.com/"
+featured: false
+category:
+  - "accounting"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/brex.com.ico"
+markdown: "## Overview\n\nBrex offers company cards, business banking and expense management in one finance platform, automating spend processes for growing companies.\n\n## Links\n\n- Website: <https://brex.com/>\n\nListed under Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

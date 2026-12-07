@@ -1,0 +1,14 @@
+name: "Graphlit"
+description: "Graphlit gives AI agents a context layer that syncs live with Slack, GitHub, Jira and other tools, offering semantic search through one API."
+source_url: "https://graphlit.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "agent-infrastructure"
+  - "vector-databases"
+tags:
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/graphlit.com.ico"
+markdown: "## Overview\n\nGraphlit gives AI agents a context layer that syncs live with Slack, GitHub, Jira and other tools, offering semantic search through one API.\n\n## Links\n\n- Website: <https://graphlit.com/>\n\nListed under Knowledge Bases, Agent Infrastructure, Vector Databases & Search.\n"
+updated_at: "2026-12-07 19:52"

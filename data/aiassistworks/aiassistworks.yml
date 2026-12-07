@@ -1,0 +1,15 @@
+name: "AiAssistWorks"
+description: "AiAssistWorks is an add-on that fills Google Sheets, Docs and Slides from a typed request, drawing on more than 100 AI models; light use is free."
+source_url: "https://aiassistworks.com/"
+featured: false
+category:
+  - "spreadsheets"
+  - "document-assistants"
+  - "presentations"
+tags:
+  - "plugin"
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/aiassistworks.com.ico"
+markdown: "## Overview\n\nAiAssistWorks is an add-on that fills Google Sheets, Docs and Slides from a typed request, drawing on more than 100 AI models; light use is free.\n\n## Links\n\n- Website: <https://aiassistworks.com/>\n\nListed under Spreadsheets, Document Assistants, Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

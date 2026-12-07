@@ -1,0 +1,11 @@
+name: "Mesh"
+description: "Mesh swaps accrual spreadsheets for auditable scripts, collecting live signals from procurement, the accounts payable inbox, Slack and Teams for finance teams."
+source_url: "https://usemesh.com/"
+featured: false
+category:
+  - "accounting"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/usemesh.com.ico"
+markdown: "## Overview\n\nMesh swaps accrual spreadsheets for auditable scripts, collecting live signals from procurement, the accounts payable inbox, Slack and Teams for finance teams.\n\n## Links\n\n- Website: <https://usemesh.com/>\n\nListed under Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

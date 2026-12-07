@@ -1,0 +1,11 @@
+name: "Clore.ai"
+description: "A decentralized marketplace for renting GPUs, used for AI and machine learning work as well as rendering and mining."
+source_url: "https://clore.ai/"
+featured: false
+category:
+  - "gpu-cloud"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/clore.ai.ico"
+markdown: "## Overview\n\nA decentralized marketplace for renting GPUs, used for AI and machine learning work as well as rendering and mining.\n\n## Links\n\n- Website: <https://clore.ai/>\n\nListed under GPU Cloud.\n"
+updated_at: "2026-12-07 19:52"

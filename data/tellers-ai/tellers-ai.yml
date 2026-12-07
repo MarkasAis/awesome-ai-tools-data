@@ -1,0 +1,12 @@
+name: "Tellers AI"
+description: "Tellers is an editing agent for creators and studios that builds a rough cut from footage or an outline, accepts prompt-based revisions, and delivers either a rendered video or a timeline you can keep editing."
+source_url: "https://tellers.ai/"
+featured: false
+category:
+  - "video-editors"
+  - "video-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/tellers.ai.ico"
+markdown: "## Overview\n\nTellers is an editing agent for creators and studios that builds a rough cut from footage or an outline, accepts prompt-based revisions, and delivers either a rendered video or a timeline you can keep editing.\n\n## Links\n\n- Website: <https://tellers.ai/>\n\nListed under AI Video Editors, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

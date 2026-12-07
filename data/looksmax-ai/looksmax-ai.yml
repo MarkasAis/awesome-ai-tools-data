@@ -1,0 +1,12 @@
+name: "LooksMax AI"
+description: "LooksMax AI rates your appearance from a photo and suggests ways to improve your looks, for people curious about how they come across."
+source_url: "https://looksmax.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "coaching"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/looksmax.ai.ico"
+markdown: "## Overview\n\nLooksMax AI rates your appearance from a photo and suggests ways to improve your looks, for people curious about how they come across.\n\n## Links\n\n- Website: <https://looksmax.ai/>\n\nListed under Image Recognition & Vision, Coaching.\n"
+updated_at: "2026-12-07 19:52"

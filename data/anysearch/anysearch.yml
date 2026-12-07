@@ -1,0 +1,14 @@
+name: "AnySearch"
+description: "AnySearch lets AI agents search with privacy as the priority, via anonymous access, smart routing and structured output, and it plugs in through API, MCP and Skill."
+source_url: "https://anysearch.com/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "agent-infrastructure"
+tags:
+  - "api"
+  - "privacy-focused"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/anysearch.com.ico"
+markdown: "## Overview\n\nAnySearch lets AI agents search with privacy as the priority, via anonymous access, smart routing and structured output, and it plugs in through API, MCP and Skill.\n\n## Links\n\n- Website: <https://anysearch.com/>\n\nListed under AI Search Engines, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Orbi"
+description: "Orbi is a self-hosted runner that takes a GitHub issue labeled ai-ready, implements it, has a separate session review the diff, then merges it and tags a release."
+source_url: "https://github.com/orbi-build/orbi"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOrbi is a self-hosted runner that takes a GitHub issue labeled ai-ready, implements it, has a separate session review the diff, then merges it and tags a release.\n\n## Links\n\n- Repository: <https://github.com/orbi-build/orbi>\n\nLicense: AGPL-3.0.\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

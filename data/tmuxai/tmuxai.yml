@@ -1,0 +1,12 @@
+name: "TmuxAI"
+description: "TmuxAI is a terminal assistant that watches your tmux panes for context and helps automate tmux workflows without taking over your session."
+source_url: "https://tmuxai.dev/"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/tmuxai.dev.ico"
+markdown: "## Overview\n\nTmuxAI is a terminal assistant that watches your tmux panes for context and helps automate tmux workflows without taking over your session.\n\n## Links\n\n- Website: <https://tmuxai.dev/>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

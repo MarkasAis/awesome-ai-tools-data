@@ -1,0 +1,13 @@
+name: "Voicv"
+description: "Voicv is a voice studio that creates voices, reads scripts aloud and transcribes audio, suited to narration, dialogue between speakers and talking avatars."
+source_url: "https://voicv.com/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-cloning"
+  - "transcription"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/voicv.com.ico"
+markdown: "## Overview\n\nVoicv is a voice studio that creates voices, reads scripts aloud and transcribes audio, suited to narration, dialogue between speakers and talking avatars.\n\n## Links\n\n- Website: <https://voicv.com/>\n\nListed under Text to Speech, Voice Cloning, Transcription.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "DataCamp Generative AI Developer Series"
+description: "Nine hands-on sessions showing how to build chatbots with LangChain, Pinecone and OpenAI APIs, plus Hugging Face tooling, free for a limited period."
+source_url: "https://www.datacamp.com/ai-code-alongs"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/datacamp.com.ico"
+markdown: "## Overview\n\nNine hands-on sessions showing how to build chatbots with LangChain, Pinecone and OpenAI APIs, plus Hugging Face tooling, free for a limited period.\n\n## Links\n\n- Website: <https://www.datacamp.com/ai-code-alongs>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "StealthGPT"
+description: "StealthGPT is an AI writing tool that drafts essays with citations, rewrites text to read more naturally, and includes a free AI detector."
+source_url: "https://stealthgpt.ai/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "academic-writing"
+  - "content-generators"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/stealthgpt.ai.ico"
+markdown: "## Overview\n\nStealthGPT is an AI writing tool that drafts essays with citations, rewrites text to read more naturally, and includes a free AI detector.\n\n## Links\n\n- Website: <https://stealthgpt.ai/>\n\nListed under AI Humanizers, Essay & Academic Writing, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

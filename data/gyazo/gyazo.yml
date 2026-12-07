@@ -1,0 +1,12 @@
+name: "Gyazo"
+description: "Capture screenshots and screen recordings and share them instantly through links, with cloud storage and text search inside captures."
+source_url: "https://gyazo.com/"
+featured: false
+category:
+  - "screen-recording"
+  - "ocr"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/gyazo.com.ico"
+markdown: "## Overview\n\nCapture screenshots and screen recordings and share them instantly through links, with cloud storage and text search inside captures.\n\n## Links\n\n- Website: <https://gyazo.com/>\n\nListed under Screen & Video Recording, OCR.\n"
+updated_at: "2026-12-07 19:52"

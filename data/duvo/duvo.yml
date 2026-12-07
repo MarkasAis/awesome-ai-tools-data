@@ -1,0 +1,13 @@
+name: "Duvo"
+description: "Duvo is an enterprise platform where staff, AI agents and current systems map, run and improve business processes, tracking decisions and exceptions in one place."
+source_url: "https://duvo.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "agent-builders"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/duvo.ai.ico"
+markdown: "## Overview\n\nDuvo is an enterprise platform where staff, AI agents and current systems map, run and improve business processes, tracking decisions and exceptions in one place.\n\n## Links\n\n- Website: <https://duvo.ai/>\n\nListed under Workflow Automation, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

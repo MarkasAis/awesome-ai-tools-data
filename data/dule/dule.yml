@@ -1,0 +1,12 @@
+name: "DULE"
+description: "DULE is an AI executive assistant you copy on emails so it handles the back-and-forth of scheduling meetings for you."
+source_url: "https://dule.ai/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "email-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/dule.ai.ico"
+markdown: "## Overview\n\nDULE is an AI executive assistant you copy on emails so it handles the back-and-forth of scheduling meetings for you.\n\n## Links\n\n- Website: <https://dule.ai/>\n\nListed under Calendar & Scheduling, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

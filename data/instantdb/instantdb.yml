@@ -1,0 +1,12 @@
+name: "InstantDB"
+description: "InstantDB gives frontends a real-time database, aimed at developers and AI agents building apps with AI-written code."
+source_url: "https://instantdb.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "app-builders"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/instantdb.com.ico"
+markdown: "## Overview\n\nInstantDB gives frontends a real-time database, aimed at developers and AI agents building apps with AI-written code.\n\n## Links\n\n- Website: <https://instantdb.com/>\n\nListed under Developer Tools, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

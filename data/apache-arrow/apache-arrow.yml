@@ -1,0 +1,13 @@
+name: "Apache Arrow"
+description: "Apache Arrow is an open-source columnar in-memory data platform for efficient interchange and processing of vector data. It offers zero-copy reads and multi-language libraries, used for fast data loading in RAG and ML pipelines."
+source_url: "https://arrow.apache.org/"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/arrow.apache.org.ico"
+markdown: "## Overview\r\n\r\nApache Arrow is an open-source development platform for in-memory data, optimized for vector and analytic workloads.\r\n\r\n## Features\r\n\r\n- Universal columnar format\r\n- Zero-copy reads\r\n- Multi-language support (C++, Python, Java, etc.)\r\n- High-performance analytics on CPU/GPU\r\n\r\n## Pricing\r\n\r\nFree and open-source under Apache 2.0 license.\n"
+updated_at: "2026-12-07 19:52"

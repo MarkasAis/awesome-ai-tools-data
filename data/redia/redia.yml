@@ -1,0 +1,13 @@
+name: "Redia"
+description: "Redia is a reading companion for web articles, EPUBs and PDF files: get a summary, then read the original, query specific passages, verify citations and keep notes beside the text."
+source_url: "https://redia.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "summarizers"
+  - "pdf-tools"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/redia.ai.ico"
+markdown: "## Overview\n\nRedia is a reading companion for web articles, EPUBs and PDF files: get a summary, then read the original, query specific passages, verify citations and keep notes beside the text.\n\n## Links\n\n- Website: <https://redia.ai/>\n\nListed under Research Tools, Summarizers, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

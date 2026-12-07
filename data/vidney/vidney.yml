@@ -1,0 +1,13 @@
+name: "Vidney"
+description: "Vidney lets you make videos and images in the browser from written prompts or reference pictures, choosing among 52 models, with no API keys to configure."
+source_url: "https://vidney.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "image-generators"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/vidney.ai.ico"
+markdown: "## Overview\n\nVidney lets you make videos and images in the browser from written prompts or reference pictures, choosing among 52 models, with no API keys to configure.\n\n## Links\n\n- Website: <https://vidney.ai/>\n\nListed under AI Video Generators, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

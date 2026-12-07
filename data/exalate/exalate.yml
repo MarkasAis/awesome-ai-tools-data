@@ -1,0 +1,13 @@
+name: "Exalate"
+description: "Exalate syncs work items between different tracking systems in real time in both directions, for teams and companies that collaborate across tools or organizations."
+source_url: "https://exalate.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "team-collaboration"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/exalate.com.ico"
+markdown: "## Overview\n\nExalate syncs work items between different tracking systems in real time in both directions, for teams and companies that collaborate across tools or organizations.\n\n## Links\n\n- Website: <https://exalate.com/>\n\nListed under Workflow Automation, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

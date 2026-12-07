@@ -1,0 +1,11 @@
+name: "PaperBetter AI"
+description: "PaperBetter AI writes complete academic papers in Chinese or English, with the expected structure and formatting included."
+source_url: "https://ai.paperbetter.com/"
+featured: false
+category:
+  - "academic-writing"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/ai.paperbetter.com.ico"
+markdown: "## Overview\n\nPaperBetter AI writes complete academic papers in Chinese or English, with the expected structure and formatting included.\n\n## Links\n\n- Website: <https://ai.paperbetter.com/>\n\nListed under Essay & Academic Writing.\n"
+updated_at: "2026-12-07 19:52"

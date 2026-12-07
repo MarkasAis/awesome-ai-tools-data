@@ -1,0 +1,12 @@
+name: "YouLearn AI"
+description: "YouLearn is an AI tutor that studies your PDFs, lecture recordings and YouTube videos so you can learn from them by asking questions."
+source_url: "https://youlearn.ai/"
+featured: false
+category:
+  - "learning-assistants"
+  - "pdf-tools"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/youlearn.ai.ico"
+markdown: "## Overview\n\nYouLearn is an AI tutor that studies your PDFs, lecture recordings and YouTube videos so you can learn from them by asking questions.\n\n## Links\n\n- Website: <https://youlearn.ai/>\n\nListed under Learning Assistants, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

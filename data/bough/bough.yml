@@ -1,0 +1,16 @@
+name: "bough"
+description: "bough turns the session history that Codex, Pi and Claude Code keep locally into a daily view of tasks, with every prompt and its cost, all computed on your own machine."
+source_url: "https://github.com/nickelsec/bough"
+featured: false
+category:
+  - "developer-tools"
+  - "llmops-observability"
+tags:
+  - "open-source"
+  - "cli"
+  - "local"
+  - "privacy-focused"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nbough turns the session history that Codex, Pi and Claude Code keep locally into a daily view of tasks, with every prompt and its cost, all computed on your own machine.\n\n## Links\n\n- Repository: <https://github.com/nickelsec/bough>\n\nLicense: MIT.\n\nListed under Developer Tools, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

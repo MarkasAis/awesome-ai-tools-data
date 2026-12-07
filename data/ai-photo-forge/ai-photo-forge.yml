@@ -1,0 +1,12 @@
+name: "AI Photo Forge"
+description: "AI Photo Forge is a Telegram chatbot: send it your photos and it returns lifelike AI portraits of you in over 30 different looks."
+source_url: "https://aiphotoforge.com/"
+featured: false
+category:
+  - "avatar-generators"
+  - "image-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/aiphotoforge.com.ico"
+markdown: "## Overview\n\nAI Photo Forge is a Telegram chatbot: send it your photos and it returns lifelike AI portraits of you in over 30 different looks.\n\n## Links\n\n- Website: <https://aiphotoforge.com/>\n\nListed under Avatars & Headshots, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

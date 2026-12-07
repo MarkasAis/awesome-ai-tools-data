@@ -1,0 +1,13 @@
+name: "Gistr"
+description: "Gistr is a notebook for learners that saves videos, podcasts, web articles and PDFs, answers with citations, and converts sources into notes, slides and quizzes."
+source_url: "https://gistr.so/"
+featured: false
+category:
+  - "note-taking"
+  - "research-tools"
+  - "quizzes-flashcards"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/gistr.so.ico"
+markdown: "## Overview\n\nGistr is a notebook for learners that saves videos, podcasts, web articles and PDFs, answers with citations, and converts sources into notes, slides and quizzes.\n\n## Links\n\n- Website: <https://gistr.so/>\n\nListed under Notes, Research Tools, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

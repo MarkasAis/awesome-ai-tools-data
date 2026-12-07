@@ -1,0 +1,14 @@
+name: "GitGuardian"
+description: "GitGuardian is a security platform for credentials that finds secrets in code, shows what each one can reach and helps stop breaches, available as a hosted service or installed on your own infrastructure."
+source_url: "https://www.gitguardian.com/"
+featured: false
+category:
+  - "ai-security"
+  - "developer-tools"
+tags:
+  - "self-hosted"
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/gitguardian.com.ico"
+markdown: "## Overview\n\nGitGuardian is a security platform for credentials that finds secrets in code, shows what each one can reach and helps stop breaches, available as a hosted service or installed on your own infrastructure.\n\n## Links\n\n- Website: <https://www.gitguardian.com/>\n\nListed under AI Security, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

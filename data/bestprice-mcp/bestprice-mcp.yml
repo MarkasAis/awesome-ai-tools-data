@@ -1,0 +1,12 @@
+name: "BestPrice MCP"
+description: "BestPrice MCP lets agents search Greek products, compare live shop offers including the delivered price, and check price history, all read-only."
+source_url: "https://github.com/TheBestCo/bestprice-mcp"
+featured: false
+category:
+  - "ecommerce"
+tags:
+  - "open-source"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nBestPrice MCP lets agents search Greek products, compare live shop offers including the delivered price, and check price history, all read-only.\n\n## Links\n\n- Repository: <https://github.com/TheBestCo/bestprice-mcp>\n\nLicense: Apache-2.0.\n\nListed under E-commerce.\n"
+updated_at: "2026-12-07 19:52"

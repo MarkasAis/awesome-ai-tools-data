@@ -1,0 +1,14 @@
+name: "Linkly AI"
+description: "Linkly AI is a search tool for documents on your own computer, matching keywords or full sentences and exposing the files to AI assistants. It reads PDFs, Word files, HTML, Markdown, ebooks and OCR-scanned pictures."
+source_url: "https://linkly.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "local-ai"
+  - "document-assistants"
+tags:
+  - "local"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/linkly.ai.ico"
+markdown: "## Overview\n\nLinkly AI is a search tool for documents on your own computer, matching keywords or full sentences and exposing the files to AI assistants. It reads PDFs, Word files, HTML, Markdown, ebooks and OCR-scanned pictures.\n\n## Links\n\n- Website: <https://linkly.ai/>\n\nListed under Knowledge Bases, Local AI, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

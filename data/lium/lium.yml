@@ -1,0 +1,13 @@
+name: "Lium"
+description: "Lium is a collaborative platform where domain experts query very large, complex datasets in natural language, with workflow automation built in."
+source_url: "https://app.lium.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "research-tools"
+  - "workflow-automation"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/app.lium.ai.ico"
+markdown: "## Overview\n\nLium is a collaborative platform where domain experts query very large, complex datasets in natural language, with workflow automation built in.\n\n## Links\n\n- Website: <https://app.lium.ai/>\n\nListed under Data Analysis & BI, Research Tools, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

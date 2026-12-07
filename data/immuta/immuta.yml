@@ -1,0 +1,13 @@
+name: "Immuta"
+description: "Immuta controls access to company data: a single rule set judges each data request within a second for every person and AI agent, across cloud data platforms."
+source_url: "https://immuta.com/"
+featured: false
+category:
+  - "ai-governance"
+  - "data-analysis"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/immuta.com.ico"
+markdown: "## Overview\n\nImmuta controls access to company data: a single rule set judges each data request within a second for every person and AI agent, across cloud data platforms.\n\n## Links\n\n- Website: <https://immuta.com/>\n\nListed under AI Governance & Safety, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

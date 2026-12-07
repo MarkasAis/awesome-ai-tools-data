@@ -1,0 +1,15 @@
+name: "Cartesia"
+description: "Cartesia provides real-time speech synthesis and recognition models, including the Sonic TTS model, optimized for low-latency voice applications. They offer API access for developers building voice agents. Pricing is usage-based with a free tier."
+source_url: "https://cartesia.ai/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-cloning"
+  - "voice-assistants"
+tags:
+  - "api"
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/cartesia.ai.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://cartesia.ai/>\n"
+updated_at: "2026-12-07 19:52"

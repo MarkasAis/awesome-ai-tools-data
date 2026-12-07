@@ -1,0 +1,12 @@
+name: "Aialaya"
+description: "Alaya AI is a Web3 data platform that gathers labeled data from a decentralized crowd, automates annotation, and adds blockchain and gamification elements."
+source_url: "https://aialaya.io/"
+featured: false
+category:
+  - "ml-platforms"
+  - "web-scraping"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aialaya.io.ico"
+markdown: "## Overview\n\nAlaya AI is a Web3 data platform that gathers labeled data from a decentralized crowd, automates annotation, and adds blockchain and gamification elements.\n\n## Links\n\n- Website: <https://aialaya.io/>\n\nListed under ML Platforms & Training, Web Scraping & Data Extraction.\n"
+updated_at: "2026-12-07 19:52"

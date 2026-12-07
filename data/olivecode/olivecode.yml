@@ -1,0 +1,15 @@
+name: "OliveCode"
+description: "OliveCode is a terminal coding agent derived from OpenCode that works with free cloud models or local Ollama models, offering optional teamwork and follow-up review modes."
+source_url: "https://olivecode.dev/"
+featured: false
+category:
+  - "code-assistants"
+  - "local-ai"
+tags:
+  - "cli"
+  - "free-plan"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/olivecode.dev.ico"
+markdown: "## Overview\n\nOliveCode is a terminal coding agent derived from OpenCode that works with free cloud models or local Ollama models, offering optional teamwork and follow-up review modes.\n\n## Links\n\n- Website: <https://olivecode.dev/>\n\nListed under Code Assistants, Local AI.\n"
+updated_at: "2026-12-07 19:52"

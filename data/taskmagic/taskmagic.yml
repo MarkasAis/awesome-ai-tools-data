@@ -1,0 +1,14 @@
+name: "TaskMagic"
+description: "TaskMagic automates browser tasks and connects thousands of apps from a plain-English description, without code or complex workflows."
+source_url: "https://taskmagic.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "no-code-low-code"
+  - "web-scraping"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/taskmagic.com.ico"
+markdown: "## Overview\n\nTaskMagic automates browser tasks and connects thousands of apps from a plain-English description, without code or complex workflows.\n\n## Links\n\n- Website: <https://taskmagic.com/>\n\nListed under Workflow Automation, No-Code & Low-Code, Web Scraping & Data Extraction.\n"
+updated_at: "2026-12-07 19:52"

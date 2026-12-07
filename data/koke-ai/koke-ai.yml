@@ -1,0 +1,13 @@
+name: "Koke AI"
+description: "Koke AI is a free citation tool that locates sources for a draft, formats references for a paper from its title or DOI in several styles, and verifies that cited works actually exist."
+source_url: "https://koke.ai/"
+featured: false
+category:
+  - "academic-writing"
+  - "research-tools"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/koke.ai.ico"
+markdown: "## Overview\n\nKoke AI is a free citation tool that locates sources for a draft, formats references for a paper from its title or DOI in several styles, and verifies that cited works actually exist.\n\n## Links\n\n- Website: <https://koke.ai/>\n\nListed under Essay & Academic Writing, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

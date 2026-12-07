@@ -1,0 +1,14 @@
+name: "NuMind"
+description: "NuMind develops multimodal language models that convert documents into structured JSON or clean Markdown, available as a hosted service or private enterprise deployment."
+source_url: "https://numind.ai/"
+featured: false
+category:
+  - "document-extraction"
+  - "developer-tools"
+tags:
+  - "enterprise"
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/numind.ai.ico"
+markdown: "## Overview\n\nNuMind develops multimodal language models that convert documents into structured JSON or clean Markdown, available as a hosted service or private enterprise deployment.\n\n## Links\n\n- Website: <https://numind.ai/>\n\nListed under Document Extraction, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

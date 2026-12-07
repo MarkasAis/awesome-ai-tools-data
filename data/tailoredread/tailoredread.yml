@@ -1,0 +1,13 @@
+name: "TailoredRead"
+description: "TailoredRead generates a nonfiction book shaped by what you want to learn, your interests and your experience in about ten minutes, paid per book rather than by subscription."
+source_url: "https://tailoredread.com/"
+featured: false
+category:
+  - "creative-writing"
+  - "learning-assistants"
+  - "content-generators"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/tailoredread.com.ico"
+markdown: "## Overview\n\nTailoredRead generates a nonfiction book shaped by what you want to learn, your interests and your experience in about ten minutes, paid per book rather than by subscription.\n\n## Links\n\n- Website: <https://tailoredread.com/>\n\nListed under Story & Book Writing, Learning Assistants, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

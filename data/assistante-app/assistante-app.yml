@@ -1,0 +1,12 @@
+name: "Assistante App"
+description: "Assistante App gathers custom AI chatbots, called experts, and several popular AI tools in one French-language workspace for quick, tailored answers."
+source_url: "https://assistante.app/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "productivity-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/assistante.app.ico"
+markdown: "## Overview\n\nAssistante App gathers custom AI chatbots, called experts, and several popular AI tools in one French-language workspace for quick, tailored answers.\n\n## Links\n\n- Website: <https://assistante.app/>\n\nListed under AI Chatbots, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

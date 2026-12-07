@@ -1,0 +1,14 @@
+name: "Cyara"
+description: "Cyara provides automated testing and monitoring for voice and chatbot applications, including load testing, regression testing, and customer journey assurance. Enterprise pricing."
+source_url: "https://cyara.com/"
+featured: false
+category:
+  - "testing-qa"
+  - "customer-support"
+  - "monitoring-logs"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/cyara.com.ico"
+markdown: "## Pricing\r\n\r\nEnterprise.\r\n\r\n## Links\r\n\r\n- Website: <https://cyara.com/>\n"
+updated_at: "2026-12-07 19:52"

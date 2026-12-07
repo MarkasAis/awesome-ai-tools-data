@@ -1,0 +1,12 @@
+name: "ProjectPro"
+description: "ProjectPro offers hands-on, end-to-end builds across data engineering, generative AI and cloud, with datasets and complete code included."
+source_url: "https://projectpro.io/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/projectpro.io.ico"
+markdown: "## Overview\n\nProjectPro offers hands-on, end-to-end builds across data engineering, generative AI and cloud, with datasets and complete code included.\n\n## Links\n\n- Website: <https://projectpro.io/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

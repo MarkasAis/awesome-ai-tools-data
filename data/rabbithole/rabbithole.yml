@@ -1,0 +1,12 @@
+name: "Rabbithole"
+description: "Rabbithole is a chat-based launchpad meant to feed your curiosity and send you deeper into any topic."
+source_url: "https://rabbithole.chat/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "research-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/rabbithole.chat.ico"
+markdown: "## Overview\n\nRabbithole is a chat-based launchpad meant to feed your curiosity and send you deeper into any topic.\n\n## Links\n\n- Website: <https://rabbithole.chat/>\n\nListed under AI Chatbots, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

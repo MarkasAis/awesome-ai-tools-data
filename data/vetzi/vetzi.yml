@@ -1,0 +1,14 @@
+name: "Vetzi"
+description: "Vetzi is an AI scribe API for veterinary practice management systems that automates clinical notes and client communication."
+source_url: "https://vetzi.io/"
+featured: false
+category:
+  - "health-medicine"
+  - "document-assistants"
+  - "pets"
+tags:
+  - "api"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/vetzi.io.ico"
+markdown: "## Overview\n\nVetzi is an AI scribe API for veterinary practice management systems that automates clinical notes and client communication.\n\n## Links\n\n- Website: <https://vetzi.io/>\n\nListed under Health & Medicine, Document Assistants, Pets.\n"
+updated_at: "2026-12-07 19:52"

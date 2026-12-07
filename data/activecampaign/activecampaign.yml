@@ -1,0 +1,13 @@
+name: "ActiveCampaign"
+description: "ActiveCampaign is a marketing automation platform where AI agents handle email, SMS and WhatsApp campaigns, alongside CRM features."
+source_url: "https://activecampaign.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "crm"
+  - "email-assistants"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/activecampaign.com.ico"
+markdown: "## Overview\n\nActiveCampaign is a marketing automation platform where AI agents handle email, SMS and WhatsApp campaigns, alongside CRM features.\n\n## Links\n\n- Website: <https://activecampaign.com/>\n\nListed under Workflow Automation, CRM, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

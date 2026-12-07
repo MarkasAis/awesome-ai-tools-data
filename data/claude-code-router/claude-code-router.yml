@@ -1,0 +1,14 @@
+name: "Claude Code Router"
+description: "Claude Code Router is a local control plane for AI agents, routing requests across models, orchestrating tools and keeping the user in control."
+source_url: "https://github.com/musistudio/claude-code-router"
+featured: false
+category:
+  - "llm-gateways"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nClaude Code Router is a local control plane for AI agents, routing requests across models, orchestrating tools and keeping the user in control.\n\n## Links\n\n- Repository: <https://github.com/musistudio/claude-code-router>\n\nLicense: MIT.\n\nListed under LLM Gateways & Routers, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

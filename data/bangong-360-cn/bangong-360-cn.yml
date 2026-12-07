@@ -1,0 +1,13 @@
+name: "苏打办公"
+description: "A directory-style office site from 360 that gathers a large set of everyday tools, such as PDF handling and file conversion, to speed up routine desk work."
+source_url: "https://bangong.360.cn/"
+featured: false
+category:
+  - "pdf-tools"
+  - "productivity-tools"
+  - "document-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/bangong.360.cn.ico"
+markdown: "## Overview\n\nA directory-style office site from 360 that gathers a large set of everyday tools, such as PDF handling and file conversion, to speed up routine desk work.\n\n## Links\n\n- Website: <https://bangong.360.cn/>\n\nListed under PDF Tools, Productivity Tools, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

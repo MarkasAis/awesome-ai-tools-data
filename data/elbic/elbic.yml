@@ -1,0 +1,14 @@
+name: "elbic"
+description: "elbic, from KugelAudio, provides European voice AI models and a text to speech API for live conversations, transcription and noise removal."
+source_url: "https://elbic.com/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-assistants"
+  - "speech-to-text"
+tags:
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/elbic.com.ico"
+markdown: "## Overview\n\nelbic, from KugelAudio, provides European voice AI models and a text to speech API for live conversations, transcription and noise removal.\n\n## Links\n\n- Website: <https://elbic.com/>\n\nListed under Text to Speech, Voice Assistants & Voice Agents, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

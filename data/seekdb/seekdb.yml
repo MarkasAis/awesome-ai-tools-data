@@ -1,0 +1,12 @@
+name: "seekdb"
+description: "seekdb is OceanBase’s experimental vector database component for high-performance nearest neighbor search over embedding vectors."
+source_url: "https://github.com/oceanbase/seekdb"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# seekdb\r\n\r\n**Website:** https://github.com/oceanbase/seekdb  \r\n**Vendor / Brand:** OceanBase  \r\n**Category:** Vector Database Engines  \r\n**License:** Apache-2.0\r\n\r\n## Overview\r\nseekdb is OceanBase’s experimental vector database component designed for high-performance nearest neighbor search over embedding vectors. It is part of an AI-native search database engine that unifies vector, text, structured, and semi-structured data to enable hybrid search and in-database AI workflows.\r\n\r\n## Features\r\n- Experimental vector database component within the OceanBase ecosystem\r\n- High-performance approximate nearest neighbor (ANN) search over embedding vectors\r\n- AI-native search engine capabilities\r\n- Unified handling of:\r\n  - Vector data\r\n  - Text data\r\n  - Structured data\r\n  - Semi-structured data\r\n- Supports hybrid search across multiple data modalities\r\n- Designed for in-database AI workflows and retrieval tasks\r\n- Open-source with Apache-2.0 license\r\n\r\n## Pricing\r\n- Open-source project under the Apache-2.0 license (no explicit pricing plans listed).\n"
+updated_at: "2026-12-07 19:52"

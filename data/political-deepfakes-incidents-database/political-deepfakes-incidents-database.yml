@@ -1,0 +1,11 @@
+name: "Political Deepfakes Incidents Database"
+description: "A collection of politically-salient deepfakes, encompassing synthetically-created videos, images, and cheapfakes, maintained by Purdue University."
+source_url: "https://airtable.com/appOU03dlKuBdbmty/shrEkrIYINbrcKQ3z/tbleGYjNLn2D4Xfzs"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/airtable.com.ico"
+markdown: "## Overview\r\n\r\nA collection of politically-salient deepfakes, encompassing synthetically-created videos, images, and cheapfakes, maintained by Purdue University.\r\n\r\n## Features\r\n\r\n- Political deepfake tracking\r\n- Synthetic media documentation\r\n- Cheapfakes inclusion\r\n\r\n## Pricing\r\n\r\nFree access.\n"
+updated_at: "2026-12-07 19:52"

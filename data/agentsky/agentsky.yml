@@ -1,0 +1,15 @@
+name: "AgentSky"
+description: "AgentSky keeps a team's agents together, running Claude Code, Codex and others on subscriptions the company already holds, with shared conversations and one API, on Mac, web or Slack."
+source_url: "https://agentsky.dev/"
+featured: false
+category:
+  - "agent-builders"
+  - "developer-tools"
+  - "llm-gateways"
+tags:
+  - "api"
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/agentsky.dev.ico"
+markdown: "## Overview\n\nAgentSky keeps a team's agents together, running Claude Code, Codex and others on subscriptions the company already holds, with shared conversations and one API, on Mac, web or Slack.\n\n## Links\n\n- Website: <https://agentsky.dev/>\n\nListed under Agent Builders & Frameworks, Developer Tools, LLM Gateways & Routers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Agent Stack"
+description: "Agent Stack bundles small libraries for dependable production LLM agents, covering tool-call validation, network limits, context fitting, trace-based tests, output schema checks and usage caps."
+source_url: "https://github.com/MukundaKatta/agent-stack"
+featured: false
+category:
+  - "agent-builders"
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAgent Stack bundles small libraries for dependable production LLM agents, covering tool-call validation, network limits, context fitting, trace-based tests, output schema checks and usage caps.\n\n## Links\n\n- Repository: <https://github.com/MukundaKatta/agent-stack>\n\nLicense: MIT.\n\nListed under Agent Builders & Frameworks, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

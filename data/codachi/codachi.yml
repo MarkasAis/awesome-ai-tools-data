@@ -1,0 +1,14 @@
+name: "codachi"
+description: "codachi adds a status line to Claude Code that shows how quickly your context window is filling and how much time is left, with a little ASCII pet reacting to what you do."
+source_url: "https://github.com/vincent-k2026/codachi"
+featured: false
+category:
+  - "developer-tools"
+  - "fun-tools"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ncodachi adds a status line to Claude Code that shows how quickly your context window is filling and how much time is left, with a little ASCII pet reacting to what you do.\n\n## Links\n\n- Repository: <https://github.com/vincent-k2026/codachi>\n\nLicense: MIT.\n\nListed under Developer Tools, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

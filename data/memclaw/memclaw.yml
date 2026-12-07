@@ -1,0 +1,14 @@
+name: "MemClaw"
+description: "MemClaw gives AI coding agents memory that lasts across sessions, with a separate workspace for each project and a web dashboard for reviewing and managing context. It works over MCP and is open source."
+source_url: "https://memclaw.me/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/memclaw.me.ico"
+markdown: "## Overview\n\nMemClaw gives AI coding agents memory that lasts across sessions, with a separate workspace for each project and a web dashboard for reviewing and managing context. It works over MCP and is open source.\n\n## Links\n\n- Website: <https://memclaw.me/>\n\nListed under Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

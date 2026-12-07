@@ -1,0 +1,14 @@
+name: "Metaflow"
+description: "Metaflow is a Python framework for building, running and deploying data science, machine learning and AI projects at scale."
+source_url: "https://metaflow.org/"
+featured: false
+category:
+  - "ml-platforms"
+  - "workflow-automation"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/metaflow.org.ico"
+markdown: "## Overview\n\nMetaflow is a Python framework for building, running and deploying data science, machine learning and AI projects at scale.\n\n## Links\n\n- Website: <https://metaflow.org/>\n\nListed under ML Platforms & Training, Workflow Automation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

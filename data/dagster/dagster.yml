@@ -1,0 +1,13 @@
+name: "Dagster"
+description: "Python orchestrator for building and operating data assets,"
+source_url: "https://github.com/dagster-io/dagster"
+featured: false
+category:
+  - "workflow-automation"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nDagster is a Python orchestrator for building and operating data assets, pipelines, and automation.\r\n\r\n## Features\r\n\r\n- Data asset orchestration\r\n- Pipeline management\r\n- Automation workflows\r\n- Python-based orchestration\r\n\r\n## Deployment\r\n\r\n- Self-hosted\r\n- Vendor cloud available\r\n\r\n## License\r\n\r\nApache-2.0\n"
+updated_at: "2026-12-07 19:52"

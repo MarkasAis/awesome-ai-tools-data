@@ -1,0 +1,12 @@
+name: "SEA Observatory"
+description: "SEA Observatory is an AI safety resource focused on monitoring and reporting on AI safety developments in Asia. It tracks AI safety initiatives and research in the region."
+source_url: "https://www.seaobservatory.org/en"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/seaobservatory.org.ico"
+markdown: "## Overview\r\n\r\nSEA Observatory is listed under the Regulations section of the Awesome Responsible AI directory. It focuses on AI safety in Asia.\r\n\r\n## Features\r\n\r\n- AI safety monitoring in Asia\r\n- Tracking AI safety initiatives and research\r\n\r\n## Pricing\r\n\r\nFree access as a public resource.\r\n\r\n## Deployment\r\n\r\nWeb-based resource, accessed via browser.\n"
+updated_at: "2026-12-07 19:52"

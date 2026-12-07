@@ -1,0 +1,13 @@
+name: "Scalenut"
+description: "Scalenut is an AI-powered platform for SEO content planning and long-form writing. It combines keyword research, topic clustering, and article generation. Access is subscription-based with tiered usage limits."
+source_url: "https://scalenut.com/"
+featured: false
+category:
+  - "seo-writing"
+  - "seo-tools"
+  - "content-generators"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/scalenut.com.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://scalenut.com/>\n"
+updated_at: "2026-12-07 19:52"

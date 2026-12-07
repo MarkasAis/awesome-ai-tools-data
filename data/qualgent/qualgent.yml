@@ -1,0 +1,12 @@
+name: "QualGent"
+description: "QualGent runs autonomous AI testing for iOS and Android apps, helping mobile teams run more QA, with fewer flaky results and repeatable regression checks."
+source_url: "https://qualgent.ai/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/qualgent.ai.ico"
+markdown: "## Overview\n\nQualGent runs autonomous AI testing for iOS and Android apps, helping mobile teams run more QA, with fewer flaky results and repeatable regression checks.\n\n## Links\n\n- Website: <https://qualgent.ai/>\n\nListed under Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

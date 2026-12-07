@@ -1,0 +1,12 @@
+name: "The Data Foundation"
+description: "The Data Foundation runs an open network where people contribute human data that is checked and processed to train AI models."
+source_url: "https://www.datafdn.org/"
+featured: false
+category:
+  - "ml-platforms"
+  - "data-analysis"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/datafdn.org.ico"
+markdown: "## Overview\n\nThe Data Foundation runs an open network where people contribute human data that is checked and processed to train AI models.\n\n## Links\n\n- Website: <https://www.datafdn.org/>\n\nListed under ML Platforms & Training, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

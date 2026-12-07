@@ -1,0 +1,12 @@
+name: "R.test"
+description: "R.test is a diagnostic platform for SAT and ACT prep that uses AI to gauge a student's readiness and returns a score in about 40 minutes."
+source_url: "https://rtest.ai/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/rtest.ai.ico"
+markdown: "## Overview\n\nR.test is a diagnostic platform for SAT and ACT prep that uses AI to gauge a student's readiness and returns a score in about 40 minutes.\n\n## Links\n\n- Website: <https://rtest.ai/>\n\nListed under Quizzes & Flashcards, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

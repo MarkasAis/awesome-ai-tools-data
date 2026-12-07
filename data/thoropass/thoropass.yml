@@ -1,0 +1,13 @@
+name: "Thoropass"
+description: "Thoropass helps companies get ready for and pass security audits such as HITRUST, PCI DSS, ISO 27001 and SOC 2, pairing AI-assisted tooling with an in-house auditor."
+source_url: "https://thoropass.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "ai-governance"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/thoropass.com.ico"
+markdown: "## Overview\n\nThoropass helps companies get ready for and pass security audits such as HITRUST, PCI DSS, ISO 27001 and SOC 2, pairing AI-assisted tooling with an in-house auditor.\n\n## Links\n\n- Website: <https://thoropass.com/>\n\nListed under Workflow Automation, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

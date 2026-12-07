@@ -1,0 +1,14 @@
+name: "O9-RD-MAO-Governance"
+description: "A CLI and ruleset that governs multi-agent coding workflows, checking stage transitions and baseline hashes and guiding review and quality assurance."
+source_url: "https://github.com/Over9rowth/O9-RD-MAO-Governance"
+featured: false
+category:
+  - "developer-tools"
+  - "ai-governance"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA CLI and ruleset that governs multi-agent coding workflows, checking stage transitions and baseline hashes and guiding review and quality assurance.\n\n## Links\n\n- Repository: <https://github.com/Over9rowth/O9-RD-MAO-Governance>\n\nLicense: MIT.\n\nListed under Developer Tools, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "PyPDF2"
+description: "A pure Python PDF library for extracting text, metadata, and other content from PDF documents, commonly used in data preprocessing pipelines for vector database applications involving research papers and technical documentation."
+source_url: "https://pypdf2.readthedocs.io/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/pypdf2.readthedocs.io.ico"
+markdown: "## Overview\r\n\r\nPyPDF2 is a pure Python library for working with PDF documents. It provides functionality for extracting text, reading metadata, merging PDF files, and other document manipulation tasks. It is commonly used in preprocessing pipelines to extract text from PDF documents (such as research papers) before chunking and embedding them for vector database storage.\r\n\r\n## Features\r\n\r\n- Extract text content from PDF pages\r\n- Read PDF metadata (title, author, subject, etc.)\r\n- Merge and split PDF files\r\n- Extract document information and annotations\r\n- Pure Python implementation with no external dependencies\r\n- Supports reading encrypted PDFs (with password)\r\n\r\n## Common Use Cases\r\n\r\n- Extracting text from research papers and academic articles for semantic search\r\n- Preprocessing PDF documents before chunking for vector database ingestion\r\n- Building data pipelines that convert PDF content into searchable embeddings\r\n- Metadata extraction from large PDF corpora\r\n\r\n## Limitations\r\n\r\n- May produce formatting artifacts (extra spaces, split words) when extracting from complex layouts\r\n- Does not handle images or non-text elements\r\n- Works best with text-based PDFs rather than scanned documents (OCR not included)\r\n\r\n## Pricing\r\n\r\nFree and open-source under the BSD license.\n"
+updated_at: "2026-12-07 19:52"

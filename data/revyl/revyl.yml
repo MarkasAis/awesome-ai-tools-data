@@ -1,0 +1,12 @@
+name: "Revyl"
+description: "Revyl runs checks on every code change to your iOS, Android and web products using real devices and browsers, then collects the findings in a single place the whole team shares."
+source_url: "https://revyl.com/"
+featured: false
+category:
+  - "testing-qa"
+  - "devops-cloud"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/revyl.com.ico"
+markdown: "## Overview\n\nRevyl runs checks on every code change to your iOS, Android and web products using real devices and browsers, then collects the findings in a single place the whole team shares.\n\n## Links\n\n- Website: <https://revyl.com/>\n\nListed under Testing & QA, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

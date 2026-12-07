@@ -1,0 +1,14 @@
+name: "PoemGenerator.com"
+description: "PoemGenerator.com writes a poem from a theme you describe, across many styles and languages."
+source_url: "https://poemgenerator.com/"
+featured: false
+category:
+  - "poetry-lyrics"
+  - "creative-writing"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/poemgenerator.com.ico"
+markdown: "## Overview\n\nPoemGenerator.com writes a poem from a theme you describe, across many styles and languages.\n\n## Links\n\n- Website: <https://poemgenerator.com/>\n\nListed under Poetry & Lyrics, Story & Book Writing.\n"
+updated_at: "2026-12-07 19:52"

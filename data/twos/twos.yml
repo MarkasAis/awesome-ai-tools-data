@@ -1,0 +1,14 @@
+name: "Twos"
+description: "Twos puts notes, to-do lists and reminders in a single app, with calendar links and AI suggestions, and you choose when something gets shared."
+source_url: "https://twosapp.com/"
+featured: false
+category:
+  - "note-taking"
+  - "productivity-tools"
+  - "personal-assistants"
+tags:
+  - "mobile-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/twosapp.com.ico"
+markdown: "## Overview\n\nTwos puts notes, to-do lists and reminders in a single app, with calendar links and AI suggestions, and you choose when something gets shared.\n\n## Links\n\n- Website: <https://twosapp.com/>\n\nListed under Notes, Productivity Tools, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

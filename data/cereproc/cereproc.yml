@@ -1,0 +1,11 @@
+name: "CereProc"
+description: "CereProc is a proprietary text-to-speech system first released in 2006, with 46 voices across English variants, French, German, Italian, Spanish, Dutch, Japanese, Mandarin and other languages."
+source_url: "https://capacity.com/text-to-speech-software/?company=cereproc.com"
+featured: false
+category:
+  - "text-to-speech"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/capacity.com.ico"
+markdown: "## Overview\r\n\r\nCereProc is a proprietary text-to-speech system developed by CereProc.\r\n\r\n## Technical Details\r\n\r\n- **First public release date**: 2006\r\n- **Latest stable version**: 2017, February\r\n- **License**: Proprietary\r\n- **Available languages**: English (British), English (US), English (Scottish), English (Irish), French, French (Canadian), German, Austrian German, Italian, Irish, Spanish (Castilian), Spanish (Latin American), Dutch, Polish, Portuguese, Portuguese (Brazilian), Japanese, Catalan, Scottish Gaelic, Swedish, Russian, Mandarin\r\n- **Available voices**: 46\r\n- **Programming language**: Java / C, C++ / Objective C / Python / C# & .Net through SAPI\r\n- **Operating system(s)**: Linux, Windows, Mac OS X, Embedded Linux, Android, iOS, Cloud service\r\n\r\n## Technical Voice Details\r\n\r\n- SSML support: Yes\r\n- SAPI version: 5.x\r\n- WS support: Yes\r\n- PLS support: Yes\r\n- CLI support: Yes\n"
+updated_at: "2026-12-07 19:52"

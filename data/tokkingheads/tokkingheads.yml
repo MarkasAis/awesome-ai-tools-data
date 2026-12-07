@@ -1,0 +1,13 @@
+name: "TokkingHeads"
+description: "TokkingHeads brings still portraits to life, animating a photo into a talking face within seconds."
+source_url: "https://lab.rosebud.ai/tokkingheads"
+featured: false
+category:
+  - "image-to-video"
+  - "lip-sync"
+  - "fun-tools"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/lab.rosebud.ai.ico"
+markdown: "## Overview\n\nTokkingHeads brings still portraits to life, animating a photo into a talking face within seconds.\n\n## Links\n\n- Website: <https://lab.rosebud.ai/tokkingheads>\n\nListed under Image to Video, Lip Sync, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

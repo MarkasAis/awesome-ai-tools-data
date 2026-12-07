@@ -1,0 +1,12 @@
+name: "Scribe"
+description: "Scribe records how people do their work and produces step-by-step guides and process documents, supplying teams and AI agents with context for SOPs and training material."
+source_url: "https://scribe.com/"
+featured: false
+category:
+  - "document-assistants"
+  - "knowledge-management"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/scribe.com.ico"
+markdown: "## Overview\n\nScribe records how people do their work and produces step-by-step guides and process documents, supplying teams and AI agents with context for SOPs and training material.\n\n## Links\n\n- Website: <https://scribe.com/>\n\nListed under Document Assistants, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

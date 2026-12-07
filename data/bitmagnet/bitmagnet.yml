@@ -1,0 +1,13 @@
+name: "bitmagnet"
+description: "BitTorrent indexer, DHT crawler, content classifier and torrent search engine with web UI, GraphQL API and Servarr stack integration. Open source under the MIT license."
+source_url: "https://github.com/bitmagnet-io/bitmagnet"
+featured: false
+category:
+  - "ai-search-engines"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# bitmagnet\r\n\r\nbitmagnet is a BitTorrent indexer, DHT crawler, content classifier and torrent search engine with web UI, GraphQL API and Servarr stack integration.\r\n\r\n## Deployment\r\n\r\nSupports Go, Docker deployment.\r\n\r\n## License\r\n\r\nMIT License.\r\n\r\n## Repository\r\n\r\nSource code available on GitHub.\n"
+updated_at: "2026-12-07 19:52"

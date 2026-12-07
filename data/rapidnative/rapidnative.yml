@@ -1,0 +1,13 @@
+name: "RapidNative"
+description: "RapidNative is a collaborative builder for mobile apps: describe an idea in plain English or upload a sketch or screenshot, and it produces working screens in React Native and Expo."
+source_url: "https://rapidnative.com/"
+featured: false
+category:
+  - "app-builders"
+  - "ui-ux-design"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/rapidnative.com.ico"
+markdown: "## Overview\n\nRapidNative is a collaborative builder for mobile apps: describe an idea in plain English or upload a sketch or screenshot, and it produces working screens in React Native and Expo.\n\n## Links\n\n- Website: <https://rapidnative.com/>\n\nListed under AI App Builders, UI & UX Design.\n"
+updated_at: "2026-12-07 19:52"

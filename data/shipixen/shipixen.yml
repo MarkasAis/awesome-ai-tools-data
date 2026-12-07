@@ -1,0 +1,12 @@
+name: "Shipixen"
+description: "Shipixen produces customizable, SEO-friendly Next.js sites with an MDX blog, TypeScript and Shadcn UI, and deploys them within minutes."
+source_url: "https://shipixen.com/"
+featured: false
+category:
+  - "website-builders"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/shipixen.com.ico"
+markdown: "## Overview\n\nShipixen produces customizable, SEO-friendly Next.js sites with an MDX blog, TypeScript and Shadcn UI, and deploys them within minutes.\n\n## Links\n\n- Website: <https://shipixen.com/>\n\nListed under AI Website Builders, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

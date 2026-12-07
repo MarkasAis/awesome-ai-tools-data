@@ -1,0 +1,15 @@
+name: "Tree Ring Memory"
+description: "Tree Ring Memory manages how AI agents remember, forget, audit and consolidate, using a Rust CLI, SQLite full-text recall and a terminal UI, and it fits any agent framework."
+source_url: "https://github.com/TerminallyLazy/Tree-Ring-Memory"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "local"
+  - "cli"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTree Ring Memory manages how AI agents remember, forget, audit and consolidate, using a Rust CLI, SQLite full-text recall and a terminal UI, and it fits any agent framework.\n\n## Links\n\n- Repository: <https://github.com/TerminallyLazy/Tree-Ring-Memory>\n\nLicense: MIT.\n\nListed under Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

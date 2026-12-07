@@ -1,0 +1,13 @@
+name: "Kula AI"
+description: "Kula is an applicant tracking system made by recruiters, with built-in AI that covers candidate sourcing and screening, interview scheduling and hiring analytics."
+source_url: "https://kula.ai/"
+featured: false
+category:
+  - "recruiting-hr"
+  - "calendar-scheduling"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/kula.ai.ico"
+markdown: "## Overview\n\nKula is an applicant tracking system made by recruiters, with built-in AI that covers candidate sourcing and screening, interview scheduling and hiring analytics.\n\n## Links\n\n- Website: <https://kula.ai/>\n\nListed under Recruiting & HR, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

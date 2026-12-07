@@ -1,0 +1,15 @@
+name: "Jupyter AI"
+description: "Jupyter AI adds a configurable AI assistant to JupyterLab and notebooks, supporting over 100 models including local ones through Ollama and GPT4All."
+source_url: "https://github.com/jupyterlab/jupyter-ai"
+featured: false
+category:
+  - "code-assistants"
+  - "data-analysis"
+tags:
+  - "open-source"
+  - "plugin"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nJupyter AI adds a configurable AI assistant to JupyterLab and notebooks, supporting over 100 models including local ones through Ollama and GPT4All.\n\n## Links\n\n- Repository: <https://github.com/jupyterlab/jupyter-ai>\n\nLicense: BSD-3-Clause.\n\nListed under Code Assistants, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

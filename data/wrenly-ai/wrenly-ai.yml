@@ -1,0 +1,14 @@
+name: "Wrenly AI"
+description: "Wrenly lives in Slack and Microsoft Teams, collecting kudos, anonymous comments, pulse surveys and performance reviews so giving feedback becomes a routine for the team."
+source_url: "https://wrenly.ai/"
+featured: false
+category:
+  - "team-collaboration"
+  - "forms-surveys"
+  - "recruiting-hr"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/wrenly.ai.ico"
+markdown: "## Overview\n\nWrenly lives in Slack and Microsoft Teams, collecting kudos, anonymous comments, pulse surveys and performance reviews so giving feedback becomes a routine for the team.\n\n## Links\n\n- Website: <https://wrenly.ai/>\n\nListed under Team Collaboration, Forms & Surveys, Recruiting & HR.\n"
+updated_at: "2026-12-07 19:52"

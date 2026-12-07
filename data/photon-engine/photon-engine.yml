@@ -1,0 +1,11 @@
+name: "Photon Engine"
+description: "A general-purpose analytical engine with built-in vector processing capabilities, excelling at traditional analytical workloads and efficient handling of vector operations. It is an example of a vector engine."
+source_url: "https://tzuchieh.github.io/Photon-v2-site/engine_docs/v2.0.0-beta/Engine/html/index.html"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/tzuchieh.github.io.ico"
+markdown: "**Photon Engine**\r\n\r\nPhoton Engine 2.0.0-beta is described as a physically based renderer, serving as the underlying engine for ultra-realistic image synthesis. This site is primarily intended for individuals interested in diving into the implementation details of the renderer.\r\n\r\n**Features**\r\n*   Physically based rendering capabilities.\r\n*   Engine for ultra-realistic image synthesis.\r\n\r\n**Releases**\r\n*   **v2.0.0 beta**: [Documentation](https://tzuchieh.github.io/Photon-v2-site/engine_docs/v2.0.0-beta/Engine/html/index.html)\n"
+updated_at: "2026-12-07 19:52"

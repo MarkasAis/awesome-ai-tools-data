@@ -1,0 +1,13 @@
+name: "Z.AI"
+description: "Chat assistant and developer platform running on the GLM model family. It answers questions, writes code, builds websites and works through long multi-step tasks."
+source_url: "https://z.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "llms"
+  - "code-assistants"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/z.ai.ico"
+markdown: "## Overview\n\nChat assistant and developer platform running on the GLM model family. It answers questions, writes code, builds websites and works through long multi-step tasks.\n\n## Links\n\n- Website: <https://z.ai/>\n\nListed under AI Chatbots, Large Language Models, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,16 @@
+name: "Audionotes"
+description: "Audionotes organizes voice notes, recordings, clips, web links, PDFs and typed text into structured notes in over 99 languages, on iOS, Android, the web and Chrome."
+source_url: "https://audionotes.app/"
+featured: false
+category:
+  - "note-taking"
+  - "recorders-note-takers"
+  - "transcription"
+tags:
+  - "mobile-app"
+  - "browser-extension"
+  - "multilingual"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/audionotes.app.ico"
+markdown: "## Overview\n\nAudionotes organizes voice notes, recordings, clips, web links, PDFs and typed text into structured notes in over 99 languages, on iOS, Android, the web and Chrome.\n\n## Links\n\n- Website: <https://audionotes.app/>\n\nListed under Notes, Recorders & Note Takers, Transcription.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Speedwrite"
+description: "Speedwrite rewrites drafts from ChatGPT and Claude so they read like your own writing, varying the result each time, for essays, emails and posts."
+source_url: "https://speedwrite.com/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "rewriting-paraphrasing"
+  - "academic-writing"
+tags: []
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/speedwrite.com.ico"
+markdown: "## Overview\n\nSpeedwrite rewrites drafts from ChatGPT and Claude so they read like your own writing, varying the result each time, for essays, emails and posts.\n\n## Links\n\n- Website: <https://speedwrite.com/>\n\nListed under AI Humanizers, Rewriting & Paraphrasing, Essay & Academic Writing.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Immich"
+description: "A self-hosted app for backing up, browsing, searching and organizing photos and videos on your own server, with AI search and face recognition."
+source_url: "https://immich.app/"
+featured: false
+category:
+  - "image-recognition"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "privacy-focused"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/immich.app.ico"
+markdown: "## Overview\n\nA self-hosted app for backing up, browsing, searching and organizing photos and videos on your own server, with AI search and face recognition.\n\n## Links\n\n- Website: <https://immich.app/>\n\nListed under Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "AlgoDocs"
+description: "AlgoDocs automates the capture of data from business paperwork such as invoices, shipping bills and customs forms, whatever the layout, and routes it onward."
+source_url: "https://algodocs.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "ocr"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/algodocs.com.ico"
+markdown: "## Overview\n\nAlgoDocs automates the capture of data from business paperwork such as invoices, shipping bills and customs forms, whatever the layout, and routes it onward.\n\n## Links\n\n- Website: <https://algodocs.com/>\n\nListed under Document Extraction, OCR.\n"
+updated_at: "2026-12-07 19:52"

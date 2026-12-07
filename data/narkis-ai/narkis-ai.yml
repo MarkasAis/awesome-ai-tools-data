@@ -1,0 +1,12 @@
+name: "Narkis.ai"
+description: "Narkis.ai trains a private AI model from your photos, then produces realistic headshots, dating pictures and portraits of you in any style, without a photoshoot. Pricing starts at $27."
+source_url: "https://narkis.ai/"
+featured: false
+category:
+  - "avatar-generators"
+  - "image-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/narkis.ai.ico"
+markdown: "## Overview\n\nNarkis.ai trains a private AI model from your photos, then produces realistic headshots, dating pictures and portraits of you in any style, without a photoshoot. Pricing starts at $27.\n\n## Links\n\n- Website: <https://narkis.ai/>\n\nListed under Avatars & Headshots, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

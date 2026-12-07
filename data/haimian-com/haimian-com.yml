@@ -1,0 +1,14 @@
+name: "海绵音乐"
+description: "Douyin's web-based song maker: describe an idea in chat and get a full song, or cover and rework tracks, swap in popular voices, write lyrics and generate instrumentals."
+source_url: "https://haimian.com/"
+featured: false
+category:
+  - "music-generators"
+  - "poetry-lyrics"
+  - "voice-cloning"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/haimian.com.ico"
+markdown: "## Overview\n\nDouyin's web-based song maker: describe an idea in chat and get a full song, or cover and rework tracks, swap in popular voices, write lyrics and generate instrumentals.\n\n## Links\n\n- Website: <https://haimian.com/>\n\nListed under Music Generators, Poetry & Lyrics, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "SeaArt AI"
+description: "SeaArt AI is a creative community and platform for generating art, video and audio and chatting with AI, with a library of models and tools for creators."
+source_url: "https://seaart.ai/"
+featured: false
+category:
+  - "art-generators"
+  - "text-to-image"
+  - "video-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/seaart.ai.ico"
+markdown: "## Overview\n\nSeaArt AI is a creative community and platform for generating art, video and audio and chatting with AI, with a library of models and tools for creators.\n\n## Links\n\n- Website: <https://seaart.ai/>\n\nListed under AI Art Generators, Text to Image, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

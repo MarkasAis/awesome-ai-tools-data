@@ -1,0 +1,12 @@
+name: "CVGist"
+description: "CVGist writes a professional, applicant-tracking-friendly resume for you with AI, with no long forms to fill in and a range of templates."
+source_url: "https://cvgist.com/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/cvgist.com.ico"
+markdown: "## Overview\n\nCVGist writes a professional, applicant-tracking-friendly resume for you with AI, with no long forms to fill in and a range of templates.\n\n## Links\n\n- Website: <https://cvgist.com/>\n\nListed under Resumes & Cover Letters, Job Search.\n"
+updated_at: "2026-12-07 19:52"

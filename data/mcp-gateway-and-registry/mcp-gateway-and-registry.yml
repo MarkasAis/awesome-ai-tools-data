@@ -1,0 +1,12 @@
+name: "MCP Gateway & Registry"
+description: "Governed entry point and registry for MCP servers, agents, and skills, with OAuth authentication and central discovery. Open source under Apache-2.0, implemented in Python."
+source_url: "https://github.com/agentic-community/mcp-gateway-registry"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nMCP Gateway & Registry is a governed entry point and registry for MCP servers, agents, and skills, with OAuth authentication and central discovery.\r\n\r\n## Features\r\n\r\n- Governed entry point for MCP servers, agents, and skills\r\n- Registry\r\n- OAuth authentication\r\n- Central discovery\r\n\r\n## License\r\n\r\nApache-2.0\r\n\r\n## Implementation Language\r\n\r\nPython\r\n\r\n## Repository\r\n\r\nhttps://github.com/agentic-community/mcp-gateway-registry\n"
+updated_at: "2026-12-07 19:52"

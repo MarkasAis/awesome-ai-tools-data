@@ -1,0 +1,13 @@
+name: "Masterpiece X"
+description: "Masterpiece X makes WorldEngen, an AI co-pilot living in Blender, Unity and Unreal that helps artists design and generate whole 3D scenes and revise them as they go."
+source_url: "https://masterpiecex.com/"
+featured: false
+category:
+  - "3d-generators"
+  - "games-game-dev"
+tags:
+  - "plugin"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/masterpiecex.com.ico"
+markdown: "## Overview\n\nMasterpiece X makes WorldEngen, an AI co-pilot living in Blender, Unity and Unreal that helps artists design and generate whole 3D scenes and revise them as they go.\n\n## Links\n\n- Website: <https://masterpiecex.com/>\n\nListed under 3D Model Generators, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

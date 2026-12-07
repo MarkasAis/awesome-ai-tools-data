@@ -1,0 +1,13 @@
+name: "Tutorly AI"
+description: "A homework helper for students that answers questions across school subjects and drafts essays on request."
+source_url: "https://tutorly.ai/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+  - "academic-writing"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/tutorly.ai.ico"
+markdown: "## Overview\n\nA homework helper for students that answers questions across school subjects and drafts essays on request.\n\n## Links\n\n- Website: <https://tutorly.ai/>\n\nListed under Homework Help, Learning Assistants, Essay & Academic Writing.\n"
+updated_at: "2026-12-07 19:52"

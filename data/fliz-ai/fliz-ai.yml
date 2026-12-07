@@ -1,0 +1,15 @@
+name: "Fliz AI"
+description: "Fliz creates narrated videos out of a link, product photos or written text, with a script, AI visuals, voice-over and captions in 32 languages. One video is free."
+source_url: "https://fliz.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+  - "captions-subtitles"
+tags:
+  - "free-trial"
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/fliz.ai.ico"
+markdown: "## Overview\n\nFliz creates narrated videos out of a link, product photos or written text, with a script, AI visuals, voice-over and captions in 32 languages. One video is free.\n\n## Links\n\n- Website: <https://fliz.ai/>\n\nListed under AI Video Generators, Text to Video, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

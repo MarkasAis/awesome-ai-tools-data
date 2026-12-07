@@ -1,0 +1,14 @@
+name: "Floatboat"
+description: "Floatboat turns a calendar from Google, Notion, Lark or others into triggers for agent workflows that prepare, act and follow up when the time comes. Works on Mac and Windows."
+source_url: "https://floatboat.ai/"
+featured: false
+category:
+  - "productivity-tools"
+  - "workflow-automation"
+  - "calendar-scheduling"
+tags:
+  - "desktop-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/floatboat.ai.ico"
+markdown: "## Overview\n\nFloatboat turns a calendar from Google, Notion, Lark or others into triggers for agent workflows that prepare, act and follow up when the time comes. Works on Mac and Windows.\n\n## Links\n\n- Website: <https://floatboat.ai/>\n\nListed under Productivity Tools, Workflow Automation, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

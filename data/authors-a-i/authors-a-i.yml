@@ -1,0 +1,12 @@
+name: "Authors A.I."
+description: "Authors A.I. reviews a manuscript in minutes and compares its plot, pacing and characters to bestsellers. It analyzes writing rather than generating it."
+source_url: "https://authors.ai/"
+featured: false
+category:
+  - "creative-writing"
+  - "writing-assistants"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/authors.ai.ico"
+markdown: "## Overview\n\nAuthors A.I. reviews a manuscript in minutes and compares its plot, pacing and characters to bestsellers. It analyzes writing rather than generating it.\n\n## Links\n\n- Website: <https://authors.ai/>\n\nListed under Story & Book Writing, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Hiver"
+description: "Hiver is a customer service platform with AI agents that unifies email, chat and voice in one workspace, made for teams with complicated, high-stakes support."
+source_url: "https://hiverhq.com/"
+featured: false
+category:
+  - "customer-support"
+  - "team-collaboration"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/hiverhq.com.ico"
+markdown: "## Overview\n\nHiver is a customer service platform with AI agents that unifies email, chat and voice in one workspace, made for teams with complicated, high-stakes support.\n\n## Links\n\n- Website: <https://hiverhq.com/>\n\nListed under Customer Support, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

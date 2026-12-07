@@ -1,0 +1,14 @@
+name: "Nemo"
+description: "NemoVideo is a chat-driven video editing agent that finds trending videos, studies what works and produces ready-to-post content without editing skills."
+source_url: "https://nemovideo.com/"
+featured: false
+category:
+  - "video-editors"
+  - "short-clips"
+  - "social-media"
+tags:
+  - "no-code"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/nemovideo.com.ico"
+markdown: "## Overview\n\nNemoVideo is a chat-driven video editing agent that finds trending videos, studies what works and produces ready-to-post content without editing skills.\n\n## Links\n\n- Website: <https://nemovideo.com/>\n\nListed under AI Video Editors, Short Clips & Repurposing, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

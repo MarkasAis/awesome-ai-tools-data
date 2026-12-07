@@ -1,0 +1,12 @@
+name: "ruvector-tiny-dancer-core"
+description: "Core library for AI agent routing using FastGRNN in the RuVector ecosystem. Enables efficient semantic routing for multi-agent AI systems with low resource footprint, suitable for vector database-integrated workflows."
+source_url: "https://crates.io/crates/ruvector-tiny-dancer-core"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nruvector-tiny-dancer-core provides AI agent routing capabilities powered by FastGRNN for fast and efficient decision making in agentic systems.\r\n\r\n## Features\r\n\r\n- FastGRNN-based routing\r\n- Low resource usage\r\n- Integration with RuVector graph and vector DB\r\n- Supports semantic task routing\r\n\r\n## Pricing\r\n\r\nOpen source under MIT license.\n"
+updated_at: "2026-12-07 19:52"

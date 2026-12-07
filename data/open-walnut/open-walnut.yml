@@ -1,0 +1,14 @@
+name: "Open Walnut"
+description: "Open Walnut lets you manage Claude Code on a laptop and on remote servers from one browser page, even a phone, and a background daemon keeps work running after an SSH disconnect."
+source_url: "https://github.com/EvanZhang008/open-walnut"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpen Walnut lets you manage Claude Code on a laptop and on remote servers from one browser page, even a phone, and a background daemon keeps work running after an SSH disconnect.\n\n## Links\n\n- Repository: <https://github.com/EvanZhang008/open-walnut>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

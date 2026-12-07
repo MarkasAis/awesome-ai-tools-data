@@ -1,0 +1,13 @@
+name: "腾讯元宝"
+description: "腾讯元宝 is Tencent's AI assistant, combining web search, document reading, writing help and specialized apps for work and daily tasks."
+source_url: "https://yuanbao.tencent.com/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "ai-search-engines"
+  - "pdf-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/yuanbao.tencent.com.ico"
+markdown: "## Overview\n\n腾讯元宝 is Tencent's AI assistant, combining web search, document reading, writing help and specialized apps for work and daily tasks.\n\n## Links\n\n- Website: <https://yuanbao.tencent.com/>\n\nListed under AI Chatbots, AI Search Engines, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

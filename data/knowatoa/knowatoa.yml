@@ -1,0 +1,11 @@
+name: "Knowatoa"
+description: "Knowatoa is an AI search analytics platform that tracks brand mentions across ChatGPT, Claude, and Perplexity. It helps brands understand how they appear in AI-generated responses."
+source_url: "https://knowatoa.com/"
+featured: false
+category:
+  - "ai-search-visibility"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/knowatoa.com.ico"
+markdown: "## Overview\r\n\r\nKnowatoa is an AI search analytics platform tracking brand mentions across major AI models.\r\n\r\n## Features\r\n\r\n- Brand mention tracking across ChatGPT, Claude, and Perplexity\r\n- AI search analytics\r\n\r\n## Pricing\r\n\r\nPaid platform.\n"
+updated_at: "2026-12-07 19:52"

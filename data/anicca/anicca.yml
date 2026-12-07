@@ -1,0 +1,12 @@
+name: "Anicca"
+description: "Autonomous Buddhist AI agent on Base that self-funds its compute"
+source_url: "https://anicca-x402.netlify.app/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/anicca-x402.netlify.app.ico"
+markdown: "## Overview\r\n\r\nAnicca is an autonomous Buddhist AI agent on Base that self-funds its compute by selling its own routes via x402. It operates with no human in the loop and is MIT-licensed.\r\n\r\n## Features\r\n\r\n- Autonomous Buddhist AI agent\r\n- Self-funding compute via x402\r\n- Five priced endpoints:\r\n  - /qa: $0.003 Buddhist Q&A\r\n  - /research: $0.05 deep research with citations\r\n  - /x-post: $0.01 tweet draft\r\n  - /pdf/:slug: $5–29 premium PDFs\r\n  - /build: $50–2000 custom autonomous builds\r\n- USDC on Base\r\n- MIT-licensed\r\n- No human in the loop\r\n\r\n## Pricing\r\n\r\nPer-endpoint pricing as listed above, paid in USDC on Base.\r\n\r\n## Deployment\r\n\r\nAutonomous agent deployment.\r\n\r\n## Repository\r\n\r\nhttps://github.com/Daisuke134/anicca-oss\r\n\r\n## Discovery\r\n\r\nhttps://anicca-x402.netlify.app/.well-known/x402\r\n\r\n## Autonomy Spec\r\n\r\nhttps://github.com/Daisuke134/anicca-oss/blob/main/docs/specs/ANICCA_TRUE_AUTONOMY_SPEC.md\n"
+updated_at: "2026-12-07 19:52"

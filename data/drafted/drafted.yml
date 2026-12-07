@@ -1,0 +1,12 @@
+name: "Drafted"
+description: "Drafted generates house floor plans with AI, lets you compare layouts and view 3D renders, and exports CAD and BIM files for team projects."
+source_url: "https://drafted.ai/"
+featured: false
+category:
+  - "interior-architecture"
+  - "3d-generators"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/drafted.ai.ico"
+markdown: "## Overview\n\nDrafted generates house floor plans with AI, lets you compare layouts and view 3D renders, and exports CAD and BIM files for team projects.\n\n## Links\n\n- Website: <https://drafted.ai/>\n\nListed under Interior & Architecture, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

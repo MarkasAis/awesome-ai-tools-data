@@ -1,0 +1,13 @@
+name: "JobSearch.Coach"
+description: "JobSearch.Coach uses AI to polish resumes and cover letters and to prepare you for interviews so your job hunt moves faster."
+source_url: "https://jobsearch.coach/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+  - "interview-prep"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/jobsearch.coach.ico"
+markdown: "## Overview\n\nJobSearch.Coach uses AI to polish resumes and cover letters and to prepare you for interviews so your job hunt moves faster.\n\n## Links\n\n- Website: <https://jobsearch.coach/>\n\nListed under Job Search, Resumes & Cover Letters, Interview Prep.\n"
+updated_at: "2026-12-07 19:52"

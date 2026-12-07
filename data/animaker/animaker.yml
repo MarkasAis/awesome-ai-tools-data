@@ -1,0 +1,13 @@
+name: "Animaker"
+description: "Animaker is an online animation maker for professionals and beginners to produce animated videos within minutes, with a free start."
+source_url: "https://animaker.com/"
+featured: false
+category:
+  - "animation"
+  - "video-editors"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/animaker.com.ico"
+markdown: "## Overview\n\nAnimaker is an online animation maker for professionals and beginners to produce animated videos within minutes, with a free start.\n\n## Links\n\n- Website: <https://animaker.com/>\n\nListed under Animation & Cartoons, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

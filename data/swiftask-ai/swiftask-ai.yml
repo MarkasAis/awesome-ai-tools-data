@@ -1,0 +1,14 @@
+name: "Swiftask AI"
+description: "Swiftask is an enterprise platform for AI agents connected to company data and over 3,000 integrations, with central control of access, models and costs."
+source_url: "https://swiftask.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+  - "ai-governance"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/swiftask.ai.ico"
+markdown: "## Overview\n\nSwiftask is an enterprise platform for AI agents connected to company data and over 3,000 integrations, with central control of access, models and costs.\n\n## Links\n\n- Website: <https://swiftask.ai/>\n\nListed under Agent Builders & Frameworks, Workflow Automation, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

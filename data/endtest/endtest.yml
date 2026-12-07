@@ -1,0 +1,11 @@
+name: "Endtest"
+description: "Agentic AI test automation platform for web and mobile apps, featuring autonomous test generation, natural language authoring, self-healing, and cloud execution."
+source_url: "https://endtest.io/"
+featured: false
+category:
+  - "testing-qa"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/endtest.io.ico"
+markdown: "# Endtest\r\n\r\n## Overview\r\n\r\nEndtest is an agentic AI test automation platform for web and mobile apps, featuring autonomous test generation, natural language authoring, self-healing, and cloud execution.\r\n\r\n## Features\r\n\r\n- Agentic AI test automation\r\n- Autonomous test generation\r\n- Natural language authoring\r\n- Self-healing\r\n- Cloud execution\r\n- Web and mobile app testing\r\n\r\n## Pricing\r\n\r\nCommercial (paid).\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Selvedge"
+description: "Selvedge runs locally as an MCP server or command-line tool, recording why code choices were made, which options were dropped and when to revisit them, stored in SQLite for later coding sessions."
+source_url: "https://github.com/masondelan/selvedge"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "local"
+  - "cli"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSelvedge runs locally as an MCP server or command-line tool, recording why code choices were made, which options were dropped and when to revisit them, stored in SQLite for later coding sessions.\n\n## Links\n\n- Repository: <https://github.com/masondelan/selvedge>\n\nLicense: MIT.\n\nListed under Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Mirai Translate"
+description: "Mirai Translate is an AI translation service for organizations, built on cloud machine translation with ISO 27017 certification."
+source_url: "https://miraitranslate.com/"
+featured: false
+category:
+  - "translation"
+  - "voice-translation"
+  - "document-assistants"
+tags:
+  - "enterprise"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/miraitranslate.com.ico"
+markdown: "## Overview\n\nMirai Translate is an AI translation service for organizations, built on cloud machine translation with ISO 27017 certification.\n\n## Links\n\n- Website: <https://miraitranslate.com/>\n\nListed under Translation, Voice Translation, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

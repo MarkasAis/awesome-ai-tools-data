@@ -1,0 +1,12 @@
+name: "Gensmo"
+description: "Gensmo is a fashion AI agent that gives personalized styling advice and helps users visualize outfits."
+source_url: "https://gensmo.com/"
+featured: false
+category:
+  - "fashion-try-on"
+  - "ecommerce"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/gensmo.com.ico"
+markdown: "## Overview\n\nGensmo is a fashion AI agent that gives personalized styling advice and helps users visualize outfits.\n\n## Links\n\n- Website: <https://gensmo.com/>\n\nListed under Fashion & Virtual Try-On, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

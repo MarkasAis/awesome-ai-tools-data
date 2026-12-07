@@ -1,0 +1,12 @@
+name: "DishRoll"
+description: "DishRoll builds a personalised seven-day meal plan with recipes and a shopping list, based on your budget, cuisine preferences and dietary needs."
+source_url: "https://dishroll.netlify.app/"
+featured: false
+category:
+  - "cooking-recipes"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/dishroll.netlify.app.ico"
+markdown: "## Overview\n\nDishRoll builds a personalised seven-day meal plan with recipes and a shopping list, based on your budget, cuisine preferences and dietary needs.\n\n## Links\n\n- Website: <https://dishroll.netlify.app/>\n\nListed under Cooking & Recipes.\n"
+updated_at: "2026-12-07 19:52"

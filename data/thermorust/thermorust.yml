@@ -1,0 +1,12 @@
+name: "thermorust"
+description: "Thermodynamic neural motif engine using Ising/soft-spin Hamiltonians, Langevin dynamics, and Landauer dissipation for bio-inspired vector neural networks."
+source_url: "https://crates.io/crates/thermorust"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nThermodynamic engine for neural motifs.\r\n\r\n## Features\r\n\r\n- Ising/soft-spin Hamiltonians\r\n- Langevin dynamics\r\n- Landauer dissipation\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

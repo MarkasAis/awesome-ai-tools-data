@@ -1,0 +1,12 @@
+name: "Similar Songs Finder"
+description: "Similar Songs Finder suggests songs like one you already enjoy and builds a Spotify playlist from them in seconds."
+source_url: "https://similarsongsfinder.com/"
+featured: false
+category:
+  - "music-generators"
+  - "fun-tools"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/similarsongsfinder.com.ico"
+markdown: "## Overview\n\nSimilar Songs Finder suggests songs like one you already enjoy and builds a Spotify playlist from them in seconds.\n\n## Links\n\n- Website: <https://similarsongsfinder.com/>\n\nListed under Music Generators, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

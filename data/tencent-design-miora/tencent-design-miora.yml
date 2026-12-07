@@ -1,0 +1,13 @@
+name: "Tencent Design Miora"
+description: "Miora is a creative agent from Tencent Design that remembers how you work and turns one brief into on-brand images, video, UI and 3D assets on a single canvas."
+source_url: "https://miora.design/"
+featured: false
+category:
+  - "design-assistants"
+  - "graphic-design"
+  - "video-generators"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/miora.design.ico"
+markdown: "## Overview\n\nMiora is a creative agent from Tencent Design that remembers how you work and turns one brief into on-brand images, video, UI and 3D assets on a single canvas.\n\n## Links\n\n- Website: <https://miora.design/>\n\nListed under Design Assistants, Graphic Design, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Diaflow"
+description: "Diaflow gives companies a secure place to run AI tasks, build workflow automations and create internal apps without code, claiming lower AI costs."
+source_url: "https://diaflow.io/"
+featured: false
+category:
+  - "no-code-low-code"
+  - "workflow-automation"
+  - "agent-builders"
+tags:
+  - "no-code"
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/diaflow.io.ico"
+markdown: "## Overview\n\nDiaflow gives companies a secure place to run AI tasks, build workflow automations and create internal apps without code, claiming lower AI costs.\n\n## Links\n\n- Website: <https://diaflow.io/>\n\nListed under No-Code & Low-Code, Workflow Automation, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

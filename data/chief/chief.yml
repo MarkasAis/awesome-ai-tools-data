@@ -1,0 +1,13 @@
+name: "Chief"
+description: "Chief is a workspace for product builders to direct coding agents, either alone or together with teammates during a meeting. The product was previously known as Storytell."
+source_url: "https://chief.bot/"
+featured: false
+category:
+  - "code-assistants"
+  - "meeting-assistants"
+  - "team-collaboration"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/chief.bot.ico"
+markdown: "## Overview\n\nChief is a workspace for product builders to direct coding agents, either alone or together with teammates during a meeting. The product was previously known as Storytell.\n\n## Links\n\n- Website: <https://chief.bot/>\n\nListed under Code Assistants, Meeting Assistants, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

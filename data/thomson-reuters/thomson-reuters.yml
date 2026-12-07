@@ -1,0 +1,14 @@
+name: "Thomson Reuters"
+description: "Thomson Reuters provides professional technology for legal, tax and accounting work, including its CoCounsel AI assistant."
+source_url: "https://thomsonreuters.com/"
+featured: false
+category:
+  - "legal"
+  - "tax"
+  - "accounting"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/thomsonreuters.com.ico"
+markdown: "## Overview\n\nThomson Reuters provides professional technology for legal, tax and accounting work, including its CoCounsel AI assistant.\n\n## Links\n\n- Website: <https://thomsonreuters.com/>\n\nListed under Legal & Contracts, Tax, Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

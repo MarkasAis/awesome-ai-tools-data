@@ -1,0 +1,15 @@
+name: "Smallest AI"
+description: "Smallest AI sells speech technology for large companies: APIs that speak text aloud, transcribe audio and run conversational voice agents in real time."
+source_url: "https://smallest.ai/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-assistants"
+  - "speech-to-text"
+tags:
+  - "api"
+  - "enterprise"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/smallest.ai.ico"
+markdown: "## Overview\n\nSmallest AI sells speech technology for large companies: APIs that speak text aloud, transcribe audio and run conversational voice agents in real time.\n\n## Links\n\n- Website: <https://smallest.ai/>\n\nListed under Text to Speech, Voice Assistants & Voice Agents, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

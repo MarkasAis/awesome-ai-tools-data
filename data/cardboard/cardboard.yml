@@ -1,0 +1,13 @@
+name: "Cardboard"
+description: "Cardboard is an agentic video editor for browser and Mac: describe the edit and it cuts, captions, reframes and assembles the footage for you or your team."
+source_url: "https://www.cardboard.ai/"
+featured: false
+category:
+  - "video-editors"
+  - "captions-subtitles"
+tags:
+  - "desktop-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/cardboard.ai.ico"
+markdown: "## Overview\n\nCardboard is an agentic video editor for browser and Mac: describe the edit and it cuts, captions, reframes and assembles the footage for you or your team.\n\n## Links\n\n- Website: <https://www.cardboard.ai/>\n\nListed under AI Video Editors, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

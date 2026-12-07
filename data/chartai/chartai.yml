@@ -1,0 +1,13 @@
+name: "ChartAI"
+description: "ChartAI turns a text description into a chart or diagram, working like a chat assistant for flowcharts, mind maps and other visuals."
+source_url: "https://chartai.io/"
+featured: false
+category:
+  - "diagrams-flowcharts"
+  - "charts-infographics"
+  - "mind-maps"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/chartai.io.ico"
+markdown: "## Overview\n\nChartAI turns a text description into a chart or diagram, working like a chat assistant for flowcharts, mind maps and other visuals.\n\n## Links\n\n- Website: <https://chartai.io/>\n\nListed under Diagrams & Flowcharts, Charts & Infographics, Mind Maps.\n"
+updated_at: "2026-12-07 19:52"

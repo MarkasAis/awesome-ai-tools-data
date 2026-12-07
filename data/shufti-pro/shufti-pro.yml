@@ -1,0 +1,13 @@
+name: "Shufti Pro"
+description: "Shufti verifies identities, automates KYC and AML compliance, monitors transactions and helps prevent fraud, with AI-based checks."
+source_url: "https://shuftipro.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "ocr"
+tags:
+  - "enterprise"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/shuftipro.com.ico"
+markdown: "## Overview\n\nShufti verifies identities, automates KYC and AML compliance, monitors transactions and helps prevent fraud, with AI-based checks.\n\n## Links\n\n- Website: <https://shuftipro.com/>\n\nListed under Image Recognition & Vision, OCR.\n"
+updated_at: "2026-12-07 19:52"

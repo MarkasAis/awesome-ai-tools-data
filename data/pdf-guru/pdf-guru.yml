@@ -1,0 +1,12 @@
+name: "PDF Guru"
+description: "PDF Guru handles PDFs in the browser: edit, convert, merge, compress and sign them with nothing to install, plus an AI assistant."
+source_url: "https://pdfguru.com/"
+featured: false
+category:
+  - "pdf-tools"
+  - "document-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/pdfguru.com.ico"
+markdown: "## Overview\n\nPDF Guru handles PDFs in the browser: edit, convert, merge, compress and sign them with nothing to install, plus an AI assistant.\n\n## Links\n\n- Website: <https://pdfguru.com/>\n\nListed under PDF Tools, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "NoCaptcha AI"
+description: "NoCaptcha AI is a captcha solving service that uses AI to automatically get past reCAPTCHA, AWS WAF, GeeTest and other challenges, with a monthly free quota of solves."
+source_url: "https://nocaptchaai.com/"
+featured: false
+category:
+  - "web-scraping"
+  - "image-recognition"
+tags:
+  - "free-plan"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/nocaptchaai.com.ico"
+markdown: "## Overview\n\nNoCaptcha AI is a captcha solving service that uses AI to automatically get past reCAPTCHA, AWS WAF, GeeTest and other challenges, with a monthly free quota of solves.\n\n## Links\n\n- Website: <https://nocaptchaai.com/>\n\nListed under Web Scraping & Data Extraction, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

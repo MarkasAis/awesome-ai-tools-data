@@ -1,0 +1,13 @@
+name: "Export SDK"
+description: "PDF generator API with drag-and-drop template editor that provides an SDK and no-code integrations. The free plan has 250 monthly pages, unlimited users, and three templates."
+source_url: "https://exportsdk.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/exportsdk.com.ico"
+markdown: "## Overview\r\n\r\nExport SDK is a PDF generator API with drag-and-drop template editor.\r\n\r\n## Features\r\n\r\n- PDF generator API\r\n- Drag-and-drop template editor\r\n- SDK and no-code integrations\r\n- Free plan: 250 monthly pages, unlimited users, three templates\r\n\r\n## Pricing\r\n\r\nFree plan has 250 monthly pages, unlimited users, and three templates.\n"
+updated_at: "2026-12-07 19:52"

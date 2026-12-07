@@ -1,0 +1,12 @@
+name: "Rainfrog"
+description: "Rainfrog gives art directors visual AI workflows: drop in assets, combine workflows and produce art-directed images at scale without prompting."
+source_url: "https://rainfrog.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "graphic-design"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/rainfrog.ai.ico"
+markdown: "## Overview\n\nRainfrog gives art directors visual AI workflows: drop in assets, combine workflows and produce art-directed images at scale without prompting.\n\n## Links\n\n- Website: <https://rainfrog.ai/>\n\nListed under AI Image Generators, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Ragas"
+description: "Evaluation framework for RAG pipelines using LLM judges."
+source_url: "https://github.com/vibrantlabsai/ragas"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Ragas\r\n\r\n## Overview\r\n\r\nRagas is an evaluation framework for RAG pipelines using LLM judges.\r\n\r\n## Features\r\n\r\n- RAG pipeline evaluation\r\n- LLM judge-based evaluation\r\n- Open source\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

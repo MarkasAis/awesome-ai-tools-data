@@ -1,0 +1,12 @@
+name: "Entire"
+description: "Git hosting built for people and agents working together, storing agent sessions beside code on a fast distributed network so agents keep the context they need."
+source_url: "https://entire.com/?redirected_from=entire.io"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-infrastructure"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/entire.com.ico"
+markdown: "## Overview\n\nGit hosting built for people and agents working together, storing agent sessions beside code on a fast distributed network so agents keep the context they need.\n\n## Links\n\n- Website: <https://entire.com/?redirected_from=entire.io>\n\nListed under Developer Tools, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

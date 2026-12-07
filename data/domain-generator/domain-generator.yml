@@ -1,0 +1,12 @@
+name: "Domain Generator"
+description: "Domain Generator is a free AI tool that suggests domain names, checks whether they are available and compares registrar prices."
+source_url: "https://freedomaingenerator.com/"
+featured: false
+category:
+  - "naming-domains"
+tags:
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/freedomaingenerator.com.ico"
+markdown: "## Overview\n\nDomain Generator is a free AI tool that suggests domain names, checks whether they are available and compares registrar prices.\n\n## Links\n\n- Website: <https://freedomaingenerator.com/>\n\nListed under Naming & Domains.\n"
+updated_at: "2026-12-07 19:52"

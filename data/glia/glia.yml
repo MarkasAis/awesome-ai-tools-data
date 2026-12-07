@@ -1,0 +1,13 @@
+name: "Glia"
+description: "Glia supplies AI plus a service stack spanning voice, chat and video to credit unions and local banks, helping them win more loans and deposits."
+source_url: "https://glia.com/"
+featured: false
+category:
+  - "customer-support"
+  - "ai-chatbots"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/glia.com.ico"
+markdown: "## Overview\n\nGlia supplies AI plus a service stack spanning voice, chat and video to credit unions and local banks, helping them win more loans and deposits.\n\n## Links\n\n- Website: <https://glia.com/>\n\nListed under Customer Support, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

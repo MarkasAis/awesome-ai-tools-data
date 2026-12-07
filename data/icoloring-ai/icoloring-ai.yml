@@ -1,0 +1,13 @@
+name: "iColoring AI"
+description: "iColoring AI makes printable, watermark-free coloring pages from a text prompt or a photo, free and with no signup."
+source_url: "https://icoloring.ai/"
+featured: false
+category:
+  - "illustration"
+  - "fun-tools"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/icoloring.ai.ico"
+markdown: "## Overview\n\niColoring AI makes printable, watermark-free coloring pages from a text prompt or a photo, free and with no signup.\n\n## Links\n\n- Website: <https://icoloring.ai/>\n\nListed under Illustration Generators, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

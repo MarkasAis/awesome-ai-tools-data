@@ -1,0 +1,14 @@
+name: "UbiOps"
+description: "UbiOps serves and orchestrates AI and ML models on any infrastructure, sparing teams from managing Kubernetes and cloud setups themselves."
+source_url: "https://ubiops.com/"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "ml-platforms"
+tags:
+  - "self-hosted"
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ubiops.com.ico"
+markdown: "## Overview\n\nUbiOps serves and orchestrates AI and ML models on any infrastructure, sparing teams from managing Kubernetes and cloud setups themselves.\n\n## Links\n\n- Website: <https://ubiops.com/>\n\nListed under Model APIs & Hosting, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Okibi"
+description: "Okibi produces a command-line tool from your product so that AI agents can operate it themselves, and also builds agents from plain-language prompts."
+source_url: "https://okibi.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "developer-tools"
+  - "no-code-low-code"
+tags:
+  - "cli"
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/okibi.ai.ico"
+markdown: "## Overview\n\nOkibi produces a command-line tool from your product so that AI agents can operate it themselves, and also builds agents from plain-language prompts.\n\n## Links\n\n- Website: <https://okibi.ai/>\n\nListed under Agent Builders & Frameworks, Developer Tools, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

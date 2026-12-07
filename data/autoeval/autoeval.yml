@@ -1,0 +1,11 @@
+name: "Autoeval"
+description: "A Python benchmark for AI evaluation, part of the LLM Evaluations and Benchmarks section."
+source_url: "https://auto-eval.github.io/"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/auto-eval.github.io.ico"
+markdown: "## Overview\r\n\r\nAutoeval is a Python benchmark for AI evaluation. Part of the LLM Evaluations and Benchmarks section.\r\n\r\n## Language\r\n\r\nPython\r\n\r\n## Category\r\n\r\nLLM Evaluations and Benchmarks\r\n\r\n## Website\r\n\r\nhttps://auto-eval.github.io\n"
+updated_at: "2026-12-07 19:52"

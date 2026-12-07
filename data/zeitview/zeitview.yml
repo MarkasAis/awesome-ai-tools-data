@@ -1,0 +1,12 @@
+name: "Zeitview"
+description: "Zeitview combines drone inspections with AI analysis to assess solar, wind, utility, oil and gas and property assets."
+source_url: "https://zeitview.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "data-analysis"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/zeitview.com.ico"
+markdown: "## Overview\n\nZeitview combines drone inspections with AI analysis to assess solar, wind, utility, oil and gas and property assets.\n\n## Links\n\n- Website: <https://zeitview.com/>\n\nListed under Image Recognition & Vision, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

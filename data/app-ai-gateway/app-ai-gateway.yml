@@ -1,0 +1,12 @@
+name: "App AI Gateway"
+description: "Gateway/proxy for calling AI providers from iOS applications without shipping provider keys or building your own backend. Only allows requests from your real app via App Attest, with rate limits and budgets per user and per app. The free plan includes 1,000 requests per month, no card required."
+source_url: "https://appaigateway.com/"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/appaigateway.com.ico"
+markdown: "## Overview\r\n\r\nApp AI Gateway is a gateway/proxy for calling AI providers from iOS applications.\r\n\r\n## Features\r\n\r\n- Call AI providers from iOS apps without shipping provider keys\r\n- No need to build your own backend\r\n- App Attest verification for real app requests\r\n- Rate limits and budgets per user and per app\r\n- Free plan: 1,000 requests per month\r\n\r\n## Pricing\r\n\r\nFree plan includes 1,000 requests per month, no card required.\n"
+updated_at: "2026-12-07 19:52"

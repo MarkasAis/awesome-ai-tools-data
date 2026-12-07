@@ -1,0 +1,13 @@
+name: "Sorisori.ai"
+description: "SoriSori is a creative platform for making custom audio covers, speech from text, images and video, all from one place."
+source_url: "https://sorisori.ai/"
+featured: false
+category:
+  - "music-generators"
+  - "text-to-speech"
+  - "voice-cloning"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/sorisori.ai.ico"
+markdown: "## Overview\n\nSoriSori is a creative platform for making custom audio covers, speech from text, images and video, all from one place.\n\n## Links\n\n- Website: <https://sorisori.ai/>\n\nListed under Music Generators, Text to Speech, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

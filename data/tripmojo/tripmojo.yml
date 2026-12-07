@@ -1,0 +1,12 @@
+name: "Tripmojo"
+description: "Tripmojo collects every traveler's reservations into one shared itinerary for group trips, so people can plan together and split costs."
+source_url: "https://tripmojo.ai/"
+featured: false
+category:
+  - "travel-planning"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/tripmojo.ai.ico"
+markdown: "## Overview\n\nTripmojo collects every traveler's reservations into one shared itinerary for group trips, so people can plan together and split costs.\n\n## Links\n\n- Website: <https://tripmojo.ai/>\n\nListed under Travel Planning.\n"
+updated_at: "2026-12-07 19:52"

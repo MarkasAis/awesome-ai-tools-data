@@ -1,0 +1,14 @@
+name: "Askli"
+description: "Askli lets teams build their own AI chatbots without code, trained on company data, for website customer support and smoother team workflows."
+source_url: "https://chaindesk.ai/"
+featured: false
+category:
+  - "chatbot-builders"
+  - "customer-support"
+  - "knowledge-management"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/chaindesk.ai.ico"
+markdown: "## Overview\n\nAskli lets teams build their own AI chatbots without code, trained on company data, for website customer support and smoother team workflows.\n\n## Links\n\n- Website: <https://chaindesk.ai/>\n\nListed under Chatbot Builders, Customer Support, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

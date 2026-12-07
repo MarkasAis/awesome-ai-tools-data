@@ -1,0 +1,13 @@
+name: "Open Interpreter"
+description: "Coding agent optimized for low-cost models that emulates multiple"
+source_url: "https://github.com/openinterpreter/openinterpreter"
+featured: false
+category:
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "local"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nOpen Interpreter is a coding agent optimized for low-cost models that emulates multiple agent harnesses.\r\n\r\n## Features\r\n\r\n- Coding agent functionality\r\n- Optimized for low-cost models\r\n- Multiple agent harness emulation\r\n- Local code execution\r\n\r\n## Deployment\r\n\r\n- Runs locally\r\n\r\n## License\r\n\r\nApache-2.0\n"
+updated_at: "2026-12-07 19:52"

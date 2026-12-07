@@ -1,0 +1,12 @@
+name: "FinalScout"
+description: "Pulls professional email addresses from LinkedIn profiles and uses ChatGPT to draft tailored outreach, claiming high deliverability."
+source_url: "https://finalscout.com/"
+featured: false
+category:
+  - "lead-generation"
+  - "sales-assistants"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/finalscout.com.ico"
+markdown: "## Overview\n\nPulls professional email addresses from LinkedIn profiles and uses ChatGPT to draft tailored outreach, claiming high deliverability.\n\n## Links\n\n- Website: <https://finalscout.com/>\n\nListed under Lead Generation, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

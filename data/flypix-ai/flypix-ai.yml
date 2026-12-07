@@ -1,0 +1,11 @@
+name: "FlyPix AI"
+description: "FlyPix analyzes satellite, aerial and drone imagery with AI agents to detect objects, monitor changes and inspect sites at scale."
+source_url: "https://flypix.ai/"
+featured: false
+category:
+  - "image-recognition"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/flypix.ai.ico"
+markdown: "## Overview\n\nFlyPix analyzes satellite, aerial and drone imagery with AI agents to detect objects, monitor changes and inspect sites at scale.\n\n## Links\n\n- Website: <https://flypix.ai/>\n\nListed under Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

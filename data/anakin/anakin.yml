@@ -1,0 +1,13 @@
+name: "Anakin"
+description: "Anakin is a shared workspace where teams plan projects, assign tasks and hand routine work to AI teammates."
+source_url: "https://anakin.ai/"
+featured: false
+category:
+  - "project-management"
+  - "team-collaboration"
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/anakin.ai.ico"
+markdown: "## Overview\n\nAnakin is a shared workspace where teams plan projects, assign tasks and hand routine work to AI teammates.\n\n## Links\n\n- Website: <https://anakin.ai/>\n\nListed under Project Management, Team Collaboration, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

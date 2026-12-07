@@ -1,0 +1,12 @@
+name: "KRAGEN"
+description: "Knowledge Retrieval Augmented Generation ENgine that combines knowledge graphs with RAG using graph-of-thoughts prompting to solve complex biomedical problems with transparent, evidence-based reasoning."
+source_url: "https://github.com/EpistasisLab/KRAGEN"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nKRAGEN (Knowledge Retrieval Augmented Generation ENgine) is a tool that combines knowledge graphs, Retrieval Augmented Generation (RAG), and advanced prompting techniques to solve complex problems with natural language, specifically designed for biomedical applications.\r\n\r\n## Key Features\r\n\r\n- **Knowledge Graph Integration**: Converts knowledge graphs into vector databases using embeddings for searchable retrieval\r\n- **Graph-of-Thoughts (GoT)**: Dynamically breaks down complex problems into smaller subproblems, solves each using relevant knowledge through RAG, then consolidates solutions\r\n- **Interactive Visualization**: Provides graph visualization for users to interact with and evaluate solution quality and logic\r\n- **Hallucination Reduction**: Limits LLM hallucinations by grounding responses in retrieved knowledge graph facts\r\n\r\n## Technical Implementation\r\n\r\nKRAGEN uses Weaviate, an open-source vector database, to store embedded knowledge graph information and support various embedding models and query methods. The system is deployed using custom Docker containers.\r\n\r\n## Workflow\r\n\r\n1. Embeds knowledge graph information into vector embeddings\r\n2. Creates searchable vector database from knowledge graph\r\n3. Uses GoT to decompose complex queries into subproblems\r\n4. Retrieves relevant facts for each subproblem via RAG\r\n5. Consolidates subproblem solutions into final answer\r\n6. Provides visualization of reasoning structure\r\n\r\n## Use Cases\r\n\r\n- Biomedical problem-solving\r\n- Scientific question answering\r\n- Complex reasoning tasks requiring evidence-based answers\r\n- Multi-hop reasoning over knowledge graphs\r\n\r\n## Publication\r\n\r\nPublished in Bioinformatics journal (June 2024, Oxford Academic).\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

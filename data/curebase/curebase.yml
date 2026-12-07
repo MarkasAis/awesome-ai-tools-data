@@ -1,0 +1,12 @@
+name: "Curebase"
+description: "Curebase is an eClinical platform for running clinical trials, covering patient-reported outcomes, electronic consent, data capture, participant recruitment and site software."
+source_url: "https://www.curebase.ai/"
+featured: false
+category:
+  - "health-medicine"
+  - "data-analysis"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/curebase.ai.ico"
+markdown: "## Overview\n\nCurebase is an eClinical platform for running clinical trials, covering patient-reported outcomes, electronic consent, data capture, participant recruitment and site software.\n\n## Links\n\n- Website: <https://www.curebase.ai/>\n\nListed under Health & Medicine, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

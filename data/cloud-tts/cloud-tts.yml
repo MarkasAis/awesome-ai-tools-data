@@ -1,0 +1,14 @@
+name: "Cloud TTS"
+description: "Cloud TTS is a free app that reads written text aloud in a natural-sounding voice, covers 140 languages and highlights each word as it plays, karaoke style, for language learners."
+source_url: "https://cloudtts.com/"
+featured: false
+category:
+  - "text-to-speech"
+  - "language-learning"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/cloudtts.com.ico"
+markdown: "## Overview\n\nCloud TTS is a free app that reads written text aloud in a natural-sounding voice, covers 140 languages and highlights each word as it plays, karaoke style, for language learners.\n\n## Links\n\n- Website: <https://cloudtts.com/>\n\nListed under Text to Speech, Language Learning.\n"
+updated_at: "2026-12-07 19:52"

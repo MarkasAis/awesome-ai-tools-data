@@ -1,0 +1,16 @@
+name: "Cherry Studio AI"
+description: "Cherry Studio is a free, open-source desktop AI workstation with agents, chat, image drawing and a knowledge base, supporting major models on Windows, macOS and Linux with local data storage."
+source_url: "https://www.cherryai.com.cn/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "knowledge-management"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+  - "local"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/cherryai.com.cn.ico"
+markdown: "## Overview\n\nCherry Studio is a free, open-source desktop AI workstation with agents, chat, image drawing and a knowledge base, supporting major models on Windows, macOS and Linux with local data storage.\n\n## Links\n\n- Website: <https://www.cherryai.com.cn/>\n\nListed under AI Chatbots, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

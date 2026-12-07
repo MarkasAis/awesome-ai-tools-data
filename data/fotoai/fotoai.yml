@@ -1,0 +1,14 @@
+name: "FotoAI"
+description: "FotoAI is a free keyboard app on Android and iOS with AI chat, themes, emojis and GIFs for typing, plus avatar and photo tools."
+source_url: "https://fotoai.app/"
+featured: false
+category:
+  - "avatar-generators"
+  - "photo-editors"
+tags:
+  - "mobile-app"
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/fotoai.app.ico"
+markdown: "## Overview\n\nFotoAI is a free keyboard app on Android and iOS with AI chat, themes, emojis and GIFs for typing, plus avatar and photo tools.\n\n## Links\n\n- Website: <https://fotoai.app/>\n\nListed under Avatars & Headshots, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

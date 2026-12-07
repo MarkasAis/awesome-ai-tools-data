@@ -1,0 +1,14 @@
+name: "LLM"
+description: "LLM is a command-line tool and Python library for working with large language models, whether hosted remotely or running locally."
+source_url: "https://llm.datasette.io/"
+featured: false
+category:
+  - "developer-tools"
+  - "local-ai"
+tags:
+  - "cli"
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/llm.datasette.io.ico"
+markdown: "## Overview\n\nLLM is a command-line tool and Python library for working with large language models, whether hosted remotely or running locally.\n\n## Links\n\n- Website: <https://llm.datasette.io/>\n\nListed under Developer Tools, Local AI.\n"
+updated_at: "2026-12-07 19:52"

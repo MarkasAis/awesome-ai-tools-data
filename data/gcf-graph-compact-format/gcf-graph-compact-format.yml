@@ -1,0 +1,13 @@
+name: "GCF (Graph Compact Format)"
+description: "GCF is a compact format for sending structured data between systems and AI agents, designed to use fewer tokens than JSON, with libraries across six languages plus a proxy that slims agent tool responses."
+source_url: "https://github.com/blackwell-systems/gcf"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGCF is a compact format for sending structured data between systems and AI agents, designed to use fewer tokens than JSON, with libraries across six languages plus a proxy that slims agent tool responses.\n\n## Links\n\n- Repository: <https://github.com/blackwell-systems/gcf>\n\nLicense: Apache-2.0.\n\nListed under Developer Tools, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

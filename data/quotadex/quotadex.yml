@@ -1,0 +1,11 @@
+name: "Quotadex"
+description: "Quotadex compares plans, prices, free tiers and token costs for the API of AI coding tools, linking every figure to the vendor's own pricing page."
+source_url: "https://quotadex.com/"
+featured: false
+category:
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/quotadex.com.ico"
+markdown: "## Overview\n\nQuotadex compares plans, prices, free tiers and token costs for the API of AI coding tools, linking every figure to the vendor's own pricing page.\n\n## Links\n\n- Website: <https://quotadex.com/>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

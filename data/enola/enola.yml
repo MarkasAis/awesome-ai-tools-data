@@ -1,0 +1,13 @@
+name: "Enola"
+description: "Enola scans a code repository once and offers a compact graph of its architecture over the Model Context Protocol, giving any MCP-capable agent the context it requires."
+source_url: "https://enola.tech/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/enola.tech.ico"
+markdown: "## Overview\n\nEnola scans a code repository once and offers a compact graph of its architecture over the Model Context Protocol, giving any MCP-capable agent the context it requires.\n\n## Links\n\n- Website: <https://enola.tech/>\n\nListed under Developer Tools, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "MIDIGEN"
+description: "A melody and chord progression generator for producers and beat makers. Output is royalty-free and it works instantly without signing up."
+source_url: "https://midigen.app/"
+featured: false
+category:
+  - "music-generators"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/midigen.app.ico"
+markdown: "## Overview\n\nA melody and chord progression generator for producers and beat makers. Output is royalty-free and it works instantly without signing up.\n\n## Links\n\n- Website: <https://midigen.app/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

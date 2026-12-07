@@ -1,0 +1,13 @@
+name: "ipbase.com"
+description: "IP Geolocation API - Forever free plan that spans 150 monthly requests."
+source_url: "https://ipbase.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/ipbase.com.ico"
+markdown: "## Overview\r\n\r\nipbase.com provides IP geolocation API with a forever free plan.\r\n\r\n## Features\r\n\r\n- IP geolocation API\r\n- Forever free plan\r\n- 150 monthly requests\r\n\r\n## Pricing\r\n\r\nForever free plan spans 150 monthly requests.\n"
+updated_at: "2026-12-07 19:52"

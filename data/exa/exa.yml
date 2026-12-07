@@ -1,0 +1,16 @@
+name: "Exa"
+description: "Exa is a search API built for LLMs and agents, returning semantic web results with full page contents. It is designed for AI applications needing grounded, up-to-date information. Pricing is usage-based with a free tier."
+source_url: "https://exa.ai/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "research-tools"
+  - "web-scraping"
+tags:
+  - "api"
+  - "free-plan"
+  - "enterprise"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/exa.ai.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://exa.ai/>\n"
+updated_at: "2026-12-07 19:52"

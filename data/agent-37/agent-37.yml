@@ -1,0 +1,12 @@
+name: "Agent 37"
+description: "Agent 37 rents out low-cost sandboxes for AI agents, claiming a 94 percent saving over typical providers, and hosts OpenClaw and Hermes agents in about a minute."
+source_url: "https://agent37.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "devops-cloud"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/agent37.com.ico"
+markdown: "## Overview\n\nAgent 37 rents out low-cost sandboxes for AI agents, claiming a 94 percent saving over typical providers, and hosts OpenClaw and Hermes agents in about a minute.\n\n## Links\n\n- Website: <https://agent37.com/>\n\nListed under Agent Infrastructure, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

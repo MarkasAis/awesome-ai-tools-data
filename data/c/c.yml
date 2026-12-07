@@ -1,0 +1,12 @@
+name: "C知道"
+description: "C知道 is CSDN's AI programming assistant that generates and debugs code and answers technical questions for developers."
+source_url: "https://so.csdn.net/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/so.csdn.net.ico"
+markdown: "## Overview\n\nC知道 is CSDN's AI programming assistant that generates and debugs code and answers technical questions for developers.\n\n## Links\n\n- Website: <https://so.csdn.net/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

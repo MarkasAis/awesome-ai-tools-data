@@ -1,0 +1,13 @@
+name: "MidReal"
+description: "MidReal is a free AI story generator that writes novels and tales from a single sentence, with unlimited memory and length, plus stories from other users to read."
+source_url: "https://midreal.ai/"
+featured: false
+category:
+  - "creative-writing"
+  - "fun-tools"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/midreal.ai.ico"
+markdown: "## Overview\n\nMidReal is a free AI story generator that writes novels and tales from a single sentence, with unlimited memory and length, plus stories from other users to read.\n\n## Links\n\n- Website: <https://midreal.ai/>\n\nListed under Story & Book Writing, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

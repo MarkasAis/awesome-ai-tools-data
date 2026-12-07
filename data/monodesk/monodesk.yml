@@ -1,0 +1,13 @@
+name: "MonoDesk"
+description: "MonoDesk gathers pitches, project tracking, a portal for clients and billing in one calm workspace for freelance creatives, plus an AI helper that takes over paperwork."
+source_url: "https://monodesk.com/"
+featured: false
+category:
+  - "project-management"
+  - "productivity-tools"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/monodesk.com.ico"
+markdown: "## Overview\n\nMonoDesk gathers pitches, project tracking, a portal for clients and billing in one calm workspace for freelance creatives, plus an AI helper that takes over paperwork.\n\n## Links\n\n- Website: <https://monodesk.com/>\n\nListed under Project Management, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

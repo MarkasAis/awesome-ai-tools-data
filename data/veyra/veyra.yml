@@ -1,0 +1,11 @@
+name: "Veyra"
+description: "Hosted spending limits for AI agents that pay: per-payment and"
+source_url: "https://veyra.money/"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/veyra.money.ico"
+markdown: "## Overview\r\n\r\nVeyra provides hosted spending limits for AI agents that make payments.\r\n\r\n## Features\r\n\r\n- Per-payment and daily caps\r\n- Recipient allowlist\r\n- Human-approval bands\r\n- Server-side checks before USDC payment on Base\r\n- Every decision logged\r\n- Free tier\r\n- MIT MCP client\r\n\r\n## Deployment\r\n\r\nHosted (cloud)\r\n\r\n## Pricing\r\n\r\nFree tier; paid plans not specified\n"
+updated_at: "2026-12-07 19:52"

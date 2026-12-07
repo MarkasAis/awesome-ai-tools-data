@@ -1,0 +1,13 @@
+name: "Superlinked"
+description: "Python framework for AI Engineers building high-performance search and recommendation applications that combine structured and unstructured data through vector compute."
+source_url: "https://superlinked.com/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "developer-tools"
+  - "ecommerce"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/superlinked.com.ico"
+markdown: "## Overview\r\n\r\nSuperlinked is a Python framework for AI Engineers building high-performance search & recommendation applications that combine structured and unstructured data. It's described as \"compute tooling for vector-powered apps.\"\r\n\r\n## Key Features\r\n\r\n**Purpose and Functionality:**\r\n- The framework improves vector search relevance by encoding metadata together with unstructured data into vectors.\r\n- It's both a framework and a self-hostable REST API server that connects your data, vector database and backend services.\r\n\r\n**Technical Approach:**\r\n- It allows you to construct custom data & query embedding models from pre-trained encoders from sentence-transformers, open-clip and custom encoders for numbers, timestamps and categorical data.\r\n- Users can combine text, images and structured metadata into multi-modal vectors that fully describe entities in their complex context.\r\n\r\n## Funding\r\n\r\nThe company announced they raised a $9.5M Seed round led by Index Ventures, with significant contributions from Tomasz Tunguz at Theory Ventures.\r\n\r\n## Integrations\r\n\r\nThe framework is actively maintained on GitHub and includes integrations with various vector databases, offering both in-memory execution for development and server deployment for production use.\r\n\r\n## Pricing\r\n\r\nOpen-source framework available on GitHub.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "PDF2GPT"
+description: "PDF2GPT breaks a long PDF into sections and passes the full file to GPT, returning a general summary, a contents list and a short summary for each section."
+source_url: "https://pdf2gpt.com/"
+featured: false
+category:
+  - "pdf-tools"
+  - "summarizers"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/pdf2gpt.com.ico"
+markdown: "## Overview\n\nPDF2GPT breaks a long PDF into sections and passes the full file to GPT, returning a general summary, a contents list and a short summary for each section.\n\n## Links\n\n- Website: <https://pdf2gpt.com/>\n\nListed under PDF Tools, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

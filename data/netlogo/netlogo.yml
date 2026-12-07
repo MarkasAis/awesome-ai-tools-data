@@ -1,0 +1,12 @@
+name: "NetLogo"
+description: "Open-source multi-agent programmable modeling environment for simulating natural and social phenomena, with testing capabilities for agent-based models. Licensed under GPL."
+source_url: "https://www.netlogo.org/index"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/netlogo.org.ico"
+markdown: "## Overview\r\n\r\nNetLogo is an open-source multi-agent programmable modeling environment for simulating natural and social phenomena.\r\n\r\n## Features\r\n\r\n- Multi-agent programmable modeling\r\n- Agent-based simulation\r\n- Testing capabilities for agent models\r\n- Behavior space for parameter exploration\r\n- Extensive model library\r\n\r\n## Pricing\r\n\r\nFree and open-source under the GPL license.\n"
+updated_at: "2026-12-07 19:52"

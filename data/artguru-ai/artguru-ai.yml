@@ -1,0 +1,13 @@
+name: "Artguru AI"
+description: "Artguru upscales photos, sharpens video, clarifies PDFs and restores old pictures in one click, and also creates stylized art from text and photos."
+source_url: "https://artguru.ai/"
+featured: false
+category:
+  - "image-enhancers"
+  - "art-generators"
+  - "video-enhancers"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/artguru.ai.ico"
+markdown: "## Overview\n\nArtguru upscales photos, sharpens video, clarifies PDFs and restores old pictures in one click, and also creates stylized art from text and photos.\n\n## Links\n\n- Website: <https://artguru.ai/>\n\nListed under Image Upscalers & Enhancers, AI Art Generators, Video Enhancers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "AlphaSift"
+description: "AlphaSift is an AI stock screener covering seven markets, with multi-factor rules, announcement red-flag filtering, an MCP server and a public ledger of results."
+source_url: "https://github.com/ZhuLinsen/alphasift"
+featured: false
+category:
+  - "investing-trading"
+  - "data-analysis"
+tags:
+  - "open-source"
+  - "api"
+  - "multilingual"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAlphaSift is an AI stock screener covering seven markets, with multi-factor rules, announcement red-flag filtering, an MCP server and a public ledger of results.\n\n## Links\n\n- Repository: <https://github.com/ZhuLinsen/alphasift>\n\nLicense: Apache-2.0.\n\nListed under Investing & Trading, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "AIR Blackbox"
+description: "Open-source EU AI Act compliance scanner and runtime trust layer for Python AI agents. Provides HMAC-SHA256 tamper-evident audit chains, PII detection, and prompt injection blocking. Supports LangChain, CrewAI, AutoGen, OpenAI, Google ADK, and Claude Agent SDK."
+source_url: "https://airblackbox.ai/"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/airblackbox.ai.ico"
+markdown: "## Overview\r\n\r\nAIR Blackbox is an open-source EU AI Act compliance scanner and runtime trust layer for Python AI agents.\r\n\r\n## Features\r\n\r\n- EU AI Act compliance scanning\r\n- Runtime trust layer for Python AI agents\r\n- HMAC-SHA256 tamper-evident audit chains\r\n- PII detection\r\n- Prompt injection blocking\r\n- Trust layers for LangChain, CrewAI, AutoGen, OpenAI, Google ADK, and Claude Agent SDK\r\n\r\n## Language\r\n\r\nPython\r\n\r\n## License\r\n\r\nOpen source\r\n\r\n## Repository\r\n\r\nhttps://github.com/airblackbox/gateway\r\n\r\n## Website\r\n\r\nhttps://airblackbox.ai\r\n\r\n## Package\r\n\r\nPyPI: https://pypi.org/project/air-blackbox/\n"
+updated_at: "2026-12-07 19:52"

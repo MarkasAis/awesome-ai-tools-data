@@ -1,0 +1,15 @@
+name: "Firecrawl"
+description: "Firecrawl is a web crawling and extraction API that turns websites into structured data for LLMs. It handles JavaScript rendering and returns markdown or JSON. Freemium with paid cloud plans."
+source_url: "https://firecrawl.dev/"
+featured: false
+category:
+  - "web-scraping"
+  - "research-tools"
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/firecrawl.dev.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://firecrawl.dev/>\n"
+updated_at: "2026-12-07 19:52"

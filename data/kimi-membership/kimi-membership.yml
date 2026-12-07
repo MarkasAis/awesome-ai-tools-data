@@ -1,0 +1,12 @@
+name: "Kimi Membership"
+description: "The paid membership page for Kimi, Moonshot AI's assistant, listing several subscription tiers."
+source_url: "https://www.kimi.com/membership/pricing"
+featured: false
+category:
+  - "llms"
+  - "ai-chatbots"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/kimi.com.ico"
+markdown: "## Overview\n\nThe paid membership page for Kimi, Moonshot AI's assistant, listing several subscription tiers.\n\n## Links\n\n- Website: <https://www.kimi.com/membership/pricing>\n\nListed under Large Language Models, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

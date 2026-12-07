@@ -1,0 +1,13 @@
+name: "Octolane AI"
+description: "Octolane is a self-driving CRM that finds deals, keeps the pipeline current and drafts follow-ups for sales teams and AI agents, with API and MCP access."
+source_url: "https://octolane.com/"
+featured: false
+category:
+  - "crm"
+  - "sales-assistants"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/octolane.com.ico"
+markdown: "## Overview\n\nOctolane is a self-driving CRM that finds deals, keeps the pipeline current and drafts follow-ups for sales teams and AI agents, with API and MCP access.\n\n## Links\n\n- Website: <https://octolane.com/>\n\nListed under CRM, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

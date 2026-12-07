@@ -1,0 +1,11 @@
+name: "Co-partitioned Vector Index"
+description: "Indexing strategy where vector indexes are stored in the same partitions as corresponding table rows, ensuring data locality and operational advantages in distributed databases."
+source_url: "https://www.yugabyte.com/blog/yugabytedb-vector-indexing-architecture"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/yugabyte.com.ico"
+markdown: "## Overview\r\n\r\nCo-partitioned Vector Index is an indexing strategy where vector indexes are stored in the same database partitions/tablets as the corresponding table rows, ensuring tight data locality.\r\n\r\n## Architecture\r\n\r\nIn a co-partitioned layout:\r\n1. Table rows and their vector indexes live together\r\n2. No cross-partition lookups needed\r\n3. Updates are transactional within a single partition\r\n4. Queries benefit from data locality\r\n\r\n## Benefits\r\n\r\n- **Data Locality**: Vectors and metadata are physically close\r\n- **Performance**: Reduced network hops for queries\r\n- **Consistency**: Easier to maintain ACID properties\r\n- **Scalability**: Horizontal scaling without coordination overhead\r\n- **Operational Simplicity**: Unified backup and recovery\r\n\r\n## Comparison to Alternatives\r\n\r\n### Separate Vector Store\r\n- Requires cross-system joins\r\n- Complex consistency management\r\n- Higher latency\r\n\r\n### Global Vector Index\r\n- Single point of bottleneck\r\n- Difficult to scale\r\n- Higher operational complexity\r\n\r\n## Implementation\r\n\r\nYugabyteDB uses co-partitioned vector indexes as part of its Vector LSM architecture, enabling billion-vector scale with sub-second latency.\r\n\r\n## Use Cases\r\n\r\n- Distributed SQL databases with vector support\r\n- Multi-tenant applications\r\n- Geo-distributed systems\r\n- Large-scale production deployments\r\n\r\n## Pricing\r\n\r\nArchitectural pattern, used in YugabyteDB and similar distributed databases.\n"
+updated_at: "2026-12-07 19:52"

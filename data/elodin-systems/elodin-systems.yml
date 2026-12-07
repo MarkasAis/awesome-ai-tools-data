@@ -1,0 +1,11 @@
+name: "Elodin Systems"
+description: "Elodin is a platform for designing, testing and simulating drones, satellites and other aerospace control systems."
+source_url: "https://elodin.systems/"
+featured: false
+category:
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/elodin.systems.ico"
+markdown: "## Overview\n\nElodin is a platform for designing, testing and simulating drones, satellites and other aerospace control systems.\n\n## Links\n\n- Website: <https://elodin.systems/>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

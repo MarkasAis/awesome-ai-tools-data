@@ -1,0 +1,13 @@
+name: "SalesAPE.ai"
+description: "SalesAPE deploys an autonomous sales agent that replies to inbound leads, qualifies them and books meetings around the clock."
+source_url: "https://salesape.ai/"
+featured: false
+category:
+  - "sales-assistants"
+  - "lead-generation"
+  - "calendar-scheduling"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/salesape.ai.ico"
+markdown: "## Overview\n\nSalesAPE deploys an autonomous sales agent that replies to inbound leads, qualifies them and books meetings around the clock.\n\n## Links\n\n- Website: <https://salesape.ai/>\n\nListed under Sales Assistants, Lead Generation, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

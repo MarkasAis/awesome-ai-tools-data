@@ -1,0 +1,11 @@
+name: "Pave Robotics"
+description: "Pave Robotics makes semi-autonomous robots that seal cracks in asphalt, serving transport departments, cities and paving contractors."
+source_url: "https://pave-robotics.com/"
+featured: false
+category:
+  - "ai-devices-robots"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/pave-robotics.com.ico"
+markdown: "## Overview\n\nPave Robotics makes semi-autonomous robots that seal cracks in asphalt, serving transport departments, cities and paving contractors.\n\n## Links\n\n- Website: <https://pave-robotics.com/>\n\nListed under AI Devices & Robots.\n"
+updated_at: "2026-12-07 19:52"

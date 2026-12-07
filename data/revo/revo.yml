@@ -1,0 +1,13 @@
+name: "Revo"
+description: "Revo is a proactive assistant for professionals. It links to email, chat, CRM and notes apps, builds shared company context and drafts messages in your own voice unprompted."
+source_url: "https://revo.ai/"
+featured: false
+category:
+  - "email-assistants"
+  - "writing-assistants"
+  - "knowledge-management"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/revo.ai.ico"
+markdown: "## Overview\n\nRevo is a proactive assistant for professionals. It links to email, chat, CRM and notes apps, builds shared company context and drafts messages in your own voice unprompted.\n\n## Links\n\n- Website: <https://revo.ai/>\n\nListed under Email Assistants, Writing Assistants, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

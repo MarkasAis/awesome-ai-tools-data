@@ -1,0 +1,14 @@
+name: "Tap Mobile"
+description: "Maker of AI-powered mobile utility apps for scanning documents, enhancing photos, recording calls and identifying callers."
+source_url: "https://tap.pm/"
+featured: false
+category:
+  - "ocr"
+  - "image-enhancers"
+  - "document-assistants"
+tags:
+  - "mobile-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/tap.pm.ico"
+markdown: "## Overview\n\nMaker of AI-powered mobile utility apps for scanning documents, enhancing photos, recording calls and identifying callers.\n\n## Links\n\n- Website: <https://tap.pm/>\n\nListed under OCR, Image Upscalers & Enhancers, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

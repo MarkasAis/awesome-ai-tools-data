@@ -1,0 +1,11 @@
+name: "Hermes 4 14B"
+description: "Nous Research's lightweight 14B variant of the Hermes 4 family with hybrid reasoning. Delivers frontier-level performance in a small package for edge and resource-constrained deployments."
+source_url: "https://huggingface.co/NousResearch/Hermes-4-14B"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nHermes 4 14B brings the hybrid reasoning capabilities of the Hermes 4 family to a compact size suitable for resource-constrained environments. Delivers frontier-level performance without massive parameter overhead.\r\n\r\n## Model Architecture\r\n\r\n- **Parameters**: 14 billion\r\n- **Base**: Llama 3.1 14B\r\n- **Enhancement**: Hybrid reasoning training\r\n- **Architecture**: Transformer with advanced tuning\r\n\r\n## Hybrid Reasoning\r\n\r\n- **Toggle Mechanism**: System prompt-based switching\r\n- **Thinking Mode**: Extended chain of thought\r\n- **Fast Mode**: Rapid intuitive responses\r\n- **Flexibility**: Choose reasoning depth per task\r\n\r\n## Performance\r\n\r\n- Frontier-level for 14B class\r\n- Competitive reasoning capabilities\r\n- Strong instruction following\r\n- Reliable outputs\r\n- Efficient processing\r\n\r\n## Deployment Advantages\r\n\r\n- Single GPU deployment\r\n- Consumer hardware compatible\r\n- Low latency inference\r\n- Minimal memory footprint\r\n- Edge device support\r\n\r\n## Use Cases\r\n\r\n- Local inference on consumer GPUs\r\n- Mobile and edge deployment\r\n- Real-time applications\r\n- Resource-constrained systems\r\n- Privacy-focused applications\r\n- Cost-conscious deployments\r\n\r\n## Training\r\n\r\n- DataForge synthetic data\r\n- Atropos RL framework\r\n- Massive post-training corpus\r\n- High-quality reasoning data\r\n\r\n## Availability\r\n\r\n- Hugging Face download\r\n- Open weights\r\n- Nous Chat integration\r\n- Free for research and commercial use\r\n\r\n## Community\r\n\r\nPart of the Hermes 4 family with shared infrastructure and training philosophy.\n"
+updated_at: "2026-12-07 19:52"

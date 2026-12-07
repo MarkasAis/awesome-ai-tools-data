@@ -1,0 +1,11 @@
+name: "Bhindi"
+description: "Bhindi was an AI productivity platform with integrated tools and resources; its site now states that development has stopped and points visitors to Mogra."
+source_url: "https://bhindi.io/"
+featured: false
+category:
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/bhindi.io.ico"
+markdown: "## Overview\n\nBhindi was an AI productivity platform with integrated tools and resources; its site now states that development has stopped and points visitors to Mogra.\n\n## Links\n\n- Website: <https://bhindi.io/>\n\nListed under Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

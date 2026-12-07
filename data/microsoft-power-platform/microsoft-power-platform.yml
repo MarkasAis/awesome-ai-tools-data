@@ -1,0 +1,14 @@
+name: "Microsoft Power Platform"
+description: "Microsoft Power Platform is a low-code suite of Copilot Studio, Power Pages, Power Automate and Power Apps for automating business processes with Copilot AI help."
+source_url: "https://powerplatform.microsoft.com/"
+featured: false
+category:
+  - "no-code-low-code"
+  - "workflow-automation"
+tags:
+  - "no-code"
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/powerplatform.microsoft.com.ico"
+markdown: "## Overview\n\nMicrosoft Power Platform is a low-code suite of Copilot Studio, Power Pages, Power Automate and Power Apps for automating business processes with Copilot AI help.\n\n## Links\n\n- Website: <https://powerplatform.microsoft.com/>\n\nListed under No-Code & Low-Code, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

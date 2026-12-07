@@ -1,0 +1,12 @@
+name: "Dovetail"
+description: "Dovetail collects customer feedback, organizes and analyzes it, and serves that context to teams and AI agents with citations."
+source_url: "https://dovetail.com/"
+featured: false
+category:
+  - "research-tools"
+  - "data-analysis"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/dovetail.com.ico"
+markdown: "## Overview\n\nDovetail collects customer feedback, organizes and analyzes it, and serves that context to teams and AI agents with citations.\n\n## Links\n\n- Website: <https://dovetail.com/>\n\nListed under Research Tools, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

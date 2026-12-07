@@ -1,0 +1,11 @@
+name: "BurnBot"
+description: "BurnBot builds remote-operated machines that reduce wildfire risk by clearing dangerous vegetation with controlled fire and mastication."
+source_url: "https://burnbot.com/"
+featured: false
+category:
+  - "ai-devices-robots"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/burnbot.com.ico"
+markdown: "## Overview\n\nBurnBot builds remote-operated machines that reduce wildfire risk by clearing dangerous vegetation with controlled fire and mastication.\n\n## Links\n\n- Website: <https://burnbot.com/>\n\nListed under AI Devices & Robots.\n"
+updated_at: "2026-12-07 19:52"

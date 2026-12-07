@@ -1,0 +1,14 @@
+name: "PDFToQuiz"
+description: "PDFToQuiz converts your uploaded notes into a graded practice test in roughly a minute and explains each answer you miss. Starting is free, no card required."
+source_url: "https://pdftoquiz.com/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "pdf-tools"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/pdftoquiz.com.ico"
+markdown: "## Overview\n\nPDFToQuiz converts your uploaded notes into a graded practice test in roughly a minute and explains each answer you miss. Starting is free, no card required.\n\n## Links\n\n- Website: <https://pdftoquiz.com/>\n\nListed under Quizzes & Flashcards, PDF Tools, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

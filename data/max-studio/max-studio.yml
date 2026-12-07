@@ -1,0 +1,13 @@
+name: "Max Studio"
+description: "A creative platform with over 100 AI tools for generating and editing images, videos and audio at studio quality."
+source_url: "https://maxstudio.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "video-generators"
+  - "photo-editors"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/maxstudio.ai.ico"
+markdown: "## Overview\n\nA creative platform with over 100 AI tools for generating and editing images, videos and audio at studio quality.\n\n## Links\n\n- Website: <https://maxstudio.ai/>\n\nListed under AI Image Generators, AI Video Generators, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

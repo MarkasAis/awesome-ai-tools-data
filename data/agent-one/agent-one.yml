@@ -1,0 +1,14 @@
+name: "Agent One"
+description: "Agent One is a website chat agent for home-service businesses that replies to after-hours visitors, collects job details and passes them to the team. It does not take calls or texts."
+source_url: "https://agnt.one/"
+featured: false
+category:
+  - "chatbot-builders"
+  - "customer-support"
+  - "lead-generation"
+tags:
+  - "free-trial"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/agnt.one.ico"
+markdown: "## Overview\n\nAgent One is a website chat agent for home-service businesses that replies to after-hours visitors, collects job details and passes them to the team. It does not take calls or texts.\n\n## Links\n\n- Website: <https://agnt.one/>\n\nListed under Chatbot Builders, Customer Support, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

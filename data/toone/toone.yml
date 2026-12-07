@@ -1,0 +1,13 @@
+name: "Toone"
+description: "Toone is a Mac app that turns repeated work into routines, using plain scripts for fixed steps and AI agents, through Claude Code or Codex, for steps needing judgment."
+source_url: "https://trytoone.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "agent-builders"
+tags:
+  - "desktop-app"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/trytoone.com.ico"
+markdown: "## Overview\n\nToone is a Mac app that turns repeated work into routines, using plain scripts for fixed steps and AI agents, through Claude Code or Codex, for steps needing judgment.\n\n## Links\n\n- Website: <https://trytoone.com/>\n\nListed under Workflow Automation, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

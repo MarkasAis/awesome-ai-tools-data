@@ -1,0 +1,13 @@
+name: "Clarice.ai"
+description: "Clarice.ai is a Portuguese-language AI for writers that helps produce clear, error-free and original text while keeping their own voice."
+source_url: "https://clarice.ai/"
+featured: false
+category:
+  - "grammar-checkers"
+  - "writing-assistants"
+tags:
+  - "multilingual"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/clarice.ai.ico"
+markdown: "## Overview\n\nClarice.ai is a Portuguese-language AI for writers that helps produce clear, error-free and original text while keeping their own voice.\n\n## Links\n\n- Website: <https://clarice.ai/>\n\nListed under Grammar & Spelling Checkers, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

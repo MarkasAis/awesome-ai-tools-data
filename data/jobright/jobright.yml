@@ -1,0 +1,12 @@
+name: "Jobright"
+description: "Jobright is an AI job search copilot that matches openings to your profile, tailors resumes, suggests connections and autofills applications."
+source_url: "https://jobright.ai/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/jobright.ai.ico"
+markdown: "## Overview\n\nJobright is an AI job search copilot that matches openings to your profile, tailors resumes, suggests connections and autofills applications.\n\n## Links\n\n- Website: <https://jobright.ai/>\n\nListed under Job Search, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

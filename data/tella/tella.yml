@@ -1,0 +1,13 @@
+name: "Tella"
+description: "Tella records screens, cameras and microphones, then lets people edit with AI and export video up to 4K."
+source_url: "https://tella.com/"
+featured: false
+category:
+  - "screen-recording"
+  - "video-editors"
+  - "captions-subtitles"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/tella.com.ico"
+markdown: "## Overview\n\nTella records screens, cameras and microphones, then lets people edit with AI and export video up to 4K.\n\n## Links\n\n- Website: <https://tella.com/>\n\nListed under Screen & Video Recording, AI Video Editors, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

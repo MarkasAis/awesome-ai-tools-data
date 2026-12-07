@@ -1,0 +1,12 @@
+name: "chromem-go"
+description: "Go embedded SDK (chromem-go) mimicking Chroma interface for in-memory/persistent vector DB ops with async queries via channels, batch upsert. For Rust/Go app integration without deps; LangChain-like chains; zero-overhead vs external JS/Python clients or APIs."
+source_url: "https://github.com/philippgille/chromem-go"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nchromem-go is an embeddable vector database for Go applications with a Chroma-like interface. It's a standalone database (not a Chroma client) with zero third-party dependencies, operating in-memory with optional persistence.\r\n\r\n## Key Features\r\n\r\n### Embeddability\r\n\r\n- **No Separate Database**: Runs inside your Go application\r\n- **Zero Dependencies**: No external libraries required\r\n- **RAG Enablement**: Add retrieval-augmented generation to Go apps\r\n- **Simple Integration**: Import and use as a Go package\r\n\r\n### Performance\r\n\r\nOptimized for common use cases:\r\n- **1,000 documents**: 0.3 ms query time\r\n- **100,000 documents**: 40 ms query time\r\n- Tested on mid-range 2020 Intel laptop CPU\r\n- Focus on simplicity over massive scale\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

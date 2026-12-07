@@ -1,0 +1,11 @@
+name: "Figure AI"
+description: "Figure is a robotics company developing humanoid robots that can handle many kinds of tasks, aimed at helping in homes and workplaces."
+source_url: "https://figure.ai/"
+featured: false
+category:
+  - "ai-devices-robots"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/figure.ai.ico"
+markdown: "## Overview\n\nFigure is a robotics company developing humanoid robots that can handle many kinds of tasks, aimed at helping in homes and workplaces.\n\n## Links\n\n- Website: <https://figure.ai/>\n\nListed under AI Devices & Robots.\n"
+updated_at: "2026-12-07 19:52"

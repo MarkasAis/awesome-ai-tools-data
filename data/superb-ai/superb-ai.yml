@@ -1,0 +1,13 @@
+name: "Superb AI"
+description: "Superb AI is a platform for industrial AI that handles labeling data, training models, rolling them out and improving them, for AI specialists and field teams alike."
+source_url: "https://superb-ai.com/"
+featured: false
+category:
+  - "ml-platforms"
+  - "image-recognition"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/superb-ai.com.ico"
+markdown: "## Overview\n\nSuperb AI is a platform for industrial AI that handles labeling data, training models, rolling them out and improving them, for AI specialists and field teams alike.\n\n## Links\n\n- Website: <https://superb-ai.com/>\n\nListed under ML Platforms & Training, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

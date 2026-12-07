@@ -1,0 +1,15 @@
+name: "Nowdex"
+description: "Nowdex shows how much allowance you have left, and when it refreshes, on Cursor, Claude, Codex and other AI coding plans through phone widgets and desktop tray apps; one account is free."
+source_url: "https://nowdex.app/"
+featured: false
+category:
+  - "llmops-observability"
+  - "productivity-tools"
+tags:
+  - "mobile-app"
+  - "desktop-app"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/nowdex.app.ico"
+markdown: "## Overview\n\nNowdex shows how much allowance you have left, and when it refreshes, on Cursor, Claude, Codex and other AI coding plans through phone widgets and desktop tray apps; one account is free.\n\n## Links\n\n- Website: <https://nowdex.app/>\n\nListed under LLM Ops & Evaluation, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

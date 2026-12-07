@@ -1,0 +1,12 @@
+name: "Bolta"
+description: "Bolta gives you a squad of agents for social media that research topics, draft posts, schedule them and publish, and every post waits for your approval first."
+source_url: "https://bolta.ai/"
+featured: false
+category:
+  - "social-media"
+  - "content-generators"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/bolta.ai.ico"
+markdown: "## Overview\n\nBolta gives you a squad of agents for social media that research topics, draft posts, schedule them and publish, and every post waits for your approval first.\n\n## Links\n\n- Website: <https://bolta.ai/>\n\nListed under Social Media Management, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

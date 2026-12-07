@@ -1,0 +1,13 @@
+name: "Julep"
+description: "Julep is a serverless backend for building dependable agents and workflows that remember context, coordinate multi-step tasks and connect to tools."
+source_url: "https://julep.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/julep.ai.ico"
+markdown: "## Overview\n\nJulep is a serverless backend for building dependable agents and workflows that remember context, coordinate multi-step tasks and connect to tools.\n\n## Links\n\n- Website: <https://julep.ai/>\n\nListed under Agent Builders & Frameworks, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

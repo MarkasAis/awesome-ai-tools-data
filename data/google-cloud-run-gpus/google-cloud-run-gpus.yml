@@ -1,0 +1,13 @@
+name: "Google Cloud Run GPUs"
+description: "Serverless container platform on Google Cloud with NVIDIA L4 GPU support for request-driven or job-based GPU workloads, enabling scale-to-zero containerized AI inference."
+source_url: "https://cloud.google.com/run"
+featured: false
+category:
+  - "gpu-cloud"
+tags:
+  - "api"
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cloud.google.com.ico"
+markdown: "## Overview\r\n\r\nGoogle Cloud Run GPUs extends Cloud Run with NVIDIA L4 GPU support for serverless containerized AI and machine learning workloads.\r\n\r\n## Features\r\n\r\n- NVIDIA L4 GPU support\r\n- Serverless container platform\r\n- Scale-to-zero for cost efficiency\r\n- Request-driven and job-based GPU workloads\r\n- Container-based deployment\r\n\r\n## Pricing\r\n\r\nPaid. Pricing based on GPU usage, request count, and duration.\n"
+updated_at: "2026-12-07 19:52"

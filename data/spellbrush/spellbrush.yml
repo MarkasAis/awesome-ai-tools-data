@@ -1,0 +1,13 @@
+name: "Spellbrush"
+description: "Spellbrush is a generative AI studio making anime-style artwork, with a focus on art for video games."
+source_url: "https://spellbrush.com/"
+featured: false
+category:
+  - "anime-comics"
+  - "games-game-dev"
+  - "art-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/spellbrush.com.ico"
+markdown: "## Overview\n\nSpellbrush is a generative AI studio making anime-style artwork, with a focus on art for video games.\n\n## Links\n\n- Website: <https://spellbrush.com/>\n\nListed under Anime & Comics, Games & Game Development, AI Art Generators.\n"
+updated_at: "2026-12-07 19:52"

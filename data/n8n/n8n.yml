@@ -1,0 +1,16 @@
+name: "n8n"
+description: "n8n is a source-available workflow automation platform with AI agent capabilities. It allows users to connect apps and build automated processes with a visual editor. Self-hosting is free, while cloud hosting is paid."
+source_url: "https://n8n.io/"
+featured: false
+category:
+  - "no-code-low-code"
+  - "workflow-automation"
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/n8n.io.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://n8n.io/>\r\n- Repository: <https://github.com/n8n-io/n8n>\r\n\r\nLicense: n8n fair-code license.\n"
+updated_at: "2026-12-07 19:52"

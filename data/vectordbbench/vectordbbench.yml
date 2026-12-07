@@ -1,0 +1,12 @@
+name: "VectorDBBench"
+description: "Open-source vector database benchmarking tool testing databases across production-critical scenarios including static collection, filtering, and streaming cases with modern embedding model datasets."
+source_url: "https://github.com/zilliztech/VectorDBBench"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nVDBBench is an open-source vector database benchmarking tool designed for comparing and evaluating vector databases. It's designed for users who require high-performance data storage and retrieval systems.\r\n\r\n## Database Support\r\n\r\nSupports testing of:\r\n- Milvus\r\n- Zilliz Cloud\r\n- Elasticsearch\r\n- Qdrant Cloud\r\n- Weaviate Cloud\r\n- PgVector\r\n\r\n## Key Features\r\n\r\n### Real-World Testing\r\n\r\nVDBBench is the only benchmark tool that tests vector databases across the complete spectrum of production-critical scenarios:\r\n- Static collection tests\r\n- Filtering scenarios\r\n- Streaming cases\r\n\r\n### Comparison Capabilities\r\n\r\nOffers the ability to select and compare results from multiple tests simultaneously, making it easy to understand relative performance across different vector databases.\r\n\r\n## Modern Datasets\r\n\r\nVDBBench uses vectors generated from state-of-the-art embedding models that power today's AI applications, moving beyond legacy datasets like SIFT and GloVe.\r\n\r\n## Benchmark Metrics\r\n\r\nVDBBench measures:\r\n- p99 serial search latency\r\n- Maximum concurrent QPS at 90% data capacity\r\n- Performance while insertion workload remains active\r\n\r\n## Availability\r\n\r\n- **GitHub**: https://github.com/zilliztech/VectorDBBench\r\n- **PyPI**: Can be installed via pip as vectordb-bench\r\n- **Leaderboard**: Public results viewable at the VDBBench Leaderboard\r\n\r\n## Use Cases\r\n\r\n- Evaluating vector databases for production deployments\r\n- Comparing performance across different solutions\r\n- Validating POC requirements match production capabilities\r\n- Performance regression testing\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

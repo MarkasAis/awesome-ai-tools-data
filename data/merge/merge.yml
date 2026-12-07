@@ -1,0 +1,14 @@
+name: "Merge"
+description: "Merge connects software products and AI agents to customer data and third-party apps through one integration layer, for B2B SaaS developers."
+source_url: "https://merge.dev/"
+featured: false
+category:
+  - "developer-tools"
+  - "api-docs"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/merge.dev.ico"
+markdown: "## Overview\n\nMerge connects software products and AI agents to customer data and third-party apps through one integration layer, for B2B SaaS developers.\n\n## Links\n\n- Website: <https://merge.dev/>\n\nListed under Developer Tools, API Design & Documentation, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

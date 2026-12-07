@@ -1,0 +1,14 @@
+name: "Clipto"
+description: "Clipto converts recordings, documents and images into a searchable AI memory, producing transcripts, summaries and visual briefs from messy audio and video."
+source_url: "https://clipto.com/"
+featured: false
+category:
+  - "transcription"
+  - "recorders-note-takers"
+  - "knowledge-management"
+tags:
+  - "local"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/clipto.com.ico"
+markdown: "## Overview\n\nClipto converts recordings, documents and images into a searchable AI memory, producing transcripts, summaries and visual briefs from messy audio and video.\n\n## Links\n\n- Website: <https://clipto.com/>\n\nListed under Transcription, Recorders & Note Takers, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

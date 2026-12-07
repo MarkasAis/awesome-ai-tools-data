@@ -1,0 +1,11 @@
+name: "DocketQA"
+description: "DocketQA tests critical user journeys end to end by looking at the screen like a person, to stop unreliable tests and spot regressions ahead of customers."
+source_url: "https://docketqa.com/"
+featured: false
+category:
+  - "testing-qa"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/docketqa.com.ico"
+markdown: "## Overview\n\nDocketQA tests critical user journeys end to end by looking at the screen like a person, to stop unreliable tests and spot regressions ahead of customers.\n\n## Links\n\n- Website: <https://docketqa.com/>\n\nListed under Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "Chinese Safety Evaluations"
+description: "AI safety evaluations for Chinese models, created by Concordia AI."
+source_url: "https://airtable.com/appkPf0Rw2P7KCY5i/shrpXozZcomLjmBf3/tblV6tS87aqOgrDJX/viwukUaSfInPLoQun"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/airtable.com.ico"
+markdown: "## Overview\r\n\r\nChinese Safety Evaluations are AI safety evaluations for Chinese models. Part of the LLM Evaluations and Benchmarks section.\r\n\r\n## Creator\r\n\r\nConcordia AI\r\n\r\n## Category\r\n\r\nLLM Evaluations and Benchmarks\r\n\r\n## Source\r\n\r\nAirtable\n"
+updated_at: "2026-12-07 19:52"

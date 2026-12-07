@@ -1,0 +1,13 @@
+name: "OpenAI Decisions API"
+description: "The Decisions API from OpenAI checks conditions, picks from fixed options, and scores text, images or JSON against a rubric."
+source_url: "https://developers.openai.com/api/docs/guides/decisions"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "llms"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/developers.openai.com.ico"
+markdown: "## Overview\n\nThe Decisions API from OpenAI checks conditions, picks from fixed options, and scores text, images or JSON against a rubric.\n\n## Links\n\n- Website: <https://developers.openai.com/api/docs/guides/decisions>\n\nListed under Model APIs & Hosting, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

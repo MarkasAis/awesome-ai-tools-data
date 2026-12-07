@@ -1,0 +1,14 @@
+name: "xFigura"
+description: "xFigura is a browser canvas for architecture teams that brings over 90 AI models for images, video and 3D together, from first concept to final render."
+source_url: "https://xfigura.ai/"
+featured: false
+category:
+  - "interior-architecture"
+  - "3d-generators"
+  - "design-assistants"
+tags:
+  - "enterprise"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/xfigura.ai.ico"
+markdown: "## Overview\n\nxFigura is a browser canvas for architecture teams that brings over 90 AI models for images, video and 3D together, from first concept to final render.\n\n## Links\n\n- Website: <https://xfigura.ai/>\n\nListed under Interior & Architecture, 3D Model Generators, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

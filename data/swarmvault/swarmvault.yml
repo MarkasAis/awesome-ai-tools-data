@@ -1,0 +1,14 @@
+name: "SwarmVault"
+description: "SwarmVault is a local-first knowledge base that turns raw sources into a markdown wiki and knowledge graph, and gives agents such as OpenCode, Codex and Claude Code lasting memory via an MCP server."
+source_url: "https://github.com/swarmclawai/swarmvault"
+featured: false
+category:
+  - "knowledge-management"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "local"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSwarmVault is a local-first knowledge base that turns raw sources into a markdown wiki and knowledge graph, and gives agents such as OpenCode, Codex and Claude Code lasting memory via an MCP server.\n\n## Links\n\n- Repository: <https://github.com/swarmclawai/swarmvault>\n\nLicense: MIT.\n\nListed under Knowledge Bases, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

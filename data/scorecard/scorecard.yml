@@ -1,0 +1,13 @@
+name: "Scorecard"
+description: "Scorecard is a testing and evaluation platform where teams simulate, measure and monitor LLM apps and agents so releases behave predictably and improve over time."
+source_url: "https://scorecard.io/"
+featured: false
+category:
+  - "llmops-observability"
+  - "testing-qa"
+  - "agent-builders"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/scorecard.io.ico"
+markdown: "## Overview\n\nScorecard is a testing and evaluation platform where teams simulate, measure and monitor LLM apps and agents so releases behave predictably and improve over time.\n\n## Links\n\n- Website: <https://scorecard.io/>\n\nListed under LLM Ops & Evaluation, Testing & QA, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

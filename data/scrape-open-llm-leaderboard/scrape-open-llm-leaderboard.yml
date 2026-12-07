@@ -1,0 +1,12 @@
+name: "Scrape Open LLM Leaderboard"
+description: "A GitHub repository containing a scraper for the Open LLM Leaderboard that extracts data directly from the Hugging Face space, allowing export to CSV, HTML, and JSON formats. This tool speeds up data collection compared to using the leaderboard's result datasets."
+source_url: "https://github.com/Weyaxi/scrape-open-llm-leaderboard"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Scrape Open LLM Leaderboard\r\n\r\n## Overview\r\n\r\nScrape Open LLM Leaderboard is a GitHub repository that provides a scraper for extracting data directly from the Open LLM Leaderboard on Hugging Face. The scraper bypasses the need to use the leaderboard's result datasets, significantly speeding up the data extraction process.\r\n\r\n## Features\r\n\r\n- Scrapes data from the Open LLM Leaderboard space\r\n- Exports extracted data to CSV, HTML, and JSON formats\r\n- Faster than using the leaderboard's provided datasets\r\n- Open source and freely available\r\n\r\n## Use Cases\r\n\r\n- Researchers and developers who need to collect leaderboard data for analysis\r\n- Building custom dashboards or offline leaderboards\r\n- Automating data collection for LLM benchmarking studies\r\n\r\n## Pricing\r\n\r\nFree and open source.\r\n\r\n## Licensing\r\n\r\nPlease refer to the repository's license file for details.\n"
+updated_at: "2026-12-07 19:52"

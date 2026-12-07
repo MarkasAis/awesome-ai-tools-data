@@ -1,0 +1,12 @@
+name: "Milvus CDC"
+description: "Milvus CDC (Change Data Capture) is a component of the Milvus ecosystem that enables data synchronization between Milvus and other systems. It is useful for maintaining up-to-date vector data pipelines and supporting real-time vector search applications."
+source_url: "https://github.com/zilliztech/milvus-cdc"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Milvus CDC\r\n\r\n[Milvus CDC](https://github.com/zilliztech/milvus-cdc) is an open-source change data capture tool designed specifically for Milvus, a vector database. It enables capturing changes from upstream Milvus collections and synchronizing them to downstream Milvus instances. This facilitates data reliability, reduces the risk of data loss, and supports disaster recovery scenarios.\r\n\r\n## Features\r\n- **Change Data Capture for Milvus:** Captures changes (such as inserts, updates, deletes) from source Milvus collections.\r\n- **Synchronization:** Sinks captured changes to target (downstream) Milvus clusters, supporting active-standby architectures for disaster recovery.\r\n- **Data Reliability:** Helps reduce the probability of data loss by keeping downstream collections up-to-date.\r\n- **HTTP Server:** Provides an HTTP interface for creating and managing CDC tasks, controlling execution, and maintaining meta-information.\r\n- **Core Library (corelib):** Handles the execution of synchronization tasks, including:\r\n  - **Reader:** Reads metadata and data changes from etcd and message queues (mq) in the source Milvus cluster.\r\n  - **Writer:** Converts message queue data into Milvus API parameters and sends them to the target Milvus.\r\n- **Task Workflow:**\r\n  1. User creates CDC task via HTTP interface.\r\n  2. System fetches collection meta-information from source Milvus (via etcd).\r\n  3. Subscribes to message queue (mq) for data changes.\r\n  4. Processes and forwards changes to the target cluster.\r\n- **Open Source:** Licensed under Apache-2.0. \r\n\r\n## Category\r\n- Data Integration & Migration\r\n\r\n## Tags\r\n- milvus\r\n- data-synchronization\r\n- real-time\r\n- vector-databases\r\n\r\n## Pricing\r\nMilvus CDC is open source and free to use under the Apache-2.0 license.\r\n\r\n## Source\r\n[GitHub Repository](https://github.com/zilliztech/milvus-cdc)\n"
+updated_at: "2026-12-07 19:52"

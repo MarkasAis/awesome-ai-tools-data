@@ -1,0 +1,13 @@
+name: "SalesPatriot"
+description: "SalesPatriot applies AI to the back office of defense contractors and supply chains, helping them find, manage and win government contracts."
+source_url: "https://salespatriot.com/"
+featured: false
+category:
+  - "sales-assistants"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/salespatriot.com.ico"
+markdown: "## Overview\n\nSalesPatriot applies AI to the back office of defense contractors and supply chains, helping them find, manage and win government contracts.\n\n## Links\n\n- Website: <https://salespatriot.com/>\n\nListed under Sales Assistants, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

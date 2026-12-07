@@ -1,0 +1,11 @@
+name: "Phi-2"
+description: "Microsoft's efficient Transformer-based LLM with 2.7 billion parameters, trained on 1.4 trillion tokens of synthetic data from GPT-3.5-turbo. Despite its size, competes with models up to 25 times larger."
+source_url: "https://huggingface.co/microsoft/phi-2"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nPhi-2 is a Transformer-based language model developed by Microsoft with 2.7 billion parameters. It demonstrates that smaller, efficiently trained models can achieve performance comparable to much larger models.\r\n\r\n## Architecture\r\n\r\n- **Parameters**: 2.7 billion\r\n- **Architecture**: Transformer\r\n- **Training Data**: 1.4 trillion tokens of synthetic data\r\n- **Data Source**: Generated from GPT-3.5-turbo\r\n\r\n## Performance\r\n\r\nDespite its compact size, Phi-2 competes with models up to 25 times larger, demonstrating the power of high-quality training data and efficient architecture design.\r\n\r\n## Key Features\r\n\r\n- **Efficiency**: Runs on modest hardware due to small parameter count\r\n- **Synthetic Data Training**: Trained on high-quality synthetic data\r\n- **Strong Performance**: Punches above its weight class\r\n- **Local Deployment**: Suitable for edge and local inference\r\n\r\n## Use Cases\r\n\r\n- Resource-constrained environments\r\n- Edge deployment\r\n- Local inference on consumer hardware\r\n- Development and prototyping\r\n- Applications requiring fast inference\r\n\r\n## Training Approach\r\n\r\nPhi-2's training approach emphasizes data quality over quantity, using synthetic data generated from GPT-3.5-turbo to create a high-signal training corpus.\r\n\r\n## Licensing\r\n\r\nAvailable under Microsoft's research license.\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

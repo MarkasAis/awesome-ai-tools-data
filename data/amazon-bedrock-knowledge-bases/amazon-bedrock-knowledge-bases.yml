@@ -1,0 +1,11 @@
+name: "Amazon Bedrock Knowledge Bases"
+description: "Amazon Bedrock Knowledge Bases is a managed service that automates the RAG workflow: it ingests structured and unstructured data, converts it to embeddings and stores them in vector databases, grounding AI answers in enterprise data."
+source_url: "https://aws.amazon.com/bedrock/knowledge-bases"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Overview\r\n\r\nAmazon Bedrock Knowledge Bases is a fully managed capability within Amazon Bedrock that simplifies building retrieval-augmented generation (RAG) applications. It automates the end-to-end workflow from data ingestion to embedding storage and retrieval, allowing developers to ground generative AI model responses with their own enterprise data.\r\n\r\n## Data Sources\r\n\r\n### Unstructured Data\r\n- Amazon Simple Storage Service (Amazon S3)\r\n- Confluence\r\n- Salesforce\r\n- SharePoint\r\n- Web Crawler (preview)\r\n- Programmatic document ingestion for streaming data or unsupported sources\r\n\r\n### Structured Data\r\n- Data warehouses\r\n- Data lakes\r\n- Transactional data stores\r\n\r\n## How It Works\r\n\r\n1. **Data Ingestion**: Automatically fetches content from configured data sources.\r\n2. **Text Processing**: Converts ingested content into blocks of text.\r\n3. **Embedding Generation**: Turns text blocks into vector embeddings.\r\n4. **Vector Storage**: Stores embeddings in a chosen vector database.\r\n\r\n## Supported Vector Stores\r\n\r\n- Amazon Aurora\r\n- Amazon OpenSearch Serverless\r\n- Amazon Neptune Analytics\r\n- MongoDB\r\n- Pinecone\r\n- Redis Enterprise Cloud\r\n\r\n## Hybrid Search Option\r\n\r\n- Amazon Kendra hybrid search index for managed retrieval.\r\n\r\n## Structured Data Querying\r\n\r\n- Uses Natural Language to SQL to convert user queries into SQL commands.\r\n- Executes commands against structured data stores to retrieve results.\r\n- No need to move data from its original source.\r\n- Particularly useful for transactional details stored in data warehouses and data lakes.\r\n\r\n## Pricing\r\n\r\nPay-as-you-go pricing based on usage. Refer to the [Amazon Bedrock pricing page](https://aws.amazon.com/bedrock/pricing/) for details.\n"
+updated_at: "2026-12-07 19:52"

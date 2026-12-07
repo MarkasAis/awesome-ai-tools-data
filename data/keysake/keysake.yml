@@ -1,0 +1,13 @@
+name: "Keysake"
+description: "Keysake is a Mac typing tool for Chinese speakers who study English: while you write in Chinese it shows English expressions, lets you save them with a double tap, and supports later review."
+source_url: "https://keysake.ai/"
+featured: false
+category:
+  - "language-learning"
+  - "translation"
+tags:
+  - "desktop-app"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/keysake.ai.ico"
+markdown: "## Overview\n\nKeysake is a Mac typing tool for Chinese speakers who study English: while you write in Chinese it shows English expressions, lets you save them with a double tap, and supports later review.\n\n## Links\n\n- Website: <https://keysake.ai/>\n\nListed under Language Learning, Translation.\n"
+updated_at: "2026-12-07 19:52"

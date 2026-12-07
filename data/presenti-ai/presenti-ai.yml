@@ -1,0 +1,11 @@
+name: "Presenti AI"
+description: "Presenti builds a presentation from a document, a topic or plain text: you shape the outline, pick a design and edit the slides online."
+source_url: "https://presenti.ai/"
+featured: false
+category:
+  - "presentations"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/presenti.ai.ico"
+markdown: "## Overview\n\nPresenti builds a presentation from a document, a topic or plain text: you shape the outline, pick a design and edit the slides online.\n\n## Links\n\n- Website: <https://presenti.ai/>\n\nListed under Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

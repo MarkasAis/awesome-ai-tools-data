@@ -1,0 +1,13 @@
+name: "模力方舟"
+description: "模力方舟, also known as Gitee AI, brings together AI models and offers a single place to try, run inference, train and deploy them with ample compute."
+source_url: "https://moark.com/"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "ml-platforms"
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/moark.com.ico"
+markdown: "## Overview\n\n模力方舟, also known as Gitee AI, brings together AI models and offers a single place to try, run inference, train and deploy them with ample compute.\n\n## Links\n\n- Website: <https://moark.com/>\n\nListed under Model APIs & Hosting, ML Platforms & Training, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

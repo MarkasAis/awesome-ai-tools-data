@@ -1,0 +1,14 @@
+name: "Corrector App"
+description: "Corrector is a cloud proofreader that fixes grammar, spelling and punctuation across several languages and also checks text for AI authorship."
+source_url: "https://corrector.app/"
+featured: false
+category:
+  - "grammar-checkers"
+  - "writing-assistants"
+  - "ai-detectors"
+tags:
+  - "multilingual"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/corrector.app.ico"
+markdown: "## Overview\n\nCorrector is a cloud proofreader that fixes grammar, spelling and punctuation across several languages and also checks text for AI authorship.\n\n## Links\n\n- Website: <https://corrector.app/>\n\nListed under Grammar & Spelling Checkers, Writing Assistants, AI Content Detectors.\n"
+updated_at: "2026-12-07 19:52"

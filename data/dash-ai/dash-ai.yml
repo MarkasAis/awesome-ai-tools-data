@@ -1,0 +1,12 @@
+name: "Dash AI"
+description: "Dash AI links to Gmail, Notion, Calendar and similar work apps, then carries out chores you describe in everyday sentences."
+source_url: "https://usedash.ai/"
+featured: false
+category:
+  - "productivity-tools"
+  - "personal-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/usedash.ai.ico"
+markdown: "## Overview\n\nDash AI links to Gmail, Notion, Calendar and similar work apps, then carries out chores you describe in everyday sentences.\n\n## Links\n\n- Website: <https://usedash.ai/>\n\nListed under Productivity Tools, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

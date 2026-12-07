@@ -1,0 +1,12 @@
+name: "Story AI"
+description: "An interactive storytelling platform where users build personalized stories in many genres, steering the plot and developing characters as they go."
+source_url: "https://storyai.cc/"
+featured: false
+category:
+  - "creative-writing"
+  - "characters-companions"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/storyai.cc.ico"
+markdown: "## Overview\n\nAn interactive storytelling platform where users build personalized stories in many genres, steering the plot and developing characters as they go.\n\n## Links\n\n- Website: <https://storyai.cc/>\n\nListed under Story & Book Writing, Characters & Companions.\n"
+updated_at: "2026-12-07 19:52"

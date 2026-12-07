@@ -1,0 +1,12 @@
+name: "Bloomfilter"
+description: "x402-powered domain registration API for AI agents. Register ICANN domains and manage DNS, paying with USDC on Base."
+source_url: "https://bloomfilter.xyz/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/bloomfilter.xyz.ico"
+markdown: "## Overview\r\n\r\nBloomfilter is an x402-powered domain registration API for AI agents. It enables registration of ICANN domains and DNS management with payment via USDC on Base.\r\n\r\n## Features\r\n\r\n- x402-powered domain registration API\r\n- Register ICANN domains\r\n- Manage DNS\r\n- Pay with USDC on Base\r\n\r\n## Pricing\r\n\r\n- Pay-per-use via x402 USDC\r\n\r\n## Deployment\r\n\r\nCloud-hosted at bloomfilter.xyz\r\n\r\n## Integrations\r\n\r\n- x402 payment protocol\r\n- Base mainnet USDC\n"
+updated_at: "2026-12-07 19:52"

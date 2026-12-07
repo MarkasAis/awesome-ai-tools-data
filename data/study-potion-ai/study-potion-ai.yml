@@ -1,0 +1,13 @@
+name: "Study Potion AI"
+description: "Study Potion AI creates personalized flashcards, notes and quizzes from your own material, helping students prepare for exams in less time."
+source_url: "https://studypotion.ai/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+  - "note-taking"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/studypotion.ai.ico"
+markdown: "## Overview\n\nStudy Potion AI creates personalized flashcards, notes and quizzes from your own material, helping students prepare for exams in less time.\n\n## Links\n\n- Website: <https://studypotion.ai/>\n\nListed under Quizzes & Flashcards, Learning Assistants, Notes.\n"
+updated_at: "2026-12-07 19:52"

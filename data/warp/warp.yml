@@ -1,0 +1,14 @@
+name: "Warp"
+description: "Warp started as an AI-enhanced terminal with command suggestions and shared workflows, and now offers infrastructure for running coding agents as automated software pipelines."
+source_url: "https://warp.dev/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "cli"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/warp.dev.ico"
+markdown: "## Overview\n\nWarp started as an AI-enhanced terminal with command suggestions and shared workflows, and now offers infrastructure for running coding agents as automated software pipelines.\n\n## Links\n\n- Website: <https://warp.dev/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "FlashBoards"
+description: "FlashBoards is a curated set of tested cinematic video workflows running on top AI models, claiming studio-grade output at far lower cost."
+source_url: "https://yaroflasher.com/"
+featured: false
+category:
+  - "video-generators"
+  - "video-editors"
+  - "image-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/yaroflasher.com.ico"
+markdown: "## Overview\n\nFlashBoards is a curated set of tested cinematic video workflows running on top AI models, claiming studio-grade output at far lower cost.\n\n## Links\n\n- Website: <https://yaroflasher.com/>\n\nListed under AI Video Generators, AI Video Editors, Image to Video.\n"
+updated_at: "2026-12-07 19:52"

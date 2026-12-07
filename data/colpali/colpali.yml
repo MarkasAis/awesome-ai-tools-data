@@ -1,0 +1,12 @@
+name: "ColPali"
+description: "Vision Language Model trained to produce high-quality multi-vector embeddings from document page images for efficient retrieval, eliminating need for OCR pipelines with ColBERT-style late interaction."
+source_url: "https://github.com/illuin-tech/colpali"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nColPali is a Vision Language Model trained to produce high-quality multi-vector embeddings from images of document pages for efficient document retrieval.\r\n\r\n## Key Features\r\n\r\n### Architecture\r\n\r\nColPali uses PaliGemma-3B to encode images by:\r\n- Splitting images into patches fed to a vision transformer (SigLIP-So400m)\r\n- Patch embeddings linearly projected as \"soft\" tokens to a language model (Gemma 2B)\r\n- Creating contextualized patch embeddings projected to lower dimension (D=128)\r\n\r\n### Main Advantage\r\n\r\nColPali removes the need for potentially complex and brittle layout recognition and OCR pipelines with a single model that can take into account both the textual and visual content (layout, charts, etc.) of a document.\r\n\r\n### Retrieval Method\r\n\r\nColPali runs a ColBERT-style \"late interaction\" operation to efficiently match query tokens to document patches, computing a score by searching for the document patch with the most similar representation for each query term.\r\n\r\n## Performance\r\n\r\nCombined with a late interaction matching mechanism, ColPali largely outperforms modern document retrieval pipelines while being drastically simpler, faster and end-to-end trainable.\r\n\r\n## Benchmark\r\n\r\nThe Visual Document Retrieval Benchmark (ViDoRe) was introduced to assess retrievers on their capacity to retrieve visually rich information in docs, with tasks spanning various topics, modalities (figures, tables, text), and languages.\r\n\r\n## Use Cases\r\n\r\n- Visual document search\r\n- PDF retrieval without OCR\r\n- Multimodal RAG systems\r\n- Document understanding pipelines\r\n- Enterprise document search\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

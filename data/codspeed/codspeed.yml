@@ -1,0 +1,13 @@
+name: "CodSpeed"
+description: "Automate performance tracking in CI pipelines. Catch performance regressions before deployment with precise and consistent metrics. Free forever for Open Source projects."
+source_url: "https://codspeed.io/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/codspeed.io.ico"
+markdown: "## Overview\r\n\r\nCodSpeed automates performance tracking in CI pipelines to catch performance regressions before deployment.\r\n\r\n## Features\r\n\r\n- Performance tracking in CI pipelines\r\n- Precise and consistent metrics\r\n- Performance regression detection\r\n- Free forever for Open Source projects\r\n- CI/CD integration\r\n\r\n## Pricing\r\n\r\nFree forever for Open Source projects.\n"
+updated_at: "2026-12-07 19:52"

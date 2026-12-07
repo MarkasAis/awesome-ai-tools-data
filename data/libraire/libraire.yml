@@ -1,0 +1,12 @@
+name: "Libraire"
+description: "Libraire is a digital reading companion that condenses books with AI, adding podcasts, audiobooks and insights drawn from videos, so you can absorb a book's main points with less reading."
+source_url: "https://libraire.ai/"
+featured: false
+category:
+  - "summarizers"
+  - "learning-assistants"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/libraire.ai.ico"
+markdown: "## Overview\n\nLibraire is a digital reading companion that condenses books with AI, adding podcasts, audiobooks and insights drawn from videos, so you can absorb a book's main points with less reading.\n\n## Links\n\n- Website: <https://libraire.ai/>\n\nListed under Summarizers, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

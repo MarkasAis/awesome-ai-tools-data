@@ -1,0 +1,14 @@
+name: "Due Diligence Agents"
+description: "An application that runs 13 AI agents over a data room across nine domains, such as legal, finance and cyber, cross-referencing findings and citing source pages for M&A due diligence."
+source_url: "https://github.com/zoharbabin/due-diligence-agents"
+featured: false
+category:
+  - "legal"
+  - "business-strategy"
+tags:
+  - "open-source"
+  - "local"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAn application that runs 13 AI agents over a data room across nine domains, such as legal, finance and cyber, cross-referencing findings and citing source pages for M&A due diligence.\n\n## Links\n\n- Repository: <https://github.com/zoharbabin/due-diligence-agents>\n\nLicense: Apache-2.0.\n\nListed under Legal & Contracts, Business Ideas & Strategy.\n"
+updated_at: "2026-12-07 19:52"

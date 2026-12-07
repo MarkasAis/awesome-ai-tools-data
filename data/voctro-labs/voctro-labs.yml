@@ -1,0 +1,12 @@
+name: "Voctro Labs"
+description: "Voctro Labs is a creative voice technology company working on speech synthesis and synthetic voices."
+source_url: "https://www.voctrolabs.com/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-cloning"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/voctrolabs.com.ico"
+markdown: "## Overview\n\nVoctro Labs is a creative voice technology company working on speech synthesis and synthetic voices.\n\n## Links\n\n- Website: <https://www.voctrolabs.com/>\n\nListed under Text to Speech, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

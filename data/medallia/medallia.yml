@@ -1,0 +1,15 @@
+name: "Medallia"
+description: "Medallia is enterprise software for customer and employee experience that gathers signals from all channels and converts them into ranked actions, including AI text analysis."
+source_url: "https://medallia.com/"
+featured: false
+category:
+  - "forms-surveys"
+  - "data-analysis"
+  - "customer-support"
+tags:
+  - "enterprise"
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/medallia.com.ico"
+markdown: "## Overview\n\nMedallia is enterprise software for customer and employee experience that gathers signals from all channels and converts them into ranked actions, including AI text analysis.\n\n## Links\n\n- Website: <https://medallia.com/>\n\nListed under Forms & Surveys, Data Analysis & BI, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

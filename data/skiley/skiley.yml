@@ -1,0 +1,11 @@
+name: "Skiley"
+description: "A tool for Spotify listeners to organize playlists, check listening stats and discover new music, with AI-assisted recommendations."
+source_url: "https://skiley.net/"
+featured: false
+category:
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/skiley.net.ico"
+markdown: "## Overview\n\nA tool for Spotify listeners to organize playlists, check listening stats and discover new music, with AI-assisted recommendations.\n\n## Links\n\n- Website: <https://skiley.net/>\n\nListed under Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

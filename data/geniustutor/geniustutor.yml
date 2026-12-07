@@ -1,0 +1,13 @@
+name: "GeniusTutor"
+description: "A free AI tutor and homework solver that walks students through problems step by step across school subjects."
+source_url: "https://geniustutor.ai/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/geniustutor.ai.ico"
+markdown: "## Overview\n\nA free AI tutor and homework solver that walks students through problems step by step across school subjects.\n\n## Links\n\n- Website: <https://geniustutor.ai/>\n\nListed under Homework Help, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

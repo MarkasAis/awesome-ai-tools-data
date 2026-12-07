@@ -1,0 +1,14 @@
+name: "VibeVoice"
+description: "VibeVoice is Microsoft's open source family of voice AI models for speech tasks."
+source_url: "https://github.com/microsoft/VibeVoice"
+featured: false
+category:
+  - "text-to-speech"
+  - "speech-to-text"
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nVibeVoice is Microsoft's open source family of voice AI models for speech tasks.\n\n## Links\n\n- Repository: <https://github.com/microsoft/VibeVoice>\n\nLicense: MIT.\n\nListed under Text to Speech, Speech to Text, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

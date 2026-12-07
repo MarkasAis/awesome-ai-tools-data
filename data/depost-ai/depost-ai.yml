@@ -1,0 +1,12 @@
+name: "Depost AI"
+description: "Depost is a LinkedIn agent that scores each post against your usual results, plans the month's content and drafts in your own voice."
+source_url: "https://depost.ai/"
+featured: false
+category:
+  - "linkedin-tools"
+  - "social-media"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/depost.ai.ico"
+markdown: "## Overview\n\nDepost is a LinkedIn agent that scores each post against your usual results, plans the month's content and drafts in your own voice.\n\n## Links\n\n- Website: <https://depost.ai/>\n\nListed under LinkedIn Tools, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

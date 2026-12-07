@@ -1,0 +1,14 @@
+name: "Floot"
+description: "Floot lets you build web and mobile apps from within Claude, ChatGPT or Cursor, and runs the server side, data storage, sign-in and hosting for you."
+source_url: "https://floot.com/"
+featured: false
+category:
+  - "app-builders"
+  - "no-code-low-code"
+  - "website-builders"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/floot.com.ico"
+markdown: "## Overview\n\nFloot lets you build web and mobile apps from within Claude, ChatGPT or Cursor, and runs the server side, data storage, sign-in and hosting for you.\n\n## Links\n\n- Website: <https://floot.com/>\n\nListed under AI App Builders, No-Code & Low-Code, AI Website Builders.\n"
+updated_at: "2026-12-07 19:52"

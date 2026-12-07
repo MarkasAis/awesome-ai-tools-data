@@ -1,0 +1,12 @@
+name: "Bluefish AI"
+description: "Bluefish AI specializes in brand safety and source attribution for AI search visibility. It features a source graph showing how Wikipedia, forums, and PDFs influence AI outputs, and offers AI ad campaigns. The platform is $5M funded."
+source_url: "https://bluefishai.com/"
+featured: false
+category:
+  - "ai-search-visibility"
+tags:
+  - "enterprise"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/bluefishai.com.ico"
+markdown: "## Overview\r\n\r\nBluefish AI is a dedicated GEO platform focused on brand safety and source attribution in AI-powered search engines.\r\n\r\n## Features\r\n\r\n- Source graph visualization showing how Wikipedia, forums, and PDFs influence AI model outputs\r\n- Brand safety monitoring\r\n- Source attribution tracking\r\n- AI ad campaigns\r\n\r\n## Pricing\r\n\r\nPaid platform with $5M in funding.\n"
+updated_at: "2026-12-07 19:52"

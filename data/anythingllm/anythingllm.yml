@@ -1,0 +1,13 @@
+name: "AnythingLLM"
+description: "AnythingLLM is an open-source, self-hosted AI application with built-in vector storage and retrieval, RAG and agent support, and Docker deployment. MIT licensed, suited to RAG prototypes and local deployments."
+source_url: "https://github.com/Mintplex-Labs/anything-llm"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nAnythingLLM is an open-source all-in-one AI app with vector database integration for embedding storage and retrieval.\r\n\r\n## Features\r\n\r\n- Built-in Retrieval-Augmented Generation (RAG)\r\n- Support for AI agents\r\n- No-code agent builder\r\n- MCP compatibility\r\n- Desktop and Docker deployment options\r\n\r\n## Pricing\r\n\r\nFree and open-source under the MIT license.\n"
+updated_at: "2026-12-07 19:52"

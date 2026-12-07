@@ -1,0 +1,13 @@
+name: "EzLayers"
+description: "EzLayers splits an image into editable layers, rebuilding hidden background areas, and exports transparent PNG stacks or layered PSD files for free."
+source_url: "https://ezlayers.com/"
+featured: false
+category:
+  - "photo-editors"
+  - "graphic-design"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/ezlayers.com.ico"
+markdown: "## Overview\n\nEzLayers splits an image into editable layers, rebuilding hidden background areas, and exports transparent PNG stacks or layered PSD files for free.\n\n## Links\n\n- Website: <https://ezlayers.com/>\n\nListed under AI Photo Editors, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

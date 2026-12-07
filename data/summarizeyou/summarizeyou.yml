@@ -1,0 +1,14 @@
+name: "SummarizeYou"
+description: "SummarizeYou condenses YouTube videos into time-stamped summaries and transcripts in multiple languages."
+source_url: "https://summarizeyou.com/"
+featured: false
+category:
+  - "summarizers"
+  - "transcription"
+  - "youtube-tools"
+tags:
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/summarizeyou.com.ico"
+markdown: "## Overview\n\nSummarizeYou condenses YouTube videos into time-stamped summaries and transcripts in multiple languages.\n\n## Links\n\n- Website: <https://summarizeyou.com/>\n\nListed under Summarizers, Transcription, YouTube Tools.\n"
+updated_at: "2026-12-07 19:52"

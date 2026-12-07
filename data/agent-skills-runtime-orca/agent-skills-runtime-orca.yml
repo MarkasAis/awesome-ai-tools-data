@@ -1,0 +1,13 @@
+name: "Agent Skills Runtime (ORCA)"
+description: "ORCA executes reusable agent skills through backend-independent capability contracts, with safety policies and a trace of every run."
+source_url: "https://github.com/gfernandf/agent-skills"
+featured: false
+category:
+  - "agent-builders"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nORCA executes reusable agent skills through backend-independent capability contracts, with safety policies and a trace of every run.\n\n## Links\n\n- Repository: <https://github.com/gfernandf/agent-skills>\n\nLicense: Apache-2.0.\n\nListed under Agent Builders & Frameworks, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

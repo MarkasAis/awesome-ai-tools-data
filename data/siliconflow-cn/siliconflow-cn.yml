@@ -1,0 +1,15 @@
+name: "硅基流动"
+description: "SiliconFlow offers APIs for many types of AI models, reserved capacity, an enterprise model-as-a-service platform, a model gateway and compute operations for building AI apps."
+source_url: "https://siliconflow.cn/"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "llm-gateways"
+  - "gpu-cloud"
+tags:
+  - "api"
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/siliconflow.cn.ico"
+markdown: "## Overview\n\nSiliconFlow offers APIs for many types of AI models, reserved capacity, an enterprise model-as-a-service platform, a model gateway and compute operations for building AI apps.\n\n## Links\n\n- Website: <https://siliconflow.cn/>\n\nListed under Model APIs & Hosting, LLM Gateways & Routers, GPU Cloud.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Ottogrid AI"
+description: "Ottogrid is a spreadsheet where each cell runs an AI agent, so teams can gather research, enrich lead lists and analyze data at scale."
+source_url: "https://ottogrid.ai/"
+featured: false
+category:
+  - "spreadsheets"
+  - "research-tools"
+  - "lead-generation"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/ottogrid.ai.ico"
+markdown: "## Overview\n\nOttogrid is a spreadsheet where each cell runs an AI agent, so teams can gather research, enrich lead lists and analyze data at scale.\n\n## Links\n\n- Website: <https://ottogrid.ai/>\n\nListed under Spreadsheets, Research Tools, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

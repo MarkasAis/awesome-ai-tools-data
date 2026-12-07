@@ -1,0 +1,11 @@
+name: "Candlestick"
+description: "Candlestick is an AI investing service that issues weekly stock picks and manages portfolios to match each user's preferences, using data analysis."
+source_url: "https://candlestick.ai/"
+featured: false
+category:
+  - "investing-trading"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/candlestick.ai.ico"
+markdown: "## Overview\n\nCandlestick is an AI investing service that issues weekly stock picks and manages portfolios to match each user's preferences, using data analysis.\n\n## Links\n\n- Website: <https://candlestick.ai/>\n\nListed under Investing & Trading.\n"
+updated_at: "2026-12-07 19:52"

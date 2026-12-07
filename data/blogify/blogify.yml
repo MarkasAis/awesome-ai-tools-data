@@ -1,0 +1,12 @@
+name: "Blogify"
+description: "Blogify converts video, audio and plain text into SEO-friendly blog posts and publishes them, automating routine blogging."
+source_url: "https://blogify.ai/"
+featured: false
+category:
+  - "blog-writing"
+  - "seo-writing"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/blogify.ai.ico"
+markdown: "## Overview\n\nBlogify converts video, audio and plain text into SEO-friendly blog posts and publishes them, automating routine blogging.\n\n## Links\n\n- Website: <https://blogify.ai/>\n\nListed under Blog Writing, SEO Writing.\n"
+updated_at: "2026-12-07 19:52"

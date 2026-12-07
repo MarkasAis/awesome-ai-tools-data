@@ -1,0 +1,13 @@
+name: "Humanizador de Texto IA"
+description: "A free Spanish-language tool that rewrites text produced by AI so it sounds more natural and human, improving grammar and structure."
+source_url: "https://humanizador.net/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "rewriting-paraphrasing"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/humanizador.net.ico"
+markdown: "## Overview\n\nA free Spanish-language tool that rewrites text produced by AI so it sounds more natural and human, improving grammar and structure.\n\n## Links\n\n- Website: <https://humanizador.net/>\n\nListed under AI Humanizers, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

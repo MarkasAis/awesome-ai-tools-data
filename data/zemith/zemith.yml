@@ -1,0 +1,14 @@
+name: "Zemith"
+description: "Zemith combines Grok, Gemini, Claude and GPT in one app for chat, deep research, image and video generation and agent tasks, available on the web, iOS and Android."
+source_url: "https://zemith.com/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "productivity-tools"
+  - "ai-search-engines"
+tags:
+  - "mobile-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/zemith.com.ico"
+markdown: "## Overview\n\nZemith combines Grok, Gemini, Claude and GPT in one app for chat, deep research, image and video generation and agent tasks, available on the web, iOS and Android.\n\n## Links\n\n- Website: <https://zemith.com/>\n\nListed under AI Chatbots, Productivity Tools, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

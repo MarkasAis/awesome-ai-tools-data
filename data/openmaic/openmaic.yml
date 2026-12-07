@@ -1,0 +1,14 @@
+name: "OpenMAIC"
+description: "OpenMAIC is an open-source interactive classroom that turns an uploaded PDF or topic into a multi-agent lesson with AI teachers, quizzes and discussions."
+source_url: "https://open.maic.chat/"
+featured: false
+category:
+  - "learning-assistants"
+  - "courses-tutorials"
+  - "quizzes-flashcards"
+tags:
+  - "open-source"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/open.maic.chat.ico"
+markdown: "## Overview\n\nOpenMAIC is an open-source interactive classroom that turns an uploaded PDF or topic into a multi-agent lesson with AI teachers, quizzes and discussions.\n\n## Links\n\n- Website: <https://open.maic.chat/>\n\nListed under Learning Assistants, Courses & Tutorials, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Cowork by slashman413"
+description: "Cowork queues work for several coding agents (Codex, Hermes, Gemini CLI and Claude Code) from a server you host, with goals and assignments tracked on a local web dashboard."
+source_url: "https://github.com/slashman413/cowork"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCowork queues work for several coding agents (Codex, Hermes, Gemini CLI and Claude Code) from a server you host, with goals and assignments tracked on a local web dashboard.\n\n## Links\n\n- Repository: <https://github.com/slashman413/cowork>\n\nLicense: MIT.\n\nListed under Agent Infrastructure, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

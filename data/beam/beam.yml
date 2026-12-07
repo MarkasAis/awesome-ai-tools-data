@@ -1,0 +1,13 @@
+name: "Beam"
+description: "Beam lets you work with apps that live on a second Mac by showing their windows on your current screen, with sharp rendering and live input, no cloud in between. Free to start."
+source_url: "https://beam.win/"
+featured: false
+category:
+  - "productivity-tools"
+tags:
+  - "desktop-app"
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/beam.win.ico"
+markdown: "## Overview\n\nBeam lets you work with apps that live on a second Mac by showing their windows on your current screen, with sharp rendering and live input, no cloud in between. Free to start.\n\n## Links\n\n- Website: <https://beam.win/>\n\nListed under Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

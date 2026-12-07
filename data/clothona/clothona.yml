@@ -1,0 +1,14 @@
+name: "Clothona"
+description: "Clothona is a free AI try-on tool you install on Android or iOS, where you upload a selfie and virtually wear thousands of outfits."
+source_url: "https://clothona.ai/"
+featured: false
+category:
+  - "fashion-try-on"
+  - "photo-editors"
+tags:
+  - "mobile-app"
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/clothona.ai.ico"
+markdown: "## Overview\n\nClothona is a free AI try-on tool you install on Android or iOS, where you upload a selfie and virtually wear thousands of outfits.\n\n## Links\n\n- Website: <https://clothona.ai/>\n\nListed under Fashion & Virtual Try-On, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

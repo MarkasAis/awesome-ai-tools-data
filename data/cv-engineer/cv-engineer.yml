@@ -1,0 +1,15 @@
+name: "CV Engineer"
+description: "CV Engineer is an AI resume builder created by an ex-executive recruiter, with apps for iPhone, Android and Mac, a free starting tier and advice aimed at winning interviews."
+source_url: "https://www.cvengineer.com/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+tags:
+  - "mobile-app"
+  - "desktop-app"
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/cvengineer.com.ico"
+markdown: "## Overview\n\nCV Engineer is an AI resume builder created by an ex-executive recruiter, with apps for iPhone, Android and Mac, a free starting tier and advice aimed at winning interviews.\n\n## Links\n\n- Website: <https://www.cvengineer.com/>\n\nListed under Resumes & Cover Letters, Job Search.\n"
+updated_at: "2026-12-07 19:52"

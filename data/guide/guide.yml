@@ -1,0 +1,11 @@
+name: "Guide"
+description: "Guide is an AI travel planner that drafts an itinerary in seconds, lets friends collaborate and allows every detail to be customized."
+source_url: "https://guide.com/"
+featured: false
+category:
+  - "travel-planning"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/guide.com.ico"
+markdown: "## Overview\n\nGuide is an AI travel planner that drafts an itinerary in seconds, lets friends collaborate and allows every detail to be customized.\n\n## Links\n\n- Website: <https://guide.com/>\n\nListed under Travel Planning.\n"
+updated_at: "2026-12-07 19:52"

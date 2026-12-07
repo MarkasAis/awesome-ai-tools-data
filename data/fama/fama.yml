@@ -1,0 +1,12 @@
+name: "Fama"
+description: "Fama screens job candidates and employees by searching thousands of public online sources and social sites for misconduct, using policy-based filters for compliance."
+source_url: "https://fama.io/"
+featured: false
+category:
+  - "recruiting-hr"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/fama.io.ico"
+markdown: "## Overview\n\nFama screens job candidates and employees by searching thousands of public online sources and social sites for misconduct, using policy-based filters for compliance.\n\n## Links\n\n- Website: <https://fama.io/>\n\nListed under Recruiting & HR.\n"
+updated_at: "2026-12-07 19:52"

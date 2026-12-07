@@ -1,0 +1,12 @@
+name: "Gling AI"
+description: "Gling is video editing software for YouTubers that automatically trims background noise, filler words, dead air and flubbed takes."
+source_url: "https://gling.ai/"
+featured: false
+category:
+  - "video-editors"
+  - "youtube-tools"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/gling.ai.ico"
+markdown: "## Overview\n\nGling is video editing software for YouTubers that automatically trims background noise, filler words, dead air and flubbed takes.\n\n## Links\n\n- Website: <https://gling.ai/>\n\nListed under AI Video Editors, YouTube Tools.\n"
+updated_at: "2026-12-07 19:52"

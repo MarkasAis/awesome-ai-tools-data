@@ -1,0 +1,13 @@
+name: "sofagent"
+description: "Open-source harness for governing AI coding agents:"
+source_url: "https://github.com/KongFangXun/sofagent"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nsofagent is an open-source harness for governing AI coding agents.\r\n\r\n## Features\r\n\r\n- Ontology-driven workflows\r\n- 28 commit-time audit rules over git diffs\r\n- Secrets detection\r\n- Out-of-scope edits detection\r\n- Blind modifications detection\r\n- Prompt injection detection\r\n- HMAC-signed tamper-evident audit history\r\n- MCP tools for governance aggregation\r\n\r\n## Deployment\r\n\r\nSelf-hosted\r\n\r\n## License\r\n\r\nMIT\n"
+updated_at: "2026-12-07 19:52"

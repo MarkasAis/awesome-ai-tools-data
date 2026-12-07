@@ -1,0 +1,13 @@
+name: "AI灵感PPT"
+description: "This tool creates slide decks from a single sentence or a document, with automatic layout and picture matching, and can be used free."
+source_url: "https://lgppt.cn/"
+featured: false
+category:
+  - "presentations"
+  - "document-assistants"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/lgppt.cn.ico"
+markdown: "## Overview\n\nThis tool creates slide decks from a single sentence or a document, with automatic layout and picture matching, and can be used free.\n\n## Links\n\n- Website: <https://lgppt.cn/>\n\nListed under Presentation Makers, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Spline"
+description: "Spline is a browser-based 3D design tool for modeling, animating and texturing, with AI generation and export for interactive web pages."
+source_url: "https://spline.design/"
+featured: false
+category:
+  - "3d-generators"
+  - "ui-ux-design"
+  - "graphic-design"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/spline.design.ico"
+markdown: "## Overview\n\nSpline is a browser-based 3D design tool for modeling, animating and texturing, with AI generation and export for interactive web pages.\n\n## Links\n\n- Website: <https://spline.design/>\n\nListed under 3D Model Generators, UI & UX Design, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

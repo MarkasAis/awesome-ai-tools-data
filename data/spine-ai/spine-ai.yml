@@ -1,0 +1,14 @@
+name: "Spine AI"
+description: "Spine AI makes two products: Canvas, a cloud workspace where several agents work together, and Medley, which coordinates agents on your own machine."
+source_url: "https://getspine.ai/"
+featured: false
+category:
+  - "productivity-tools"
+  - "research-tools"
+  - "agent-builders"
+tags:
+  - "local"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/getspine.ai.ico"
+markdown: "## Overview\n\nSpine AI makes two products: Canvas, a cloud workspace where several agents work together, and Medley, which coordinates agents on your own machine.\n\n## Links\n\n- Website: <https://getspine.ai/>\n\nListed under Productivity Tools, Research Tools, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

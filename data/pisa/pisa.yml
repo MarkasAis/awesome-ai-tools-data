@@ -1,0 +1,12 @@
+name: "PISA"
+description: "PISA is an inverted index library for semantic search, supporting sparse and dense vectors with advanced compression techniques. It offers multi-threaded querying and learned indexes, primarily oriented towards research applications in information retrieval."
+source_url: "https://github.com/pisa-engine/pisa"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nPISA is a research-oriented inverted index library designed for efficient semantic search using sparse and dense vectors.\r\n\r\n## Features\r\n\r\n- Support for sparse/dense vectors\r\n- Advanced compression techniques\r\n- Multi-threaded query processing\r\n- Learned indexes\r\n\r\n## Pricing\r\n\r\nOpen-source under Apache 2.0 license.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "TexttoSpeech.im"
+description: "TexttoSpeech.im is a free online tool that reads text aloud in natural-sounding voices and lets you download the audio."
+source_url: "https://texttospeech.im/"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/texttospeech.im.ico"
+markdown: "## Overview\n\nTexttoSpeech.im is a free online tool that reads text aloud in natural-sounding voices and lets you download the audio.\n\n## Links\n\n- Website: <https://texttospeech.im/>\n\nListed under Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

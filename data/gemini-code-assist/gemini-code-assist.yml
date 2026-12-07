@@ -1,0 +1,13 @@
+name: "Gemini Code Assist"
+description: "Google's AI coding assistant for developers on Google Cloud. The linked page announces the deprecation of its consumer-account edition."
+source_url: "https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/developers.google.com.ico"
+markdown: "## Overview\n\nGoogle's AI coding assistant for developers on Google Cloud. The linked page announces the deprecation of its consumer-account edition.\n\n## Links\n\n- Website: <https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

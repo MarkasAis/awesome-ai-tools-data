@@ -1,0 +1,13 @@
+name: "Learn Agentic Patterns"
+description: "Free course material on design patterns for AI agents, with runnable code, system diagrams and games about design choices, written for developers and with extra modules for product managers."
+source_url: "https://learnagenticpatterns.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "agent-builders"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/learnagenticpatterns.com.ico"
+markdown: "## Overview\n\nFree course material on design patterns for AI agents, with runnable code, system diagrams and games about design choices, written for developers and with extra modules for product managers.\n\n## Links\n\n- Website: <https://learnagenticpatterns.com/>\n\nListed under Courses & Tutorials, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

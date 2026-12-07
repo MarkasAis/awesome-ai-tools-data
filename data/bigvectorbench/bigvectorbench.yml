@@ -1,0 +1,12 @@
+name: "BigVectorBench"
+description: "BigVectorBench tests vector databases on multimodal workloads, including heterogeneous embeddings, compound queries and GPU setups. Docker-based evaluation helps pick a database for cross-modal retrieval."
+source_url: "https://github.com/BenchCouncil/BigVectorBench"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nBigVectorBench is an innovative benchmark suite crafted to thoroughly evaluate the performance of vector databases, born out of the realization that existing benchmarks fall short in assessing the critical capabilities of vector databases, particularly in handling heterogeneous data embeddings and executing compound queries.\r\n\r\n## Key Features\r\n\r\n- **Heterogeneous Data Embedding**: Evaluates the embedding performance of varied data types (text, images, audio) into a cohesive vector format\r\n- **Compound Queries**: Tests processing multimodal or single-modal queries with precise constraints\r\n- **Multi-modal Workloads**: Simulates text-to-image retrieval and other cross-modal search scenarios\r\n- **GPU-Accelerated Testing**: Evaluates GPU-accelerated databases like Milvus with IVFFlat-GPU\r\n- **Docker-based Deployment**: Includes Docker-based deployment for testing various vector databases\r\n\r\n## Use Cases\r\n\r\nBigVectorBench is designed to stress-test databases on heterogeneous data and hybrid queries, replacing traditional unimodal vector searches with more realistic compound queries used in production applications.\r\n\r\n## Availability\r\n\r\nThe source code and user manual are available on GitHub, with documentation for custom datasets and comprehensive testing scenarios for real-world applications.\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

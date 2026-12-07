@@ -1,0 +1,12 @@
+name: "BloomTech"
+description: "BloomTech is an online bootcamp for careers in data science, AI and software engineering that refunds tuition under a guarantee. Students aim for tech jobs."
+source_url: "https://bloomtech.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "coaching"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/bloomtech.com.ico"
+markdown: "## Overview\n\nBloomTech is an online bootcamp for careers in data science, AI and software engineering that refunds tuition under a guarantee. Students aim for tech jobs.\n\n## Links\n\n- Website: <https://bloomtech.com/>\n\nListed under Courses & Tutorials, Coaching.\n"
+updated_at: "2026-12-07 19:52"

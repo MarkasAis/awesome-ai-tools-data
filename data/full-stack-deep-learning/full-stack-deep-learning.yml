@@ -1,0 +1,12 @@
+name: "Full Stack Deep Learning"
+description: "Full Stack Deep Learning offers courses, a community and news for engineers who build products on AI and deploy deep learning systems."
+source_url: "https://fullstackdeeplearning.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/fullstackdeeplearning.com.ico"
+markdown: "## Overview\n\nFull Stack Deep Learning offers courses, a community and news for engineers who build products on AI and deploy deep learning systems.\n\n## Links\n\n- Website: <https://fullstackdeeplearning.com/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

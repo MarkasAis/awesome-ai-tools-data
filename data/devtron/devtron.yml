@@ -1,0 +1,12 @@
+name: "Devtron"
+description: "Devtron manages Kubernetes with AI, combining app delivery, infrastructure and cost control in one place with intelligent pipelines for DevOps teams."
+source_url: "https://devtron.ai/"
+featured: false
+category:
+  - "devops-cloud"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/devtron.ai.ico"
+markdown: "## Overview\n\nDevtron manages Kubernetes with AI, combining app delivery, infrastructure and cost control in one place with intelligent pipelines for DevOps teams.\n\n## Links\n\n- Website: <https://devtron.ai/>\n\nListed under DevOps & Cloud, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Maritime"
+description: "Managed hosting for AI agents, each deployed on an isolated computer of its own with models, messaging channels and security taken care of. Heavier jobs can use virtual machines, desktops or Android phones."
+source_url: "https://maritime.sh/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "agent-builders"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/maritime.sh.ico"
+markdown: "## Overview\n\nManaged hosting for AI agents, each deployed on an isolated computer of its own with models, messaging channels and security taken care of. Heavier jobs can use virtual machines, desktops or Android phones.\n\n## Links\n\n- Website: <https://maritime.sh/>\n\nListed under Agent Infrastructure, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

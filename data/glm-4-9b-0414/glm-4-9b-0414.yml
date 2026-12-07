@@ -1,0 +1,11 @@
+name: "GLM-4-9B-0414"
+description: "Lightweight 9 billion parameter model in the GLM series inheriting technical characteristics from the larger GLM-4-32B. Excels in code generation, web design, SVG graphics, and search-based writing with function calling support, offering an optimal balance for edge deployment."
+source_url: "https://huggingface.co/THUDM/glm-4-9b"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nGLM-4-9B-0414 is a small-sized model in the GLM series with 9 billion parameters developed by THUDM. It inherits the technical characteristics of the larger GLM-4-32B series while offering a more lightweight deployment option ideal for resource-constrained edge scenarios.\r\n\r\n## Architecture\r\n\r\n- **Parameters**: 9 billion\r\n- **Context Length**: 33K tokens\r\n- **Subtype**: Chat\r\n- **Series**: GLM-4 (derived from GLM-4-32B architecture)\r\n\r\n## Capabilities\r\n\r\n- Code generation\r\n- Web design\r\n- SVG graphics generation\r\n- Search-based writing tasks\r\n- Function calling support, allowing invocation of external tools to extend capabilities\r\n- Strong benchmark performance for its size class\r\n\r\n## Efficiency\r\n\r\n- Inherits capabilities from the larger 32B model in a compact 9B package\r\n- Good balance between efficiency and effectiveness in resource-constrained scenarios\r\n- Optimized for edge deployment under limited computational resources\r\n\r\n## Limitations\r\n\r\n- Smaller context window (33K) compared to some competitors like Qwen3-8B (131K)\r\n- Higher pricing at $0.086/M tokens on SiliconFlow\r\n\r\n## Pricing\r\n\r\nAvailable on SiliconFlow at $0.086/M tokens for both input and output.\n"
+updated_at: "2026-12-07 19:52"

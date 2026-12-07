@@ -1,0 +1,14 @@
+name: "Scholaread"
+description: "Scholaread is an academic reader for PDFs with translation into several languages and tools for managing literature across devices."
+source_url: "https://scholaread.com/"
+featured: false
+category:
+  - "pdf-tools"
+  - "research-tools"
+  - "translation"
+tags:
+  - "multilingual"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/scholaread.com.ico"
+markdown: "## Overview\n\nScholaread is an academic reader for PDFs with translation into several languages and tools for managing literature across devices.\n\n## Links\n\n- Website: <https://scholaread.com/>\n\nListed under PDF Tools, Research Tools, Translation.\n"
+updated_at: "2026-12-07 19:52"

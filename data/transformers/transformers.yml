@@ -1,0 +1,13 @@
+name: "Transformers"
+description: "Transformers is Hugging Face's open-source library of pretrained models for natural language processing and other tasks, used to run and fine-tune models in code."
+source_url: "https://huggingface.co/transformers"
+featured: false
+category:
+  - "ml-platforms"
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nTransformers is Hugging Face's open-source library of pretrained models for natural language processing and other tasks, used to run and fine-tune models in code.\n\n## Links\n\n- Website: <https://huggingface.co/transformers>\n\nListed under ML Platforms & Training, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

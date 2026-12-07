@@ -1,0 +1,11 @@
+name: "voyage-multimodal-3"
+description: "Voyage AI's first all-in-one multimodal embedding model supporting interleaved text and content-rich images including screenshots, PDFs, slide decks, tables, and figures."
+source_url: "https://blog.voyageai.com/2024/11/12/voyage-multimodal-3"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/blog.voyageai.com.ico"
+markdown: "## Overview\r\n\r\nvoyage-multimodal-3 is Voyage AI's first multimodal embedding model that supports text and content-rich images such as screenshots of texts, figures, tables, PDFs, slide decks, and more.\r\n\r\n## Features\r\n\r\n- Supports interleaved text and images in a single embedding\r\n- Processes content-rich visual documents (PDFs, presentations, screenshots)\r\n- Handles tables, figures, and complex document layouts\r\n- Unified embedding space for text and visual content\r\n- Optimized for document retrieval and multimodal search\r\n\r\n## Use Cases\r\n\r\n- Document search across PDFs and presentations\r\n- Visual question answering over documents\r\n- Multimodal RAG applications\r\n- Content-rich screenshot retrieval\r\n- Technical documentation search\r\n\r\n## Pricing\r\n\r\nAPI-based pricing with flexible usage tiers\n"
+updated_at: "2026-12-07 19:52"

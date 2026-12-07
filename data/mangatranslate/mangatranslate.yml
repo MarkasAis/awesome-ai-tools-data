@@ -1,0 +1,14 @@
+name: "MangaTranslate"
+description: "MangaTranslate is a web and API service that reads the speech bubbles in manga and comic pages with OCR, translates them into many languages, retypesets the text and offers an editor for fixes."
+source_url: "https://www.mangatranslate.com/"
+featured: false
+category:
+  - "image-translators"
+  - "anime-comics"
+tags:
+  - "api"
+  - "multilingual"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/mangatranslate.com.ico"
+markdown: "## Overview\n\nMangaTranslate is a web and API service that reads the speech bubbles in manga and comic pages with OCR, translates them into many languages, retypesets the text and offers an editor for fixes.\n\n## Links\n\n- Website: <https://www.mangatranslate.com/>\n\nListed under Image Translators, Anime & Comics.\n"
+updated_at: "2026-12-07 19:52"

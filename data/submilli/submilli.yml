@@ -1,0 +1,13 @@
+name: "Submilli"
+description: "Submilli is a secure runtime for executing code written by agents, with explicit controls over which tools and resources that code can reach."
+source_url: "https://github.com/submilli/submilli-runtime"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "ai-security"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSubmilli is a secure runtime for executing code written by agents, with explicit controls over which tools and resources that code can reach.\n\n## Links\n\n- Repository: <https://github.com/submilli/submilli-runtime>\n\nLicense: Apache-2.0.\n\nListed under Agent Infrastructure, AI Security.\n"
+updated_at: "2026-12-07 19:52"

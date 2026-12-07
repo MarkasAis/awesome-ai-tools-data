@@ -1,0 +1,12 @@
+name: "FacePoke"
+description: "FacePoke is a free browser tool for changing the expression and features of a portrait photo with live AI-powered controls."
+source_url: "https://facepoke.net/"
+featured: false
+category:
+  - "photo-editors"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/facepoke.net.ico"
+markdown: "## Overview\n\nFacePoke is a free browser tool for changing the expression and features of a portrait photo with live AI-powered controls.\n\n## Links\n\n- Website: <https://facepoke.net/>\n\nListed under AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

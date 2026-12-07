@@ -1,0 +1,12 @@
+name: "LiveCodeBench"
+description: "Contamination-free holistic benchmark for evaluating LLM coding abilities that continuously collects problems from LeetCode, AtCoder, and CodeForces, covering code generation, execution, and test output prediction. Open-source project hosted on GitHub."
+source_url: "https://github.com/LiveCodeBench/LiveCodeBench"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nLiveCodeBench is an open-source, contamination-free holistic benchmark for evaluating large language model coding abilities.\r\n\r\n## Features\r\n\r\n- Continuously collects problems from LeetCode, AtCoder, and CodeForces\r\n- Covers code generation, execution, and test output prediction\r\n- Designed to be contamination-free\r\n- Holistic evaluation of LLM coding abilities\r\n\r\n## License\r\n\r\nOpen-source (GitHub repository)\r\n\r\n## Repository\r\n\r\nhttps://github.com/LiveCodeBench/LiveCodeBench\n"
+updated_at: "2026-12-07 19:52"

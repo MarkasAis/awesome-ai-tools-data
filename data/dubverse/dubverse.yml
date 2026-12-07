@@ -1,0 +1,15 @@
+name: "Dubverse"
+description: "Dubverse dubs videos into over 60 languages with human-sounding AI voices and also offers text-to-speech, automatic subtitles and an API."
+source_url: "https://dubverse.ai/"
+featured: false
+category:
+  - "video-translation-dubbing"
+  - "text-to-speech"
+  - "captions-subtitles"
+tags:
+  - "api"
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/dubverse.ai.ico"
+markdown: "## Overview\n\nDubverse dubs videos into over 60 languages with human-sounding AI voices and also offers text-to-speech, automatic subtitles and an API.\n\n## Links\n\n- Website: <https://dubverse.ai/>\n\nListed under Video Translation & Dubbing, Text to Speech, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

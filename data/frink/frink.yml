@@ -1,0 +1,14 @@
+name: "Frink"
+description: "Frink is an open source desktop app for running agents in parallel and building multi-step workflows set off by a schedule, a webhook or an event from services like Linear and Sentry."
+source_url: "https://github.com/benord-labs/frink"
+featured: false
+category:
+  - "workflow-automation"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFrink is an open source desktop app for running agents in parallel and building multi-step workflows set off by a schedule, a webhook or an event from services like Linear and Sentry.\n\n## Links\n\n- Repository: <https://github.com/benord-labs/frink>\n\nLicense: MIT.\n\nListed under Workflow Automation, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

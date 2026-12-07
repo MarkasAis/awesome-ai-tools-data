@@ -1,0 +1,13 @@
+name: "Forensic Cleaner by Two Tensors"
+description: "Cleans PNG, JPG and WEBP pictures you own of SynthID marks, hidden metadata and other traces that AI detectors pick up. A free account gets you started."
+source_url: "https://twotensors.ai/"
+featured: false
+category:
+  - "photo-editors"
+  - "ai-detectors"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/twotensors.ai.ico"
+markdown: "## Overview\n\nCleans PNG, JPG and WEBP pictures you own of SynthID marks, hidden metadata and other traces that AI detectors pick up. A free account gets you started.\n\n## Links\n\n- Website: <https://twotensors.ai/>\n\nListed under AI Photo Editors, AI Content Detectors.\n"
+updated_at: "2026-12-07 19:52"

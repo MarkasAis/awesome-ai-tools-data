@@ -1,0 +1,13 @@
+name: "Adaptive Agentic SDD"
+description: "Adaptive Agentic SDD guides Codex and Claude Code through spec-driven work on existing projects, with a light process for small edits, closer scrutiny when a change is risky and a person approving high-risk merges."
+source_url: "https://github.com/seok-jun/adaptive-agentic-sdd"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAdaptive Agentic SDD guides Codex and Claude Code through spec-driven work on existing projects, with a light process for small edits, closer scrutiny when a change is risky and a person approving high-risk merges.\n\n## Links\n\n- Repository: <https://github.com/seok-jun/adaptive-agentic-sdd>\n\nLicense: MIT.\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

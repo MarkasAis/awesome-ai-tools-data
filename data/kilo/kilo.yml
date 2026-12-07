@@ -1,0 +1,16 @@
+name: "Kilo"
+description: "Kilo is an open source coding agent usable from VS Code, JetBrains products, a terminal and the cloud, supporting over 500 models without markup, your own API keys, or local models."
+source_url: "https://kilo.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "cli"
+  - "plugin"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/kilo.ai.ico"
+markdown: "## Overview\n\nKilo is an open source coding agent usable from VS Code, JetBrains products, a terminal and the cloud, supporting over 500 models without markup, your own API keys, or local models.\n\n## Links\n\n- Website: <https://kilo.ai/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Algo.tv"
+description: "Algo is a studio focused on data visualization and video automation; its platform automatically turns data into videos in large volumes."
+source_url: "https://algo.tv/"
+featured: false
+category:
+  - "video-generators"
+  - "charts-infographics"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/algo.tv.ico"
+markdown: "## Overview\n\nAlgo is a studio focused on data visualization and video automation; its platform automatically turns data into videos in large volumes.\n\n## Links\n\n- Website: <https://algo.tv/>\n\nListed under AI Video Generators, Charts & Infographics.\n"
+updated_at: "2026-12-07 19:52"

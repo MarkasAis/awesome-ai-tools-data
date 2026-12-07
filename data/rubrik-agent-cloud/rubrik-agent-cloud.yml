@@ -1,0 +1,13 @@
+name: "Rubrik Agent Cloud"
+description: "Rubrik Agent Cloud watches AI agents, limits access at each tool call, applies policy as agents act and can reverse their errors. It took over Predibase."
+source_url: "https://www.rubrik.com/products/rubrik-agent-cloud"
+featured: false
+category:
+  - "ai-governance"
+  - "agent-infrastructure"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/rubrik.com.ico"
+markdown: "## Overview\n\nRubrik Agent Cloud watches AI agents, limits access at each tool call, applies policy as agents act and can reverse their errors. It took over Predibase.\n\n## Links\n\n- Website: <https://www.rubrik.com/products/rubrik-agent-cloud>\n\nListed under AI Governance & Safety, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

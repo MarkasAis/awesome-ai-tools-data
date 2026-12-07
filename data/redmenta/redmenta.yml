@@ -1,0 +1,14 @@
+name: "Redmenta"
+description: "Redmenta is an AI helper for teachers and schools to build lessons and tests, grade work and adapt material to students. You can start free."
+source_url: "https://redmenta.com/"
+featured: false
+category:
+  - "learning-assistants"
+  - "quizzes-flashcards"
+  - "content-generators"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/redmenta.com.ico"
+markdown: "## Overview\n\nRedmenta is an AI helper for teachers and schools to build lessons and tests, grade work and adapt material to students. You can start free.\n\n## Links\n\n- Website: <https://redmenta.com/>\n\nListed under Learning Assistants, Quizzes & Flashcards, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

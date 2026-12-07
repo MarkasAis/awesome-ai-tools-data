@@ -1,0 +1,14 @@
+name: "Wrizzle AI"
+description: "Wrizzle drafts new text or rewrites existing copy on demand. You can try it without logging in, and it offers free generations each day."
+source_url: "https://wrizzle.ai/"
+featured: false
+category:
+  - "writing-assistants"
+  - "content-generators"
+  - "rewriting-paraphrasing"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/wrizzle.ai.ico"
+markdown: "## Overview\n\nWrizzle drafts new text or rewrites existing copy on demand. You can try it without logging in, and it offers free generations each day.\n\n## Links\n\n- Website: <https://wrizzle.ai/>\n\nListed under Writing Assistants, Content Generators, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

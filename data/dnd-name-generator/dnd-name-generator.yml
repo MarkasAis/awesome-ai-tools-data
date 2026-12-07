@@ -1,0 +1,12 @@
+name: "DnD Name Generator"
+description: "This generator suggests character names for Dungeons & Dragons games, fitted to traits you choose."
+source_url: "https://dnd-name-generator.com/"
+featured: false
+category:
+  - "games-game-dev"
+  - "characters-companions"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/dnd-name-generator.com.ico"
+markdown: "## Overview\n\nThis generator suggests character names for Dungeons & Dragons games, fitted to traits you choose.\n\n## Links\n\n- Website: <https://dnd-name-generator.com/>\n\nListed under Games & Game Development, Characters & Companions.\n"
+updated_at: "2026-12-07 19:52"

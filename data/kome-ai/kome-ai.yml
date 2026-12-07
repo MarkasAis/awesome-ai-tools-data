@@ -1,0 +1,14 @@
+name: "Kome AI"
+description: "Kome is a browser extension that summarizes web content, saves bookmarks and helps with AI-assisted writing."
+source_url: "https://kome.ai/"
+featured: false
+category:
+  - "summarizers"
+  - "browser-assistants"
+  - "productivity-tools"
+tags:
+  - "browser-extension"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/kome.ai.ico"
+markdown: "## Overview\n\nKome is a browser extension that summarizes web content, saves bookmarks and helps with AI-assisted writing.\n\n## Links\n\n- Website: <https://kome.ai/>\n\nListed under Summarizers, Browser Assistants & Extensions, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

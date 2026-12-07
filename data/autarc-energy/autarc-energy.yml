@@ -1,0 +1,12 @@
+name: "autarc.energy"
+description: "autarc is a German AI software platform for installers of heat pumps and solar systems, covering planning, funding applications and project work."
+source_url: "https://autarc.energy/"
+featured: false
+category:
+  - "project-management"
+  - "workflow-automation"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/autarc.energy.ico"
+markdown: "## Overview\n\nautarc is a German AI software platform for installers of heat pumps and solar systems, covering planning, funding applications and project work.\n\n## Links\n\n- Website: <https://autarc.energy/>\n\nListed under Project Management, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

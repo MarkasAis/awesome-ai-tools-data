@@ -1,0 +1,13 @@
+name: "AKOOL"
+description: "Akool is a generative AI video platform for personalized marketing and advertising visuals, with avatars and video translation among its features."
+source_url: "https://akool.com/"
+featured: false
+category:
+  - "video-generators"
+  - "avatar-generators"
+  - "video-translation-dubbing"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/akool.com.ico"
+markdown: "## Overview\n\nAkool is a generative AI video platform for personalized marketing and advertising visuals, with avatars and video translation among its features.\n\n## Links\n\n- Website: <https://akool.com/>\n\nListed under AI Video Generators, Avatars & Headshots, Video Translation & Dubbing.\n"
+updated_at: "2026-12-07 19:52"

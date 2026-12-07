@@ -1,0 +1,11 @@
+name: "Runlayer"
+description: "AI control plane that routes MCP and LLM calls through one gateway and discovers agent, MCP, and skill activity across endpoints and clients. Proprietary commercial product."
+source_url: "https://www.runlayer.com/"
+featured: false
+category:
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/runlayer.com.ico"
+markdown: "## Overview\r\n\r\nRunlayer is an AI control plane that routes MCP and LLM calls through one gateway and discovers agent, MCP, and skill activity across endpoints and clients.\r\n\r\n## Features\r\n\r\n- Routes MCP and LLM calls through one gateway\r\n- Discovers agent, MCP, and skill activity across endpoints and clients\r\n- AI control plane\r\n\r\n## Pricing Model\r\n\r\nCommercial pricing.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://www.runlayer.com\n"
+updated_at: "2026-12-07 19:52"

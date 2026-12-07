@@ -1,0 +1,13 @@
+name: "Go1"
+description: "Go1 gives companies one subscription to employee training content from over 250 providers, delivered inside their HR systems with AI-supported learning."
+source_url: "https://go1.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags:
+  - "enterprise"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/go1.com.ico"
+markdown: "## Overview\n\nGo1 gives companies one subscription to employee training content from over 250 providers, delivered inside their HR systems with AI-supported learning.\n\n## Links\n\n- Website: <https://go1.com/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

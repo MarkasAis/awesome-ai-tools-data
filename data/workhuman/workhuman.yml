@@ -1,0 +1,13 @@
+name: "Workhuman"
+description: "Workhuman is employee recognition software that lets colleagues celebrate each other and manage rewards, aiming to lower turnover and raise satisfaction."
+source_url: "https://workhuman.com/"
+featured: false
+category:
+  - "team-collaboration"
+  - "recruiting-hr"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/workhuman.com.ico"
+markdown: "## Overview\n\nWorkhuman is employee recognition software that lets colleagues celebrate each other and manage rewards, aiming to lower turnover and raise satisfaction.\n\n## Links\n\n- Website: <https://workhuman.com/>\n\nListed under Team Collaboration, Recruiting & HR.\n"
+updated_at: "2026-12-07 19:52"

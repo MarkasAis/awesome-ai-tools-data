@@ -1,0 +1,13 @@
+name: "VectorShift"
+description: "VectorShift is an AI system for private market investors that gathers deal knowledge and answers questions with each statement traced to a specific document and page."
+source_url: "https://vectorshift.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "agent-builders"
+  - "investing-trading"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/vectorshift.ai.ico"
+markdown: "## Overview\n\nVectorShift is an AI system for private market investors that gathers deal knowledge and answers questions with each statement traced to a specific document and page.\n\n## Links\n\n- Website: <https://vectorshift.ai/>\n\nListed under Knowledge Bases, Agent Builders & Frameworks, Investing & Trading.\n"
+updated_at: "2026-12-07 19:52"

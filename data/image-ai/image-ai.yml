@@ -1,0 +1,14 @@
+name: "Image AI"
+description: "ImgAI creates pictures from text, edits uploaded photos, and animates images through video templates. A free start is available."
+source_url: "https://imgai.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "photo-editors"
+  - "image-to-video"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/imgai.ai.ico"
+markdown: "## Overview\n\nImgAI creates pictures from text, edits uploaded photos, and animates images through video templates. A free start is available.\n\n## Links\n\n- Website: <https://imgai.ai/>\n\nListed under AI Image Generators, AI Photo Editors, Image to Video.\n"
+updated_at: "2026-12-07 19:52"

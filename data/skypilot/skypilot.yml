@@ -1,0 +1,11 @@
+name: "SkyPilot"
+description: "SkyPilot orchestrates cloud GPU clusters across AWS, GCP and Azure for embedding generation and batch workloads, with auto-scaling and spot instance optimization for enterprise RAG preprocessing."
+source_url: "https://skypilot.ai/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/skypilot.ai.ico"
+markdown: "## Overview\r\n\r\nSkyPilot is an open-source framework designed for running AI workloads, batch inference, and distributed training on any cloud infrastructure. It provides automated resource provisioning across multiple cloud regions and providers, enabling access to hundreds of GPUs simultaneously.\r\n\r\n## Key Capabilities\r\n\r\n- Multi-cloud GPU orchestration across AWS, GCP, Azure, and other providers\r\n- Automatic cross-region scheduling based on GPU availability and pricing\r\n- Spot/preemptible instance support with checkpoint-and-resume capabilities\r\n- Distributed embedding pipeline coordination for large-scale inference\r\n- Resource optimization through regional price arbitrage\r\n\r\n## Use Cases\r\n\r\n- Large-scale embedding generation: Documented deployment using 406 L4 GPUs achieved 364,400 tokens/sec throughput, reducing 20-hour processing jobs to 2.3 hours\r\n- Batch inference workloads that tolerate interruption, benefiting from spot pricing (~61% cost reduction)\r\n- Cross-cloud workload distribution to avoid GPU capacity constraints\r\n\r\n## Pricing\r\n\r\nFree and open-source software. Users pay only for underlying cloud infrastructure. Spot instances can reduce compute costs by up to 61% compared to on-demand pricing.\n"
+updated_at: "2026-12-07 19:52"

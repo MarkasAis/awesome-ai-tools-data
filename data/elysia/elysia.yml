@@ -1,0 +1,11 @@
+name: "Elysia"
+description: "Elysia is an open-source, decision-tree-based agentic system built on top of Weaviate that orchestrates tools and vector-search workflows, demonstrating how to build complex AI agents that leverage a vector database as a core component."
+source_url: "https://elysia.weaviate.io/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/elysia.weaviate.io.ico"
+markdown: "# Elysia\r\n\r\n**Website:** https://elysia.weaviate.io/  \r\n**Category:** LLM Tools  \r\n**Brand:** Weaviate\r\n\r\n## Description\r\nElysia is an open-source, decision-tree-based agentic system built on top of Weaviate. It orchestrates tools and vector-search workflows to demonstrate how to build complex AI agents that use a vector database as a core component.\r\n\r\n## Features\r\n- Open-source agentic system\r\n- Built on top of the Weaviate vector database\r\n- Decision-tree-based orchestration of agent behavior\r\n- Tool orchestration for complex workflows\r\n- Vector-search-based workflows for retrieval and reasoning\r\n- Designed as a reference/blueprint for building complex AI agents with a vector database at the core\r\n\r\n## Tags\r\n- RAG\r\n- Tools\r\n- Vector Search\r\n\r\n## Pricing\r\nPricing information is not provided in the available content.\n"
+updated_at: "2026-12-07 19:52"

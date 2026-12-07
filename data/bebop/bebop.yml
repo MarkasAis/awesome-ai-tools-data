@@ -1,0 +1,12 @@
+name: "Bebop"
+description: "Bebop helps sales teams build pipeline by using AI to discover leads, supplying playbooks for closing them and sending ready-to-sell leads into the CRM."
+source_url: "https://bebop.ai/"
+featured: false
+category:
+  - "lead-generation"
+  - "sales-assistants"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/bebop.ai.ico"
+markdown: "## Overview\n\nBebop helps sales teams build pipeline by using AI to discover leads, supplying playbooks for closing them and sending ready-to-sell leads into the CRM.\n\n## Links\n\n- Website: <https://bebop.ai/>\n\nListed under Lead Generation, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Laminar"
+description: "Laminar is an open-source tool for tracking, evaluating and debugging AI agents, showing where they fail and helping you fix the cause."
+source_url: "https://laminar.sh/"
+featured: false
+category:
+  - "llmops-observability"
+  - "monitoring-logs"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/laminar.sh.ico"
+markdown: "## Overview\n\nLaminar is an open-source tool for tracking, evaluating and debugging AI agents, showing where they fail and helping you fix the cause.\n\n## Links\n\n- Website: <https://laminar.sh/>\n\nListed under LLM Ops & Evaluation, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "讯飞绘镜"
+description: "iFlytek Huijing takes an idea and produces a script and storyboard images, then turns those still frames into moving video."
+source_url: "https://typemovie.art/"
+featured: false
+category:
+  - "text-to-video"
+  - "video-generators"
+  - "script-writing"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/typemovie.art.ico"
+markdown: "## Overview\n\niFlytek Huijing takes an idea and produces a script and storyboard images, then turns those still frames into moving video.\n\n## Links\n\n- Website: <https://typemovie.art/>\n\nListed under Text to Video, AI Video Generators, Script Writing.\n"
+updated_at: "2026-12-07 19:52"

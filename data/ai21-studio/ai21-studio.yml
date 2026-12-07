@@ -1,0 +1,13 @@
+name: "AI21 Studio"
+description: "AI21 builds language models, and its embedded researchers fine-tune specialized ones for each client's task."
+source_url: "https://ai21.com/"
+featured: false
+category:
+  - "llms"
+  - "model-apis-hosting"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ai21.com.ico"
+markdown: "## Overview\n\nAI21 builds language models, and its embedded researchers fine-tune specialized ones for each client's task.\n\n## Links\n\n- Website: <https://ai21.com/>\n\nListed under Large Language Models, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

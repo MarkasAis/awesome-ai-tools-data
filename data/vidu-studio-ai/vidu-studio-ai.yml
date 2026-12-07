@@ -1,0 +1,13 @@
+name: "Vidu Studio AI"
+description: "Vidu makes videos from text prompts, images and reference clips, with quick workflows for social posts, ads and storytelling."
+source_url: "https://vidu.com/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+  - "image-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/vidu.com.ico"
+markdown: "## Overview\n\nVidu makes videos from text prompts, images and reference clips, with quick workflows for social posts, ads and storytelling.\n\n## Links\n\n- Website: <https://vidu.com/>\n\nListed under AI Video Generators, Text to Video, Image to Video.\n"
+updated_at: "2026-12-07 19:52"

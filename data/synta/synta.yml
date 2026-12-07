@@ -1,0 +1,14 @@
+name: "Synta"
+description: "Synta lets you build, edit and self-heal n8n automations in plain English through its MCP, so no JSON copying is needed."
+source_url: "https://synta.io/"
+featured: false
+category:
+  - "workflow-automation"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+  - "plugin"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/synta.io.ico"
+markdown: "## Overview\n\nSynta lets you build, edit and self-heal n8n automations in plain English through its MCP, so no JSON copying is needed.\n\n## Links\n\n- Website: <https://synta.io/>\n\nListed under Workflow Automation, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

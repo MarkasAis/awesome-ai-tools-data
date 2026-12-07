@@ -1,0 +1,13 @@
+name: "ClassPoint"
+description: "ClassPoint adds student engagement tools such as quizzes to PowerPoint, helping teachers and trainers keep learners involved in class."
+source_url: "https://classpoint.io/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "presentations"
+tags:
+  - "plugin"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/classpoint.io.ico"
+markdown: "## Overview\n\nClassPoint adds student engagement tools such as quizzes to PowerPoint, helping teachers and trainers keep learners involved in class.\n\n## Links\n\n- Website: <https://classpoint.io/>\n\nListed under Quizzes & Flashcards, Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

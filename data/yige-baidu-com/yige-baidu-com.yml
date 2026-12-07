@@ -1,0 +1,13 @@
+name: "文心一格"
+description: "Yige is the text-to-image service from Baidu that paints artwork in assorted styles based on brief written prompts."
+source_url: "https://yige.baidu.com/"
+featured: false
+category:
+  - "text-to-image"
+  - "art-generators"
+  - "image-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/yige.baidu.com.ico"
+markdown: "## Overview\n\nYige is the text-to-image service from Baidu that paints artwork in assorted styles based on brief written prompts.\n\n## Links\n\n- Website: <https://yige.baidu.com/>\n\nListed under Text to Image, AI Art Generators, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

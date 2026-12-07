@@ -1,0 +1,15 @@
+name: "Codealong"
+description: "Codealong is a free macOS and Linux desktop app that gathers your running sessions from Cursor, Antigravity, OpenCode, Codex and Claude Code into a single window, grouped by repo, worktree and pull request."
+source_url: "https://github.com/codealong/codealong"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCodealong is a free macOS and Linux desktop app that gathers your running sessions from Cursor, Antigravity, OpenCode, Codex and Claude Code into a single window, grouped by repo, worktree and pull request.\n\n## Links\n\n- Repository: <https://github.com/codealong/codealong>\n\nLicense: Apache-2.0.\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

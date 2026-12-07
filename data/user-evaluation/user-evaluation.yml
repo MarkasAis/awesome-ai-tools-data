@@ -1,0 +1,14 @@
+name: "User Evaluation"
+description: "User Evaluation has an AI moderator interview screened customers, then writes a study report where each claim links to its video clip as evidence."
+source_url: "https://userevaluation.com/"
+featured: false
+category:
+  - "research-tools"
+  - "transcription"
+  - "data-analysis"
+tags:
+  - "free-trial"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/userevaluation.com.ico"
+markdown: "## Overview\n\nUser Evaluation has an AI moderator interview screened customers, then writes a study report where each claim links to its video clip as evidence.\n\n## Links\n\n- Website: <https://userevaluation.com/>\n\nListed under Research Tools, Transcription, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

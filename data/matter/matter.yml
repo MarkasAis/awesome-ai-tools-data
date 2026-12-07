@@ -1,0 +1,13 @@
+name: "Matter"
+description: "Matter is a reading app that gathers newsletters, feeds, articles and read-later saves in one clean place, with listening and note tools."
+source_url: "https://getmatter.com/"
+featured: false
+category:
+  - "note-taking"
+  - "newsletters"
+  - "text-to-speech"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/getmatter.com.ico"
+markdown: "## Overview\n\nMatter is a reading app that gathers newsletters, feeds, articles and read-later saves in one clean place, with listening and note tools.\n\n## Links\n\n- Website: <https://getmatter.com/>\n\nListed under Notes, Newsletter Tools, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "MiroMind"
+description: "MiroMind is a general-purpose solver built on open-source models, handling in-depth data analysis, searching the web and writing code."
+source_url: "https://miromind.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "llms"
+tags:
+  - "open-source"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/miromind.ai.ico"
+markdown: "## Overview\n\nMiroMind is a general-purpose solver built on open-source models, handling in-depth data analysis, searching the web and writing code.\n\n## Links\n\n- Website: <https://miromind.ai/>\n\nListed under Research Tools, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Oogwai"
+description: "Oogwai is a read-only, auditable marketing suite. It tests if chat assistants name your brand, proposes YouTube topics, and shows which paid campaigns pay back."
+source_url: "https://oogw.ai/"
+featured: false
+category:
+  - "marketing-analytics"
+  - "ai-search-visibility"
+  - "youtube-tools"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/oogw.ai.ico"
+markdown: "## Overview\n\nOogwai is a read-only, auditable marketing suite. It tests if chat assistants name your brand, proposes YouTube topics, and shows which paid campaigns pay back.\n\n## Links\n\n- Website: <https://oogw.ai/>\n\nListed under Marketing Analytics, AI Search Visibility (GEO), YouTube Tools.\n"
+updated_at: "2026-12-07 19:52"

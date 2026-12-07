@@ -1,0 +1,14 @@
+name: "MAO"
+description: "MAO is a desktop canvas for building a coding team: Grok, Gemini, Codex and Claude Code run as terminal nodes under your own logins and pass tasks to one another."
+source_url: "https://trymao.dev/"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags:
+  - "desktop-app"
+  - "free-trial"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/trymao.dev.ico"
+markdown: "## Overview\n\nMAO is a desktop canvas for building a coding team: Grok, Gemini, Codex and Claude Code run as terminal nodes under your own logins and pass tasks to one another.\n\n## Links\n\n- Website: <https://trymao.dev/>\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

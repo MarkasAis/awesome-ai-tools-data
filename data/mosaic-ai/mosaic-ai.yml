@@ -1,0 +1,12 @@
+name: "Mosaic AI"
+description: "Mosaic is a product lab applying AI to build general video agents. Its first product is Motion, and it also studies how machines understand video and create."
+source_url: "https://mosaic.so/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "video-editors"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/mosaic.so.ico"
+markdown: "## Overview\n\nMosaic is a product lab applying AI to build general video agents. Its first product is Motion, and it also studies how machines understand video and create.\n\n## Links\n\n- Website: <https://mosaic.so/>\n\nListed under Autonomous Agents, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

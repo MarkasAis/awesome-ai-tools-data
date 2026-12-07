@@ -1,0 +1,13 @@
+name: "Blueprint"
+description: "Blueprint is a browser app that creates a hardware project plan from a single prompt, producing component lists, wiring schematics, build instructions and 3D renders."
+source_url: "https://blueprint.io/"
+featured: false
+category:
+  - "diagrams-flowcharts"
+  - "ai-devices-robots"
+  - "design-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/blueprint.io.ico"
+markdown: "## Overview\n\nBlueprint is a browser app that creates a hardware project plan from a single prompt, producing component lists, wiring schematics, build instructions and 3D renders.\n\n## Links\n\n- Website: <https://blueprint.io/>\n\nListed under Diagrams & Flowcharts, AI Devices & Robots, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

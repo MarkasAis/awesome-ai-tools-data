@@ -1,0 +1,14 @@
+name: "Krikey AI"
+description: "Krikey AI creates 3D animation from text or video, giving you custom avatars with expressions and movement suited to videos or games. A free version exists."
+source_url: "https://krikey.ai/"
+featured: false
+category:
+  - "animation"
+  - "text-to-video"
+  - "lip-sync"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/krikey.ai.ico"
+markdown: "## Overview\n\nKrikey AI creates 3D animation from text or video, giving you custom avatars with expressions and movement suited to videos or games. A free version exists.\n\n## Links\n\n- Website: <https://krikey.ai/>\n\nListed under Animation & Cartoons, Text to Video, Lip Sync.\n"
+updated_at: "2026-12-07 19:52"

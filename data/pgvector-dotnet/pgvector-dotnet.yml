@@ -1,0 +1,12 @@
+name: "pgvector-dotnet"
+description: "pgvector-dotnet is the official .NET client (C# and F#) for pgvector, supporting vector insert and query with HNSW and IVF indexes, and working with Npgsql, Dapper and Entity Framework."
+source_url: "https://github.com/pgvector/pgvector-dotnet"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\npgvector-dotnet is the official .NET client library for pgvector PostgreSQL vectors.\r\n\r\n## SDK Features\r\n\r\n- Async operations\r\n- HNSW/IVF index support\r\n- Multiple distance metrics\r\n- Integration: Npgsql, Dapper, Entity Framework\r\n- Vector storage and similarity search\r\n\r\n## Use Cases\r\n\r\n- .NET app integration for semantic search\r\n- RAG pipelines\r\n- Enterprise AI workflows\r\n\r\n## Comparisons\r\n\r\n- Official .NET SDK vs. community clients or raw Postgres SQL\r\n\r\n## Pricing\r\n\r\nFree open-source (MIT).\n"
+updated_at: "2026-12-07 19:52"

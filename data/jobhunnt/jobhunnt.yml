@@ -1,0 +1,13 @@
+name: "JobHunnt"
+description: "JobHunnt helps job seekers apply with a tailored resume, cover letter and likely interview questions for each posting, plus a dashboard to track applications."
+source_url: "https://jobhunnt.com/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+  - "interview-prep"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/jobhunnt.com.ico"
+markdown: "## Overview\n\nJobHunnt helps job seekers apply with a tailored resume, cover letter and likely interview questions for each posting, plus a dashboard to track applications.\n\n## Links\n\n- Website: <https://jobhunnt.com/>\n\nListed under Job Search, Resumes & Cover Letters, Interview Prep.\n"
+updated_at: "2026-12-07 19:52"

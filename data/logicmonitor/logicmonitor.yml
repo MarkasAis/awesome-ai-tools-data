@@ -1,0 +1,13 @@
+name: "LogicMonitor"
+description: "LogicMonitor is an AI-first observability platform that monitors hybrid IT infrastructure for enterprises and automates operations."
+source_url: "https://logicmonitor.com/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "devops-cloud"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/logicmonitor.com.ico"
+markdown: "## Overview\n\nLogicMonitor is an AI-first observability platform that monitors hybrid IT infrastructure for enterprises and automates operations.\n\n## Links\n\n- Website: <https://logicmonitor.com/>\n\nListed under Monitoring & Logs, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

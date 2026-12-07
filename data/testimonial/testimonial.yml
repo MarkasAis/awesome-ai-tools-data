@@ -1,0 +1,12 @@
+name: "Testimonial"
+description: "Testimonial helps businesses gather video and text praise from customers, track NPS and brand mentions, and show the results on their own websites."
+source_url: "https://testimonial.to/"
+featured: false
+category:
+  - "review-management"
+  - "marketing-content"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/testimonial.to.ico"
+markdown: "## Overview\n\nTestimonial helps businesses gather video and text praise from customers, track NPS and brand mentions, and show the results on their own websites.\n\n## Links\n\n- Website: <https://testimonial.to/>\n\nListed under Review Management, Marketing Content & Plans.\n"
+updated_at: "2026-12-07 19:52"

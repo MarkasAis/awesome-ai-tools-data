@@ -1,0 +1,12 @@
+name: "Aithor"
+description: "Aithor is an AI essay writer that helps with finding sources, organizing an argument and editing, and claims its writing avoids detection."
+source_url: "https://aithor.com/"
+featured: false
+category:
+  - "academic-writing"
+  - "writing-assistants"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/aithor.com.ico"
+markdown: "## Overview\n\nAithor is an AI essay writer that helps with finding sources, organizing an argument and editing, and claims its writing avoids detection.\n\n## Links\n\n- Website: <https://aithor.com/>\n\nListed under Essay & Academic Writing, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Muse"
+description: "Muse is Meta's personal AI agent: set it a goal or an errand, whether finances, health or shopping, and it carries the task through."
+source_url: "https://muse.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "autonomous-agents"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/muse.ai.ico"
+markdown: "## Overview\n\nMuse is Meta's personal AI agent: set it a goal or an errand, whether finances, health or shopping, and it carries the task through.\n\n## Links\n\n- Website: <https://muse.ai/>\n\nListed under Personal Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

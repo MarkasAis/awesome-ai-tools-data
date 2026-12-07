@@ -1,0 +1,14 @@
+name: "AutoJob"
+description: "AutoJob is a desktop app that searches 25+ job sites, scores each posting against your CV, drafts a tailored cover letter and submits the application for you."
+source_url: "https://github.com/feritzcan2/AutoJob"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAutoJob is a desktop app that searches 25+ job sites, scores each posting against your CV, drafts a tailored cover letter and submits the application for you.\n\n## Links\n\n- Repository: <https://github.com/feritzcan2/AutoJob>\n\nListed under Job Search, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

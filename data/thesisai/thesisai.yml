@@ -1,0 +1,12 @@
+name: "ThesisAI"
+description: "ThesisAI writes a referenced review of the literature from the papers you supply, links each statement to a checkable source, and exports for Word, LaTeX or Overleaf users."
+source_url: "https://thesisai.io/"
+featured: false
+category:
+  - "academic-writing"
+  - "research-tools"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/thesisai.io.ico"
+markdown: "## Overview\n\nThesisAI writes a referenced review of the literature from the papers you supply, links each statement to a checkable source, and exports for Word, LaTeX or Overleaf users.\n\n## Links\n\n- Website: <https://thesisai.io/>\n\nListed under Essay & Academic Writing, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

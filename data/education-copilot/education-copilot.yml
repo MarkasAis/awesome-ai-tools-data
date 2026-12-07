@@ -1,0 +1,13 @@
+name: "Education Copilot"
+description: "Education Copilot helps teachers generate lesson plans, PowerPoint slides and other classroom materials, cutting the time spent on unit planning."
+source_url: "https://educationcopilot.com/"
+featured: false
+category:
+  - "learning-assistants"
+  - "content-generators"
+  - "presentations"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/educationcopilot.com.ico"
+markdown: "## Overview\n\nEducation Copilot helps teachers generate lesson plans, PowerPoint slides and other classroom materials, cutting the time spent on unit planning.\n\n## Links\n\n- Website: <https://educationcopilot.com/>\n\nListed under Learning Assistants, Content Generators, Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

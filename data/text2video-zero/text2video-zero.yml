@@ -1,0 +1,13 @@
+name: "Text2Video-Zero"
+description: "Text2Video-Zero is a Hugging Face Space demo of a diffusion approach that makes video from text with no video-specific training."
+source_url: "https://huggingface.co/spaces/PAIR/Text2Video-Zero"
+featured: false
+category:
+  - "text-to-video"
+  - "video-generators"
+tags:
+  - "open-source"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nText2Video-Zero is a Hugging Face Space demo of a diffusion approach that makes video from text with no video-specific training.\n\n## Links\n\n- Website: <https://huggingface.co/spaces/PAIR/Text2Video-Zero>\n\nListed under Text to Video, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

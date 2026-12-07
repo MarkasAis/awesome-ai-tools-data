@@ -1,0 +1,14 @@
+name: "Audimee"
+description: "Audimee converts vocals into AI voices, clones a voice from a sample, and sings typed lyrics with a virtual singer, cleared for commercial use."
+source_url: "https://audimee.com/"
+featured: false
+category:
+  - "voice-changers"
+  - "voice-cloning"
+  - "music-generators"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/audimee.com.ico"
+markdown: "## Overview\n\nAudimee converts vocals into AI voices, clones a voice from a sample, and sings typed lyrics with a virtual singer, cleared for commercial use.\n\n## Links\n\n- Website: <https://audimee.com/>\n\nListed under Voice Changers, Voice Cloning, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

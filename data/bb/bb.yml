@@ -1,0 +1,15 @@
+name: "bb"
+description: "bb is an open-source, local-first IDE that can modify and automate itself. It works with coding agents such as Claude Code, Codex, Cursor and OpenCode."
+source_url: "https://getbb.app/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "local"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/getbb.app.ico"
+markdown: "## Overview\n\nbb is an open-source, local-first IDE that can modify and automate itself. It works with coding agents such as Claude Code, Codex, Cursor and OpenCode.\n\n## Links\n\n- Website: <https://getbb.app/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Kong Konnect"
+description: "Kong is a connectivity platform for managing and securing APIs, LLM access and microservices from one control point."
+source_url: "https://konghq.com/"
+featured: false
+category:
+  - "llm-gateways"
+  - "api-docs"
+  - "devops-cloud"
+tags:
+  - "api"
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/konghq.com.ico"
+markdown: "## Overview\n\nKong is a connectivity platform for managing and securing APIs, LLM access and microservices from one control point.\n\n## Links\n\n- Website: <https://konghq.com/>\n\nListed under LLM Gateways & Routers, API Design & Documentation, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

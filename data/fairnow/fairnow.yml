@@ -1,0 +1,13 @@
+name: "FairNow"
+description: "FairNow provides AI governance software focused on bias detection, fairness testing, and regulatory compliance. It targets enterprises deploying AI models in sensitive domains. Pricing is enterprise paid."
+source_url: "https://optro.ai/product/ai-governance"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "enterprise"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/optro.ai.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://www.fairnow.ai/>\n"
+updated_at: "2026-12-07 19:52"

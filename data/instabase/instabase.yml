@@ -1,0 +1,14 @@
+name: "Instabase"
+description: "Instabase is an agentic automation platform that uses AI agents to handle document-heavy workflows, pulling reliable answers out of complex files for large enterprises."
+source_url: "https://instabase.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "workflow-automation"
+  - "ocr"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/instabase.com.ico"
+markdown: "## Overview\n\nInstabase is an agentic automation platform that uses AI agents to handle document-heavy workflows, pulling reliable answers out of complex files for large enterprises.\n\n## Links\n\n- Website: <https://instabase.com/>\n\nListed under Document Extraction, Workflow Automation, OCR.\n"
+updated_at: "2026-12-07 19:52"

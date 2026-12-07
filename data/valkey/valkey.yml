@@ -1,0 +1,12 @@
+name: "Valkey"
+description: "Valkey is an open-source in-memory key-value data store with vector search support, usable for AI and machine learning vector workloads, with APIs for managing and retrieving high-dimensional vectors."
+source_url: "https://valkey.io/"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/valkey.io.ico"
+markdown: "# Valkey\r\n\r\n**Website:** [https://valkey.io/](https://valkey.io/)\r\n\r\nValkey is an open-source (BSD-licensed) high-performance in-memory key-value datastore designed for a variety of workloads, including as a primary database, cache, message queue, and vector search engine for AI and machine learning applications. It is supported by the Linux Foundation and is intended to remain open-source.\r\n\r\n## Features\r\n- **In-Memory Key-Value Store:** Fast, reliable, and suitable for high-performance workloads.\r\n- **Vector Search Support:** Native support for vector search operations, making it suitable for AI and machine learning vector database use cases.\r\n- **Rich Data Types:** Supports strings, numbers, hashes, lists, sets, sorted sets, bitmaps, hyperloglogs, and more.\r\n- **Advanced APIs:** Offers an expressive set of commands for data operations.\r\n- **Standalone and Cluster Modes:** Can run as a standalone daemon or in a cluster configuration for scalability and high availability.\r\n- **Replication and High Availability:** Built-in support for replication to ensure data durability and high availability.\r\n- **Extensibility:** Supports native scripting (Lua) and module plugins for creating new commands, data types, and extending functionality.\r\n- **Official Client Libraries:** Available for various languages including Python, Java, Go, Node.js, and PHP.\r\n- **Optimized Storage:** Designed for efficient management and retrieval of high-dimensional vector data.\r\n- **Open Source:** BSD-licensed and backed by the Linux Foundation.\r\n- **Docker and Binary Artifacts:** Official Docker images and binary releases for multiple architectures and distributions.\r\n- **Documentation and API Reference:** Comprehensive documentation and full command reference available.\r\n\r\n## Pricing\r\nValkey is open source and free to use under the BSD license.\r\n\r\n## Category\r\n- Open Source\r\n\r\n## Tags\r\n- open-source\r\n- vector-search\r\n- in-memory\r\n- ai\n"
+updated_at: "2026-12-07 19:52"

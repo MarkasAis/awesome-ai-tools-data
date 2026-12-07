@@ -1,0 +1,11 @@
+name: "LangChain & Vector Databases in Production"
+description: "Free comprehensive course from Activeloop with 60+ lessons and 10+ practical projects, teaching production-ready LLM applications with vector databases, trusted by 10,000+ engineers."
+source_url: "https://learn.activeloop.ai/courses/langchain"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/learn.activeloop.ai.ico"
+markdown: "## Overview\r\n\r\nActiveloop's free course on LangChain & Vector Databases provides comprehensive training with over 60 lessons and 10+ practical projects, trusted by more than 10,000 engineers building LLM-enabled applications.\r\n\r\n## Course Content\r\n\r\n- 60+ comprehensive lessons\r\n- 10+ hands-on practical projects\r\n- LangChain framework mastery\r\n- Vector database integration\r\n- Production deployment strategies\r\n- Real-world application building\r\n\r\n## Key Topics\r\n\r\n- LangChain fundamentals\r\n- Vector database integration\r\n- RAG pipeline implementation\r\n- Memory management for LLMs\r\n- Agent development\r\n- Production best practices\r\n- Deep Lake integration\r\n\r\n## Learning Approach\r\n\r\n- Project-based learning\r\n- Real-world scenarios\r\n- Production-ready code examples\r\n- Comprehensive coverage of LangChain ecosystem\r\n- Integration with Deep Lake vector store\r\n\r\n## Community\r\n\r\n- Over 10,000 engineers enrolled\r\n- Active community support\r\n- Practical, production-focused content\r\n- Industry-relevant projects\r\n\r\n## Target Audience\r\n\r\n- Engineers building LLM applications\r\n- Developers new to vector databases\r\n- Teams deploying production AI systems\r\n- Data scientists working with LLMs\r\n\r\n## Benefits\r\n\r\n- Completely free\r\n- Comprehensive curriculum\r\n- Production-focused\r\n- Active community\r\n- Real-world projects\r\n\r\n## Pricing\r\n\r\nFree and open to all\n"
+updated_at: "2026-12-07 19:52"

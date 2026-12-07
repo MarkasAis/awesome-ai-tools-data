@@ -1,0 +1,14 @@
+name: "FSB (Full Self Browsing)"
+description: "FSB lets clients like Cursor, Codex and Claude Code control your signed-in Chromium browser, via a Chrome extension that also acts as an MCP server and works from the live page structure."
+source_url: "https://github.com/fullselfbrowsing/FSB"
+featured: false
+category:
+  - "browser-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "browser-extension"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFSB lets clients like Cursor, Codex and Claude Code control your signed-in Chromium browser, via a Chrome extension that also acts as an MCP server and works from the live page structure.\n\n## Links\n\n- Repository: <https://github.com/fullselfbrowsing/FSB>\n\nLicense: MIT.\n\nListed under Browser Assistants & Extensions, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

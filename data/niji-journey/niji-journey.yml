@@ -1,0 +1,13 @@
+name: "niji・journey"
+description: "An anime-focused image generator made by Spellbrush with Midjourney, producing custom anime-style illustrations from prompts."
+source_url: "https://nijijourney.com/"
+featured: false
+category:
+  - "anime-comics"
+  - "art-generators"
+  - "text-to-image"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/nijijourney.com.ico"
+markdown: "## Overview\n\nAn anime-focused image generator made by Spellbrush with Midjourney, producing custom anime-style illustrations from prompts.\n\n## Links\n\n- Website: <https://nijijourney.com/>\n\nListed under Anime & Comics, AI Art Generators, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

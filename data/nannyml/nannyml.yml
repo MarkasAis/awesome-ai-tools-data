@@ -1,0 +1,12 @@
+name: "nannyML"
+description: "A Python library for post-deployment ML model performance estimation and drift detection without ground truth."
+source_url: "https://github.com/NannyML/nannyml"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nnannyML is a Python library for post-deployment ML model performance estimation and drift detection without ground truth.\r\n\r\n## Features\r\n\r\n- Post-deployment performance estimation\r\n- Drift detection without ground truth\r\n- ML model monitoring\r\n\r\n## Language\r\n\r\nPython\r\n\r\n## License\r\n\r\nOpen source\r\n\r\n## Repository\r\n\r\nhttps://github.com/NannyML/nannyml\n"
+updated_at: "2026-12-07 19:52"

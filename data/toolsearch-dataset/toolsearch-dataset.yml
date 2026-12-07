@@ -1,0 +1,11 @@
+name: "ToolSearch Dataset"
+description: "Benchmark dataset for evaluating tool retrieval systems in AI Agent applications. Provides test cases for assessing how well systems can select the most relevant tools from large tool repositories based on conversational context and task objectives."
+source_url: "https://huggingface.co/datasets/bowang0911/ToolSearch"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "# ToolSearch Dataset\r\n\r\nBenchmark dataset for evaluating tool retrieval systems in AI Agent applications. Provides test cases for assessing how well systems can select the most relevant tools from large tool repositories based on conversational context and task objectives.\r\n\r\n[https://huggingface.co/datasets/bowang0911/ToolSearch](https://huggingface.co/datasets/bowang0911/ToolSearch)\n"
+updated_at: "2026-12-07 19:52"

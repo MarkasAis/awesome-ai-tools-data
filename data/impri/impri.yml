@@ -1,0 +1,13 @@
+name: "Impri"
+description: "Approval inbox for AI agents: agents propose actions via MCP or"
+source_url: "https://github.com/sekera-radim/impri"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nImpri is an approval inbox for AI agents.\r\n\r\n## Features\r\n\r\n- Agents propose actions via MCP or REST\r\n- Human approves/edits/rejects from web, Slack, Telegram or phone\r\n- Agent executes after approval\r\n- MIT-licensed open-core\r\n- Self-hostable\r\n- Free tier\r\n\r\n## Deployment\r\n\r\nSelf-hosted\r\n\r\n## License\r\n\r\nMIT\n"
+updated_at: "2026-12-07 19:52"

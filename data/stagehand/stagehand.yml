@@ -1,0 +1,12 @@
+name: "Stagehand"
+description: "AI browser automation with predictable yet flexible APIs."
+source_url: "https://github.com/browserbase/stagehand"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Stagehand\r\n\r\n## Overview\r\n\r\nStagehand is AI browser automation with predictable yet flexible APIs.\r\n\r\n## Features\r\n\r\n- AI browser automation\r\n- Predictable APIs\r\n- Flexible APIs\r\n- Open source\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

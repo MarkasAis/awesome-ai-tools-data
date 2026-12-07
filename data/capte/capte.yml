@@ -1,0 +1,13 @@
+name: "Capte"
+description: "Un outil de montage vidéo qui automatise la transcription, les sous-titres, la traduction et la création de clips pour les réseaux sociaux."
+source_url: "https://getcapte.com/"
+featured: false
+category:
+  - "captions-subtitles"
+  - "video-editors"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/getcapte.com.ico"
+markdown: "## Overview\n\nUn outil de montage vidéo qui automatise la transcription, les sous-titres, la traduction et la création de clips pour les réseaux sociaux.\n\n## Links\n\n- Website: <https://getcapte.com/>\n\nListed under Captions & Subtitles, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

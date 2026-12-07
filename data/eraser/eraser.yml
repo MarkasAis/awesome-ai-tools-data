@@ -1,0 +1,12 @@
+name: "Eraser"
+description: "Eraser is an architecture platform that builds diagrams and models drawn from your cloud setup, code, network and docs, and creates diagrams from code or text."
+source_url: "https://eraser.io/"
+featured: false
+category:
+  - "diagrams-flowcharts"
+  - "api-docs"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/eraser.io.ico"
+markdown: "## Overview\n\nEraser is an architecture platform that builds diagrams and models drawn from your cloud setup, code, network and docs, and creates diagrams from code or text.\n\n## Links\n\n- Website: <https://eraser.io/>\n\nListed under Diagrams & Flowcharts, API Design & Documentation.\n"
+updated_at: "2026-12-07 19:52"

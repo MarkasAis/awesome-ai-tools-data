@@ -1,0 +1,12 @@
+name: "AltIndex"
+description: "AltIndex pulls company information from across the web into one dashboard for investors, offering stock alerts and AI-generated stock suggestions."
+source_url: "https://altindex.com/"
+featured: false
+category:
+  - "investing-trading"
+  - "data-analysis"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/altindex.com.ico"
+markdown: "## Overview\n\nAltIndex pulls company information from across the web into one dashboard for investors, offering stock alerts and AI-generated stock suggestions.\n\n## Links\n\n- Website: <https://altindex.com/>\n\nListed under Investing & Trading, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

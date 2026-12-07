@@ -1,0 +1,11 @@
+name: "video translate"
+description: "Video Translate: AI Video Translator in Your Voice"
+source_url: "https://videotranslators.com/"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/videotranslators.com.ico"
+markdown: "## Overview\n\nVideo Translate: AI Video Translator in Your Voice\n\n## Links\n\n- Website: <https://videotranslators.com/>\n\nListed under Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

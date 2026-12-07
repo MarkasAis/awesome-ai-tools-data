@@ -1,0 +1,15 @@
+name: "Sierra"
+description: "Sierra is a conversational AI platform for customer support that enables companies to deploy AI agents capable of taking actions and resolving issues beyond simple FAQ responses."
+source_url: "https://www.sierra.ai/"
+featured: false
+category:
+  - "customer-support"
+  - "agent-builders"
+  - "writing-assistants"
+tags:
+  - "enterprise"
+  - "api"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/sierra.ai.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://www.sierra.ai/>\n"
+updated_at: "2026-12-07 19:52"

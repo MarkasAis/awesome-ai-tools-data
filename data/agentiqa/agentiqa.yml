@@ -1,0 +1,11 @@
+name: "Agentiqa"
+description: "AI Quality System for production AI agents: AI Quality Manager"
+source_url: "https://agentiqa.com/"
+featured: false
+category:
+  - "llmops-observability"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/agentiqa.com.ico"
+markdown: "# Agentiqa\r\n\r\n## Overview\r\n\r\nAgentiqa is an AI Quality System for production AI agents. The AI Quality Manager runs critical user flows in a real browser and checks the results in the systems the agent wrote to, with a free Community Edition (20 runs/month) for web apps.\r\n\r\n## Features\r\n\r\n- AI Quality System for production AI agents\r\n- AI Quality Manager\r\n- Real browser user flow testing\r\n- System result verification\r\n- Free Community Edition (20 runs/month)\r\n\r\n## Pricing\r\n\r\nOpen core: free Community Edition (20 runs/month) with paid features.\n"
+updated_at: "2026-12-07 19:52"

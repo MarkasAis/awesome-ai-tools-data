@@ -1,0 +1,11 @@
+name: "DeepSeek Coder V2"
+description: "DeepSeek Coder V2 is a 16B-parameter code generation model, in base and instruction-tuned variants, trained on code in 338 programming languages with fill-in-the-middle support. Suited to IDE integrations and code review."
+source_url: "https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nDeepSeek Coder V2 is a specialist model from the DeepSeek-V2 family, specifically fine-tuned for code generation, completion, and reasoning. It supports over 300 programming languages and has demonstrated state-of-the-art performance on coding benchmarks.\r\n\r\n## Architecture\r\n\r\n- MoE architecture with 236B total parameters and 21B active parameters per token\r\n- 128k context window\r\n- Efficient token compute through mixture-of-experts routing\r\n\r\n## Key Features\r\n\r\n- Supports over 300 programming languages\r\n- State-of-the-art performance on coding benchmarks (HumanEval, MBPP)\r\n- Optimized for code generation, completion, and reasoning tasks\r\n- Efficient inference with only 21B active parameters per forward pass\r\n- Multiple quantization options available (4-bit, 8-bit GGUF)\r\n\r\n## Use Cases\r\n\r\n- Developer assistants and IDE integrations\r\n- Automated code generation and refactoring pipelines\r\n- Code review and explanation\r\n- Multi-language codebases support\r\n\r\n## Deployment\r\n\r\n- Ollama: `ollama run deepseek-coder-v2`\r\n- VRAM requirements: ~16 GB (4-bit), ~25 GB (8-bit)\r\n- Compatible with vLLM, SGLang, and LMDeploy\r\n\r\n## Licensing\r\n\r\nLicensed under DeepSeek Model License 2.0, which is permissive for both commercial and research use, requiring attribution.\r\n\r\n## Limitations\r\n\r\nWhile exceptional at coding tasks, its general reasoning capabilities are not as strong as the base DeepSeek-V2 model. It is recommended for code-centric applications rather than general-purpose chat or reasoning.\n"
+updated_at: "2026-12-07 19:52"

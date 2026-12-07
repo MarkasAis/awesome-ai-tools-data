@@ -1,0 +1,14 @@
+name: "UndetectedGPT"
+description: "A tool that rewrites AI-generated text so it reads as human and aims to pass detectors like GPTZero and Turnitin, with free tries and a built-in AI check."
+source_url: "https://undetectedgpt.ai/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "rewriting-paraphrasing"
+  - "ai-detectors"
+tags:
+  - "free-trial"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/undetectedgpt.ai.ico"
+markdown: "## Overview\n\nA tool that rewrites AI-generated text so it reads as human and aims to pass detectors like GPTZero and Turnitin, with free tries and a built-in AI check.\n\n## Links\n\n- Website: <https://undetectedgpt.ai/>\n\nListed under AI Humanizers, Rewriting & Paraphrasing, AI Content Detectors.\n"
+updated_at: "2026-12-07 19:52"

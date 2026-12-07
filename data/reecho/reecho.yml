@@ -1,0 +1,12 @@
+name: "Reecho睿声"
+description: "Vocu, also known as Reecho, clones voices from a five-second sample and synthesizes realistic speech."
+source_url: "https://www.vocu.ai/"
+featured: false
+category:
+  - "voice-cloning"
+  - "text-to-speech"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/vocu.ai.ico"
+markdown: "## Overview\n\nVocu, also known as Reecho, clones voices from a five-second sample and synthesizes realistic speech.\n\n## Links\n\n- Website: <https://www.vocu.ai/>\n\nListed under Voice Cloning, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

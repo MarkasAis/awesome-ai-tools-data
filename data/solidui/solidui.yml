@@ -1,0 +1,13 @@
+name: "SolidUI"
+description: "SolidUI turns a single sentence into charts and 2D or 3D visuals, and uses an LLM to edit them, for fast visualization prototyping."
+source_url: "https://github.com/CloudOrc/SolidUI"
+featured: false
+category:
+  - "charts-infographics"
+  - "data-analysis"
+tags:
+  - "open-source"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSolidUI turns a single sentence into charts and 2D or 3D visuals, and uses an LLM to edit them, for fast visualization prototyping.\n\n## Links\n\n- Repository: <https://github.com/CloudOrc/SolidUI>\n\nLicense: Apache-2.0.\n\nListed under Charts & Infographics, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

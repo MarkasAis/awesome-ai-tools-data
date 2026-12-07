@@ -1,0 +1,12 @@
+name: "call4me"
+description: "call4me is an MCP tool that lets a coding agent place phone calls to businesses, navigate phone menus and report back the outcome with a transcript."
+source_url: "https://github.com/skeptrunedev/call4me"
+featured: false
+category:
+  - "voice-assistants"
+tags:
+  - "open-source"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ncall4me is an MCP tool that lets a coding agent place phone calls to businesses, navigate phone menus and report back the outcome with a transcript.\n\n## Links\n\n- Repository: <https://github.com/skeptrunedev/call4me>\n\nLicense: MIT.\n\nListed under Voice Assistants & Voice Agents.\n"
+updated_at: "2026-12-07 19:52"

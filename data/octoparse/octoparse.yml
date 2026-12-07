@@ -1,0 +1,14 @@
+name: "Octoparse"
+description: "Octoparse is a no-code scraper that converts web pages into tidy structured data, using ready-made templates or scrapers you build yourself, for business or AI projects."
+source_url: "https://octoparse.com/"
+featured: false
+category:
+  - "web-scraping"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/octoparse.com.ico"
+markdown: "## Overview\n\nOctoparse is a no-code scraper that converts web pages into tidy structured data, using ready-made templates or scrapers you build yourself, for business or AI projects.\n\n## Links\n\n- Website: <https://octoparse.com/>\n\nListed under Web Scraping & Data Extraction, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

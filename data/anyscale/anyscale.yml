@@ -1,0 +1,14 @@
+name: "Anyscale"
+description: "Managed serverless platform built on Ray for scaling AI and Python workloads. Supports GPU-optimized clusters for training and inference. Pricing is paid with usage-based billing."
+source_url: "https://www.anyscale.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "devops-cloud"
+  - "gpu-cloud"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/anyscale.com.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://www.anyscale.com/>\n"
+updated_at: "2026-12-07 19:52"

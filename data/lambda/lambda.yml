@@ -1,0 +1,14 @@
+name: "Lambda"
+description: "Specialized GPU cloud providing on-demand instances and reserved clusters for machine learning workloads. Serves AI researchers and engineering teams with NVIDIA GPUs and preconfigured environments. Pricing is hourly or reserved, paid."
+source_url: "https://lambda.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "gpu-cloud"
+tags:
+  - "enterprise"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/lambda.com.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://lambdalabs.com/>\n"
+updated_at: "2026-12-07 19:52"

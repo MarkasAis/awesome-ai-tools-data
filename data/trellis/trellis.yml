@@ -1,0 +1,12 @@
+name: "Trellis"
+description: "Trellis is a toolkit that gives Claude Code and Cursor a working grasp of your codebase and the standards your team follows, so they ship faster."
+source_url: "https://trytrellis.app/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/trytrellis.app.ico"
+markdown: "## Overview\n\nTrellis is a toolkit that gives Claude Code and Cursor a working grasp of your codebase and the standards your team follows, so they ship faster.\n\n## Links\n\n- Website: <https://trytrellis.app/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

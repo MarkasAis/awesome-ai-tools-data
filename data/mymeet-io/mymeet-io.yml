@@ -1,0 +1,13 @@
+name: "MyMeet.io"
+description: "An assistant for meetings that creates summaries, action items and reports in more than 100 languages, and can assign follow-up tasks."
+source_url: "https://mymeet.ai/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "transcription"
+tags:
+  - "multilingual"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/mymeet.ai.ico"
+markdown: "## Overview\n\nAn assistant for meetings that creates summaries, action items and reports in more than 100 languages, and can assign follow-up tasks.\n\n## Links\n\n- Website: <https://mymeet.ai/>\n\nListed under Meeting Assistants, Transcription.\n"
+updated_at: "2026-12-07 19:52"

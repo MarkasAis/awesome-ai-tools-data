@@ -1,0 +1,12 @@
+name: "Saparo"
+description: "Saparo is a shopping agent that weighs coupons, cash back, credit card perks and discounted gift cards so you know the cheapest total before paying."
+source_url: "https://saparo.ai/"
+featured: false
+category:
+  - "ecommerce"
+  - "personal-assistants"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/saparo.ai.ico"
+markdown: "## Overview\n\nSaparo is a shopping agent that weighs coupons, cash back, credit card perks and discounted gift cards so you know the cheapest total before paying.\n\n## Links\n\n- Website: <https://saparo.ai/>\n\nListed under E-commerce, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

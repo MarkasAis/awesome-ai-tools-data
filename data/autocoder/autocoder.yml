@@ -1,0 +1,13 @@
+name: "Autocoder"
+description: "Describe the site or web app you want and AutoCoder generates it with data storage, user login, payments and deployment included."
+source_url: "https://autocoder.cc/"
+featured: false
+category:
+  - "app-builders"
+  - "website-builders"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/autocoder.cc.ico"
+markdown: "## Overview\n\nDescribe the site or web app you want and AutoCoder generates it with data storage, user login, payments and deployment included.\n\n## Links\n\n- Website: <https://autocoder.cc/>\n\nListed under AI App Builders, AI Website Builders.\n"
+updated_at: "2026-12-07 19:52"

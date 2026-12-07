@@ -1,0 +1,13 @@
+name: "SellRaze"
+description: "SellRaze is a cross-listing app that recognizes an item from photos or a barcode, suggests a price and posts the listing to several marketplaces."
+source_url: "https://sellraze.com/"
+featured: false
+category:
+  - "ecommerce"
+  - "image-recognition"
+tags:
+  - "mobile-app"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/sellraze.com.ico"
+markdown: "## Overview\n\nSellRaze is a cross-listing app that recognizes an item from photos or a barcode, suggests a price and posts the listing to several marketplaces.\n\n## Links\n\n- Website: <https://sellraze.com/>\n\nListed under E-commerce, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

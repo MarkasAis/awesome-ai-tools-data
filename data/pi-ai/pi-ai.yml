@@ -1,0 +1,12 @@
+name: "Pi AI"
+description: "Pi is a personalized AI assistant that people talk to for everyday help and conversation."
+source_url: "https://pi.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "personal-assistants"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/pi.ai.ico"
+markdown: "## Overview\n\nPi is a personalized AI assistant that people talk to for everyday help and conversation.\n\n## Links\n\n- Website: <https://pi.ai/>\n\nListed under AI Chatbots, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Microsoft Agent Framework"
+description: "Framework for building and coordinating agents across Python and"
+source_url: "https://github.com/microsoft/agent-framework"
+featured: false
+category:
+  - "agent-builders"
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nMicrosoft Agent Framework is a framework for building and coordinating AI agents across Python and .NET applications.\r\n\r\n## Features\r\n\r\n- Agent building framework\r\n- Cross-language support (Python and .NET)\r\n- Agent coordination\r\n- Multi-agent orchestration\r\n\r\n## Deployment\r\n\r\n- Library for self-managed applications\r\n- Cloud application support\r\n\r\n## License\r\n\r\nMIT License\n"
+updated_at: "2026-12-07 19:52"

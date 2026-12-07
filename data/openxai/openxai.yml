@@ -1,0 +1,12 @@
+name: "openXAI"
+description: "A Python framework for evaluating and comparing explainable AI (XAI) methods, providing standardized benchmarks for model interpretability."
+source_url: "https://open-xai.github.io/"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/open-xai.github.io.ico"
+markdown: "## Overview\r\n\r\nopenXAI is a Python framework for evaluating and comparing explainable AI methods.\r\n\r\n## Features\r\n\r\n- XAI method evaluation\r\n- Standardized benchmarks\r\n- Model interpretability\r\n- Comparative analysis\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

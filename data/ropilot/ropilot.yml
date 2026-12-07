@@ -1,0 +1,14 @@
+name: "Ropilot"
+description: "Ropilot is an AI agent native to Roblox Studio. It inspects your game, writes Luau, builds and animates models through Blender, playtests and ships the fix."
+source_url: "https://ropilot.ai/"
+featured: false
+category:
+  - "games-game-dev"
+  - "code-assistants"
+  - "testing-qa"
+tags:
+  - "plugin"
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/ropilot.ai.ico"
+markdown: "## Overview\n\nRopilot is an AI agent native to Roblox Studio. It inspects your game, writes Luau, builds and animates models through Blender, playtests and ships the fix.\n\n## Links\n\n- Website: <https://ropilot.ai/>\n\nListed under Games & Game Development, Code Assistants, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

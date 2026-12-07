@@ -1,0 +1,13 @@
+name: "ChatVisor"
+description: "ChatVisor coaches you through difficult conversations about relationships, jobs, salary talks or family tension by analyzing the situation and suggesting what to say."
+source_url: "https://chatvisor.ai/"
+featured: false
+category:
+  - "writing-assistants"
+  - "coaching"
+  - "dating"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/chatvisor.ai.ico"
+markdown: "## Overview\n\nChatVisor coaches you through difficult conversations about relationships, jobs, salary talks or family tension by analyzing the situation and suggesting what to say.\n\n## Links\n\n- Website: <https://chatvisor.ai/>\n\nListed under Writing Assistants, Coaching, Dating.\n"
+updated_at: "2026-12-07 19:52"

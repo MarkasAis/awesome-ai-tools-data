@@ -1,0 +1,11 @@
+name: "Ai2 ASTA"
+description: "Asta is a scholarly research assistant from Ai2 that finds papers, writes cited literature reports and analyzes research data."
+source_url: "https://asta.allen.ai/"
+featured: false
+category:
+  - "research-tools"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/asta.allen.ai.ico"
+markdown: "## Overview\n\nAsta is a scholarly research assistant from Ai2 that finds papers, writes cited literature reports and analyzes research data.\n\n## Links\n\n- Website: <https://asta.allen.ai/>\n\nListed under Research Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "DeepInfer"
+description: "DeepInfer is an inference framework from DeepSeek for serving its models at large scale with high throughput."
+source_url: "https://github.com/deepseek-ai/DeepInfer"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "ml-platforms"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDeepInfer is an inference framework from DeepSeek for serving its models at large scale with high throughput.\n\n## Links\n\n- Repository: <https://github.com/deepseek-ai/DeepInfer>\n\nLicense: Apache-2.0.\n\nListed under Model APIs & Hosting, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Codex Infinity"
+description: "Codex Infinity runs autonomous coding agents around the clock on a dedicated bare-metal VPS, using your OpenAI Codex or Claude Max plan, with root privileges and no time limits from a cloud."
+source_url: "https://codex-infinity.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/codex-infinity.com.ico"
+markdown: "## Overview\n\nCodex Infinity runs autonomous coding agents around the clock on a dedicated bare-metal VPS, using your OpenAI Codex or Claude Max plan, with root privileges and no time limits from a cloud.\n\n## Links\n\n- Website: <https://codex-infinity.com/>\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

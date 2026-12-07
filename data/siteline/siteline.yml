@@ -1,0 +1,12 @@
+name: "Siteline"
+description: "Siteline reports on how AI agents and crawlers behave on a website: where they get blocked, which pages they favor, and which fixes would bring in customers."
+source_url: "https://siteline.ai/"
+featured: false
+category:
+  - "ai-search-visibility"
+  - "marketing-analytics"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/siteline.ai.ico"
+markdown: "## Overview\n\nSiteline reports on how AI agents and crawlers behave on a website: where they get blocked, which pages they favor, and which fixes would bring in customers.\n\n## Links\n\n- Website: <https://siteline.ai/>\n\nListed under AI Search Visibility (GEO), Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

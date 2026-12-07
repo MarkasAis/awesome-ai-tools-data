@@ -1,0 +1,13 @@
+name: "PixelLab"
+description: "PixelLab generates pixel art for games, including environments, sprite sheets and animated characters, and runs in a browser or as a plugin for Aseprite."
+source_url: "https://pixellab.ai/"
+featured: false
+category:
+  - "pixel-art"
+  - "games-game-dev"
+tags:
+  - "plugin"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/pixellab.ai.ico"
+markdown: "## Overview\n\nPixelLab generates pixel art for games, including environments, sprite sheets and animated characters, and runs in a browser or as a plugin for Aseprite.\n\n## Links\n\n- Website: <https://pixellab.ai/>\n\nListed under Pixel Art, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

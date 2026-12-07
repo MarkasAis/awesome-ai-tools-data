@@ -1,0 +1,13 @@
+name: "Ajelix"
+description: "Ajelix is an AI chat and data assistant for work that helps with spreadsheet formulas, charts and business analysis for teams handling data."
+source_url: "https://ajelix.com/"
+featured: false
+category:
+  - "spreadsheets"
+  - "data-analysis"
+  - "ai-chatbots"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/ajelix.com.ico"
+markdown: "## Overview\n\nAjelix is an AI chat and data assistant for work that helps with spreadsheet formulas, charts and business analysis for teams handling data.\n\n## Links\n\n- Website: <https://ajelix.com/>\n\nListed under Spreadsheets, Data Analysis & BI, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

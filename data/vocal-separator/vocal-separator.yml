@@ -1,0 +1,13 @@
+name: "Vocal Separator"
+description: "Vocal Separator is a free online tool that splits a song into vocal and instrumental WAV files, with pitch, tempo and loop controls to help with practice; no signup."
+source_url: "https://vocalseparator.com/"
+featured: false
+category:
+  - "audio-editing"
+  - "music-generators"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/vocalseparator.com.ico"
+markdown: "## Overview\n\nVocal Separator is a free online tool that splits a song into vocal and instrumental WAV files, with pitch, tempo and loop controls to help with practice; no signup.\n\n## Links\n\n- Website: <https://vocalseparator.com/>\n\nListed under Audio Editing & Enhancement, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

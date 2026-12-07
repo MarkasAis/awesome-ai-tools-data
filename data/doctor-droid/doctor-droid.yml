@@ -1,0 +1,12 @@
+name: "Doctor Droid"
+description: "Dopamine Talk is a set of three MIT-licensed skills that make AI agents write chat replies, changelogs and READMEs in a bold, direct style, with an installer covering 20+ coding agents and English and Russian support."
+source_url: "https://drdroid.io/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "devops-cloud"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/drdroid.io.ico"
+markdown: "## Overview\n\nDopamine Talk is a set of three MIT-licensed skills that make AI agents write chat replies, changelogs and READMEs in a bold, direct style, with an installer covering 20+ coding agents and English and Russian support.\n\n## Links\n\n- Website: <https://drdroid.io/>\n\nListed under Monitoring & Logs, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

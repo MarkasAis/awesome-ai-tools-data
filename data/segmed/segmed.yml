@@ -1,0 +1,13 @@
+name: "Segmed"
+description: "Segmed provides imaging data stripped of personal identifiers, for developing AI and for clinical research, paired with other real-world healthcare data."
+source_url: "https://segmed.ai/"
+featured: false
+category:
+  - "health-medicine"
+  - "ml-platforms"
+tags:
+  - "enterprise"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/segmed.ai.ico"
+markdown: "## Overview\n\nSegmed provides imaging data stripped of personal identifiers, for developing AI and for clinical research, paired with other real-world healthcare data.\n\n## Links\n\n- Website: <https://segmed.ai/>\n\nListed under Health & Medicine, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

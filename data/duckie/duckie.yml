@@ -1,0 +1,12 @@
+name: "Duckie"
+description: "Duckie runs support agents that settle customer tickets from start to finish at any hour, drawing on your knowledge base for fast and accurate answers."
+source_url: "https://duckie.ai/"
+featured: false
+category:
+  - "customer-support"
+  - "agent-builders"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/duckie.ai.ico"
+markdown: "## Overview\n\nDuckie runs support agents that settle customer tickets from start to finish at any hour, drawing on your knowledge base for fast and accurate answers.\n\n## Links\n\n- Website: <https://duckie.ai/>\n\nListed under Customer Support, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

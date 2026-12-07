@@ -1,0 +1,12 @@
+name: "ospipe"
+description: "RuVector-enhanced personal AI memory for Screenpipe, replacing SQLite with semantic vector search, knowledge graphs, and attention reranking."
+source_url: "https://crates.io/crates/ospipe"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nPersonal AI memory with HNSW, graph, attention.\r\n\r\n## Features\r\n\r\n- HNSW 61us latency\r\n- Knowledge graph\r\n- Attention reranking\r\n- PII redaction\r\n- 4-tier quantization\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

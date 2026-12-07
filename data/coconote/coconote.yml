@@ -1,0 +1,14 @@
+name: "Coconote"
+description: "Coconote records a class and quickly creates tidy notes, study cards, quizzes and audio episodes from the lecture, so students can review faster."
+source_url: "https://coconote.app/"
+featured: false
+category:
+  - "note-taking"
+  - "recorders-note-takers"
+  - "quizzes-flashcards"
+tags:
+  - "mobile-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/coconote.app.ico"
+markdown: "## Overview\n\nCoconote records a class and quickly creates tidy notes, study cards, quizzes and audio episodes from the lecture, so students can review faster.\n\n## Links\n\n- Website: <https://coconote.app/>\n\nListed under Notes, Recorders & Note Takers, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

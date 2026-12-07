@@ -1,0 +1,14 @@
+name: "ZenAI"
+description: "ZenAI is a corporate AI services company providing bespoke models, full-stack engineering, DevOps and cloud work that gets AI products ready for production."
+source_url: "https://zenai.cc/"
+featured: false
+category:
+  - "developer-tools"
+  - "business-strategy"
+  - "devops-cloud"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/zenai.cc.ico"
+markdown: "## Overview\n\nZenAI is a corporate AI services company providing bespoke models, full-stack engineering, DevOps and cloud work that gets AI products ready for production.\n\n## Links\n\n- Website: <https://zenai.cc/>\n\nListed under Developer Tools, Business Ideas & Strategy, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Wysa"
+description: "Wysa is an AI mental health companion where people talk through difficult thoughts and emotions, backed by ORCHA certification and an NHS recommendation."
+source_url: "https://www.wysa.com/"
+featured: false
+category:
+  - "mental-health"
+  - "health-medicine"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/wysa.com.ico"
+markdown: "## Overview\n\nWysa is an AI mental health companion where people talk through difficult thoughts and emotions, backed by ORCHA certification and an NHS recommendation.\n\n## Links\n\n- Website: <https://www.wysa.com/>\n\nListed under Mental Health & Wellbeing, Health & Medicine.\n"
+updated_at: "2026-12-07 19:52"

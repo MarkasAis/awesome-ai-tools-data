@@ -1,0 +1,13 @@
+name: "Jupyter"
+description: "Open-source web application for interactive computing, supporting live code, visualizations, and narrative text across many programming languages. Widely used as a code interpreter for data science and AI workflows."
+source_url: "https://jupyter.org/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/jupyter.org.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://jupyter.org/>\r\n- Repository: <https://github.com/jupyter/jupyter>\r\n\r\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 19:52"

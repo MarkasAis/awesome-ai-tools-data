@@ -1,0 +1,13 @@
+name: "GPTExcel"
+description: "GPTExcel is an AI assistant for Excel that writes formulas, pivot tables and charts from plain-English questions about uploaded spreadsheets."
+source_url: "https://gptexcel.uk/"
+featured: false
+category:
+  - "spreadsheets"
+  - "data-analysis"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/gptexcel.uk.ico"
+markdown: "## Overview\n\nGPTExcel is an AI assistant for Excel that writes formulas, pivot tables and charts from plain-English questions about uploaded spreadsheets.\n\n## Links\n\n- Website: <https://gptexcel.uk/>\n\nListed under Spreadsheets, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Prolific"
+description: "Prolific gives AI developers and researchers fast access to participants for collecting human data for studies and model work."
+source_url: "https://prolific.com/"
+featured: false
+category:
+  - "research-tools"
+  - "forms-surveys"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/prolific.com.ico"
+markdown: "## Overview\n\nProlific gives AI developers and researchers fast access to participants for collecting human data for studies and model work.\n\n## Links\n\n- Website: <https://prolific.com/>\n\nListed under Research Tools, Forms & Surveys.\n"
+updated_at: "2026-12-07 19:52"

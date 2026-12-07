@@ -1,0 +1,12 @@
+name: "Learning Interpretability Tool (LIT)"
+description: "A Python tool for model interpretability, created by Google."
+source_url: "https://pair-code.github.io/lit"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/pair-code.github.io.ico"
+markdown: "## Overview\r\n\r\nLearning Interpretability Tool (LIT) is a Python tool for model interpretability. Part of the Interpretability/Explicability subsection.\r\n\r\n## Features\r\n\r\n- Model interpretability\r\n- Visualization\r\n\r\n## Language\r\n\r\nPython\r\n\r\n## License\r\n\r\nOpen source\r\n\r\n## Creator\r\n\r\nGoogle\r\n\r\n## Website\r\n\r\nhttps://pair-code.github.io/lit/\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Keenious"
+description: "Keenious guides students and researchers to scholarly papers and helps them make sense of them, matching any text you provide to relevant work among about 167 million publications."
+source_url: "https://keenious.com/"
+featured: false
+category:
+  - "research-tools"
+  - "ai-search-engines"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/keenious.com.ico"
+markdown: "## Overview\n\nKeenious guides students and researchers to scholarly papers and helps them make sense of them, matching any text you provide to relevant work among about 167 million publications.\n\n## Links\n\n- Website: <https://keenious.com/>\n\nListed under Research Tools, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

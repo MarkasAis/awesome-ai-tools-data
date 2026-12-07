@@ -1,0 +1,13 @@
+name: "ChannelGate"
+description: "ChannelGate lets teams use OpenAI Codex or Claude Code straight from Slack through a gateway you host yourself, running each conversation in its own container with memory, tool access and scheduled jobs."
+source_url: "https://github.com/makeitfutureDev/channelgate"
+featured: false
+category:
+  - "code-assistants"
+  - "team-collaboration"
+tags:
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nChannelGate lets teams use OpenAI Codex or Claude Code straight from Slack through a gateway you host yourself, running each conversation in its own container with memory, tool access and scheduled jobs.\n\n## Links\n\n- Repository: <https://github.com/makeitfutureDev/channelgate>\n\nListed under Code Assistants, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

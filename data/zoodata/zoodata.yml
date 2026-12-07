@@ -1,0 +1,13 @@
+name: "ZooData"
+description: "An API giving AI agents live product data, market analysis and competitor lookups, turning web pages into structured JSON with e-commerce insight built in."
+source_url: "https://zoodata.ai/"
+featured: false
+category:
+  - "web-scraping"
+  - "ecommerce"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/zoodata.ai.ico"
+markdown: "## Overview\n\nAn API giving AI agents live product data, market analysis and competitor lookups, turning web pages into structured JSON with e-commerce insight built in.\n\n## Links\n\n- Website: <https://zoodata.ai/>\n\nListed under Web Scraping & Data Extraction, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

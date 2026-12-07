@@ -1,0 +1,13 @@
+name: "Jobo"
+description: "A jobs data API that aggregates live listings from company career sites and applicant tracking systems, for platforms that want to search, sync and monitor hiring signals."
+source_url: "https://jobo.world/"
+featured: false
+category:
+  - "job-search"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/jobo.world.ico"
+markdown: "## Overview\n\nA jobs data API that aggregates live listings from company career sites and applicant tracking systems, for platforms that want to search, sync and monitor hiring signals.\n\n## Links\n\n- Website: <https://jobo.world/>\n\nListed under Job Search, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "FiftyOne"
+description: "Computer vision interface for vector search with native integrations for Qdrant, Pinecone, LanceDB, and Milvus. Enables natural language search, configurable vector database backends, and visualization of search matches across billions of images."
+source_url: "https://voxel51.com/fiftyone"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/voxel51.com.ico"
+markdown: "## Overview\r\n\r\nFiftyOne is an open-source toolkit for building high-quality datasets and visual AI models. It provides a computer vision interface for vector search with powerful visualization and curation capabilities.\r\n\r\n## Features\r\n\r\n- **Natural Language Search**: Query datasets using natural language\r\n- **Vector Database Integrations**: Native support for Qdrant, Pinecone, LanceDB, Milvus, and more\r\n- **Billion-Scale Search**: Query across databases with billions of images\r\n- **Visualization**: Visual interface for search results\r\n- **Multi-Modal**: Support for images, video, and point clouds\r\n- **Dataset Management**: Comprehensive dataset operations\r\n- **Model Integration**: Works with major ML frameworks\r\n\r\n## Supported Vector Databases\r\n\r\n- Elasticsearch\r\n- LanceDB\r\n- Milvus\r\n- MongoDB Atlas Vector Search\r\n- Pinecone\r\n- Qdrant\r\n- Redis Vector Search\r\n\r\n## Use Cases\r\n\r\n- Computer vision model development\r\n- Image similarity search\r\n- Video data curation\r\n- Pattern detection in visual data\r\n- Multimodal search applications\r\n- Dataset quality improvement\r\n\r\n## Integration\r\n\r\nFiftyOne acts as a central hub, orchestrating workflows from loading and curating datasets to querying vector search databases and visualizing matches. Works with Databricks Vector Search and Twelve Labs.\r\n\r\n## Performance\r\n\r\nEnables users to create indexes with compute_similarity() and search across entire vector databases efficiently.\r\n\r\n## Pricing\r\n\r\nOpen-source and free to use. Voxel51 offers enterprise support and services.\n"
+updated_at: "2026-12-07 19:52"

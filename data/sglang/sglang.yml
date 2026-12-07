@@ -1,0 +1,14 @@
+name: "SGLang"
+description: "SGLang is an open source serving framework that runs LLMs and multimodal models with high throughput."
+source_url: "https://github.com/sgl-project/sglang"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "ml-platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSGLang is an open source serving framework that runs LLMs and multimodal models with high throughput.\n\n## Links\n\n- Repository: <https://github.com/sgl-project/sglang>\n\nLicense: Apache-2.0.\n\nListed under Model APIs & Hosting, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Pictory AI"
+description: "Pictory has an AI video agent that plans scenes from a description, script, web link, PowerPoint or audio file, leaving you to review and refine the result."
+source_url: "https://pictory.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+  - "video-editors"
+tags:
+  - "free-trial"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/pictory.ai.ico"
+markdown: "## Overview\n\nPictory has an AI video agent that plans scenes from a description, script, web link, PowerPoint or audio file, leaving you to review and refine the result.\n\n## Links\n\n- Website: <https://pictory.ai/>\n\nListed under AI Video Generators, Text to Video, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

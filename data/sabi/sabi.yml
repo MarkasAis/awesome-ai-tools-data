@@ -1,0 +1,14 @@
+name: "Sabi"
+description: "Sabi is a routing layer that stands between coding agents and their models, picking the model, thinking effort and provider each round, and ships either as a mod for Command Code or as a local proxy."
+source_url: "https://github.com/vizuh/sabi"
+featured: false
+category:
+  - "llm-gateways"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSabi is a routing layer that stands between coding agents and their models, picking the model, thinking effort and provider each round, and ships either as a mod for Command Code or as a local proxy.\n\n## Links\n\n- Repository: <https://github.com/vizuh/sabi>\n\nLicense: MIT.\n\nListed under LLM Gateways & Routers, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

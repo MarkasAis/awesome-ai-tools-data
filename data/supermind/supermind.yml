@@ -1,0 +1,13 @@
+name: "Supermind"
+description: "Supermind, formerly Briefy, summarizes content into structured insights and mind maps so people can think with structure and manage what they learn."
+source_url: "https://supermind.world/"
+featured: false
+category:
+  - "summarizers"
+  - "mind-maps"
+  - "knowledge-management"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/supermind.world.ico"
+markdown: "## Overview\n\nSupermind, formerly Briefy, summarizes content into structured insights and mind maps so people can think with structure and manage what they learn.\n\n## Links\n\n- Website: <https://supermind.world/>\n\nListed under Summarizers, Mind Maps, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

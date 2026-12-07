@@ -1,0 +1,13 @@
+name: "FPT.AI"
+description: "FPT.AI offers business AI services from Vietnam, aimed at helping companies become AI-first, and also publishes a Vietnamese persona dataset."
+source_url: "https://fpt.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "customer-support"
+  - "document-extraction"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/fpt.ai.ico"
+markdown: "## Overview\n\nFPT.AI offers business AI services from Vietnam, aimed at helping companies become AI-first, and also publishes a Vietnamese persona dataset.\n\n## Links\n\n- Website: <https://fpt.ai/>\n\nListed under Agent Builders & Frameworks, Customer Support, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

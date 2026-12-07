@@ -1,0 +1,13 @@
+name: "IBM Watson"
+description: "IBM Watson is a set of enterprise AI services, applications and tools, now continued under the watsonx name."
+source_url: "https://www.ibm.com/watson"
+featured: false
+category:
+  - "ml-platforms"
+  - "productivity-tools"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ibm.com.ico"
+markdown: "## Overview\n\nIBM Watson is a set of enterprise AI services, applications and tools, now continued under the watsonx name.\n\n## Links\n\n- Website: <https://www.ibm.com/watson>\n\nListed under ML Platforms & Training, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

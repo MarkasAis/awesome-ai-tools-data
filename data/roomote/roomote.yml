@@ -1,0 +1,14 @@
+name: "Roomote"
+description: "Roomote, the successor to Roo Code, is a cloud coding agent that opens reviewable pull requests, can be self-hosted on your own infrastructure, and works with any model."
+source_url: "https://roomote.dev/"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/roomote.dev.ico"
+markdown: "## Overview\n\nRoomote, the successor to Roo Code, is a cloud coding agent that opens reviewable pull requests, can be self-hosted on your own infrastructure, and works with any model.\n\n## Links\n\n- Website: <https://roomote.dev/>\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

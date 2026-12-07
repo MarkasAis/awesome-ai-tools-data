@@ -1,0 +1,13 @@
+name: "Melius"
+description: "Melius is a creative workspace where an agent called Mel picks models, runs the workflow and displays every prompt, letting you guide the result."
+source_url: "https://melius.com/"
+featured: false
+category:
+  - "image-generators"
+  - "video-generators"
+  - "design-assistants"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/melius.com.ico"
+markdown: "## Overview\n\nMelius is a creative workspace where an agent called Mel picks models, runs the workflow and displays every prompt, letting you guide the result.\n\n## Links\n\n- Website: <https://melius.com/>\n\nListed under AI Image Generators, AI Video Generators, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

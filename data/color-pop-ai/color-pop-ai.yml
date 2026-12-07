@@ -1,0 +1,15 @@
+name: "Color Pop AI"
+description: "Color Pop is a free-to-try coloring app with a library of drawings, brushes and color palettes, plus AI that generates custom pages for you to color."
+source_url: "https://colorpop.ai/"
+featured: false
+category:
+  - "fun-tools"
+  - "illustration"
+  - "art-generators"
+tags:
+  - "mobile-app"
+  - "free-plan"
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/colorpop.ai.ico"
+markdown: "## Overview\n\nColor Pop is a free-to-try coloring app with a library of drawings, brushes and color palettes, plus AI that generates custom pages for you to color.\n\n## Links\n\n- Website: <https://colorpop.ai/>\n\nListed under Fun Tools, Illustration Generators, AI Art Generators.\n"
+updated_at: "2026-12-07 19:52"

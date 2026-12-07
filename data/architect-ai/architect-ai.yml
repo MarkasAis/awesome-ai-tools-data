@@ -1,0 +1,13 @@
+name: "Architect AI"
+description: "Architects convert concept sketches, 3D models or photographs into finished renders within seconds, which speeds up client conversations and presentations."
+source_url: "https://ai-architect.net/"
+featured: false
+category:
+  - "interior-architecture"
+  - "image-to-image"
+  - "design-assistants"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/ai-architect.net.ico"
+markdown: "## Overview\n\nArchitects convert concept sketches, 3D models or photographs into finished renders within seconds, which speeds up client conversations and presentations.\n\n## Links\n\n- Website: <https://ai-architect.net/>\n\nListed under Interior & Architecture, Image to Image, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

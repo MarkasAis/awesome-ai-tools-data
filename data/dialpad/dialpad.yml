@@ -1,0 +1,13 @@
+name: "Dialpad"
+description: "Dialpad combines calling, messaging, meetings and a contact center with AI agents, so businesses can handle sales and support conversations in one app."
+source_url: "https://www.dialpad.com/"
+featured: false
+category:
+  - "customer-support"
+  - "team-collaboration"
+  - "meeting-assistants"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/dialpad.com.ico"
+markdown: "## Overview\n\nDialpad combines calling, messaging, meetings and a contact center with AI agents, so businesses can handle sales and support conversations in one app.\n\n## Links\n\n- Website: <https://www.dialpad.com/>\n\nListed under Customer Support, Team Collaboration, Meeting Assistants.\n"
+updated_at: "2026-12-07 19:52"

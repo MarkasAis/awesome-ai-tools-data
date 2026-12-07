@@ -1,0 +1,13 @@
+name: "Fulltrack AI"
+description: "Fulltrack AI is a smartphone app that follows the cricket ball automatically and gives players detailed performance analytics in real time."
+source_url: "https://fulltrack.ai/"
+featured: false
+category:
+  - "sports-fitness"
+  - "image-recognition"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/fulltrack.ai.ico"
+markdown: "## Overview\n\nFulltrack AI is a smartphone app that follows the cricket ball automatically and gives players detailed performance analytics in real time.\n\n## Links\n\n- Website: <https://fulltrack.ai/>\n\nListed under Sports & Fitness, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

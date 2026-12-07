@@ -1,0 +1,11 @@
+name: "clav"
+description: "An R package providing utilities for conducting cluster (profile) analysis with an emphasis on validating the stability of profiles both within a given data set and across data sets. Created by Jason Bryer and currently active."
+source_url: "https://clav.bryer.org/"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/clav.bryer.org.ico"
+markdown: "## Overview\r\n\r\nclav is an R package for cluster analysis with emphasis on validating the stability of profiles within and across data sets.\r\n\r\n## Features\r\n\r\n- Cluster (profile) analysis utilities\r\n- Profile stability validation\r\n- Within-dataset and across-dataset validation\r\n\r\n## Language\r\n\r\nR\r\n\r\n## Status\r\n\r\nActive\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "Neo4j GraphRAG Python"
+description: "Official Neo4j package for building graph retrieval augmented generation (GraphRAG) applications in Python. Enables developers to create knowledge graphs and implement advanced retrieval methods including graph traversals, text-to-Cypher, and vector searches."
+source_url: "https://github.com/neo4j/neo4j-graphrag-python"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nThe official Neo4j GraphRAG package for Python enables developers to build graph retrieval augmented generation (GraphRAG) applications using the power of Neo4j and Python. It provides a reliable, feature-rich solution with long-term support directly from Neo4j.\r\n\r\n## Features\r\n\r\n- **Knowledge Graph Creation**: Build and manage knowledge graphs from unstructured data\r\n- **Advanced Retrieval Methods**: Graph traversals, text-to-Cypher query generation, vector searches, and full-text searches\r\n- **Hybrid Search**: Combine vector similarity with graph relationships\r\n- **LLM Integration**: Works with popular LLM providers (OpenAI, Anthropic, etc.)\r\n- **Production Ready**: Official support and maintenance from Neo4j\r\n- **Explainable Results**: Graph-based retrieval provides transparent reasoning chains\r\n\r\n## Key Capabilities\r\n\r\n- Entity extraction and relationship mapping\r\n- Multi-hop question answering through graph traversals\r\n- Cypher query generation from natural language\r\n- Integration with vector embeddings for semantic search\r\n- Structured and unstructured data combination\r\n\r\n## Use Cases\r\n\r\n- Question answering over complex, interconnected data\r\n- Multi-hop reasoning tasks\r\n- Knowledge base construction\r\n- Explainable AI applications\r\n- Enterprise knowledge management\r\n\r\n## Pricing\r\n\r\nFree and open-source. Neo4j database licensing applies separately.\n"
+updated_at: "2026-12-07 19:52"

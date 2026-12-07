@@ -1,0 +1,15 @@
+name: "Abby"
+description: "Abby is a mental health companion powered by AI that remembers your history, is reachable at any hour in 88 languages, and matches you with licensed therapists at no cost."
+source_url: "https://abby.gg/"
+featured: false
+category:
+  - "mental-health"
+  - "coaching"
+tags:
+  - "mobile-app"
+  - "multilingual"
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/abby.gg.ico"
+markdown: "## Overview\n\nAbby is a mental health companion powered by AI that remembers your history, is reachable at any hour in 88 languages, and matches you with licensed therapists at no cost.\n\n## Links\n\n- Website: <https://abby.gg/>\n\nListed under Mental Health & Wellbeing, Coaching.\n"
+updated_at: "2026-12-07 19:52"

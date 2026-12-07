@@ -1,0 +1,13 @@
+name: "TeachVerse"
+description: "TeachVerse helps IGCSE students revise by explaining topics to an AI pupil, with topical past papers and mark schemes, an exam-date study plan and flashcards. It is free."
+source_url: "https://teachverse.app/"
+featured: false
+category:
+  - "learning-assistants"
+  - "quizzes-flashcards"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/teachverse.app.ico"
+markdown: "## Overview\n\nTeachVerse helps IGCSE students revise by explaining topics to an AI pupil, with topical past papers and mark schemes, an exam-date study plan and flashcards. It is free.\n\n## Links\n\n- Website: <https://teachverse.app/>\n\nListed under Learning Assistants, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

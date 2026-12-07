@@ -1,0 +1,13 @@
+name: "imageX"
+description: "A credit-based studio for producing and editing pictures from text prompts and reference images, aimed at product photos and store backgrounds."
+source_url: "https://imgex.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "photo-editors"
+  - "background-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/imgex.ai.ico"
+markdown: "## Overview\n\nA credit-based studio for producing and editing pictures from text prompts and reference images, aimed at product photos and store backgrounds.\n\n## Links\n\n- Website: <https://imgex.ai/>\n\nListed under AI Image Generators, AI Photo Editors, Background Generators.\n"
+updated_at: "2026-12-07 19:52"

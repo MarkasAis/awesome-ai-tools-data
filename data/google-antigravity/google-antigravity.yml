@@ -1,0 +1,13 @@
+name: "Google Antigravity"
+description: "Antigravity is Google's agent-first development environment where several AI agents plan, write, test and verify software, using browser automation and Gemini models."
+source_url: "https://antigravity.google/"
+featured: false
+category:
+  - "code-assistants"
+  - "agent-builders"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/antigravity.google.ico"
+markdown: "## Overview\n\nAntigravity is Google's agent-first development environment where several AI agents plan, write, test and verify software, using browser automation and Gemini models.\n\n## Links\n\n- Website: <https://antigravity.google/>\n\nListed under Code Assistants, Agent Builders & Frameworks, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

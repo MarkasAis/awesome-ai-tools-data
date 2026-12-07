@@ -1,0 +1,13 @@
+name: "Subex"
+description: "Subex gives telecom operators AI-based analytics for catching fraud, limiting revenue leakage and managing risk in real time."
+source_url: "https://subex.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "ai-security"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/subex.com.ico"
+markdown: "## Overview\n\nSubex gives telecom operators AI-based analytics for catching fraud, limiting revenue leakage and managing risk in real time.\n\n## Links\n\n- Website: <https://subex.com/>\n\nListed under Data Analysis & BI, AI Security.\n"
+updated_at: "2026-12-07 19:52"

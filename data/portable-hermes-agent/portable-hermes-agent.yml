@@ -1,0 +1,15 @@
+name: "Portable Hermes Agent"
+description: "Portable Hermes Agent packages Hermes Agent as a Windows desktop app with a GUI, about 100 tools and local models through LM Studio, needing no install, Docker or admin rights."
+source_url: "https://github.com/aivrar/portable-hermes-agent"
+featured: false
+category:
+  - "personal-assistants"
+  - "local-ai"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "local"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPortable Hermes Agent packages Hermes Agent as a Windows desktop app with a GUI, about 100 tools and local models through LM Studio, needing no install, Docker or admin rights.\n\n## Links\n\n- Repository: <https://github.com/aivrar/portable-hermes-agent>\n\nLicense: MIT.\n\nListed under Personal Assistants, Local AI.\n"
+updated_at: "2026-12-07 19:52"

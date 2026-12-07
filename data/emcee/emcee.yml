@@ -1,0 +1,14 @@
+name: "emcee"
+description: "emcee generates a Model Context Protocol server for any web service that publishes an OpenAPI specification, so models can call that service."
+source_url: "https://github.com/mattt/emcee"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nemcee generates a Model Context Protocol server for any web service that publishes an OpenAPI specification, so models can call that service.\n\n## Links\n\n- Repository: <https://github.com/mattt/emcee>\n\nLicense: MIT.\n\nListed under Developer Tools, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

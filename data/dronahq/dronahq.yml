@@ -1,0 +1,16 @@
+name: "DronaHQ"
+description: "DronaHQ is a governed enterprise low-code platform for taking internal apps and agents built with AI live, with SSO, role-based access and audit logs, hosted by them or by you."
+source_url: "https://dronahq.com/"
+featured: false
+category:
+  - "no-code-low-code"
+  - "app-builders"
+  - "agent-builders"
+tags:
+  - "enterprise"
+  - "self-hosted"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/dronahq.com.ico"
+markdown: "## Overview\n\nDronaHQ is a governed enterprise low-code platform for taking internal apps and agents built with AI live, with SSO, role-based access and audit logs, hosted by them or by you.\n\n## Links\n\n- Website: <https://dronahq.com/>\n\nListed under No-Code & Low-Code, AI App Builders, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

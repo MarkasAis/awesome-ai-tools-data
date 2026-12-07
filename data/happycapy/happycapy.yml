@@ -1,0 +1,13 @@
+name: "HappyCapy"
+description: "HappyCapy is a computer built for AI agents. Over twenty frontier models, a huge skills library, agent email, connectors and automations all sit inside one secured sandbox."
+source_url: "https://happycapy.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "autonomous-agents"
+  - "agent-infrastructure"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/happycapy.ai.ico"
+markdown: "## Overview\n\nHappyCapy is a computer built for AI agents. Over twenty frontier models, a huge skills library, agent email, connectors and automations all sit inside one secured sandbox.\n\n## Links\n\n- Website: <https://happycapy.ai/>\n\nListed under Agent Builders & Frameworks, Autonomous Agents, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

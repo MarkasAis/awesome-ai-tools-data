@@ -1,0 +1,12 @@
+name: "Vault-0"
+description: "Encrypted secret vault, agent monitor, and x402 wallet for OpenClaw. Handles 402 detection, EIP-3009 signing, and policy-gated auto-settlement for AI agents."
+source_url: "https://github.com/0-Vault/Vault-0"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nVault-0 is an encrypted secret vault, agent monitor, and x402 wallet designed for OpenClaw. It handles 402 payment detection, EIP-3009 signing, and policy-gated auto-settlement for AI agent workflows.\r\n\r\n## Features\r\n\r\n- Encrypted secret vault for agent credentials\r\n- Agent monitoring capabilities\r\n- x402 wallet integration\r\n- 402 payment detection\r\n- EIP-3009 signing\r\n- Policy-gated auto-settlement\r\n\r\n## Pricing\r\n\r\nOpen source on GitHub.\r\n\r\n## Deployment\r\n\r\nSelf-hosted.\r\n\r\n## Repository\r\n\r\nhttps://github.com/0-Vault/Vault-0\n"
+updated_at: "2026-12-07 19:52"

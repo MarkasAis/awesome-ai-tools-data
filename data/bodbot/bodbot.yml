@@ -1,0 +1,13 @@
+name: "BodBot"
+description: "BodBot acts as a digital fitness trainer, dietitian and coach, creating nutrition and training plans tailored to you at no cost, toward goals in fitness, sport or health."
+source_url: "https://bodbot.com/"
+featured: false
+category:
+  - "sports-fitness"
+  - "coaching"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/bodbot.com.ico"
+markdown: "## Overview\n\nBodBot acts as a digital fitness trainer, dietitian and coach, creating nutrition and training plans tailored to you at no cost, toward goals in fitness, sport or health.\n\n## Links\n\n- Website: <https://bodbot.com/>\n\nListed under Sports & Fitness, Coaching.\n"
+updated_at: "2026-12-07 19:52"

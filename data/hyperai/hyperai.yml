@@ -1,0 +1,13 @@
+name: "HyperAI"
+description: "HyperAI rents dedicated NVIDIA GPU servers to AI teams, with uptime guarantees and named engineers for support."
+source_url: "https://hyperai.ai/"
+featured: false
+category:
+  - "gpu-cloud"
+  - "model-apis-hosting"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/hyperai.ai.ico"
+markdown: "## Overview\n\nHyperAI rents dedicated NVIDIA GPU servers to AI teams, with uptime guarantees and named engineers for support.\n\n## Links\n\n- Website: <https://hyperai.ai/>\n\nListed under GPU Cloud, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

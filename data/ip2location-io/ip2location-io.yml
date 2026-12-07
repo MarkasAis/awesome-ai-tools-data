@@ -1,0 +1,13 @@
+name: "IP2Location.io"
+description: "Freemium, fast, and reliable IP geolocation API. Get data like city, coordinates, ISP, ASN, AS data and more. The free plan includes 50k credits per month. IP2Location.io also offers 500 free WHOIS and hosted domain lookups per month."
+source_url: "https://www.ip2location.io/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/ip2location.io.ico"
+markdown: "## Overview\r\n\r\nIP2Location.io is a freemium IP geolocation API.\r\n\r\n## Features\r\n\r\n- IP geolocation data (city, coordinates, ISP, ASN, AS data)\r\n- Free plan: 50k credits per month\r\n- 500 free WHOIS and hosted domain lookups per month\r\n\r\n## Pricing\r\n\r\nFree plan includes 50k credits per month.\n"
+updated_at: "2026-12-07 19:52"

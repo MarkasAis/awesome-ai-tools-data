@@ -1,0 +1,13 @@
+name: "Springworks"
+description: "Springworks, the company behind SpringVerify, builds HR software for hiring, fast background checks and staff recognition inside Slack and Teams, with AI in recruitment."
+source_url: "https://springworks.in/"
+featured: false
+category:
+  - "recruiting-hr"
+  - "document-extraction"
+tags:
+  - "plugin"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/springworks.in.ico"
+markdown: "## Overview\n\nSpringworks, the company behind SpringVerify, builds HR software for hiring, fast background checks and staff recognition inside Slack and Teams, with AI in recruitment.\n\n## Links\n\n- Website: <https://springworks.in/>\n\nListed under Recruiting & HR, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

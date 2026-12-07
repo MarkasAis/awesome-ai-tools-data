@@ -1,0 +1,11 @@
+name: "MixGenie"
+description: "MixGenie is an AI music generation tool, published on the Dice la canción site, for making songs with artificial intelligence."
+source_url: "https://dicelacancion.com/"
+featured: false
+category:
+  - "music-generators"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/dicelacancion.com.ico"
+markdown: "## Overview\n\nMixGenie is an AI music generation tool, published on the Dice la canción site, for making songs with artificial intelligence.\n\n## Links\n\n- Website: <https://dicelacancion.com/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

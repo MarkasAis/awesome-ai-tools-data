@@ -1,0 +1,11 @@
+name: "TechScreen"
+description: "TechScreen gives candidates real-time answers and coding help during live technical interviews, working in a way the interviewer cannot see."
+source_url: "https://techscreen.app/"
+featured: false
+category:
+  - "interview-prep"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/techscreen.app.ico"
+markdown: "## Overview\n\nTechScreen gives candidates real-time answers and coding help during live technical interviews, working in a way the interviewer cannot see.\n\n## Links\n\n- Website: <https://techscreen.app/>\n\nListed under Interview Prep.\n"
+updated_at: "2026-12-07 19:52"

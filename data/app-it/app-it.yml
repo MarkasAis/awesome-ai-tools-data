@@ -1,0 +1,16 @@
+name: "app-it"
+description: "app-it is a skill for Claude Code and Codex that converts a web project on your disk into a macOS app launched from the Dock with a window, name and icon of its own, and no Electron or Tauri."
+source_url: "https://github.com/Christian-Katzmann/app-it"
+featured: false
+category:
+  - "developer-tools"
+  - "app-builders"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "local"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\napp-it is a skill for Claude Code and Codex that converts a web project on your disk into a macOS app launched from the Dock with a window, name and icon of its own, and no Electron or Tauri.\n\n## Links\n\n- Repository: <https://github.com/Christian-Katzmann/app-it>\n\nLicense: MIT.\n\nListed under Developer Tools, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

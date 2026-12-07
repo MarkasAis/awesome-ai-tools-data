@@ -1,0 +1,14 @@
+name: "讯飞会议"
+description: "iFlytek's cloud video meeting system with AI transcription and translation, supporting more than 500 participants and offering conferencing terminals and enterprise solutions."
+source_url: "https://meeting.iflyrec.com/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "transcription"
+  - "team-collaboration"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/meeting.iflyrec.com.ico"
+markdown: "## Overview\n\niFlytek's cloud video meeting system with AI transcription and translation, supporting more than 500 participants and offering conferencing terminals and enterprise solutions.\n\n## Links\n\n- Website: <https://meeting.iflyrec.com/>\n\nListed under Meeting Assistants, Transcription, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

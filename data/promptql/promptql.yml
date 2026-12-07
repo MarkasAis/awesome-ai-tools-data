@@ -1,0 +1,12 @@
+name: "PromptQL"
+description: "PromptQL is a single workspace where a team and AI chat and work together, meant to stand in for separate messaging, notes and assistant apps."
+source_url: "https://promptql.io/"
+featured: false
+category:
+  - "team-collaboration"
+  - "knowledge-management"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/promptql.io.ico"
+markdown: "## Overview\n\nPromptQL is a single workspace where a team and AI chat and work together, meant to stand in for separate messaging, notes and assistant apps.\n\n## Links\n\n- Website: <https://promptql.io/>\n\nListed under Team Collaboration, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "CodeQL (GitHub)"
+description: "CodeQL is GitHub's semantic code analysis engine, used to find security vulnerabilities and quality problems by querying code as data."
+source_url: "https://codeql.github.com/"
+featured: false
+category:
+  - "code-review"
+  - "ai-security"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/codeql.github.com.ico"
+markdown: "## Overview\n\nCodeQL is GitHub's semantic code analysis engine, used to find security vulnerabilities and quality problems by querying code as data.\n\n## Links\n\n- Website: <https://codeql.github.com/>\n\nListed under Code Review, AI Security.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Comp AI"
+description: "Comp AI is open-source software that helps companies prepare for GDPR, ISO 27001 and SOC 2 audits, using AI to keep watch on systems and gather proof."
+source_url: "https://trycomp.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "ai-governance"
+tags:
+  - "open-source"
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/trycomp.ai.ico"
+markdown: "## Overview\n\nComp AI is open-source software that helps companies prepare for GDPR, ISO 27001 and SOC 2 audits, using AI to keep watch on systems and gather proof.\n\n## Links\n\n- Website: <https://trycomp.ai/>\n\nListed under Workflow Automation, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

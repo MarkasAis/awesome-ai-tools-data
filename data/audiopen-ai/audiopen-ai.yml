@@ -1,0 +1,14 @@
+name: "AudioPen AI"
+description: "Ramble into a voice note and AudioPen writes it up as clear text in the style you pick, supporting several languages."
+source_url: "https://audiopen.ai/"
+featured: false
+category:
+  - "speech-to-text"
+  - "note-taking"
+  - "writing-assistants"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/audiopen.ai.ico"
+markdown: "## Overview\n\nRamble into a voice note and AudioPen writes it up as clear text in the style you pick, supporting several languages.\n\n## Links\n\n- Website: <https://audiopen.ai/>\n\nListed under Speech to Text, Notes, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

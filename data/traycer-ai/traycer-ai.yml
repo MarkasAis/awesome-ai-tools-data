@@ -1,0 +1,15 @@
+name: "Traycer AI"
+description: "Traycer is a no-cost desktop app with public code that runs several coding agents side by side, including Cursor, Codex and Claude Code, each in its own worktree with shared specs."
+source_url: "https://traycer.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/traycer.ai.ico"
+markdown: "## Overview\n\nTraycer is a no-cost desktop app with public code that runs several coding agents side by side, including Cursor, Codex and Claude Code, each in its own worktree with shared specs.\n\n## Links\n\n- Website: <https://traycer.ai/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

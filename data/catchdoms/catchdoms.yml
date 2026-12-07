@@ -1,0 +1,13 @@
+name: "CatchDoms"
+description: "Aggregator of expired and dropping domain listings from 16"
+source_url: "https://catchdoms.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/catchdoms.com.ico"
+markdown: "## Overview\r\n\r\nCatchDoms is an aggregator of expired and dropping domain listings.\r\n\r\n## Features\r\n\r\n- Aggregates from 16 marketplaces\r\n- SEO enrichment (backlinks, Trust Flow, Wayback history)\r\n- Quality score\r\n- Free plan: 10 unlocked listings, 5 favorites, 3 saved searches\r\n- 7-day Pro trial includes full REST API and MCP server access\r\n\r\n## Pricing\r\n\r\nFree plan: 10 unlocked listings, 5 favorites, 3 saved searches.\n"
+updated_at: "2026-12-07 19:52"

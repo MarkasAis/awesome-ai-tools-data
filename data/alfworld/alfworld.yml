@@ -1,0 +1,12 @@
+name: "ALFWorld"
+description: "Text-based embodied agents environment for interactive text-based agent testing, providing aligned text and embodied environments for agent research."
+source_url: "https://alfworld.github.io/"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/alfworld.github.io.ico"
+markdown: "## Overview\r\n\r\nALFWorld provides text-based embodied agents in interactive environments, aligned with text and embodied environments for agent research.\r\n\r\n## Features\r\n\r\n- Text-based embodied agent environment\r\n- Interactive text environments\r\n- Agent research platform\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

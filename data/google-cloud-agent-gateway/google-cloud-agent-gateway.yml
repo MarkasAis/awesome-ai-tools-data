@@ -1,0 +1,11 @@
+name: "Google Cloud Agent Gateway"
+description: "Enforcement point in the Gemini Enterprise Agent Platform that applies access policies, mTLS, agent identities, and MCP security to agent-to-agent and agent-to-tool traffic. Proprietary commercial product offered by Google Cloud."
+source_url: "https://docs.cloud.google.com/gemini-enterprise-agent-platform/govern/gateways/agent-gateway-overview"
+featured: false
+category:
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.cloud.google.com.ico"
+markdown: "## Overview\r\n\r\nGoogle Cloud Agent Gateway is an enforcement point in the Gemini Enterprise Agent Platform that applies access policies, mTLS, agent identities, and MCP security to agent-to-agent and agent-to-tool traffic.\r\n\r\n## Features\r\n\r\n- Access policies\r\n- mTLS\r\n- Agent identities\r\n- MCP security\r\n- Agent-to-agent and agent-to-tool traffic governance\r\n\r\n## Pricing Model\r\n\r\nCommercial/Google Cloud pricing.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://docs.cloud.google.com/gemini-enterprise-agent-platform/govern/gateways/agent-gateway-overview#core-governance-components\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "CoreSpeed"
+description: "Cloud for agents: paste one line and an existing agent gains 5,000+ tools, shared team memory and a place to run, with approval controls and one bill."
+source_url: "https://corespeed.io/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "agent-builders"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/corespeed.io.ico"
+markdown: "## Overview\n\nCloud for agents: paste one line and an existing agent gains 5,000+ tools, shared team memory and a place to run, with approval controls and one bill.\n\n## Links\n\n- Website: <https://corespeed.io/>\n\nListed under Agent Infrastructure, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

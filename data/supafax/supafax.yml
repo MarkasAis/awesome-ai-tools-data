@@ -1,0 +1,13 @@
+name: "Supafax"
+description: "Supafax works inside Gmail and Outlook to draft replies, schedule meetings and rank your emails by priority."
+source_url: "https://supafax.com/"
+featured: false
+category:
+  - "email-assistants"
+  - "calendar-scheduling"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/supafax.com.ico"
+markdown: "## Overview\n\nSupafax works inside Gmail and Outlook to draft replies, schedule meetings and rank your emails by priority.\n\n## Links\n\n- Website: <https://supafax.com/>\n\nListed under Email Assistants, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

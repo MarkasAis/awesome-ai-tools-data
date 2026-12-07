@@ -1,0 +1,15 @@
+name: "Vibe-Coding Prompt Template"
+description: "This planning workflow has five steps, from research through PRD and tech design to AGENTS.md and the build, and its CLI quizzes you and writes the documents that your coding agent consumes. Free and open source."
+source_url: "https://github.com/KhazP/vibe-coding-prompt-template"
+featured: false
+category:
+  - "prompt-tools"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "cli"
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThis planning workflow has five steps, from research through PRD and tech design to AGENTS.md and the build, and its CLI quizzes you and writes the documents that your coding agent consumes. Free and open source.\n\n## Links\n\n- Repository: <https://github.com/KhazP/vibe-coding-prompt-template>\n\nLicense: MIT.\n\nListed under Prompt Tools, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

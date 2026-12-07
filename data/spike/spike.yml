@@ -1,0 +1,13 @@
+name: "Spike"
+description: "Spike is an inbox app that presents email as conversation, with AI features plus built-in video meetings, to-dos and notes for teams."
+source_url: "https://spikenow.com/"
+featured: false
+category:
+  - "email-assistants"
+  - "team-collaboration"
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/spikenow.com.ico"
+markdown: "## Overview\n\nSpike is an inbox app that presents email as conversation, with AI features plus built-in video meetings, to-dos and notes for teams.\n\n## Links\n\n- Website: <https://spikenow.com/>\n\nListed under Email Assistants, Team Collaboration, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

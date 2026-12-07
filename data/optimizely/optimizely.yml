@@ -1,0 +1,13 @@
+name: "Optimizely"
+description: "Optimizely is a cloud-hosted platform for vector-driven personalization and A/B testing, with auto-scaling infrastructure and enterprise integrations. Aimed at marketing teams, it needs no vector database management."
+source_url: "https://www.optimizely.com/"
+featured: false
+category:
+  - "marketing-content"
+  - "ecommerce"
+  - "vector-databases"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/optimizely.com.ico"
+markdown: "## Overview\r\n\r\nOptimizely is an experience optimization platform that provides recommendations, targeting, and testing without requiring a separate vector database infrastructure. It delivers personalization and experimentation at the application level.\r\n\r\n## Features\r\n\r\n- **A/B testing**: rigorous experimentation framework for digital experiences\r\n- **Recommendations**: personalized content and product suggestions\r\n- **Targeting**: rule-based and AI-driven audience segmentation\r\n- **Full-stack experimentation**: client-side and server-side testing\r\n- **Minimal infrastructure setup**: operates at the application layer, avoiding DB management\r\n\r\n## Best For\r\n\r\nMarketing and growth teams that want turnkey personalization and experimentation with minimal engineering overhead.\r\n\r\n## Pricing\r\n\r\nUsage-based and enterprise pricing tiers available; contact sales for details.\n"
+updated_at: "2026-12-07 19:52"

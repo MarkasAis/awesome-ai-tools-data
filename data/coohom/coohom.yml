@@ -1,0 +1,13 @@
+name: "Coohom"
+description: "Coohom is free 3D home design software with an online floor plan planner for creating room layouts and realistic visualizations."
+source_url: "https://coohom.com/"
+featured: false
+category:
+  - "interior-architecture"
+  - "3d-generators"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/coohom.com.ico"
+markdown: "## Overview\n\nCoohom is free 3D home design software with an online floor plan planner for creating room layouts and realistic visualizations.\n\n## Links\n\n- Website: <https://coohom.com/>\n\nListed under Interior & Architecture, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

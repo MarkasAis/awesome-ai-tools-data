@@ -1,0 +1,13 @@
+name: "Mavenoid"
+description: "Mavenoid is a support agent for hardware companies' products, solving complicated problems with spoken, written and visual guidance plus live help."
+source_url: "https://mavenoid.com/"
+featured: false
+category:
+  - "customer-support"
+  - "knowledge-management"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/mavenoid.com.ico"
+markdown: "## Overview\n\nMavenoid is a support agent for hardware companies' products, solving complicated problems with spoken, written and visual guidance plus live help.\n\n## Links\n\n- Website: <https://mavenoid.com/>\n\nListed under Customer Support, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

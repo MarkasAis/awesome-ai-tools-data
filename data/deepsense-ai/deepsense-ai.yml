@@ -1,0 +1,14 @@
+name: "deepsense.ai"
+description: "deepsense.ai is a consulting and software firm that builds tailored AI for enterprises, with expertise in language models, MLOps, computer vision and automation."
+source_url: "https://deepsense.ai/"
+featured: false
+category:
+  - "developer-tools"
+  - "ml-platforms"
+  - "image-recognition"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/deepsense.ai.ico"
+markdown: "## Overview\n\ndeepsense.ai is a consulting and software firm that builds tailored AI for enterprises, with expertise in language models, MLOps, computer vision and automation.\n\n## Links\n\n- Website: <https://deepsense.ai/>\n\nListed under Developer Tools, ML Platforms & Training, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

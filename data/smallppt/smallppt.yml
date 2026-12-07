@@ -1,0 +1,12 @@
+name: "Smallppt"
+description: "Smallppt generates presentations from ideas with AI, using templates, and lets people refine the content and edit together."
+source_url: "https://smallppt.com/"
+featured: false
+category:
+  - "presentations"
+  - "content-generators"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/smallppt.com.ico"
+markdown: "## Overview\n\nSmallppt generates presentations from ideas with AI, using templates, and lets people refine the content and edit together.\n\n## Links\n\n- Website: <https://smallppt.com/>\n\nListed under Presentation Makers, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

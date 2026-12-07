@@ -1,0 +1,11 @@
+name: "Vijil Dome"
+description: "Vijil Dome is a guardrails-as-a-service platform that provides a hosted guardrail API using fine-tuned LLMs and custom ML models to evaluate prompts and responses. It covers known jailbreak scenarios including 15+ DAN-style attacks and offers integration with monitoring tools like Weights & Biases."
+source_url: "https://www.vijil.ai/"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/vijil.ai.ico"
+markdown: "# Vijil Dome\r\n\r\nVijil Dome is a guardrails-as-a-service platform that provides a hosted guardrail API using fine-tuned LLMs and custom ML models to evaluate prompts and responses. It covers known jailbreak scenarios including 15+ DAN-style attacks and offers integration with monitoring tools like Weights & Biases.\r\n\r\n[https://www.vijil.ai/](https://www.vijil.ai/)\n"
+updated_at: "2026-12-07 19:52"

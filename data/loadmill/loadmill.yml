@@ -1,0 +1,12 @@
+name: "Loadmill"
+description: "Automatically create API and load tests by analyzing network traffic. Simulate up to 50 concurrent users for up to 60 minutes for free monthly."
+source_url: "https://loadmill.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/loadmill.com.ico"
+markdown: "## Overview\r\n\r\nLoadmill automatically creates API and load tests by analyzing network traffic. It enables teams to generate tests from real user behavior captured in network requests.\r\n\r\n## Features\r\n\r\n- Automatically create API tests by analyzing network traffic\r\n- Automatically create load tests by analyzing network traffic\r\n- Simulate up to 50 concurrent users\r\n- Up to 60 minutes test duration for free monthly\r\n\r\n## Pricing\r\n\r\nFree tier available with limited concurrent users and duration.\n"
+updated_at: "2026-12-07 19:52"

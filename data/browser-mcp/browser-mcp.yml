@@ -1,0 +1,12 @@
+name: "Browser MCP"
+description: "Popular MCP server that automates the user's own local browser, preserving logged-in sessions and avoiding bot detection."
+source_url: "https://github.com/BrowserMCP/mcp"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Browser MCP\r\n\r\n## Overview\r\n\r\nBrowser MCP is a popular MCP server that automates the user's own local browser, preserving logged-in sessions and avoiding bot detection.\r\n\r\n## Features\r\n\r\n- MCP server for browser automation\r\n- Preserves logged-in sessions\r\n- Avoids bot detection\r\n- 6.5k+ stars on GitHub\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

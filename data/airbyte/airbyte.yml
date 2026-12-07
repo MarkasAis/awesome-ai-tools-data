@@ -1,0 +1,14 @@
+name: "Airbyte"
+description: "Airbyte is an open-source ELT tool that moves data from 700-plus sources, runs in your own VPC or on its cloud, and supplies AI agents with data you own."
+source_url: "https://airbyte.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/airbyte.com.ico"
+markdown: "## Overview\n\nAirbyte is an open-source ELT tool that moves data from 700-plus sources, runs in your own VPC or on its cloud, and supplies AI agents with data you own.\n\n## Links\n\n- Website: <https://airbyte.com/>\n\nListed under Data Analysis & BI, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

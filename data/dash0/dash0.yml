@@ -1,0 +1,12 @@
+name: "Dash0"
+description: "Dash0 is an observability platform built natively on OpenTelemetry, bringing logs, metrics and traces together with open standards and cost control."
+source_url: "https://dash0.com/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "devops-cloud"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/dash0.com.ico"
+markdown: "## Overview\n\nDash0 is an observability platform built natively on OpenTelemetry, bringing logs, metrics and traces together with open standards and cost control.\n\n## Links\n\n- Website: <https://dash0.com/>\n\nListed under Monitoring & Logs, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

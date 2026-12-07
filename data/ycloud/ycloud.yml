@@ -1,0 +1,15 @@
+name: "YCloud"
+description: "YCloud is a WhatsApp CRM and chatbot platform built on the WhatsApp API, for businesses that market, sell and support customers over chat, with a free plan."
+source_url: "https://ycloud.com/"
+featured: false
+category:
+  - "customer-support"
+  - "crm"
+  - "chatbot-builders"
+tags:
+  - "free-plan"
+  - "api"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/ycloud.com.ico"
+markdown: "## Overview\n\nYCloud is a WhatsApp CRM and chatbot platform built on the WhatsApp API, for businesses that market, sell and support customers over chat, with a free plan.\n\n## Links\n\n- Website: <https://ycloud.com/>\n\nListed under Customer Support, CRM, Chatbot Builders.\n"
+updated_at: "2026-12-07 19:52"

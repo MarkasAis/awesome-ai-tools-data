@@ -1,0 +1,13 @@
+name: "Tana"
+description: "Tana is a meeting workspace where teams connect their own AI assistant, which reads the live transcript and shared screen without a bot in the call."
+source_url: "https://tana.inc/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "note-taking"
+  - "knowledge-management"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/tana.inc.ico"
+markdown: "## Overview\n\nTana is a meeting workspace where teams connect their own AI assistant, which reads the live transcript and shared screen without a bot in the call.\n\n## Links\n\n- Website: <https://tana.inc/>\n\nListed under Meeting Assistants, Notes, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

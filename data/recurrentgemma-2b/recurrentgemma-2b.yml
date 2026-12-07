@@ -1,0 +1,11 @@
+name: "RecurrentGemma-2B"
+description: "Google DeepMind's 2B parameter model using the novel Griffin architecture combining linear recurrences with local attention. Achieves comparable performance to Gemma-2B while using less memory and enabling faster long-sequence inference."
+source_url: "https://huggingface.co/google/recurrentgemma-2b-it"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nRecurrentGemma is a family of open-weights language models from Google DeepMind based on the novel Griffin architecture. This represents a significant departure from transformer-only models, combining linear recurrences with local attention.\r\n\r\n## Griffin Architecture Innovation\r\n\r\nThe Griffin architecture achieves:\r\n- Fast inference on long sequences\r\n- Fixed-sized state reducing memory use\r\n- Efficient long-context generation\r\n- Strong language understanding\r\n- Excellent instruction-following\r\n\r\n## Performance vs Traditional Transformers\r\n\r\nCompared to Gemma-2B:\r\n- Comparable task performance\r\n- Lower memory requirements\r\n- Faster inference on long sequences\r\n- Trained on fewer tokens\r\n- Better efficiency-to-performance ratio\r\n\r\n## Model Variants\r\n\r\n- **RecurrentGemma-2B**: Base pre-trained model\r\n- **RecurrentGemma-2B-IT**: Instruction-tuned variant\r\n\r\n## Technical Details\r\n\r\n- Parameters: 2 billion\r\n- Architecture: Griffin (linear recurrence + local attention)\r\n- State Size: Fixed, enabling efficient long-context inference\r\n- Training: High-quality curated data\r\n\r\n## Use Cases\r\n\r\n- Long document processing\r\n- Streaming text generation\r\n- Memory-constrained environments\r\n- Mobile and edge deployment\r\n- Real-time inference\r\n\r\n## Memory Advantages\r\n\r\n- Requires less memory than Gemma-2B\r\n- Fixed state size enables better memory prediction\r\n- Efficient for long context windows\r\n- Better resource utilization\r\n\r\n## Licensing\r\n\r\nOpen-weights model from Google DeepMind with permissive licensing for research and commercial use.\n"
+updated_at: "2026-12-07 19:52"

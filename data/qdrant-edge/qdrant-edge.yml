@@ -1,0 +1,11 @@
+name: "Qdrant Edge"
+description: "Rust-based edge-deployable vector search engine with filtered ANN"
+source_url: "https://qdrant.tech/edge"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/qdrant.tech.ico"
+markdown: "## Overview\r\n\r\nEmbedded vector search for edge devices.\r\n\r\n## Features\r\n\r\n- Filtered ANN (HNSW)\r\n- Payload filtering\r\n- Multi-modal support\r\n- Disk-persistent\r\n- Offline edge deployment\r\n- High QPS low-latency\r\n\r\n## Use Cases\r\n\r\n- Real-time recommendations\r\n- Semantic search on-device\r\n\r\n## Comparisons\r\n\r\n- Lighter, Rust perf vs Weaviate\r\n- Open-source alt vs Pinecone\r\n\r\n## Pricing\r\n\r\nOpen-source, free.\n"
+updated_at: "2026-12-07 19:52"

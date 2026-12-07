@@ -1,0 +1,14 @@
+name: "ScriptMe"
+description: "ScriptMe transcribes audio and video quicker than playback in over 31 languages, then adds subtitles, translates and exports them in many file formats."
+source_url: "https://scriptme.io/"
+featured: false
+category:
+  - "transcription"
+  - "captions-subtitles"
+  - "video-translation-dubbing"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/scriptme.io.ico"
+markdown: "## Overview\n\nScriptMe transcribes audio and video quicker than playback in over 31 languages, then adds subtitles, translates and exports them in many file formats.\n\n## Links\n\n- Website: <https://scriptme.io/>\n\nListed under Transcription, Captions & Subtitles, Video Translation & Dubbing.\n"
+updated_at: "2026-12-07 19:52"

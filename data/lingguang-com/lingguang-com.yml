@@ -1,0 +1,14 @@
+name: "灵光"
+description: "Ant Group's multimodal assistant for chat, writing, drawing, translation and coding, able to produce small apps and interactive 3D models from a plain-language request."
+source_url: "https://lingguang.com/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "app-builders"
+  - "personal-assistants"
+tags:
+  - "mobile-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/lingguang.com.ico"
+markdown: "## Overview\n\nAnt Group's multimodal assistant for chat, writing, drawing, translation and coding, able to produce small apps and interactive 3D models from a plain-language request.\n\n## Links\n\n- Website: <https://lingguang.com/>\n\nListed under AI Chatbots, AI App Builders, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

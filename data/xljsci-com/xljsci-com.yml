@@ -1,0 +1,14 @@
+name: "小绿鲸"
+description: "Xiaolvjing is a cloud reader for English scientific papers, using its own AI model plus tools for topic selection, literature review, experiment design, statistics and writing."
+source_url: "https://www.xljsci.com/"
+featured: false
+category:
+  - "research-tools"
+  - "pdf-tools"
+  - "translation"
+tags:
+  - "plugin"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/xljsci.com.ico"
+markdown: "## Overview\n\nXiaolvjing is a cloud reader for English scientific papers, using its own AI model plus tools for topic selection, literature review, experiment design, statistics and writing.\n\n## Links\n\n- Website: <https://www.xljsci.com/>\n\nListed under Research Tools, PDF Tools, Translation.\n"
+updated_at: "2026-12-07 19:52"

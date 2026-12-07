@@ -1,0 +1,13 @@
+name: "Huntr"
+description: "Huntr keeps your job hunt organized, writes custom resumes and cover letters using AI, and autofills applications with one click."
+source_url: "https://huntr.co/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+tags:
+  - "browser-extension"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/huntr.co.ico"
+markdown: "## Overview\n\nHuntr keeps your job hunt organized, writes custom resumes and cover letters using AI, and autofills applications with one click.\n\n## Links\n\n- Website: <https://huntr.co/>\n\nListed under Job Search, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

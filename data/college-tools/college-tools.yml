@@ -1,0 +1,14 @@
+name: "College Tools"
+description: "College Tools, now called Mindko, is an AI homework helper covering every subject and level, with integration for major learning platforms and a Chrome extension."
+source_url: "https://www.mindko.com/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+  - "browser-assistants"
+tags:
+  - "browser-extension"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/mindko.com.ico"
+markdown: "## Overview\n\nCollege Tools, now called Mindko, is an AI homework helper covering every subject and level, with integration for major learning platforms and a Chrome extension.\n\n## Links\n\n- Website: <https://www.mindko.com/>\n\nListed under Homework Help, Learning Assistants, Browser Assistants & Extensions.\n"
+updated_at: "2026-12-07 19:52"

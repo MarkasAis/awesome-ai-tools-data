@@ -1,0 +1,13 @@
+name: "Softr"
+description: "Softr lets teams build internal tools and business apps without much code, describing what they need in plain language and getting permissions built in."
+source_url: "https://softr.io/"
+featured: false
+category:
+  - "no-code-low-code"
+  - "app-builders"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/softr.io.ico"
+markdown: "## Overview\n\nSoftr lets teams build internal tools and business apps without much code, describing what they need in plain language and getting permissions built in.\n\n## Links\n\n- Website: <https://softr.io/>\n\nListed under No-Code & Low-Code, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

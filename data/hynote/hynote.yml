@@ -1,0 +1,14 @@
+name: "HyNote"
+description: "An AI note taker that records, transcribes and summarizes meetings, voice memos and PDFs. Starting is free."
+source_url: "https://hynote.ai/"
+featured: false
+category:
+  - "note-taking"
+  - "meeting-assistants"
+  - "transcription"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/hynote.ai.ico"
+markdown: "## Overview\n\nAn AI note taker that records, transcribes and summarizes meetings, voice memos and PDFs. Starting is free.\n\n## Links\n\n- Website: <https://hynote.ai/>\n\nListed under Notes, Meeting Assistants, Transcription.\n"
+updated_at: "2026-12-07 19:52"

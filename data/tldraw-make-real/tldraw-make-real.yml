@@ -1,0 +1,12 @@
+name: "tldraw Make Real"
+description: "Make Real lets you sketch a user interface on a tldraw canvas and uses AI to convert the drawing into working HTML and CSS you can preview right away."
+source_url: "https://makereal.tldraw.com/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "website-builders"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/makereal.tldraw.com.ico"
+markdown: "## Overview\n\nMake Real lets you sketch a user interface on a tldraw canvas and uses AI to convert the drawing into working HTML and CSS you can preview right away.\n\n## Links\n\n- Website: <https://makereal.tldraw.com/>\n\nListed under UI & UX Design, AI Website Builders.\n"
+updated_at: "2026-12-07 19:52"

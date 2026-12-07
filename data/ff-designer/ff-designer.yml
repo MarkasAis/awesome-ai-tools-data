@@ -1,0 +1,12 @@
+name: "FF Designer"
+description: "FF Designer is FlutterFlow's separate design tool: write prompts to get app screens, edit them visually, then send the result onward to FlutterFlow or to Codex or Claude Code."
+source_url: "https://designer.flutterflow.io/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "app-builders"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/designer.flutterflow.io.ico"
+markdown: "## Overview\n\nFF Designer is FlutterFlow's separate design tool: write prompts to get app screens, edit them visually, then send the result onward to FlutterFlow or to Codex or Claude Code.\n\n## Links\n\n- Website: <https://designer.flutterflow.io/>\n\nListed under UI & UX Design, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

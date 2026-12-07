@@ -1,0 +1,13 @@
+name: "EGC"
+description: "EGC is an MCP server holding persistent memory for over a dozen AI coding tools; its SQLite state outlasts context resets and keeps Cursor, Gemini CLI, Claude Code and more aligned."
+source_url: "https://github.com/Fmarzochi/EGC"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nEGC is an MCP server holding persistent memory for over a dozen AI coding tools; its SQLite state outlasts context resets and keeps Cursor, Gemini CLI, Claude Code and more aligned.\n\n## Links\n\n- Repository: <https://github.com/Fmarzochi/EGC>\n\nLicense: Apache-2.0.\n\nListed under Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

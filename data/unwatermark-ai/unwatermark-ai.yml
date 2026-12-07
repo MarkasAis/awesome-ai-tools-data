@@ -1,0 +1,13 @@
+name: "Unwatermark AI"
+description: "Unwatermark AI erases watermarks, logos, captions and stray objects from images and clips online, detecting them automatically or letting you brush them out by hand."
+source_url: "https://unwatermark.ai/"
+featured: false
+category:
+  - "photo-editors"
+  - "video-editors"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/unwatermark.ai.ico"
+markdown: "## Overview\n\nUnwatermark AI erases watermarks, logos, captions and stray objects from images and clips online, detecting them automatically or letting you brush them out by hand.\n\n## Links\n\n- Website: <https://unwatermark.ai/>\n\nListed under AI Photo Editors, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

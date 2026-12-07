@@ -1,0 +1,15 @@
+name: "ReevesAgents"
+description: "ReevesAgents runs about twenty coding CLIs, such as Claude Code, Codex, Kimi and OpenCode, in tmux panes next to each other, controlled through a terminal UI, a local web interface or an MCP server."
+source_url: "https://github.com/mertkayacs/reevesagents"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nReevesAgents runs about twenty coding CLIs, such as Claude Code, Codex, Kimi and OpenCode, in tmux panes next to each other, controlled through a terminal UI, a local web interface or an MCP server.\n\n## Links\n\n- Repository: <https://github.com/mertkayacs/reevesagents>\n\nLicense: Apache-2.0.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

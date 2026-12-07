@@ -1,0 +1,14 @@
+name: "GetGenie AI"
+description: "A WordPress writing and SEO assistant that drafts blog posts and product copy, aiming to get content cited by ChatGPT, Perplexity and Google's AI Overview."
+source_url: "https://getgenie.ai/"
+featured: false
+category:
+  - "seo-writing"
+  - "ai-search-visibility"
+  - "blog-writing"
+tags:
+  - "plugin"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/getgenie.ai.ico"
+markdown: "## Overview\n\nA WordPress writing and SEO assistant that drafts blog posts and product copy, aiming to get content cited by ChatGPT, Perplexity and Google's AI Overview.\n\n## Links\n\n- Website: <https://getgenie.ai/>\n\nListed under SEO Writing, AI Search Visibility (GEO), Blog Writing.\n"
+updated_at: "2026-12-07 19:52"

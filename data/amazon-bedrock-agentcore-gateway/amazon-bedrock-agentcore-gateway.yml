@@ -1,0 +1,11 @@
+name: "Amazon Bedrock AgentCore Gateway"
+description: "Managed AWS entry point for agent traffic that turns APIs and Lambda functions into MCP tools, fronts other agents including A2A traffic, and routes inference across model providers. Proprietary commercial product offered by AWS."
+source_url: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/gateway.html"
+featured: false
+category:
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.aws.amazon.com.ico"
+markdown: "## Overview\r\n\r\nAmazon Bedrock AgentCore Gateway is a managed AWS entry point for agent traffic that turns APIs and Lambda functions into MCP tools, fronts other agents including A2A traffic, and routes inference across model providers.\r\n\r\n## Features\r\n\r\n- Turns APIs and Lambda functions into MCP tools\r\n- Fronts other agents including A2A traffic\r\n- Routes inference across model providers\r\n- Managed AWS service\r\n\r\n## Pricing Model\r\n\r\nCommercial/AWS pricing.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/gateway.html#gateway-core-concepts-connectivity-layer\n"
+updated_at: "2026-12-07 19:52"

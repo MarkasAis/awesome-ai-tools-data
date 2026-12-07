@@ -1,0 +1,13 @@
+name: "Gito"
+description: "Gito reviews pull requests with an LLM of your choice, flagging likely bugs and security problems. It runs in GitHub Actions or locally and connects to Jira and Linear."
+source_url: "https://github.com/Nayjest/Gito"
+featured: false
+category:
+  - "code-review"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGito reviews pull requests with an LLM of your choice, flagging likely bugs and security problems. It runs in GitHub Actions or locally and connects to Jira and Linear.\n\n## Links\n\n- Repository: <https://github.com/Nayjest/Gito>\n\nLicense: MIT.\n\nListed under Code Review.\n"
+updated_at: "2026-12-07 19:52"

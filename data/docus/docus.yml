@@ -1,0 +1,13 @@
+name: "Docus"
+description: "Docus supplies diagnostic labs with AI that handles the reading of test results, patient follow-up, compliance tasks and other core workflows."
+source_url: "https://docus.ai/"
+featured: false
+category:
+  - "health-medicine"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/docus.ai.ico"
+markdown: "## Overview\n\nDocus supplies diagnostic labs with AI that handles the reading of test results, patient follow-up, compliance tasks and other core workflows.\n\n## Links\n\n- Website: <https://docus.ai/>\n\nListed under Health & Medicine, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

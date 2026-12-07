@@ -1,0 +1,11 @@
+name: "PubCompare"
+description: "A large repository of lab protocols with AI search and comparison tools that help researchers judge methods and check that experiments can be repeated."
+source_url: "https://pubcompare.ai/"
+featured: false
+category:
+  - "research-tools"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/pubcompare.ai.ico"
+markdown: "## Overview\n\nA large repository of lab protocols with AI search and comparison tools that help researchers judge methods and check that experiments can be repeated.\n\n## Links\n\n- Website: <https://pubcompare.ai/>\n\nListed under Research Tools.\n"
+updated_at: "2026-12-07 19:52"

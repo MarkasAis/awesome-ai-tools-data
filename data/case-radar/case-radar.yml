@@ -1,0 +1,12 @@
+name: "Case Radar"
+description: "Case Radar is a legal technology service for Africa that helps with case-law research, drafting legal documents and finding lawyers, for both professionals and the public."
+source_url: "https://caseradar.ai/"
+featured: false
+category:
+  - "legal"
+  - "document-assistants"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/caseradar.ai.ico"
+markdown: "## Overview\n\nCase Radar is a legal technology service for Africa that helps with case-law research, drafting legal documents and finding lawyers, for both professionals and the public.\n\n## Links\n\n- Website: <https://caseradar.ai/>\n\nListed under Legal & Contracts, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

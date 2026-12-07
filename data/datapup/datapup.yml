@@ -1,0 +1,15 @@
+name: "DataPup"
+description: "DataPup is a free cross-platform database client with AI help for writing queries that take your schema and context into account."
+source_url: "https://github.com/DataPupOrg/DataPup"
+featured: false
+category:
+  - "sql-database"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDataPup is a free cross-platform database client with AI help for writing queries that take your schema and context into account.\n\n## Links\n\n- Repository: <https://github.com/DataPupOrg/DataPup>\n\nLicense: MIT.\n\nListed under SQL & Database Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

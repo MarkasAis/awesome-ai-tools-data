@@ -1,0 +1,13 @@
+name: "MarsCode"
+description: "MarsCode is a development environment with an embedded AI helper and plugins for popular editors across more than 100 languages."
+source_url: "https://marscode.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/marscode.com.ico"
+markdown: "## Overview\n\nMarsCode is a development environment with an embedded AI helper and plugins for popular editors across more than 100 languages.\n\n## Links\n\n- Website: <https://marscode.com/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

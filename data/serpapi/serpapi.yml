@@ -1,0 +1,13 @@
+name: "SerpApi"
+description: "SerpApi scrapes and parses search engine results from Google, Bing, and other providers into structured JSON. It is widely used for SEO and LLM grounding. Freemium model with paid volume tiers."
+source_url: "https://serpapi.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/serpapi.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://serpapi.com/>\n"
+updated_at: "2026-12-07 19:52"

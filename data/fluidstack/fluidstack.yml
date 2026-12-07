@@ -1,0 +1,13 @@
+name: "Fluidstack"
+description: "Specialized GPU cloud offering on-demand and reserved NVIDIA instances for AI training and inference. Serves startups and enterprises with scalable compute and managed options. Pricing is paid."
+source_url: "https://fluidstack.com/"
+featured: false
+category:
+  - "gpu-cloud"
+tags:
+  - "enterprise"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/fluidstack.com.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://fluidstack.com/>\n"
+updated_at: "2026-12-07 19:52"

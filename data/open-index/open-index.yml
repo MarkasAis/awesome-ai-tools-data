@@ -1,0 +1,14 @@
+name: "Open Index"
+description: "Open Index gives specialized AI agents a deterministic memory you host yourself, organized as knowledge graphs that agents can query and update over MCP."
+source_url: "https://github.com/DrDroidLab/open-index"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "knowledge-management"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpen Index gives specialized AI agents a deterministic memory you host yourself, organized as knowledge graphs that agents can query and update over MCP.\n\n## Links\n\n- Repository: <https://github.com/DrDroidLab/open-index>\n\nLicense: MIT.\n\nListed under Agent Infrastructure, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

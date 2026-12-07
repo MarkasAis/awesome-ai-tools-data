@@ -1,0 +1,14 @@
+name: "CVAT"
+description: "CVAT prepares raw images, video, audio and 3D data as datasets ready for model training, with AI-assisted labeling, quality control, analytics, team tools, APIs and expert annotators."
+source_url: "https://cvat.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "ml-platforms"
+tags:
+  - "api"
+  - "enterprise"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/cvat.ai.ico"
+markdown: "## Overview\n\nCVAT prepares raw images, video, audio and 3D data as datasets ready for model training, with AI-assisted labeling, quality control, analytics, team tools, APIs and expert annotators.\n\n## Links\n\n- Website: <https://cvat.ai/>\n\nListed under Image Recognition & Vision, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

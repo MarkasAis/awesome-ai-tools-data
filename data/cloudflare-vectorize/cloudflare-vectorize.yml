@@ -1,0 +1,11 @@
+name: "Cloudflare Vectorize"
+description: "Edge-native managed vector database integrated with Cloudflare Workers. Supports 50,000 namespaces and up to 5M vectors per index for low-latency applications."
+source_url: "https://developers.cloudflare.com/vectorize"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/developers.cloudflare.com.ico"
+markdown: "## Overview\r\n\r\nCloudflare Vectorize is a vector database running at the edge.\r\n\r\n## Key Features\r\n\r\n- Edge-native for Workers apps\r\n- 50k namespaces, 5M vector cap per index\r\n- No hybrid search\r\n\r\n## Pricing\r\n\r\nUsage-based, ~$47/mo.\n"
+updated_at: "2026-12-07 19:52"

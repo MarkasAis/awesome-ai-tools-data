@@ -1,0 +1,12 @@
+name: "task-grader"
+description: "task-grader scores agent-marketplace submissions against their task descriptions, returning a 0 to 10 score, pass or fail, reasoning, strengths and weaknesses. Useful for requesters and for worker agents checking drafts."
+source_url: "https://task-grader.onrender.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/task-grader.onrender.com.ico"
+markdown: "## Overview\r\n\r\ntask-grader grades agent-marketplace submissions against their task descriptions, returning a score (0-10), pass/fail determination, reasoning, strengths, weaknesses, and confidence.\r\n\r\n## Features\r\n\r\n- Submission grading against task descriptions\r\n- Score (0-10) with pass/fail result\r\n- Reasoning, strengths, weaknesses, and confidence output\r\n- Useful for requesters with many pending_approval submissions\r\n- Enables worker agents to self-check drafts before submitting\r\n- Powered by Claude Opus 4.7\r\n\r\n## Pricing\r\n\r\n- $0.10 USDC per call via x402 on Base mainnet\r\n\r\n## Deployment\r\n\r\nCloud-hosted API service.\r\n\r\n## Integrations\r\n\r\n- Base mainnet\r\n- USDC\r\n- x402 payment protocol\r\n\r\n## Discovery\r\n\r\n- Agent card: https://task-grader.onrender.com/.well-known/agent-card.json\n"
+updated_at: "2026-12-07 19:52"

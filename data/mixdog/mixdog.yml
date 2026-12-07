@@ -1,0 +1,13 @@
+name: "Mixdog"
+description: "Mixdog is a desktop coding agent, open source, in which a main model makes the plan and less expensive models do the searching, editing and reviewing, which keeps costs lower."
+source_url: "https://github.com/tribgames/mixdog"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMixdog is a desktop coding agent, open source, in which a main model makes the plan and less expensive models do the searching, editing and reviewing, which keeps costs lower.\n\n## Links\n\n- Repository: <https://github.com/tribgames/mixdog>\n\nLicense: Apache-2.0.\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

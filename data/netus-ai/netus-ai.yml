@@ -1,0 +1,13 @@
+name: "Netus AI"
+description: "Netus AI rewrites machine-written text to get past detectors, offers an unlimited free AI detector, and combines four major assistants (ChatGPT, Claude, Gemini, Grok) in one chat window."
+source_url: "https://netus.ai/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "ai-detectors"
+  - "ai-chatbots"
+tags: []
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/netus.ai.ico"
+markdown: "## Overview\n\nNetus AI rewrites machine-written text to get past detectors, offers an unlimited free AI detector, and combines four major assistants (ChatGPT, Claude, Gemini, Grok) in one chat window.\n\n## Links\n\n- Website: <https://netus.ai/>\n\nListed under AI Humanizers, AI Content Detectors, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

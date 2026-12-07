@@ -1,0 +1,12 @@
+name: "LetAgentPay"
+description: "LetAgentPay is a spend-control policy layer for AI agents. One policy engine, with spending caps, categories, schedules and human approval, governs x402, Stripe and prepaid wallet payments."
+source_url: "https://letagentpay.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/letagentpay.com.ico"
+markdown: "## Overview\r\n\r\nLetAgentPay is a rail-agnostic spend-control policy layer for AI agents that governs spending across multiple payment rails.\r\n\r\n## Features\r\n\r\n- Same policy engine governs x402, Stripe, and prepaid wallets\r\n- Daily/weekly/monthly caps\r\n- Category-based controls\r\n- Schedule-based controls\r\n- Human-in-the-loop approval\r\n- Non-custodial x402 facilitator-ready\r\n- USDC ↔ USD reconciliation\r\n- Transaction hash deduplication\r\n- Stablecoin de-peg protection\r\n\r\n## Pricing\r\n\r\nNot explicitly stated.\r\n\r\n## Deployment\r\n\r\nWeb application at letagentpay.com\r\n\r\n## PyPI Package\r\n\r\nhttps://pypi.org/project/letagentpay/\r\n\r\n## npm Package\r\n\r\nhttps://www.npmjs.com/package/letagentpay\n"
+updated_at: "2026-12-07 19:52"

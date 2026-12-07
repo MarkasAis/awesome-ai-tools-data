@@ -1,0 +1,12 @@
+name: "OneCal"
+description: "OneCal keeps Google, Outlook and iCloud calendars in sync in real time, shares scheduling links and shows all calendars in one view to avoid double bookings."
+source_url: "https://onecal.io/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/onecal.io.ico"
+markdown: "## Overview\n\nOneCal keeps Google, Outlook and iCloud calendars in sync in real time, shares scheduling links and shows all calendars in one view to avoid double bookings.\n\n## Links\n\n- Website: <https://onecal.io/>\n\nListed under Calendar & Scheduling, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

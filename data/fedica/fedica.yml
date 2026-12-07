@@ -1,0 +1,12 @@
+name: "Fedica"
+description: "Fedica publishes to 15 social networks and reports on who the audience is, with demographics, city-level location and bot detection."
+source_url: "https://fedica.com/"
+featured: false
+category:
+  - "social-media"
+  - "marketing-analytics"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/fedica.com.ico"
+markdown: "## Overview\n\nFedica publishes to 15 social networks and reports on who the audience is, with demographics, city-level location and bot detection.\n\n## Links\n\n- Website: <https://fedica.com/>\n\nListed under Social Media Management, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

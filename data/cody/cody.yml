@@ -1,0 +1,12 @@
+name: "Cody"
+description: "Cody is Sourcegraph's AI coding assistant for understanding, navigating and generating code across whole codebases."
+source_url: "https://about.sourcegraph.com/cody"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/about.sourcegraph.com.ico"
+markdown: "## Overview\n\nCody is Sourcegraph's AI coding assistant for understanding, navigating and generating code across whole codebases.\n\n## Links\n\n- Website: <https://about.sourcegraph.com/cody>\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

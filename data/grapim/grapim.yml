@@ -1,0 +1,14 @@
+name: "Grapim"
+description: "Grapim is an open-source reviewer for pull requests produced by Cursor, Codex and Claude Code that flags edits the agent was never asked for; use it as a GitHub Action or App with your own key."
+source_url: "https://github.com/grapim/grapim"
+featured: false
+category:
+  - "code-review"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGrapim is an open-source reviewer for pull requests produced by Cursor, Codex and Claude Code that flags edits the agent was never asked for; use it as a GitHub Action or App with your own key.\n\n## Links\n\n- Repository: <https://github.com/grapim/grapim>\n\nLicense: Apache-2.0.\n\nListed under Code Review.\n"
+updated_at: "2026-12-07 19:52"

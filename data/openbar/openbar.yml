@@ -1,0 +1,14 @@
+name: "Openbar"
+description: "Openbar is an open-source Mac app that moves agent sessions from Codex, Claude Code and others into the notch, letting you review the diff before approving a tool call, answer questions or reply."
+source_url: "https://github.com/wrr-studio/OpenBar"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpenbar is an open-source Mac app that moves agent sessions from Codex, Claude Code and others into the notch, letting you review the diff before approving a tool call, answer questions or reply.\n\n## Links\n\n- Repository: <https://github.com/wrr-studio/OpenBar>\n\nLicense: GPL-3.0.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

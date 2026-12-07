@@ -1,0 +1,15 @@
+name: "Emergent"
+description: "Emergent lets people describe a web or mobile app in conversation and has AI agents build it, with no coding needed. Users can start building for free."
+source_url: "https://emergent.sh/"
+featured: false
+category:
+  - "app-builders"
+  - "code-assistants"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/emergent.sh.ico"
+markdown: "## Overview\n\nEmergent lets people describe a web or mobile app in conversation and has AI agents build it, with no coding needed. Users can start building for free.\n\n## Links\n\n- Website: <https://emergent.sh/>\n\nListed under AI App Builders, Code Assistants, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Giti ChatGPT"
+description: "Giti.ai is a multilingual chatbot based on GPT-3 that holds natural conversations in over 100 languages."
+source_url: "https://giti.ai/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "content-generators"
+tags:
+  - "multilingual"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/giti.ai.ico"
+markdown: "## Overview\n\nGiti.ai is a multilingual chatbot based on GPT-3 that holds natural conversations in over 100 languages.\n\n## Links\n\n- Website: <https://giti.ai/>\n\nListed under AI Chatbots, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

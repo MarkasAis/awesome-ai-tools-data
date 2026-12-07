@@ -1,0 +1,13 @@
+name: "Termii"
+description: "Termii uses AI to keep one-time passwords, alerts and fraud checks from failing for banks, fintechs, payment processors and telecoms."
+source_url: "https://termii.com/"
+featured: false
+category:
+  - "customer-support"
+tags:
+  - "api"
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/termii.com.ico"
+markdown: "## Overview\n\nTermii uses AI to keep one-time passwords, alerts and fraud checks from failing for banks, fintechs, payment processors and telecoms.\n\n## Links\n\n- Website: <https://termii.com/>\n\nListed under Customer Support.\n"
+updated_at: "2026-12-07 19:52"

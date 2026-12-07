@@ -1,0 +1,14 @@
+name: "Unity AI"
+description: "For game developers, Unity offers an agentic helper inside the Editor along with a command-line tool, official plugins and a server for MCP."
+source_url: "https://unity.com/products/ai"
+featured: false
+category:
+  - "games-game-dev"
+  - "code-assistants"
+tags:
+  - "cli"
+  - "plugin"
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/unity.com.ico"
+markdown: "## Overview\n\nFor game developers, Unity offers an agentic helper inside the Editor along with a command-line tool, official plugins and a server for MCP.\n\n## Links\n\n- Website: <https://unity.com/products/ai>\n\nListed under Games & Game Development, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

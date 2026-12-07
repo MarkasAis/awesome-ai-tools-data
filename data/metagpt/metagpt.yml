@@ -1,0 +1,12 @@
+name: "MetaGPT"
+description: "Python multi-agent framework that models software and business"
+source_url: "https://github.com/FoundationAgents/MetaGPT"
+featured: false
+category:
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nMetaGPT is a Python multi-agent framework that models software and business roles as coordinated agent workflows.\r\n\r\n## Features\r\n\r\n- Multi-agent framework\r\n- Software role modeling\r\n- Business role modeling\r\n- Coordinated agent workflows\r\n\r\n## Deployment\r\n\r\n- Library for self-managed applications\r\n\r\n## License\r\n\r\nMIT License\n"
+updated_at: "2026-12-07 19:52"

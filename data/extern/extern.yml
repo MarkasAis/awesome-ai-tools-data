@@ -1,0 +1,13 @@
+name: "Extern"
+description: "Extern offers project-based courses and externships from well-known brands where students build portfolio pieces and pick up AI skills to strengthen their resumes."
+source_url: "https://extern.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "job-search"
+tags:
+  - "free-trial"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/extern.com.ico"
+markdown: "## Overview\n\nExtern offers project-based courses and externships from well-known brands where students build portfolio pieces and pick up AI skills to strengthen their resumes.\n\n## Links\n\n- Website: <https://extern.com/>\n\nListed under Courses & Tutorials, Job Search.\n"
+updated_at: "2026-12-07 19:52"

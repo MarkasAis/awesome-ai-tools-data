@@ -1,0 +1,15 @@
+name: "AssemblyAI"
+description: "AssemblyAI offers speech-to-text APIs for transcribing audio and video files, including meetings and calls. It provides developer-friendly models for transcription, summarization, and content moderation. Pricing is usage-based with a free trial tier."
+source_url: "https://www.assemblyai.com/"
+featured: false
+category:
+  - "speech-to-text"
+  - "transcription"
+  - "recorders-note-takers"
+tags:
+  - "api"
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/assemblyai.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://www.assemblyai.com/>\n"
+updated_at: "2026-12-07 19:52"

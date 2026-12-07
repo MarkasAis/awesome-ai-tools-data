@@ -1,0 +1,12 @@
+name: "BookTranslate.ai"
+description: "BookTranslate.ai translates entire books for authors and publishers, using multiple passes, a consistency audit across the whole book and an editing studio to keep the voice intact."
+source_url: "https://booktranslate.ai/"
+featured: false
+category:
+  - "translation"
+  - "creative-writing"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/booktranslate.ai.ico"
+markdown: "## Overview\n\nBookTranslate.ai translates entire books for authors and publishers, using multiple passes, a consistency audit across the whole book and an editing studio to keep the voice intact.\n\n## Links\n\n- Website: <https://booktranslate.ai/>\n\nListed under Translation, Story & Book Writing.\n"
+updated_at: "2026-12-07 19:52"

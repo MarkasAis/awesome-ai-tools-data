@@ -1,0 +1,12 @@
+name: "Acedit"
+description: "Acedit is a Chrome extension that coaches you through mock interviews and then suggests answers in real time during live interviews."
+source_url: "https://acedit.ai/"
+featured: false
+category:
+  - "interview-prep"
+tags:
+  - "browser-extension"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/acedit.ai.ico"
+markdown: "## Overview\n\nAcedit is a Chrome extension that coaches you through mock interviews and then suggests answers in real time during live interviews.\n\n## Links\n\n- Website: <https://acedit.ai/>\n\nListed under Interview Prep.\n"
+updated_at: "2026-12-07 19:52"

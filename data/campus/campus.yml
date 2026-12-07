@@ -1,0 +1,14 @@
+name: "Campus"
+description: "Campus is a Mac workspace where developers arrange terminals, tools, teammates and AI agents together on an unbounded canvas."
+source_url: "https://campus.flutterflow.io/"
+featured: false
+category:
+  - "developer-tools"
+  - "team-collaboration"
+  - "code-assistants"
+tags:
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/campus.flutterflow.io.ico"
+markdown: "## Overview\n\nCampus is a Mac workspace where developers arrange terminals, tools, teammates and AI agents together on an unbounded canvas.\n\n## Links\n\n- Website: <https://campus.flutterflow.io/>\n\nListed under Developer Tools, Team Collaboration, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

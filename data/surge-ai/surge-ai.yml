@@ -1,0 +1,13 @@
+name: "Surge AI"
+description: "Surge AI supplies human-labeled data to AI labs, with a global workforce producing training datasets that aim to give models human depth."
+source_url: "https://surgehq.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "llms"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/surgehq.ai.ico"
+markdown: "## Overview\n\nSurge AI supplies human-labeled data to AI labs, with a global workforce producing training datasets that aim to give models human depth.\n\n## Links\n\n- Website: <https://surgehq.ai/>\n\nListed under Data Analysis & BI, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

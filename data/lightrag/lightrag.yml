@@ -1,0 +1,12 @@
+name: "LightRAG"
+description: "Simple and efficient retrieval-augmented generation framework that combines document retrieval with generation, focusing on speed and ease of use. Designed to run on standard CPUs and laptops with minimal resource requirements."
+source_url: "https://github.com/HKUDS/LightRAG"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nLightRAG is a lightweight RAG framework that prioritizes simplicity, speed, and resource efficiency. It's designed to make retrieval-augmented generation accessible even on limited hardware.\r\n\r\n## Features\r\n\r\n- **Lightweight Architecture**: Minimal dependencies and resource requirements\r\n- **CPU-Friendly**: Runs efficiently on standard CPUs without GPU requirements\r\n- **Fast Performance**: Optimized for quick retrieval and generation\r\n- **Simple API**: Easy-to-use interface for building RAG applications\r\n- **Flexible Integration**: Works with various vector stores and embedding models\r\n- **Low Memory Footprint**: Suitable for deployment on laptops and edge devices\r\n\r\n## Performance\r\n\r\nBenchmark tests show LightRAG outperforms many other methods in key areas while maintaining lower resource consumption.\r\n\r\n## Use Cases\r\n\r\n- Local AI applications on laptops\r\n- Edge deployment scenarios\r\n- Development and testing environments\r\n- Resource-constrained production deployments\r\n- Quick prototyping\r\n\r\n## Integration\r\n\r\nRAGFlow has integrated support for LightRAG and enabled response caching for improved performance.\r\n\r\n## Pricing\r\n\r\nFree and open-source under permissive license.\n"
+updated_at: "2026-12-07 19:52"

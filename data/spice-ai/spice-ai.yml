@@ -1,0 +1,14 @@
+name: "Spice AI"
+description: "Spice is a lakehouse for agents that you can carry between environments. Configure it a single time and deploy it for each customer, team or agent."
+source_url: "https://spice.ai/"
+featured: false
+category:
+  - "sql-database"
+  - "agent-infrastructure"
+  - "data-analysis"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/spice.ai.ico"
+markdown: "## Overview\n\nSpice is a lakehouse for agents that you can carry between environments. Configure it a single time and deploy it for each customer, team or agent.\n\n## Links\n\n- Website: <https://spice.ai/>\n\nListed under SQL & Database Assistants, Agent Infrastructure, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

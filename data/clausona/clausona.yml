@@ -1,0 +1,14 @@
+name: "clausona"
+description: "clausona lets you move between Codex CLI and Claude Code accounts without signing out, keeps your skills, hooks and settings shared, and routes each run by remaining usage."
+source_url: "https://github.com/larcane97/clausona"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nclausona lets you move between Codex CLI and Claude Code accounts without signing out, keeps your skills, hooks and settings shared, and routes each run by remaining usage.\n\n## Links\n\n- Repository: <https://github.com/larcane97/clausona>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

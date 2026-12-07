@@ -1,0 +1,14 @@
+name: "Llama 3"
+description: "Llama 3 is Meta's family of openly available language models in 8B, 70B and 405B sizes, trained on over 15 trillion tokens. It offers multilingual support and a 128K context window for chatbots and content generation."
+source_url: "https://dev.meta.ai/"
+featured: false
+category:
+  - "llms"
+  - "research-tools"
+  - "image-recognition"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/dev.meta.ai.ico"
+markdown: "## Overview\r\nLlama 3 delivers solid performance across various tasks like writing, building applications, and supporting team workflows. It is known for running efficiently without requiring massive hardware resources.\r\n\r\n## Capabilities\r\n- **Writing Tasks**: Handles diverse writing tasks with consistent and reliable results.\r\n- **Chatbots**: Effective for developing chatbots and conversational AI applications.\r\n- **Internal Tools**: Supports the creation of internal business tools and applications.\r\n- **Efficiency**: Operates efficiently without demanding specialized or extensive hardware setups.\r\n\r\n## Community and Support\r\nLlama 3 benefits from a large and active community that provides:\r\n- Setup guides\r\n- Troubleshooting fixes\r\n- Regular updates and support\r\n\r\n## Use Cases\r\n- Business applications\r\n- Research projects\r\n- Product development\r\n\r\n## Hardware Considerations\r\n- `Llama 3 (70B)`: Requires mid to high hardware resources. Can be run efficiently without needing massive hardware, but for larger versions like the 70B variant, more substantial resources are beneficial.\r\n\r\n## Best For\r\n- Teams needing a versatile LLM for business apps, chat tools, and content generation.\r\n- Teams that prefer a well-supported model with a strong community for resources and troubleshooting.\r\n\r\n## Training and Fine-tuning\r\n- Offers clear fine-tuning processes and allows for easily adding proprietary data, making it suitable for custom training needs.\r\n\r\n## Pricing\r\nFree and open-source under permissible licenses.\n"
+updated_at: "2026-12-07 19:52"

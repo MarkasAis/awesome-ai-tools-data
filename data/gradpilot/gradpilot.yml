@@ -1,0 +1,13 @@
+name: "GradPilot"
+description: "GradPilot offers free rubric feedback on admissions essays, including Common App, UC and supplements as well as personal statements. A $5 review adds scoring plus a check for AI-written text."
+source_url: "https://gradpilot.com/"
+featured: false
+category:
+  - "essay-checkers"
+  - "ai-detectors"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/gradpilot.com.ico"
+markdown: "## Overview\n\nGradPilot offers free rubric feedback on admissions essays, including Common App, UC and supplements as well as personal statements. A $5 review adds scoring plus a check for AI-written text.\n\n## Links\n\n- Website: <https://gradpilot.com/>\n\nListed under Essay Graders & Feedback, AI Content Detectors.\n"
+updated_at: "2026-12-07 19:52"

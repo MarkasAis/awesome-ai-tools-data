@@ -1,0 +1,12 @@
+name: "VectorDB.js"
+description: "Simple in-memory vector database for Node.js that works 100% locally and in-memory by default. Uses hnswlib-node for simple vector search and Embeddings.js for simple text embeddings with support for OpenAI, Mistral and local embeddings."
+source_url: "https://vectordbjs.themaximalist.com/"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/vectordbjs.themaximalist.com.ico"
+markdown: "## Overview\r\n\r\nVectorDB.js is a simple in-memory vector database for Node.js. It's an easy way to do text similarity.\r\n\r\n## Features\r\n\r\n- Works 100% locally and in-memory by default\r\n- Uses hnswlib-node for simple vector search\r\n- Uses Embeddings.js for simple text embeddings\r\n- Supports remote embedding services like OpenAI and Mistral\r\n- Can store any valid JavaScript object along with the embedding\r\n- Simple API with configurable dimensions (default 384) and initial size (default 100)\r\n\r\n## Use Cases\r\n\r\nPerfect for developers who need:\r\n- Text similarity search in Node.js applications\r\n- Local, in-memory vector operations\r\n- Quick prototyping with vector search\r\n- Lightweight vector database without external dependencies\r\n\r\n## Installation\r\n\r\nAvailable as `@themaximalist/vectordb.js` on npm.\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

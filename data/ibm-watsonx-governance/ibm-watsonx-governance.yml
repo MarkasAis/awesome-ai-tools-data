@@ -1,0 +1,13 @@
+name: "IBM watsonx.governance"
+description: "IBM watsonx.governance is an AI governance toolkit for directing, managing, and monitoring AI models. It targets enterprises deploying generative and predictive AI with requirements for transparency and compliance. Pricing is enterprise paid."
+source_url: "https://www.ibm.com/products/watsonx-governance"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "enterprise"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ibm.com.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://www.ibm.com/products/watsonx-governance>\n"
+updated_at: "2026-12-07 19:52"

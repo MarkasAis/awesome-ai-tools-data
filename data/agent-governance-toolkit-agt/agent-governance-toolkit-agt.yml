@@ -1,0 +1,14 @@
+name: "Agent Governance Toolkit (AGT)"
+description: "Agent Governance Toolkit (AGT) is a governance layer for autonomous agents with a policy enforcement kernel, execution rings and cryptographic audit logs. It integrates with LangChain, CrewAI and AutoGen, in Python, .NET and Rust."
+source_url: "https://github.com/microsoft/agent-governance-toolkit"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nAgent Governance Toolkit (AGT) is a production governance layer for autonomous agents developed by Microsoft.\r\n\r\n## Features\r\n\r\n- Policy enforcement kernel (<0.1ms p99)\r\n- Execution rings (Ring 0-3)\r\n- Cryptographic Merkle audit logs\r\n- Integrations: LangChain, CrewAI, AutoGen, Google ADK\r\n- Hardware-attested enforcement via cMCP\r\n- Supports Python, .NET, and Rust\r\n\r\n## Deployment\r\n\r\nSelf-hosted\r\n\r\n## License\r\n\r\nMIT (inferred from Microsoft open source)\n"
+updated_at: "2026-12-07 19:52"

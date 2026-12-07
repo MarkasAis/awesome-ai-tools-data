@@ -1,0 +1,13 @@
+name: "Runway"
+description: "Runway is an AI creative suite for video and image generation and editing, aimed at studios, agencies and brands creating content."
+source_url: "https://runway.com/"
+featured: false
+category:
+  - "video-generators"
+  - "image-generators"
+  - "video-editors"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/runway.com.ico"
+markdown: "## Overview\n\nRunway is an AI creative suite for video and image generation and editing, aimed at studios, agencies and brands creating content.\n\n## Links\n\n- Website: <https://runway.com/>\n\nListed under AI Video Generators, AI Image Generators, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

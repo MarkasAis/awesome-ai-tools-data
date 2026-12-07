@@ -1,0 +1,12 @@
+name: "FlowTunes"
+description: "FlowTunes offers curated music playlists and soundscapes built to help people concentrate while they study or work."
+source_url: "https://flowtunes.app/"
+featured: false
+category:
+  - "music-generators"
+  - "productivity-tools"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/flowtunes.app.ico"
+markdown: "## Overview\n\nFlowTunes offers curated music playlists and soundscapes built to help people concentrate while they study or work.\n\n## Links\n\n- Website: <https://flowtunes.app/>\n\nListed under Music Generators, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

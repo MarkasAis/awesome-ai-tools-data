@@ -1,0 +1,13 @@
+name: "Hoplite"
+description: "Hoplite is a cloud workspace for running several coding agents side by side, each in an isolated sandbox with repository context and built-in checks."
+source_url: "https://hoplite.sh/"
+featured: false
+category:
+  - "code-assistants"
+  - "agent-infrastructure"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/hoplite.sh.ico"
+markdown: "## Overview\n\nHoplite is a cloud workspace for running several coding agents side by side, each in an isolated sandbox with repository context and built-in checks.\n\n## Links\n\n- Website: <https://hoplite.sh/>\n\nListed under Code Assistants, Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

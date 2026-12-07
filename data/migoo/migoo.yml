@@ -1,0 +1,12 @@
+name: "Migoo"
+description: "Hand Migoo a product link, an idea or a campaign brief and it returns a batch of videos ready to post for your shop, social accounts or brand."
+source_url: "https://migoo.ai/"
+featured: false
+category:
+  - "ugc-ad-videos"
+  - "video-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/migoo.ai.ico"
+markdown: "## Overview\n\nHand Migoo a product link, an idea or a campaign brief and it returns a batch of videos ready to post for your shop, social accounts or brand.\n\n## Links\n\n- Website: <https://migoo.ai/>\n\nListed under UGC & Ad Videos, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

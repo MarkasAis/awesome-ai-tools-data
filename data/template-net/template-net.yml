@@ -1,0 +1,14 @@
+name: "Template.net"
+description: "Template.net is an AI-powered editor producing free templates, documents, designs, presentations, whiteboards and charts from a prompt, with no signup."
+source_url: "https://template.net/"
+featured: false
+category:
+  - "document-assistants"
+  - "presentations"
+  - "graphic-design"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/template.net.ico"
+markdown: "## Overview\n\nTemplate.net is an AI-powered editor producing free templates, documents, designs, presentations, whiteboards and charts from a prompt, with no signup.\n\n## Links\n\n- Website: <https://template.net/>\n\nListed under Document Assistants, Presentation Makers, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

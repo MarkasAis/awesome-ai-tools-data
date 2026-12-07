@@ -1,0 +1,12 @@
+name: "A1Base"
+description: "A1Base is a research and product team making consumer AI apps for social connection, creating, and belonging, with a people-first approach."
+source_url: "https://a1base.com/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "agent-infrastructure"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/a1base.com.ico"
+markdown: "## Overview\n\nA1Base is a research and product team making consumer AI apps for social connection, creating, and belonging, with a people-first approach.\n\n## Links\n\n- Website: <https://a1base.com/>\n\nListed under AI Chatbots, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

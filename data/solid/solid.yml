@@ -1,0 +1,12 @@
+name: "Solid"
+description: "Solid runs AI agents that each have their own computer, accounts and budget, working across your tools on a task and handing back results to review."
+source_url: "https://solid.tech/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "agent-builders"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/solid.tech.ico"
+markdown: "## Overview\n\nSolid runs AI agents that each have their own computer, accounts and budget, working across your tools on a task and handing back results to review.\n\n## Links\n\n- Website: <https://solid.tech/>\n\nListed under Autonomous Agents, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

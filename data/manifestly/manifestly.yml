@@ -1,0 +1,14 @@
+name: "Manifestly"
+description: "Manifestly drafts a workflow checklist with AI from an uploaded file or a pasted list, which teams assign, schedule and run. It now includes the former AI Checklist Generator."
+source_url: "https://www.manifest.ly/ai-checklist-generator"
+featured: false
+category:
+  - "workflow-automation"
+  - "project-management"
+  - "productivity-tools"
+tags:
+  - "free-plan"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/manifest.ly.ico"
+markdown: "## Overview\n\nManifestly drafts a workflow checklist with AI from an uploaded file or a pasted list, which teams assign, schedule and run. It now includes the former AI Checklist Generator.\n\n## Links\n\n- Website: <https://www.manifest.ly/ai-checklist-generator>\n\nListed under Workflow Automation, Project Management, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

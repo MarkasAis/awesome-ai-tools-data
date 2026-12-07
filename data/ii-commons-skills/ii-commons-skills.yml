@@ -1,0 +1,13 @@
+name: "II-Commons Skills"
+description: "II-Commons Skills is an agent skill and npm command line tool that fetches daily-updated papers from arXiv, PubMed and PMC and US policy documents, with deterministic freshness cutoffs. It is open source."
+source_url: "https://github.com/Intelligent-Internet/II-Commons-Skills"
+featured: false
+category:
+  - "research-tools"
+tags:
+  - "open-source"
+  - "cli"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nII-Commons Skills is an agent skill and npm command line tool that fetches daily-updated papers from arXiv, PubMed and PMC and US policy documents, with deterministic freshness cutoffs. It is open source.\n\n## Links\n\n- Repository: <https://github.com/Intelligent-Internet/II-Commons-Skills>\n\nLicense: Apache-2.0.\n\nListed under Research Tools.\n"
+updated_at: "2026-12-07 19:52"

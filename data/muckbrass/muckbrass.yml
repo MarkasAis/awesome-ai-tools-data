@@ -1,0 +1,11 @@
+name: "MuckBrass"
+description: "MuckBrass helps founders find and check startup ideas, listing curated business concepts alongside search volume so they can judge demand."
+source_url: "https://www.muckbrass.com/"
+featured: false
+category:
+  - "business-strategy"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/muckbrass.com.ico"
+markdown: "## Overview\n\nMuckBrass helps founders find and check startup ideas, listing curated business concepts alongside search volume so they can judge demand.\n\n## Links\n\n- Website: <https://www.muckbrass.com/>\n\nListed under Business Ideas & Strategy.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Data Cloud Vector Database"
+description: "Data Cloud Vector Database is built into the Salesforce platform. It ingests large datasets from customer interactions, organizes unstructured data and merges it with structured data, improving retrieval and semantic search for generative AI."
+source_url: "https://www.salesforce.com/data"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/salesforce.com.ico"
+markdown: "# Data Cloud Vector Database\r\n\r\nBased on the provided content, specific details regarding the features and pricing of the \"Data Cloud Vector Database\" are not available. The content primarily focuses on general information about Salesforce Data Cloud and an offer to download a guide titled \"Customer 360: How Data + AI + Trust Change Everything.\"\r\n\r\n**Features:**\r\nNo specific features of the Data Cloud Vector Database are described in the provided content.\r\n\r\n**Pricing:**\r\nNo pricing information or plans are detailed in the provided content.\n"
+updated_at: "2026-12-07 19:52"

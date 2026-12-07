@@ -1,0 +1,12 @@
+name: "Seq2Seq"
+description: "A foundational deep learning approach for machine translation, image captioning, and NLP developed by Google. Seq2Seq uses an encoder-decoder architecture and underlies several modern LLMs including LaMDA and Amazon's AlexaTM 20B."
+source_url: "https://google.github.io/seq2seq"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/google.github.io.ico"
+markdown: "## Overview\r\n\r\nSeq2Seq (Sequence-to-Sequence) is a deep learning approach developed by Google for tasks including machine translation, image captioning, and natural language processing. It underlies several modern large language models.\r\n\r\n## Architecture\r\n\r\n- Uses a mix of encoders and decoders\r\n- Encoder processes the input sequence into a fixed-size representation\r\n- Decoder generates the output sequence from the encoded representation\r\n- Decoder-only transformer variant used in models like LaMDA\r\n\r\n## Legacy\r\n\r\n- Underlies LaMDA (Language Model for Dialogue Applications)\r\n- Underlies AlexaTM 20B, Amazon's large language model\r\n- Foundation for many modern NLP architectures\r\n- Paved the way for the transformer architecture that dominates current LLM designs\n"
+updated_at: "2026-12-07 19:52"

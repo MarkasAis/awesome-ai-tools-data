@@ -1,0 +1,12 @@
+name: "DigitalCarbon"
+description: "DigitalCarbon is a Gaussian splatting API that converts photos and videos into immersive, interactive 3D scenes that render smoothly on everyday devices."
+source_url: "https://digitalcarbon.ai/"
+featured: false
+category:
+  - "3d-generators"
+tags:
+  - "api"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/digitalcarbon.ai.ico"
+markdown: "## Overview\n\nDigitalCarbon is a Gaussian splatting API that converts photos and videos into immersive, interactive 3D scenes that render smoothly on everyday devices.\n\n## Links\n\n- Website: <https://digitalcarbon.ai/>\n\nListed under 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

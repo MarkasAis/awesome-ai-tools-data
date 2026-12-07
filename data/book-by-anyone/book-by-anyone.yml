@@ -1,0 +1,14 @@
+name: "Book By Anyone"
+description: "Book By Anyone makes personalized comics, novels and humorous books starring any person you describe, printed and shipped as a gift."
+source_url: "https://bookbyanyone.com/"
+featured: false
+category:
+  - "creative-writing"
+  - "gift-ideas"
+  - "fun-tools"
+tags:
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/bookbyanyone.com.ico"
+markdown: "## Overview\n\nBook By Anyone makes personalized comics, novels and humorous books starring any person you describe, printed and shipped as a gift.\n\n## Links\n\n- Website: <https://bookbyanyone.com/>\n\nListed under Story & Book Writing, Gift Ideas, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

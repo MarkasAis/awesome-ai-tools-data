@@ -1,0 +1,13 @@
+name: "BrowserTools MCP"
+description: "Browser monitoring and console log access for AI agents via Chrome extension."
+source_url: "https://github.com/AgentDeskAI/browser-tools-mcp"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+  - "browser-extension"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# BrowserTools MCP\r\n\r\n## Overview\r\n\r\nBrowserTools MCP is a browser monitoring and console log access tool for AI agents via Chrome extension.\r\n\r\n## Features\r\n\r\n- MCP server for browser monitoring\r\n- Console log access for AI agents\r\n- Chrome extension\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

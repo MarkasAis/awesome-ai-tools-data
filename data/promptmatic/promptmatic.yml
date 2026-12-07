@@ -1,0 +1,14 @@
+name: "Promptmatic"
+description: "Promptmatic is a free Chrome extension for saving and organizing ChatGPT prompt templates and GPTs, so they can be reused with one click."
+source_url: "https://promptmatic.ai/"
+featured: false
+category:
+  - "prompt-tools"
+  - "browser-assistants"
+tags:
+  - "browser-extension"
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/promptmatic.ai.ico"
+markdown: "## Overview\n\nPromptmatic is a free Chrome extension for saving and organizing ChatGPT prompt templates and GPTs, so they can be reused with one click.\n\n## Links\n\n- Website: <https://promptmatic.ai/>\n\nListed under Prompt Tools, Browser Assistants & Extensions.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Seedance 2.0"
+description: "Seedance 2.0 is ByteDance's multimodal video generation model, which creates video from text, images, video and audio inputs."
+source_url: "https://seed.bytedance.com/en/seedance2_0"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+  - "image-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/seed.bytedance.com.ico"
+markdown: "## Overview\n\nSeedance 2.0 is ByteDance's multimodal video generation model, which creates video from text, images, video and audio inputs.\n\n## Links\n\n- Website: <https://seed.bytedance.com/en/seedance2_0>\n\nListed under AI Video Generators, Text to Video, Image to Video.\n"
+updated_at: "2026-12-07 19:52"

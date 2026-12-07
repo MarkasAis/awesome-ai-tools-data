@@ -1,0 +1,12 @@
+name: "ImageUpscaler"
+description: "A free online tool that raises the resolution and quality of a photo within seconds."
+source_url: "https://imageupscaler.com/"
+featured: false
+category:
+  - "image-enhancers"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/imageupscaler.com.ico"
+markdown: "## Overview\n\nA free online tool that raises the resolution and quality of a photo within seconds.\n\n## Links\n\n- Website: <https://imageupscaler.com/>\n\nListed under Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

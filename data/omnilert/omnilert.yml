@@ -1,0 +1,12 @@
+name: "Omnilert"
+description: "Omnilert watches camera video with AI to detect guns, then alerts people and connects to emergency response for schools and other public venues."
+source_url: "https://omnilert.com/"
+featured: false
+category:
+  - "image-recognition"
+tags:
+  - "enterprise"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/omnilert.com.ico"
+markdown: "## Overview\n\nOmnilert watches camera video with AI to detect guns, then alerts people and connects to emergency response for schools and other public venues.\n\n## Links\n\n- Website: <https://omnilert.com/>\n\nListed under Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

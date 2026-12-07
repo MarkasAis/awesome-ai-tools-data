@@ -1,0 +1,16 @@
+name: "Deepsider"
+description: "DeepSider is a browser sidebar assistant built on DeepSeek and other models, offering quick content writing, translation across more than 50 languages and code help."
+source_url: "https://www.deepsider2.com/"
+featured: false
+category:
+  - "browser-assistants"
+  - "ai-chatbots"
+  - "translation"
+tags:
+  - "browser-extension"
+  - "multilingual"
+  - "free-trial"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/deepsider2.com.ico"
+markdown: "## Overview\n\nDeepSider is a browser sidebar assistant built on DeepSeek and other models, offering quick content writing, translation across more than 50 languages and code help.\n\n## Links\n\n- Website: <https://www.deepsider2.com/>\n\nListed under Browser Assistants & Extensions, AI Chatbots, Translation.\n"
+updated_at: "2026-12-07 19:52"

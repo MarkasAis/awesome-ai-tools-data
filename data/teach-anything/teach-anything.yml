@@ -1,0 +1,12 @@
+name: "Teach Anything"
+description: "Teach Anything gives quick AI answers on any subject, adapted to the learner's preferences."
+source_url: "https://teach-anything.com/"
+featured: false
+category:
+  - "learning-assistants"
+  - "homework-help"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/teach-anything.com.ico"
+markdown: "## Overview\n\nTeach Anything gives quick AI answers on any subject, adapted to the learner's preferences.\n\n## Links\n\n- Website: <https://teach-anything.com/>\n\nListed under Learning Assistants, Homework Help.\n"
+updated_at: "2026-12-07 19:52"

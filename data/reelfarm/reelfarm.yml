@@ -1,0 +1,14 @@
+name: "ReelFarm"
+description: "ReelFarm connects to assistants like ChatGPT and Claude through MCP to produce TikTok and Instagram slideshows automatically on a schedule."
+source_url: "https://reel.farm/"
+featured: false
+category:
+  - "social-media"
+  - "ugc-ad-videos"
+  - "short-clips"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/reel.farm.ico"
+markdown: "## Overview\n\nReelFarm connects to assistants like ChatGPT and Claude through MCP to produce TikTok and Instagram slideshows automatically on a schedule.\n\n## Links\n\n- Website: <https://reel.farm/>\n\nListed under Social Media Management, UGC & Ad Videos, Short Clips & Repurposing.\n"
+updated_at: "2026-12-07 19:52"

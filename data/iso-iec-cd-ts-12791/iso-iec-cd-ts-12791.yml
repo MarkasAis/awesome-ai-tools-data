@@ -1,0 +1,11 @@
+name: "ISO/IEC CD TS 12791"
+description: "International standard for Treatment of unwanted bias in classification and regression machine learning tasks, published by ISO/IEC."
+source_url: "https://www.iso.org/standard/84110.html"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/iso.org.ico"
+markdown: "## Overview\r\n\r\nISO/IEC CD TS 12791 is an international standard on Information technology: Artificial intelligence: Treatment of unwanted bias in classification and regression machine learning tasks, published by ISO/IEC.\r\n\r\n## Status\r\n\r\nPublished\r\n\r\n## Scope\r\n\r\nBiases in AI: treatment of unwanted bias in classification and regression ML tasks.\r\n\r\n## Availability\r\n\r\nAvailable through the ISO standards catalog.\n"
+updated_at: "2026-12-07 19:52"

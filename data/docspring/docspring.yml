@@ -1,0 +1,13 @@
+name: "DocSpring"
+description: "Fill out PDF forms, generate PDFs and Word documents, and collect e-signatures. Free developer plan includes unlimited test PDFs and 10 filled PDFs per month. Up to 10 templates, 2 users, and 2 integrations. No credit card required and no time limits."
+source_url: "https://docspring.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/docspring.com.ico"
+markdown: "## Overview\r\n\r\nDocSpring fills out PDF forms, generates PDFs and Word documents, and collects e-signatures.\r\n\r\n## Features\r\n\r\n- Fill out PDF forms\r\n- Generate PDFs and Word documents\r\n- Collect e-signatures\r\n- Free developer plan: unlimited test PDFs and 10 filled PDFs per month\r\n- Up to 10 templates, 2 users, 2 integrations\r\n- No credit card required, no time limits\r\n\r\n## Pricing\r\n\r\nFree developer plan includes unlimited test PDFs and 10 filled PDFs per month.\n"
+updated_at: "2026-12-07 19:52"

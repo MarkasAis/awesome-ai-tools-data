@@ -1,0 +1,13 @@
+name: "Wizart.ai"
+description: "FreeAITokens pools the free quotas of 27 AI providers in a desktop app and local endpoint, sending each request to a provider with allowance left, so AI tools keep running without a paid plan."
+source_url: "https://wizart.ai/"
+featured: false
+category:
+  - "interior-architecture"
+  - "ecommerce"
+tags:
+  - "free-trial"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/wizart.ai.ico"
+markdown: "## Overview\n\nFreeAITokens pools the free quotas of 27 AI providers in a desktop app and local endpoint, sending each request to a provider with allowance left, so AI tools keep running without a paid plan.\n\n## Links\n\n- Website: <https://wizart.ai/>\n\nListed under Interior & Architecture, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

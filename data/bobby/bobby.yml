@@ -1,0 +1,12 @@
+name: "Bobby"
+description: "Bobby is an investing helper that studies stocks, earnings and market moves day and night and rewrites news into plain next steps. It is free."
+source_url: "https://bobby.ai/"
+featured: false
+category:
+  - "investing-trading"
+tags:
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/bobby.ai.ico"
+markdown: "## Overview\n\nBobby is an investing helper that studies stocks, earnings and market moves day and night and rewrites news into plain next steps. It is free.\n\n## Links\n\n- Website: <https://bobby.ai/>\n\nListed under Investing & Trading.\n"
+updated_at: "2026-12-07 19:52"

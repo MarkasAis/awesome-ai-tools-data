@@ -1,0 +1,13 @@
+name: "BuildKit"
+description: "BuildKit generates AI tooling plus MCP servers for any service integration from one prompt, giving developers a quick foundation for connecting apps."
+source_url: "https://buildkit.picaos.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/buildkit.picaos.com.ico"
+markdown: "## Overview\n\nBuildKit generates AI tooling plus MCP servers for any service integration from one prompt, giving developers a quick foundation for connecting apps.\n\n## Links\n\n- Website: <https://buildkit.picaos.com/>\n\nListed under Developer Tools, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

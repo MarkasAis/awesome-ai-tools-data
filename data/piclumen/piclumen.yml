@@ -1,0 +1,13 @@
+name: "PicLumen"
+description: "PicLumen creates AI pictures, clips, music and short dramas, letting creators switch between models and use flexible pipelines for short films and ads."
+source_url: "https://piclumen.com/"
+featured: false
+category:
+  - "image-generators"
+  - "text-to-image"
+  - "video-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/piclumen.com.ico"
+markdown: "## Overview\n\nPicLumen creates AI pictures, clips, music and short dramas, letting creators switch between models and use flexible pipelines for short films and ads.\n\n## Links\n\n- Website: <https://piclumen.com/>\n\nListed under AI Image Generators, Text to Image, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

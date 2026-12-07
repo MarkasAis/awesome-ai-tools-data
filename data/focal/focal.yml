@@ -1,0 +1,12 @@
+name: "Focal"
+description: "Focal is AI video creation software for making movies and TV series, with tools to design characters and tell stories."
+source_url: "https://focalml.com/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/focalml.com.ico"
+markdown: "## Overview\n\nFocal is AI video creation software for making movies and TV series, with tools to design characters and tell stories.\n\n## Links\n\n- Website: <https://focalml.com/>\n\nListed under AI Video Generators, Text to Video.\n"
+updated_at: "2026-12-07 19:52"

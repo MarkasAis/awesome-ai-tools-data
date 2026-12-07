@@ -1,0 +1,13 @@
+name: "Illusion Diffusion AI"
+description: "Illusion Diffusion AI turns photos, including faces, into optical illusion artwork online, built on Stable Diffusion and ControlNet."
+source_url: "https://illusiondiffusion.net/"
+featured: false
+category:
+  - "art-generators"
+  - "image-to-image"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/illusiondiffusion.net.ico"
+markdown: "## Overview\n\nIllusion Diffusion AI turns photos, including faces, into optical illusion artwork online, built on Stable Diffusion and ControlNet.\n\n## Links\n\n- Website: <https://illusiondiffusion.net/>\n\nListed under AI Art Generators, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

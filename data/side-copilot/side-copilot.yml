@@ -1,0 +1,13 @@
+name: "Side Copilot"
+description: "Side Copilot is an AI agent that lives in the browser side panel, helping you research, organize and automate web tasks while you keep browsing."
+source_url: "https://www.sidecopilot.com/"
+featured: false
+category:
+  - "browser-assistants"
+  - "productivity-tools"
+tags:
+  - "browser-extension"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/sidecopilot.com.ico"
+markdown: "## Overview\n\nSide Copilot is an AI agent that lives in the browser side panel, helping you research, organize and automate web tasks while you keep browsing.\n\n## Links\n\n- Website: <https://www.sidecopilot.com/>\n\nListed under Browser Assistants & Extensions, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

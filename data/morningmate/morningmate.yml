@@ -1,0 +1,14 @@
+name: "Morningmate"
+description: "Morningmate is a team workspace that combines messaging, project tracking, tasks and file storage, with AI able to work across them. It is offered as a cloud service or installed on your own premises."
+source_url: "https://morningmate.com/"
+featured: false
+category:
+  - "project-management"
+  - "team-collaboration"
+  - "productivity-tools"
+tags:
+  - "self-hosted"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/morningmate.com.ico"
+markdown: "## Overview\n\nMorningmate is a team workspace that combines messaging, project tracking, tasks and file storage, with AI able to work across them. It is offered as a cloud service or installed on your own premises.\n\n## Links\n\n- Website: <https://morningmate.com/>\n\nListed under Project Management, Team Collaboration, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

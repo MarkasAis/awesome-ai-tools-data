@@ -1,0 +1,14 @@
+name: "Cloudglue"
+description: "Cloudglue gives developers APIs that convert video into context for AI, covering speech, speaker labels, visual descriptions and sound, for search and chat over video."
+source_url: "https://cloudglue.dev/"
+featured: false
+category:
+  - "developer-tools"
+  - "knowledge-management"
+  - "image-recognition"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/cloudglue.dev.ico"
+markdown: "## Overview\n\nCloudglue gives developers APIs that convert video into context for AI, covering speech, speaker labels, visual descriptions and sound, for search and chat over video.\n\n## Links\n\n- Website: <https://cloudglue.dev/>\n\nListed under Developer Tools, Knowledge Bases, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

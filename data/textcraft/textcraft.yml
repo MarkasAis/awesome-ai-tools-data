@@ -1,0 +1,14 @@
+name: "TextCraft"
+description: "TextCraft is a Microsoft Word add-in that places AI writing and proofreading tools right inside the document window."
+source_url: "https://github.com/suncloudsmoon/TextCraft"
+featured: false
+category:
+  - "writing-assistants"
+  - "grammar-checkers"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTextCraft is a Microsoft Word add-in that places AI writing and proofreading tools right inside the document window.\n\n## Links\n\n- Repository: <https://github.com/suncloudsmoon/TextCraft>\n\nLicense: MIT.\n\nListed under Writing Assistants, Grammar & Spelling Checkers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Quadratic"
+description: "Quadratic lets you direct AI agents in spreadsheets, documents and slide decks. They fetch data, analyze it and write up findings, all in files you can keep editing yourself."
+source_url: "https://quadratichq.com/"
+featured: false
+category:
+  - "spreadsheets"
+  - "data-analysis"
+  - "sql-database"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/quadratichq.com.ico"
+markdown: "## Overview\n\nQuadratic lets you direct AI agents in spreadsheets, documents and slide decks. They fetch data, analyze it and write up findings, all in files you can keep editing yourself.\n\n## Links\n\n- Website: <https://quadratichq.com/>\n\nListed under Spreadsheets, Data Analysis & BI, SQL & Database Assistants.\n"
+updated_at: "2026-12-07 19:52"

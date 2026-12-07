@@ -1,0 +1,13 @@
+name: "GreenNode AI"
+description: "GreenNode AI is a high-performance AI cloud for businesses in Vietnam that keeps data in the country and runs large workloads for companies with data sovereignty needs."
+source_url: "https://greennode.ai/"
+featured: false
+category:
+  - "gpu-cloud"
+  - "model-apis-hosting"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/greennode.ai.ico"
+markdown: "## Overview\n\nGreenNode AI is a high-performance AI cloud for businesses in Vietnam that keeps data in the country and runs large workloads for companies with data sovereignty needs.\n\n## Links\n\n- Website: <https://greennode.ai/>\n\nListed under GPU Cloud, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

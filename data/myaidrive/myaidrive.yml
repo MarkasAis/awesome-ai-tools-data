@@ -1,0 +1,14 @@
+name: "MyAiDrive"
+description: "A document workspace for legal and professional work: chat with large file collections, analyze contracts, draft and review, summarize transcripts and emails."
+source_url: "https://myaidrive.com/"
+featured: false
+category:
+  - "document-assistants"
+  - "legal"
+  - "pdf-tools"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/myaidrive.com.ico"
+markdown: "## Overview\n\nA document workspace for legal and professional work: chat with large file collections, analyze contracts, draft and review, summarize transcripts and emails.\n\n## Links\n\n- Website: <https://myaidrive.com/>\n\nListed under Document Assistants, Legal & Contracts, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

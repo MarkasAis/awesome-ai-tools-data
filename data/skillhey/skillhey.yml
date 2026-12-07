@@ -1,0 +1,12 @@
+name: "SkillHey"
+description: "SkillHey is a hand-picked directory of SKILL.md agent skills for Cursor, Codex and Claude Code that can be browsed by category and read in nine languages."
+source_url: "https://skillhey.com/"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "multilingual"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/skillhey.com.ico"
+markdown: "## Overview\n\nSkillHey is a hand-picked directory of SKILL.md agent skills for Cursor, Codex and Claude Code that can be browsed by category and read in nine languages.\n\n## Links\n\n- Website: <https://skillhey.com/>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

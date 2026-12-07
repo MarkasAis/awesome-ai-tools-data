@@ -1,0 +1,13 @@
+name: "Zipcodebase"
+description: "Free Zip Code API, access to Worldwide Postal Code Data. 5,000 free requests/month."
+source_url: "https://www.zipcodebase.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/zipcodebase.com.ico"
+markdown: "## Overview\r\n\r\nZipcodebase is a free Zip Code API for worldwide postal code data.\r\n\r\n## Features\r\n\r\n- Zip code API\r\n- Worldwide postal code data\r\n- 5,000 free requests per month\r\n\r\n## Pricing\r\n\r\n5,000 free requests per month.\n"
+updated_at: "2026-12-07 19:52"

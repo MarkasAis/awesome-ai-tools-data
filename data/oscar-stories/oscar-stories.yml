@@ -1,0 +1,11 @@
+name: "Oscar Stories"
+description: "Oscar Stories writes personalized bedtime stories for children, teaching lessons through narratives built around their interests."
+source_url: "https://oscarstories.com/"
+featured: false
+category:
+  - "creative-writing"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/oscarstories.com.ico"
+markdown: "## Overview\n\nOscar Stories writes personalized bedtime stories for children, teaching lessons through narratives built around their interests.\n\n## Links\n\n- Website: <https://oscarstories.com/>\n\nListed under Story & Book Writing.\n"
+updated_at: "2026-12-07 19:52"

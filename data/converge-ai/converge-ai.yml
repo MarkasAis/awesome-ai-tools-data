@@ -1,0 +1,13 @@
+name: "Converge AI"
+description: "Converge AI offers coding, design and marketing agents that share the same context, aiming to help teams develop and release products faster."
+source_url: "https://convergeai.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "app-builders"
+  - "code-assistants"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/convergeai.com.ico"
+markdown: "## Overview\n\nConverge AI offers coding, design and marketing agents that share the same context, aiming to help teams develop and release products faster.\n\n## Links\n\n- Website: <https://convergeai.com/>\n\nListed under Agent Builders & Frameworks, AI App Builders, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

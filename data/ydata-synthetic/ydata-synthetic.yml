@@ -1,0 +1,12 @@
+name: "YData Synthetic"
+description: "A Python library for synthetic data generation, providing tools for creating synthetic datasets for machine learning."
+source_url: "https://github.com/Data-Centric-AI-Community/fg-data-synthetic"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nYData Synthetic is a Python library for synthetic data generation.\r\n\r\n## Features\r\n\r\n- Synthetic data generation\r\n- Synthetic dataset creation\r\n- Machine learning data\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Vercel"
+description: "Vercel is a cloud platform for deploying web apps and AI agents, presenting its stack as agentic infrastructure for developers."
+source_url: "https://vercel.com/"
+featured: false
+category:
+  - "devops-cloud"
+  - "agent-infrastructure"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/vercel.com.ico"
+markdown: "## Overview\n\nVercel is a cloud platform for deploying web apps and AI agents, presenting its stack as agentic infrastructure for developers.\n\n## Links\n\n- Website: <https://vercel.com/>\n\nListed under DevOps & Cloud, Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

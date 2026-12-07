@@ -1,0 +1,13 @@
+name: "ai-con.lawyer"
+description: "A generative AI helper for lawyers covering case research, reviewing contracts and drafting documents. Its site showed a maintenance notice at check time."
+source_url: "https://ai-con.lawyer/"
+featured: false
+category:
+  - "legal"
+  - "document-assistants"
+  - "research-tools"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/ai-con.lawyer.ico"
+markdown: "## Overview\n\nA generative AI helper for lawyers covering case research, reviewing contracts and drafting documents. Its site showed a maintenance notice at check time.\n\n## Links\n\n- Website: <https://ai-con.lawyer/>\n\nListed under Legal & Contracts, Document Assistants, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "Timelaps"
+description: "Timelaps tracks brand health for consumer companies on an ongoing basis, using panels of consumers to show whether brand marketing is working."
+source_url: "https://timelaps.io/"
+featured: false
+category:
+  - "marketing-analytics"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/timelaps.io.ico"
+markdown: "## Overview\n\nTimelaps tracks brand health for consumer companies on an ongoing basis, using panels of consumers to show whether brand marketing is working.\n\n## Links\n\n- Website: <https://timelaps.io/>\n\nListed under Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "YBK (元冰可)"
+description: "MIT-licensed self-hosted control plane for MCP servers, skills,"
+source_url: "https://github.com/01men/ybkkasi"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nYBK is a self-hosted control plane for MCP servers, skills, agents and AI apps.\r\n\r\n## Features\r\n\r\n- Per-tool permission points\r\n- Lifecycle state machine\r\n- Gray deploys\r\n- Dependency-aware impact preview\r\n- Usage attributed per department × agent × skill\r\n- Append-only audit log\r\n- Single process by default\r\n- Multi-node HA designed but not shipped\r\n\r\n## Deployment\r\n\r\nSelf-hosted\r\n\r\n## License\r\n\r\nMIT\n"
+updated_at: "2026-12-07 19:52"

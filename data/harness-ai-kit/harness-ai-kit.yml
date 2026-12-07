@@ -1,0 +1,15 @@
+name: "harness-ai-kit"
+description: "This tool installs, locks and syncs skills, CLIs and plugins for AI agents across Codex and Claude Code, acting as a package manager with ready skills for databases, Kubernetes diagnostics, evals and spec-driven work."
+source_url: "https://github.com/seed-forge/harness-ai-kit"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "cli"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThis tool installs, locks and syncs skills, CLIs and plugins for AI agents across Codex and Claude Code, acting as a package manager with ready skills for databases, Kubernetes diagnostics, evals and spec-driven work.\n\n## Links\n\n- Repository: <https://github.com/seed-forge/harness-ai-kit>\n\nLicense: Apache-2.0.\n\nListed under Developer Tools, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

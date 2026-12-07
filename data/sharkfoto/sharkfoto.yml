@@ -1,0 +1,13 @@
+name: "SharkFoto"
+description: "A web platform for creating and editing videos, images and audio, with tools for background removal, enhancement and colorizing photos."
+source_url: "https://sharkfoto.com/"
+featured: false
+category:
+  - "photo-editors"
+  - "background-removers"
+  - "image-enhancers"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/sharkfoto.com.ico"
+markdown: "## Overview\n\nA web platform for creating and editing videos, images and audio, with tools for background removal, enhancement and colorizing photos.\n\n## Links\n\n- Website: <https://sharkfoto.com/>\n\nListed under AI Photo Editors, Background Removers, Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

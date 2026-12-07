@@ -1,0 +1,13 @@
+name: "Tares"
+description: "Tares is an open-source setup where Codex and Claude Code agents work on issue-tracker tasks, carrying a spec through to merged code on the main branch and reporting outcomes."
+source_url: "https://github.com/glassflow/tares"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTares is an open-source setup where Codex and Claude Code agents work on issue-tracker tasks, carrying a spec through to merged code on the main branch and reporting outcomes.\n\n## Links\n\n- Repository: <https://github.com/glassflow/tares>\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

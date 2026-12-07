@@ -1,0 +1,13 @@
+name: "FaceSearch AI"
+description: "Upload one photo and this free search engine finds public web pages that show the same face. It gives three free searches daily, with no signup."
+source_url: "https://facesearchai.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "ai-search-engines"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/facesearchai.com.ico"
+markdown: "## Overview\n\nUpload one photo and this free search engine finds public web pages that show the same face. It gives three free searches daily, with no signup.\n\n## Links\n\n- Website: <https://facesearchai.com/>\n\nListed under Image Recognition & Vision, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

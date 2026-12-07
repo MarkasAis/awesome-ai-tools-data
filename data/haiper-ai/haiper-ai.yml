@@ -1,0 +1,13 @@
+name: "Haiper AI"
+description: "Haiper is an AI video generation platform from the UK for making engaging clips from text and images with creative tools."
+source_url: "https://haiper.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+  - "image-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/haiper.ai.ico"
+markdown: "## Overview\n\nHaiper is an AI video generation platform from the UK for making engaging clips from text and images with creative tools.\n\n## Links\n\n- Website: <https://haiper.ai/>\n\nListed under AI Video Generators, Text to Video, Image to Video.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Tensol"
+description: "Tensol uses AI agents to keep requirements, designs and tests aligned while a hardware program changes, aimed at engineering teams building physical products."
+source_url: "https://www.tensol.com/"
+featured: false
+category:
+  - "project-management"
+  - "testing-qa"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/tensol.com.ico"
+markdown: "## Overview\n\nTensol uses AI agents to keep requirements, designs and tests aligned while a hardware program changes, aimed at engineering teams building physical products.\n\n## Links\n\n- Website: <https://www.tensol.com/>\n\nListed under Project Management, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

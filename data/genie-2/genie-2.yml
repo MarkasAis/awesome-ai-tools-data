@@ -1,0 +1,13 @@
+name: "Genie 2"
+description: "Genie 2 is a world model that turns a single image prompt into a playable 3D game environment you can interact with in real time."
+source_url: "https://playgenieai.com/"
+featured: false
+category:
+  - "games-game-dev"
+  - "3d-generators"
+  - "image-to-video"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/playgenieai.com.ico"
+markdown: "## Overview\n\nGenie 2 is a world model that turns a single image prompt into a playable 3D game environment you can interact with in real time.\n\n## Links\n\n- Website: <https://playgenieai.com/>\n\nListed under Games & Game Development, 3D Model Generators, Image to Video.\n"
+updated_at: "2026-12-07 19:52"

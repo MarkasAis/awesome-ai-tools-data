@@ -1,0 +1,12 @@
+name: "DALL-E 3"
+description: "OpenAI's 2023 image model that follows prompts closely and works inside ChatGPT. The page now points readers to newer ChatGPT image tools."
+source_url: "https://openai.com/dall-e-3"
+featured: false
+category:
+  - "image-generators"
+  - "text-to-image"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/openai.com.ico"
+markdown: "## Overview\n\nOpenAI's 2023 image model that follows prompts closely and works inside ChatGPT. The page now points readers to newer ChatGPT image tools.\n\n## Links\n\n- Website: <https://openai.com/dall-e-3>\n\nListed under AI Image Generators, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

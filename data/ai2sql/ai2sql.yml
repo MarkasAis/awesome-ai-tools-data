@@ -1,0 +1,14 @@
+name: "AI2SQL"
+description: "AI2SQL writes SQL from plain-language questions against your real schema on MySQL, PostgreSQL or SQL Server, and Claude or ChatGPT can reach it through MCP."
+source_url: "https://ai2sql.io/"
+featured: false
+category:
+  - "sql-database"
+  - "data-analysis"
+tags:
+  - "free-trial"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/ai2sql.io.ico"
+markdown: "## Overview\n\nAI2SQL writes SQL from plain-language questions against your real schema on MySQL, PostgreSQL or SQL Server, and Claude or ChatGPT can reach it through MCP.\n\n## Links\n\n- Website: <https://ai2sql.io/>\n\nListed under SQL & Database Assistants, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

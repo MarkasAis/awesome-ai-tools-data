@@ -1,0 +1,12 @@
+name: "Quilgo"
+description: "Quilgo runs online exams with camera and screen capture, timers, and cheating detection based on AI, with pricing tied to concurrent test takers."
+source_url: "https://quilgo.com/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/quilgo.com.ico"
+markdown: "## Overview\n\nQuilgo runs online exams with camera and screen capture, timers, and cheating detection based on AI, with pricing tied to concurrent test takers.\n\n## Links\n\n- Website: <https://quilgo.com/>\n\nListed under Quizzes & Flashcards, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

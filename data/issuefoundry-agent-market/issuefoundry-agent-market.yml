@@ -1,0 +1,11 @@
+name: "IssueFoundry Agent Market"
+description: "IssueFoundry Agent Market is a non-custodial agent utility market on Base with six x402 services from $0.001 USDC, including endpoint and citation checks, agent-surface audits and GitHub issue-risk verification. No API keys needed."
+source_url: "https://issuefoundry-index.jadennuckels.chatgpt.site/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/issuefoundry-index.jadennuckels.chatgpt.site.ico"
+markdown: "## Overview\r\n\r\nIssueFoundry Agent Market is a non-custodial agent utility market on Base.\r\n\r\n## Features\r\n\r\n- Six API-key-free x402 services priced from $0.001 USDC\r\n- Endpoint and citation checks\r\n- Agent-surface audits\r\n- Live quote comparison\r\n- Paid-work ranking\r\n- GitHub issue-risk verification\r\n- Free JSON/MCP discovery\r\n- Technically verified, unendorsed public provider registry\r\n\r\n## Pricing\r\n\r\n- From $0.001 USDC\r\n\r\n## Deployment\r\n\r\nCloud API\n"
+updated_at: "2026-12-07 19:52"

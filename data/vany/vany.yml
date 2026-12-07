@@ -1,0 +1,13 @@
+name: "Vany"
+description: "Answers any question or idea with a short video explanation produced in under a minute, for curious learners and storytellers."
+source_url: "https://vany.ai/"
+featured: false
+category:
+  - "text-to-video"
+  - "video-generators"
+  - "learning-assistants"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/vany.ai.ico"
+markdown: "## Overview\n\nAnswers any question or idea with a short video explanation produced in under a minute, for curious learners and storytellers.\n\n## Links\n\n- Website: <https://vany.ai/>\n\nListed under Text to Video, AI Video Generators, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

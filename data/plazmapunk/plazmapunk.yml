@@ -1,0 +1,13 @@
+name: "Plazmapunk"
+description: "Plazmapunk makes music videos from an uploaded track: choose a style and get a finished video in minutes, free and without editing skills."
+source_url: "https://plazmapunk.com/"
+featured: false
+category:
+  - "video-generators"
+  - "image-to-video"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/plazmapunk.com.ico"
+markdown: "## Overview\n\nPlazmapunk makes music videos from an uploaded track: choose a style and get a finished video in minutes, free and without editing skills.\n\n## Links\n\n- Website: <https://plazmapunk.com/>\n\nListed under AI Video Generators, Image to Video.\n"
+updated_at: "2026-12-07 19:52"

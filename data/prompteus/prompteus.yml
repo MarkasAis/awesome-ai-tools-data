@@ -1,0 +1,12 @@
+name: "Prompteus"
+description: "Prompteus is a tool for orchestrating AI workflows, helping teams chain model calls into automated processes."
+source_url: "https://prompteus.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "no-code-low-code"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/prompteus.com.ico"
+markdown: "## Overview\n\nPrompteus is a tool for orchestrating AI workflows, helping teams chain model calls into automated processes.\n\n## Links\n\n- Website: <https://prompteus.com/>\n\nListed under Workflow Automation, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

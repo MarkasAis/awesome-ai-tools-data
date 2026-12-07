@@ -1,0 +1,13 @@
+name: "NVIDIA NGC"
+description: "NVIDIA's hub for GPU-optimized AI software, with enterprise services and support for deep learning in the cloud."
+source_url: "https://www.nvidia.com/en-us/gpu-cloud"
+featured: false
+category:
+  - "ml-platforms"
+  - "gpu-cloud"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/nvidia.com.ico"
+markdown: "## Overview\n\nNVIDIA's hub for GPU-optimized AI software, with enterprise services and support for deep learning in the cloud.\n\n## Links\n\n- Website: <https://www.nvidia.com/en-us/gpu-cloud>\n\nListed under ML Platforms & Training, GPU Cloud.\n"
+updated_at: "2026-12-07 19:52"

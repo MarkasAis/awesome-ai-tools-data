@@ -1,0 +1,13 @@
+name: "Oh My Phone Use"
+description: "Oh My Phone Use lets an AI agent drive an iPhone and read what is on its screen, using a $7 board and a local control server."
+source_url: "https://github.com/getGate/oh-my-phone-use"
+featured: false
+category:
+  - "ai-devices-robots"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOh My Phone Use lets an AI agent drive an iPhone and read what is on its screen, using a $7 board and a local control server.\n\n## Links\n\n- Repository: <https://github.com/getGate/oh-my-phone-use>\n\nLicense: MIT.\n\nListed under AI Devices & Robots, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

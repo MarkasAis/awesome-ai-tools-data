@@ -1,0 +1,14 @@
+name: "Kaagaz Scanner"
+description: "A scanner app made for India that turns phone photos into PDFs and offers a PDF reader and document storage, with offline scanning."
+source_url: "https://kaagaz.app/"
+featured: false
+category:
+  - "ocr"
+  - "pdf-tools"
+tags:
+  - "mobile-app"
+  - "local"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/kaagaz.app.ico"
+markdown: "## Overview\n\nA scanner app made for India that turns phone photos into PDFs and offers a PDF reader and document storage, with offline scanning.\n\n## Links\n\n- Website: <https://kaagaz.app/>\n\nListed under OCR, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

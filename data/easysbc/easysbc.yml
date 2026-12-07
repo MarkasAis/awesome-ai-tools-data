@@ -1,0 +1,11 @@
+name: "EasySBC"
+description: "EasySBC is a helper for EA FC Ultimate Team players that suggests optimized squads for each Squad Building Challenge and shows evolution details plus ratings tied to the current meta."
+source_url: "https://easysbc.io/"
+featured: false
+category:
+  - "games-game-dev"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/easysbc.io.ico"
+markdown: "## Overview\n\nEasySBC is a helper for EA FC Ultimate Team players that suggests optimized squads for each Squad Building Challenge and shows evolution details plus ratings tied to the current meta.\n\n## Links\n\n- Website: <https://easysbc.io/>\n\nListed under Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

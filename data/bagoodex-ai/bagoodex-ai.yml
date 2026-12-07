@@ -1,0 +1,13 @@
+name: "Bagoodex AI"
+description: "An AI chat and search service that answers questions, helps write and creates images, with an emphasis on privacy."
+source_url: "https://bagoodex.io/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "ai-chatbots"
+tags:
+  - "privacy-focused"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/bagoodex.io.ico"
+markdown: "## Overview\n\nAn AI chat and search service that answers questions, helps write and creates images, with an emphasis on privacy.\n\n## Links\n\n- Website: <https://bagoodex.io/>\n\nListed under AI Search Engines, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

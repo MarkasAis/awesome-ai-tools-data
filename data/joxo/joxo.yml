@@ -1,0 +1,12 @@
+name: "Joxo"
+description: "Joxo gives teams a shared workspace where each member's coding agents read one task board and handoff notes, and can request help from a colleague's agent."
+source_url: "https://joxo.ai/"
+featured: false
+category:
+  - "team-collaboration"
+  - "developer-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/joxo.ai.ico"
+markdown: "## Overview\n\nJoxo gives teams a shared workspace where each member's coding agents read one task board and handoff notes, and can request help from a colleague's agent.\n\n## Links\n\n- Website: <https://joxo.ai/>\n\nListed under Team Collaboration, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Orai"
+description: "Orai is a public speaking coach in app form: you rehearse a presentation and get instant feedback on what to improve."
+source_url: "https://orai.com/"
+featured: false
+category:
+  - "coaching"
+  - "interview-prep"
+tags:
+  - "mobile-app"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/orai.com.ico"
+markdown: "## Overview\n\nOrai is a public speaking coach in app form: you rehearse a presentation and get instant feedback on what to improve.\n\n## Links\n\n- Website: <https://orai.com/>\n\nListed under Coaching, Interview Prep.\n"
+updated_at: "2026-12-07 19:52"

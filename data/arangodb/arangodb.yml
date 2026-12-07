@@ -1,0 +1,11 @@
+name: "ArangoDB"
+description: "ArangoDB is a graph-enhanced vector database for hybrid graph and vector search in knowledge graph RAG. It combines AQL queries with HNSW vector indexes for multi-hop retrieval over connected data."
+source_url: "https://arango.ai/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/arango.ai.ico"
+markdown: "## Overview\r\n\r\nMulti-model DB with graph + vector search.\r\n\r\n## Features\r\n- AQL queries\r\n- Hybrid search\r\n\r\n## Use Cases\r\n- Knowledge graphs\r\n- KG-RAG pipelines\r\n- Multi-hop retrieval\r\n\r\n## Comparisons\r\nVs pure vector DBs: Native graph traversal and relationships.\r\n\r\n## Pricing\r\nCommunity free (100GB limit), Enterprise.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "Big-ANN Benchmarks"
+description: "Big-ANN Benchmarks evaluates approximate nearest neighbor algorithms on billion-scale datasets, measuring throughput, latency, recall and memory through NeurIPS tracks. Used to assess vector database scalability."
+source_url: "https://big-ann-benchmarks.com/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/big-ann-benchmarks.com.ico"
+markdown: "## Overview\r\n\r\nBig-ANN Benchmarks is a community-driven competition and benchmark suite designed to evaluate approximate nearest neighbor search algorithms at billion-scale. It provides standardized datasets, metrics, and evaluation protocols.\r\n\r\n## Key Datasets\r\n\r\n### Billion-Scale Datasets\r\n- **SIFT1B**: 1 billion 128-dimensional SIFT descriptors\r\n- **Deep1B**: 1 billion 96-dimensional deep learning features\r\n- Additional large-scale datasets for diverse evaluation scenarios\r\n\r\n## Benchmark Tracks\r\n\r\n### 2023 Competition Tracks\r\n- **Out-of-distribution track**: Tests generalization to unseen data distributions\r\n- **Streaming track**: Evaluates performance with continuous data ingestion\r\n- Both tracks test algorithms at billion-scale\r\n\r\n## ScaNN SOAR Performance\r\n\r\nScaNN with SOAR achieved:\r\n- Best query speed / indexing speed trade-off among all libraries\r\n- Smallest memory footprint\r\n- Highest results in both out-of-distribution and streaming tracks of Big-ANN 2023\r\n\r\n## Evaluation Metrics\r\n\r\n- Recall at various k values\r\n- Query latency\r\n- Index building time\r\n- Memory consumption\r\n- Throughput (QPS)\r\n\r\n## Importance\r\n\r\nBig-ANN Benchmarks provides:\r\n- Standardized comparison across algorithms\r\n- Real-world scale testing\r\n- Community consensus on performance\r\n- Reproducible evaluation methodology\r\n\r\n## Access\r\n\r\nDatasets and evaluation tools available at https://big-ann-benchmarks.com/\r\n\r\n## Community Impact\r\n\r\nServes as the definitive benchmark for:\r\n- Vector database vendors\r\n- Academic research\r\n- Algorithm development\r\n- Production system design decisions\n"
+updated_at: "2026-12-07 19:52"

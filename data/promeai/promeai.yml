@@ -1,0 +1,13 @@
+name: "PromeAI"
+description: "PromeAI turns text and sketches into images, video and 3D models, with many style options for design work."
+source_url: "https://promeai.pro/"
+featured: false
+category:
+  - "text-to-image"
+  - "interior-architecture"
+  - "3d-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/promeai.pro.ico"
+markdown: "## Overview\n\nPromeAI turns text and sketches into images, video and 3D models, with many style options for design work.\n\n## Links\n\n- Website: <https://promeai.pro/>\n\nListed under Text to Image, Interior & Architecture, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Adsby"
+description: "Adsby analyzes and optimizes Google and Meta ad campaigns using AI and Google Analytics data, and lets you manage them from ChatGPT or Claude through MCP."
+source_url: "https://adsby.co/"
+featured: false
+category:
+  - "advertising"
+  - "marketing-analytics"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/adsby.co.ico"
+markdown: "## Overview\n\nAdsby analyzes and optimizes Google and Meta ad campaigns using AI and Google Analytics data, and lets you manage them from ChatGPT or Claude through MCP.\n\n## Links\n\n- Website: <https://adsby.co/>\n\nListed under Advertising, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

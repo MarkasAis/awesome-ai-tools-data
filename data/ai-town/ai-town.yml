@@ -1,0 +1,13 @@
+name: "AI Town"
+description: "AI Town simulates a virtual town in which AI characters live their lives, chat and socialize with each other."
+source_url: "https://www.convex.dev/ai-town"
+featured: false
+category:
+  - "autonomous-agents"
+  - "games-game-dev"
+  - "characters-companions"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/convex.dev.ico"
+markdown: "## Overview\n\nAI Town simulates a virtual town in which AI characters live their lives, chat and socialize with each other.\n\n## Links\n\n- Website: <https://www.convex.dev/ai-town>\n\nListed under Autonomous Agents, Games & Game Development, Characters & Companions.\n"
+updated_at: "2026-12-07 19:52"

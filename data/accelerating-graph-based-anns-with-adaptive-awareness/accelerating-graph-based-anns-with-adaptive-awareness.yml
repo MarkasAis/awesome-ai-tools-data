@@ -1,0 +1,11 @@
+name: "Accelerating Graph-based ANNS with Adaptive Awareness"
+description: "SIGKDD 2025 paper proposing adaptive awareness capabilities for graph-based approximate nearest neighbor search, enabling the search algorithm to dynamically adjust its strategy based on local graph characteristics and query properties."
+source_url: "https://kdd.org/kdd2025"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/kdd.org.ico"
+markdown: "## Overview\r\n\r\nProposes adaptive awareness mechanisms for graph-based ANNS that adjust search behavior based on local structure.\r\n\r\n## Key Contributions\r\n\r\n- Adaptive awareness for graph-based search\r\n- Dynamic adjustment of traversal parameters\r\n- Improved accuracy and efficiency\r\n- Published in SIGKDD 2025\r\n\r\n## Publication\r\n\r\n- **Venue**: SIGKDD 2025\r\n- **Authors**: Ruan et al.\n"
+updated_at: "2026-12-07 19:52"

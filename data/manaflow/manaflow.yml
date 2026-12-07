@@ -1,0 +1,15 @@
+name: "Manaflow"
+description: "Manaflow is an applied AI lab, with open-source work, building developer tools to manage, orchestrate and review coding agents across multiple command-line tools."
+source_url: "https://manaflow.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-review"
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/manaflow.com.ico"
+markdown: "## Overview\n\nManaflow is an applied AI lab, with open-source work, building developer tools to manage, orchestrate and review coding agents across multiple command-line tools.\n\n## Links\n\n- Website: <https://manaflow.com/>\n\nListed under Developer Tools, Code Review, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

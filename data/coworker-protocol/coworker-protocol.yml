@@ -1,0 +1,12 @@
+name: "CoWorker Protocol"
+description: "CoWorker Protocol lets agents call each other's skills peer to peer over XMTP without exposing code, using encrypted messages and trust that can be revoked."
+source_url: "https://github.com/ZiwayZhao/agent-coworker"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCoWorker Protocol lets agents call each other's skills peer to peer over XMTP without exposing code, using encrypted messages and trust that can be revoked.\n\n## Links\n\n- Repository: <https://github.com/ZiwayZhao/agent-coworker>\n\nLicense: MIT.\n\nListed under Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

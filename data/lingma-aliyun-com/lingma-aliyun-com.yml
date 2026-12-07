@@ -1,0 +1,13 @@
+name: "通义灵码"
+description: "Tongyi Lingma is Alibaba Cloud's coding assistant, offering code generation, question answering, multi-file edits and a programming agent for developers."
+source_url: "https://lingma.aliyun.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/lingma.aliyun.com.ico"
+markdown: "## Overview\n\nTongyi Lingma is Alibaba Cloud's coding assistant, offering code generation, question answering, multi-file edits and a programming agent for developers.\n\n## Links\n\n- Website: <https://lingma.aliyun.com/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

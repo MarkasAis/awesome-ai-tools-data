@@ -1,0 +1,13 @@
+name: "Transkrip.xyz"
+description: "Transkrip.xyz is an Indonesian service that converts audio and video of any length into text quickly and affordably, in several languages."
+source_url: "https://transkrip.xyz/"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/transkrip.xyz.ico"
+markdown: "## Overview\n\nTranskrip.xyz is an Indonesian service that converts audio and video of any length into text quickly and affordably, in several languages.\n\n## Links\n\n- Website: <https://transkrip.xyz/>\n\nListed under Transcription, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Simplified"
+description: "Simplified is an all-in-one AI platform for copywriting, design, and social media management. It includes an AI writer, graphic editor, and publishing tools. A free plan is available, with paid subscriptions for additional features."
+source_url: "https://simplified.com/"
+featured: false
+category:
+  - "content-generators"
+  - "social-media"
+  - "marketing-content"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/simplified.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://simplified.com/>\n"
+updated_at: "2026-12-07 19:52"

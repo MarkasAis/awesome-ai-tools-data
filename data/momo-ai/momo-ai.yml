@@ -1,0 +1,13 @@
+name: "Momo AI"
+description: "Momo AI generates lifelike pictures of you, including headshots and animated images, suited to professional and social profiles."
+source_url: "https://momoai.co/"
+featured: false
+category:
+  - "avatar-generators"
+  - "image-generators"
+  - "image-to-video"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/momoai.co.ico"
+markdown: "## Overview\n\nMomo AI generates lifelike pictures of you, including headshots and animated images, suited to professional and social profiles.\n\n## Links\n\n- Website: <https://momoai.co/>\n\nListed under Avatars & Headshots, AI Image Generators, Image to Video.\n"
+updated_at: "2026-12-07 19:52"

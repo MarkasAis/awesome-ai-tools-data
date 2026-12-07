@@ -1,0 +1,14 @@
+name: "How Could I Be Hacked"
+description: "How Could I Be Hacked is a coding-agent skill that borrows vulnerability checks seen in established open-source reviews, fits them to your pull request, runs them locally and reports coverage your own tests lack."
+source_url: "https://github.com/sandhiveio/How-Could-I-Be-Hacked"
+featured: false
+category:
+  - "ai-security"
+  - "code-review"
+tags:
+  - "open-source"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nHow Could I Be Hacked is a coding-agent skill that borrows vulnerability checks seen in established open-source reviews, fits them to your pull request, runs them locally and reports coverage your own tests lack.\n\n## Links\n\n- Repository: <https://github.com/sandhiveio/How-Could-I-Be-Hacked>\n\nLicense: MIT.\n\nListed under AI Security, Code Review.\n"
+updated_at: "2026-12-07 19:52"

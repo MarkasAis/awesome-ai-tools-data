@@ -1,0 +1,13 @@
+name: "editGPT"
+description: "editGPT proofreads and rewrites text and marks each edit as a tracked revision you accept or reject, Word documents included. Starting is free."
+source_url: "https://editgpt.app/"
+featured: false
+category:
+  - "grammar-checkers"
+  - "writing-assistants"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/editgpt.app.ico"
+markdown: "## Overview\n\neditGPT proofreads and rewrites text and marks each edit as a tracked revision you accept or reject, Word documents included. Starting is free.\n\n## Links\n\n- Website: <https://editgpt.app/>\n\nListed under Grammar & Spelling Checkers, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

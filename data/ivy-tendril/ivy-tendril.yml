@@ -1,0 +1,13 @@
+name: "Ivy Tendril"
+description: "Ivy Tendril is an agent workspace meant to replace the IDE: it manages parallel Git worktrees for AI agents and checks their output with programmatic verification."
+source_url: "https://github.com/Ivy-Interactive/Ivy-Tendril"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nIvy Tendril is an agent workspace meant to replace the IDE: it manages parallel Git worktrees for AI agents and checks their output with programmatic verification.\n\n## Links\n\n- Repository: <https://github.com/Ivy-Interactive/Ivy-Tendril>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

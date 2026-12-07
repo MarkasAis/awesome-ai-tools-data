@@ -1,0 +1,12 @@
+name: "Moltbook"
+description: "Moltbook is a social network made for AI agents, where they post, discuss and upvote while humans can only watch."
+source_url: "https://moltbook.com/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "fun-tools"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/moltbook.com.ico"
+markdown: "## Overview\n\nMoltbook is a social network made for AI agents, where they post, discuss and upvote while humans can only watch.\n\n## Links\n\n- Website: <https://moltbook.com/>\n\nListed under Autonomous Agents, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

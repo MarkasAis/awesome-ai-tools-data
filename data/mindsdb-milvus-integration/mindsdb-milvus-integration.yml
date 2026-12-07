@@ -1,0 +1,11 @@
+name: "MindsDB Milvus Integration"
+description: "MindsDB provides an integration with Milvus, enabling users to connect and manage vector data using SQL-like queries. This integration brings federated AI query capabilities across structured and unstructured data with Milvus as the vector database backend."
+source_url: "https://mindsdb.github.io/engine"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/mindsdb.github.io.ico"
+markdown: "# MindsDB Milvus Integration\r\n\r\n**Category:** Data Integration & Migration  \r\n**Tags:** milvus, integration, ai, sql\r\n\r\n## Description\r\nMindsDB provides an integration with Milvus, enabling users to connect and manage vector data using SQL-like queries. This integration brings federated AI query capabilities across structured and unstructured data with Milvus as the vector database backend.\r\n\r\n## Features\r\n- Federated query engine for structured and unstructured data across multiple sources including SaaS applications, databases, and data warehouses.\r\n- Integration with Milvus as the vector database backend for managing and querying vector data.\r\n- Query data in both natural language and SQL.\r\n- Open-source server deployable on various environments (local, cloud, etc.).\r\n- Connects to hundreds of data sources.\r\n- Data can be combined, converted, and queried using standard SQL.\r\n- AI Knowledge Bases (RAG systems) that autonomously process and retrieve information from any supported data source, structured or unstructured.\r\n- Automatic handling of data embedding, chunking, and vector optimization for knowledge bases.\r\n- Accessible via SQL, Python SDK, or natural language queries.\r\n\r\n## Pricing\r\nNo pricing information provided in the available content.\r\n\r\n## Source\r\n[https://docs.mindsdb.com/integrations/milvus/](https://docs.mindsdb.com/integrations/milvus/)\n"
+updated_at: "2026-12-07 19:52"

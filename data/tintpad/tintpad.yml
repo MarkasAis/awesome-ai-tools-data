@@ -1,0 +1,14 @@
+name: "Tintpad"
+description: "Tintpad is an open-source launcher in the macOS menu bar for coding agents: a global hotkey opens a repo search, and your terminal then starts in that repo with Gemini CLI, Claude Code or Codex."
+source_url: "https://tintpad.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/tintpad.com.ico"
+markdown: "## Overview\n\nTintpad is an open-source launcher in the macOS menu bar for coding agents: a global hotkey opens a repo search, and your terminal then starts in that repo with Gemini CLI, Claude Code or Codex.\n\n## Links\n\n- Website: <https://tintpad.com/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

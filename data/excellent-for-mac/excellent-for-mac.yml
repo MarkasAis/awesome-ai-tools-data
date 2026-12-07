@@ -1,0 +1,11 @@
+name: "Excellent for Mac"
+description: "macOS app for reviewing local coding-agent activity, with free manual scans and optional Pro checks for selected actions in supported agents."
+source_url: "https://www.excellent.so/"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/excellent.so.ico"
+markdown: "## Overview\r\n\r\nExcellent for Mac is a macOS app for reviewing local coding-agent activity.\r\n\r\n## Features\r\n\r\n- Reviews local coding-agent activity\r\n- Free manual scans\r\n- Optional Pro checks for selected actions\r\n- Supported agents\r\n\r\n## Deployment\r\n\r\nmacOS desktop app\r\n\r\n## Pricing\r\n\r\nFree manual scans; Pro checks (paid)\n"
+updated_at: "2026-12-07 19:52"

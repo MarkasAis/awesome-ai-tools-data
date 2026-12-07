@@ -1,0 +1,13 @@
+name: "Text Generator"
+description: "Text Generator is a single API for text, image understanding and speech, with an endpoint compatible with ChatGPT clients and a privacy-first design."
+source_url: "https://text-generator.io/"
+featured: false
+category:
+  - "model-apis-hosting"
+tags:
+  - "api"
+  - "privacy-focused"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/text-generator.io.ico"
+markdown: "## Overview\n\nText Generator is a single API for text, image understanding and speech, with an endpoint compatible with ChatGPT clients and a privacy-first design.\n\n## Links\n\n- Website: <https://text-generator.io/>\n\nListed under Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

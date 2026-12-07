@@ -1,0 +1,14 @@
+name: "PicWish"
+description: "PicWish is a free online photo editor that removes backgrounds, unblurs and restores pictures, including old ones, and handles format conversion."
+source_url: "https://picwish.com/"
+featured: false
+category:
+  - "photo-editors"
+  - "background-removers"
+  - "image-enhancers"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/picwish.com.ico"
+markdown: "## Overview\n\nPicWish is a free online photo editor that removes backgrounds, unblurs and restores pictures, including old ones, and handles format conversion.\n\n## Links\n\n- Website: <https://picwish.com/>\n\nListed under AI Photo Editors, Background Removers, Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

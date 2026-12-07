@@ -1,0 +1,14 @@
+name: "Cycode"
+description: "Cycode is a security platform for agentic software development that links security and engineering teams with context from code to runtime to find and fix the riskiest issues."
+source_url: "https://cycode.com/"
+featured: false
+category:
+  - "ai-security"
+  - "code-review"
+  - "devops-cloud"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/cycode.com.ico"
+markdown: "## Overview\n\nCycode is a security platform for agentic software development that links security and engineering teams with context from code to runtime to find and fix the riskiest issues.\n\n## Links\n\n- Website: <https://cycode.com/>\n\nListed under AI Security, Code Review, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

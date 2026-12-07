@@ -1,0 +1,14 @@
+name: "Junior"
+description: "Junior supplies AI coworkers for sales, marketing and operations that work inside Slack and Teams, drafting replies, updating the CRM and checking in before acting."
+source_url: "https://junior.so/"
+featured: false
+category:
+  - "team-collaboration"
+  - "sales-assistants"
+  - "agent-builders"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/junior.so.ico"
+markdown: "## Overview\n\nJunior supplies AI coworkers for sales, marketing and operations that work inside Slack and Teams, drafting replies, updating the CRM and checking in before acting.\n\n## Links\n\n- Website: <https://junior.so/>\n\nListed under Team Collaboration, Sales Assistants, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

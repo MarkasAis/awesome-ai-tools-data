@@ -1,0 +1,14 @@
+name: "AskYourPDF"
+description: "AskYourPDF lets people chat with PDFs, fill PDF forms with AI, and add a chatbot trained on their own website content."
+source_url: "https://askyourpdf.com/"
+featured: false
+category:
+  - "pdf-tools"
+  - "chatbot-builders"
+  - "document-assistants"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/askyourpdf.com.ico"
+markdown: "## Overview\n\nAskYourPDF lets people chat with PDFs, fill PDF forms with AI, and add a chatbot trained on their own website content.\n\n## Links\n\n- Website: <https://askyourpdf.com/>\n\nListed under PDF Tools, Chatbot Builders, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

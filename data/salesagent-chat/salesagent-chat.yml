@@ -1,0 +1,11 @@
+name: "SalesAgent Chat"
+description: "SalesAgent Chat is a sales copilot that coaches you with real-time suggestions during sales calls."
+source_url: "https://www.salesagent.chat/"
+featured: false
+category:
+  - "sales-assistants"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/salesagent.chat.ico"
+markdown: "## Overview\n\nSalesAgent Chat is a sales copilot that coaches you with real-time suggestions during sales calls.\n\n## Links\n\n- Website: <https://www.salesagent.chat/>\n\nListed under Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

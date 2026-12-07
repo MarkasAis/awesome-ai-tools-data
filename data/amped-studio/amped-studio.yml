@@ -1,0 +1,13 @@
+name: "Amped Studio"
+description: "Amped Studio is a browser-based music maker and DAW with AI music generation tools for creating beats, mixing tracks and producing songs."
+source_url: "https://ampedstudio.com/"
+featured: false
+category:
+  - "music-generators"
+  - "audio-editing"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/ampedstudio.com.ico"
+markdown: "## Overview\n\nAmped Studio is a browser-based music maker and DAW with AI music generation tools for creating beats, mixing tracks and producing songs.\n\n## Links\n\n- Website: <https://ampedstudio.com/>\n\nListed under Music Generators, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

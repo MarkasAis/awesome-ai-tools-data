@@ -1,0 +1,13 @@
+name: "Stayflexi"
+description: "Stayflexi is a hotel and vacation rental management system where AI agents handle reservations, pricing, guest messaging, operations and revenue optimization."
+source_url: "https://stayflexi.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "ecommerce"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/stayflexi.com.ico"
+markdown: "## Overview\n\nStayflexi is a hotel and vacation rental management system where AI agents handle reservations, pricing, guest messaging, operations and revenue optimization.\n\n## Links\n\n- Website: <https://stayflexi.com/>\n\nListed under Workflow Automation, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

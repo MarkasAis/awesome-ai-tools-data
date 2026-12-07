@@ -1,0 +1,15 @@
+name: "Duey.ai"
+description: "Duey.ai types a draft into Google Docs, Word or other sites for you, either in the background on its servers or live in the browser, and also humanizes text."
+source_url: "https://duey.ai/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "writing-assistants"
+  - "document-assistants"
+tags:
+  - "browser-extension"
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/duey.ai.ico"
+markdown: "## Overview\n\nDuey.ai types a draft into Google Docs, Word or other sites for you, either in the background on its servers or live in the browser, and also humanizes text.\n\n## Links\n\n- Website: <https://duey.ai/>\n\nListed under AI Humanizers, Writing Assistants, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

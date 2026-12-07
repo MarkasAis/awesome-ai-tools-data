@@ -1,0 +1,13 @@
+name: "Muset"
+description: "A context-aware creative workspace where writers turn scattered ideas into finished content using writing, editing and format conversion tools."
+source_url: "https://muset.ai/"
+featured: false
+category:
+  - "writing-assistants"
+  - "content-generators"
+  - "creative-writing"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/muset.ai.ico"
+markdown: "## Overview\n\nA context-aware creative workspace where writers turn scattered ideas into finished content using writing, editing and format conversion tools.\n\n## Links\n\n- Website: <https://muset.ai/>\n\nListed under Writing Assistants, Content Generators, Story & Book Writing.\n"
+updated_at: "2026-12-07 19:52"

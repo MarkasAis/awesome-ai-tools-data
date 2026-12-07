@@ -1,0 +1,15 @@
+name: "Wordkraft AI"
+description: "Wordkraft offers a free humanizer that rewrites ChatGPT, Claude and Gemini output to slip past detectors, plus 60+ tools for SEO and multilingual content."
+source_url: "https://wordkraft.ai/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "content-generators"
+  - "seo-writing"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/wordkraft.ai.ico"
+markdown: "## Overview\n\nWordkraft offers a free humanizer that rewrites ChatGPT, Claude and Gemini output to slip past detectors, plus 60+ tools for SEO and multilingual content.\n\n## Links\n\n- Website: <https://wordkraft.ai/>\n\nListed under AI Humanizers, Content Generators, SEO Writing.\n"
+updated_at: "2026-12-07 19:52"

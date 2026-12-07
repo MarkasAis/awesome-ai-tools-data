@@ -1,0 +1,11 @@
+name: "Amp"
+description: "Sourcegraph makes Amp, a coding agent that runs locally or in hosted environments, lets teams collaborate in shared spaces and relies on code search across a whole codebase."
+source_url: "https://ampcode.com/"
+featured: false
+category:
+  - "code-assistants"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/ampcode.com.ico"
+markdown: "## Overview\n\nSourcegraph makes Amp, a coding agent that runs locally or in hosted environments, lets teams collaborate in shared spaces and relies on code search across a whole codebase.\n\n## Links\n\n- Website: <https://ampcode.com/>\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

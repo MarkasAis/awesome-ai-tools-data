@@ -1,0 +1,14 @@
+name: "Turnitin"
+description: "Turnitin gives schools tools for academic integrity, plagiarism checking, and faster grading and feedback."
+source_url: "https://turnitin.com/"
+featured: false
+category:
+  - "plagiarism-checkers"
+  - "ai-detectors"
+  - "essay-checkers"
+tags:
+  - "enterprise"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/turnitin.com.ico"
+markdown: "## Overview\n\nTurnitin gives schools tools for academic integrity, plagiarism checking, and faster grading and feedback.\n\n## Links\n\n- Website: <https://turnitin.com/>\n\nListed under Plagiarism Checkers, AI Content Detectors, Essay Graders & Feedback.\n"
+updated_at: "2026-12-07 19:52"

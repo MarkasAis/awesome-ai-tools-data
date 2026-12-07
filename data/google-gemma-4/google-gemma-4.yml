@@ -1,0 +1,12 @@
+name: "Google Gemma 4"
+description: "Google Gemma 4 is a family of open models derived from Gemini research, sized from edge devices to workstations. It supports multimodal reasoning, multilingual tasks and agentic workflows."
+source_url: "https://huggingface.co/google"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nGemma 4 is a family of open models derived from Gemini research, aiming to maximize performance relative to model size while remaining efficient enough for local deployment. It includes multiple model sizes ranging from edge devices to workstation-scale systems, and supports multimodal reasoning, multilingual tasks, and agentic workflows.\r\n\r\n## Features\r\n\r\n- Agentic workflows: Supports function calling and task planning for building autonomous agents\r\n- Multimodal reasoning: Processes audio and visual inputs alongside text for richer applications\r\n- Multilingual support: Handles over 140 languages with contextual understanding beyond translation\r\n- Efficient architecture: Optimized to run on local hardware, including edge devices and consumer GPUs\r\n- Flexible fine-tuning: Can be adapted to specific tasks using common training frameworks\r\n- Edge deployment capability: Smaller variants run offline with low latency on devices like phones and embedded systems\r\n\r\n## Pricing\r\n\r\nFree and open-source under the Apache 2.0 license.\n"
+updated_at: "2026-12-07 19:52"

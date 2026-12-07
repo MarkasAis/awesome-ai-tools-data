@@ -1,0 +1,12 @@
+name: "Imagen"
+description: "Imagen is Google's diffusion system for turning text into pictures, noted for very lifelike images and a deep grasp of language."
+source_url: "https://imagen.research.google/"
+featured: false
+category:
+  - "text-to-image"
+  - "image-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/imagen.research.google.ico"
+markdown: "## Overview\n\nImagen is Google's diffusion system for turning text into pictures, noted for very lifelike images and a deep grasp of language.\n\n## Links\n\n- Website: <https://imagen.research.google/>\n\nListed under Text to Image, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Hugging Face Training Cluster as a Service"
+description: "On-demand GPU clusters integrated with Hugging Face tools and datasets for training machine learning models at scale."
+source_url: "https://huggingface.co/training-cluster"
+featured: false
+category:
+  - "gpu-cloud"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nHugging Face Training Cluster as a Service provides on-demand GPU clusters integrated with Hugging Face tools and datasets.\r\n\r\n## Features\r\n\r\n- On-demand GPU clusters\r\n- Integrated with Hugging Face tools and datasets\r\n- Model training and fine-tuning\r\n- Hugging Face ecosystem integration\r\n\r\n## Pricing\r\n\r\nPaid. Pricing varies by GPU type, cluster size, and usage duration.\n"
+updated_at: "2026-12-07 19:52"

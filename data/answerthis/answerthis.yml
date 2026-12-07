@@ -1,0 +1,13 @@
+name: "AnswerThis"
+description: "AnswerThis searches over 300 million papers, extracts findings and drafts literature reviews with citations that you can check against the sources."
+source_url: "https://answerthis.io/"
+featured: false
+category:
+  - "research-tools"
+  - "academic-writing"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/answerthis.io.ico"
+markdown: "## Overview\n\nAnswerThis searches over 300 million papers, extracts findings and drafts literature reviews with citations that you can check against the sources.\n\n## Links\n\n- Website: <https://answerthis.io/>\n\nListed under Research Tools, Essay & Academic Writing.\n"
+updated_at: "2026-12-07 19:52"

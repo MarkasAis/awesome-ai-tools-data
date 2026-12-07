@@ -1,0 +1,13 @@
+name: "OWOX BI"
+description: "OWOX connects data from any source to ChatGPT, Claude or Grok so you can query it with AI you already use, with reliable answers and no per-connector fees."
+source_url: "https://owox.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "marketing-analytics"
+tags:
+  - "api"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/owox.com.ico"
+markdown: "## Overview\n\nOWOX connects data from any source to ChatGPT, Claude or Grok so you can query it with AI you already use, with reliable answers and no per-connector fees.\n\n## Links\n\n- Website: <https://owox.com/>\n\nListed under Data Analysis & BI, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

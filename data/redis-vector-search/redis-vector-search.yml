@@ -1,0 +1,11 @@
+name: "Redis Vector Search"
+description: "Redis Vector Search, part of Redis Stack, adds vector similarity search with HNSW indexing, hybrid BM25 and vector queries, and metadata filtering, using Redis caching for low-latency real-time apps."
+source_url: "https://redis.io/search"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/redis.io.ico"
+markdown: "## Overview\r\n\r\nRedis Vector Search enables fast ANN similarity search via Redis Stack.\r\n\r\n## Key Features\r\n\r\n- HNSW/Flat indexing\r\n- Hybrid search\r\n- Metadata filtering\r\n- LangChain integration\r\n- High QPS\r\n\r\n## Deployment\r\n\r\nManaged/self-hosted\r\n\r\n## Pricing\r\n\r\nInfrastructure-based.\n"
+updated_at: "2026-12-07 19:52"

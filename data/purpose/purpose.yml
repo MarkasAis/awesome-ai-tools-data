@@ -1,0 +1,13 @@
+name: "Purpose"
+description: "Purpose is a coaching app from a team that includes author Mark Manson. It pushes back on your thinking and converts self-reflection into practical steps."
+source_url: "https://purpose.app/"
+featured: false
+category:
+  - "coaching"
+  - "mental-health"
+tags:
+  - "mobile-app"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/purpose.app.ico"
+markdown: "## Overview\n\nPurpose is a coaching app from a team that includes author Mark Manson. It pushes back on your thinking and converts self-reflection into practical steps.\n\n## Links\n\n- Website: <https://purpose.app/>\n\nListed under Coaching, Mental Health & Wellbeing.\n"
+updated_at: "2026-12-07 19:52"

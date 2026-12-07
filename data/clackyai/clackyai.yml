@@ -1,0 +1,13 @@
+name: "ClackyAI"
+description: "Clacky is a cloud development environment where an agent understands the whole codebase and carries work from an issue description through to a pull request."
+source_url: "https://clacky.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+  - "code-review"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/clacky.ai.ico"
+markdown: "## Overview\n\nClacky is a cloud development environment where an agent understands the whole codebase and carries work from an issue description through to a pull request.\n\n## Links\n\n- Website: <https://clacky.ai/>\n\nListed under Code Assistants, Developer Tools, Code Review.\n"
+updated_at: "2026-12-07 19:52"

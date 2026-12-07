@@ -1,0 +1,13 @@
+name: "Regulus"
+description: "Regulus is an EU and UK compliance plane for Google ADK. It encodes 10 regulations, including the EU AI Act and GDPR, as runtime plugin profiles and emits hash-chained audit envelopes with GRC adapters."
+source_url: "https://github.com/neul-labs/regulus"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nRegulus is an EU & UK compliance plane for Google ADK.\r\n\r\n## Features\r\n\r\n- 10 regulations encoded: EU AI Act, GDPR, DORA, NIS2, EHDS, UK GDPR, FCA SYSC, PRA SS1/23, PRA SS2/21, NHS DSPT\r\n- 6 governance frameworks as runtime ADK BasePlugin profiles\r\n- Hash-chained audit envelopes\r\n- GRC adapters: ServiceNow IRM, OneTrust, MetricStream\r\n\r\n## Deployment\r\n\r\nSelf-hosted\r\n\r\n## License\r\n\r\nNot specified\n"
+updated_at: "2026-12-07 19:52"

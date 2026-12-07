@@ -1,0 +1,13 @@
+name: "Nothing"
+description: "Nothing designs consumer devices such as phones and headphones under its CMF and Nothing brands, including an AI-enhanced phone with ChatGPT integration."
+source_url: "https://nothing.tech/"
+featured: false
+category:
+  - "ai-devices-robots"
+  - "personal-assistants"
+tags:
+  - "mobile-app"
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/nothing.tech.ico"
+markdown: "## Overview\n\nNothing designs consumer devices such as phones and headphones under its CMF and Nothing brands, including an AI-enhanced phone with ChatGPT integration.\n\n## Links\n\n- Website: <https://nothing.tech/>\n\nListed under AI Devices & Robots, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

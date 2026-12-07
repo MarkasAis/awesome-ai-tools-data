@@ -1,0 +1,13 @@
+name: "Blue Moon AI"
+description: "Blue Moon AI is a visualization studio for architects: feed it floor plans, a 3D model or a sketch and it constructs the building and renders the views you request."
+source_url: "https://blmn.ai/"
+featured: false
+category:
+  - "interior-architecture"
+  - "3d-generators"
+  - "image-to-image"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/blmn.ai.ico"
+markdown: "## Overview\n\nBlue Moon AI is a visualization studio for architects: feed it floor plans, a 3D model or a sketch and it constructs the building and renders the views you request.\n\n## Links\n\n- Website: <https://blmn.ai/>\n\nListed under Interior & Architecture, 3D Model Generators, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

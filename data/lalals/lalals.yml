@@ -1,0 +1,13 @@
+name: "Lalals"
+description: "Audio studio for making songs and vocals, cloning voices, splitting stems and converting text to speech, with over a thousand AI voices."
+source_url: "https://lalals.com/"
+featured: false
+category:
+  - "music-generators"
+  - "voice-cloning"
+  - "voice-changers"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/lalals.com.ico"
+markdown: "## Overview\n\nAudio studio for making songs and vocals, cloning voices, splitting stems and converting text to speech, with over a thousand AI voices.\n\n## Links\n\n- Website: <https://lalals.com/>\n\nListed under Music Generators, Voice Cloning, Voice Changers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Agent Skills"
+description: "A set of engineering skills that teach coding agents the habits needed to ship code that is ready for real production use. Released under the MIT license."
+source_url: "https://github.com/addyosmani/agent-skills"
+featured: false
+category:
+  - "code-assistants"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA set of engineering skills that teach coding agents the habits needed to ship code that is ready for real production use. Released under the MIT license.\n\n## Links\n\n- Repository: <https://github.com/addyosmani/agent-skills>\n\nLicense: MIT.\n\nListed under Code Assistants, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

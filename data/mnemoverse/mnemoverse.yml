@@ -1,0 +1,12 @@
+name: "Mnemoverse"
+description: "Mnemoverse is an MCP server that keeps AI agents' memory for them in the cloud, where feedback on whether a stored memory was useful or misleading re-ranks later results, and agents can share rooms."
+source_url: "https://github.com/mnemoverse/mcp-memory-server"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMnemoverse is an MCP server that keeps AI agents' memory for them in the cloud, where feedback on whether a stored memory was useful or misleading re-ranks later results, and agents can share rooms.\n\n## Links\n\n- Repository: <https://github.com/mnemoverse/mcp-memory-server>\n\nLicense: MIT.\n\nListed under Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

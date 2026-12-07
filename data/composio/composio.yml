@@ -1,0 +1,14 @@
+name: "Composio"
+description: "Integration platform for AI Agents and LLMs. Integrate over 200+ tools across the agentic internet."
+source_url: "https://composio.dev/"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+  - "developer-tools"
+tags:
+  - "free-plan"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/composio.dev.ico"
+markdown: "## Overview\r\n\r\nComposio is an integration platform for AI Agents and LLMs.\r\n\r\n## Features\r\n\r\n- Integration platform for AI Agents and LLMs\r\n- Integrate over 200+ tools across the agentic internet\r\n\r\n## Pricing\r\n\r\nFree tier available.\n"
+updated_at: "2026-12-07 19:52"

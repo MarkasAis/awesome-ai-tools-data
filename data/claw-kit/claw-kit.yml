@@ -1,0 +1,13 @@
+name: "claw-kit"
+description: "claw-kit is a beginner-oriented harness that saves the plans, tasks and notes of coding agents inside your repository, letting long jobs pick up again in a later session."
+source_url: "https://github.com/chanyuenpang/claw-kit"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nclaw-kit is a beginner-oriented harness that saves the plans, tasks and notes of coding agents inside your repository, letting long jobs pick up again in a later session.\n\n## Links\n\n- Repository: <https://github.com/chanyuenpang/claw-kit>\n\nLicense: MIT.\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "FutureSearch"
+description: "FutureSearch uses AI to forecast outcomes, answering questions about upcoming events or decisions with probabilities, and publishes a track record of its predictions."
+source_url: "https://futuresearch.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "business-strategy"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/futuresearch.ai.ico"
+markdown: "## Overview\n\nFutureSearch uses AI to forecast outcomes, answering questions about upcoming events or decisions with probabilities, and publishes a track record of its predictions.\n\n## Links\n\n- Website: <https://futuresearch.ai/>\n\nListed under Research Tools, Business Ideas & Strategy.\n"
+updated_at: "2026-12-07 19:52"

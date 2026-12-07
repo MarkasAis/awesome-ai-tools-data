@@ -1,0 +1,12 @@
+name: "Pictor Labs"
+description: "Pictor Labs uses AI virtual staining to pull more information from archived tissue slides without new samples, for trials, diagnostics and oncology."
+source_url: "https://pictorlabs.ai/"
+featured: false
+category:
+  - "health-medicine"
+  - "image-recognition"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/pictorlabs.ai.ico"
+markdown: "## Overview\n\nPictor Labs uses AI virtual staining to pull more information from archived tissue slides without new samples, for trials, diagnostics and oncology.\n\n## Links\n\n- Website: <https://pictorlabs.ai/>\n\nListed under Health & Medicine, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

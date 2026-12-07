@@ -1,0 +1,11 @@
+name: "Tarta.ai"
+description: "Tarta.ai gathers job listings in one place, manages your applications and sends personalized alerts so you can track your search."
+source_url: "https://tarta.ai/"
+featured: false
+category:
+  - "job-search"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/tarta.ai.ico"
+markdown: "## Overview\n\nTarta.ai gathers job listings in one place, manages your applications and sends personalized alerts so you can track your search.\n\n## Links\n\n- Website: <https://tarta.ai/>\n\nListed under Job Search.\n"
+updated_at: "2026-12-07 19:52"

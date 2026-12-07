@@ -1,0 +1,14 @@
+name: "Qovery Deploy Skill"
+description: "These agent skills deploy applications to Kubernetes through Qovery from OpenCode, Cursor, Claude Code and other coding tools, inspecting the codebase, writing Dockerfiles and provisioning databases."
+source_url: "https://github.com/Qovery/qovery-skills"
+featured: false
+category:
+  - "devops-cloud"
+  - "developer-tools"
+tags:
+  - "plugin"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThese agent skills deploy applications to Kubernetes through Qovery from OpenCode, Cursor, Claude Code and other coding tools, inspecting the codebase, writing Dockerfiles and provisioning databases.\n\n## Links\n\n- Repository: <https://github.com/Qovery/qovery-skills>\n\nListed under DevOps & Cloud, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

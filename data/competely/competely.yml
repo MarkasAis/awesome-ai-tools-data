@@ -1,0 +1,12 @@
+name: "Competely"
+description: "Competely studies competitors' prices, features, messaging and marketing within minutes, then keeps watching them for changes."
+source_url: "https://competely.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "marketing-analytics"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/competely.ai.ico"
+markdown: "## Overview\n\nCompetely studies competitors' prices, features, messaging and marketing within minutes, then keeps watching them for changes.\n\n## Links\n\n- Website: <https://competely.ai/>\n\nListed under Research Tools, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

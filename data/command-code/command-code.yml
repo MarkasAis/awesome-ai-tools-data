@@ -1,0 +1,13 @@
+name: "Command Code"
+description: "Command Code is a terminal coding agent tuned for open models, repairing tool calls and learning each developer's coding preferences over time."
+source_url: "https://commandcode.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/commandcode.ai.ico"
+markdown: "## Overview\n\nCommand Code is a terminal coding agent tuned for open models, repairing tool calls and learning each developer's coding preferences over time.\n\n## Links\n\n- Website: <https://commandcode.ai/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

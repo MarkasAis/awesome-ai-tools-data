@@ -1,0 +1,12 @@
+name: "LibreAI"
+description: "LibreAI catalogs over 2,000 open-source AI projects, from local LLMs and agents to 3D, music, audio, image and video tools, with installation guides derived from each README."
+source_url: "https://libreaihub.com/"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/libreaihub.com.ico"
+markdown: "## Overview\n\nLibreAI catalogs over 2,000 open-source AI projects, from local LLMs and agents to 3D, music, audio, image and video tools, with installation guides derived from each README.\n\n## Links\n\n- Website: <https://libreaihub.com/>\n\nListed under Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Hub"
+description: "Hub is a self-hosted, open-source dispatcher that runs hundreds of parallel coding agent sessions on Claude Code or Codex and surfaces only the decisions, in a browser or Telegram."
+source_url: "https://usehub.dev/"
+featured: false
+category:
+  - "code-assistants"
+  - "agent-infrastructure"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/usehub.dev.ico"
+markdown: "## Overview\n\nHub is a self-hosted, open-source dispatcher that runs hundreds of parallel coding agent sessions on Claude Code or Codex and surfaces only the decisions, in a browser or Telegram.\n\n## Links\n\n- Website: <https://usehub.dev/>\n\nListed under Code Assistants, Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

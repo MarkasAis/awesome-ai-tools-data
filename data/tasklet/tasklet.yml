@@ -1,0 +1,12 @@
+name: "Tasklet"
+description: "Tasklet lets companies build AI agents with round-the-clock duties, which teammates reach by messaging them in Slack, Teams, email or text."
+source_url: "https://tasklet.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/tasklet.ai.ico"
+markdown: "## Overview\n\nTasklet lets companies build AI agents with round-the-clock duties, which teammates reach by messaging them in Slack, Teams, email or text.\n\n## Links\n\n- Website: <https://tasklet.ai/>\n\nListed under Agent Builders & Frameworks, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

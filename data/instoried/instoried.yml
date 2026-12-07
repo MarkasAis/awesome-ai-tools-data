@@ -1,0 +1,12 @@
+name: "Instoried"
+description: "Instoried is an AI writing tool that drafts and polishes content in seconds, adding emotional tone to the text it produces."
+source_url: "https://instoried.com/"
+featured: false
+category:
+  - "content-generators"
+  - "writing-assistants"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/instoried.com.ico"
+markdown: "## Overview\n\nInstoried is an AI writing tool that drafts and polishes content in seconds, adding emotional tone to the text it produces.\n\n## Links\n\n- Website: <https://instoried.com/>\n\nListed under Content Generators, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

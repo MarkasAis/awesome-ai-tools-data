@@ -1,0 +1,11 @@
+name: "Aicotravel"
+description: "Aicotravel creates personalized travel itineraries for any destination, tailored to each traveler's preferences."
+source_url: "https://aicotravel.com/"
+featured: false
+category:
+  - "travel-planning"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/aicotravel.com.ico"
+markdown: "## Overview\n\nAicotravel creates personalized travel itineraries for any destination, tailored to each traveler's preferences.\n\n## Links\n\n- Website: <https://aicotravel.com/>\n\nListed under Travel Planning.\n"
+updated_at: "2026-12-07 19:52"

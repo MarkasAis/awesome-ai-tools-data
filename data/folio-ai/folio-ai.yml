@@ -1,0 +1,12 @@
+name: "Folio AI"
+description: "Folio AI was a deck-building agent for strategy consultants that worked within PowerPoint and Google Slides. Its website now says the service has shut down."
+source_url: "https://get-folio.ai/"
+featured: false
+category:
+  - "presentations"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/get-folio.ai.ico"
+markdown: "## Overview\n\nFolio AI was a deck-building agent for strategy consultants that worked within PowerPoint and Google Slides. Its website now says the service has shut down.\n\n## Links\n\n- Website: <https://get-folio.ai/>\n\nListed under Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

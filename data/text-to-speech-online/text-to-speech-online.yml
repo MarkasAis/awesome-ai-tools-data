@@ -1,0 +1,13 @@
+name: "Text To Speech Online"
+description: "A free web service that converts text to MP3 with natural voices, covering more than 400 voices in 129-plus languages and dialects, with SSML support."
+source_url: "https://texttospeech.online/"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/texttospeech.online.ico"
+markdown: "## Overview\n\nA free web service that converts text to MP3 with natural voices, covering more than 400 voices in 129-plus languages and dialects, with SSML support.\n\n## Links\n\n- Website: <https://texttospeech.online/>\n\nListed under Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

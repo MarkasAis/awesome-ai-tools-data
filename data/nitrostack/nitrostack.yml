@@ -1,0 +1,16 @@
+name: "NitroStack"
+description: "NitroStack is a platform for creating and releasing agents and Model Context Protocol servers and apps, with an open-source SDK, a command line tool, a desktop studio and managed cloud hosting."
+source_url: "https://nitrostack.ai/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-builders"
+  - "model-apis-hosting"
+tags:
+  - "open-source"
+  - "cli"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/nitrostack.ai.ico"
+markdown: "## Overview\n\nNitroStack is a platform for creating and releasing agents and Model Context Protocol servers and apps, with an open-source SDK, a command line tool, a desktop studio and managed cloud hosting.\n\n## Links\n\n- Website: <https://nitrostack.ai/>\n\nListed under Developer Tools, Agent Builders & Frameworks, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

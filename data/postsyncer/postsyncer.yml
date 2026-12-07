@@ -1,0 +1,14 @@
+name: "PostSyncer"
+description: "A scheduler for 14 social networks, run from its own dashboard or from Cursor, Claude and ChatGPT. It ships with REST endpoints, webhooks and an MCP server, and the free plan asks for no card."
+source_url: "https://postsyncer.com/"
+featured: false
+category:
+  - "social-media"
+  - "content-generators"
+tags:
+  - "api"
+  - "free-plan"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/postsyncer.com.ico"
+markdown: "## Overview\n\nA scheduler for 14 social networks, run from its own dashboard or from Cursor, Claude and ChatGPT. It ships with REST endpoints, webhooks and an MCP server, and the free plan asks for no card.\n\n## Links\n\n- Website: <https://postsyncer.com/>\n\nListed under Social Media Management, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

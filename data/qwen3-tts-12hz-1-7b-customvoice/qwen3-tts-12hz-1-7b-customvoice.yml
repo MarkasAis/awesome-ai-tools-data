@@ -1,0 +1,12 @@
+name: "Qwen3-TTS-12Hz-1.7B-CustomVoice"
+description: "Qwen3-TTS-12Hz-1.7B-CustomVoice is an open-source text-to-speech model by Qwen, hosted on Hugging Face. It is a 2B parameter model for custom voice speech synthesis at 12Hz."
+source_url: "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "open-source"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nQwen3-TTS-12Hz-1.7B-CustomVoice is an open-source text-to-speech model developed by Qwen and hosted on Hugging Face.\r\n\r\n## Details\r\n\r\n- Task: Text-to-Speech\r\n- Parameters: 2B\r\n- Platform: Hugging Face Hub\r\n- Updated: Jan 29\r\n- Downloads: 1.01M\r\n- Likes: 2.26k\r\n\r\n## License\r\n\r\nLicense information is available on the Hugging Face model page.\r\n\r\n## Repository\r\n\r\nhttps://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice\n"
+updated_at: "2026-12-07 19:52"

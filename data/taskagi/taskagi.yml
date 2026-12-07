@@ -1,0 +1,15 @@
+name: "TaskAGI"
+description: "TaskAGI offers a speech studio with emotion cues, an audiobook maker, a voice changer and voice cloning, plus no-code automations that connect over 1,000 apps."
+source_url: "https://taskagi.net/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-cloning"
+  - "workflow-automation"
+tags:
+  - "no-code"
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/taskagi.net.ico"
+markdown: "## Overview\n\nTaskAGI offers a speech studio with emotion cues, an audiobook maker, a voice changer and voice cloning, plus no-code automations that connect over 1,000 apps.\n\n## Links\n\n- Website: <https://taskagi.net/>\n\nListed under Text to Speech, Voice Cloning, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

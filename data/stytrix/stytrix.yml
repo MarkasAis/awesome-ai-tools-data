@@ -1,0 +1,12 @@
+name: "StyTrix"
+description: "StyTrix is an AI fashion design platform for generating photorealistic garment visuals, swapping models, training custom styles and collaborating on a shared canvas."
+source_url: "https://stytrix.com/"
+featured: false
+category:
+  - "fashion-try-on"
+  - "text-to-image"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/stytrix.com.ico"
+markdown: "## Overview\n\nStyTrix is an AI fashion design platform for generating photorealistic garment visuals, swapping models, training custom styles and collaborating on a shared canvas.\n\n## Links\n\n- Website: <https://stytrix.com/>\n\nListed under Fashion & Virtual Try-On, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

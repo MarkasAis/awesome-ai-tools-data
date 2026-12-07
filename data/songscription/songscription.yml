@@ -1,0 +1,13 @@
+name: "Songscription"
+description: "Songscription works out the notes of a song from an upload, a video link or a picture of sheet music, producing scores and MIDI for students, teachers and composers."
+source_url: "https://songscription.ai/"
+featured: false
+category:
+  - "music-generators"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/songscription.ai.ico"
+markdown: "## Overview\n\nSongscription works out the notes of a song from an upload, a video link or a picture of sheet music, producing scores and MIDI for students, teachers and composers.\n\n## Links\n\n- Website: <https://songscription.ai/>\n\nListed under Music Generators, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

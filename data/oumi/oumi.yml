@@ -1,0 +1,13 @@
+name: "Oumi"
+description: "Oumi is an open platform for the full life of a foundation model, covering data preparation, fine-tuning, evaluation and deployment of models such as Qwen and Gemma."
+source_url: "https://github.com/oumi-ai/oumi"
+featured: false
+category:
+  - "ml-platforms"
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOumi is an open platform for the full life of a foundation model, covering data preparation, fine-tuning, evaluation and deployment of models such as Qwen and Gemma.\n\n## Links\n\n- Repository: <https://github.com/oumi-ai/oumi>\n\nLicense: Apache-2.0.\n\nListed under ML Platforms & Training, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

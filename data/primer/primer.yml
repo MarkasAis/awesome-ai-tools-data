@@ -1,0 +1,13 @@
+name: "Primer"
+description: "Primer builds AI software that national security teams run on their own data to sift through large unstructured sets, visualize them and act together."
+source_url: "https://primer.ai/"
+featured: false
+category:
+  - "document-assistants"
+  - "research-tools"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/primer.ai.ico"
+markdown: "## Overview\n\nPrimer builds AI software that national security teams run on their own data to sift through large unstructured sets, visualize them and act together.\n\n## Links\n\n- Website: <https://primer.ai/>\n\nListed under Document Assistants, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

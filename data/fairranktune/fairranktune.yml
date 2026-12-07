@@ -1,0 +1,12 @@
+name: "FairRankTune"
+description: "A Python library for generating ranking data that is fairness-aware, evaluating rankings and re-ranking them for fairer results."
+source_url: "https://kcachel.github.io/fairranktune"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/kcachel.github.io.ico"
+markdown: "## Overview\n\nA Python library for generating ranking data that is fairness-aware, evaluating rankings and re-ranking them for fairer results.\n\n## Links\n\n- Website: <https://kcachel.github.io/fairranktune>\n\nListed under AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

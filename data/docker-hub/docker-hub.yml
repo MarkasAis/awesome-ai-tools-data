@@ -1,0 +1,12 @@
+name: "Docker Hub"
+description: "Public container registry hosting official GPU-enabled images for CUDA, PyTorch, TensorFlow, and community ML projects."
+source_url: "https://hub.docker.com/"
+featured: false
+category:
+  - "gpu-cloud"
+tags:
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/hub.docker.com.ico"
+markdown: "## Overview\r\n\r\nDocker Hub is a public container registry hosting official GPU-enabled images for CUDA, PyTorch, TensorFlow, and community ML projects.\r\n\r\n## Features\r\n\r\n- Official GPU-enabled images for CUDA, PyTorch, TensorFlow\r\n- Community ML project images\r\n- Public and private repositories\r\n- Automated builds and webhooks\r\n- Docker CLI integration\r\n\r\n## Pricing\r\n\r\nFree for public repositories; paid plans for private repositories and additional features.\n"
+updated_at: "2026-12-07 19:52"

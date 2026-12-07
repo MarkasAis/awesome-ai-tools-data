@@ -1,0 +1,14 @@
+name: "Git AutoReview"
+description: "Git AutoReview is a VS Code extension that reviews pull requests across GitHub, GitLab and Bitbucket with the model you choose (Claude, Gemini or GPT), and each suggestion needs your approval before posting."
+source_url: "https://gitautoreview.com/"
+featured: false
+category:
+  - "code-review"
+tags:
+  - "plugin"
+  - "free-plan"
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/gitautoreview.com.ico"
+markdown: "## Overview\n\nGit AutoReview is a VS Code extension that reviews pull requests across GitHub, GitLab and Bitbucket with the model you choose (Claude, Gemini or GPT), and each suggestion needs your approval before posting.\n\n## Links\n\n- Website: <https://gitautoreview.com/>\n\nListed under Code Review.\n"
+updated_at: "2026-12-07 19:52"

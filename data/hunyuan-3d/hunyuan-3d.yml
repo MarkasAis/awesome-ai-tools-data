@@ -1,0 +1,11 @@
+name: "Hunyuan 3D"
+description: "Tencent's diffusion-based model that builds 3D assets from text or images, handling multi-view generation, reconstruction and single-view creation."
+source_url: "https://3d-models.hunyuan.tencent.com/"
+featured: false
+category:
+  - "3d-generators"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/3d-models.hunyuan.tencent.com.ico"
+markdown: "## Overview\n\nTencent's diffusion-based model that builds 3D assets from text or images, handling multi-view generation, reconstruction and single-view creation.\n\n## Links\n\n- Website: <https://3d-models.hunyuan.tencent.com/>\n\nListed under 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

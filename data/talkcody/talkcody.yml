@@ -1,0 +1,15 @@
+name: "TalkCody"
+description: "TalkCody is a free, open-source coding agent that supports many models, favors privacy and uses your own keys to keep costs low."
+source_url: "https://talkcody.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "privacy-focused"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/talkcody.com.ico"
+markdown: "## Overview\n\nTalkCody is a free, open-source coding agent that supports many models, favors privacy and uses your own keys to keep costs low.\n\n## Links\n\n- Website: <https://talkcody.com/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

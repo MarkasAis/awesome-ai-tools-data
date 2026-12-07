@@ -1,0 +1,12 @@
+name: "Vibe Coding Profiler"
+description: "Vibe Coding Profiler reads your git commit history to show your coding rhythm and habits and how they shift when AI joins your work, producing a shareable profile based on real commits."
+source_url: "https://bolokonon.vercel.app/"
+featured: false
+category:
+  - "developer-tools"
+  - "data-analysis"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/bolokonon.vercel.app.ico"
+markdown: "## Overview\n\nVibe Coding Profiler reads your git commit history to show your coding rhythm and habits and how they shift when AI joins your work, producing a shareable profile based on real commits.\n\n## Links\n\n- Website: <https://bolokonon.vercel.app/>\n\nListed under Developer Tools, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

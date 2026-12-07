@@ -1,0 +1,13 @@
+name: "ZeroClaw"
+description: "A small, fast framework for running an autonomous AI personal assistant on any operating system, with parts you can swap out."
+source_url: "https://github.com/zeroclaw-labs/zeroclaw"
+featured: false
+category:
+  - "autonomous-agents"
+  - "personal-assistants"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA small, fast framework for running an autonomous AI personal assistant on any operating system, with parts you can swap out.\n\n## Links\n\n- Repository: <https://github.com/zeroclaw-labs/zeroclaw>\n\nLicense: Apache-2.0.\n\nListed under Autonomous Agents, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

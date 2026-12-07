@@ -1,0 +1,12 @@
+name: "dmodel.ai"
+description: "dmodel offers AI models whose behavior can be steered and explained, giving teams insight and control without retraining."
+source_url: "https://dmodel.ai/"
+featured: false
+category:
+  - "llms"
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/dmodel.ai.ico"
+markdown: "## Overview\n\ndmodel offers AI models whose behavior can be steered and explained, giving teams insight and control without retraining.\n\n## Links\n\n- Website: <https://dmodel.ai/>\n\nListed under Large Language Models, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

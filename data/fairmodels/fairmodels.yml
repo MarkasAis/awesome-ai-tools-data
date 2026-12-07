@@ -1,0 +1,11 @@
+name: "Fairmodels"
+description: "An R package for fairness in machine learning models, created by University of California."
+source_url: "https://fairmodels.drwhy.ai/"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/fairmodels.drwhy.ai.ico"
+markdown: "## Overview\r\n\r\nFairmodels is an R package for fairness in machine learning models. Part of the Fairness subsection.\r\n\r\n## Language\r\n\r\nR\r\n\r\n## Creator\r\n\r\nUniversity of California\r\n\r\n## Category\r\n\r\nFairness\r\n\r\n## Website\r\n\r\nhttps://fairmodels.drwhy.ai\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "WorkClaw"
+description: "Platform of customizable AI coworkers that join Slack, Teams and email and over 3,000 apps, with the admin and security controls companies need."
+source_url: "https://workclaw.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "team-collaboration"
+  - "productivity-tools"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/workclaw.com.ico"
+markdown: "## Overview\n\nPlatform of customizable AI coworkers that join Slack, Teams and email and over 3,000 apps, with the admin and security controls companies need.\n\n## Links\n\n- Website: <https://workclaw.com/>\n\nListed under Agent Builders & Frameworks, Team Collaboration, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

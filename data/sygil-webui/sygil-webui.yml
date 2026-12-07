@@ -1,0 +1,14 @@
+name: "Sygil WebUI"
+description: "Sygil WebUI is a web interface for Stable Diffusion that you can run yourself to generate and edit images."
+source_url: "https://github.com/Sygil-Dev/sygil-webui"
+featured: false
+category:
+  - "text-to-image"
+  - "image-generators"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSygil WebUI is a web interface for Stable Diffusion that you can run yourself to generate and edit images.\n\n## Links\n\n- Repository: <https://github.com/Sygil-Dev/sygil-webui>\n\nLicense: AGPL-3.0.\n\nListed under Text to Image, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "FrameThrower"
+description: "FrameThrower is a searchable archive of over a million film frames, clips and commercials, filterable by light, lens or mood, with moodboards and lookbook tools."
+source_url: "https://framethrower.ai/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "design-assistants"
+  - "research-tools"
+tags:
+  - "free-plan"
+  - "api"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/framethrower.ai.ico"
+markdown: "## Overview\n\nFrameThrower is a searchable archive of over a million film frames, clips and commercials, filterable by light, lens or mood, with moodboards and lookbook tools.\n\n## Links\n\n- Website: <https://framethrower.ai/>\n\nListed under AI Search Engines, Design Assistants, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

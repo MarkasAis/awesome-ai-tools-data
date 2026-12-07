@@ -1,0 +1,14 @@
+name: "Affinity Studio"
+description: "Affinity Studio is free professional software for editing photos, drawing vectors and laying out pages, with optional AI features for creative work."
+source_url: "https://affinity.studio/"
+featured: false
+category:
+  - "photo-editors"
+  - "graphic-design"
+tags:
+  - "free-plan"
+  - "desktop-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/affinity.studio.ico"
+markdown: "## Overview\n\nAffinity Studio is free professional software for editing photos, drawing vectors and laying out pages, with optional AI features for creative work.\n\n## Links\n\n- Website: <https://affinity.studio/>\n\nListed under AI Photo Editors, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

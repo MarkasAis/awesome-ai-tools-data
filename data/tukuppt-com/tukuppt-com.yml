@@ -1,0 +1,13 @@
+name: "熊猫办公"
+description: "Panda Office is a Chinese template site with PPT, Word and Excel templates, graphics, video, fonts and audio, plus AI writing, AI slides, images and video."
+source_url: "https://tukuppt.com/"
+featured: false
+category:
+  - "presentations"
+  - "document-assistants"
+  - "content-generators"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/tukuppt.com.ico"
+markdown: "## Overview\n\nPanda Office is a Chinese template site with PPT, Word and Excel templates, graphics, video, fonts and audio, plus AI writing, AI slides, images and video.\n\n## Links\n\n- Website: <https://tukuppt.com/>\n\nListed under Presentation Makers, Document Assistants, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "EasyEssay"
+description: "EasyEssay is a writing assistant for students that drafts essays and academic papers, and also rephrases text, generates paragraphs, checks for plagiarism and adds citations."
+source_url: "https://easyessay.ai/"
+featured: false
+category:
+  - "academic-writing"
+  - "rewriting-paraphrasing"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/easyessay.ai.ico"
+markdown: "## Overview\n\nEasyEssay is a writing assistant for students that drafts essays and academic papers, and also rephrases text, generates paragraphs, checks for plagiarism and adds citations.\n\n## Links\n\n- Website: <https://easyessay.ai/>\n\nListed under Essay & Academic Writing, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

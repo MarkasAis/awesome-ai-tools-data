@@ -1,0 +1,12 @@
+name: "Vexels"
+description: "Vexels is a design platform with a large graphics library and AI tools aimed at people making print-on-demand merchandise."
+source_url: "https://vexels.com/"
+featured: false
+category:
+  - "graphic-design"
+  - "illustration"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/vexels.com.ico"
+markdown: "## Overview\n\nVexels is a design platform with a large graphics library and AI tools aimed at people making print-on-demand merchandise.\n\n## Links\n\n- Website: <https://vexels.com/>\n\nListed under Graphic Design, Illustration Generators.\n"
+updated_at: "2026-12-07 19:52"

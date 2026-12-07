@@ -1,0 +1,13 @@
+name: "Higress"
+description: "An open-source cloud-native API gateway and ingress controller with AI gateway capabilities, originating from Alibaba. Supports LLM routing, observability, and plugin extensibility for Kubernetes and self-hosted environments."
+source_url: "https://higress.io/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/higress.io.ico"
+markdown: "## Overview\r\n\r\nHigress is an open-source cloud-native API gateway and ingress controller from Alibaba Cloud, with built-in AI gateway capabilities for LLM traffic routing, observability, and plugin extensibility. Designed for Kubernetes and cloud-native environments.\r\n\r\n## Features\r\n\r\n- Cloud-native API gateway\r\n- AI/LLM traffic routing\r\n- Observability and metrics\r\n- Plugin extensibility\r\n- Kubernetes ingress support\r\n- High-performance proxy based on Envoy\r\n\r\n## Pricing\r\n\r\nFree and open-source under the Apache 2.0 license. Self-hosted; infrastructure costs borne by the operator.\r\n\r\n## Deployment\r\n\r\nSelf-hosted, Kubernetes-native\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "NSynth Super"
+description: "NSynth Super is an experimental instrument from Google, a physical interface that lets musicians play sounds mixed together by the NSynth machine learning model."
+source_url: "https://nsynthsuper.withgoogle.com/"
+featured: false
+category:
+  - "music-generators"
+  - "audio-editing"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/nsynthsuper.withgoogle.com.ico"
+markdown: "## Overview\n\nNSynth Super is an experimental instrument from Google, a physical interface that lets musicians play sounds mixed together by the NSynth machine learning model.\n\n## Links\n\n- Website: <https://nsynthsuper.withgoogle.com/>\n\nListed under Music Generators, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

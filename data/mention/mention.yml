@@ -1,0 +1,12 @@
+name: "Mention"
+description: "Real-time media monitoring platform that tracks brand mentions across news, social media, and the web. Supports monitoring brand visibility in AI-relevant media contexts."
+source_url: "https://mention.com/"
+featured: false
+category:
+  - "ai-search-visibility"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/mention.com.ico"
+markdown: "## Overview\r\n\r\nMention is a real-time media monitoring platform that tracks brand mentions across news, social media, and web channels.\r\n\r\n## Features\r\n\r\n- Real-time media monitoring\r\n- Brand mention tracking across news and social media\r\n- Web monitoring for brand visibility\r\n- AI-relevant media context monitoring\r\n\r\n## Pricing\r\n\r\nPaid platform; specific pricing not disclosed on the listing page.\n"
+updated_at: "2026-12-07 19:52"

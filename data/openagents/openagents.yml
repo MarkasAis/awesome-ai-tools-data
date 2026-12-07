@@ -1,0 +1,13 @@
+name: "OpenAgents"
+description: "OpenAgents is an open-source Apache-licensed platform for creating networks of AI agents, supporting WebSocket, gRPC, HTTP, MCP and A2A protocols."
+source_url: "https://github.com/openagents-org/openagents"
+featured: false
+category:
+  - "agent-builders"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpenAgents is an open-source Apache-licensed platform for creating networks of AI agents, supporting WebSocket, gRPC, HTTP, MCP and A2A protocols.\n\n## Links\n\n- Repository: <https://github.com/openagents-org/openagents>\n\nLicense: Apache-2.0.\n\nListed under Agent Builders & Frameworks, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

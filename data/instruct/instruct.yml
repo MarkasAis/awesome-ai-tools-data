@@ -1,0 +1,15 @@
+name: "Instruct"
+description: "Instruct is a general-purpose agent that hooks into your business apps and carries out tasks you describe in everyday language, with enterprise-grade security."
+source_url: "https://instruct.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/instruct.ai.ico"
+markdown: "## Overview\n\nInstruct is a general-purpose agent that hooks into your business apps and carries out tasks you describe in everyday language, with enterprise-grade security.\n\n## Links\n\n- Website: <https://instruct.ai/>\n\nListed under Agent Builders & Frameworks, Workflow Automation, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

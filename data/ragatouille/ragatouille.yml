@@ -1,0 +1,12 @@
+name: "RAGatouille"
+description: "Specialized retrieval tool for RAG in LLM apps using ColBERT late-interaction for token-level matching, integrable with vector stores like FAISS for high-precision retrieval and reranking."
+source_url: "https://github.com/AnswerDotAI/RAGatouille"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nRAGatouille provides ColBERT-style retrieval for superior RAG performance in LLM pipelines, emphasizing late-interaction scoring over embeddings.\r\n\r\n## Key RAG Features\r\n\r\n- **Chunking**: Any preprocessor (LangChain loaders compatible)\r\n- **Retrieval**: Multi-vector token embeddings, max-sim scoring\r\n- **Vector Store Integrations**: FAISS (via HuggingFace), custom indexes\r\n- **Reranking**: Native token-level reranker\r\n\r\n## Use Cases\r\n\r\n- Precision-critical QA systems\r\n- Domain-adapted retrieval\r\n- Hybrid retriever augmentation\r\n\r\n## Comparisons\r\n\r\n| Aspect | LangChain | LlamaIndex | RAGatouille |\r\n|--------|-----------|------------|-------------|\r\n| Focus | Full orchestration | Indexing | Retrieval precision |\r\n| Retrieval | Bi-encoder | Embed-based | Late-interaction |\r\n| Ease | Modular | Simple | Specialized |\r\n\r\n## Pricing\r\n\r\nFree open-source (MIT).\n"
+updated_at: "2026-12-07 19:52"

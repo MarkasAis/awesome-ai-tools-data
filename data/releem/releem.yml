@@ -1,0 +1,12 @@
+name: "Releem"
+description: "Releem helps database admins tune MySQL, MariaDB and PostgreSQL by analyzing the actual workload and recommending query, index and settings changes, with optional automation."
+source_url: "https://releem.com/"
+featured: false
+category:
+  - "sql-database"
+  - "monitoring-logs"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/releem.com.ico"
+markdown: "## Overview\n\nReleem helps database admins tune MySQL, MariaDB and PostgreSQL by analyzing the actual workload and recommending query, index and settings changes, with optional automation.\n\n## Links\n\n- Website: <https://releem.com/>\n\nListed under SQL & Database Assistants, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

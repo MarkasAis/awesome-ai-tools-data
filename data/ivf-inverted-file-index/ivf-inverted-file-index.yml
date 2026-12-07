@@ -1,0 +1,11 @@
+name: "IVF (Inverted File Index)"
+description: "Clustering-based approximate nearest neighbor algorithm that partitions vector space into Voronoi cells. Fast search through coarse-to-fine strategy, often combined with Product Quantization (IVF-PQ)."
+source_url: "https://thenewstack.io/top-vector-database-solutions-for-your-ai-project"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/thenewstack.io.ico"
+markdown: "## Overview\r\n\r\nIVF (Inverted File Index) partitions the vector space into clusters (Voronoi cells) using k-means, enabling fast approximate search by checking only relevant clusters.\r\n\r\n## How It Works\r\n\r\n1. **Cluster vectors**: K-means creates centroids\r\n2. **Assign to clusters**: Each vector assigned to nearest centroid\r\n3. **Build inverted lists**: Vectors grouped by cluster\r\n4. **Query**: Find nearest centroids, search their lists\r\n\r\n## Variants\r\n\r\n- **IVF-FLAT**: No compression, exact distances within clusters\r\n- **IVF-PQ**: Product Quantization for compression\r\n- **IVF-SQ**: Scalar Quantization variant\r\n\r\n## Parameters\r\n\r\n- **nlist**: Number of clusters\r\n- **nprobe**: Clusters to search at query time\r\n\r\n## Advantages\r\n\r\n- Fast search through pruning\r\n- Memory efficient (with PQ)\r\n- Scalable to large datasets\r\n- Good recall-speed balance\r\n\r\n## Used In\r\n\r\n- FAISS\r\n- Milvus\r\n- pgvector\r\n- LanceDB\r\n\r\n## Pricing\r\n\r\nOpen algorithm.\n"
+updated_at: "2026-12-07 19:52"

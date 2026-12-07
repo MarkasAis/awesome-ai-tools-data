@@ -1,0 +1,13 @@
+name: "Codex How To"
+description: "This guide to OpenAI Codex takes an engineering approach, with 14 modules, nine installable skills, benchmarks you can reproduce, loops for testing and review, orchestration patterns and a living wiki."
+source_url: "https://github.com/Phelan164/codex-howto"
+featured: false
+category:
+  - "courses-tutorials"
+  - "code-assistants"
+tags:
+  - "open-source"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThis guide to OpenAI Codex takes an engineering approach, with 14 modules, nine installable skills, benchmarks you can reproduce, loops for testing and review, orchestration patterns and a living wiki.\n\n## Links\n\n- Repository: <https://github.com/Phelan164/codex-howto>\n\nLicense: MIT.\n\nListed under Courses & Tutorials, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

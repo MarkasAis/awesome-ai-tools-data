@@ -1,0 +1,12 @@
+name: "Kadoa"
+description: "Kadoa uses AI agents to build and monitor web data pipelines that deliver verified datasets to investors and financial teams."
+source_url: "https://kadoa.com/"
+featured: false
+category:
+  - "web-scraping"
+  - "document-extraction"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/kadoa.com.ico"
+markdown: "## Overview\n\nKadoa uses AI agents to build and monitor web data pipelines that deliver verified datasets to investors and financial teams.\n\n## Links\n\n- Website: <https://kadoa.com/>\n\nListed under Web Scraping & Data Extraction, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

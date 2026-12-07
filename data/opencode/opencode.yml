@@ -1,0 +1,15 @@
+name: "OpenCode"
+description: "Rota lets a Mac run repeating AI jobs on a timetable, with agents like Claude Code, Codex and Grok Build or plain shell commands, then collects each session in one inbox where you read results and reply. Open source."
+source_url: "https://opencode.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/opencode.ai.ico"
+markdown: "## Overview\n\nRota lets a Mac run repeating AI jobs on a timetable, with agents like Claude Code, Codex and Grok Build or plain shell commands, then collects each session in one inbox where you read results and reply. Open source.\n\n## Links\n\n- Website: <https://opencode.ai/>\n\nListed under Code Assistants, Autonomous Agents, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

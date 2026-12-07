@@ -1,0 +1,13 @@
+name: "HomeworkAI"
+description: "Students paste in a question and get a worked, step-by-step solution to study from. It can be tried for free and covers many subjects."
+source_url: "https://homeworkai.ai/"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/homeworkai.ai.ico"
+markdown: "## Overview\n\nStudents paste in a question and get a worked, step-by-step solution to study from. It can be tried for free and covers many subjects.\n\n## Links\n\n- Website: <https://homeworkai.ai/>\n\nListed under Homework Help, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

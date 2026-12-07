@@ -1,0 +1,14 @@
+name: "Fiber AI"
+description: "Fiber AI offers up-to-date data APIs for sales and recruiting agents, returning contacts with phone numbers and emails found through multiple sources."
+source_url: "https://fiber.ai/"
+featured: false
+category:
+  - "lead-generation"
+  - "sales-assistants"
+  - "web-scraping"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/fiber.ai.ico"
+markdown: "## Overview\n\nFiber AI offers up-to-date data APIs for sales and recruiting agents, returning contacts with phone numbers and emails found through multiple sources.\n\n## Links\n\n- Website: <https://fiber.ai/>\n\nListed under Lead Generation, Sales Assistants, Web Scraping & Data Extraction.\n"
+updated_at: "2026-12-07 19:52"

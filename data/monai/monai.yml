@@ -1,0 +1,13 @@
+name: "MonAi"
+description: "MonAi is an expense tracker meant to give a clear picture of where your money goes."
+source_url: "https://get-monai.app/"
+featured: false
+category:
+  - "accounting"
+  - "personal-assistants"
+tags:
+  - "mobile-app"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/get-monai.app.ico"
+markdown: "## Overview\n\nMonAi is an expense tracker meant to give a clear picture of where your money goes.\n\n## Links\n\n- Website: <https://get-monai.app/>\n\nListed under Accounting & Bookkeeping, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

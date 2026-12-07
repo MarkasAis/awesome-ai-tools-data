@@ -1,0 +1,14 @@
+name: "Amazon SageMaker"
+description: "Amazon SageMaker is AWS's platform for data, analytics and AI, including Canvas for no-code machine learning and HyperPod for large-scale model training."
+source_url: "https://aws.amazon.com/sagemaker"
+featured: false
+category:
+  - "ml-platforms"
+  - "data-analysis"
+tags:
+  - "enterprise"
+  - "no-code"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Overview\n\nAmazon SageMaker is AWS's platform for data, analytics and AI, including Canvas for no-code machine learning and HyperPod for large-scale model training.\n\n## Links\n\n- Website: <https://aws.amazon.com/sagemaker>\n\nListed under ML Platforms & Training, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

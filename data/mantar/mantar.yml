@@ -1,0 +1,14 @@
+name: "Mantar"
+description: "Mantar, formerly Prompeteer, is a platform of AI agents for many business roles, plus an API that generates, scores and optimizes prompts for many AI platforms."
+source_url: "https://prompeteer.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "prompt-tools"
+tags:
+  - "api"
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/prompeteer.ai.ico"
+markdown: "## Overview\n\nMantar, formerly Prompeteer, is a platform of AI agents for many business roles, plus an API that generates, scores and optimizes prompts for many AI platforms.\n\n## Links\n\n- Website: <https://prompeteer.ai/>\n\nListed under Agent Builders & Frameworks, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

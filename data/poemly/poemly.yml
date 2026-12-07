@@ -1,0 +1,13 @@
+name: "Poemly"
+description: "Poemly writes haiku, sonnets, limericks or free verse with your chosen tone and rhyme, then lets you edit each line. It is free, with no signup."
+source_url: "https://poemly.ai/"
+featured: false
+category:
+  - "poetry-lyrics"
+  - "creative-writing"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/poemly.ai.ico"
+markdown: "## Overview\n\nPoemly writes haiku, sonnets, limericks or free verse with your chosen tone and rhyme, then lets you edit each line. It is free, with no signup.\n\n## Links\n\n- Website: <https://poemly.ai/>\n\nListed under Poetry & Lyrics, Story & Book Writing.\n"
+updated_at: "2026-12-07 19:52"

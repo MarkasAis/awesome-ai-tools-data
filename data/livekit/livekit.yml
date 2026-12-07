@@ -1,0 +1,15 @@
+name: "LiveKit"
+description: "LiveKit is open-source tooling and a hosted platform for creating, testing, shipping, scaling and monitoring live voice, video and physical-world AI agents in production."
+source_url: "https://livekit.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "voice-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/livekit.com.ico"
+markdown: "## Overview\n\nLiveKit is open-source tooling and a hosted platform for creating, testing, shipping, scaling and monitoring live voice, video and physical-world AI agents in production.\n\n## Links\n\n- Website: <https://livekit.com/>\n\nListed under Agent Builders & Frameworks, Voice Assistants & Voice Agents, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

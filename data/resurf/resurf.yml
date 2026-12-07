@@ -1,0 +1,15 @@
+name: "Resurf"
+description: "Resurf stores your notes, links, screenshots and PDFs in a single offline-capable library across Apple devices (Mac, iPhone, iPad), and can pass context to Cursor or Claude via MCP."
+source_url: "https://resurf.so/"
+featured: false
+category:
+  - "knowledge-management"
+  - "note-taking"
+tags:
+  - "local"
+  - "desktop-app"
+  - "mobile-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/resurf.so.ico"
+markdown: "## Overview\n\nResurf stores your notes, links, screenshots and PDFs in a single offline-capable library across Apple devices (Mac, iPhone, iPad), and can pass context to Cursor or Claude via MCP.\n\n## Links\n\n- Website: <https://resurf.so/>\n\nListed under Knowledge Bases, Notes.\n"
+updated_at: "2026-12-07 19:52"

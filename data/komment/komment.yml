@@ -1,0 +1,13 @@
+name: "Komment"
+description: "Komment watches a codebase for security problems and technical debt so teams can catch them before release."
+source_url: "https://komment.ai/"
+featured: false
+category:
+  - "ai-security"
+  - "code-review"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/komment.ai.ico"
+markdown: "## Overview\n\nKomment watches a codebase for security problems and technical debt so teams can catch them before release.\n\n## Links\n\n- Website: <https://komment.ai/>\n\nListed under AI Security, Code Review, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

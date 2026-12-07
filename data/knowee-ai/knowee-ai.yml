@@ -1,0 +1,13 @@
+name: "Knowee AI"
+description: "Knowee Writer helps students draft academic papers with outline generation, auto-complete, Google Scholar citations and automatic reference lists. A free trial exists."
+source_url: "https://knowee.ai/"
+featured: false
+category:
+  - "academic-writing"
+  - "learning-assistants"
+tags:
+  - "free-trial"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/knowee.ai.ico"
+markdown: "## Overview\n\nKnowee Writer helps students draft academic papers with outline generation, auto-complete, Google Scholar citations and automatic reference lists. A free trial exists.\n\n## Links\n\n- Website: <https://knowee.ai/>\n\nListed under Essay & Academic Writing, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Bluejay"
+description: "Quality assurance for voice and chat agents: simulate tricky conversations before and after launch, catch regressions, check security and benchmark results."
+source_url: "https://getbluejay.ai/"
+featured: false
+category:
+  - "testing-qa"
+  - "llmops-observability"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/getbluejay.ai.ico"
+markdown: "## Overview\n\nQuality assurance for voice and chat agents: simulate tricky conversations before and after launch, catch regressions, check security and benchmark results.\n\n## Links\n\n- Website: <https://getbluejay.ai/>\n\nListed under Testing & QA, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

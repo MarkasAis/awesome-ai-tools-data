@@ -1,0 +1,13 @@
+name: "Pibit.ai"
+description: "Pibit.ai is an underwriting platform for insurance carriers and managing general agents that turns submissions into structured reports and faster decisions."
+source_url: "https://pibit.ai/"
+featured: false
+category:
+  - "document-extraction"
+  - "data-analysis"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/pibit.ai.ico"
+markdown: "## Overview\n\nPibit.ai is an underwriting platform for insurance carriers and managing general agents that turns submissions into structured reports and faster decisions.\n\n## Links\n\n- Website: <https://pibit.ai/>\n\nListed under Document Extraction, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

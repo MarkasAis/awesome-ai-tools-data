@@ -1,0 +1,15 @@
+name: "DocTransGPT"
+description: "DocTransGPT bundles AI tools for translating documents in 100+ languages, improving writing, summarizing, converting PDFs, OCR and writing captions."
+source_url: "https://doctransgpt.com/"
+featured: false
+category:
+  - "translation"
+  - "document-assistants"
+  - "pdf-tools"
+tags:
+  - "multilingual"
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/doctransgpt.com.ico"
+markdown: "## Overview\n\nDocTransGPT bundles AI tools for translating documents in 100+ languages, improving writing, summarizing, converting PDFs, OCR and writing captions.\n\n## Links\n\n- Website: <https://doctransgpt.com/>\n\nListed under Translation, Document Assistants, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

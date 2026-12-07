@@ -1,0 +1,13 @@
+name: "Wan"
+description: "Wan lets people with no design background turn text prompts or existing pictures into new images and videos, and edit images, on a single creative platform."
+source_url: "https://create.wan.video/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+  - "image-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/create.wan.video.ico"
+markdown: "## Overview\n\nWan lets people with no design background turn text prompts or existing pictures into new images and videos, and edit images, on a single creative platform.\n\n## Links\n\n- Website: <https://create.wan.video/>\n\nListed under AI Video Generators, Text to Video, Image to Video.\n"
+updated_at: "2026-12-07 19:52"

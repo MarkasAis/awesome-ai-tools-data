@@ -1,0 +1,12 @@
+name: "Corgi Insurance"
+description: "Corgi is an insurance carrier aimed at startups, where founders get quotes in minutes and assemble coverage piece by piece, from cyber and D&O to tech errors and fiduciary liability."
+source_url: "https://corgi.insure/"
+featured: false
+category:
+  - "data-analysis"
+  - "document-extraction"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/corgi.insure.ico"
+markdown: "## Overview\n\nCorgi is an insurance carrier aimed at startups, where founders get quotes in minutes and assemble coverage piece by piece, from cyber and D&O to tech errors and fiduciary liability.\n\n## Links\n\n- Website: <https://corgi.insure/>\n\nListed under Data Analysis & BI, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

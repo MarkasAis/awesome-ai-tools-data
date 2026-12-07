@@ -1,0 +1,15 @@
+name: "RTILA"
+description: "RTILA automates and scrapes websites on your own computer, built by recording, visual design or by letting Claude and Cursor create flows over MCP."
+source_url: "https://rtila.com/"
+featured: false
+category:
+  - "web-scraping"
+  - "no-code-low-code"
+tags:
+  - "desktop-app"
+  - "local"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/rtila.com.ico"
+markdown: "## Overview\n\nRTILA automates and scrapes websites on your own computer, built by recording, visual design or by letting Claude and Cursor create flows over MCP.\n\n## Links\n\n- Website: <https://rtila.com/>\n\nListed under Web Scraping & Data Extraction, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

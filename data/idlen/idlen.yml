@@ -1,0 +1,14 @@
+name: "Idlen"
+description: "Idlen shows ads during the pause while an AI answers. Developers earn from that wait, advertisers reach developers, and chat app makers can add a small SDK to monetize."
+source_url: "https://idlen.io/"
+featured: false
+category:
+  - "advertising"
+  - "developer-tools"
+tags:
+  - "browser-extension"
+  - "plugin"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/idlen.io.ico"
+markdown: "## Overview\n\nIdlen shows ads during the pause while an AI answers. Developers earn from that wait, advertisers reach developers, and chat app makers can add a small SDK to monetize.\n\n## Links\n\n- Website: <https://idlen.io/>\n\nListed under Advertising, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

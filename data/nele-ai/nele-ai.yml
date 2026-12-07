@@ -1,0 +1,16 @@
+name: "Nele AI"
+description: "Nele AI is an AI platform for companies that balances ease of use with security and privacy, with knowledge management and writing help inside Word, Excel and its own apps."
+source_url: "https://nele.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "document-assistants"
+  - "productivity-tools"
+tags:
+  - "enterprise"
+  - "privacy-focused"
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/nele.ai.ico"
+markdown: "## Overview\n\nNele AI is an AI platform for companies that balances ease of use with security and privacy, with knowledge management and writing help inside Word, Excel and its own apps.\n\n## Links\n\n- Website: <https://nele.ai/>\n\nListed under Knowledge Bases, Document Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

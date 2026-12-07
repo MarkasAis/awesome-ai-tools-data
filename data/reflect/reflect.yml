@@ -1,0 +1,14 @@
+name: "Reflect"
+description: "Reflect is a no-code test automation platform that builds end-to-end tests by recording user interactions. It uses AI to self-heal tests and supports web applications with CI/CD integration."
+source_url: "https://smartbear.com/product/reflect"
+featured: false
+category:
+  - "testing-qa"
+  - "no-code-low-code"
+tags:
+  - "free-plan"
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/smartbear.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://reflect.run/>\n"
+updated_at: "2026-12-07 19:52"

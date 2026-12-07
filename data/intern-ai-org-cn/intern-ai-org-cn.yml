@@ -1,0 +1,14 @@
+name: "书生通用大模型"
+description: "Intern (Shusheng) is an open-source foundation model family covering multimodal understanding, generation across media and a toolchain for AI development."
+source_url: "https://intern-ai.org.cn/"
+featured: false
+category:
+  - "open-source-models"
+  - "llms"
+  - "image-recognition"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/intern-ai.org.cn.ico"
+markdown: "## Overview\n\nIntern (Shusheng) is an open-source foundation model family covering multimodal understanding, generation across media and a toolchain for AI development.\n\n## Links\n\n- Website: <https://intern-ai.org.cn/>\n\nListed under Open-Source Models, Large Language Models, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

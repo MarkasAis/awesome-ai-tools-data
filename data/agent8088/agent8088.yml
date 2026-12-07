@@ -1,0 +1,14 @@
+name: "Agent8088"
+description: "Agent8088 is a harness that plans and carries out tasks even with small local models, keeping a record of every tool result so you can look into failures later."
+source_url: "https://github.com/palindrome-rl/AGENT8088"
+featured: false
+category:
+  - "autonomous-agents"
+  - "local-ai"
+tags:
+  - "open-source"
+  - "local"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAgent8088 is a harness that plans and carries out tasks even with small local models, keeping a record of every tool result so you can look into failures later.\n\n## Links\n\n- Repository: <https://github.com/palindrome-rl/AGENT8088>\n\nLicense: MIT.\n\nListed under Autonomous Agents, Local AI.\n"
+updated_at: "2026-12-07 19:52"

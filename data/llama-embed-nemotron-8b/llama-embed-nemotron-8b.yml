@@ -1,0 +1,11 @@
+name: "Llama-Embed-Nemotron-8B"
+description: "Universal text embedding model from NVIDIA achieving state-of-the-art performance on MMTEB leaderboard, optimized for retrieval, reranking, semantic similarity, and classification with 4,096-dimensional embeddings."
+source_url: "https://huggingface.co/nvidia/llama-embed-nemotron-8b"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nllama-embed-nemotron-8b is a versatile text embedding model trained by NVIDIA and optimized for retrieval, reranking, semantic similarity, and classification use cases. It achieves state-of-the-art performance on the Multilingual Massive Text Embedding Benchmark (MMTEB) leaderboard as of October 21, 2025.\r\n\r\n## Architecture & Vector Embeddings\r\n\r\nThe model consists of:\r\n- 32 hidden layers\r\n- Embedding size of 4,096 dimensions\r\n- Global average pooling to compress token information into dense vectors\r\n- Initializes using the weights and architecture of Llama-3.1-8B model\r\n- Replaces causal attention mask with bi-directional attention\r\n\r\n## Key Capabilities\r\n\r\n### Multilingual and Cross-Lingual\r\n\r\nReliable capabilities for multilingual and cross-lingual text retrieval, designed to serve as a foundational component in text-based Retrieval-Augmented Generation (RAG) systems.\r\n\r\n### Instruction-Tuned\r\n\r\nA universal, instruction-tuned text embedding model designed to generate specialized embeddings for a wide range of tasks, including retrieval, classification, and semantic textual similarity (STS).\r\n\r\n## Training Data\r\n\r\nThe complete dataset consists of 4.3 million samples from a diverse range of corpora:\r\n- Approximately 2.7 million non-synthetic samples from public sources\r\n- 1.6 million synthetic samples\r\n\r\n## Performance\r\n\r\nAchieved 62% Top-1 accuracy, the highest among all tested embedding models in comparative benchmarks.\r\n\r\n## Pricing\r\n\r\nFree to use under NVIDIA AI Foundation Models license.\n"
+updated_at: "2026-12-07 19:52"

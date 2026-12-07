@@ -1,0 +1,13 @@
+name: "AnySummary"
+description: "AnySummary shortens audio, video and written documents into summaries in a format of your choice, for people who need the main points quickly."
+source_url: "https://anysummary.app/"
+featured: false
+category:
+  - "summarizers"
+  - "recorders-note-takers"
+  - "research-tools"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/anysummary.app.ico"
+markdown: "## Overview\n\nAnySummary shortens audio, video and written documents into summaries in a format of your choice, for people who need the main points quickly.\n\n## Links\n\n- Website: <https://anysummary.app/>\n\nListed under Summarizers, Recorders & Note Takers, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

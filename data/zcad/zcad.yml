@@ -1,0 +1,12 @@
+name: "zCAD"
+description: "Browser CAD tool that generates editable parts and assemblies with AI, lets you refine parametric models, produce drawings and work together online."
+source_url: "https://zcad.ai/"
+featured: false
+category:
+  - "3d-generators"
+  - "design-assistants"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/zcad.ai.ico"
+markdown: "## Overview\n\nBrowser CAD tool that generates editable parts and assemblies with AI, lets you refine parametric models, produce drawings and work together online.\n\n## Links\n\n- Website: <https://zcad.ai/>\n\nListed under 3D Model Generators, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

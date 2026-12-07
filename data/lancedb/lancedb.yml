@@ -1,0 +1,13 @@
+name: "LanceDB"
+description: "LanceDB is an embedded vector database built on Apache Arrow/Lance"
+source_url: "https://lancedb.com/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "knowledge-management"
+  - "vector-databases"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/lancedb.com.ico"
+markdown: "## Overview\r\n\r\nLanceDB is an embedded columnar database built on Apache Arrow's Lance format, optimized for multimodal vectors (images, text, video).\r\n\r\n## Features\r\n\r\n- Zero-copy reads leveraging Arrow\r\n- SQL queries for hybrid vector + full-text search\r\n- Cloud sync with LanceDB Cloud\r\n- IVF-PQ indexing and versioning\r\n- Python/Rust bindings, zero dependencies\r\n\r\n## Use Cases\r\n\r\n- Computer vision search\r\n- Large-scale multimodal analytics\r\n- Edge AI and prototyping\r\n\r\n## Comparisons\r\n\r\n| Feature          | LanceDB vs Chroma          | LanceDB vs Faiss     |\r\n|------------------|----------------------------|----------------------|\r\n| Storage         | Columnar, multimodal      | Full DB w/ persistence |\r\n| Queries         | SQL                       | Index-only           |\r\n| Deployment      | Embedded, zero-copy       | Library              |\r\n\r\n## Pricing\r\n\r\nOpen-source under Apache 2.0 license.\n"
+updated_at: "2026-12-07 19:52"

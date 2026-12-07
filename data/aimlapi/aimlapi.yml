@@ -1,0 +1,12 @@
+name: "AIMLAPI"
+description: "A managed LLM API gateway aggregating access to hundreds of AI models through a single API endpoint, with routing, cost controls, and usage tracking. Cloud-hosted with a free tier."
+source_url: "https://aimlapi.com/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aimlapi.com.ico"
+markdown: "## Overview\r\n\r\nAIMLAPI is a managed LLM API gateway that aggregates access to hundreds of AI models through a single unified API endpoint. It provides model routing, cost controls, and usage tracking for developers building AI applications.\r\n\r\n## Features\r\n\r\n- Single API for 200+ AI models\r\n- Model routing and load balancing\r\n- Cost controls and budget tracking\r\n- Usage analytics and monitoring\r\n- OpenAI-compatible interface\r\n- Cloud-hosted managed service\r\n\r\n## Pricing\r\n\r\nFreemium model with a free tier and paid plans based on model usage and API volume.\r\n\r\n## Deployment\r\n\r\nCloud-hosted\n"
+updated_at: "2026-12-07 19:52"

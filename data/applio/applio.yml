@@ -1,0 +1,14 @@
+name: "Applio"
+description: "Applio is an open-source voice conversion tool aimed at simple use, quick processing and good audio quality."
+source_url: "https://applio.org/"
+featured: false
+category:
+  - "voice-changers"
+  - "voice-cloning"
+  - "audio-editing"
+tags:
+  - "open-source"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/applio.org.ico"
+markdown: "## Overview\n\nApplio is an open-source voice conversion tool aimed at simple use, quick processing and good audio quality.\n\n## Links\n\n- Website: <https://applio.org/>\n\nListed under Voice Changers, Voice Cloning, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

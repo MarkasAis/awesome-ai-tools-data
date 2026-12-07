@@ -1,0 +1,14 @@
+name: "Refact AI"
+description: "Refact.ai is an open-source autonomous coding agent that automates writing, debugging and testing code while seeing the full project, and it can run on-premise."
+source_url: "https://refact.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/refact.ai.ico"
+markdown: "## Overview\n\nRefact.ai is an open-source autonomous coding agent that automates writing, debugging and testing code while seeing the full project, and it can run on-premise.\n\n## Links\n\n- Website: <https://refact.ai/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

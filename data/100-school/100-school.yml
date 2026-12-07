@@ -1,0 +1,13 @@
+name: "100 School"
+description: "100 School trains enterprise teams on AI through measured adoption programmes, tracking behavior change with its AIQ score across each course."
+source_url: "https://100school.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags:
+  - "enterprise"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/100school.com.ico"
+markdown: "## Overview\n\n100 School trains enterprise teams on AI through measured adoption programmes, tracking behavior change with its AIQ score across each course.\n\n## Links\n\n- Website: <https://100school.com/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Heym"
+description: "Heym lets you build and run LLM-driven agent workflows on your own Kubernetes or Docker setup, pausing for a person's sign-off where needed and letting you review each run's trace and evaluation scores."
+source_url: "https://github.com/heymrun/heym"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nHeym lets you build and run LLM-driven agent workflows on your own Kubernetes or Docker setup, pausing for a person's sign-off where needed and letting you review each run's trace and evaluation scores.\n\n## Links\n\n- Repository: <https://github.com/heymrun/heym>\n\nListed under Agent Builders & Frameworks, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

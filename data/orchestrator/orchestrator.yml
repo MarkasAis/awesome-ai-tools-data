@@ -1,0 +1,14 @@
+name: "Orchestrator"
+description: "Orchestrator lets developers run many coding agents in parallel without losing sight of branches, reviews and CI failures. It is released under Apache 2.0, at no cost."
+source_url: "https://orchestrator.inc/"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/orchestrator.inc.ico"
+markdown: "## Overview\n\nOrchestrator lets developers run many coding agents in parallel without losing sight of branches, reviews and CI failures. It is released under Apache 2.0, at no cost.\n\n## Links\n\n- Website: <https://orchestrator.inc/>\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

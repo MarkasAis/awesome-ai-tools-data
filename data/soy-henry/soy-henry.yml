@@ -1,0 +1,12 @@
+name: "Soy Henry"
+description: "Henry is a Spanish-language online bootcamp school with live cohorts in Full Stack, Data Science and AI, built around real projects and employment."
+source_url: "https://soyhenry.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/soyhenry.com.ico"
+markdown: "## Overview\n\nHenry is a Spanish-language online bootcamp school with live cohorts in Full Stack, Data Science and AI, built around real projects and employment.\n\n## Links\n\n- Website: <https://soyhenry.com/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

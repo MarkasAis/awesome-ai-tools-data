@@ -1,0 +1,13 @@
+name: "Project Mela"
+description: "Project Mela is a free tech community and freelancing site with no commission, where people post projects and gigs, hire remote developers and apply to jobs."
+source_url: "https://projectmela.com/"
+featured: false
+category:
+  - "recruiting-hr"
+  - "project-management"
+tags:
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/projectmela.com.ico"
+markdown: "## Overview\n\nProject Mela is a free tech community and freelancing site with no commission, where people post projects and gigs, hire remote developers and apply to jobs.\n\n## Links\n\n- Website: <https://projectmela.com/>\n\nListed under Recruiting & HR, Project Management.\n"
+updated_at: "2026-12-07 19:52"

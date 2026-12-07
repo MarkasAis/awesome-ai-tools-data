@@ -1,0 +1,13 @@
+name: "MagicPod"
+description: "MagicPod is a cloud service for automated testing of mobile apps and websites, where teams create and maintain tests without writing code."
+source_url: "https://magicpod.com/"
+featured: false
+category:
+  - "testing-qa"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/magicpod.com.ico"
+markdown: "## Overview\n\nMagicPod is a cloud service for automated testing of mobile apps and websites, where teams create and maintain tests without writing code.\n\n## Links\n\n- Website: <https://magicpod.com/>\n\nListed under Testing & QA, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

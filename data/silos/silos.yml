@@ -1,0 +1,14 @@
+name: "Silos"
+description: "Silos is an open-source web console you host yourself, where OpenCode and Claude Code agents run under named identities, using the genuine CLI in the browser and your existing Claude subscription."
+source_url: "https://silosplatform.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/silosplatform.com.ico"
+markdown: "## Overview\n\nSilos is an open-source web console you host yourself, where OpenCode and Claude Code agents run under named identities, using the genuine CLI in the browser and your existing Claude subscription.\n\n## Links\n\n- Website: <https://silosplatform.com/>\n\nListed under Code Assistants, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

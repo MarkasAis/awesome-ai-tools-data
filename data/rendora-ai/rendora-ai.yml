@@ -1,0 +1,12 @@
+name: "Rendora AI"
+description: "Rendora generates videos featuring 3D avatars from a script alone, with no actors, filming or editing needed."
+source_url: "https://rendora.ai/"
+featured: false
+category:
+  - "ai-avatars-video"
+  - "text-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/rendora.ai.ico"
+markdown: "## Overview\n\nRendora generates videos featuring 3D avatars from a script alone, with no actors, filming or editing needed.\n\n## Links\n\n- Website: <https://rendora.ai/>\n\nListed under AI Avatars & Talking Heads, Text to Video.\n"
+updated_at: "2026-12-07 19:52"

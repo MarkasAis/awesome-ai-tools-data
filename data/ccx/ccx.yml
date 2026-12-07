@@ -1,0 +1,14 @@
+name: "ccx"
+description: "ccx is a macOS tool, open source, that passes a Claude Code session over to Codex and back along with its complete context, and alerts you when either tool nears its 5-hour limit at 90%."
+source_url: "https://github.com/AaronWong1999/ccx"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nccx is a macOS tool, open source, that passes a Claude Code session over to Codex and back along with its complete context, and alerts you when either tool nears its 5-hour limit at 90%.\n\n## Links\n\n- Repository: <https://github.com/AaronWong1999/ccx>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

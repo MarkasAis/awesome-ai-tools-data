@@ -1,0 +1,12 @@
+name: "DigitalGenius"
+description: "DigitalGenius is an AI agent for ecommerce brands that handles customer service questions asked before and after a purchase."
+source_url: "https://digitalgenius.com/"
+featured: false
+category:
+  - "customer-support"
+  - "ecommerce"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/digitalgenius.com.ico"
+markdown: "## Overview\n\nDigitalGenius is an AI agent for ecommerce brands that handles customer service questions asked before and after a purchase.\n\n## Links\n\n- Website: <https://digitalgenius.com/>\n\nListed under Customer Support, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Imentiv AI"
+description: "Emotion recognition across video, audio, images and text, giving researchers and businesses insight into the feelings in people's expressions and words."
+source_url: "https://imentiv.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "research-tools"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/imentiv.ai.ico"
+markdown: "## Overview\n\nEmotion recognition across video, audio, images and text, giving researchers and businesses insight into the feelings in people's expressions and words.\n\n## Links\n\n- Website: <https://imentiv.ai/>\n\nListed under Image Recognition & Vision, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "GiveCampus"
+description: "GiveCampus is a fundraising platform for schools and universities, handling donor outreach, events and wealth screening with AI-assisted tools."
+source_url: "https://givecampus.com/"
+featured: false
+category:
+  - "crm"
+  - "lead-generation"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/givecampus.com.ico"
+markdown: "## Overview\n\nGiveCampus is a fundraising platform for schools and universities, handling donor outreach, events and wealth screening with AI-assisted tools.\n\n## Links\n\n- Website: <https://givecampus.com/>\n\nListed under CRM, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Ardot"
+description: "Tencent's Ardot is a free AI design tool that creates editable UI from text or images, with vector editing, design system management and handoff to developers, on Mac and the web."
+source_url: "https://ardot.tencent.com/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "design-assistants"
+  - "graphic-design"
+tags:
+  - "free-plan"
+  - "desktop-app"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/ardot.tencent.com.ico"
+markdown: "## Overview\n\nTencent's Ardot is a free AI design tool that creates editable UI from text or images, with vector editing, design system management and handoff to developers, on Mac and the web.\n\n## Links\n\n- Website: <https://ardot.tencent.com/>\n\nListed under UI & UX Design, Design Assistants, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

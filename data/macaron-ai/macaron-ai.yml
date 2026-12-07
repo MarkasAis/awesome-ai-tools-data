@@ -1,0 +1,11 @@
+name: "Macaron AI"
+description: "Macaron is a personal AI agent that builds small custom tools for everyday life, covering things like travel, health, relationships and hobbies."
+source_url: "https://macaron.im/"
+featured: false
+category:
+  - "personal-assistants"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/macaron.im.ico"
+markdown: "## Overview\n\nMacaron is a personal AI agent that builds small custom tools for everyday life, covering things like travel, health, relationships and hobbies.\n\n## Links\n\n- Website: <https://macaron.im/>\n\nListed under Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

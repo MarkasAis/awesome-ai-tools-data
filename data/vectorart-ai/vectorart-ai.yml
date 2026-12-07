@@ -1,0 +1,13 @@
+name: "VectorArt.ai"
+description: "VectorArt.ai turns a written description of an icon, logo or illustration into an SVG, with a few free previews each week on a free account."
+source_url: "https://vectorart.ai/"
+featured: false
+category:
+  - "illustration"
+  - "logo-icon-makers"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/vectorart.ai.ico"
+markdown: "## Overview\n\nVectorArt.ai turns a written description of an icon, logo or illustration into an SVG, with a few free previews each week on a free account.\n\n## Links\n\n- Website: <https://vectorart.ai/>\n\nListed under Illustration Generators, Logo & Icon Makers.\n"
+updated_at: "2026-12-07 19:52"

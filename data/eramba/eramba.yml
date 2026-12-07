@@ -1,0 +1,14 @@
+name: "eramba"
+description: "eramba is an open enterprise-class IT Governance, Risk & Compliance application. It provides comprehensive GRC management with a user-friendly interface, is open source, and receives regular updates. The product is available under an open source license with self-hosted deployment options."
+source_url: "https://www.eramba.org/"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/eramba.org.ico"
+markdown: "## Overview\r\n\r\neramba is an open source, enterprise-class IT Governance, Risk & Compliance (GRC) application for managing risk, compliance, and governance activities.\r\n\r\n## Features\r\n\r\n- Comprehensive GRC Management\r\n- User-Friendly Interface\r\n- Open Source\r\n- Regular Updates\r\n\r\n## Pricing\r\n\r\nOpen source (self-hosted; commercial support and hosted options available)\r\n\r\n## Deployment\r\n\r\nSelf-hosted\r\n\r\n## License\r\n\r\nOpen source (see repository for license details)\r\n\r\n## Repository\r\n\r\nhttps://github.com/eramba/eramba\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Voxpopme"
+description: "Voxpopme collects consumer feedback through video surveys and live interviews, then analyzes it with AI so research and brand teams can base decisions on what customers say."
+source_url: "https://voxpopme.com/"
+featured: false
+category:
+  - "research-tools"
+  - "forms-surveys"
+  - "data-analysis"
+tags:
+  - "enterprise"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/voxpopme.com.ico"
+markdown: "## Overview\n\nVoxpopme collects consumer feedback through video surveys and live interviews, then analyzes it with AI so research and brand teams can base decisions on what customers say.\n\n## Links\n\n- Website: <https://voxpopme.com/>\n\nListed under Research Tools, Forms & Surveys, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Claude Code Remote"
+description: "Claude Code Remote is a self-hosted, password-protected web interface for steering Claude Code on one computer from a phone or whichever browser you like, including sessions started from the CLI."
+source_url: "https://github.com/seeknull/claudecode-remote"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "mobile-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nClaude Code Remote is a self-hosted, password-protected web interface for steering Claude Code on one computer from a phone or whichever browser you like, including sessions started from the CLI.\n\n## Links\n\n- Repository: <https://github.com/seeknull/claudecode-remote>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

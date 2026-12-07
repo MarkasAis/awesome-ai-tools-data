@@ -1,0 +1,13 @@
+name: "Veracode"
+description: "Veracode is an application security platform that handles software risk through static and dynamic analysis, aimed at organizations whose development now involves AI."
+source_url: "https://www.veracode.com/"
+featured: false
+category:
+  - "ai-security"
+  - "code-review"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/veracode.com.ico"
+markdown: "## Overview\n\nVeracode is an application security platform that handles software risk through static and dynamic analysis, aimed at organizations whose development now involves AI.\n\n## Links\n\n- Website: <https://www.veracode.com/>\n\nListed under AI Security, Code Review.\n"
+updated_at: "2026-12-07 19:52"

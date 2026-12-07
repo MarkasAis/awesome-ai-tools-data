@@ -1,0 +1,12 @@
+name: "Refero"
+description: "Refero is a searchable library of tens of thousands of real web and iOS interface screenshots that designers and AI agents use for UI and UX inspiration."
+source_url: "https://refero.design/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "design-assistants"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/refero.design.ico"
+markdown: "## Overview\n\nRefero is a searchable library of tens of thousands of real web and iOS interface screenshots that designers and AI agents use for UI and UX inspiration.\n\n## Links\n\n- Website: <https://refero.design/>\n\nListed under UI & UX Design, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

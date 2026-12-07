@@ -1,0 +1,13 @@
+name: "ShyEditor"
+description: "ShyEditor is a writing environment with AI for novel authors, covering planning, first drafts and revisions together, plus feedback like an editor's and manuscript layout. Free to start."
+source_url: "https://www.shyeditor.com/"
+featured: false
+category:
+  - "creative-writing"
+  - "writing-assistants"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/shyeditor.com.ico"
+markdown: "## Overview\n\nShyEditor is a writing environment with AI for novel authors, covering planning, first drafts and revisions together, plus feedback like an editor's and manuscript layout. Free to start.\n\n## Links\n\n- Website: <https://www.shyeditor.com/>\n\nListed under Story & Book Writing, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

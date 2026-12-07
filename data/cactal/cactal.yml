@@ -1,0 +1,14 @@
+name: "Cactal"
+description: "Cactal publishes a website from a written description, bundling hosting, a CMS, forms and analytics, and coding agents can connect through MCP to design and operate sites too."
+source_url: "https://cactal.ai/"
+featured: false
+category:
+  - "website-builders"
+  - "app-builders"
+tags:
+  - "free-plan"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/cactal.ai.ico"
+markdown: "## Overview\n\nCactal publishes a website from a written description, bundling hosting, a CMS, forms and analytics, and coding agents can connect through MCP to design and operate sites too.\n\n## Links\n\n- Website: <https://cactal.ai/>\n\nListed under AI Website Builders, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

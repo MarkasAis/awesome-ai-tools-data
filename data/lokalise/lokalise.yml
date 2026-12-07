@@ -1,0 +1,14 @@
+name: "Lokalise"
+description: "Lokalise is a translation management platform that connects with a team's development workflow, letting them release localized software faster."
+source_url: "https://lokalise.com/"
+featured: false
+category:
+  - "translation"
+  - "developer-tools"
+  - "team-collaboration"
+tags:
+  - "api"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/lokalise.com.ico"
+markdown: "## Overview\n\nLokalise is a translation management platform that connects with a team's development workflow, letting them release localized software faster.\n\n## Links\n\n- Website: <https://lokalise.com/>\n\nListed under Translation, Developer Tools, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

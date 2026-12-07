@@ -1,0 +1,12 @@
+name: "Brilliant"
+description: "Brilliant teaches math and coding through visual, interactive lessons, from fifth grade through college, covering algebra, calculus, Python and computer science."
+source_url: "https://brilliant.org/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/brilliant.org.ico"
+markdown: "## Overview\n\nBrilliant teaches math and coding through visual, interactive lessons, from fifth grade through college, covering algebra, calculus, Python and computer science.\n\n## Links\n\n- Website: <https://brilliant.org/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

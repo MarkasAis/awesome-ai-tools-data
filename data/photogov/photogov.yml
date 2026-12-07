@@ -1,0 +1,12 @@
+name: "PhotoGov"
+description: "PhotoGov makes passport and visa pictures from a selfie in roughly half a minute, cropping and removing backgrounds to satisfy official rules."
+source_url: "https://photogov.net/"
+featured: false
+category:
+  - "photo-editors"
+  - "background-removers"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/photogov.net.ico"
+markdown: "## Overview\n\nPhotoGov makes passport and visa pictures from a selfie in roughly half a minute, cropping and removing backgrounds to satisfy official rules.\n\n## Links\n\n- Website: <https://photogov.net/>\n\nListed under AI Photo Editors, Background Removers.\n"
+updated_at: "2026-12-07 19:52"

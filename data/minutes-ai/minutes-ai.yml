@@ -1,0 +1,13 @@
+name: "Minutes AI"
+description: "Minutes AI turns live audio, uploaded recordings or YouTube links from meetings and lectures into formatted notes and transcripts you can chat with."
+source_url: "https://myminutes.ai/"
+featured: false
+category:
+  - "recorders-note-takers"
+  - "transcription"
+  - "meeting-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/myminutes.ai.ico"
+markdown: "## Overview\n\nMinutes AI turns live audio, uploaded recordings or YouTube links from meetings and lectures into formatted notes and transcripts you can chat with.\n\n## Links\n\n- Website: <https://myminutes.ai/>\n\nListed under Recorders & Note Takers, Transcription, Meeting Assistants.\n"
+updated_at: "2026-12-07 19:52"

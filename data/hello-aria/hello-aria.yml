@@ -1,0 +1,14 @@
+name: "Hello Aria"
+description: "Hello Aria is a productivity assistant you reach from WhatsApp, Slack, the web or email, covering tasks, calendar, reminders and notes, tied to Google and Microsoft tools."
+source_url: "https://helloaria.io/"
+featured: false
+category:
+  - "personal-assistants"
+  - "productivity-tools"
+  - "calendar-scheduling"
+tags:
+  - "free-trial"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/helloaria.io.ico"
+markdown: "## Overview\n\nHello Aria is a productivity assistant you reach from WhatsApp, Slack, the web or email, covering tasks, calendar, reminders and notes, tied to Google and Microsoft tools.\n\n## Links\n\n- Website: <https://helloaria.io/>\n\nListed under Personal Assistants, Productivity Tools, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

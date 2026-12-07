@@ -1,0 +1,11 @@
+name: "Seeed Studio"
+description: "Seeed Studio sells open hardware for makers and engineers, including sensors and AI edge devices, plus PCB manufacturing and assembly services."
+source_url: "https://seeedstudio.com/"
+featured: false
+category:
+  - "ai-devices-robots"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/seeedstudio.com.ico"
+markdown: "## Overview\n\nSeeed Studio sells open hardware for makers and engineers, including sensors and AI edge devices, plus PCB manufacturing and assembly services.\n\n## Links\n\n- Website: <https://seeedstudio.com/>\n\nListed under AI Devices & Robots.\n"
+updated_at: "2026-12-07 19:52"

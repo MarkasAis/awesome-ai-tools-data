@@ -1,0 +1,13 @@
+name: "Kodus"
+description: "Kodus reviews pull requests with AI that knows your repository and follows your own rules; it is open source, can be self-hosted or used in the cloud, and runs on your own model keys at no markup."
+source_url: "https://kodus.io/"
+featured: false
+category:
+  - "code-review"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/kodus.io.ico"
+markdown: "## Overview\n\nKodus reviews pull requests with AI that knows your repository and follows your own rules; it is open source, can be self-hosted or used in the cloud, and runs on your own model keys at no markup.\n\n## Links\n\n- Website: <https://kodus.io/>\n\nListed under Code Review.\n"
+updated_at: "2026-12-07 19:52"

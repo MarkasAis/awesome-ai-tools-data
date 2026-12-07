@@ -1,0 +1,11 @@
+name: "Nebius Token Factory"
+description: "High-throughput hosted inference API service running on H100/H200 GPU clusters, offering competitive pricing for open source LLMs."
+source_url: "https://nebius.com/token-factory"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/nebius.com.ico"
+markdown: "## Overview\r\n\r\nNebius Token Factory is a hosted API provider offering high-throughput inference for open source LLMs. The service runs on H100/H200 GPU clusters, providing competitive pricing for production workloads that require high throughput.\r\n\r\n## Features\r\n\r\n- High-throughput inference on H100/H200 GPU clusters\r\n- Competitive pricing for production workloads\r\n- Hosted API for open source models\r\n- No infrastructure management required\r\n- Suitable for production deployments\r\n\r\n## Pricing\r\n\r\n- Competitive usage-based pricing\r\n- Pay-per-token model with volume discounts available\n"
+updated_at: "2026-12-07 19:52"

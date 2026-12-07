@@ -1,0 +1,13 @@
+name: "Cognito"
+description: "Extremely Autonomous Agents is a cost-free open-source team of AI agents installed on your own computer, handling sales, marketing and support all day, building tools they lack and checking with you only when you allow."
+source_url: "https://cognitohq.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "image-recognition"
+tags:
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/cognitohq.com.ico"
+markdown: "## Overview\n\nExtremely Autonomous Agents is a cost-free open-source team of AI agents installed on your own computer, handling sales, marketing and support all day, building tools they lack and checking with you only when you allow.\n\n## Links\n\n- Website: <https://cognitohq.com/>\n\nListed under Document Extraction, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

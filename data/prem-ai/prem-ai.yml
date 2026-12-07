@@ -1,0 +1,14 @@
+name: "Prem AI"
+description: "Swiss-based sovereign AI platform for enterprises needing full data control. Features cryptographic verification, zero-data-retention architecture, and complete model lifecycle management."
+source_url: "https://www.premai.io/"
+featured: false
+category:
+  - "llms"
+  - "developer-tools"
+  - "agent-builders"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/premai.io.ico"
+markdown: "## Overview\r\n\r\nPrem AI is a Swiss-based platform built specifically for enterprises that need to keep AI workloads inside their own infrastructure. The company raised $19.5M and positions itself around data sovereignty with cryptographic verification for every interaction.\r\n\r\n## Key Features\r\n\r\n**Platform Capabilities:**\r\nThe platform covers the full model lifecycle. You upload datasets, fine-tune models, run evaluations, and deploy to production from a single interface.\r\n\r\n**Data Sovereignty & Privacy:**\r\nData exists only in encrypted memory during inference. It is physically inaccessible to everyone, including Prem AI. The platform operates with a strict 'amnesiac' architecture. Your prompts and data exist only in the moment of processing. Prem AI does not train on your IP, does not log queries, and leaves no digital footprints.\r\n\r\n**Positioning:**\r\nPrem is an applied AI research lab dedicated to creating a future where everyone can access sovereign, private, and personalized AI.\r\n\r\n## 2026 Developments\r\n\r\nThe Swiss jurisdiction and zero-data-retention architecture make it particularly attractive for European enterprises or any organization where data sovereignty is non-negotiable.\r\n\r\nDeepSeek R1 proves open source can rival proprietary AI, aligning with PremAI's mission to build sovereign, censorship-resistant systems. From model distillation to agentic workflows, PremAI empowers enterprises to own, fine-tune, and scale AI securely while advancing open innovation.\r\n\r\n## Target Market\r\n\r\nThe platform is positioned as one of several Azure OpenAI alternatives for data-sovereign enterprises in 2026, focusing on end-to-end AI lifecycle management under enterprise control.\r\n\r\n## Pricing\r\n\r\nEnterprise pricing, contact for details.\n"
+updated_at: "2026-12-07 19:52"

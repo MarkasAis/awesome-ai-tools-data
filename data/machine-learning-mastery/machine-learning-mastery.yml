@@ -1,0 +1,12 @@
+name: "Machine Learning Mastery"
+description: "Machine Learning Mastery offers practical guides and courses that help software developers pick up machine learning quickly."
+source_url: "https://machinelearningmastery.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/machinelearningmastery.com.ico"
+markdown: "## Overview\n\nMachine Learning Mastery offers practical guides and courses that help software developers pick up machine learning quickly.\n\n## Links\n\n- Website: <https://machinelearningmastery.com/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

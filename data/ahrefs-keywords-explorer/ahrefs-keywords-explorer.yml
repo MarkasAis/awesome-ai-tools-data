@@ -1,0 +1,12 @@
+name: "Ahrefs Keywords Explorer"
+description: "Keyword research tool for finding keyword opportunities, search volume, and difficulty metrics."
+source_url: "https://ahrefs.com/keywords-explorer"
+featured: false
+category:
+  - "ai-search-visibility"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/ahrefs.com.ico"
+markdown: "## Overview\r\n\r\nAhrefs Keywords Explorer is a keyword research tool within the Ahrefs SEO platform that provides keyword opportunities, search volume data, and difficulty metrics.\r\n\r\n## Features\r\n\r\n- Keyword opportunity exploration\r\n- Search volume and difficulty metrics\r\n- Keyword suggestions\r\n- SERP overview\r\n- Competitor keyword analysis\r\n\r\n## Pricing\r\n\r\nPaid subscription as part of Ahrefs platform. Visit the official website for pricing details.\n"
+updated_at: "2026-12-07 19:52"

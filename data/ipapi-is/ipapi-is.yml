@@ -1,0 +1,13 @@
+name: "ipapi.is"
+description: "A reliable IP Address API from Developers for Developers with the best Hosting Detection capabilities that exist. The free plan offers 1000 lookups without signup."
+source_url: "https://ipapi.is/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/ipapi.is.ico"
+markdown: "## Overview\r\n\r\nipapi.is is a reliable IP Address API with hosting detection capabilities.\r\n\r\n## Features\r\n\r\n- IP address API\r\n- Hosting detection\r\n- Free plan: 1000 lookups without signup\r\n\r\n## Pricing\r\n\r\nFree plan offers 1000 lookups without signup.\n"
+updated_at: "2026-12-07 19:52"

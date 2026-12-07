@@ -1,0 +1,13 @@
+name: "Productly"
+description: "Productly is an AI Shopify store builder that imports Amazon and AliExpress products, and writes product descriptions, email campaigns and ad copy."
+source_url: "https://productly.app/"
+featured: false
+category:
+  - "ecommerce"
+  - "copywriting"
+  - "website-builders"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/productly.app.ico"
+markdown: "## Overview\n\nProductly is an AI Shopify store builder that imports Amazon and AliExpress products, and writes product descriptions, email campaigns and ad copy.\n\n## Links\n\n- Website: <https://productly.app/>\n\nListed under E-commerce, Copywriting, AI Website Builders.\n"
+updated_at: "2026-12-07 19:52"

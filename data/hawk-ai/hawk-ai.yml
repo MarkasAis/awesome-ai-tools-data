@@ -1,0 +1,13 @@
+name: "Hawk AI"
+description: "Hawk AI monitors transactions for anti-money-laundering and fraud, helping financial institutions detect financial crime with less compliance effort."
+source_url: "https://hawk.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "ai-security"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/hawk.ai.ico"
+markdown: "## Overview\n\nHawk AI monitors transactions for anti-money-laundering and fraud, helping financial institutions detect financial crime with less compliance effort.\n\n## Links\n\n- Website: <https://hawk.ai/>\n\nListed under Data Analysis & BI, AI Security.\n"
+updated_at: "2026-12-07 19:52"

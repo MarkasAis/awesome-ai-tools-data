@@ -1,0 +1,13 @@
+name: "Doji"
+description: "Doji lets you build an AI version of yourself, try on genuine luxury products, browse fresh looks and buy what you like."
+source_url: "https://doji.com/"
+featured: false
+category:
+  - "fashion-try-on"
+  - "avatar-generators"
+  - "ecommerce"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/doji.com.ico"
+markdown: "## Overview\n\nDoji lets you build an AI version of yourself, try on genuine luxury products, browse fresh looks and buy what you like.\n\n## Links\n\n- Website: <https://doji.com/>\n\nListed under Fashion & Virtual Try-On, Avatars & Headshots, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

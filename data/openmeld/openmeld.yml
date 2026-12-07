@@ -1,0 +1,15 @@
+name: "OpenMeld"
+description: "OpenMeld is an open collaboration system where teams, cloud agents and coding agents such as Codex, Claude Code and Cursor CLI share context and work in parallel."
+source_url: "https://openmeld.ai/"
+featured: false
+category:
+  - "team-collaboration"
+  - "agent-builders"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "cli"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/openmeld.ai.ico"
+markdown: "## Overview\n\nOpenMeld is an open collaboration system where teams, cloud agents and coding agents such as Codex, Claude Code and Cursor CLI share context and work in parallel.\n\n## Links\n\n- Website: <https://openmeld.ai/>\n\nListed under Team Collaboration, Agent Builders & Frameworks, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

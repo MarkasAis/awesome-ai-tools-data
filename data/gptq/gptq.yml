@@ -1,0 +1,12 @@
+name: "GPTQ"
+description: "Post-training quantization method for 4-bit weight compression that focuses on GPU inference performance. First quantization method to compress LLMs to 4-bit range while maintaining accuracy, minimizing mean squared error to weights."
+source_url: "https://github.com/IST-DASLab/gptq"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nGPTQ (Generative Pre-trained Transformer Quantization) is a pioneering post-training quantization method that compresses large language models to 4-bit precision while maintaining accuracy. It was the first method to successfully compress LLMs to the 4-bit range.\r\n\r\n## Features\r\n\r\n- **4-Bit Quantization**: Compresses model weights to 4-bit precision\r\n- **GPU-Optimized**: Designed specifically for fast GPU inference\r\n- **Accuracy Preservation**: Minimizes mean squared error to maintain model quality\r\n- **Post-Training**: No fine-tuning required, works on pre-trained models\r\n- **Memory Reduction**: 4x reduction in model size compared to FP16\r\n- **Fast Inference**: Optimized for high-throughput GPU serving\r\n\r\n## Performance\r\n\r\nProvides significant speedup for GPU inference while maintaining model quality close to the original precision.\r\n\r\n## Use Cases\r\n\r\n- Deploying large models on consumer GPUs\r\n- Reducing inference costs in production\r\n- Running larger models within memory constraints\r\n- High-throughput GPU serving\r\n\r\n## Comparison\r\n\r\n- **vs AWQ**: GPTQ is faster but AWQ preserves slightly more accuracy\r\n- **vs GGUF**: GPTQ is GPU-focused, GGUF is CPU/hybrid-focused\r\n- **vs FP16**: 4x smaller with minimal quality loss\r\n\r\n## Integration\r\n\r\nSupported by Hugging Face Transformers, vLLM, and other LLM serving frameworks. Models quantized with GPTQ can be easily loaded and deployed.\r\n\r\n## Pricing\r\n\r\nFree and open-source method. Pre-quantized models available on Hugging Face.\n"
+updated_at: "2026-12-07 19:52"

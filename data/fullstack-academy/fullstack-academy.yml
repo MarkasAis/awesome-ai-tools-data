@@ -1,0 +1,11 @@
+name: "Fullstack Academy"
+description: "Fullstack Academy runs live, instructor-led online bootcamps for career changers in programming, cybersecurity, analytics, and AI with machine learning."
+source_url: "https://fullstackacademy.com/"
+featured: false
+category:
+  - "courses-tutorials"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/fullstackacademy.com.ico"
+markdown: "## Overview\n\nFullstack Academy runs live, instructor-led online bootcamps for career changers in programming, cybersecurity, analytics, and AI with machine learning.\n\n## Links\n\n- Website: <https://fullstackacademy.com/>\n\nListed under Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

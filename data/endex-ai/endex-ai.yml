@@ -1,0 +1,14 @@
+name: "Endex AI"
+description: "Endex gives finance and office teams agents that take requests via email or Teams, then build models, memos and presentations inside Excel and similar apps."
+source_url: "https://endex.ai/"
+featured: false
+category:
+  - "spreadsheets"
+  - "data-analysis"
+  - "investing-trading"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/endex.ai.ico"
+markdown: "## Overview\n\nEndex gives finance and office teams agents that take requests via email or Teams, then build models, memos and presentations inside Excel and similar apps.\n\n## Links\n\n- Website: <https://endex.ai/>\n\nListed under Spreadsheets, Data Analysis & BI, Investing & Trading.\n"
+updated_at: "2026-12-07 19:52"

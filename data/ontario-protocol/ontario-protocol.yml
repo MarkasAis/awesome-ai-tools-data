@@ -1,0 +1,11 @@
+name: "Ontario Protocol"
+description: "Trust scans, readiness verification, and pre-payment checks for x402 endpoints; live paid API on Base (USDC) with MCP server and machine-readable manifests."
+source_url: "https://ontarioprotocol.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ontarioprotocol.com.ico"
+markdown: "# Ontario Protocol\r\n\r\n## Overview\r\nTrust scans, readiness verification, and pre-payment checks for x402 endpoints.\r\n\r\n## Features\r\n- Trust scans\r\n- Readiness verification\r\n- Pre-payment checks\r\n- Live paid API on Base (USDC)\r\n- MCP server\r\n- Machine-readable manifests\r\n\r\n## Pricing\r\nNot specified in source.\r\n\r\n## Deployment\r\nHosted service.\r\n\r\n## Integrations\r\n- x402.json manifest: https://ontarioprotocol.com/.well-known/x402.json\r\n- Website: https://ontarioprotocol.com\n"
+updated_at: "2026-12-07 19:52"

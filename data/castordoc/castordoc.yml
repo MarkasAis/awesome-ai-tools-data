@@ -1,0 +1,13 @@
+name: "CastorDoc"
+description: "CastorDoc is a data catalog with AI-driven documentation and governance, helping teams find, understand and trust their data assets."
+source_url: "https://castordoc.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "data-analysis"
+  - "sql-database"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/castordoc.com.ico"
+markdown: "## Overview\n\nCastorDoc is a data catalog with AI-driven documentation and governance, helping teams find, understand and trust their data assets.\n\n## Links\n\n- Website: <https://castordoc.com/>\n\nListed under Knowledge Bases, Data Analysis & BI, SQL & Database Assistants.\n"
+updated_at: "2026-12-07 19:52"

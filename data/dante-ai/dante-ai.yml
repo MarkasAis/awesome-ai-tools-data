@@ -1,0 +1,12 @@
+name: "Dante AI"
+description: "Dante AI builds chatbots trained on your own knowledge base and deploys them across multiple platforms."
+source_url: "https://dante-ai.com/"
+featured: false
+category:
+  - "chatbot-builders"
+  - "customer-support"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/dante-ai.com.ico"
+markdown: "## Overview\n\nDante AI builds chatbots trained on your own knowledge base and deploys them across multiple platforms.\n\n## Links\n\n- Website: <https://dante-ai.com/>\n\nListed under Chatbot Builders, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

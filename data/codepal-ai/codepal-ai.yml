@@ -1,0 +1,13 @@
+name: "CodePal AI"
+description: "CodePal writes, checks, explains and fixes code based on requests in everyday language, supporting more than thirty programming languages."
+source_url: "https://codepal.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "code-review"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/codepal.ai.ico"
+markdown: "## Overview\n\nCodePal writes, checks, explains and fixes code based on requests in everyday language, supporting more than thirty programming languages.\n\n## Links\n\n- Website: <https://codepal.ai/>\n\nListed under Code Assistants, Code Review, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

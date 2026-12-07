@@ -1,0 +1,12 @@
+name: "Shepherd Model Gateway"
+description: "Engine-agnostic model-routing gateway that manages worker lifecycles and balances traffic across self-hosted engines such as vLLM, TensorRT-LLM, and SGLang and cloud providers. Open source under Apache-2.0, implemented in Rust."
+source_url: "https://github.com/smg-project/smg"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nShepherd Model Gateway is an engine-agnostic model-routing gateway that manages worker lifecycles and balances traffic across self-hosted engines such as vLLM, TensorRT-LLM, and SGLang and cloud providers.\r\n\r\n## Features\r\n\r\n- Engine-agnostic model routing\r\n- Manages worker lifecycles\r\n- Balances traffic across self-hosted engines (vLLM, TensorRT-LLM, SGLang) and cloud providers\r\n\r\n## License\r\n\r\nApache-2.0\r\n\r\n## Implementation Language\r\n\r\nRust\r\n\r\n## Repository\r\n\r\nhttps://github.com/smg-project/smg\n"
+updated_at: "2026-12-07 19:52"

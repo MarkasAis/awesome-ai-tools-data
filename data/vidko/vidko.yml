@@ -1,0 +1,13 @@
+name: "Vidko"
+description: "An Arabic storytelling studio that automatically produces narrative videos with a written script, AI images, Modern Standard Arabic narration and background music."
+source_url: "https://vidko.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/vidko.ai.ico"
+markdown: "## Overview\n\nAn Arabic storytelling studio that automatically produces narrative videos with a written script, AI images, Modern Standard Arabic narration and background music.\n\n## Links\n\n- Website: <https://vidko.ai/>\n\nListed under AI Video Generators, Text to Video.\n"
+updated_at: "2026-12-07 19:52"

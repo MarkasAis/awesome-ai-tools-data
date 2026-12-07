@@ -1,0 +1,12 @@
+name: "Astra AI"
+description: "Astra AI is a personal tutor for all school subjects that guides students step by step through study material and exam preparation."
+source_url: "https://astra-ai.co/"
+featured: false
+category:
+  - "learning-assistants"
+  - "homework-help"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/astra-ai.co.ico"
+markdown: "## Overview\n\nAstra AI is a personal tutor for all school subjects that guides students step by step through study material and exam preparation.\n\n## Links\n\n- Website: <https://astra-ai.co/>\n\nListed under Learning Assistants, Homework Help.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "CLI Printing Press"
+description: "Printing Press makes a Go command-line tool, Claude Code and OpenClaw skills and an MCP server with one command, starting from an API spec or a website that has no public API."
+source_url: "https://printingpress.dev/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-infrastructure"
+tags:
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/printingpress.dev.ico"
+markdown: "## Overview\n\nPrinting Press makes a Go command-line tool, Claude Code and OpenClaw skills and an MCP server with one command, starting from an API spec or a website that has no public API.\n\n## Links\n\n- Website: <https://printingpress.dev/>\n\nListed under Developer Tools, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

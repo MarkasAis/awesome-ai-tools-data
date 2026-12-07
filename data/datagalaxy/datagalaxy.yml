@@ -1,0 +1,13 @@
+name: "DataGalaxy"
+description: "DataGalaxy is a platform where companies keep shared context about their data and AI work, enforce trust in it and follow the value those projects deliver."
+source_url: "https://datagalaxy.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "ai-governance"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/datagalaxy.com.ico"
+markdown: "## Overview\n\nDataGalaxy is a platform where companies keep shared context about their data and AI work, enforce trust in it and follow the value those projects deliver.\n\n## Links\n\n- Website: <https://datagalaxy.com/>\n\nListed under Knowledge Bases, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Union AI"
+description: "Union gives teams one resilient runtime for running agents together with the data processing, model training and inference they rely on, all within a perimeter the customer controls."
+source_url: "https://union.ai/"
+featured: false
+category:
+  - "ml-platforms"
+  - "workflow-automation"
+  - "devops-cloud"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/union.ai.ico"
+markdown: "## Overview\n\nUnion gives teams one resilient runtime for running agents together with the data processing, model training and inference they rely on, all within a perimeter the customer controls.\n\n## Links\n\n- Website: <https://union.ai/>\n\nListed under ML Platforms & Training, Workflow Automation, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

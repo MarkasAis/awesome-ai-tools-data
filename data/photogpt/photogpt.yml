@@ -1,0 +1,13 @@
+name: "PhotoGPT"
+description: "PhotoGPT creates pictures and clips using many top models, starting from your own photos or a concept, and can train a model of your likeness to edit, upscale and animate results."
+source_url: "https://photogptai.com/"
+featured: false
+category:
+  - "image-generators"
+  - "avatar-generators"
+  - "video-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/photogptai.com.ico"
+markdown: "## Overview\n\nPhotoGPT creates pictures and clips using many top models, starting from your own photos or a concept, and can train a model of your likeness to edit, upscale and animate results.\n\n## Links\n\n- Website: <https://photogptai.com/>\n\nListed under AI Image Generators, Avatars & Headshots, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

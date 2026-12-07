@@ -1,0 +1,14 @@
+name: "CodeGeeX"
+description: "CodeGeeX is a coding assistant driven by a 13-billion-parameter model trained on over 20 languages: it completes the current or next lines, translates code and writes comments."
+source_url: "https://codegeex.cn/"
+featured: false
+category:
+  - "code-assistants"
+  - "open-source-models"
+tags:
+  - "open-source"
+  - "multilingual"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/codegeex.cn.ico"
+markdown: "## Overview\n\nCodeGeeX is a coding assistant driven by a 13-billion-parameter model trained on over 20 languages: it completes the current or next lines, translates code and writes comments.\n\n## Links\n\n- Website: <https://codegeex.cn/>\n\nListed under Code Assistants, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

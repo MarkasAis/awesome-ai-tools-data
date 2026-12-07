@@ -1,0 +1,15 @@
+name: "Poirot"
+description: "Poirot is a native macOS app for browsing past Claude Code sessions, inspecting their diffs and replaying commands. It is open source and works offline from local transcripts."
+source_url: "https://github.com/a7t-ai/poirot"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPoirot is a native macOS app for browsing past Claude Code sessions, inspecting their diffs and replaying commands. It is open source and works offline from local transcripts.\n\n## Links\n\n- Repository: <https://github.com/a7t-ai/poirot>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "TileDB Vector Search"
+description: "TileDB Vector Search is an open-source vector database for approximate nearest neighbor search over dense and sparse vectors at petabyte scale, with Vamana and IVF-PQ indexes, metadata filtering and object-store scaling."
+source_url: "https://github.com/TileDB-Inc/TileDB-Vector-Search"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nTileDB Vector Search is a vector search solution leveraging the TileDB array storage format for high-performance similarity search.\r\n\r\n## Key Components\r\n\r\n- **apis/python**: Python bindings and APIs for integration.\r\n- **demos**: Example applications and use cases.\r\n- **documentation**: Comprehensive guides and references.\r\n- **src**: Core C++ implementation.\r\n- **.github/workflows**: CI/CD pipelines.\r\n\r\n## License\r\n\r\nMIT License.\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Thyme"
+description: "Thyme helps financial advisors run client meetings, onboard new clients and parse documents with AI, leaving more room for relationships."
+source_url: "https://meetthyme.com/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "document-extraction"
+  - "crm"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/meetthyme.com.ico"
+markdown: "## Overview\n\nThyme helps financial advisors run client meetings, onboard new clients and parse documents with AI, leaving more room for relationships.\n\n## Links\n\n- Website: <https://meetthyme.com/>\n\nListed under Meeting Assistants, Document Extraction, CRM.\n"
+updated_at: "2026-12-07 19:52"

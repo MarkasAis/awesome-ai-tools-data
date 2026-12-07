@@ -1,0 +1,15 @@
+name: "Wix.com"
+description: "Wix is a site builder with drag-and-drop design and AI-assisted creation, plus hosting, domains, marketing and online store tools. Free to try."
+source_url: "https://wix.com/"
+featured: false
+category:
+  - "website-builders"
+  - "no-code-low-code"
+  - "ecommerce"
+tags:
+  - "no-code"
+  - "free-trial"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/wix.com.ico"
+markdown: "## Overview\n\nWix is a site builder with drag-and-drop design and AI-assisted creation, plus hosting, domains, marketing and online store tools. Free to try.\n\n## Links\n\n- Website: <https://wix.com/>\n\nListed under AI Website Builders, No-Code & Low-Code, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

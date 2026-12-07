@@ -1,0 +1,13 @@
+name: "Symphony"
+description: "Symphony, an open-source OpenAI project, converts project tasks into separate self-running coding jobs, so teams spend their time managing the work and leave the agents to run on their own."
+source_url: "https://github.com/openai/symphony"
+featured: false
+category:
+  - "autonomous-agents"
+  - "project-management"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSymphony, an open-source OpenAI project, converts project tasks into separate self-running coding jobs, so teams spend their time managing the work and leave the agents to run on their own.\n\n## Links\n\n- Repository: <https://github.com/openai/symphony>\n\nLicense: Apache-2.0.\n\nListed under Autonomous Agents, Project Management.\n"
+updated_at: "2026-12-07 19:52"

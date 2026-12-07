@@ -1,0 +1,11 @@
+name: "imvectordb"
+description: "Super simple and easy-to-use in-memory vector database for Node.js. Perfect for quickly building prototypes or small-scale applications with a compressed file size of just 3KB."
+source_url: "https://github.com/golbin/imvectordb"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nimvectordb is a super simple in-memory vector DB for Node.js. With a compressed (ZIP) file size of just 3KB, it's perfect for quickly building prototypes or small-scale applications.\r\n\r\n## Features\r\n\r\n- Ultra-lightweight at just 3KB compressed\r\n- Automatic embedding using OpenAI's text-embedding-ada-002 model\r\n- Simple, intuitive API\r\n- Perfect for prototypes and small-scale applications\r\n- In-memory storage for fast access\r\n\r\n## Installation & Setup\r\n\r\nThe library automatically uses OpenAI's \"text-embedding-ada-002\" model for embedding, so you'll need to set the OPENAI_API_KEY environment variable.\r\n\r\n## Use Cases\r\n\r\n- Rapid prototyping of vector search features\r\n- Small-scale applications with minimal dependencies\r\n- Learning and experimentation with vector databases\r\n- Lightweight embedding and similarity search\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

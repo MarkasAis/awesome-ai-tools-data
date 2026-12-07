@@ -1,0 +1,13 @@
+name: "Accountable"
+description: "Accountable is a German finance app for freelancers and the self-employed that handles bookkeeping, invoicing, banking and tax filings in a few clicks."
+source_url: "https://accountable.de/"
+featured: false
+category:
+  - "tax"
+  - "accounting"
+tags:
+  - "multilingual"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/accountable.de.ico"
+markdown: "## Overview\n\nAccountable is a German finance app for freelancers and the self-employed that handles bookkeeping, invoicing, banking and tax filings in a few clicks.\n\n## Links\n\n- Website: <https://accountable.de/>\n\nListed under Tax, Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "ruvector-sona"
+description: "Rust crate for Self-Optimizing Neural Architecture (SONA) with LoRA adaptation, EWC++ plasticity, and ReasoningBank learning. Enables continuous improvement in LLM routers and agents without forgetting."
+source_url: "https://crates.io/crates/ruvector-sona"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nSelf-learning neural architecture for adaptive AI systems.\r\n\r\n## Features\r\n\r\n- Two-tier LoRA + EWC++\r\n- Runtime-adaptive learning\r\n- Prevents catastrophic forgetting\r\n- Hierarchical pattern learning\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

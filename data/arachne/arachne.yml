@@ -1,0 +1,13 @@
+name: "Arachne"
+description: "Arachne turns a plain-language goal into an agent graph, runs independent steps in parallel, scores the output and is able to fix runs that failed."
+source_url: "https://github.com/Strategic-Automation/arachne"
+featured: false
+category:
+  - "autonomous-agents"
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nArachne turns a plain-language goal into an agent graph, runs independent steps in parallel, scores the output and is able to fix runs that failed.\n\n## Links\n\n- Repository: <https://github.com/Strategic-Automation/arachne>\n\nLicense: MIT.\n\nListed under Autonomous Agents, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,16 @@
+name: "Stack AI"
+description: "Stack AI is a no-code platform for creating AI agents and LLM-powered workflows. It connects to data sources and enables deployment of assistants via API or embed. It offers a free tier and paid plans."
+source_url: "https://stackai.com/"
+featured: false
+category:
+  - "no-code-low-code"
+  - "agent-builders"
+  - "customer-support"
+tags:
+  - "no-code"
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/stackai.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://stackai.com/>\n"
+updated_at: "2026-12-07 19:52"

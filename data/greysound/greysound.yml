@@ -1,0 +1,12 @@
+name: "Greysound"
+description: "Greysound is a browser-based music studio where producers write tracks with virtual instruments and an AI co-producer, with projects synced to the cloud."
+source_url: "https://greysound.ai/"
+featured: false
+category:
+  - "music-generators"
+  - "audio-editing"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/greysound.ai.ico"
+markdown: "## Overview\n\nGreysound is a browser-based music studio where producers write tracks with virtual instruments and an AI co-producer, with projects synced to the cloud.\n\n## Links\n\n- Website: <https://greysound.ai/>\n\nListed under Music Generators, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

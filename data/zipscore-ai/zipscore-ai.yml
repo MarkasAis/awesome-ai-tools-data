@@ -1,0 +1,12 @@
+name: "Zipscore.ai"
+description: "Zipscore.ai is a location intelligence tool giving quick demographic and market data for about 75,000 places in the US and Germany."
+source_url: "https://zipscore.ai/"
+featured: false
+category:
+  - "data-analysis"
+  - "lead-generation"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/zipscore.ai.ico"
+markdown: "## Overview\n\nZipscore.ai is a location intelligence tool giving quick demographic and market data for about 75,000 places in the US and Germany.\n\n## Links\n\n- Website: <https://zipscore.ai/>\n\nListed under Data Analysis & BI, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

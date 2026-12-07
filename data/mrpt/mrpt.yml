@@ -1,0 +1,12 @@
+name: "MRPT"
+description: "MRPT (Multi-Resolution Proximity Trees) is an open-source library for fast approximate nearest neighbor search in high-dimensional vector spaces, applicable to vector database backends."
+source_url: "https://github.com/vioshyvo/mrpt"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# MRPT\r\n\r\nMRPT (Multi-Resolution Proximity Trees) is an open-source library for fast approximate nearest neighbor (ANN) search in high-dimensional vector spaces. It is written in C++11 and provides Python bindings. MRPT is designed to be lightweight, easy to use, and efficient, making it suitable for vector database backends and other applications requiring ANN search.\r\n\r\n- **Source:** [GitHub Repository](https://github.com/vioshyvo/mrpt)\r\n- **Category:** Open-source\r\n- **Tags:** open-source, ann, high-dimensional, vector-search\r\n\r\n## Features\r\n- **Approximate Nearest Neighbor Search:** Efficient ANN search in high-dimensional spaces.\r\n- **C++11 Implementation:** Core library written in modern C++ (header-only).\r\n- **Python Bindings:** Easy integration with Python via pip package (`pip install mrpt`).\r\n- **Random Projection Trees:** Uses a collection of random projection trees to index data for fast querying.\r\n- **Automatic Hyperparameter Tuning:** Integrated autotuning algorithm; only the target recall level and number of neighbors need to be specified. No manual hyperparameter tuning required.\r\n- **Euclidean Distance Metric:** Currently supports Euclidean distance for similarity measurement.\r\n- **Minimal Dependencies:** Only dependency is Eigen (linear algebra library), bundled with the library.\r\n- **No Compilation Required (Header-only):** For C++, just include the header file.\r\n- **Examples Provided:** Minimal usage examples for both Python and C++.\r\n- **Open Source:** MIT license.\r\n\r\n## Usage\r\n- **Python:** Install via `pip install mrpt`.\r\n- **C++:** Include the `cpp/Mrpt.h` header and link with Eigen.\r\n\r\n## Documentation\r\n- [C++ API documentation](http://vioshyvo.github.io/mrpt/html/index.html)\r\n- [Algorithm description and complexity analysis](https://www.cs.helsinki.fi/u/ttonteri/pub/bigdata2016.pdf)\r\n- [Automatic hyperparameter tuning article](https://arxiv.org/abs/1812.07484)\r\n\r\n## Pricing\r\n- **Free and open-source** (MIT License)\n"
+updated_at: "2026-12-07 19:52"

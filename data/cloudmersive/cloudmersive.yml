@@ -1,0 +1,13 @@
+name: "Cloudmersive"
+description: "Utility API platform with full access to expansive API Library including Document Conversion, Virus Scanning, and more with 600 calls/month, North America AZ only, 2.5MB maximum file size."
+source_url: "https://www.cloudmersive.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/cloudmersive.com.ico"
+markdown: "## Overview\r\n\r\nCloudmersive is a utility API platform.\r\n\r\n## Features\r\n\r\n- Document Conversion API\r\n- Virus Scanning API\r\n- Expansive API Library\r\n- Free tier: 600 calls/month\r\n- North America AZ only\r\n- 2.5MB maximum file size\r\n\r\n## Pricing\r\n\r\nFree tier: 600 calls/month.\n"
+updated_at: "2026-12-07 19:52"

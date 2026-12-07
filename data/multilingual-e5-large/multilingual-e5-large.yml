@@ -1,0 +1,11 @@
+name: "multilingual-e5-large"
+description: "Microsoft's state-of-the-art multilingual text embedding model supporting 100 languages with 1024-dimensional embeddings, trained on 1 billion multilingual text pairs for reliable cross-lingual retrieval."
+source_url: "https://huggingface.co/intfloat/multilingual-e5-large"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nThe multilingual-e5-large model is a sophisticated embedding model developed at Microsoft, supporting 100 languages from xlm-roberta. It's designed for reliable text representation across diverse languages and tasks.\r\n\r\n## Model Specifications\r\n\r\n- **Architecture**: 24 layers based on XLM-RoBERTa-large\r\n- **Embedding Size**: 1024 dimensions\r\n- **560M Parameters**: Optimal balance of performance and efficiency\r\n- **Multilingual Support**: 100 languages\r\n\r\n## Training Methodology\r\n\r\nThe training procedure adheres to the English E5 model recipe:\r\n1. Contrastive pre-training on 1 billion multilingual text pairs\r\n2. Fine-tuning on a combination of labeled datasets\r\n\r\n## Performance\r\n\r\n- Achieves 51.4 on BEIR benchmark\r\n- Strong cross-lingual retrieval capabilities\r\n- Reliable performance across various text representation tasks\r\n\r\n## Model Family\r\n\r\nThe E5 family includes:\r\n- **multilingual-e5-small**: 12 layers, 384 dimensions\r\n- **multilingual-e5-base**: 12 layers, 768 dimensions\r\n- **multilingual-e5-large**: 24 layers, 1024 dimensions (this model)\r\n- **multilingual-e5-large-instruct**: Instruction-tuned version with 52.5 BEIR score\r\n\r\n## Use Cases\r\n\r\n- Information retrieval\r\n- Semantic textual similarity\r\n- Text reranking\r\n- Cross-lingual search\r\n- Document classification\r\n- Clustering\r\n\r\n## Resources\r\n\r\n- Hugging Face: intfloat/multilingual-e5-large\r\n- GitHub: microsoft/unilm/e5\r\n- Technical Report: arXiv:2402.05672\r\n\r\n## Pricing\r\n\r\nFree and open-source model available on Hugging Face.\n"
+updated_at: "2026-12-07 19:52"

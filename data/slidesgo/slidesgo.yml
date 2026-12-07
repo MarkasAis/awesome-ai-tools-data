@@ -1,0 +1,13 @@
+name: "Slidesgo"
+description: "Slidesgo offers free themes for Google Slides and templates for PowerPoint, used to build presentations."
+source_url: "https://slidesgo.com/"
+featured: false
+category:
+  - "presentations"
+  - "graphic-design"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/slidesgo.com.ico"
+markdown: "## Overview\n\nSlidesgo offers free themes for Google Slides and templates for PowerPoint, used to build presentations.\n\n## Links\n\n- Website: <https://slidesgo.com/>\n\nListed under Presentation Makers, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

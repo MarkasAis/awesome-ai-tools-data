@@ -1,0 +1,13 @@
+name: "Tosea.ai"
+description: "Tosea.ai converts PDFs and reports or papers into slide decks, keeping charts, formulas and data true to the original source."
+source_url: "https://tosea.ai/"
+featured: false
+category:
+  - "presentations"
+  - "pdf-tools"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/tosea.ai.ico"
+markdown: "## Overview\n\nTosea.ai converts PDFs and reports or papers into slide decks, keeping charts, formulas and data true to the original source.\n\n## Links\n\n- Website: <https://tosea.ai/>\n\nListed under Presentation Makers, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

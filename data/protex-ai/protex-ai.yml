@@ -1,0 +1,12 @@
+name: "Protex AI"
+description: "Protex AI analyzes site video in real time to expose workplace safety risks and help industrial teams act on them early."
+source_url: "https://protex.ai/"
+featured: false
+category:
+  - "image-recognition"
+tags:
+  - "enterprise"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/protex.ai.ico"
+markdown: "## Overview\n\nProtex AI analyzes site video in real time to expose workplace safety risks and help industrial teams act on them early.\n\n## Links\n\n- Website: <https://protex.ai/>\n\nListed under Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

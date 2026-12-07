@@ -1,0 +1,13 @@
+name: "Pet Booth"
+description: "Send 10 to 20 photos of your dog or cat to Pet Booth and get back 100 AI-generated pictures in the themes you select."
+source_url: "https://petbooth.app/"
+featured: false
+category:
+  - "pets"
+  - "image-generators"
+  - "art-generators"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/petbooth.app.ico"
+markdown: "## Overview\n\nSend 10 to 20 photos of your dog or cat to Pet Booth and get back 100 AI-generated pictures in the themes you select.\n\n## Links\n\n- Website: <https://petbooth.app/>\n\nListed under Pets, AI Image Generators, AI Art Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "UI Verify"
+description: "UI Verify offers visual regression testing across Storybook, Playwright, Vitest and Bun, in which coding agents use a CLI plus an MCP server to see the effect of a UI change, and CI re-checks each PR."
+source_url: "https://uiverify.ai/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "cli"
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/uiverify.ai.ico"
+markdown: "## Overview\n\nUI Verify offers visual regression testing across Storybook, Playwright, Vitest and Bun, in which coding agents use a CLI plus an MCP server to see the effect of a UI change, and CI re-checks each PR.\n\n## Links\n\n- Website: <https://uiverify.ai/>\n\nListed under Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

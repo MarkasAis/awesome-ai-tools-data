@@ -1,0 +1,14 @@
+name: "Spark Mail"
+description: "Spark brings iCloud, Outlook and Gmail mailboxes into one smart inbox with a calendar and meeting notes, on desktop and mobile devices."
+source_url: "https://sparkmailapp.com/"
+featured: false
+category:
+  - "email-assistants"
+  - "productivity-tools"
+tags:
+  - "desktop-app"
+  - "mobile-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/sparkmailapp.com.ico"
+markdown: "## Overview\n\nSpark brings iCloud, Outlook and Gmail mailboxes into one smart inbox with a calendar and meeting notes, on desktop and mobile devices.\n\n## Links\n\n- Website: <https://sparkmailapp.com/>\n\nListed under Email Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

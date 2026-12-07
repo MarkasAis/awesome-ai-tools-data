@@ -1,0 +1,13 @@
+name: "QueryPie"
+description: "QueryPie is an enterprise platform that links data and systems to AI agents while enforcing access control, security and governance over every connection."
+source_url: "https://querypie.com/"
+featured: false
+category:
+  - "ai-governance"
+  - "agent-infrastructure"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/querypie.com.ico"
+markdown: "## Overview\n\nQueryPie is an enterprise platform that links data and systems to AI agents while enforcing access control, security and governance over every connection.\n\n## Links\n\n- Website: <https://querypie.com/>\n\nListed under AI Governance & Safety, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

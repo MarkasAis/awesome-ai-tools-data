@@ -1,0 +1,15 @@
+name: "Permit.io"
+description: "A hosted service for fine-grained access control in applications, APIs and AI agents, covering RBAC, ABAC and ReBAC through policy-as-code, a visual editor and on-site decision points."
+source_url: "https://permit.io/"
+featured: false
+category:
+  - "developer-tools"
+  - "ai-security"
+tags:
+  - "api"
+  - "no-code"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/permit.io.ico"
+markdown: "## Overview\n\nA hosted service for fine-grained access control in applications, APIs and AI agents, covering RBAC, ABAC and ReBAC through policy-as-code, a visual editor and on-site decision points.\n\n## Links\n\n- Website: <https://permit.io/>\n\nListed under Developer Tools, AI Security.\n"
+updated_at: "2026-12-07 19:52"

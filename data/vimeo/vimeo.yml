@@ -1,0 +1,13 @@
+name: "Vimeo"
+description: "Vimeo is a video platform where businesses, teams and creators make, host, organize and share their videos."
+source_url: "https://vimeo.com/"
+featured: false
+category:
+  - "video-editors"
+  - "screen-recording"
+  - "team-collaboration"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/vimeo.com.ico"
+markdown: "## Overview\n\nVimeo is a video platform where businesses, teams and creators make, host, organize and share their videos.\n\n## Links\n\n- Website: <https://vimeo.com/>\n\nListed under AI Video Editors, Screen & Video Recording, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

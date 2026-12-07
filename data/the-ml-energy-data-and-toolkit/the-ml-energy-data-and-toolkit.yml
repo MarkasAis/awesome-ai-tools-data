@@ -1,0 +1,11 @@
+name: "The ML.ENERGY Data & Toolkit"
+description: "A web platform and toolkit for measuring AI model energy consumption, providing data and leaderboards for energy-efficient AI."
+source_url: "https://ml.energy/data"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ml.energy.ico"
+markdown: "## Overview\r\n\r\nThe ML.ENERGY Data & Toolkit is a web platform for measuring AI model energy consumption.\r\n\r\n## Features\r\n\r\n- Energy consumption measurement\r\n- AI model data\r\n- Energy leaderboard\r\n- Toolkit for efficiency\r\n\r\n## Pricing\r\n\r\nPricing information not available.\n"
+updated_at: "2026-12-07 19:52"

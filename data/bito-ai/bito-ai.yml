@@ -1,0 +1,13 @@
+name: "Bito AI"
+description: "Bito understands your codebase and routes each coding agent request to a suitable model, which it says halves agent costs. It works with Claude Code, Cursor and Codex."
+source_url: "https://bito.ai/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+  - "llm-gateways"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/bito.ai.ico"
+markdown: "## Overview\n\nBito understands your codebase and routes each coding agent request to a suitable model, which it says halves agent costs. It works with Claude Code, Cursor and Codex.\n\n## Links\n\n- Website: <https://bito.ai/>\n\nListed under Developer Tools, Code Assistants, LLM Gateways & Routers.\n"
+updated_at: "2026-12-07 19:52"

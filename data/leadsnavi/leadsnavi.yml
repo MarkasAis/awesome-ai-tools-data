@@ -1,0 +1,13 @@
+name: "LeadsNavi"
+description: "LeadsNavi is a marketing platform built around personalized messages, aiming to send each audience the right content at the right moment."
+source_url: "https://leadsnavi.com/"
+featured: false
+category:
+  - "marketing-content"
+  - "lead-generation"
+  - "sales-assistants"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/leadsnavi.com.ico"
+markdown: "## Overview\n\nLeadsNavi is a marketing platform built around personalized messages, aiming to send each audience the right content at the right moment.\n\n## Links\n\n- Website: <https://leadsnavi.com/>\n\nListed under Marketing Content & Plans, Lead Generation, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

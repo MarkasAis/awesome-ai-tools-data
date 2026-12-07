@@ -1,0 +1,14 @@
+name: "Google Workspace"
+description: "Google Workspace is a suite of business apps such as Gmail and Drive for email, files and shared documents, with built-in AI assistance."
+source_url: "https://workspace.google.com/"
+featured: false
+category:
+  - "team-collaboration"
+  - "document-assistants"
+  - "email-assistants"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/workspace.google.com.ico"
+markdown: "## Overview\n\nGoogle Workspace is a suite of business apps such as Gmail and Drive for email, files and shared documents, with built-in AI assistance.\n\n## Links\n\n- Website: <https://workspace.google.com/>\n\nListed under Team Collaboration, Document Assistants, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

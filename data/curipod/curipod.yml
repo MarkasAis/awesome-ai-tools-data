@@ -1,0 +1,12 @@
+name: "Curipod"
+description: "Curipod supports teacher-led lessons tied to a district's curriculum, where students read, write and talk things through as a class rather than alone."
+source_url: "https://curipod.com/"
+featured: false
+category:
+  - "learning-assistants"
+  - "presentations"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/curipod.com.ico"
+markdown: "## Overview\n\nCuripod supports teacher-led lessons tied to a district's curriculum, where students read, write and talk things through as a class rather than alone.\n\n## Links\n\n- Website: <https://curipod.com/>\n\nListed under Learning Assistants, Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

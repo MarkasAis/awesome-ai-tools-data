@@ -1,0 +1,13 @@
+name: "AskClaude"
+description: "Pay-per-query Claude AI API with 9 endpoints: Haiku ($0.01),"
+source_url: "https://askclaude.shop/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/askclaude.shop.ico"
+markdown: "## Overview\r\n\r\nAskClaude is a pay-per-query Claude AI API that provides access to multiple Claude models and specialized tools via x402 micropayments on Base. It supports streaming and includes an MCP server for agent integration.\r\n\r\n## Features\r\n\r\n- Pay-per-query Claude AI API\r\n- 9 endpoints: Haiku ($0.01), Sonnet ($0.03), Opus ($0.10)\r\n- Specialized tools: summarization, code review, translation, sentiment analysis, crypto analysis\r\n- Streaming support\r\n- USDC on Base\r\n- MCP Server available on npm\r\n- Open source on GitHub\r\n\r\n## Pricing\r\n\r\n- Haiku: $0.01 USDC per query\r\n- Sonnet: $0.03 USDC per query\r\n- Opus: $0.10 USDC per query\r\n\r\n## License\r\n\r\nOpen source (see GitHub)\r\n\r\n## Deployment\r\n\r\nCloud-hosted at askclaude.shop\r\n\r\n## Integrations\r\n\r\n- x402 payment protocol\r\n- Base mainnet USDC\r\n- MCP server via askclaude-mcp npm package\r\n- GitHub repository: github.com/pvega23/askclaude-mcp\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "AudioStack"
+description: "AudioStack automates making audio for media companies and advertisers, starting from raw material or a written brief and ending with broadcast-ready sound that can be embedded at any size."
+source_url: "https://audiostack.ai/"
+featured: false
+category:
+  - "text-to-speech"
+  - "advertising"
+  - "audio-editing"
+tags:
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/audiostack.ai.ico"
+markdown: "## Overview\n\nAudioStack automates making audio for media companies and advertisers, starting from raw material or a written brief and ending with broadcast-ready sound that can be embedded at any size.\n\n## Links\n\n- Website: <https://audiostack.ai/>\n\nListed under Text to Speech, Advertising, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Folo"
+description: "Folo is an RSS reader with AI that gathers feeds into one calm timeline and offers summaries and translation for focused reading."
+source_url: "https://folo.is/"
+featured: false
+category:
+  - "summarizers"
+  - "knowledge-management"
+  - "translation"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/folo.is.ico"
+markdown: "## Overview\n\nFolo is an RSS reader with AI that gathers feeds into one calm timeline and offers summaries and translation for focused reading.\n\n## Links\n\n- Website: <https://folo.is/>\n\nListed under Summarizers, Knowledge Bases, Translation.\n"
+updated_at: "2026-12-07 19:52"

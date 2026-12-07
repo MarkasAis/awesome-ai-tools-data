@@ -1,0 +1,11 @@
+name: "voyage-4"
+description: "Latest Voyage AI embedding model family featuring shared embedding space with MoE architecture, supporting flexible output dimensions and advanced quantization options for cost optimization."
+source_url: "https://blog.voyageai.com/2026/01/15/voyage-4"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/blog.voyageai.com.ico"
+markdown: "## Overview\r\n\r\nThe Voyage 4 model family represents the latest generation of embedding models from Voyage AI, featuring a shared embedding space with Mixture-of-Experts (MoE) architecture released in January 2026.\r\n\r\n## Models\r\n\r\n- **voyage-4-large**: Highest accuracy for demanding applications\r\n- **voyage-4**: Balanced performance and efficiency\r\n- **voyage-4-lite**: Optimized for speed and cost\r\n\r\n## Features\r\n\r\n- Shared embedding space across all model sizes\r\n- MoE architecture for improved efficiency\r\n- Flexible output dimensions: 2048, 1024, 512, and 256\r\n- Multiple quantization options:\r\n  - 32-bit floating point\r\n  - Signed and unsigned 8-bit integer\r\n  - Binary precision\r\n- Matryoshka learning support\r\n- Minimal quality loss with quantization\r\n\r\n## Performance\r\n\r\n- State-of-the-art accuracy across benchmarks\r\n- Optimized for production deployments\r\n- Significant cost savings through quantization\r\n\r\n## Pricing\r\n\r\nTiered pricing based on model size and usage volume\n"
+updated_at: "2026-12-07 19:52"

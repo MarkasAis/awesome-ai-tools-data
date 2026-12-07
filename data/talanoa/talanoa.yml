@@ -1,0 +1,14 @@
+name: "Talanoa"
+description: "Talanoa is an email client that shows threads as conversations, with a people-centered inbox, tasks, calendar and AI. It runs on iPhone, Android, Linux, Windows and macOS."
+source_url: "https://talanoa.email/"
+featured: false
+category:
+  - "email-assistants"
+  - "productivity-tools"
+tags:
+  - "desktop-app"
+  - "mobile-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/talanoa.email.ico"
+markdown: "## Overview\n\nTalanoa is an email client that shows threads as conversations, with a people-centered inbox, tasks, calendar and AI. It runs on iPhone, Android, Linux, Windows and macOS.\n\n## Links\n\n- Website: <https://talanoa.email/>\n\nListed under Email Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Atty"
+description: "Atty designs, deploys and runs AI agents that answer calls, texts and chats at any hour, qualifying leads, booking appointments and following up."
+source_url: "https://atty.ai/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+  - "calendar-scheduling"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/atty.ai.ico"
+markdown: "## Overview\n\nAtty designs, deploys and runs AI agents that answer calls, texts and chats at any hour, qualifying leads, booking appointments and following up.\n\n## Links\n\n- Website: <https://atty.ai/>\n\nListed under Voice Assistants & Voice Agents, Customer Support, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

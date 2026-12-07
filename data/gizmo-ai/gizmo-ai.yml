@@ -1,0 +1,12 @@
+name: "Gizmo AI"
+description: "Gizmo converts the material you are studying into AI-made flashcards and lets you drill them like a game, using active recall and spaced repetition."
+source_url: "https://gizmo.ai/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/gizmo.ai.ico"
+markdown: "## Overview\n\nGizmo converts the material you are studying into AI-made flashcards and lets you drill them like a game, using active recall and spaced repetition.\n\n## Links\n\n- Website: <https://gizmo.ai/>\n\nListed under Quizzes & Flashcards, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

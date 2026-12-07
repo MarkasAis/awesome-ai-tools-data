@@ -1,0 +1,12 @@
+name: "PicoPayd"
+description: "Pay-per-call API marketplace for AI agents. Utility APIs include email/phone/IBAN validation, DNS, WHOIS, image conversion, QR, HTML-to-PDF priced at $0.001-$0.01 per call. Deployed on Cloudflare Workers with Base mainnet USDC."
+source_url: "https://picopayd.codefission.co.uk/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/picopayd.codefission.co.uk.ico"
+markdown: "## Overview\r\n\r\nPicoPayd is a pay-per-call API marketplace for AI agents, offering utility APIs priced from $0.001 to $0.01 per call. It runs on Cloudflare Workers and settles payments via USDC on Base mainnet.\r\n\r\n## Features\r\n\r\n- Pay-per-call API marketplace for AI agents\r\n- Utility APIs: email/phone/IBAN validation, DNS, WHOIS, image conversion, QR, HTML-to-PDF\r\n- Pricing: $0.001-$0.01 per call\r\n- Deployed on Cloudflare Workers\r\n- Base mainnet USDC settlement\r\n\r\n## Pricing\r\n\r\n- $0.001-$0.01 USDC per call depending on API\r\n\r\n## Deployment\r\n\r\nCloudflare Workers\r\n\r\n## Integrations\r\n\r\n- x402 payment protocol\r\n- Base mainnet USDC\n"
+updated_at: "2026-12-07 19:52"

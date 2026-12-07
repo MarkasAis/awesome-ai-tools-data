@@ -1,0 +1,13 @@
+name: "TradingCalendars"
+description: "Offers a free plan for Market Holidays API (10 API calls a day, no card). FX, bank, payment-system, and exchange calendars for fintech and market infrastructure, plus live open, half-day, or closed status for every exchange, through one API."
+source_url: "https://tradingcalendars.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/tradingcalendars.com.ico"
+markdown: "## Overview\r\n\r\nTradingCalendars offers Market Holidays API for fintech and market infrastructure.\r\n\r\n## Features\r\n\r\n- Market Holidays API\r\n- FX, bank, payment-system, and exchange calendars\r\n- Live open, half-day, or closed status for every exchange\r\n- Free plan: 10 API calls a day\r\n- No card required\r\n\r\n## Pricing\r\n\r\nFree plan: 10 API calls a day, no card.\n"
+updated_at: "2026-12-07 19:52"

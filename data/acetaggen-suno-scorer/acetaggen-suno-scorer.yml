@@ -1,0 +1,14 @@
+name: "AceTagGen Suno Scorer"
+description: "Paste a Suno music prompt and get a score out of 100 with feedback on length, tag clashes, specificity and density. A free REST API is offered too."
+source_url: "https://acetaggen.com/tools/prompt-scorer"
+featured: false
+category:
+  - "prompt-tools"
+  - "music-generators"
+tags:
+  - "api"
+  - "free-plan"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/acetaggen.com.ico"
+markdown: "## Overview\n\nPaste a Suno music prompt and get a score out of 100 with feedback on length, tag clashes, specificity and density. A free REST API is offered too.\n\n## Links\n\n- Website: <https://acetaggen.com/tools/prompt-scorer>\n\nListed under Prompt Tools, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

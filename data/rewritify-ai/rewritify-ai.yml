@@ -1,0 +1,13 @@
+name: "Rewritify AI"
+description: "Rewritify rewrites AI-generated text into more human-sounding writing meant to pass AI detectors. New sign-ups receive 80 words to try it."
+source_url: "https://rewritify.ai/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "rewriting-paraphrasing"
+tags:
+  - "free-trial"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/rewritify.ai.ico"
+markdown: "## Overview\n\nRewritify rewrites AI-generated text into more human-sounding writing meant to pass AI detectors. New sign-ups receive 80 words to try it.\n\n## Links\n\n- Website: <https://rewritify.ai/>\n\nListed under AI Humanizers, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

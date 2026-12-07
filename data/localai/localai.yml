@@ -1,0 +1,16 @@
+name: "LocalAI"
+description: "A native desktop app for trying AI models on your own computer with no setup and no GPU. The related open-source stack also runs text, picture and audio models locally."
+source_url: "https://localai.app/"
+featured: false
+category:
+  - "local-ai"
+  - "developer-tools"
+tags:
+  - "local"
+  - "desktop-app"
+  - "open-source"
+  - "privacy-focused"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/localai.app.ico"
+markdown: "## Overview\n\nA native desktop app for trying AI models on your own computer with no setup and no GPU. The related open-source stack also runs text, picture and audio models locally.\n\n## Links\n\n- Website: <https://localai.app/>\n\nListed under Local AI, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

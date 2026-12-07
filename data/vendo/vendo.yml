@@ -1,0 +1,12 @@
+name: "Vendo"
+description: "Vendo puts an agent inside a software product so each customer can automate tasks, create personal views and link tools, all under the vendor's own brand and limits."
+source_url: "https://vendo.run/"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/vendo.run.ico"
+markdown: "## Overview\n\nVendo puts an agent inside a software product so each customer can automate tasks, create personal views and link tools, all under the vendor's own brand and limits.\n\n## Links\n\n- Website: <https://vendo.run/>\n\nListed under Agent Builders & Frameworks, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

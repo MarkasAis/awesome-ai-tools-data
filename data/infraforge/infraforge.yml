@@ -1,0 +1,12 @@
+name: "Infraforge"
+description: "Infraforge sets up private infrastructure for cold email sending, with dedicated IP addresses, masked domains, pre-warmed mailboxes and white-label options."
+source_url: "https://infraforge.ai/"
+featured: false
+category:
+  - "email-assistants"
+  - "lead-generation"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/infraforge.ai.ico"
+markdown: "## Overview\n\nInfraforge sets up private infrastructure for cold email sending, with dedicated IP addresses, masked domains, pre-warmed mailboxes and white-label options.\n\n## Links\n\n- Website: <https://infraforge.ai/>\n\nListed under Email Assistants, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Sedum"
+description: "Sedum is a CLI, with open code, that runs end-to-end browser tests written in plain English through Playwright, and it produces failure reports in Markdown for coding agents to work from."
+source_url: "https://github.com/sedum-dev/sedum"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSedum is a CLI, with open code, that runs end-to-end browser tests written in plain English through Playwright, and it produces failure reports in Markdown for coding agents to work from.\n\n## Links\n\n- Repository: <https://github.com/sedum-dev/sedum>\n\nLicense: MIT.\n\nListed under Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

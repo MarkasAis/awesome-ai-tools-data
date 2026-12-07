@@ -1,0 +1,12 @@
+name: "Magenta"
+description: "Magenta is a research project studying how machine learning can help people make music and visual art, with open work on generative tools."
+source_url: "https://magenta.tensorflow.org/"
+featured: false
+category:
+  - "music-generators"
+  - "art-generators"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/magenta.tensorflow.org.ico"
+markdown: "## Overview\n\nMagenta is a research project studying how machine learning can help people make music and visual art, with open work on generative tools.\n\n## Links\n\n- Website: <https://magenta.tensorflow.org/>\n\nListed under Music Generators, AI Art Generators.\n"
+updated_at: "2026-12-07 19:52"

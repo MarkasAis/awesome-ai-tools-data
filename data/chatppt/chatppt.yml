@@ -1,0 +1,12 @@
+name: "ChatPPT"
+description: "ChatPPT lets global teams chat their way to branded PowerPoint files, producing a full deck from a prompt or an uploaded document in seconds."
+source_url: "https://chat-ppt.com/"
+featured: false
+category:
+  - "presentations"
+  - "content-generators"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/chat-ppt.com.ico"
+markdown: "## Overview\n\nChatPPT lets global teams chat their way to branded PowerPoint files, producing a full deck from a prompt or an uploaded document in seconds.\n\n## Links\n\n- Website: <https://chat-ppt.com/>\n\nListed under Presentation Makers, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

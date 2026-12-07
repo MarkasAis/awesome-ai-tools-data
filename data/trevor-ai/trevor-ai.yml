@@ -1,0 +1,12 @@
+name: "Trevor AI"
+description: "A daily planner that schedules your tasks into your calendar with AI time blocking, to give each day a plan."
+source_url: "https://trevorai.com/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/trevorai.com.ico"
+markdown: "## Overview\n\nA daily planner that schedules your tasks into your calendar with AI time blocking, to give each day a plan.\n\n## Links\n\n- Website: <https://trevorai.com/>\n\nListed under Calendar & Scheduling, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

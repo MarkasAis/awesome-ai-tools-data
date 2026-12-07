@@ -1,0 +1,13 @@
+name: "Darknet YOLO"
+description: "Darknet YOLO is the first release of the YOLO detector, built on the Darknet neural network code, that finds objects in images as they stream in."
+source_url: "https://pjreddie.com/darknet/yolo"
+featured: false
+category:
+  - "image-recognition"
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/pjreddie.com.ico"
+markdown: "## Overview\n\nDarknet YOLO is the first release of the YOLO detector, built on the Darknet neural network code, that finds objects in images as they stream in.\n\n## Links\n\n- Website: <https://pjreddie.com/darknet/yolo>\n\nListed under Image Recognition & Vision, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

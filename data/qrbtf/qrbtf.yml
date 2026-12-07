@@ -1,0 +1,12 @@
+name: "QRBTF"
+description: "QRBTF is an AI QR code generator that creates artistic, styled QR codes from prompts for designers and marketers."
+source_url: "https://qrbtf.com/"
+featured: false
+category:
+  - "art-generators"
+  - "graphic-design"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/qrbtf.com.ico"
+markdown: "## Overview\n\nQRBTF is an AI QR code generator that creates artistic, styled QR codes from prompts for designers and marketers.\n\n## Links\n\n- Website: <https://qrbtf.com/>\n\nListed under AI Art Generators, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "Crowded"
+description: "Financial management software for nonprofits covering banking, fund accounts, collections, spending controls, fundraising and oversight of multiple chapters."
+source_url: "https://crowdedfinance.com/"
+featured: false
+category:
+  - "accounting"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/crowdedfinance.com.ico"
+markdown: "## Overview\n\nFinancial management software for nonprofits covering banking, fund accounts, collections, spending controls, fundraising and oversight of multiple chapters.\n\n## Links\n\n- Website: <https://crowdedfinance.com/>\n\nListed under Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

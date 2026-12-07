@@ -1,0 +1,15 @@
+name: "LWC"
+description: "LWC is an open-source CLI giving AI coding agents project memory grounded in sources, kept across sessions in SQLite with atomic updates, optional graphs of code and MCP, skill and hook integration."
+source_url: "https://github.com/JanYork/llm-wiki-cli"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "knowledge-management"
+tags:
+  - "open-source"
+  - "cli"
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLWC is an open-source CLI giving AI coding agents project memory grounded in sources, kept across sessions in SQLite with atomic updates, optional graphs of code and MCP, skill and hook integration.\n\n## Links\n\n- Repository: <https://github.com/JanYork/llm-wiki-cli>\n\nLicense: Apache-2.0.\n\nListed under Agent Infrastructure, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

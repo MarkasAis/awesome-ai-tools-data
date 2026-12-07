@@ -1,0 +1,13 @@
+name: "Creatr"
+description: "Creatr is a service that builds, hosts and operates mission-critical software for large organizations, with a production-ready product delivered in a day."
+source_url: "https://getcreatr.com/"
+featured: false
+category:
+  - "app-builders"
+  - "code-assistants"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/getcreatr.com.ico"
+markdown: "## Overview\n\nCreatr is a service that builds, hosts and operates mission-critical software for large organizations, with a production-ready product delivered in a day.\n\n## Links\n\n- Website: <https://getcreatr.com/>\n\nListed under AI App Builders, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

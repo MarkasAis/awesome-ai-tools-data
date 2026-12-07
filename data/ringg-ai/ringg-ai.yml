@@ -1,0 +1,14 @@
+name: "Ringg AI"
+description: "Ringg AI helps companies build multilingual agents that handle phone calls in both directions, plus chat, WhatsApp and web, with testing, deployment and monitoring in minutes."
+source_url: "https://ringg.ai/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+  - "sales-assistants"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/ringg.ai.ico"
+markdown: "## Overview\n\nRingg AI helps companies build multilingual agents that handle phone calls in both directions, plus chat, WhatsApp and web, with testing, deployment and monitoring in minutes.\n\n## Links\n\n- Website: <https://ringg.ai/>\n\nListed under Voice Assistants & Voice Agents, Customer Support, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

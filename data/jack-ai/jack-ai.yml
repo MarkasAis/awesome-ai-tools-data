@@ -1,0 +1,12 @@
+name: "Jack AI"
+description: "Jack AI is an AI copywriter for marketing, producing marketing text on request."
+source_url: "https://www.usejackai.com/"
+featured: false
+category:
+  - "copywriting"
+  - "marketing-content"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/usejackai.com.ico"
+markdown: "## Overview\n\nJack AI is an AI copywriter for marketing, producing marketing text on request.\n\n## Links\n\n- Website: <https://www.usejackai.com/>\n\nListed under Copywriting, Marketing Content & Plans.\n"
+updated_at: "2026-12-07 19:52"

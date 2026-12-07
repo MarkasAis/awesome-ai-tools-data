@@ -1,0 +1,12 @@
+name: "Parseq"
+description: "Parseq is a web tool for sequencing Stable Diffusion parameters, letting animators schedule how settings change from one frame to the next."
+source_url: "https://sd-parseq.web.app/"
+featured: false
+category:
+  - "animation"
+  - "text-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/sd-parseq.web.app.ico"
+markdown: "## Overview\n\nParseq is a web tool for sequencing Stable Diffusion parameters, letting animators schedule how settings change from one frame to the next.\n\n## Links\n\n- Website: <https://sd-parseq.web.app/>\n\nListed under Animation & Cartoons, Text to Video.\n"
+updated_at: "2026-12-07 19:52"

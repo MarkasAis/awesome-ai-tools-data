@@ -1,0 +1,12 @@
+name: "AI Diary"
+description: "AI Diary is a journaling app with smart prompts, mood tracking and AI conversation that encourage reflection, better writing and emotional wellbeing."
+source_url: "https://aidiary.io/"
+featured: false
+category:
+  - "mental-health"
+  - "note-taking"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/aidiary.io.ico"
+markdown: "## Overview\n\nAI Diary is a journaling app with smart prompts, mood tracking and AI conversation that encourage reflection, better writing and emotional wellbeing.\n\n## Links\n\n- Website: <https://aidiary.io/>\n\nListed under Mental Health & Wellbeing, Notes.\n"
+updated_at: "2026-12-07 19:52"

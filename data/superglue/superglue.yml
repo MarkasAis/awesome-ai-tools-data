@@ -1,0 +1,16 @@
+name: "superglue"
+description: "superglue runs AI agents for enterprise rollout projects: they link systems, migrate data and carry out implementations, hosted in the cloud or inside the customer's own environment."
+source_url: "https://superglue.cloud/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-builders"
+  - "workflow-automation"
+tags:
+  - "self-hosted"
+  - "open-source"
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/superglue.cloud.ico"
+markdown: "## Overview\n\nsuperglue runs AI agents for enterprise rollout projects: they link systems, migrate data and carry out implementations, hosted in the cloud or inside the customer's own environment.\n\n## Links\n\n- Website: <https://superglue.cloud/>\n\nListed under Developer Tools, Agent Builders & Frameworks, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

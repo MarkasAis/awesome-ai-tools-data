@@ -1,0 +1,13 @@
+name: "Plotly"
+description: "Plotly supplies open-source charting libraries and a framework for building Python data apps, including Dash AI, for interactive visualization and analytics."
+source_url: "https://plotly.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "charts-infographics"
+tags:
+  - "open-source"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/plotly.com.ico"
+markdown: "## Overview\n\nPlotly supplies open-source charting libraries and a framework for building Python data apps, including Dash AI, for interactive visualization and analytics.\n\n## Links\n\n- Website: <https://plotly.com/>\n\nListed under Data Analysis & BI, Charts & Infographics.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Adversarial Robustness Toolbox (ART)"
+description: "A Python library for adversarial machine learning, providing tools for defending, evaluating, and verifying the resilience of AI models against adversarial attacks."
+source_url: "https://github.com/Trusted-AI/adversarial-robustness-toolbox"
+featured: false
+category:
+  - "ai-security"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nAdversarial Robustness Toolbox (ART) is a Python library for adversarial machine learning.\r\n\r\n## Features\r\n\r\n- Adversarial attack defense\r\n- Model resilience evaluation\r\n- Model verification\r\n- Adversarial ML tools\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

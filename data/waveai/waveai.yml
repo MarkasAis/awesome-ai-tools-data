@@ -1,0 +1,11 @@
+name: "WaveAI"
+description: "WaveAI offers musical AI for musicians, helping them create music with machine assistance."
+source_url: "https://www.wave-ai.net/"
+featured: false
+category:
+  - "music-generators"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/wave-ai.net.ico"
+markdown: "## Overview\n\nWaveAI offers musical AI for musicians, helping them create music with machine assistance.\n\n## Links\n\n- Website: <https://www.wave-ai.net/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

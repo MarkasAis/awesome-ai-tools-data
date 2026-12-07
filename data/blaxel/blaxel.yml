@@ -1,0 +1,13 @@
+name: "Blaxel"
+description: "Perpetual sandbox platform for AI agents that achieves sub-25ms resume times from standby mode with infinite state persistence and zero compute charges during idle periods."
+source_url: "https://blaxel.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "developer-tools"
+  - "code-assistants"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/blaxel.ai.ico"
+markdown: "## Overview\r\n\r\nBlaxel is a perpetual sandbox platform released on March 11, 2026, coming out of YC's Spring 2025 batch. It maintains sandbox state indefinitely while scaling costs to zero during idle periods, using microVM technology for hardware-level isolation.\r\n\r\n## Key Features\r\n\r\n**Performance:**\r\n- Blaxel executes agent-generated code in microVMs that resume in under 25 milliseconds\r\n- Sandboxes resume from standby in under 25 milliseconds and automatically scale to zero after a few seconds of inactivity, with sandboxes waiting on standby indefinitely when not used\r\n\r\n**State Persistence:**\r\n- Memory state is maintained even after scaling down, including the running processes and entire filesystem\r\n- Perpetual sandbox platforms maintain sandbox state indefinitely while scaling costs to zero during idle periods\r\n\r\n**Cost Model:**\r\nThis eliminates the cost tension between instant availability and paying for unused infrastructure. Teams pay only for active compute time while dormant standby periods incur no charges.\r\n\r\n## Use Cases\r\n\r\nThe perpetual standby architecture works particularly well for coding assistants, PR review automation, and data analysis agents where unpredictable timing patterns make traditional always-on or cold-start approaches impractical.\r\n\r\n## Python SDK\r\n\r\nBlaxel's Python SDK lets you create and manage sandboxes and other resources on Blaxel, requiring Python <3.14, >=3.10. The SDK is available on PyPI and can be installed with `pip install blaxel`.\r\n\r\n## Security Architecture\r\n\r\nPerpetual sandbox platforms like Blaxel use microVM architecture to provide hardware-level isolation for each agent execution environment.\r\n\r\n## Integration\r\n\r\nBlaxel integrates with the smolagents framework for executing AI agent code securely.\r\n\r\n## Pricing\r\n\r\nPay only for active compute time, zero charges during standby periods.\n"
+updated_at: "2026-12-07 19:52"

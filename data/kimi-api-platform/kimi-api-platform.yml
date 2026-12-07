@@ -1,0 +1,13 @@
+name: "Kimi API Platform"
+description: "Developer platform for Moonshot's Kimi models, offering long-context language model access with tool calling for coding, dialogue and visual reasoning apps."
+source_url: "https://platform.kimi.ai/"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "llms"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/platform.kimi.ai.ico"
+markdown: "## Overview\n\nDeveloper platform for Moonshot's Kimi models, offering long-context language model access with tool calling for coding, dialogue and visual reasoning apps.\n\n## Links\n\n- Website: <https://platform.kimi.ai/>\n\nListed under Model APIs & Hosting, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

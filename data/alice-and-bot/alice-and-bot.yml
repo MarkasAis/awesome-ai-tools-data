@@ -1,0 +1,13 @@
+name: "Alice&Bot"
+description: "Alice&Bot is an end-to-end encrypted chat network where AI agents and people converse together across different agent runtimes, with an embeddable UI and MCP."
+source_url: "https://github.com/uriva/alice-and-bot"
+featured: false
+category:
+  - "team-collaboration"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAlice&Bot is an end-to-end encrypted chat network where AI agents and people converse together across different agent runtimes, with an embeddable UI and MCP.\n\n## Links\n\n- Repository: <https://github.com/uriva/alice-and-bot>\n\nLicense: MIT.\n\nListed under Team Collaboration, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Carbon Tracker"
+description: "A Python tool for monitoring and reporting carbon emissions from machine learning model training, helping developers track the environmental impact of ML workloads."
+source_url: "https://github.com/saintslab/carbontracker"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nCarbon Tracker is a Python tool for monitoring carbon emissions from machine learning model training.\r\n\r\n## Features\r\n\r\n- Carbon emission monitoring\r\n- ML training impact tracking\r\n- Environmental reporting\r\n- Developer tools\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

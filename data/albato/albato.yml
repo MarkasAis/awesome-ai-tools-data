@@ -1,0 +1,15 @@
+name: "Albato"
+description: "Albato is an embedded integration platform that lets SaaS companies add native, white-label connections to more than 1,000 apps for their users and AI agents."
+source_url: "https://albato.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "no-code-low-code"
+  - "agent-infrastructure"
+tags:
+  - "no-code"
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/albato.com.ico"
+markdown: "## Overview\n\nAlbato is an embedded integration platform that lets SaaS companies add native, white-label connections to more than 1,000 apps for their users and AI agents.\n\n## Links\n\n- Website: <https://albato.com/>\n\nListed under Workflow Automation, No-Code & Low-Code, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

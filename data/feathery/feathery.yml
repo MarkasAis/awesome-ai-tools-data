@@ -1,0 +1,15 @@
+name: "Feathery"
+description: "Feathery uses AI to automate how insurers, brokers and wealth firms take in data, process documents and run operations. It is SOC 2 compliant."
+source_url: "https://feathery.io/"
+featured: false
+category:
+  - "workflow-automation"
+  - "forms-surveys"
+  - "document-extraction"
+tags:
+  - "enterprise"
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/feathery.io.ico"
+markdown: "## Overview\n\nFeathery uses AI to automate how insurers, brokers and wealth firms take in data, process documents and run operations. It is SOC 2 compliant.\n\n## Links\n\n- Website: <https://feathery.io/>\n\nListed under Workflow Automation, Forms & Surveys, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Extruct AI"
+description: "Extruct AI is an API for researching companies, searching a curated index of 10 million firms or the live web, and each answer comes with its source."
+source_url: "https://extruct.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "lead-generation"
+  - "web-scraping"
+tags:
+  - "api"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/extruct.ai.ico"
+markdown: "## Overview\n\nExtruct AI is an API for researching companies, searching a curated index of 10 million firms or the live web, and each answer comes with its source.\n\n## Links\n\n- Website: <https://extruct.ai/>\n\nListed under Research Tools, Lead Generation, Web Scraping & Data Extraction.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Kaze AI"
+description: "Kaze AI generates images and videos and lets you edit pictures through chat, with extra tools for watermark removal, photo restoration and headshots."
+source_url: "https://kaze.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "photo-editors"
+  - "photo-restoration"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/kaze.ai.ico"
+markdown: "## Overview\n\nKaze AI generates images and videos and lets you edit pictures through chat, with extra tools for watermark removal, photo restoration and headshots.\n\n## Links\n\n- Website: <https://kaze.ai/>\n\nListed under AI Image Generators, AI Photo Editors, Photo Restoration.\n"
+updated_at: "2026-12-07 19:52"

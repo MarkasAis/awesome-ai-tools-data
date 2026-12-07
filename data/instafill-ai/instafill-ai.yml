@@ -1,0 +1,12 @@
+name: "InstaFill AI"
+description: "InstaFill completes PDF forms for you: upload a PDF or Word file and the AI fills each field automatically."
+source_url: "https://instafill.ai/"
+featured: false
+category:
+  - "pdf-tools"
+  - "document-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/instafill.ai.ico"
+markdown: "## Overview\n\nInstaFill completes PDF forms for you: upload a PDF or Word file and the AI fills each field automatically.\n\n## Links\n\n- Website: <https://instafill.ai/>\n\nListed under PDF Tools, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

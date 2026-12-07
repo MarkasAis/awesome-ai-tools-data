@@ -1,0 +1,13 @@
+name: "Ray2 AI"
+description: "Ray2 AI generates realistic videos from text or image inputs, aiming for coherent motion and detailed visuals."
+source_url: "https://ray2.ai/"
+featured: false
+category:
+  - "text-to-video"
+  - "image-to-video"
+  - "video-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/ray2.ai.ico"
+markdown: "## Overview\n\nRay2 AI generates realistic videos from text or image inputs, aiming for coherent motion and detailed visuals.\n\n## Links\n\n- Website: <https://ray2.ai/>\n\nListed under Text to Video, Image to Video, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

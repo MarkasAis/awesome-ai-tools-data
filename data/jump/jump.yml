@@ -1,0 +1,12 @@
+name: "Jump"
+description: "Jump is an AI assistant for financial advisors. It converts emails, meetings and documents into notes and workflows, and keeps records that are ready for an audit."
+source_url: "https://jump.ai/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "recorders-note-takers"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/jump.ai.ico"
+markdown: "## Overview\n\nJump is an AI assistant for financial advisors. It converts emails, meetings and documents into notes and workflows, and keeps records that are ready for an audit.\n\n## Links\n\n- Website: <https://jump.ai/>\n\nListed under Meeting Assistants, Recorders & Note Takers.\n"
+updated_at: "2026-12-07 19:52"

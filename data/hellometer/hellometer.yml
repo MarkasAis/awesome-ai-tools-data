@@ -1,0 +1,12 @@
+name: "Hellometer"
+description: "Hellometer uses cameras and AI to time drive-thru and lobby service, watch kitchen activity and flag losses across the locations of a quick-service restaurant chain."
+source_url: "https://www.hellometer.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "data-analysis"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/hellometer.ai.ico"
+markdown: "## Overview\n\nHellometer uses cameras and AI to time drive-thru and lobby service, watch kitchen activity and flag losses across the locations of a quick-service restaurant chain.\n\n## Links\n\n- Website: <https://www.hellometer.ai/>\n\nListed under Image Recognition & Vision, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

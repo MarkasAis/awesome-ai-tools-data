@@ -1,0 +1,12 @@
+name: "Sunsama"
+description: "Sunsama is a daily planner built around time-blocking, connecting to your calendars so you can plan each day and stay focused."
+source_url: "https://sunsama.com/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/sunsama.com.ico"
+markdown: "## Overview\n\nSunsama is a daily planner built around time-blocking, connecting to your calendars so you can plan each day and stay focused.\n\n## Links\n\n- Website: <https://sunsama.com/>\n\nListed under Calendar & Scheduling, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

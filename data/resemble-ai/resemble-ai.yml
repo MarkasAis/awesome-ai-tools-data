@@ -1,0 +1,15 @@
+name: "Resemble.ai"
+description: "Voice cloning and generative voice AI platform offering API access to create custom AI voices and real-time speech-to-speech conversion. Paid and enterprise plans."
+source_url: "https://resemble.ai/"
+featured: false
+category:
+  - "voice-cloning"
+  - "text-to-speech"
+  - "voice-assistants"
+tags:
+  - "api"
+  - "enterprise"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/resemble.ai.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://resemble.ai/>\n"
+updated_at: "2026-12-07 19:52"

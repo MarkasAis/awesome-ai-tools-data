@@ -1,0 +1,12 @@
+name: "Deep Research"
+description: "OpenAI's research agent works through many online sources and multi-step research tasks, then returns a cited report. It launched for Pro users first, then Plus and Team."
+source_url: "https://openai.com/index/introducing-deep-research"
+featured: false
+category:
+  - "research-tools"
+  - "autonomous-agents"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/openai.com.ico"
+markdown: "## Overview\n\nOpenAI's research agent works through many online sources and multi-step research tasks, then returns a cited report. It launched for Pro users first, then Plus and Team.\n\n## Links\n\n- Website: <https://openai.com/index/introducing-deep-research>\n\nListed under Research Tools, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

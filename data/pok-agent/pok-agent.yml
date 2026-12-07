@@ -1,0 +1,15 @@
+name: "POK-Agent"
+description: "POK-Agent runs on Windows for computer use and coding, pairing a planning model with a faster on-screen actor, verifying each step and replaying successful task sequences."
+source_url: "https://github.com/Acekorneya/POK-Agent"
+featured: false
+category:
+  - "autonomous-agents"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "local"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPOK-Agent runs on Windows for computer use and coding, pairing a planning model with a faster on-screen actor, verifying each step and replaying successful task sequences.\n\n## Links\n\n- Repository: <https://github.com/Acekorneya/POK-Agent>\n\nLicense: Apache-2.0.\n\nListed under Autonomous Agents, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

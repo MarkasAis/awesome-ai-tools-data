@@ -1,0 +1,13 @@
+name: "Geodo"
+description: "Geodo makes diagnostic imaging AI for clinics and hospitals, aiming at quicker reads, earlier findings and reports that fit how teams already work."
+source_url: "https://geodo.ai/"
+featured: false
+category:
+  - "health-medicine"
+  - "image-recognition"
+tags:
+  - "enterprise"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/geodo.ai.ico"
+markdown: "## Overview\n\nGeodo makes diagnostic imaging AI for clinics and hospitals, aiming at quicker reads, earlier findings and reports that fit how teams already work.\n\n## Links\n\n- Website: <https://geodo.ai/>\n\nListed under Health & Medicine, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

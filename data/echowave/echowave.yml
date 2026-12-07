@@ -1,0 +1,15 @@
+name: "EchoWave"
+description: "EchoWave is a free online video and audio editor with automatic captions for 86 languages, AI voices, and 4K export on its Pro plan."
+source_url: "https://echowave.io/"
+featured: false
+category:
+  - "captions-subtitles"
+  - "video-editors"
+  - "audio-editing"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/echowave.io.ico"
+markdown: "## Overview\n\nEchoWave is a free online video and audio editor with automatic captions for 86 languages, AI voices, and 4K export on its Pro plan.\n\n## Links\n\n- Website: <https://echowave.io/>\n\nListed under Captions & Subtitles, AI Video Editors, Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

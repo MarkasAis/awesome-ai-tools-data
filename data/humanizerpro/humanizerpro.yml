@@ -1,0 +1,13 @@
+name: "HumanizerPro"
+description: "HumanizerPro is a free tool that rewrites ChatGPT-style text into more natural writing meant to get past AI detectors."
+source_url: "https://humanizerpro.ai/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "rewriting-paraphrasing"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/humanizerpro.ai.ico"
+markdown: "## Overview\n\nHumanizerPro is a free tool that rewrites ChatGPT-style text into more natural writing meant to get past AI detectors.\n\n## Links\n\n- Website: <https://humanizerpro.ai/>\n\nListed under AI Humanizers, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "TurinQ"
+description: "TurinQ converts a PDF, lecture video or notes into practice quizzes, study guides and flashcards within seconds. A free tier is available."
+source_url: "https://turinq.com/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/turinq.com.ico"
+markdown: "## Overview\n\nTurinQ converts a PDF, lecture video or notes into practice quizzes, study guides and flashcards within seconds. A free tier is available.\n\n## Links\n\n- Website: <https://turinq.com/>\n\nListed under Quizzes & Flashcards, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

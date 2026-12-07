@@ -1,0 +1,12 @@
+name: "CodeceptJS"
+description: "End-to-end testing framework with built-in AI heal plugin that uses OpenAI, Anthropic, or local models to repair failing steps and propose locator fixes."
+source_url: "https://github.com/codeceptjs/CodeceptJS"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# CodeceptJS\r\n\r\n## Overview\r\n\r\nCodeceptJS is an end-to-end testing framework with a built-in AI heal plugin that uses OpenAI, Anthropic, or local models to repair failing steps and propose locator fixes.\r\n\r\n## Features\r\n\r\n- End-to-end testing framework\r\n- AI heal plugin for self-healing\r\n- Support for OpenAI, Anthropic, and local models\r\n- Locator fix proposals\r\n- Open source\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

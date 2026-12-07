@@ -1,0 +1,12 @@
+name: "Impact Framework"
+description: "An API from the Green Software Foundation for measuring the environmental impact of software, providing standardized sustainability metrics."
+source_url: "https://if.greensoftware.foundation/"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/if.greensoftware.foundation.ico"
+markdown: "## Overview\r\n\r\nImpact Framework is an API from the Green Software Foundation for measuring software environmental impact.\r\n\r\n## Features\r\n\r\n- Environmental impact measurement\r\n- Sustainability metrics\r\n- Software sustainability\r\n- API integration\r\n\r\n## Pricing\r\n\r\nPricing information not available.\n"
+updated_at: "2026-12-07 19:52"

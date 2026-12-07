@@ -1,0 +1,13 @@
+name: "LivePortrait"
+description: "LivePortrait animates a still portrait into a lifelike video, with control over motion and several styles. Free to try."
+source_url: "https://liveportrait.app/"
+featured: false
+category:
+  - "image-to-video"
+  - "lip-sync"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/liveportrait.app.ico"
+markdown: "## Overview\n\nLivePortrait animates a still portrait into a lifelike video, with control over motion and several styles. Free to try.\n\n## Links\n\n- Website: <https://liveportrait.app/>\n\nListed under Image to Video, Lip Sync.\n"
+updated_at: "2026-12-07 19:52"

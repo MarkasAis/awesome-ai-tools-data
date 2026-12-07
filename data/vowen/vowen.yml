@@ -1,0 +1,17 @@
+name: "Vowen"
+description: "Vowen is a free dictation app for Mac and Windows that works in any app, takes meeting notes without a bot and runs its speech models on your machine."
+source_url: "https://vowen.ai/"
+featured: false
+category:
+  - "speech-to-text"
+  - "meeting-assistants"
+  - "transcription"
+tags:
+  - "desktop-app"
+  - "local"
+  - "free-plan"
+  - "privacy-focused"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/vowen.ai.ico"
+markdown: "## Overview\n\nVowen is a free dictation app for Mac and Windows that works in any app, takes meeting notes without a bot and runs its speech models on your machine.\n\n## Links\n\n- Website: <https://vowen.ai/>\n\nListed under Speech to Text, Meeting Assistants, Transcription.\n"
+updated_at: "2026-12-07 19:52"

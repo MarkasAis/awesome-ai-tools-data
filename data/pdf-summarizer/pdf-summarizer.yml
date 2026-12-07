@@ -1,0 +1,13 @@
+name: "PDF Summarizer"
+description: "PDF Summarizer gives short summaries and main points from PDFs in seconds, free of charge, with 14 supported formats and no registration."
+source_url: "https://pdfsummarizer.net/"
+featured: false
+category:
+  - "pdf-tools"
+  - "summarizers"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/pdfsummarizer.net.ico"
+markdown: "## Overview\n\nPDF Summarizer gives short summaries and main points from PDFs in seconds, free of charge, with 14 supported formats and no registration.\n\n## Links\n\n- Website: <https://pdfsummarizer.net/>\n\nListed under PDF Tools, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

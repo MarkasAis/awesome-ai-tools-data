@@ -1,0 +1,12 @@
+name: "Google Search Console"
+description: "Free Google service for tracking website performance in Google Search, with basic AI insights included."
+source_url: "https://search.google.com/search-console/about"
+featured: false
+category:
+  - "ai-search-visibility"
+tags:
+  - "free-plan"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/search.google.com.ico"
+markdown: "## Overview\r\n\r\nGoogle Search Console is a free service from Google that helps website owners monitor, maintain, and troubleshoot their site's presence in Google Search results.\r\n\r\n## Features\r\n\r\n- Search performance tracking\r\n- Impressions and clicks data\r\n- Average position reporting\r\n- Index coverage reports\r\n- Mobile usability insights\r\n- Basic AI insights\r\n- Sitemap submission\r\n\r\n## Pricing\r\n\r\nFree.\n"
+updated_at: "2026-12-07 19:52"

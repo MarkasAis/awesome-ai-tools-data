@@ -1,0 +1,12 @@
+name: "Brev"
+description: "Brev is NVIDIA's console for launching and managing GPU instances, where developers can set up machines for fine-tuning and running models."
+source_url: "https://brev.nvidia.com/"
+featured: false
+category:
+  - "gpu-cloud"
+  - "ml-platforms"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/brev.nvidia.com.ico"
+markdown: "## Overview\n\nBrev is NVIDIA's console for launching and managing GPU instances, where developers can set up machines for fine-tuning and running models.\n\n## Links\n\n- Website: <https://brev.nvidia.com/>\n\nListed under GPU Cloud, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

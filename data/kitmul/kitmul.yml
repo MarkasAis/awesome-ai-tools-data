@@ -1,0 +1,15 @@
+name: "Kitmul"
+description: "A collection of over a hundred browser tools for PDFs, images, video, text and developer tasks, which run locally with no sign-up."
+source_url: "https://kitmul.com/"
+featured: false
+category:
+  - "productivity-tools"
+  - "pdf-tools"
+tags:
+  - "free-plan"
+  - "local"
+  - "privacy-focused"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/kitmul.com.ico"
+markdown: "## Overview\n\nA collection of over a hundred browser tools for PDFs, images, video, text and developer tasks, which run locally with no sign-up.\n\n## Links\n\n- Website: <https://kitmul.com/>\n\nListed under Productivity Tools, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

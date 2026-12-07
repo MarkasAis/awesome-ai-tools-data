@@ -1,0 +1,15 @@
+name: "Amazon Connect"
+description: "Amazon Connect Customer lets business teams design voice and digital customer service agents with a no-code designer, and is the product that absorbed NLX."
+source_url: "https://aws.amazon.com/products/connect/customer/conversational-ai"
+featured: false
+category:
+  - "customer-support"
+  - "voice-assistants"
+  - "chatbot-builders"
+tags:
+  - "no-code"
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Overview\n\nAmazon Connect Customer lets business teams design voice and digital customer service agents with a no-code designer, and is the product that absorbed NLX.\n\n## Links\n\n- Website: <https://aws.amazon.com/products/connect/customer/conversational-ai>\n\nListed under Customer Support, Voice Assistants & Voice Agents, Chatbot Builders.\n"
+updated_at: "2026-12-07 19:52"

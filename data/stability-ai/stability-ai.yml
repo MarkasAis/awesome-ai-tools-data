@@ -1,0 +1,15 @@
+name: "Stability AI"
+description: "Stability AI develops generative models for images, language, code and audio, many open-access, and offers tools for teams producing content at scale."
+source_url: "https://stability.ai/"
+featured: false
+category:
+  - "open-source-models"
+  - "image-generators"
+  - "text-to-image"
+tags:
+  - "open-source"
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/stability.ai.ico"
+markdown: "## Overview\n\nStability AI develops generative models for images, language, code and audio, many open-access, and offers tools for teams producing content at scale.\n\n## Links\n\n- Website: <https://stability.ai/>\n\nListed under Open-Source Models, AI Image Generators, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

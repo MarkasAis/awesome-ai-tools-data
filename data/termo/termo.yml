@@ -1,0 +1,14 @@
+name: "Termo"
+description: "Termo hands every agent a private virtual computer, with chat, long-term memory, browsing, code running and timed automations. You can start for free."
+source_url: "https://termo.ai/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "agent-builders"
+  - "productivity-tools"
+tags:
+  - "free-plan"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/termo.ai.ico"
+markdown: "## Overview\n\nTermo hands every agent a private virtual computer, with chat, long-term memory, browsing, code running and timed automations. You can start for free.\n\n## Links\n\n- Website: <https://termo.ai/>\n\nListed under Autonomous Agents, Agent Builders & Frameworks, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

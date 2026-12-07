@@ -1,0 +1,12 @@
+name: "Amazon CodeWhisperer"
+description: "CodeWhisperer, now folded into Amazon Q Developer, is an AWS coding assistant that suggests code live in your IDE, helps write, fix and restructure it, and runs security scans."
+source_url: "https://aws.amazon.com/codewhisperer"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Overview\n\nCodeWhisperer, now folded into Amazon Q Developer, is an AWS coding assistant that suggests code live in your IDE, helps write, fix and restructure it, and runs security scans.\n\n## Links\n\n- Website: <https://aws.amazon.com/codewhisperer>\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

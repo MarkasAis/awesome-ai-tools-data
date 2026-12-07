@@ -1,0 +1,12 @@
+name: "ArcadeDB"
+description: "Open-source multi-model database with native vector embedding support alongside graph, document, and more."
+source_url: "https://arcadedb.com/"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/arcadedb.com.ico"
+markdown: "## Overview\r\n\r\nMulti-model DB supporting vectors, graphs, documents, key-value, time series.\r\n\r\n## Features\r\n\r\n- Native vector search\r\n- SQL and Gremlin queries\r\n- Embeddable\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

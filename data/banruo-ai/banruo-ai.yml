@@ -1,0 +1,14 @@
+name: "Banruo AI"
+description: "A Chinese AI service offering a chatbot and AI painting, free to use, built on a large language model."
+source_url: "https://banruoai.cn/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "art-generators"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/banruoai.cn.ico"
+markdown: "## Overview\n\nA Chinese AI service offering a chatbot and AI painting, free to use, built on a large language model.\n\n## Links\n\n- Website: <https://banruoai.cn/>\n\nListed under AI Chatbots, AI Art Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Iris.ai"
+description: "Iris.ai wraps AI models in controls for fields where wrong answers are costly, governing what the model reads and measuring each step; it also supports scientific literature work."
+source_url: "https://iris.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "knowledge-management"
+  - "document-extraction"
+tags:
+  - "enterprise"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/iris.ai.ico"
+markdown: "## Overview\n\nIris.ai wraps AI models in controls for fields where wrong answers are costly, governing what the model reads and measuring each step; it also supports scientific literature work.\n\n## Links\n\n- Website: <https://iris.ai/>\n\nListed under Research Tools, Knowledge Bases, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Port22"
+description: "Port22 lets developers steer coding agents such as Claude Code, Codex, OpenCode and Aider from a phone paired to their Mac, following the session live and approving steps remotely over LAN or an encrypted relay."
+source_url: "https://tryport22.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "mobile-app"
+  - "privacy-focused"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/tryport22.com.ico"
+markdown: "## Overview\n\nPort22 lets developers steer coding agents such as Claude Code, Codex, OpenCode and Aider from a phone paired to their Mac, following the session live and approving steps remotely over LAN or an encrypted relay.\n\n## Links\n\n- Website: <https://tryport22.com/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

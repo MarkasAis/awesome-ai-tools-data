@@ -1,0 +1,11 @@
+name: "Eight Sleep"
+description: "Eight Sleep makes a bed cover that heats and cools each side of the mattress to help people fall asleep faster and stay asleep."
+source_url: "https://eightsleep.com/"
+featured: false
+category:
+  - "ai-devices-robots"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/eightsleep.com.ico"
+markdown: "## Overview\n\nEight Sleep makes a bed cover that heats and cools each side of the mattress to help people fall asleep faster and stay asleep.\n\n## Links\n\n- Website: <https://eightsleep.com/>\n\nListed under AI Devices & Robots.\n"
+updated_at: "2026-12-07 19:52"

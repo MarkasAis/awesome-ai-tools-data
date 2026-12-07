@@ -1,0 +1,12 @@
+name: "Tanka AI"
+description: "A team messenger with an AI agent that remembers conversations over time, helping the whole team work faster from shared organizational knowledge."
+source_url: "https://tanka.ai/"
+featured: false
+category:
+  - "team-collaboration"
+  - "knowledge-management"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/tanka.ai.ico"
+markdown: "## Overview\n\nA team messenger with an AI agent that remembers conversations over time, helping the whole team work faster from shared organizational knowledge.\n\n## Links\n\n- Website: <https://tanka.ai/>\n\nListed under Team Collaboration, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

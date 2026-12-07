@@ -1,0 +1,12 @@
+name: "Xata"
+description: "Serverless data platform built on PostgreSQL with integrated vector search, full-text search engine, and ChatGPT capabilities, providing type-safe SDKs and database branching for modern applications."
+source_url: "https://xata.io/"
+featured: false
+category:
+  - "developer-tools"
+  - "vector-databases"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/xata.io.ico"
+markdown: "## Overview\r\n\r\nXata is a serverless data platform based on PostgreSQL that provides comprehensive database functionality for modern applications. It offers an intuitive and scalable relational database with a powerful real-time search engine, vector database, and ChatGPT integration built right in.\r\n\r\n## Vector Search Capabilities\r\n\r\nXata has a native vector type that can be added to any table and supports similarity search. The platform integrates seamlessly with LangChain, inserting vectors directly to Xata and querying for the nearest neighbors of a given vector, enabling use of all LangChain Embeddings integrations.\r\n\r\n## Key Features\r\n\r\n- **Native Vector Type**: Built-in support for vector columns with similarity search\r\n- **Full-Text Search**: Typo-tolerant search engine integrated with vector capabilities\r\n- **Database Branching**: GitHub-style branching for database schemas and migrations\r\n- **Type-Safe SDKs**: TypeScript, JavaScript, and Python SDKs with code generation\r\n- **File Attachments**: Native support for file storage alongside structured data\r\n- **Preview Branches**: Each pull request creates a data-filled preview branch that integrates with Vercel deployment previews\r\n\r\n## Developer Experience\r\n\r\nProvides a UI for managing data and a type-safe TypeScript/JavaScript SDK for interacting with your database. Seamless integration with Vercel and Netlify platforms for modern web applications.\r\n\r\n## Integration Support\r\n\r\n- LangChain vector store integration\r\n- LlamaIndex support\r\n- Vercel and Netlify integrations\r\n- GitHub-based workflow for migrations\r\n\r\n## Use Cases\r\n\r\n- RAG (Retrieval-Augmented Generation) applications\r\n- Semantic search engines\r\n- Modern web applications requiring both relational and vector data\r\n- AI-powered chatbots and assistants\r\n\r\n## Pricing\r\n\r\nServerless pricing model with pay-as-you-go options. Free tier available for development and small projects.\n"
+updated_at: "2026-12-07 19:52"

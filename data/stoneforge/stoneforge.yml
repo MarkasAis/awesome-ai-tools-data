@@ -1,0 +1,14 @@
+name: "Stoneforge"
+description: "Stoneforge coordinates several AI coding agents in parallel through a web dashboard and a runtime on your machine, handing out tasks automatically and giving each agent its own workspace."
+source_url: "https://github.com/stoneforge-ai/stoneforge"
+featured: false
+category:
+  - "code-assistants"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nStoneforge coordinates several AI coding agents in parallel through a web dashboard and a runtime on your machine, handing out tasks automatically and giving each agent its own workspace.\n\n## Links\n\n- Repository: <https://github.com/stoneforge-ai/stoneforge>\n\nLicense: Apache-2.0.\n\nListed under Code Assistants, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

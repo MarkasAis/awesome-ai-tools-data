@@ -1,0 +1,14 @@
+name: "Camb.ai"
+description: "CAMB.AI dubs live broadcasts and generates multilingual sports commentary, tailoring audio to each audience through voice translation."
+source_url: "https://camb.ai/"
+featured: false
+category:
+  - "video-translation-dubbing"
+  - "voice-translation"
+  - "text-to-speech"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/camb.ai.ico"
+markdown: "## Overview\n\nCAMB.AI dubs live broadcasts and generates multilingual sports commentary, tailoring audio to each audience through voice translation.\n\n## Links\n\n- Website: <https://camb.ai/>\n\nListed under Video Translation & Dubbing, Voice Translation, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

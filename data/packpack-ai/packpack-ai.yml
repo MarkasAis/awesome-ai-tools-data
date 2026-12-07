@@ -1,0 +1,12 @@
+name: "PackPack AI"
+description: "PackPack AI is a bookmark manager that saves web content in one click, sorts it intelligently and makes it quick to find again."
+source_url: "https://packpack.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/packpack.ai.ico"
+markdown: "## Overview\n\nPackPack AI is a bookmark manager that saves web content in one click, sorts it intelligently and makes it quick to find again.\n\n## Links\n\n- Website: <https://packpack.ai/>\n\nListed under Knowledge Bases, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

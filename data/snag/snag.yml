@@ -1,0 +1,13 @@
+name: "snag"
+description: "snag is a read-only plugin for Claude Code that measures your frontend on seventeen interaction practices and reports whether each one is held, missing, unsure or does not apply."
+source_url: "https://gitlab.com/inadram/snag"
+featured: false
+category:
+  - "code-review"
+  - "ui-ux-design"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/gitlab.com.ico"
+markdown: "## Overview\n\nsnag is a read-only plugin for Claude Code that measures your frontend on seventeen interaction practices and reports whether each one is held, missing, unsure or does not apply.\n\n## Links\n\n- Website: <https://gitlab.com/inadram/snag>\n\nListed under Code Review, UI & UX Design.\n"
+updated_at: "2026-12-07 19:52"

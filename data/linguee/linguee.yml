@@ -1,0 +1,13 @@
+name: "Linguee"
+description: "Linguee is a translation dictionary that shows over a billion sentence examples written by human translators, covering Portuguese, Spanish, French, German and English."
+source_url: "https://www.linguee.com/"
+featured: false
+category:
+  - "translation"
+  - "language-learning"
+tags:
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/linguee.com.ico"
+markdown: "## Overview\n\nLinguee is a translation dictionary that shows over a billion sentence examples written by human translators, covering Portuguese, Spanish, French, German and English.\n\n## Links\n\n- Website: <https://www.linguee.com/>\n\nListed under Translation, Language Learning.\n"
+updated_at: "2026-12-07 19:52"

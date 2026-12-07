@@ -1,0 +1,12 @@
+name: "Tandem"
+description: "A marketplace for renting office space in New York, San Francisco and Boston, with verified listings and matching that cuts down on tours."
+source_url: "https://tandemspace.com/"
+featured: false
+category:
+  - "real-estate"
+  - "ai-search-engines"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/tandemspace.com.ico"
+markdown: "## Overview\n\nA marketplace for renting office space in New York, San Francisco and Boston, with verified listings and matching that cuts down on tours.\n\n## Links\n\n- Website: <https://tandemspace.com/>\n\nListed under Real Estate, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

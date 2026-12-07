@@ -1,0 +1,14 @@
+name: "Opengeni"
+description: "Opengeni is an open-source setup where engineering teams share cloud agents that begin from company knowledge, with seven ready-made agents included."
+source_url: "https://opengeni.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "developer-tools"
+  - "workflow-automation"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/opengeni.ai.ico"
+markdown: "## Overview\n\nOpengeni is an open-source setup where engineering teams share cloud agents that begin from company knowledge, with seven ready-made agents included.\n\n## Links\n\n- Website: <https://opengeni.ai/>\n\nListed under Agent Builders & Frameworks, Developer Tools, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

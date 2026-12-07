@@ -1,0 +1,13 @@
+name: "SpeechGenerator"
+description: "SpeechGenerator is a free writing aid that drafts a personalized speech for weddings, toasts or any event within seconds."
+source_url: "https://speechgenerator.co/"
+featured: false
+category:
+  - "script-writing"
+  - "writing-assistants"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/speechgenerator.co.ico"
+markdown: "## Overview\n\nSpeechGenerator is a free writing aid that drafts a personalized speech for weddings, toasts or any event within seconds.\n\n## Links\n\n- Website: <https://speechgenerator.co/>\n\nListed under Script Writing, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

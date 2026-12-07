@@ -1,0 +1,14 @@
+name: "Tiro"
+description: "Tiro transcribes and translates conversations in real time and turns them into documents from your own templates, sending context to the tools your team uses."
+source_url: "https://tiro.ooo/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "transcription"
+  - "team-collaboration"
+tags:
+  - "multilingual"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/tiro.ooo.ico"
+markdown: "## Overview\n\nTiro transcribes and translates conversations in real time and turns them into documents from your own templates, sending context to the tools your team uses.\n\n## Links\n\n- Website: <https://tiro.ooo/>\n\nListed under Meeting Assistants, Transcription, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

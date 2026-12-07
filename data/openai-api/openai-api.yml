@@ -1,0 +1,13 @@
+name: "OpenAI API"
+description: "onomeo is an OpenAI-compatible API gateway with one key for Claude, Gemini, GPT and about 20 free models, billed pay-as-you-go for paid ones, with how-to pages for Zed, Aider, OpenCode and Cline. Public beta."
+source_url: "https://openai.com/api"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "llms"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/openai.com.ico"
+markdown: "## Overview\n\nonomeo is an OpenAI-compatible API gateway with one key for Claude, Gemini, GPT and about 20 free models, billed pay-as-you-go for paid ones, with how-to pages for Zed, Aider, OpenCode and Cline. Public beta.\n\n## Links\n\n- Website: <https://openai.com/api>\n\nListed under Model APIs & Hosting, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

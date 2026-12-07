@@ -1,0 +1,12 @@
+name: "Juicebox"
+description: "Juicebox is an AI recruiting platform where a recruiter describes the ideal hire in a prompt, then searches many sources, verifies candidates and sends outreach emails."
+source_url: "https://juicebox.ai/"
+featured: false
+category:
+  - "recruiting-hr"
+  - "lead-generation"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/juicebox.ai.ico"
+markdown: "## Overview\n\nJuicebox is an AI recruiting platform where a recruiter describes the ideal hire in a prompt, then searches many sources, verifies candidates and sends outreach emails.\n\n## Links\n\n- Website: <https://juicebox.ai/>\n\nListed under Recruiting & HR, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "OrcaReplay"
+description: "Records an AI agent's run from outside the process, verbatim model requests and responses, every tool call with arguments, shell exit codes and file changes, and replays it offline for inspection. Local files only, nothing uploaded. Makes no compliance claim and has no tamper-evidence."
+source_url: "https://github.com/Continuum-AI-Corp/OrcaReplay"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nOrcaReplay records an AI agent's run from outside the process, the verbatim model requests and responses, every tool call with its arguments, shell exit codes and file changes, and replays it offline so the recorded run can be re-executed and inspected rather than reconstructed from logs.\r\n\r\n## Features\r\n\r\n- External process recording of AI agent runs\r\n- Verbatim model requests and responses\r\n- Tool call recording with arguments\r\n- Shell exit code and file change tracking\r\n- Offline replay for inspection\r\n- Local files only, nothing uploaded\r\n\r\n## Notes\r\n\r\nMakes no compliance claim and has no tamper-evidence; produces the underlying record, not an attestation about it.\r\n\r\n## Language\r\n\r\nTypeScript\r\n\r\n## License\r\n\r\nOpen source\r\n\r\n## Repository\r\n\r\nhttps://github.com/Continuum-AI-Corp/OrcaReplay\n"
+updated_at: "2026-12-07 19:52"

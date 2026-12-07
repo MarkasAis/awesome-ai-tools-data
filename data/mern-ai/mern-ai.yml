@@ -1,0 +1,12 @@
+name: "MERN.AI"
+description: "MERN.AI is an app development service that uses AI to build apps and offers a quick estimate generator for the likely cost of an app idea, without signup."
+source_url: "https://mern.ai/"
+featured: false
+category:
+  - "app-builders"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/mern.ai.ico"
+markdown: "## Overview\n\nMERN.AI is an app development service that uses AI to build apps and offers a quick estimate generator for the likely cost of an app idea, without signup.\n\n## Links\n\n- Website: <https://mern.ai/>\n\nListed under AI App Builders, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

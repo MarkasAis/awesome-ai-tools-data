@@ -1,0 +1,12 @@
+name: "BeFreed"
+description: "Condenses long-form content into short, insightful summaries so people can absorb knowledge faster."
+source_url: "https://befreed.ai/"
+featured: false
+category:
+  - "summarizers"
+  - "learning-assistants"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/befreed.ai.ico"
+markdown: "## Overview\n\nCondenses long-form content into short, insightful summaries so people can absorb knowledge faster.\n\n## Links\n\n- Website: <https://befreed.ai/>\n\nListed under Summarizers, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

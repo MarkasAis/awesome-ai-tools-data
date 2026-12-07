@@ -1,0 +1,13 @@
+name: "Zentor"
+description: "An assistant that manages your inbox and operates inside Slack, Notion, Airtable and Google Workspace, keeping a memory of your habits that stays yours."
+source_url: "https://zentor.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "productivity-tools"
+tags:
+  - "plugin"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/zentor.ai.ico"
+markdown: "## Overview\n\nAn assistant that manages your inbox and operates inside Slack, Notion, Airtable and Google Workspace, keeping a memory of your habits that stays yours.\n\n## Links\n\n- Website: <https://zentor.ai/>\n\nListed under Personal Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

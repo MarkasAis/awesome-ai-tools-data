@@ -1,0 +1,15 @@
+name: "Kairntech"
+description: "Kairntech is a low-code agentic AI platform for enterprises that handles the whole document process with a team of agents, offering natural language processing and on-premise deployment."
+source_url: "https://kairntech.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "agent-builders"
+tags:
+  - "enterprise"
+  - "self-hosted"
+  - "no-code"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/kairntech.com.ico"
+markdown: "## Overview\n\nKairntech is a low-code agentic AI platform for enterprises that handles the whole document process with a team of agents, offering natural language processing and on-premise deployment.\n\n## Links\n\n- Website: <https://kairntech.com/>\n\nListed under Document Extraction, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

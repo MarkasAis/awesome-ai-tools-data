@@ -1,0 +1,14 @@
+name: "Flashka"
+description: "Flashka converts your notes, slides and PDFs to flashcards and quizzes, adding an AI tutor and spaced repetition to help students study; it is free to start."
+source_url: "https://flashka.ai/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+  - "pdf-tools"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/flashka.ai.ico"
+markdown: "## Overview\n\nFlashka converts your notes, slides and PDFs to flashcards and quizzes, adding an AI tutor and spaced repetition to help students study; it is free to start.\n\n## Links\n\n- Website: <https://flashka.ai/>\n\nListed under Quizzes & Flashcards, Learning Assistants, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,17 @@
+name: "Elephas"
+description: "Elephas is a private AI assistant for Mac and Windows that answers from your own documents with sources, keeping the files stored on your computer."
+source_url: "https://elephas.app/"
+featured: false
+category:
+  - "document-assistants"
+  - "writing-assistants"
+  - "knowledge-management"
+tags:
+  - "desktop-app"
+  - "local"
+  - "privacy-focused"
+  - "free-trial"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/elephas.app.ico"
+markdown: "## Overview\n\nElephas is a private AI assistant for Mac and Windows that answers from your own documents with sources, keeping the files stored on your computer.\n\n## Links\n\n- Website: <https://elephas.app/>\n\nListed under Document Assistants, Writing Assistants, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Aitubo AI"
+description: "Aitubo generates images from text and turns still pictures into short videos, all within one AI platform."
+source_url: "https://aitubo.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "video-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/aitubo.ai.ico"
+markdown: "## Overview\n\nAitubo generates images from text and turns still pictures into short videos, all within one AI platform.\n\n## Links\n\n- Website: <https://aitubo.ai/>\n\nListed under AI Image Generators, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

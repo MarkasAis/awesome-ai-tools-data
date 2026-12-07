@@ -1,0 +1,13 @@
+name: "Luvvoice"
+description: "Luvvoice is a free text-to-speech site with about 200 voices in over 70 languages, no limit on length, and MP3 downloads."
+source_url: "https://luvvoice.com/"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/luvvoice.com.ico"
+markdown: "## Overview\n\nLuvvoice is a free text-to-speech site with about 200 voices in over 70 languages, no limit on length, and MP3 downloads.\n\n## Links\n\n- Website: <https://luvvoice.com/>\n\nListed under Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

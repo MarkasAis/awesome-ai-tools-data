@@ -1,0 +1,15 @@
+name: "Mevo"
+description: "Mevo is a no-code builder for AI chatbots that handle customer support questions and capture leads, and it is now open source."
+source_url: "https://usemevo.com/"
+featured: false
+category:
+  - "chatbot-builders"
+  - "customer-support"
+  - "lead-generation"
+tags:
+  - "open-source"
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/usemevo.com.ico"
+markdown: "## Overview\n\nMevo is a no-code builder for AI chatbots that handle customer support questions and capture leads, and it is now open source.\n\n## Links\n\n- Website: <https://usemevo.com/>\n\nListed under Chatbot Builders, Customer Support, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

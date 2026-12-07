@@ -1,0 +1,11 @@
+name: "Symflower"
+description: "Commercial tool that combines symbolic execution, static analysis, and LLMs to generate unit tests for Java, Go, and Kotlin. Free CLI available with limitations."
+source_url: "https://symflower.com/"
+featured: false
+category:
+  - "testing-qa"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/symflower.com.ico"
+markdown: "# Symflower\r\n\r\n## Overview\r\n\r\nSymflower is a commercial tool that combines symbolic execution, static analysis, and LLMs to generate unit tests for Java, Go, and Kotlin. A free CLI is available with limitations.\r\n\r\n## Features\r\n\r\n- Unit test generation for Java, Go, and Kotlin\r\n- Symbolic execution\r\n- Static analysis\r\n- LLM-powered test generation\r\n- Free CLI available with limitations\r\n\r\n## Pricing\r\n\r\nCommercial (paid) with a free CLI available with limitations.\n"
+updated_at: "2026-12-07 19:52"

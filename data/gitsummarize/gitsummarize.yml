@@ -1,0 +1,13 @@
+name: "GitSummarize"
+description: "GitSummarize creates documentation for any GitHub repository on demand, so developers can understand an unfamiliar codebase quickly."
+source_url: "https://gitsummarize.com/"
+featured: false
+category:
+  - "api-docs"
+  - "developer-tools"
+  - "knowledge-management"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/gitsummarize.com.ico"
+markdown: "## Overview\n\nGitSummarize creates documentation for any GitHub repository on demand, so developers can understand an unfamiliar codebase quickly.\n\n## Links\n\n- Website: <https://gitsummarize.com/>\n\nListed under API Design & Documentation, Developer Tools, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

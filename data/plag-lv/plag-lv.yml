@@ -1,0 +1,13 @@
+name: "Plag.lv"
+description: "Plag.lv checks bachelor's, master's and course papers for plagiarism and AI-written text online, with free scores, detailed reports and editor assistance, in Latvian."
+source_url: "https://plag.lv/"
+featured: false
+category:
+  - "plagiarism-checkers"
+  - "ai-detectors"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/plag.lv.ico"
+markdown: "## Overview\n\nPlag.lv checks bachelor's, master's and course papers for plagiarism and AI-written text online, with free scores, detailed reports and editor assistance, in Latvian.\n\n## Links\n\n- Website: <https://plag.lv/>\n\nListed under Plagiarism Checkers, AI Content Detectors.\n"
+updated_at: "2026-12-07 19:52"

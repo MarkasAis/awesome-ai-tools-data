@@ -1,0 +1,13 @@
+name: "MindBridge AI"
+description: "MindBridge analyzes financial transactions to find errors and anomalies that existing checks can miss, supporting oversight for finance and audit teams."
+source_url: "https://mindbridge.ai/"
+featured: false
+category:
+  - "accounting"
+  - "data-analysis"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/mindbridge.ai.ico"
+markdown: "## Overview\n\nMindBridge analyzes financial transactions to find errors and anomalies that existing checks can miss, supporting oversight for finance and audit teams.\n\n## Links\n\n- Website: <https://mindbridge.ai/>\n\nListed under Accounting & Bookkeeping, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

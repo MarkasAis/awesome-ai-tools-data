@@ -1,0 +1,15 @@
+name: "Tura"
+description: "Tura is a local coding agent offering command line, terminal UI and graphical modes, released as open source. It limits context to each task, runs macro commands and verifies outcomes, aiming to use far fewer tokens."
+source_url: "https://github.com/Tura-AI/tura"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "local"
+  - "cli"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTura is a local coding agent offering command line, terminal UI and graphical modes, released as open source. It limits context to each task, runs macro commands and verifies outcomes, aiming to use far fewer tokens.\n\n## Links\n\n- Repository: <https://github.com/Tura-AI/tura>\n\nLicense: AGPL-3.0.\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Voxel51"
+description: "Voxel51, the team behind FiftyOne, offers a physical-AI data platform where engineers browse, curate and label multimodal datasets to locate model failures and correct the data."
+source_url: "https://voxel51.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "image-recognition"
+  - "ml-platforms"
+tags:
+  - "open-source"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/voxel51.com.ico"
+markdown: "## Overview\n\nVoxel51, the team behind FiftyOne, offers a physical-AI data platform where engineers browse, curate and label multimodal datasets to locate model failures and correct the data.\n\n## Links\n\n- Website: <https://voxel51.com/>\n\nListed under Data Analysis & BI, Image Recognition & Vision, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

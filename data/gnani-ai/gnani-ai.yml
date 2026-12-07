@@ -1,0 +1,14 @@
+name: "Gnani AI"
+description: "Gnani AI trains its own speech and language models and builds enterprise agents on top for voice, WhatsApp and chat, serving over 250 large customers."
+source_url: "https://www.gnani.ai/"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+  - "agent-builders"
+tags:
+  - "enterprise"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/gnani.ai.ico"
+markdown: "## Overview\n\nGnani AI trains its own speech and language models and builds enterprise agents on top for voice, WhatsApp and chat, serving over 250 large customers.\n\n## Links\n\n- Website: <https://www.gnani.ai/>\n\nListed under Voice Assistants & Voice Agents, Customer Support, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

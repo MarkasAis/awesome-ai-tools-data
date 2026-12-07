@@ -1,0 +1,14 @@
+name: "CrustData"
+description: "Crustdata sells real-time B2B data through an API covering over a billion people and 60 million companies, feeding AI agents for sales, recruiting and investing."
+source_url: "https://crustdata.com/"
+featured: false
+category:
+  - "lead-generation"
+  - "web-scraping"
+  - "sales-assistants"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/crustdata.com.ico"
+markdown: "## Overview\n\nCrustdata sells real-time B2B data through an API covering over a billion people and 60 million companies, feeding AI agents for sales, recruiting and investing.\n\n## Links\n\n- Website: <https://crustdata.com/>\n\nListed under Lead Generation, Web Scraping & Data Extraction, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "LAION"
+description: "LAION is a nonprofit group that shares open datasets, software and trained models so that anyone can do AI research or teaching."
+source_url: "https://laion.ai/"
+featured: false
+category:
+  - "open-source-models"
+  - "ml-platforms"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/laion.ai.ico"
+markdown: "## Overview\n\nLAION is a nonprofit group that shares open datasets, software and trained models so that anyone can do AI research or teaching.\n\n## Links\n\n- Website: <https://laion.ai/>\n\nListed under Open-Source Models, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

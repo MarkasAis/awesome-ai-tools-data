@@ -1,0 +1,13 @@
+name: "Unthread"
+description: "Unthread is a helpdesk with AI built in, working inside Slack and Microsoft Teams, handling tickets, answers and knowledge across IT, HR, support and revenue operations work."
+source_url: "https://unthread.io/"
+featured: false
+category:
+  - "customer-support"
+  - "workflow-automation"
+tags:
+  - "plugin"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/unthread.io.ico"
+markdown: "## Overview\n\nUnthread is a helpdesk with AI built in, working inside Slack and Microsoft Teams, handling tickets, answers and knowledge across IT, HR, support and revenue operations work.\n\n## Links\n\n- Website: <https://unthread.io/>\n\nListed under Customer Support, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Source Trace"
+description: "Source Trace works like git blame for AI: it shows which lines of each commit were written by AI and by which model, and compares committed and surviving code so teams can judge the return on their tools."
+source_url: "https://srctrace.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "data-analysis"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/srctrace.com.ico"
+markdown: "## Overview\n\nSource Trace works like git blame for AI: it shows which lines of each commit were written by AI and by which model, and compares committed and surviving code so teams can judge the return on their tools.\n\n## Links\n\n- Website: <https://srctrace.com/>\n\nListed under Developer Tools, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

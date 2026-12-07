@@ -1,0 +1,13 @@
+name: "Leap AI"
+description: "Leap is a creative studio that makes film, pictures, voice and design work through many current generation models, starting from ready recipes or an empty prompt box."
+source_url: "https://tryleap.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "video-generators"
+  - "photo-editors"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/tryleap.ai.ico"
+markdown: "## Overview\n\nLeap is a creative studio that makes film, pictures, voice and design work through many current generation models, starting from ready recipes or an empty prompt box.\n\n## Links\n\n- Website: <https://tryleap.ai/>\n\nListed under AI Image Generators, AI Video Generators, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

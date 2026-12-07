@@ -1,0 +1,12 @@
+name: "ruvector-economy-wasm"
+description: "CRDT-based autonomous credit economy in WASM for decentralized vector resource allocation and AI agent economics."
+source_url: "https://crates.io/crates/ruvector-economy-wasm"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nCRDT-based economy for AI agents.\r\n\r\n## Features\r\n\r\n- Autonomous credit allocation\r\n- Decentralized via CRDTs\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

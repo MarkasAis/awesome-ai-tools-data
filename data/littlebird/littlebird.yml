@@ -1,0 +1,15 @@
+name: "Littlebird"
+description: "Littlebird watches your screen, calls and apps to learn how you work, then lines up what to do next. Mac and Windows versions are free to try."
+source_url: "https://littlebird.ai/"
+featured: false
+category:
+  - "productivity-tools"
+  - "meeting-assistants"
+  - "knowledge-management"
+tags:
+  - "desktop-app"
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/littlebird.ai.ico"
+markdown: "## Overview\n\nLittlebird watches your screen, calls and apps to learn how you work, then lines up what to do next. Mac and Windows versions are free to try.\n\n## Links\n\n- Website: <https://littlebird.ai/>\n\nListed under Productivity Tools, Meeting Assistants, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

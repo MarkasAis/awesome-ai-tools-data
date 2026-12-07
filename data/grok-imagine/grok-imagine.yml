@@ -1,0 +1,13 @@
+name: "Grok Imagine"
+description: "Grok Imagine creates and edits images and animates them into video, with an agent mode for quick iteration."
+source_url: "https://grok.com/imagine"
+featured: false
+category:
+  - "image-generators"
+  - "video-generators"
+  - "image-to-video"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/grok.com.ico"
+markdown: "## Overview\n\nGrok Imagine creates and edits images and animates them into video, with an agent mode for quick iteration.\n\n## Links\n\n- Website: <https://grok.com/imagine>\n\nListed under AI Image Generators, AI Video Generators, Image to Video.\n"
+updated_at: "2026-12-07 19:52"

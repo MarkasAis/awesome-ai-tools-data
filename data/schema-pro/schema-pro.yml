@@ -1,0 +1,11 @@
+name: "Schema Pro"
+description: "WordPress plugin for automated Schema markup generation. Helps WordPress site owners implement structured data across their sites to improve content visibility in AI search engines."
+source_url: "https://wpschema.com/"
+featured: false
+category:
+  - "ai-search-visibility"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/wpschema.com.ico"
+markdown: "## Overview\r\n\r\nSchema Pro is a WordPress plugin that automates Schema markup generation across WordPress sites, helping implement structured data for improved AI search visibility.\r\n\r\n## Features\r\n\r\n- WordPress plugin for Schema markup\r\n- Automated structured data generation\r\n- Site-wide Schema implementation\r\n- AI search visibility improvement\r\n\r\n## Pricing\r\n\r\nPaid WordPress plugin; specific pricing not disclosed on the listing page.\n"
+updated_at: "2026-12-07 19:52"

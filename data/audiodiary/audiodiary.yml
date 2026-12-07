@@ -1,0 +1,16 @@
+name: "AudioDiary"
+description: "AudioDiary is a voice journal: talk instead of typing and get a transcript, mood insights and optional AI-written reflections. It has apps for iPhone, Android and Mac and a web version."
+source_url: "https://audiodiary.ai/"
+featured: false
+category:
+  - "note-taking"
+  - "mental-health"
+  - "speech-to-text"
+tags:
+  - "mobile-app"
+  - "desktop-app"
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/audiodiary.ai.ico"
+markdown: "## Overview\n\nAudioDiary is a voice journal: talk instead of typing and get a transcript, mood insights and optional AI-written reflections. It has apps for iPhone, Android and Mac and a web version.\n\n## Links\n\n- Website: <https://audiodiary.ai/>\n\nListed under Notes, Mental Health & Wellbeing, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

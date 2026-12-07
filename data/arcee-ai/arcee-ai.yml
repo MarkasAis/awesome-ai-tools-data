@@ -1,0 +1,14 @@
+name: "Arcee AI"
+description: "Arcee is a US lab building language models with open weights, transparent and tunable, meant to run on devices, private servers or any cloud."
+source_url: "https://arcee.ai/"
+featured: false
+category:
+  - "open-source-models"
+  - "llms"
+  - "model-apis-hosting"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/arcee.ai.ico"
+markdown: "## Overview\n\nArcee is a US lab building language models with open weights, transparent and tunable, meant to run on devices, private servers or any cloud.\n\n## Links\n\n- Website: <https://arcee.ai/>\n\nListed under Open-Source Models, Large Language Models, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

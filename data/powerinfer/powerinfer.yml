@@ -1,0 +1,14 @@
+name: "PowerInfer"
+description: "PowerInfer is an inference engine for running large language models quickly on a local machine, built for people who deploy models on their own hardware."
+source_url: "https://github.com/Tiiny-AI/PowerInfer"
+featured: false
+category:
+  - "local-ai"
+  - "model-apis-hosting"
+tags:
+  - "open-source"
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPowerInfer is an inference engine for running large language models quickly on a local machine, built for people who deploy models on their own hardware.\n\n## Links\n\n- Repository: <https://github.com/Tiiny-AI/PowerInfer>\n\nLicense: MIT.\n\nListed under Local AI, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

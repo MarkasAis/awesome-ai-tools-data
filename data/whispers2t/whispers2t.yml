@@ -1,0 +1,13 @@
+name: "WhisperS2T"
+description: "WhisperS2T is a faster transcription pipeline built around OpenAI's Whisper that can run on several inference engines, for developers handling lots of audio."
+source_url: "https://github.com/shashikg/WhisperS2T"
+featured: false
+category:
+  - "speech-to-text"
+  - "transcription"
+tags:
+  - "open-source"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nWhisperS2T is a faster transcription pipeline built around OpenAI's Whisper that can run on several inference engines, for developers handling lots of audio.\n\n## Links\n\n- Repository: <https://github.com/shashikg/WhisperS2T>\n\nLicense: MIT.\n\nListed under Speech to Text, Transcription.\n"
+updated_at: "2026-12-07 19:52"

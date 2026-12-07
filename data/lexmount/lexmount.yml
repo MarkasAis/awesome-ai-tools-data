@@ -1,0 +1,13 @@
+name: "Lexmount"
+description: "Lexmount provides cloud browsers that AI agents and Playwright scripts can drive, plus an API that pulls structured content from web pages."
+source_url: "https://browser.lexmount.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "web-scraping"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/browser.lexmount.com.ico"
+markdown: "## Overview\n\nLexmount provides cloud browsers that AI agents and Playwright scripts can drive, plus an API that pulls structured content from web pages.\n\n## Links\n\n- Website: <https://browser.lexmount.com/>\n\nListed under Agent Infrastructure, Web Scraping & Data Extraction.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Evidently"
+description: "Open-source Python library for evaluating, testing, and monitoring ML and LLM systems with 100+ built-in metrics for data quality, drift detection, and LLM output quality."
+source_url: "https://github.com/evidentlyai/evidently"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Evidently\r\n\r\n## Overview\r\n\r\nEvidently is an open-source Python library for evaluating, testing, and monitoring ML and LLM systems with 100+ built-in metrics for data quality, drift detection, and LLM output quality.\r\n\r\n## Features\r\n\r\n- ML and LLM system evaluation\r\n- Testing\r\n- Monitoring\r\n- 100+ built-in metrics\r\n- Data quality\r\n- Drift detection\r\n- LLM output quality\r\n- Open source\r\n\r\n## Pricing\r\n\r\nOpen core (free tier with paid features).\n"
+updated_at: "2026-12-07 19:52"

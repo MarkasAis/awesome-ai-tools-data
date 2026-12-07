@@ -1,0 +1,13 @@
+name: "Soundverse AI"
+description: "Soundverse AI makes voices, tracks and clips from typed prompts, with an agent that directs the work, and it can be tried for free."
+source_url: "https://soundverse.ai/"
+featured: false
+category:
+  - "music-generators"
+  - "video-generators"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/soundverse.ai.ico"
+markdown: "## Overview\n\nSoundverse AI makes voices, tracks and clips from typed prompts, with an agent that directs the work, and it can be tried for free.\n\n## Links\n\n- Website: <https://soundverse.ai/>\n\nListed under Music Generators, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

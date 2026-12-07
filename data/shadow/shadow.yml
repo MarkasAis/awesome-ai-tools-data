@@ -1,0 +1,13 @@
+name: "Shadow"
+description: "Shadow records your calls without any meeting bot and keeps each as a Markdown file you own, suited to Obsidian and your own agents. Free to start."
+source_url: "https://shadow.do/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "recorders-note-takers"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/shadow.do.ico"
+markdown: "## Overview\n\nShadow records your calls without any meeting bot and keeps each as a Markdown file you own, suited to Obsidian and your own agents. Free to start.\n\n## Links\n\n- Website: <https://shadow.do/>\n\nListed under Meeting Assistants, Recorders & Note Takers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "心流"
+description: "An AI helper for looking things up, from everyday trivia to academic paper topics, bringing several models together to answer and summarize."
+source_url: "https://iflow.cn/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "research-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/iflow.cn.ico"
+markdown: "## Overview\n\nAn AI helper for looking things up, from everyday trivia to academic paper topics, bringing several models together to answer and summarize.\n\n## Links\n\n- Website: <https://iflow.cn/>\n\nListed under AI Search Engines, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

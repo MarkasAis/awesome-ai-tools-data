@@ -1,0 +1,12 @@
+name: "AccuRanker"
+description: "SERP tracking tool with AI insights for monitoring keyword rankings and search visibility."
+source_url: "https://www.accuranker.com/"
+featured: false
+category:
+  - "ai-search-visibility"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/accuranker.com.ico"
+markdown: "## Overview\r\n\r\nAccuRanker is a SERP tracking tool that provides AI-powered insights for monitoring keyword rankings, search visibility, and competitor performance.\r\n\r\n## Features\r\n\r\n- SERP rank tracking\r\n- AI-powered insights\r\n- Keyword ranking monitoring\r\n- Competitor tracking\r\n- Search visibility metrics\r\n- API access\r\n\r\n## Pricing\r\n\r\nPaid subscription. Visit the official website for pricing details.\n"
+updated_at: "2026-12-07 19:52"

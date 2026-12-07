@@ -1,0 +1,11 @@
+name: "EmbeddingGemma-300M"
+description: "EmbeddingGemma-300M is a lightweight multilingual text embedding model from Google DeepMind, based on Gemma 3. Its 300M parameters run on-device in under 200MB of RAM with quantization."
+source_url: "https://huggingface.co/google/embeddinggemma-300m"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nEmbeddingGemma-300M is a compact multilingual text embedding model developed by Google DeepMind, derived from the Gemma 3 foundation model. With just 300 million parameters, it is purpose-built for on-device deployment on laptops, tablets, and mobile devices while delivering strong performance across multilingual retrieval and semantic similarity tasks.\r\n\r\n## Features\r\n\r\n- **Multilingual coverage**: Trained on data spanning 100+ languages, supporting cross-lingual and multilingual retrieval, clustering, and classification\r\n- **Compact and efficient**: Runs in under 200MB RAM with quantization; generates embeddings in less than 22ms on EdgeTPU, ideal for real-time and edge applications\r\n- **Matryoshka Representation Learning (MRL)**: Supports output truncation from 768 → 512 → 256 → 128 dimensions, enabling flexible tradeoffs between storage and precision\r\n- **Strong benchmark performance**: Rivals much larger models on MTEB benchmarks despite its compact size\r\n\r\n## Usage Considerations\r\n\r\n- EmbeddingGemma activations do not support float16; use float32 or bfloat16 as needed\r\n- Maximum input length of 2048 tokens, sufficient for most retrieval tasks but shorter than some larger embedding models\r\n\r\n## Deployment\r\n\r\n- Available on Hugging Face\r\n- Optimized for EdgeTPU and edge device deployment\r\n- Suitable for mobile, laptop, and tablet inference\n"
+updated_at: "2026-12-07 19:52"

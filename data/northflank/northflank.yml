@@ -1,0 +1,13 @@
+name: "Northflank"
+description: "Developer platform offering ephemeral environments, preview deployments, and managed infrastructure for running code. Supports automated environment creation for AI agent workflows."
+source_url: "https://northflank.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/northflank.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://northflank.com/>\n"
+updated_at: "2026-12-07 19:52"

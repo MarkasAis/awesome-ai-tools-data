@@ -1,0 +1,13 @@
+name: "Binder"
+description: "Free service for building and sharing interactive computing environments from Git repositories, powered by Jupyter and BinderHub. Enables ephemeral code execution environments without local setup."
+source_url: "https://mybinder.org/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "free-plan"
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/mybinder.org.ico"
+markdown: "## Pricing\r\n\r\nFree.\r\n\r\n## Links\r\n\r\n- Website: <https://mybinder.org/>\r\n- Repository: <https://github.com/jupyterhub/binderhub>\r\n\r\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 19:52"

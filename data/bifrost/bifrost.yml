@@ -1,0 +1,14 @@
+name: "Bifrost"
+description: "Go-native, OpenAI-compatible gateway for runtime AI governance at the model and tool boundary, enforcing guardrails, rate limits, fine-grained access controls, and usage tracking while supporting MCP gateway flows with logs, metrics, and tracing."
+source_url: "https://github.com/maximhq/bifrost"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nBifrost is a Go-native, OpenAI-compatible gateway for runtime AI governance.\r\n\r\n## Features\r\n\r\n- OpenAI-compatible gateway\r\n- Guardrails enforcement\r\n- Rate limits\r\n- Fine-grained access controls\r\n- Usage tracking\r\n- MCP gateway flows\r\n- Logs, metrics, and tracing\r\n- Written in Go\r\n\r\n## Deployment\r\n\r\nSelf-hosted\r\n\r\n## License\r\n\r\nNot specified\n"
+updated_at: "2026-12-07 19:52"

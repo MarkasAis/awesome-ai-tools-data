@@ -1,0 +1,13 @@
+name: "GMPlus"
+description: "GMPlus is a free Google Maps scraper that collects business names, phone numbers, emails, websites and ratings, exporting them as CSV, XLSX or JSON."
+source_url: "https://gmplus.io/"
+featured: false
+category:
+  - "web-scraping"
+  - "lead-generation"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/gmplus.io.ico"
+markdown: "## Overview\n\nGMPlus is a free Google Maps scraper that collects business names, phone numbers, emails, websites and ratings, exporting them as CSV, XLSX or JSON.\n\n## Links\n\n- Website: <https://gmplus.io/>\n\nListed under Web Scraping & Data Extraction, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

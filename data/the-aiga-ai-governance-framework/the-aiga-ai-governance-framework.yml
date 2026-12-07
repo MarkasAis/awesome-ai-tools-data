@@ -1,0 +1,11 @@
+name: "The AIGA AI Governance Framework"
+description: "The AIGA AI Governance Framework is a framework for AI governance adopted by organizations to manage AI risks and compliance."
+source_url: "https://ai-governance.eu/"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ai-governance.eu.ico"
+markdown: "## Overview\r\n\r\nThe AIGA AI Governance Framework is a framework for AI governance adopted by organizations to manage AI risks and compliance.\r\n\r\n## Features\r\n\r\n- AI governance framework\r\n- AI risk management\r\n- Compliance support\r\n\r\n## Pricing\r\n\r\nFree access.\n"
+updated_at: "2026-12-07 19:52"

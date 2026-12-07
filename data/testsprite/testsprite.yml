@@ -1,0 +1,15 @@
+name: "TestSprite"
+description: "TestSprite is an AI testing agent that creates end-to-end tests, reruns them with every code change and reports what broke. It runs from the CLI, CI, a browser, or an IDE through MCP."
+source_url: "https://testsprite.com/"
+featured: false
+category:
+  - "testing-qa"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "cli"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/testsprite.com.ico"
+markdown: "## Overview\n\nTestSprite is an AI testing agent that creates end-to-end tests, reruns them with every code change and reports what broke. It runs from the CLI, CI, a browser, or an IDE through MCP.\n\n## Links\n\n- Website: <https://testsprite.com/>\n\nListed under Testing & QA, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

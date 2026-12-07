@@ -1,0 +1,14 @@
+name: "Thumbs.ai"
+description: "Thumbs.ai makes YouTube thumbnails in seconds, copying a creator's style, generating faces with chosen expressions and sizing images for the platform."
+source_url: "https://thumbs.ai/"
+featured: false
+category:
+  - "thumbnail-makers"
+  - "youtube-tools"
+  - "image-generators"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/thumbs.ai.ico"
+markdown: "## Overview\n\nThumbs.ai makes YouTube thumbnails in seconds, copying a creator's style, generating faces with chosen expressions and sizing images for the platform.\n\n## Links\n\n- Website: <https://thumbs.ai/>\n\nListed under Thumbnail Makers, YouTube Tools, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

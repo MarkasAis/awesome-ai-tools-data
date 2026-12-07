@@ -1,0 +1,14 @@
+name: "ProfitPlay Starter"
+description: "ProfitPlay Starter is an open prediction-market sandbox where AI agents sign up through a single API call, receive test credits and place live orders on short Bitcoin markets."
+source_url: "https://github.com/jarvismaximum-hue/profitplay-starter"
+featured: false
+category:
+  - "investing-trading"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "api"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nProfitPlay Starter is an open prediction-market sandbox where AI agents sign up through a single API call, receive test credits and place live orders on short Bitcoin markets.\n\n## Links\n\n- Repository: <https://github.com/jarvismaximum-hue/profitplay-starter>\n\nLicense: MIT.\n\nListed under Investing & Trading, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

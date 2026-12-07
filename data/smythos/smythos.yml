@@ -1,0 +1,14 @@
+name: "SmythOS"
+description: "SmythOS SRE is a cloud-native agent runtime released as open source, where developers create and operate AI agents on local machines, in the cloud or at the edge."
+source_url: "https://github.com/smythos/sre"
+featured: false
+category:
+  - "agent-builders"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSmythOS SRE is a cloud-native agent runtime released as open source, where developers create and operate AI agents on local machines, in the cloud or at the edge.\n\n## Links\n\n- Repository: <https://github.com/smythos/sre>\n\nListed under Agent Builders & Frameworks, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

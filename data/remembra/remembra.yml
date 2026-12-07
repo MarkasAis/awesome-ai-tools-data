@@ -1,0 +1,15 @@
+name: "Remembra"
+description: "Remembra gives AI agents lasting semantic memory from a store you host yourself, with retrieval, a knowledge graph and handoff notes derived from git that brief the next coding agent."
+source_url: "https://github.com/remembra-ai/remembra"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "knowledge-management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "cli"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nRemembra gives AI agents lasting semantic memory from a store you host yourself, with retrieval, a knowledge graph and handoff notes derived from git that brief the next coding agent.\n\n## Links\n\n- Repository: <https://github.com/remembra-ai/remembra>\n\nLicense: MIT.\n\nListed under Agent Infrastructure, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

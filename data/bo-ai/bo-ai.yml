@@ -1,0 +1,13 @@
+name: "Bo AI"
+description: "Bo is an iMessage-style helper that keeps you organized and healthy by logging meals, workouts and sleep, managing your calendar and answering questions by text."
+source_url: "https://getbo.com/"
+featured: false
+category:
+  - "personal-assistants"
+  - "sports-fitness"
+tags:
+  - "mobile-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/getbo.com.ico"
+markdown: "## Overview\n\nBo is an iMessage-style helper that keeps you organized and healthy by logging meals, workouts and sleep, managing your calendar and answering questions by text.\n\n## Links\n\n- Website: <https://getbo.com/>\n\nListed under Personal Assistants, Sports & Fitness.\n"
+updated_at: "2026-12-07 19:52"

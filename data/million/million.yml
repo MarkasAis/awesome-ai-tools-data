@@ -1,0 +1,12 @@
+name: "Million"
+description: "Million is a lab doing research on AI models, testing how good they are at producing original creations."
+source_url: "https://million.dev/"
+featured: false
+category:
+  - "research-tools"
+  - "llmops-observability"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/million.dev.ico"
+markdown: "## Overview\n\nMillion is a lab doing research on AI models, testing how good they are at producing original creations.\n\n## Links\n\n- Website: <https://million.dev/>\n\nListed under Research Tools, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

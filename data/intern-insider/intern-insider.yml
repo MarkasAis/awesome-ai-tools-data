@@ -1,0 +1,12 @@
+name: "Intern Insider"
+description: "Intern Insider lists internships across Canada and the US for students, updated daily, with application helpers, recruiter contacts and a tracker."
+source_url: "https://interninsider.me/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/interninsider.me.ico"
+markdown: "## Overview\n\nIntern Insider lists internships across Canada and the US for students, updated daily, with application helpers, recruiter contacts and a tracker.\n\n## Links\n\n- Website: <https://interninsider.me/>\n\nListed under Job Search, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

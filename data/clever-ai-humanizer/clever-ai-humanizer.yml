@@ -1,0 +1,13 @@
+name: "Clever AI Humanizer"
+description: "Clever AI Humanizer rewrites machine-generated text so it sounds natural and human, as a free tool with no word cap."
+source_url: "https://cleverhumanizer.ai/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "rewriting-paraphrasing"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/cleverhumanizer.ai.ico"
+markdown: "## Overview\n\nClever AI Humanizer rewrites machine-generated text so it sounds natural and human, as a free tool with no word cap.\n\n## Links\n\n- Website: <https://cleverhumanizer.ai/>\n\nListed under AI Humanizers, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

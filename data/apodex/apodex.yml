@@ -1,0 +1,12 @@
+name: "Apodex"
+description: "Apodex does deep research on hard questions with no known answer, verifying every step and returning evidence-backed briefs."
+source_url: "https://apodex.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "ai-search-engines"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/apodex.ai.ico"
+markdown: "## Overview\n\nApodex does deep research on hard questions with no known answer, verifying every step and returning evidence-backed briefs.\n\n## Links\n\n- Website: <https://apodex.ai/>\n\nListed under Research Tools, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

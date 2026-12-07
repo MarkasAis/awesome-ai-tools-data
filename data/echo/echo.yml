@@ -1,0 +1,15 @@
+name: "Echo"
+description: "Echo is a free desktop voice changer for PC and Mac with a library of AI voices, live effects and a soundboard for games, streams and chats, running locally."
+source_url: "https://voicechanger.live/"
+featured: false
+category:
+  - "voice-changers"
+  - "voice-cloning"
+tags:
+  - "desktop-app"
+  - "free-plan"
+  - "local"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/voicechanger.live.ico"
+markdown: "## Overview\n\nEcho is a free desktop voice changer for PC and Mac with a library of AI voices, live effects and a soundboard for games, streams and chats, running locally.\n\n## Links\n\n- Website: <https://voicechanger.live/>\n\nListed under Voice Changers, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

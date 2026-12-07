@@ -1,0 +1,11 @@
+name: "PresentationGPT"
+description: "PresentationGPT builds PowerPoint and Google Slides decks from a prompt within seconds, with slides you can then customize."
+source_url: "https://presentationgpt.com/"
+featured: false
+category:
+  - "presentations"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/presentationgpt.com.ico"
+markdown: "## Overview\n\nPresentationGPT builds PowerPoint and Google Slides decks from a prompt within seconds, with slides you can then customize.\n\n## Links\n\n- Website: <https://presentationgpt.com/>\n\nListed under Presentation Makers.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Archshaper"
+description: "Archshaper builds editable 2D site plans, 3D surroundings and site studies for actual places in a browser, with a preview before exporting to CAD."
+source_url: "https://archshaper.com/"
+featured: false
+category:
+  - "interior-architecture"
+  - "3d-generators"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/archshaper.com.ico"
+markdown: "## Overview\n\nArchshaper builds editable 2D site plans, 3D surroundings and site studies for actual places in a browser, with a preview before exporting to CAD.\n\n## Links\n\n- Website: <https://archshaper.com/>\n\nListed under Interior & Architecture, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

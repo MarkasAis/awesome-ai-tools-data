@@ -1,0 +1,15 @@
+name: "Goldfish"
+description: "Companion for macOS and Windows that remembers your work and drafts replies in your own tone wherever you type, built with privacy in mind."
+source_url: "https://goldfish.sh/"
+featured: false
+category:
+  - "writing-assistants"
+  - "personal-assistants"
+  - "email-assistants"
+tags:
+  - "desktop-app"
+  - "privacy-focused"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/goldfish.sh.ico"
+markdown: "## Overview\n\nCompanion for macOS and Windows that remembers your work and drafts replies in your own tone wherever you type, built with privacy in mind.\n\n## Links\n\n- Website: <https://goldfish.sh/>\n\nListed under Writing Assistants, Personal Assistants, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

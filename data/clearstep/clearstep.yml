@@ -1,0 +1,13 @@
+name: "Clearstep"
+description: "Hospitals and health systems rely on this vendor's clinical AI agents to triage patients, book visits and steer people toward appropriate care, built on nurse-written protocols with an Epic connection."
+source_url: "https://clearstep.health/"
+featured: false
+category:
+  - "health-medicine"
+  - "calendar-scheduling"
+tags:
+  - "enterprise"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/clearstep.health.ico"
+markdown: "## Overview\n\nHospitals and health systems rely on this vendor's clinical AI agents to triage patients, book visits and steer people toward appropriate care, built on nurse-written protocols with an Epic connection.\n\n## Links\n\n- Website: <https://clearstep.health/>\n\nListed under Health & Medicine, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

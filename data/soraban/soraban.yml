@@ -1,0 +1,14 @@
+name: "Soraban"
+description: "Soraban handles client intake, preparation and delivery for accounting firms preparing individual, partnership, corporate and trust tax returns, with AI doing the grunt work."
+source_url: "https://soraban.com/"
+featured: false
+category:
+  - "tax"
+  - "accounting"
+  - "document-assistants"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/soraban.com.ico"
+markdown: "## Overview\n\nSoraban handles client intake, preparation and delivery for accounting firms preparing individual, partnership, corporate and trust tax returns, with AI doing the grunt work.\n\n## Links\n\n- Website: <https://soraban.com/>\n\nListed under Tax, Accounting & Bookkeeping, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

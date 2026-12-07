@@ -1,0 +1,13 @@
+name: "emojis.com"
+description: "emojis.com turns a text idea into a custom emoji for Slack or Discord in one click, and can also make icons and brand assets; free to use."
+source_url: "https://emojis.com/"
+featured: false
+category:
+  - "emoji-sticker-gif"
+  - "logo-icon-makers"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/emojis.com.ico"
+markdown: "## Overview\n\nemojis.com turns a text idea into a custom emoji for Slack or Discord in one click, and can also make icons and brand assets; free to use.\n\n## Links\n\n- Website: <https://emojis.com/>\n\nListed under Emoji, Sticker & GIF Makers, Logo & Icon Makers.\n"
+updated_at: "2026-12-07 19:52"

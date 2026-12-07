@@ -1,0 +1,13 @@
+name: "Orimon AI"
+description: "Orimon builds chatbot agents that talk with website visitors and existing users to support sales, customer service and engagement."
+source_url: "https://orimon.ai/"
+featured: false
+category:
+  - "chatbot-builders"
+  - "customer-support"
+  - "sales-assistants"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/orimon.ai.ico"
+markdown: "## Overview\n\nOrimon builds chatbot agents that talk with website visitors and existing users to support sales, customer service and engagement.\n\n## Links\n\n- Website: <https://orimon.ai/>\n\nListed under Chatbot Builders, Customer Support, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

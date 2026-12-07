@@ -1,0 +1,15 @@
+name: "Iternal"
+description: "Iternal offers enterprise AI consulting, executive training and software, including AirgapAI for fully local AI and Blockify for improving data accuracy."
+source_url: "https://iternal.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "local-ai"
+  - "courses-tutorials"
+tags:
+  - "enterprise"
+  - "local"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/iternal.ai.ico"
+markdown: "## Overview\n\nIternal offers enterprise AI consulting, executive training and software, including AirgapAI for fully local AI and Blockify for improving data accuracy.\n\n## Links\n\n- Website: <https://iternal.ai/>\n\nListed under Knowledge Bases, Local AI, Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

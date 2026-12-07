@@ -1,0 +1,12 @@
+name: "Times of My Life"
+description: "Times of My Life is a free virtual biographer for recording, keeping and sharing your life stories and your family's, including photos and other media."
+source_url: "https://timesofmy.life/"
+featured: false
+category:
+  - "creative-writing"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/timesofmy.life.ico"
+markdown: "## Overview\n\nTimes of My Life is a free virtual biographer for recording, keeping and sharing your life stories and your family's, including photos and other media.\n\n## Links\n\n- Website: <https://timesofmy.life/>\n\nListed under Story & Book Writing.\n"
+updated_at: "2026-12-07 19:52"

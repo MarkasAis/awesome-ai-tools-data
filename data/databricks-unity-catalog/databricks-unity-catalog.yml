@@ -1,0 +1,13 @@
+name: "Databricks Unity Catalog"
+description: "Databricks Unity Catalog is a data and AI governance solution for cataloging assets, managing access, and auditing lineage. It integrates with the Databricks lakehouse platform. Pricing is enterprise paid."
+source_url: "https://www.databricks.com/product/unity-catalog"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "enterprise"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/databricks.com.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://www.databricks.com/product/unity-catalog>\n"
+updated_at: "2026-12-07 19:52"

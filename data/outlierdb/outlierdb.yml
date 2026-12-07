@@ -1,0 +1,12 @@
+name: "OutlierDB"
+description: "OutlierDB is a Brazilian Jiu-Jitsu database with professional match analyses and training sequences, searchable with AI."
+source_url: "https://outlierdb.com/"
+featured: false
+category:
+  - "sports-fitness"
+  - "data-analysis"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/outlierdb.com.ico"
+markdown: "## Overview\n\nOutlierDB is a Brazilian Jiu-Jitsu database with professional match analyses and training sequences, searchable with AI.\n\n## Links\n\n- Website: <https://outlierdb.com/>\n\nListed under Sports & Fitness, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

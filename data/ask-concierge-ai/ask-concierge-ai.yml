@@ -1,0 +1,12 @@
+name: "Ask Concierge AI"
+description: "Ask Concierge AI is an assistant that connects to common SaaS apps so you can pull data and automate tasks by asking in chat."
+source_url: "https://concierge.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "productivity-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/concierge.ai.ico"
+markdown: "## Overview\n\nAsk Concierge AI is an assistant that connects to common SaaS apps so you can pull data and automate tasks by asking in chat.\n\n## Links\n\n- Website: <https://concierge.ai/>\n\nListed under Personal Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

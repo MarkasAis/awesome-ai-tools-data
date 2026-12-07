@@ -1,0 +1,14 @@
+name: "Intercom"
+description: "Intercom is a customer-support-focused platform with built-in AI agents like Fin, which can resolve queries, take actions across tools like Shopify and Salesforce, and continuously improve based on performance. It is designed for customer support teams and deployment is cloud-based."
+source_url: "https://www.intercom.com/"
+featured: false
+category:
+  - "customer-support"
+  - "ai-chatbots"
+  - "crm"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/intercom.com.ico"
+markdown: "## Overview\r\n\r\nIntercom is a customer-support-focused platform with built-in AI agents. Its AI agent Fin can resolve customer queries, take actions across connected tools like Shopify and Salesforce, and continuously improve based on performance data.\r\n\r\n## Features\r\n\r\n- Fin AI agent for customer support\r\n- Query resolution across connected tools\r\n- Actions across Shopify, Salesforce, and other platforms\r\n- Continuous improvement based on performance\r\n\r\n## Pricing\r\n\r\nPricing details not specified in the source.\r\n\r\n## Deployment\r\n\r\nCloud-based.\n"
+updated_at: "2026-12-07 19:52"

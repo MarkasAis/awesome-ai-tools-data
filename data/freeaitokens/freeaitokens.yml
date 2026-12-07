@@ -1,0 +1,15 @@
+name: "FreeAITokens"
+description: "FreeAITokens is a desktop app and local endpoint that spreads your requests over the free allowances of AI providers, switching to another when one runs out, letting you run AI tools with no paid plan."
+source_url: "https://freeaitokens.co/"
+featured: false
+category:
+  - "llm-gateways"
+  - "model-apis-hosting"
+tags:
+  - "desktop-app"
+  - "local"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/freeaitokens.co.ico"
+markdown: "## Overview\n\nFreeAITokens is a desktop app and local endpoint that spreads your requests over the free allowances of AI providers, switching to another when one runs out, letting you run AI tools with no paid plan.\n\n## Links\n\n- Website: <https://freeaitokens.co/>\n\nListed under LLM Gateways & Routers, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

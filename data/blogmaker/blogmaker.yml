@@ -1,0 +1,14 @@
+name: "BlogMaker"
+description: "Blogmaker lets you start a blog, or a full site with a blog inside, on your own domain; a free trial runs seven days, and pricing begins at $19 a year."
+source_url: "https://blogmaker.app/"
+featured: false
+category:
+  - "blog-writing"
+  - "website-builders"
+  - "seo-writing"
+tags:
+  - "free-trial"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/blogmaker.app.ico"
+markdown: "## Overview\n\nBlogmaker lets you start a blog, or a full site with a blog inside, on your own domain; a free trial runs seven days, and pricing begins at $19 a year.\n\n## Links\n\n- Website: <https://blogmaker.app/>\n\nListed under Blog Writing, AI Website Builders, SEO Writing.\n"
+updated_at: "2026-12-07 19:52"

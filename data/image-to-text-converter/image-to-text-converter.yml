@@ -1,0 +1,13 @@
+name: "Image to Text Converter"
+description: "A free web tool that pulls text out of pictures and scans and returns it as editable text, with support for several languages."
+source_url: "https://imagetotext.me/"
+featured: false
+category:
+  - "ocr"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/imagetotext.me.ico"
+markdown: "## Overview\n\nA free web tool that pulls text out of pictures and scans and returns it as editable text, with support for several languages.\n\n## Links\n\n- Website: <https://imagetotext.me/>\n\nListed under OCR.\n"
+updated_at: "2026-12-07 19:52"

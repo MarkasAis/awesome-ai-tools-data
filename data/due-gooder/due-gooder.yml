@@ -1,0 +1,13 @@
+name: "Due Gooder"
+description: "Due Gooder pulls deadlines from a course syllabus or LMS, builds a study timetable from them and syncs it with Google Calendar."
+source_url: "https://duegooder.com/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "learning-assistants"
+  - "document-extraction"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/duegooder.com.ico"
+markdown: "## Overview\n\nDue Gooder pulls deadlines from a course syllabus or LMS, builds a study timetable from them and syncs it with Google Calendar.\n\n## Links\n\n- Website: <https://duegooder.com/>\n\nListed under Calendar & Scheduling, Learning Assistants, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

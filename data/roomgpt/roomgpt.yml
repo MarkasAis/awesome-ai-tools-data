@@ -1,0 +1,13 @@
+name: "RoomGPT"
+description: "RoomGPT is an AI interior designer that generates redesigned rooms in seconds, for people planning a new look for their home."
+source_url: "https://roomgpt.io/"
+featured: false
+category:
+  - "interior-architecture"
+  - "image-to-image"
+  - "design-assistants"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/roomgpt.io.ico"
+markdown: "## Overview\n\nRoomGPT is an AI interior designer that generates redesigned rooms in seconds, for people planning a new look for their home.\n\n## Links\n\n- Website: <https://roomgpt.io/>\n\nListed under Interior & Architecture, Image to Image, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

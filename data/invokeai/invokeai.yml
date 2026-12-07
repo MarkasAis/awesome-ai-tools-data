@@ -1,0 +1,14 @@
+name: "InvokeAI"
+description: "InvokeAI is a creative toolkit and desktop application built on Stable Diffusion, running on Windows, Mac and Linux, including graphics cards with just 4 GB of memory."
+source_url: "https://v6.invoke.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "text-to-image"
+tags:
+  - "local"
+  - "desktop-app"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/v6.invoke.ai.ico"
+markdown: "## Overview\n\nInvokeAI is a creative toolkit and desktop application built on Stable Diffusion, running on Windows, Mac and Linux, including graphics cards with just 4 GB of memory.\n\n## Links\n\n- Website: <https://v6.invoke.ai/>\n\nListed under AI Image Generators, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

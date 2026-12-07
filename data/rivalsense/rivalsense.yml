@@ -1,0 +1,14 @@
+name: "RivalSense"
+description: "RivalSense watches rival firms, partners and portfolio holdings and sends a weekly curated briefing, compiled from over 80 sources, to your inbox or Slack."
+source_url: "https://rivalsense.co/"
+featured: false
+category:
+  - "research-tools"
+  - "marketing-analytics"
+  - "sales-assistants"
+tags:
+  - "plugin"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/rivalsense.co.ico"
+markdown: "## Overview\n\nRivalSense watches rival firms, partners and portfolio holdings and sends a weekly curated briefing, compiled from over 80 sources, to your inbox or Slack.\n\n## Links\n\n- Website: <https://rivalsense.co/>\n\nListed under Research Tools, Marketing Analytics, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

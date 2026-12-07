@@ -1,0 +1,15 @@
+name: "AnyModelBot"
+description: "AnyModelBot is a local-first assistant app for creating your own bots on over 70 models, reachable from a desktop app, WeChat or Feishu."
+source_url: "https://github.com/modelflare-ai/AnyModelBot"
+featured: false
+category:
+  - "personal-assistants"
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "local"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAnyModelBot is a local-first assistant app for creating your own bots on over 70 models, reachable from a desktop app, WeChat or Feishu.\n\n## Links\n\n- Repository: <https://github.com/modelflare-ai/AnyModelBot>\n\nLicense: MIT.\n\nListed under Personal Assistants, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

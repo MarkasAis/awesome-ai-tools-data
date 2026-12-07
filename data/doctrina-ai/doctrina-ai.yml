@@ -1,0 +1,14 @@
+name: "Doctrina AI"
+description: "Doctrina AI is an education platform that generates quizzes and exams, improves class notes, helps write essays, and supports several languages."
+source_url: "https://doctrina.ai/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+  - "academic-writing"
+tags:
+  - "multilingual"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/doctrina.ai.ico"
+markdown: "## Overview\n\nDoctrina AI is an education platform that generates quizzes and exams, improves class notes, helps write essays, and supports several languages.\n\n## Links\n\n- Website: <https://doctrina.ai/>\n\nListed under Quizzes & Flashcards, Learning Assistants, Essay & Academic Writing.\n"
+updated_at: "2026-12-07 19:52"

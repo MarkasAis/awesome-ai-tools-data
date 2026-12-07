@@ -1,0 +1,18 @@
+name: "Coder"
+description: "Platform for provisioning remote development environments on any infrastructure, with self-hosted and managed options. Supports Terraform-based workspace provisioning and team access controls."
+source_url: "https://coder.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "devops-cloud"
+  - "team-collaboration"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "enterprise"
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/coder.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://coder.com/>\r\n- Repository: <https://github.com/coder/coder>\r\n\r\nLicense: Apache 2.0.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Dex"
+description: "Dex gives your coding agent open-source skills for analytics work: it profiles a warehouse without writing to it, flags PII, checks joins, drafts semantic layers and dbt models for review and watches for schema drift."
+source_url: "https://github.com/exmergo/dex"
+featured: false
+category:
+  - "sql-database"
+  - "data-analysis"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDex gives your coding agent open-source skills for analytics work: it profiles a warehouse without writing to it, flags PII, checks joins, drafts semantic layers and dbt models for review and watches for schema drift.\n\n## Links\n\n- Repository: <https://github.com/exmergo/dex>\n\nLicense: Apache-2.0.\n\nListed under SQL & Database Assistants, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

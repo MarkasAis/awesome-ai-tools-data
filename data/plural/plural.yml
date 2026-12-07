@@ -1,0 +1,13 @@
+name: "Plural"
+description: "Plural puts infrastructure agents inside your own environment to work through tickets, CVEs, incidents and upgrades, and each change comes as a pull request for you to review."
+source_url: "https://plural.sh/"
+featured: false
+category:
+  - "devops-cloud"
+  - "developer-tools"
+tags:
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/plural.sh.ico"
+markdown: "## Overview\n\nPlural puts infrastructure agents inside your own environment to work through tickets, CVEs, incidents and upgrades, and each change comes as a pull request for you to review.\n\n## Links\n\n- Website: <https://plural.sh/>\n\nListed under DevOps & Cloud, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

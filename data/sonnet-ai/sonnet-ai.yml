@@ -1,0 +1,13 @@
+name: "Sonnet AI"
+description: "Sonnet AI is a meeting assistant that records audio without a bot, transcribes calls, writes custom notes and action items and keeps the CRM updated automatically."
+source_url: "https://sonnetai.com/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "recorders-note-takers"
+  - "sales-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/sonnetai.com.ico"
+markdown: "## Overview\n\nSonnet AI is a meeting assistant that records audio without a bot, transcribes calls, writes custom notes and action items and keeps the CRM updated automatically.\n\n## Links\n\n- Website: <https://sonnetai.com/>\n\nListed under Meeting Assistants, Recorders & Note Takers, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

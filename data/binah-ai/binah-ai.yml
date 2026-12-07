@@ -1,0 +1,13 @@
+name: "Binah.ai"
+description: "Binah.ai provides software that reads vital signs through a phone or device camera, letting businesses add contactless health and wellness checks to their apps."
+source_url: "https://binah.ai/"
+featured: false
+category:
+  - "health-medicine"
+  - "image-recognition"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/binah.ai.ico"
+markdown: "## Overview\n\nBinah.ai provides software that reads vital signs through a phone or device camera, letting businesses add contactless health and wellness checks to their apps.\n\n## Links\n\n- Website: <https://binah.ai/>\n\nListed under Health & Medicine, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

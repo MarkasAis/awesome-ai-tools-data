@@ -1,0 +1,12 @@
+name: "ClipCrafter"
+description: "ClipCrafter helps video teams organize and tag footage, sorting B-roll into categories automatically so editors can find clips faster and collaborate on shared projects."
+source_url: "https://clipcrafter.io/"
+featured: false
+category:
+  - "video-editors"
+  - "team-collaboration"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/clipcrafter.io.ico"
+markdown: "## Overview\n\nClipCrafter helps video teams organize and tag footage, sorting B-roll into categories automatically so editors can find clips faster and collaborate on shared projects.\n\n## Links\n\n- Website: <https://clipcrafter.io/>\n\nListed under AI Video Editors, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Anatomy"
+description: "Anatomy is an agent skill that produces interactive isometric drawings of real machines and complex systems as SVG files, with WebGL shader and 3D touches available."
+source_url: "https://github.com/wheresryan22/anatomy"
+featured: false
+category:
+  - "illustration"
+  - "diagrams-flowcharts"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAnatomy is an agent skill that produces interactive isometric drawings of real machines and complex systems as SVG files, with WebGL shader and 3D touches available.\n\n## Links\n\n- Repository: <https://github.com/wheresryan22/anatomy>\n\nLicense: MIT.\n\nListed under Illustration Generators, Diagrams & Flowcharts, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

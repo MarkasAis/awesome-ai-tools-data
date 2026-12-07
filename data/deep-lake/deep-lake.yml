@@ -1,0 +1,12 @@
+name: "Deep Lake"
+description: "Open-source database specializing in unstructured and multimodal data for AI/ML applications. Handles images, videos, and other data with decent vector operations, high recall for multimodal integration, and tight compatibility with PyTorch and TensorFlow."
+source_url: "https://www.deeplake.ai/"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/deeplake.ai.ico"
+markdown: "## Overview\r\n\r\nDeep Lake manages unstructured/multimodal data for AI/ML.\r\n\r\n## Features\r\n\r\n- Handles images, videos, audio\r\n- High recall for multimodal data\r\n- Optimized for large unstructured datasets\r\n- Integrates with PyTorch, TensorFlow\r\n\r\n## Pricing\r\n\r\nAffordable for self-hosting as open-source.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "GoodMemory"
+description: "GoodMemory is an auditable, local-first memory store for AI apps along with coding agents, built on durable SQLite storage with hooks for scoped recall, MCP access that is read-only and governed writeback."
+source_url: "https://github.com/hjqcan/GoodMemory"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "local"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGoodMemory is an auditable, local-first memory store for AI apps along with coding agents, built on durable SQLite storage with hooks for scoped recall, MCP access that is read-only and governed writeback.\n\n## Links\n\n- Repository: <https://github.com/hjqcan/GoodMemory>\n\nLicense: MIT.\n\nListed under Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

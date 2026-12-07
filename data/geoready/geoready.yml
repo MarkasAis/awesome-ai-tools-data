@@ -1,0 +1,15 @@
+name: "GeoReady"
+description: "GEO Optimizer is the open-source engine behind GeoReady (geoready.dev). It audits whether ChatGPT, Perplexity, Gemini, and Google AI Overviews cite a site. Provided as a CLI, written in Python, with MCP support."
+source_url: "https://geoready.dev/"
+featured: false
+category:
+  - "ai-search-visibility"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "cli"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/geoready.dev.ico"
+markdown: "## Overview\r\n\r\nGeoReady, powered by the open-source GEO Optimizer engine, audits whether generative AI search engines (ChatGPT, Perplexity, Gemini, Google AI Overviews) cite a website. It is a CLI tool written in Python with MCP support.\r\n\r\n## Features\r\n\r\n- AI citation auditing for ChatGPT, Perplexity, Gemini, and Google AI Overviews\r\n- CLI interface\r\n- Python implementation\r\n- MCP support\r\n- Open-source engine behind GeoReady\r\n\r\n## Pricing\r\n\r\nFree and open source. Repository linked from https://geoready.dev/.\r\n\r\n## Deployment\r\n\r\nSelf-hosted CLI.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "LM Studio"
+description: "LM Studio lets you discover, download and run language models on your own computer, and includes an agent that builds documents, slides and software."
+source_url: "https://lmstudio.ai/"
+featured: false
+category:
+  - "local-ai"
+  - "llms"
+tags:
+  - "desktop-app"
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/lmstudio.ai.ico"
+markdown: "## Overview\n\nLM Studio lets you discover, download and run language models on your own computer, and includes an agent that builds documents, slides and software.\n\n## Links\n\n- Website: <https://lmstudio.ai/>\n\nListed under Local AI, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

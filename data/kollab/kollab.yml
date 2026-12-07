@@ -1,0 +1,13 @@
+name: "Kollab"
+description: "Kollab is a shared workspace for teams and their AI agents, using several models and over 1,000 connected apps to draft, design, publish and send scheduled reports."
+source_url: "https://kollab.im/"
+featured: false
+category:
+  - "team-collaboration"
+  - "workflow-automation"
+  - "knowledge-management"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/kollab.im.ico"
+markdown: "## Overview\n\nKollab is a shared workspace for teams and their AI agents, using several models and over 1,000 connected apps to draft, design, publish and send scheduled reports.\n\n## Links\n\n- Website: <https://kollab.im/>\n\nListed under Team Collaboration, Workflow Automation, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

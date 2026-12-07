@@ -1,0 +1,12 @@
+name: "Hugging Face Datasets"
+description: "Hugging Face Datasets is a platform hosting a large collection of datasets for AI and machine learning training and research."
+source_url: "https://huggingface.co/datasets"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nHugging Face Datasets is a platform hosting a large collection of datasets for AI and machine learning training and research.\r\n\r\n## Features\r\n\r\n- Large dataset collection\r\n- AI and ML training data\r\n- Research dataset platform\r\n\r\n## Pricing\r\n\r\nFree and paid plans available.\n"
+updated_at: "2026-12-07 19:52"

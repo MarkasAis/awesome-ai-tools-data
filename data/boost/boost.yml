@@ -1,0 +1,15 @@
+name: "Boost"
+description: "Boost is a free JFrog CLI that shrinks noisy terminal and CI logs before Copilot, OpenCode, Codex, Cursor or Claude Code see them, saving tokens while keeping retrieval reversible."
+source_url: "https://boost.jfrog.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "cli"
+  - "free-plan"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/boost.jfrog.com.ico"
+markdown: "## Overview\n\nBoost is a free JFrog CLI that shrinks noisy terminal and CI logs before Copilot, OpenCode, Codex, Cursor or Claude Code see them, saving tokens while keeping retrieval reversible.\n\n## Links\n\n- Website: <https://boost.jfrog.com/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

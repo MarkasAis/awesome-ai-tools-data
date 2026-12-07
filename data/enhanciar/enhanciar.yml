@@ -1,0 +1,12 @@
+name: "Enhanciar"
+description: "Enhanciar is an assistant for company knowledge that replies in plain English to questions spanning GitHub, Jira, Notion, Drive, Gmail and Slack and gives each answer with a link back to its source."
+source_url: "https://enhanciar.in/"
+featured: false
+category:
+  - "knowledge-management"
+  - "team-collaboration"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/enhanciar.in.ico"
+markdown: "## Overview\n\nEnhanciar is an assistant for company knowledge that replies in plain English to questions spanning GitHub, Jira, Notion, Drive, Gmail and Slack and gives each answer with a link back to its source.\n\n## Links\n\n- Website: <https://enhanciar.in/>\n\nListed under Knowledge Bases, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

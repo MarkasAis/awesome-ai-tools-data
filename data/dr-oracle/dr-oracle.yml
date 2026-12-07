@@ -1,0 +1,12 @@
+name: "Dr.Oracle"
+description: "Dr.Oracle answers complex medical questions for clinicians and students with guideline-based replies and citations."
+source_url: "https://droracle.ai/"
+featured: false
+category:
+  - "health-medicine"
+  - "research-tools"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/droracle.ai.ico"
+markdown: "## Overview\n\nDr.Oracle answers complex medical questions for clinicians and students with guideline-based replies and citations.\n\n## Links\n\n- Website: <https://droracle.ai/>\n\nListed under Health & Medicine, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

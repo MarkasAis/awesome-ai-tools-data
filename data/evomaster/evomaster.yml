@@ -1,0 +1,12 @@
+name: "EvoMaster"
+description: "Open source AI tool that automatically generates test cases via evolutionary algorithms for REST, GraphQL, and RPC APIs."
+source_url: "https://github.com/WebFuzzing/EvoMaster"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# EvoMaster\r\n\r\n## Overview\r\n\r\nEvoMaster is the first open source AI tool that automatically generates test cases via evolutionary algorithms for REST, GraphQL, and RPC APIs.\r\n\r\n## Features\r\n\r\n- Automatic test case generation for REST, GraphQL, and RPC APIs\r\n- Evolutionary algorithm-based test generation\r\n- Open source\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,136 @@
+- id: chatbots-assistants
+  slug: chatbots-assistants
+  name: "Chatbots & Assistants"
+  description: "General-purpose AI chat apps, answer engines and personal assistants."
+  priority: 1
+  isActive: true
+  created_at: "2026-12-07 19:52"
+  updated_at: "2026-12-07 19:52"
+- id: writing-text
+  slug: writing-text
+  name: "Writing & Text"
+  description: "Tools that draft, rewrite, summarize and translate text."
+  priority: 2
+  isActive: true
+  created_at: "2026-12-07 19:52"
+  updated_at: "2026-12-07 19:52"
+- id: detection-checks
+  slug: detection-checks
+  name: "AI Detection & Text Checks"
+  description: "Detectors, humanizers, plagiarism and grammar checkers."
+  priority: 3
+  isActive: true
+  created_at: "2026-12-07 19:52"
+  updated_at: "2026-12-07 19:52"
+- id: image
+  slug: image
+  name: "Image Generation & Editing"
+  description: "Create, edit, enhance and analyze images with AI."
+  priority: 4
+  isActive: true
+  created_at: "2026-12-07 19:52"
+  updated_at: "2026-12-07 19:52"
+- id: design
+  slug: design
+  name: "Design & Creative"
+  description: "Graphic, UI, logo, interior and 3D design with AI help."
+  priority: 5
+  isActive: true
+  created_at: "2026-12-07 19:52"
+  updated_at: "2026-12-07 19:52"
+- id: video
+  slug: video
+  name: "Video"
+  description: "Generate, edit, translate and repurpose video."
+  priority: 6
+  isActive: true
+  created_at: "2026-12-07 19:52"
+  updated_at: "2026-12-07 19:52"
+- id: audio-voice-music
+  slug: audio-voice-music
+  name: "Voice, Audio & Music"
+  description: "Speech synthesis and recognition, voice cloning, audio cleanup and music generation."
+  priority: 7
+  isActive: true
+  created_at: "2026-12-07 19:52"
+  updated_at: "2026-12-07 19:52"
+- id: coding-development
+  slug: coding-development
+  name: "Coding & Development"
+  description: "AI for writing, reviewing, testing and shipping software, plus app and site builders."
+  priority: 8
+  isActive: true
+  created_at: "2026-12-07 19:52"
+  updated_at: "2026-12-07 19:52"
+- id: agents-automation
+  slug: agents-automation
+  name: "Agents & Automation"
+  description: "Agent frameworks, autonomous agents, chatbot builders and workflow automation."
+  priority: 9
+  isActive: true
+  created_at: "2026-12-07 19:52"
+  updated_at: "2026-12-07 19:52"
+- id: productivity-work
+  slug: productivity-work
+  name: "Productivity & Work"
+  description: "AI for meetings, notes, documents, presentations, email and team work."
+  priority: 10
+  isActive: true
+  created_at: "2026-12-07 19:52"
+  updated_at: "2026-12-07 19:52"
+- id: business-finance
+  slug: business-finance
+  name: "Business & Finance"
+  description: "Data analysis, support, finance, legal, HR and commerce tools."
+  priority: 11
+  isActive: true
+  created_at: "2026-12-07 19:52"
+  updated_at: "2026-12-07 19:52"
+- id: marketing-sales
+  slug: marketing-sales
+  name: "Marketing & Sales"
+  description: "SEO, social media, advertising, lead generation and sales tools."
+  priority: 12
+  isActive: true
+  created_at: "2026-12-07 19:52"
+  updated_at: "2026-12-07 19:52"
+- id: education-research
+  slug: education-research
+  name: "Education & Research"
+  description: "Tutors, study aids, language learning and research assistants."
+  priority: 13
+  isActive: true
+  created_at: "2026-12-07 19:52"
+  updated_at: "2026-12-07 19:52"
+- id: life-personal
+  slug: life-personal
+  name: "Life & Personal"
+  description: "Careers, travel, health, fitness, food and everyday help."
+  priority: 14
+  isActive: true
+  created_at: "2026-12-07 19:52"
+  updated_at: "2026-12-07 19:52"
+- id: entertainment
+  slug: entertainment
+  name: "Entertainment & Fun"
+  description: "Games, characters and playful generators."
+  priority: 15
+  isActive: true
+  created_at: "2026-12-07 19:52"
+  updated_at: "2026-12-07 19:52"
+- id: models-infrastructure
+  slug: models-infrastructure
+  name: "Models, APIs & Infrastructure"
+  description: "Language models, model APIs and hosting, vector databases, gateways and the tooling to run AI in production."
+  priority: 16
+  isActive: true
+  created_at: "2026-12-07 19:52"
+  updated_at: "2026-12-07 19:52"
+- id: devices-robotics
+  slug: devices-robotics
+  name: "Devices & Robotics"
+  description: "AI hardware, wearables and robots."
+  priority: 17
+  isActive: true
+  created_at: "2026-12-07 19:52"
+  updated_at: "2026-12-07 19:52"

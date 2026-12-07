@@ -1,0 +1,15 @@
+name: "Parseur"
+description: "20 free pages/month: Extract data from PDFs, emails. AI powered."
+source_url: "https://parseur.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "ocr"
+  - "accounting"
+tags:
+  - "api"
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/parseur.com.ico"
+markdown: "## Overview\r\n\r\nParseur extracts data from PDFs and emails using AI.\r\n\r\n## Features\r\n\r\n- Extract data from PDFs\r\n- Extract data from emails\r\n- AI powered\r\n- Full API access\r\n- Free plan: 20 pages per month\r\n\r\n## Pricing\r\n\r\n20 free pages per month.\n"
+updated_at: "2026-12-07 19:52"

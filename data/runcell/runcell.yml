@@ -1,0 +1,13 @@
+name: "Runcell"
+description: "Runcell is an agent for JupyterLab that writes Python code, runs notebook cells, debugs errors and explains the results of a data analysis as you work."
+source_url: "https://runcell.dev/"
+featured: false
+category:
+  - "data-analysis"
+  - "code-assistants"
+tags:
+  - "plugin"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/runcell.dev.ico"
+markdown: "## Overview\n\nRuncell is an agent for JupyterLab that writes Python code, runs notebook cells, debugs errors and explains the results of a data analysis as you work.\n\n## Links\n\n- Website: <https://runcell.dev/>\n\nListed under Data Analysis & BI, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

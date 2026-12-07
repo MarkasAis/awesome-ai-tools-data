@@ -1,0 +1,11 @@
+name: "Timescale Vector"
+description: "PostgreSQL extension stack (pgvector + pgvectorscale + pgai) adding StreamingDiskANN for hybrid SQL+vector search with ACID transactions on existing Postgres infra. 11x QPS advantage over Qdrant at scale; cost-effective vs dedicated VDBs."
+source_url: "https://www.tigerdata.com/search"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/tigerdata.com.ico"
+markdown: "## Overview\r\n\r\nCloud solution for Postgres vector search.\r\n\r\n## Features\r\n\r\n- pgvector + pgvectorscale (StreamingDiskANN)\r\n- pgai for embeddings\r\n- ACID, SQL interface\r\n\r\n## Use Cases\r\n\r\n- Production RAG on Postgres\r\n\r\n## Comparisons\r\n\r\n471 QPS at 99% recall on 50M vectors vs Qdrant/Pinecone.\r\n\r\n## Pricing\r\n\r\nTimescale Cloud tiers; OSS extensions free.\n"
+updated_at: "2026-12-07 19:52"

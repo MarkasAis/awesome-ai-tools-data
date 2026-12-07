@@ -1,0 +1,15 @@
+name: "Awesome ChatGPT Prompts"
+description: "Prompts.chat is a community library where people share, find and collect prompts, free and open source, and your organization can self-host it."
+source_url: "https://github.com/f/prompts.chat"
+featured: false
+category:
+  - "prompt-tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "privacy-focused"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPrompts.chat is a community library where people share, find and collect prompts, free and open source, and your organization can self-host it.\n\n## Links\n\n- Repository: <https://github.com/f/prompts.chat>\n\nListed under Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

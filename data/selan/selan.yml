@@ -1,0 +1,11 @@
+name: "Selan"
+description: "Hosted gateway for Claude Code, Codex and Claude Desktop that routes requests to a company's own subscriptions and API keys, with spend caps and request logs per person. Proprietary commercial product."
+source_url: "https://selan.ai/how-it-works"
+featured: false
+category:
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/selan.ai.ico"
+markdown: "## Overview\r\n\r\nSelan is a hosted gateway for Claude Code, Codex and Claude Desktop. It routes requests to a company's own subscriptions and API keys, with spend caps and request logs per person.\r\n\r\n## Features\r\n\r\n- Routes requests to company's own subscriptions and API keys\r\n- Spend caps per person\r\n- Request logs per person\r\n- Supports Claude Code, Codex, and Claude Desktop\r\n\r\n## Pricing Model\r\n\r\nCommercial/Enterprise pricing.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://selan.ai/how-it-works\n"
+updated_at: "2026-12-07 19:52"

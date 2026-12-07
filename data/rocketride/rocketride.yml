@@ -1,0 +1,14 @@
+name: "RocketRide"
+description: "RocketRide is an open-source platform inside your IDE for creating, testing and shipping production pipelines for AI and data, with a C++ runtime aimed at enterprises."
+source_url: "https://rocketride.ai/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/rocketride.ai.ico"
+markdown: "## Overview\n\nRocketRide is an open-source platform inside your IDE for creating, testing and shipping production pipelines for AI and data, with a C++ runtime aimed at enterprises.\n\n## Links\n\n- Website: <https://rocketride.ai/>\n\nListed under Developer Tools, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

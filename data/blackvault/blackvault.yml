@@ -1,0 +1,13 @@
+name: "BlackVault"
+description: "BlackVault is an open source proxy that hands AI agents revocable tokens in place of real API keys, with rate limits, spending caps, model restrictions and a kill switch to cut access instantly."
+source_url: "https://github.com/venkat22022202/black-vault"
+featured: false
+category:
+  - "llm-gateways"
+  - "ai-security"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nBlackVault is an open source proxy that hands AI agents revocable tokens in place of real API keys, with rate limits, spending caps, model restrictions and a kill switch to cut access instantly.\n\n## Links\n\n- Repository: <https://github.com/venkat22022202/black-vault>\n\nLicense: MIT.\n\nListed under LLM Gateways & Routers, AI Security.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "AI Voice Generator"
+description: "A free online text-to-speech tool that creates natural-sounding voice-overs from typed text, for anyone who needs narration without recording it."
+source_url: "https://www.aivoicegenerator.org/"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/aivoicegenerator.org.ico"
+markdown: "## Overview\n\nA free online text-to-speech tool that creates natural-sounding voice-overs from typed text, for anyone who needs narration without recording it.\n\n## Links\n\n- Website: <https://www.aivoicegenerator.org/>\n\nListed under Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

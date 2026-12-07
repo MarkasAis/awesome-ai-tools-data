@@ -1,0 +1,13 @@
+name: "Groq"
+description: "Groq is an AI inference hardware and cloud platform built on its custom Language Processing Unit. It targets low-latency inference of open models such as LLaMA, Mixtral and Gemma for real-time applications."
+source_url: "https://groq.com/"
+featured: false
+category:
+  - "llms"
+  - "developer-tools"
+  - "customer-support"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/groq.com.ico"
+markdown: "## Overview\r\n\r\nGroq is a hosted API provider specializing in ultra-fast inference for open source LLMs. It is optimized for real-time applications where low latency is critical.\r\n\r\n## Features\r\n\r\n- Fastest inference available among API providers\r\n- Ideal for real-time applications requiring low latency\r\n- Supports a selection of popular open source models\r\n- Serverless hosted API with no infrastructure management\r\n- Compatible with models available through API providers at competitive pricing ($0.20-0.80/M tokens)\r\n\r\n## Pricing\r\n\r\nPay-per-use API pricing, estimated at $0.20-0.80 per million tokens depending on model selection.\n"
+updated_at: "2026-12-07 19:52"

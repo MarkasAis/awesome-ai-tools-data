@@ -1,0 +1,15 @@
+name: "VideoGPT"
+description: "VideoGPT makes short videos and anime-style clips from text prompts, with cinematic effects and realistic voiceovers, in a mobile app."
+source_url: "https://videogpt.io/"
+featured: false
+category:
+  - "text-to-video"
+  - "video-generators"
+  - "short-clips"
+tags:
+  - "mobile-app"
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/videogpt.io.ico"
+markdown: "## Overview\n\nVideoGPT makes short videos and anime-style clips from text prompts, with cinematic effects and realistic voiceovers, in a mobile app.\n\n## Links\n\n- Website: <https://videogpt.io/>\n\nListed under Text to Video, AI Video Generators, Short Clips & Repurposing.\n"
+updated_at: "2026-12-07 19:52"

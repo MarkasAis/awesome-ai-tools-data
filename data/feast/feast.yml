@@ -1,0 +1,12 @@
+name: "Feast"
+description: "Feast is an open-source feature store that manages and serves the data features used to train and run machine learning models."
+source_url: "https://github.com/feast-dev/feast"
+featured: false
+category:
+  - "ml-platforms"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFeast is an open-source feature store that manages and serves the data features used to train and run machine learning models.\n\n## Links\n\n- Repository: <https://github.com/feast-dev/feast>\n\nLicense: Apache-2.0.\n\nListed under ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

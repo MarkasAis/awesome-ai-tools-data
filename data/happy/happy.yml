@@ -1,0 +1,15 @@
+name: "Happy"
+description: "Happy is a workspace for people and teams who use coding agents: it drives Gemini, Grok, Codex and Claude through subscriptions already held, is open source, and ships mobile apps for iOS and Android plus a shared team server."
+source_url: "https://happy.engineering/"
+featured: false
+category:
+  - "code-assistants"
+  - "team-collaboration"
+tags:
+  - "open-source"
+  - "mobile-app"
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/happy.engineering.ico"
+markdown: "## Overview\n\nHappy is a workspace for people and teams who use coding agents: it drives Gemini, Grok, Codex and Claude through subscriptions already held, is open source, and ships mobile apps for iOS and Android plus a shared team server.\n\n## Links\n\n- Website: <https://happy.engineering/>\n\nListed under Code Assistants, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

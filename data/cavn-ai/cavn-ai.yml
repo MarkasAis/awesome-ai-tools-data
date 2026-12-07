@@ -1,0 +1,14 @@
+name: "CAVN AI"
+description: "CAVN AI makes original songs and music videos from text, pictures or your voice, free to start and licensed for commercial use on paid tiers."
+source_url: "https://cavn.ai/"
+featured: false
+category:
+  - "music-generators"
+  - "video-generators"
+  - "voice-cloning"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/cavn.ai.ico"
+markdown: "## Overview\n\nCAVN AI makes original songs and music videos from text, pictures or your voice, free to start and licensed for commercial use on paid tiers.\n\n## Links\n\n- Website: <https://cavn.ai/>\n\nListed under Music Generators, AI Video Generators, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

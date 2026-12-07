@@ -1,0 +1,12 @@
+name: "Numerion Labs"
+description: "Numerion Labs, formerly Atomwise, applies machine learning to drug discovery, searching chemical space for new molecules."
+source_url: "https://numerionlabs.ai/"
+featured: false
+category:
+  - "health-medicine"
+  - "research-tools"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/numerionlabs.ai.ico"
+markdown: "## Overview\n\nNumerion Labs, formerly Atomwise, applies machine learning to drug discovery, searching chemical space for new molecules.\n\n## Links\n\n- Website: <https://numerionlabs.ai/>\n\nListed under Health & Medicine, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "VideoGen"
+description: "VideoGen creates marketing, e-commerce, training and explainer videos in bulk, using workflows built for each kind of video."
+source_url: "https://videogen.io/"
+featured: false
+category:
+  - "video-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/videogen.io.ico"
+markdown: "## Overview\n\nVideoGen creates marketing, e-commerce, training and explainer videos in bulk, using workflows built for each kind of video.\n\n## Links\n\n- Website: <https://videogen.io/>\n\nListed under AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

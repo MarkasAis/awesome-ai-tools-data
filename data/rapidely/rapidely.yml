@@ -1,0 +1,13 @@
+name: "Rapidely"
+description: "Rapidely helps teams manage social media from one place, with help coming up with ideas, creating posts, scheduling them and collaborating."
+source_url: "https://rapidely.app/"
+featured: false
+category:
+  - "social-media"
+  - "content-generators"
+  - "calendar-scheduling"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/rapidely.app.ico"
+markdown: "## Overview\n\nRapidely helps teams manage social media from one place, with help coming up with ideas, creating posts, scheduling them and collaborating.\n\n## Links\n\n- Website: <https://rapidely.app/>\n\nListed under Social Media Management, Content Generators, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

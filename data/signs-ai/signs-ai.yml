@@ -1,0 +1,12 @@
+name: "Signs AI"
+description: "Signs teaches American Sign Language using interactive AI, and invites people to record ASL clips that expand an open dataset helping learners and Deaf communities."
+source_url: "https://signs-ai.com/"
+featured: false
+category:
+  - "language-learning"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/signs-ai.com.ico"
+markdown: "## Overview\n\nSigns teaches American Sign Language using interactive AI, and invites people to record ASL clips that expand an open dataset helping learners and Deaf communities.\n\n## Links\n\n- Website: <https://signs-ai.com/>\n\nListed under Language Learning, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

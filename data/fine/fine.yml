@@ -1,0 +1,13 @@
+name: "Fine"
+description: "Fine is an AI development agent that works out requirements, writes code and keeps iterating on its own."
+source_url: "https://fine.dev/"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/fine.dev.ico"
+markdown: "## Overview\n\nFine is an AI development agent that works out requirements, writes code and keeps iterating on its own.\n\n## Links\n\n- Website: <https://fine.dev/>\n\nListed under Code Assistants, Autonomous Agents, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

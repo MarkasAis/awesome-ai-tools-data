@@ -1,0 +1,14 @@
+name: "IDWise"
+description: "IDWise checks customer identities for regulated companies, offering eKYC and fraud decisions designed for operations spanning several markets."
+source_url: "https://idwise.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "ocr"
+tags:
+  - "enterprise"
+  - "api"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/idwise.com.ico"
+markdown: "## Overview\n\nIDWise checks customer identities for regulated companies, offering eKYC and fraud decisions designed for operations spanning several markets.\n\n## Links\n\n- Website: <https://idwise.com/>\n\nListed under Image Recognition & Vision, OCR.\n"
+updated_at: "2026-12-07 19:52"

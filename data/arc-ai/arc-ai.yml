@@ -1,0 +1,13 @@
+name: "Arc"
+description: "Arc is a network that hands ownership of AI back to ordinary people, who earn by running models on their own devices."
+source_url: "https://arc.ai/"
+featured: false
+category:
+  - "local-ai"
+  - "ai-chatbots"
+tags:
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/arc.ai.ico"
+markdown: "## Overview\n\nArc is a network that hands ownership of AI back to ordinary people, who earn by running models on their own devices.\n\n## Links\n\n- Website: <https://arc.ai/>\n\nListed under Local AI, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

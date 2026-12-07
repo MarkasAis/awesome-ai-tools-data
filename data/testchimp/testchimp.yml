@@ -1,0 +1,11 @@
+name: "TestChimp"
+description: "QA platform with an MCP server and CLI (@testchimp/cli) that lets coding agents read and update test scenarios, coverage and API operation data, with plans and Playwright tests kept in your Git repo."
+source_url: "https://testchimp.io/"
+featured: false
+category:
+  - "llmops-observability"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/testchimp.io.ico"
+markdown: "# TestChimp\r\n\r\n## Overview\r\n\r\nTestChimp is a QA platform with an MCP server and CLI (@testchimp/cli) that lets coding agents read and update test scenarios, coverage and API operation data, with plans and Playwright tests kept in your Git repo.\r\n\r\n## Features\r\n\r\n- MCP server and CLI for QA\r\n- Test scenario management\r\n- Coverage tracking\r\n- API operation data\r\n- Playwright tests in Git repo\r\n\r\n## Pricing\r\n\r\nCommercial (paid).\n"
+updated_at: "2026-12-07 19:52"

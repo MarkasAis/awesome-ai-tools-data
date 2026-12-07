@@ -1,0 +1,12 @@
+name: "BGE Reranker Base"
+description: "Open-source cross-encoder reranking model from BAAI that enhances RAG retrieval quality by examining query-document pairs individually. Self-hostable with Apache 2.0 licensing for cost-effective production deployments."
+source_url: "https://huggingface.co/BAAI/bge-reranker-base"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nBGE Reranker Base is a cross-encoder model specifically designed for reranking retrieved documents in RAG pipelines. Unlike bi-encoders that create separate embeddings, it processes query-document pairs together for more accurate relevance scoring.\r\n\r\n## Features\r\n\r\n- **Cross-Encoder Architecture**: Processes query and document together\r\n- **High Accuracy**: Near-highest MRR for embeddings\r\n- **Open Source**: Apache 2.0 license for commercial use\r\n- **Self-Hostable**: Run on your own infrastructure\r\n- **Cost-Effective**: No API fees after deployment\r\n- **GPU Optimized**: 50-100ms latency on GPU\r\n- **Production Ready**: Used in many production systems\r\n\r\n## Performance\r\n\r\nFrequently offers the highest or near-highest MRR (Mean Reciprocal Rank) for embeddings, with performance rivaling or surpassing proprietary models like Cohere Rerank.\r\n\r\n## Use Cases\r\n\r\n- Improving RAG retrieval accuracy\r\n- Re-ranking search results\r\n- Question answering systems\r\n- Document relevance scoring\r\n- Information retrieval pipelines\r\n\r\n## Integration\r\n\r\nWorks with LangChain, LlamaIndex, and Hugging Face Transformers. Can be deployed alongside vector databases for two-stage retrieval.\r\n\r\n## Model Variants\r\n\r\n- **bge-reranker-base**: Balanced performance and speed\r\n- **bge-reranker-large**: Higher accuracy, more compute\r\n- **bge-reranker-v2-m3**: Multilingual support for 100+ languages\r\n\r\n## Pricing\r\n\r\nFree and open-source under Apache 2.0 license. Hosting costs depend on deployment infrastructure.\n"
+updated_at: "2026-12-07 19:52"

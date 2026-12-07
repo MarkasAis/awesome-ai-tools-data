@@ -1,0 +1,12 @@
+name: "FirmOS"
+description: "FirmOS offers automation powered by AI for accounting firms, aimed at the teams that run those practices and the repetitive work they handle."
+source_url: "https://www.firmos.ai/"
+featured: false
+category:
+  - "accounting"
+  - "workflow-automation"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/firmos.ai.ico"
+markdown: "## Overview\n\nFirmOS offers automation powered by AI for accounting firms, aimed at the teams that run those practices and the repetitive work they handle.\n\n## Links\n\n- Website: <https://www.firmos.ai/>\n\nListed under Accounting & Bookkeeping, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "NocoBase"
+description: "Open-source platform for building, running, and evolving business systems with AI. Agents write the code and perform the work, NocoBase provides the governed foundation, and people retain decision-making authority. It is self-hosted and open-source."
+source_url: "https://nocobase.com/"
+featured: false
+category:
+  - "no-code-low-code"
+  - "app-builders"
+  - "workflow-automation"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/nocobase.com.ico"
+markdown: "## Overview\r\n\r\nNocoBase is an open-source platform for building, running, and evolving business systems with AI. AI agents write code and perform work, NocoBase provides the foundation and governance layer, and people make the decisions.\r\n\r\n## Features\r\n\r\n- Open-source business system platform\r\n- AI agent integration with code generation\r\n- Governance foundation for AI-driven workflows\r\n- Self-hosted deployment\r\n- Human-in-the-loop decision authority\r\n\r\n## Pricing\r\n\r\nOpen-source and self-hosted.\n"
+updated_at: "2026-12-07 19:52"

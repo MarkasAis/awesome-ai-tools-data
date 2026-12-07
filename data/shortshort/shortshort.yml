@@ -1,0 +1,12 @@
+name: "shortshort"
+description: "shortshort slices a long talk, podcast or course into vertical clips that end cleanly on full sentences, keep the speaker framed, subtitle every word and can be published automatically."
+source_url: "https://www.shortshort.io/"
+featured: false
+category:
+  - "short-clips"
+  - "captions-subtitles"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/shortshort.io.ico"
+markdown: "## Overview\n\nshortshort slices a long talk, podcast or course into vertical clips that end cleanly on full sentences, keep the speaker framed, subtitle every word and can be published automatically.\n\n## Links\n\n- Website: <https://www.shortshort.io/>\n\nListed under Short Clips & Repurposing, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

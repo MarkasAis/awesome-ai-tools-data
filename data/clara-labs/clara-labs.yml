@@ -1,0 +1,13 @@
+name: "Clara Labs"
+description: "Clara is an AI scheduling assistant: copy it on an email thread and it books the meeting privately, without you touching the conversation again."
+source_url: "https://claralabs.com/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "personal-assistants"
+  - "email-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/claralabs.com.ico"
+markdown: "## Overview\n\nClara is an AI scheduling assistant: copy it on an email thread and it books the meeting privately, without you touching the conversation again.\n\n## Links\n\n- Website: <https://claralabs.com/>\n\nListed under Calendar & Scheduling, Personal Assistants, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

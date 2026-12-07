@@ -1,0 +1,12 @@
+name: "Dessn"
+description: "Dessn opens your real app from its codebase onto a canvas, so teams can test ideas with actual components and pass on code."
+source_url: "https://dessn.com/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "design-assistants"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/dessn.com.ico"
+markdown: "## Overview\n\nDessn opens your real app from its codebase onto a canvas, so teams can test ideas with actual components and pass on code.\n\n## Links\n\n- Website: <https://dessn.com/>\n\nListed under UI & UX Design, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

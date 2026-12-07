@@ -1,0 +1,13 @@
+name: "SoundType AI"
+description: "SoundType converts recordings and videos to searchable text, labels speakers and handles several languages."
+source_url: "https://soundtype.ai/"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/soundtype.ai.ico"
+markdown: "## Overview\n\nSoundType converts recordings and videos to searchable text, labels speakers and handles several languages.\n\n## Links\n\n- Website: <https://soundtype.ai/>\n\nListed under Transcription, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

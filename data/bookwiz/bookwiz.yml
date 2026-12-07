@@ -1,0 +1,11 @@
+name: "Bookwiz"
+description: "Bookwiz is a writing tool that remembers your entire manuscript as it drafts chapters, then formats the book and builds the Amazon KDP listing for self-publishing."
+source_url: "https://bookwiz.io/"
+featured: false
+category:
+  - "creative-writing"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/bookwiz.io.ico"
+markdown: "## Overview\n\nBookwiz is a writing tool that remembers your entire manuscript as it drafts chapters, then formats the book and builds the Amazon KDP listing for self-publishing.\n\n## Links\n\n- Website: <https://bookwiz.io/>\n\nListed under Story & Book Writing.\n"
+updated_at: "2026-12-07 19:52"

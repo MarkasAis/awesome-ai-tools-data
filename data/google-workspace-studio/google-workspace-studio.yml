@@ -1,0 +1,14 @@
+name: "Google Workspace Studio"
+description: "Google Workspace Studio is a no-code builder for Gemini-powered agents that automate business processes across Google Workspace. The site is shown in German."
+source_url: "https://workspace.google.com/studio"
+featured: false
+category:
+  - "workflow-automation"
+  - "agent-builders"
+tags:
+  - "no-code"
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/workspace.google.com.ico"
+markdown: "## Overview\n\nGoogle Workspace Studio is a no-code builder for Gemini-powered agents that automate business processes across Google Workspace. The site is shown in German.\n\n## Links\n\n- Website: <https://workspace.google.com/studio>\n\nListed under Workflow Automation, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

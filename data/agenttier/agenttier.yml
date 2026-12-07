@@ -1,0 +1,14 @@
+name: "AgentTier"
+description: "AgentTier is a self-hosted sandbox runtime on Kubernetes for AI coding agents like Claude Code and OpenHands, giving each a pod, storage and default-deny networking, with gVisor isolation as an option."
+source_url: "https://github.com/agenttier/agenttier"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "devops-cloud"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAgentTier is a self-hosted sandbox runtime on Kubernetes for AI coding agents like Claude Code and OpenHands, giving each a pod, storage and default-deny networking, with gVisor isolation as an option.\n\n## Links\n\n- Repository: <https://github.com/agenttier/agenttier>\n\nLicense: Apache-2.0.\n\nListed under Agent Infrastructure, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

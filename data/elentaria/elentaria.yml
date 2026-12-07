@@ -1,0 +1,12 @@
+name: "Elentaria"
+description: "Elentaria automates commercial operations such as order processing and quote-to-cash, following each company's own rules and approval steps."
+source_url: "https://elentaria.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "sales-assistants"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/elentaria.ai.ico"
+markdown: "## Overview\n\nElentaria automates commercial operations such as order processing and quote-to-cash, following each company's own rules and approval steps.\n\n## Links\n\n- Website: <https://elentaria.ai/>\n\nListed under Workflow Automation, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

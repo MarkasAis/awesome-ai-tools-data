@@ -1,0 +1,14 @@
+name: "Webflow"
+description: "Webflow is a visual website platform with CMS, hosting and AI features for design and content, built for teams that want custom sites without hand-coding."
+source_url: "https://webflow.com/"
+featured: false
+category:
+  - "website-builders"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/webflow.com.ico"
+markdown: "## Overview\n\nWebflow is a visual website platform with CMS, hosting and AI features for design and content, built for teams that want custom sites without hand-coding.\n\n## Links\n\n- Website: <https://webflow.com/>\n\nListed under AI Website Builders, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

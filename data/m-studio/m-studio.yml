@@ -1,0 +1,12 @@
+name: "M Studio"
+description: "M Studio starts from an idea or pasted script, then plans scenes, sketches a storyboard keeping each character the same, and renders the video with sound."
+source_url: "https://mstudio.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/mstudio.ai.ico"
+markdown: "## Overview\n\nM Studio starts from an idea or pasted script, then plans scenes, sketches a storyboard keeping each character the same, and renders the video with sound.\n\n## Links\n\n- Website: <https://mstudio.ai/>\n\nListed under AI Video Generators, Text to Video.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Topaz Video AI"
+description: "Topaz Video applies temporally aware AI models to upscale, sharpen, stabilize and smooth existing footage, with model comparison."
+source_url: "https://www.topazlabs.com/topaz-video-ai"
+featured: false
+category:
+  - "video-enhancers"
+tags:
+  - "desktop-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/topazlabs.com.ico"
+markdown: "## Overview\n\nTopaz Video applies temporally aware AI models to upscale, sharpen, stabilize and smooth existing footage, with model comparison.\n\n## Links\n\n- Website: <https://www.topazlabs.com/topaz-video-ai>\n\nListed under Video Enhancers.\n"
+updated_at: "2026-12-07 19:52"

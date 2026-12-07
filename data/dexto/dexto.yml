@@ -1,0 +1,13 @@
+name: "Dexto"
+description: "Give Dexto a goal and a group of agents tackles it in parallel while sharing one memory. It also offers an SDK for developers building their own agents."
+source_url: "https://dexto.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "autonomous-agents"
+tags:
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/dexto.ai.ico"
+markdown: "## Overview\n\nGive Dexto a goal and a group of agents tackles it in parallel while sharing one memory. It also offers an SDK for developers building their own agents.\n\n## Links\n\n- Website: <https://dexto.ai/>\n\nListed under Agent Builders & Frameworks, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Promptise Foundry"
+description: "Promptise Foundry is a Python foundation for creating and operating agents that comes with tooling, steerable reasoning, observability, governance, security and memory."
+source_url: "https://github.com/promptise-com/Foundry"
+featured: false
+category:
+  - "agent-builders"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPromptise Foundry is a Python foundation for creating and operating agents that comes with tooling, steerable reasoning, observability, governance, security and memory.\n\n## Links\n\n- Repository: <https://github.com/promptise-com/Foundry>\n\nLicense: Apache-2.0.\n\nListed under Agent Builders & Frameworks, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "OpenHands"
+description: "Platform for software development agents that runs coding agents"
+source_url: "https://github.com/OpenHands/OpenHands"
+featured: false
+category:
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nOpenHands is a platform for software development agents that runs coding agents across local, remote, and cloud backends.\r\n\r\n## Features\r\n\r\n- Software development agent platform\r\n- Coding agent execution\r\n- Local, remote, and cloud backends\r\n- Multi-backend support\r\n\r\n## Deployment\r\n\r\n- Self-hosted\r\n- Vendor cloud available\r\n\r\n## License\r\n\r\nMIT License\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Rate My Physique"
+description: "An AI app that studies body photos and returns a visual assessment with general feedback and fitness suggestions in plain language."
+source_url: "https://ratemyphysique.app/"
+featured: false
+category:
+  - "sports-fitness"
+  - "image-recognition"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/ratemyphysique.app.ico"
+markdown: "## Overview\n\nAn AI app that studies body photos and returns a visual assessment with general feedback and fitness suggestions in plain language.\n\n## Links\n\n- Website: <https://ratemyphysique.app/>\n\nListed under Sports & Fitness, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,16 @@
+name: "AxonX"
+description: "AxonX lets AI agents run quantitative research tasks such as factor analysis, model training and backtesting through plugins, with traceable experiments via CLI, HTTP and MCP."
+source_url: "https://github.com/FlowLLM-AI/AxonX"
+featured: false
+category:
+  - "data-analysis"
+  - "investing-trading"
+tags:
+  - "open-source"
+  - "cli"
+  - "api"
+  - "plugin"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAxonX lets AI agents run quantitative research tasks such as factor analysis, model training and backtesting through plugins, with traceable experiments via CLI, HTTP and MCP.\n\n## Links\n\n- Repository: <https://github.com/FlowLLM-AI/AxonX>\n\nLicense: Apache-2.0.\n\nListed under Data Analysis & BI, Investing & Trading.\n"
+updated_at: "2026-12-07 19:52"

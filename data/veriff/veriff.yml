@@ -1,0 +1,13 @@
+name: "Veriff"
+description: "Veriff verifies identities by checking documents and biometrics and screening databases in over 230 countries, to stop fraud and bots."
+source_url: "https://veriff.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "document-extraction"
+tags:
+  - "enterprise"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/veriff.com.ico"
+markdown: "## Overview\n\nVeriff verifies identities by checking documents and biometrics and screening databases in over 230 countries, to stop fraud and bots.\n\n## Links\n\n- Website: <https://veriff.com/>\n\nListed under Image Recognition & Vision, Document Extraction.\n"
+updated_at: "2026-12-07 19:52"

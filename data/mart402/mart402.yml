@@ -1,0 +1,14 @@
+name: "Mart402"
+description: "Mart402 offers web and PDF extraction APIs for AI agents with hallucination-guarded OCR that combines a vision language model and traditional OCR. Also invoice verification and Japanese company profiles, paid per call in USDC."
+source_url: "https://mart402.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/mart402.com.ico"
+markdown: "## Overview\r\n\r\nMart402 provides web and PDF extraction APIs for AI agents with hallucination-guarded OCR, featuring dual-engine consensus and Japanese-strong capabilities.\r\n\r\n## Features\r\n\r\n- Dual-engine consensus (VLM + traditional OCR)\r\n- Calibrated confidence scoring\r\n- Honest disagree verdicts\r\n- Japanese-strong OCR\r\n- Invoice verification\r\n- Schema-driven extraction\r\n- JP company profiles\r\n- $0.001-$0.02 USDC per call on Base via x402 (CDP facilitator)\r\n- Free identical sandbox on Base Sepolia\r\n- Measured latency and success stats published\r\n\r\n## Integrations\r\n\r\n- x402 via CDP facilitator\r\n- Docs at agents.md\r\n- Sandbox at mart402.dev\r\n- Stats endpoint available\r\n- GitHub repository: tanaka-77/mart402-agent-kit\r\n\r\n## Pricing\r\n\r\n- $0.001-$0.02 USDC per call\r\n- Settlement: USDC on Base via CDP facilitator\r\n- Free sandbox on Base Sepolia\r\n\r\n## License\r\n\r\nOpen source - see GitHub repository at github.com/tanaka-77/mart402-agent-kit\n"
+updated_at: "2026-12-07 19:52"

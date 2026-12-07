@@ -1,0 +1,13 @@
+name: "Semantic Kernel"
+description: "Microsoft's AI orchestration SDK with plugin permission models, function filtering, and responsible AI hooks."
+source_url: "https://github.com/microsoft/semantic-kernel"
+featured: false
+category:
+  - "ai-governance"
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nSemantic Kernel is Microsoft's AI orchestration SDK that provides plugin permission models, function filtering, and responsible AI hooks.\r\n\r\n## Features\r\n\r\n- AI orchestration SDK\r\n- Plugin permission models\r\n- Function filtering\r\n- Responsible AI hooks\r\n\r\n## Pricing\r\n\r\nOpen source. Repository: https://github.com/microsoft/semantic-kernel\n"
+updated_at: "2026-12-07 19:52"

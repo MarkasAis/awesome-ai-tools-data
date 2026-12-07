@@ -1,0 +1,13 @@
+name: "Amphion"
+description: "Amphion is an open-source audio, music, and speech generation toolkit containing multiple state-of-the-art TTS models. It is developed by Open-MMLAB and implemented in Python."
+source_url: "https://github.com/open-mmlab/Amphion"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nAmphion is an open-source audio, music, and speech generation toolkit containing multiple SOTA TTS models for research and production.\r\n\r\n## License\r\n\r\nOpen source\r\n\r\n## Deployment\r\n\r\nSelf-hosted, local\r\n\r\n## Repository\r\n\r\nhttps://github.com/open-mmlab/Amphion\n"
+updated_at: "2026-12-07 19:52"

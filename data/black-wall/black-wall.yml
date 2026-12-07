@@ -1,0 +1,11 @@
+name: "BLACK_WALL"
+description: "Pre-signature payment-risk oracle for x402 agents: one call"
+source_url: "https://x402.blackwalltier.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/x402.blackwalltier.com.ico"
+markdown: "## Overview\r\n\r\nBLACK_WALL is a pre-signature payment-risk oracle for x402 agents.\r\n\r\n## Features\r\n\r\n- One call returns GO / HOLD / STOP verdict for paying a counterparty\r\n- OFAC sanctions screening\r\n- Counterparty reputation check\r\n- Price-anomaly detection\r\n- Independently-verifiable Ed25519 signed receipt\r\n- Verdict only, never custody\r\n- Free under $10 at risk, x402-payable above\r\n\r\n## Integrations\r\n\r\n- Remote MCP tool (`forecast_payment`)\r\n- npm package (`blackwall-mcp`)\r\n- MCP endpoint: https://mcp.blackwalltier.com\r\n- Demo: https://check.blackwalltier.com/demo\r\n- GitHub: https://github.com/bluetieroperations-create/blackwall-mcp\r\n\r\n## Pricing\r\n\r\nFree under $10 at risk; x402-payable above that threshold.\n"
+updated_at: "2026-12-07 19:52"

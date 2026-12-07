@@ -1,0 +1,13 @@
+name: "The Pile"
+description: "The Pile is an open source dataset for training language models, 825 GiB in size and assembled from 22 smaller curated datasets, published by EleutherAI."
+source_url: "https://pile.eleuther.ai/"
+featured: false
+category:
+  - "open-source-models"
+  - "ml-platforms"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/pile.eleuther.ai.ico"
+markdown: "## Overview\n\nThe Pile is an open source dataset for training language models, 825 GiB in size and assembled from 22 smaller curated datasets, published by EleutherAI.\n\n## Links\n\n- Website: <https://pile.eleuther.ai/>\n\nListed under Open-Source Models, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

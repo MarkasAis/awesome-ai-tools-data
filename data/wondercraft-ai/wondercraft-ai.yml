@@ -1,0 +1,13 @@
+name: "Wondercraft AI"
+description: "Wondercraft is a studio for making videos and podcasts, pairing a full editor with an AI agent that you can direct through conversation."
+source_url: "https://wondercraft.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "podcast-tools"
+  - "text-to-speech"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/wondercraft.ai.ico"
+markdown: "## Overview\n\nWondercraft is a studio for making videos and podcasts, pairing a full editor with an AI agent that you can direct through conversation.\n\n## Links\n\n- Website: <https://wondercraft.ai/>\n\nListed under AI Video Generators, Podcast Tools, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "CalenDue"
+description: "CalenDue reads your course syllabi or links to Canvas, then adds each assignment, quiz and exam to your Google or Apple calendar with advance reminders, and warns you if a Canvas date moves."
+source_url: "https://calendue.ai/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "learning-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/calendue.ai.ico"
+markdown: "## Overview\n\nCalenDue reads your course syllabi or links to Canvas, then adds each assignment, quiz and exam to your Google or Apple calendar with advance reminders, and warns you if a Canvas date moves.\n\n## Links\n\n- Website: <https://calendue.ai/>\n\nListed under Calendar & Scheduling, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

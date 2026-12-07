@@ -1,0 +1,12 @@
+name: "Polarity"
+description: "Polarity builds self-improving models tailored to your product, with sandboxed evaluation that surfaces failures that prompt-level tools overlook."
+source_url: "https://polarity.so/"
+featured: false
+category:
+  - "llmops-observability"
+  - "ml-platforms"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/polarity.so.ico"
+markdown: "## Overview\n\nPolarity builds self-improving models tailored to your product, with sandboxed evaluation that surfaces failures that prompt-level tools overlook.\n\n## Links\n\n- Website: <https://polarity.so/>\n\nListed under LLM Ops & Evaluation, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

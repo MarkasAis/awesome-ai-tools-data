@@ -1,0 +1,14 @@
+name: "Arsturn"
+description: "Arsturn builds a ChatGPT-style chatbot for your site in about three minutes by learning from your pages and data, and adds analytics on conversations."
+source_url: "https://arsturn.com/"
+featured: false
+category:
+  - "chatbot-builders"
+  - "customer-support"
+  - "lead-generation"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/arsturn.com.ico"
+markdown: "## Overview\n\nArsturn builds a ChatGPT-style chatbot for your site in about three minutes by learning from your pages and data, and adds analytics on conversations.\n\n## Links\n\n- Website: <https://arsturn.com/>\n\nListed under Chatbot Builders, Customer Support, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

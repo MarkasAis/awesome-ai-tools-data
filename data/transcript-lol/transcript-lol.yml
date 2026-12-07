@@ -1,0 +1,13 @@
+name: "Transcript.LOL"
+description: "Transcript.LOL transcribes recordings of audio and video with AI and also produces summaries from them."
+source_url: "https://transcript.lol/"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+  - "summarizers"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/transcript.lol.ico"
+markdown: "## Overview\n\nTranscript.LOL transcribes recordings of audio and video with AI and also produces summaries from them.\n\n## Links\n\n- Website: <https://transcript.lol/>\n\nListed under Transcription, Speech to Text, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

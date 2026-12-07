@@ -1,0 +1,14 @@
+name: "acemate"
+description: "A learning platform for universities and professional education that builds an AI tutor, exercises and study paths from your own course materials, and works alone or inside Moodle and ILIAS."
+source_url: "https://acemate.ai/"
+featured: false
+category:
+  - "learning-assistants"
+  - "courses-tutorials"
+  - "quizzes-flashcards"
+tags:
+  - "enterprise"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/acemate.ai.ico"
+markdown: "## Overview\n\nA learning platform for universities and professional education that builds an AI tutor, exercises and study paths from your own course materials, and works alone or inside Moodle and ILIAS.\n\n## Links\n\n- Website: <https://acemate.ai/>\n\nListed under Learning Assistants, Courses & Tutorials, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

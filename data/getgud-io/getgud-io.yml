@@ -1,0 +1,12 @@
+name: "Getgud.io"
+description: "Getgud.io replays game sessions and analyzes player behavior to surface cheating, toxicity, bugs and balance problems for game studios."
+source_url: "https://getgud.io/"
+featured: false
+category:
+  - "games-game-dev"
+  - "data-analysis"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/getgud.io.ico"
+markdown: "## Overview\n\nGetgud.io replays game sessions and analyzes player behavior to surface cheating, toxicity, bugs and balance problems for game studios.\n\n## Links\n\n- Website: <https://getgud.io/>\n\nListed under Games & Game Development, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

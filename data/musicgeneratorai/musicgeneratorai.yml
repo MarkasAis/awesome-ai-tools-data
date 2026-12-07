@@ -1,0 +1,13 @@
+name: "MusicGeneratorAI"
+description: "MusicGeneratorAI produces full songs and instrumentals in any genre online, with lyrics, covers and voice synthesis, for musicians and content creators."
+source_url: "https://musicgeneratorai.com/"
+featured: false
+category:
+  - "music-generators"
+  - "poetry-lyrics"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/musicgeneratorai.com.ico"
+markdown: "## Overview\n\nMusicGeneratorAI produces full songs and instrumentals in any genre online, with lyrics, covers and voice synthesis, for musicians and content creators.\n\n## Links\n\n- Website: <https://musicgeneratorai.com/>\n\nListed under Music Generators, Poetry & Lyrics.\n"
+updated_at: "2026-12-07 19:52"

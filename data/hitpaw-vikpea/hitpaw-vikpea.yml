@@ -1,0 +1,14 @@
+name: "HitPaw VikPea"
+description: "HitPaw makes software that upscales low-resolution videos, converts files and changes your voice live with AI effects."
+source_url: "https://hitpaw.com/"
+featured: false
+category:
+  - "video-enhancers"
+  - "video-editors"
+  - "voice-changers"
+tags:
+  - "desktop-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/hitpaw.com.ico"
+markdown: "## Overview\n\nHitPaw makes software that upscales low-resolution videos, converts files and changes your voice live with AI effects.\n\n## Links\n\n- Website: <https://hitpaw.com/>\n\nListed under Video Enhancers, AI Video Editors, Voice Changers.\n"
+updated_at: "2026-12-07 19:52"

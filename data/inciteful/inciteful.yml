@@ -1,0 +1,11 @@
+name: "Inciteful"
+description: "Inciteful applies graph analysis to citation links to surface the most relevant academic papers for a topic, and it is committed to open access."
+source_url: "https://incitefulmed.com/academic"
+featured: false
+category:
+  - "research-tools"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/incitefulmed.com.ico"
+markdown: "## Overview\n\nInciteful applies graph analysis to citation links to surface the most relevant academic papers for a topic, and it is committed to open access.\n\n## Links\n\n- Website: <https://incitefulmed.com/academic>\n\nListed under Research Tools.\n"
+updated_at: "2026-12-07 19:52"

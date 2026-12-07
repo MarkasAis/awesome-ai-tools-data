@@ -1,0 +1,13 @@
+name: "Walling"
+description: "Walling is a visual workspace for capturing ideas and projects on a wall, organizing them and presenting the result across devices."
+source_url: "https://walling.app/"
+featured: false
+category:
+  - "knowledge-management"
+  - "project-management"
+  - "note-taking"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/walling.app.ico"
+markdown: "## Overview\n\nWalling is a visual workspace for capturing ideas and projects on a wall, organizing them and presenting the result across devices.\n\n## Links\n\n- Website: <https://walling.app/>\n\nListed under Knowledge Bases, Project Management, Notes.\n"
+updated_at: "2026-12-07 19:52"

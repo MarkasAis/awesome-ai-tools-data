@@ -1,0 +1,14 @@
+name: "AgenticSeek"
+description: "A locally run autonomous agent that browses the web, writes and executes code and takes voice input, using your own hardware instead of paid APIs."
+source_url: "https://github.com/Fosowl/agenticSeek"
+featured: false
+category:
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "local"
+  - "privacy-focused"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA locally run autonomous agent that browses the web, writes and executes code and takes voice input, using your own hardware instead of paid APIs.\n\n## Links\n\n- Repository: <https://github.com/Fosowl/agenticSeek>\n\nLicense: GPL-3.0.\n\nListed under Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

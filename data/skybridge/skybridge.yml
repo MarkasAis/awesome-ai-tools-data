@@ -1,0 +1,14 @@
+name: "Skybridge"
+description: "Skybridge is an open-source TypeScript framework with React for building MCP apps and servers that work in Claude, ChatGPT, VS Code and other MCP clients."
+source_url: "https://skybridge.tech/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-builders"
+  - "app-builders"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/skybridge.tech.ico"
+markdown: "## Overview\n\nSkybridge is an open-source TypeScript framework with React for building MCP apps and servers that work in Claude, ChatGPT, VS Code and other MCP clients.\n\n## Links\n\n- Website: <https://skybridge.tech/>\n\nListed under Developer Tools, Agent Builders & Frameworks, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

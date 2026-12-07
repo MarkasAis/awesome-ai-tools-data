@@ -1,0 +1,14 @@
+name: "GoSearch"
+description: "GoSearch is enterprise search plus AI agents and automated flows that locate answers across all of a team's apps and handle related tasks."
+source_url: "https://gosearch.ai/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "knowledge-management"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/gosearch.ai.ico"
+markdown: "## Overview\n\nGoSearch is enterprise search plus AI agents and automated flows that locate answers across all of a team's apps and handle related tasks.\n\n## Links\n\n- Website: <https://gosearch.ai/>\n\nListed under AI Search Engines, Knowledge Bases, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

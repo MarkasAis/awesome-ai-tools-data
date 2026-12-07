@@ -1,0 +1,12 @@
+name: "Morgen"
+description: "Morgen is an AI-driven planner that brings every calendar and to-do app together for time blocking, meeting scheduling and protecting focus time."
+source_url: "https://morgen.so/"
+featured: false
+category:
+  - "calendar-scheduling"
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/morgen.so.ico"
+markdown: "## Overview\n\nMorgen is an AI-driven planner that brings every calendar and to-do app together for time blocking, meeting scheduling and protecting focus time.\n\n## Links\n\n- Website: <https://morgen.so/>\n\nListed under Calendar & Scheduling, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

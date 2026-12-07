@@ -1,0 +1,13 @@
+name: "UGC Ads AI"
+description: "Write a script, pick from 500 actors and UGC Ads AI generates a video ad in about two minutes."
+source_url: "https://ugcads.ai/"
+featured: false
+category:
+  - "ugc-ad-videos"
+  - "advertising"
+  - "ai-avatars-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/ugcads.ai.ico"
+markdown: "## Overview\n\nWrite a script, pick from 500 actors and UGC Ads AI generates a video ad in about two minutes.\n\n## Links\n\n- Website: <https://ugcads.ai/>\n\nListed under UGC & Ad Videos, Advertising, AI Avatars & Talking Heads.\n"
+updated_at: "2026-12-07 19:52"

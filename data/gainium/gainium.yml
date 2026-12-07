@@ -1,0 +1,11 @@
+name: "Gainium"
+description: "Gainium is a crypto trading platform with automated bots, backtesting, links to several exchanges and risk management tools."
+source_url: "https://gainium.io/"
+featured: false
+category:
+  - "investing-trading"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/gainium.io.ico"
+markdown: "## Overview\n\nGainium is a crypto trading platform with automated bots, backtesting, links to several exchanges and risk management tools.\n\n## Links\n\n- Website: <https://gainium.io/>\n\nListed under Investing & Trading.\n"
+updated_at: "2026-12-07 19:52"

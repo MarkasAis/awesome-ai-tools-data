@@ -1,0 +1,12 @@
+name: "Pactto"
+description: "Pactto gives creative teams lasting rooms to present work live and review it with an AI helper that grasps creative intent and records each note until sign-off."
+source_url: "https://pactto.com/"
+featured: false
+category:
+  - "team-collaboration"
+  - "project-management"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/pactto.com.ico"
+markdown: "## Overview\n\nPactto gives creative teams lasting rooms to present work live and review it with an AI helper that grasps creative intent and records each note until sign-off.\n\n## Links\n\n- Website: <https://pactto.com/>\n\nListed under Team Collaboration, Project Management.\n"
+updated_at: "2026-12-07 19:52"

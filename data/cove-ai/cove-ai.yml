@@ -1,0 +1,12 @@
+name: "Cove.ai"
+description: "Cove is a visual workspace where individuals and teams think, plan and build together with AI tools and live co-editing."
+source_url: "https://cove.ai/"
+featured: false
+category:
+  - "team-collaboration"
+  - "productivity-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/cove.ai.ico"
+markdown: "## Overview\n\nCove is a visual workspace where individuals and teams think, plan and build together with AI tools and live co-editing.\n\n## Links\n\n- Website: <https://cove.ai/>\n\nListed under Team Collaboration, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

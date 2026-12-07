@@ -1,0 +1,14 @@
+name: "Singlebase"
+description: "Singlebase is a database and backend platform for AI agents and app builders, giving agents scoped data access over MCP and offering vector and document storage, authentication and OCR conversion of files."
+source_url: "https://singlebase.io/"
+featured: false
+category:
+  - "vector-databases"
+  - "agent-infrastructure"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/singlebase.io.ico"
+markdown: "## Overview\n\nSinglebase is a database and backend platform for AI agents and app builders, giving agents scoped data access over MCP and offering vector and document storage, authentication and OCR conversion of files.\n\n## Links\n\n- Website: <https://singlebase.io/>\n\nListed under Vector Databases & Search, Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "GitKraken"
+description: "GitKraken builds Git tooling for teams, among them a desktop client with GUI and CLI, a Jira integration and the GitLens extension for VS Code."
+source_url: "https://gitkraken.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "team-collaboration"
+tags:
+  - "desktop-app"
+  - "cli"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/gitkraken.com.ico"
+markdown: "## Overview\n\nGitKraken builds Git tooling for teams, among them a desktop client with GUI and CLI, a Jira integration and the GitLens extension for VS Code.\n\n## Links\n\n- Website: <https://gitkraken.com/>\n\nListed under Developer Tools, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

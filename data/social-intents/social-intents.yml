@@ -1,0 +1,14 @@
+name: "Social Intents"
+description: "Social Intents runs live chat and AI support agents inside Microsoft Teams, Slack, Zoom and Google Chat, handing off to your team when a person is needed."
+source_url: "https://socialintents.com/"
+featured: false
+category:
+  - "customer-support"
+  - "ai-chatbots"
+  - "lead-generation"
+tags:
+  - "plugin"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/socialintents.com.ico"
+markdown: "## Overview\n\nSocial Intents runs live chat and AI support agents inside Microsoft Teams, Slack, Zoom and Google Chat, handing off to your team when a person is needed.\n\n## Links\n\n- Website: <https://socialintents.com/>\n\nListed under Customer Support, AI Chatbots, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

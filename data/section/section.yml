@@ -1,0 +1,13 @@
+name: "Section"
+description: "Section is an enterprise AI training platform offering coaching, certification and strategy planning to help companies adopt AI."
+source_url: "https://www.sectionai.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "coaching"
+tags:
+  - "enterprise"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/sectionai.com.ico"
+markdown: "## Overview\n\nSection is an enterprise AI training platform offering coaching, certification and strategy planning to help companies adopt AI.\n\n## Links\n\n- Website: <https://www.sectionai.com/>\n\nListed under Courses & Tutorials, Coaching.\n"
+updated_at: "2026-12-07 19:52"

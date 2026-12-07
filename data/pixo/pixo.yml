@@ -1,0 +1,13 @@
+name: "Pixo"
+description: "Pixo lets you manage video work by chatting: AI agents handle research, scriptwriting and editing while you give the direction."
+source_url: "https://pixo.video/"
+featured: false
+category:
+  - "video-generators"
+  - "video-editors"
+  - "youtube-tools"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/pixo.video.ico"
+markdown: "## Overview\n\nPixo lets you manage video work by chatting: AI agents handle research, scriptwriting and editing while you give the direction.\n\n## Links\n\n- Website: <https://pixo.video/>\n\nListed under AI Video Generators, AI Video Editors, YouTube Tools.\n"
+updated_at: "2026-12-07 19:52"

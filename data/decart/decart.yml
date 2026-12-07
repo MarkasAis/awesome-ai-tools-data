@@ -1,0 +1,12 @@
+name: "Decart"
+description: "Decart is an AI research lab building world models that run in real time, producing interactive environments that react within milliseconds while using compute sparingly."
+source_url: "https://decart.ai/"
+featured: false
+category:
+  - "games-game-dev"
+  - "3d-generators"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/decart.ai.ico"
+markdown: "## Overview\n\nDecart is an AI research lab building world models that run in real time, producing interactive environments that react within milliseconds while using compute sparingly.\n\n## Links\n\n- Website: <https://decart.ai/>\n\nListed under Games & Game Development, 3D Model Generators.\n"
+updated_at: "2026-12-07 19:52"

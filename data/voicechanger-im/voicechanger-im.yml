@@ -1,0 +1,13 @@
+name: "VoiceChanger.im"
+description: "VoiceChanger.im lets you upload a recording or type text and apply voice effects online for free, for content creation, privacy or fun."
+source_url: "https://voicechanger.im/"
+featured: false
+category:
+  - "voice-changers"
+  - "text-to-speech"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/voicechanger.im.ico"
+markdown: "## Overview\n\nVoiceChanger.im lets you upload a recording or type text and apply voice effects online for free, for content creation, privacy or fun.\n\n## Links\n\n- Website: <https://voicechanger.im/>\n\nListed under Voice Changers, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

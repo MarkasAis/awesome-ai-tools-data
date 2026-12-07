@@ -1,0 +1,12 @@
+name: "Scrunch"
+description: "Scrunch is an Agent Experience Platform (AXP) focused on making websites legible to AI engines. It provides monitoring and active optimization for AI search visibility."
+source_url: "https://scrunch.com/"
+featured: false
+category:
+  - "ai-search-visibility"
+  - "seo-tools"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/scrunch.com.ico"
+markdown: "## Overview\r\n\r\nScrunch is an Agent Experience Platform (AXP) that makes websites legible to AI engines through monitoring and active optimization.\r\n\r\n## Features\r\n\r\n- Website optimization for AI engine readability\r\n- AI search monitoring\r\n- Active optimization for AI visibility\r\n\r\n## Pricing\r\n\r\nPaid platform.\n"
+updated_at: "2026-12-07 19:52"

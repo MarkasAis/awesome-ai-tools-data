@@ -1,0 +1,13 @@
+name: "Bardeen AI"
+description: "Bardeen finds leads with an agentic web scraper, qualifies them with AI and adds contact details so sales teams can reach them, automating browser tasks."
+source_url: "https://bardeen.ai/"
+featured: false
+category:
+  - "lead-generation"
+  - "workflow-automation"
+  - "web-scraping"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/bardeen.ai.ico"
+markdown: "## Overview\n\nBardeen finds leads with an agentic web scraper, qualifies them with AI and adds contact details so sales teams can reach them, automating browser tasks.\n\n## Links\n\n- Website: <https://bardeen.ai/>\n\nListed under Lead Generation, Workflow Automation, Web Scraping & Data Extraction.\n"
+updated_at: "2026-12-07 19:52"

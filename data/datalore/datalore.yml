@@ -1,0 +1,12 @@
+name: "Datalore"
+description: "Python notebooks by Jetbrains. Includes 10 GB of storage and 120 hours of runtime each month."
+source_url: "https://datalore.jetbrains.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/datalore.jetbrains.com.ico"
+markdown: "## Overview\r\n\r\nDatalore is Python notebooks by JetBrains.\r\n\r\n## Features\r\n\r\n- Python notebooks\r\n- By JetBrains\r\n- 10 GB of storage\r\n- 120 hours of runtime each month\r\n\r\n## Pricing\r\n\r\nFree tier includes 10 GB of storage and 120 hours of runtime each month.\n"
+updated_at: "2026-12-07 19:52"

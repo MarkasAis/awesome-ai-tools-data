@@ -1,0 +1,13 @@
+name: "venture-base-x402"
+description: "x402 v2 paid download on Base mainnet (eip155:8453): GET"
+source_url: "https://venture-base-x402.vercel.app/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/venture-base-x402.vercel.app.ico"
+markdown: "## Overview\r\n\r\nventure-base-x402 is an x402 v2 paid download service on Base mainnet that provides a deploy-ready HTTP-402 boilerplate starter kit. It uses the permissionless xpay facilitator for machine-to-machine settlement.\r\n\r\n## Features\r\n\r\n- x402 v2 paid download on Base mainnet (eip155:8453)\r\n- GET /starter-kit ($0.10 USDC) returns agent-payments-starter kit .zip\r\n- Deploy-ready HTTP-402 boilerplate\r\n- Settled via permissionless xpay facilitator\r\n- No API key, no signup\r\n- Free /health endpoint\r\n- x402 Bazaar discovery in 402 challenge and /openapi.json\r\n- /.well-known/x402 and agent-card discovery\r\n\r\n## Pricing\r\n\r\n- /starter-kit: $0.10 USDC\r\n- /health: free\r\n\r\n## Deployment\r\n\r\nCloud-hosted on Vercel\r\n\r\n## Integrations\r\n\r\n- x402 V2 payment protocol\r\n- Base mainnet USDC\r\n- xpay facilitator\r\n- x402 Bazaar discovery\r\n- OpenAPI\r\n- agent-card discovery\n"
+updated_at: "2026-12-07 19:52"

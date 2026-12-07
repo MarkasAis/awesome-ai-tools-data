@@ -1,0 +1,14 @@
+name: "Scrapybara"
+description: "Scrapybara began by providing virtual computers that AI agents can control, and now builds Capy, a product where engineers direct many agents that write software."
+source_url: "https://scrapybara.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/scrapybara.com.ico"
+markdown: "## Overview\n\nScrapybara began by providing virtual computers that AI agents can control, and now builds Capy, a product where engineers direct many agents that write software.\n\n## Links\n\n- Website: <https://scrapybara.com/>\n\nListed under Agent Infrastructure, Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

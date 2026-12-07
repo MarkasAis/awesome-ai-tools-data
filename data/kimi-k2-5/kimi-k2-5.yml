@@ -1,0 +1,12 @@
+name: "Kimi K2.5"
+description: "Kimi's coding model with reasoning capabilities, scoring 46.73 in quality benchmarks and 85% on LiveCodeBench as of January 2026. An open model providing competitive coding performance with self-hosting options."
+source_url: "https://www.moonshot.cn/"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/moonshot.cn.ico"
+markdown: "## Overview\r\n\r\nKimi K2.5 (Reasoning) by Kimi ranks sixth in the January 2026 coding model leaderboard, offering open-source coding performance with strong reasoning capabilities.\r\n\r\n## Benchmark Scores\r\n\r\n| Benchmark | Score |\r\n|-----------|-------|\r\n| Quality Score | 46.73 |\r\n| LiveCodeBench | 85% |\r\n| Terminal-Bench | Not Available |\r\n| SciCode | Not Available |\r\n\r\n## Key Strengths\r\n\r\n- 85% on LiveCodeBench for contamination-free code generation\r\n- Open-source model with reasoning capabilities\r\n- Competitive quality score of 46.73\r\n- Suitable for self-hosted coding environments\r\n\r\n## Licensing\r\n\r\nOpen, available as an open model with self-hosting support.\r\n\r\n## Use Cases\r\n\r\n- Self-hosted coding and development environments\r\n- Open-source alternative for code generation\r\n- Programming tasks requiring reasoning capabilities\n"
+updated_at: "2026-12-07 19:52"

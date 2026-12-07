@@ -1,0 +1,13 @@
+name: "Get笔记"
+description: "Get笔记 turns spoken words, recordings, links and images into organized notes automatically, then links related ideas and gives feedback to help refine rough thoughts."
+source_url: "https://biji.com/"
+featured: false
+category:
+  - "note-taking"
+  - "knowledge-management"
+  - "speech-to-text"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/biji.com.ico"
+markdown: "## Overview\n\nGet笔记 turns spoken words, recordings, links and images into organized notes automatically, then links related ideas and gives feedback to help refine rough thoughts.\n\n## Links\n\n- Website: <https://biji.com/>\n\nListed under Notes, Knowledge Bases, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

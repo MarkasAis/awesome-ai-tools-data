@@ -1,0 +1,12 @@
+name: "Splitter.ai"
+description: "Splitter.ai applies AI to audio and is best known for separating songs into individual stems, with free and paid options."
+source_url: "https://splitter.ai/"
+featured: false
+category:
+  - "audio-editing"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/splitter.ai.ico"
+markdown: "## Overview\n\nSplitter.ai applies AI to audio and is best known for separating songs into individual stems, with free and paid options.\n\n## Links\n\n- Website: <https://splitter.ai/>\n\nListed under Audio Editing & Enhancement.\n"
+updated_at: "2026-12-07 19:52"

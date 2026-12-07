@@ -1,0 +1,13 @@
+name: "16x Prompt"
+description: "A desktop app for coding with LLMs that keeps track of which source files to include and builds well-formed prompts for hard programming tasks across several models."
+source_url: "https://16x.engineer/"
+featured: false
+category:
+  - "code-assistants"
+  - "prompt-tools"
+tags:
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/16x.engineer.ico"
+markdown: "## Overview\n\nA desktop app for coding with LLMs that keeps track of which source files to include and builds well-formed prompts for hard programming tasks across several models.\n\n## Links\n\n- Website: <https://16x.engineer/>\n\nListed under Code Assistants, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

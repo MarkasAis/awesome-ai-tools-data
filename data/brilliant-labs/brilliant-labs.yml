@@ -1,0 +1,12 @@
+name: "Brilliant Labs"
+description: "Brilliant Labs makes open-source AR wearables, including the Monocle, and an ecosystem for developers and creatives to build AI-enabled experiences."
+source_url: "https://brilliant.xyz/"
+featured: false
+category:
+  - "ai-devices-robots"
+tags:
+  - "open-source"
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/brilliant.xyz.ico"
+markdown: "## Overview\n\nBrilliant Labs makes open-source AR wearables, including the Monocle, and an ecosystem for developers and creatives to build AI-enabled experiences.\n\n## Links\n\n- Website: <https://brilliant.xyz/>\n\nListed under AI Devices & Robots.\n"
+updated_at: "2026-12-07 19:52"

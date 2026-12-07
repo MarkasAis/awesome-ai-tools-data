@@ -1,0 +1,13 @@
+name: "Suede"
+description: "x402-paid AI music and video generation API. Three paid endpoints:"
+source_url: "https://suedeai.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/suedeai.ai.ico"
+markdown: "## Overview\r\n\r\nSuede is an x402-paid AI music and video generation API for AI agents. It offers music and video generation endpoints with x402 payment requirements, and includes ACP-ready commerce intent support.\r\n\r\n## Features\r\n\r\n- x402-paid AI music and video generation API\r\n- /agent/generate: music generation ($0.75 USDC)\r\n- /create-music: music generation ($0.75 USDC)\r\n- /agent/video: short video generation ($5.00 USDC)\r\n- Returns live 402 Payment Required with x402 payment requirements\r\n- Discovery via /.well-known/x402, /.well-known/x402.json, /.well-known/agent-card.json\r\n- USDC on Base\r\n- ACP-ready commerce intent endpoint at /agents/commerce\r\n- Open source on GitHub\r\n\r\n## Pricing\r\n\r\n- /agent/generate: $0.75 USDC\r\n- /create-music: $0.75 USDC\r\n- /agent/video: $5.00 USDC\r\n\r\n## License\r\n\r\nOpen source (see GitHub)\r\n\r\n## Deployment\r\n\r\nCloud-hosted at app.suedeai.xyz\r\n\r\n## Integrations\r\n\r\n- x402 payment protocol\r\n- Base mainnet USDC\r\n- ACP (Agentic Commerce Protocol)\r\n- .well-known/x402 discovery\r\n- agent-card discovery\r\n- GitHub repository: github.com/Suede-AI/suede-x402-acp\n"
+updated_at: "2026-12-07 19:52"

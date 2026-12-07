@@ -1,0 +1,11 @@
+name: "Eye Shape Detector"
+description: "Upload a photo and the tool works out your eye shape, then gives personalized recommendations."
+source_url: "https://eyeshapedetector.app/"
+featured: false
+category:
+  - "image-recognition"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/eyeshapedetector.app.ico"
+markdown: "## Overview\n\nUpload a photo and the tool works out your eye shape, then gives personalized recommendations.\n\n## Links\n\n- Website: <https://eyeshapedetector.app/>\n\nListed under Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Stacks"
+description: "Stacks holds the posts, videos and articles you save from X, LinkedIn, YouTube and elsewhere, and hooks that library into ChatGPT and Claude."
+source_url: "https://betterstacks.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "research-tools"
+  - "browser-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/betterstacks.com.ico"
+markdown: "## Overview\n\nStacks holds the posts, videos and articles you save from X, LinkedIn, YouTube and elsewhere, and hooks that library into ChatGPT and Claude.\n\n## Links\n\n- Website: <https://betterstacks.com/>\n\nListed under Knowledge Bases, Research Tools, Browser Assistants & Extensions.\n"
+updated_at: "2026-12-07 19:52"

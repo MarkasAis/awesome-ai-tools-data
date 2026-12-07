@@ -1,0 +1,12 @@
+name: "Spiral"
+description: "Spiral is a writing partner for people and their AI agents, aiming to produce drafts that match the user's own voice."
+source_url: "https://writewithspiral.com/"
+featured: false
+category:
+  - "writing-assistants"
+  - "content-generators"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/writewithspiral.com.ico"
+markdown: "## Overview\n\nSpiral is a writing partner for people and their AI agents, aiming to produce drafts that match the user's own voice.\n\n## Links\n\n- Website: <https://writewithspiral.com/>\n\nListed under Writing Assistants, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

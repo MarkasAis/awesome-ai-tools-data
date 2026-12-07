@@ -1,0 +1,12 @@
+name: "ChangeRadar"
+description: "ChangeRadar watches AI provider sources for pricing, rate limit and deprecation changes, and sends alerts with a searchable history of before and after diffs."
+source_url: "https://changeradar.ai/"
+featured: false
+category:
+  - "llmops-observability"
+  - "developer-tools"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/changeradar.ai.ico"
+markdown: "## Overview\n\nChangeRadar watches AI provider sources for pricing, rate limit and deprecation changes, and sends alerts with a searchable history of before and after diffs.\n\n## Links\n\n- Website: <https://changeradar.ai/>\n\nListed under LLM Ops & Evaluation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "魔力工作室"
+description: "魔力工作室 is Canva's creative suite for the Chinese market, with AI features that carry a design from first idea through to the finished piece."
+source_url: "https://canva.cn/"
+featured: false
+category:
+  - "graphic-design"
+  - "image-generators"
+  - "photo-editors"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/canva.cn.ico"
+markdown: "## Overview\n\n魔力工作室 is Canva's creative suite for the Chinese market, with AI features that carry a design from first idea through to the finished piece.\n\n## Links\n\n- Website: <https://canva.cn/>\n\nListed under Graphic Design, AI Image Generators, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

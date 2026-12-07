@@ -1,0 +1,11 @@
+name: "Jobtensor"
+description: "Jobtensor is a job board for IT, science and engineering talent that pairs candidate profiles with fitting vacancies."
+source_url: "https://jobtensor.com/"
+featured: false
+category:
+  - "job-search"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/jobtensor.com.ico"
+markdown: "## Overview\n\nJobtensor is a job board for IT, science and engineering talent that pairs candidate profiles with fitting vacancies.\n\n## Links\n\n- Website: <https://jobtensor.com/>\n\nListed under Job Search.\n"
+updated_at: "2026-12-07 19:52"

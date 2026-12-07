@@ -1,0 +1,13 @@
+name: "PhotoRater"
+description: "PhotoRater scores photos of you and gives feedback on style and appearance, handy for fashion decisions, dating profiles and social media pictures."
+source_url: "https://photorater.io/"
+featured: false
+category:
+  - "image-recognition"
+  - "dating"
+  - "social-media"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/photorater.io.ico"
+markdown: "## Overview\n\nPhotoRater scores photos of you and gives feedback on style and appearance, handy for fashion decisions, dating profiles and social media pictures.\n\n## Links\n\n- Website: <https://photorater.io/>\n\nListed under Image Recognition & Vision, Dating, Social Media Management.\n"
+updated_at: "2026-12-07 19:52"

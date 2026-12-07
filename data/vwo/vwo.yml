@@ -1,0 +1,13 @@
+name: "VWO"
+description: "Wingify builds VWO, a platform that unites testing, personalization, feature flags and behavior analytics, helping brands improve how customers experience their digital products."
+source_url: "https://wingify.com/"
+featured: false
+category:
+  - "marketing-analytics"
+  - "data-analysis"
+tags:
+  - "enterprise"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/wingify.com.ico"
+markdown: "## Overview\n\nWingify builds VWO, a platform that unites testing, personalization, feature flags and behavior analytics, helping brands improve how customers experience their digital products.\n\n## Links\n\n- Website: <https://wingify.com/>\n\nListed under Marketing Analytics, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "IPDatum"
+description: "IPv4/IPv6 geolocation, ASN, and 12-signal VPN/proxy/Tor/cloud/anycast classification API with confidence radius. Free tier includes 1,000 requests/day without signup or 50,000 requests/day with a free API key (batch up to 100 IPs)."
+source_url: "https://ipdatum.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/ipdatum.com.ico"
+markdown: "## Overview\r\n\r\nIPDatum is an IPv4/IPv6 geolocation and classification API.\r\n\r\n## Features\r\n\r\n- IPv4/IPv6 geolocation\r\n- ASN data\r\n- 12-signal VPN/proxy/Tor/cloud/anycast classification\r\n- Confidence radius\r\n- Free tier: 1,000 requests/day without signup\r\n- 50,000 requests/day with free API key (batch up to 100 IPs)\r\n\r\n## Pricing\r\n\r\nFree tier includes 1,000 requests/day without signup or 50,000 requests/day with a free API key.\n"
+updated_at: "2026-12-07 19:52"

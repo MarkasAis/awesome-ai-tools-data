@@ -1,0 +1,12 @@
+name: "Catastrophic Cyber Capabilities Benchmark (3CB)"
+description: "A Python benchmark for catastrophic cyber capabilities, part of the LLM Evaluations and Benchmarks section."
+source_url: "https://github.com/3cb"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nCatastrophic Cyber Capabilities Benchmark (3CB) is a Python benchmark for catastrophic cyber capabilities. Part of the LLM Evaluations and Benchmarks section.\r\n\r\n## Language\r\n\r\nPython\r\n\r\n## License\r\n\r\nOpen source\r\n\r\n## Category\r\n\r\nLLM Evaluations and Benchmarks\r\n\r\n## Repository\r\n\r\nhttps://github.com/3cb\n"
+updated_at: "2026-12-07 19:52"

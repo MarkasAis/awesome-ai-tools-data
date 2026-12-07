@@ -1,0 +1,13 @@
+name: "Doc2Lang"
+description: "Doc2Lang translates uploaded Word, PDF, Excel, EPUB or subtitle files and gives them back with their original formatting unchanged."
+source_url: "https://doc2lang.com/"
+featured: false
+category:
+  - "translation"
+  - "document-assistants"
+  - "ocr"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/doc2lang.com.ico"
+markdown: "## Overview\n\nDoc2Lang translates uploaded Word, PDF, Excel, EPUB or subtitle files and gives them back with their original formatting unchanged.\n\n## Links\n\n- Website: <https://doc2lang.com/>\n\nListed under Translation, Document Assistants, OCR.\n"
+updated_at: "2026-12-07 19:52"

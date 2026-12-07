@@ -1,0 +1,13 @@
+name: "HAQQ"
+description: "HAQQ gives law firms a legal chat for research and drafting, plus an eFirm module that handles matters, billing and client records."
+source_url: "https://haqq.ai/"
+featured: false
+category:
+  - "legal"
+  - "document-assistants"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/haqq.ai.ico"
+markdown: "## Overview\n\nHAQQ gives law firms a legal chat for research and drafting, plus an eFirm module that handles matters, billing and client records.\n\n## Links\n\n- Website: <https://haqq.ai/>\n\nListed under Legal & Contracts, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

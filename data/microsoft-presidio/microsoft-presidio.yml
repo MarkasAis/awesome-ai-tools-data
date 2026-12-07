@@ -1,0 +1,12 @@
+name: "Microsoft Presidio"
+description: "Open-source PII detection and anonymization library from Microsoft for identifying and redacting sensitive personal data (emails, SSNs, phone numbers, etc.) in text, enabling privacy-preserving LLM deployments."
+source_url: "https://github.com/data-privacy-stack/presidio"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Microsoft Presidio\r\n\r\nOpen-source PII detection and anonymization library from Microsoft for identifying and redacting sensitive personal data (emails, SSNs, phone numbers, etc.) in text, enabling privacy-preserving LLM deployments.\r\n\r\n[https://github.com/microsoft/presidio](https://github.com/microsoft/presidio)\n"
+updated_at: "2026-12-07 19:52"

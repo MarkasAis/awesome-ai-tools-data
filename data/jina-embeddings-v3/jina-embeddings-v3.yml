@@ -1,0 +1,12 @@
+name: "jina-embeddings-v3"
+description: "Frontier multilingual text embedding model with 570M parameters and 8192 token-length, featuring task-specific LoRA adapters and outperforming OpenAI and Cohere embeddings on MTEB benchmark."
+source_url: "https://jina.ai/models/jina-embeddings-v3"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/jina.ai.ico"
+markdown: "## Overview\r\n\r\njina-embeddings-v3 is a frontier multilingual text embedding model with 570M parameters and 8192 token-length, outperforming the latest proprietary embeddings from OpenAI and Cohere on MTEB.\r\n\r\n## Key Features\r\n\r\n- **570M Parameters**: Balanced size for performance and efficiency\r\n- **Long Context**: Supports up to 8192 tokens\r\n- **Task-Specific LoRA Adapters**: Includes adapters for query-document retrieval, clustering, classification, and text matching\r\n- **Matryoshka Embeddings**: Flexible dimension truncation (32, 64, 128, 256, 512, 768, 1024) without significant performance loss\r\n- **Multilingual**: Supports 89 languages with strong multilingual performance\r\n\r\n## Performance\r\n\r\n- Outperforms OpenAI and Cohere embeddings on English tasks\r\n- Superior performance compared to multilingual-e5-large-instruct across all multilingual tasks\r\n- Better results than e5-mistral-7b-instruct, which has 12x more parameters\r\n\r\n## Technical Details\r\n\r\n- Default output dimension: 1024\r\n- Supports dimension reduction to 32-768 with Matryoshka approach\r\n- Available on Hugging Face: jinaai/jina-embeddings-v3\r\n- Integration with Elastic Inference Service\r\n\r\n## Use Cases\r\n\r\n- Semantic search\r\n- Document retrieval\r\n- Clustering\r\n- Classification\r\n- Text matching\r\n- Cross-lingual search\r\n\r\n## Availability\r\n\r\n- Hugging Face Hub\r\n- Jina AI API\r\n- Elastic Inference Service\r\n- LlamaIndex integration\r\n\r\n## Pricing\r\n\r\nAvailable through Jina AI's API with both free tier and commercial plans.\n"
+updated_at: "2026-12-07 19:52"

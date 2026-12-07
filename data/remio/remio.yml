@@ -1,0 +1,15 @@
+name: "remio"
+description: "remio is a local-first desktop app that acts as a personal AI memory, indexing files and web pages into a searchable knowledge base, with a command line interface."
+source_url: "https://remio.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "note-taking"
+tags:
+  - "desktop-app"
+  - "local"
+  - "cli"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/remio.ai.ico"
+markdown: "## Overview\n\nremio is a local-first desktop app that acts as a personal AI memory, indexing files and web pages into a searchable knowledge base, with a command line interface.\n\n## Links\n\n- Website: <https://remio.ai/>\n\nListed under Knowledge Bases, Notes.\n"
+updated_at: "2026-12-07 19:52"

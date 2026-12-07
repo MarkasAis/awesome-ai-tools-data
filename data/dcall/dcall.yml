@@ -1,0 +1,12 @@
+name: "Dcall"
+description: "Dcall lets you create and customize AI characters, then talk with them in chat."
+source_url: "https://dcall.chat/"
+featured: false
+category:
+  - "characters-companions"
+  - "ai-chatbots"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/dcall.chat.ico"
+markdown: "## Overview\n\nDcall lets you create and customize AI characters, then talk with them in chat.\n\n## Links\n\n- Website: <https://dcall.chat/>\n\nListed under Characters & Companions, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

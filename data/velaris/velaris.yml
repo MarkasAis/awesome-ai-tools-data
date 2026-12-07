@@ -1,0 +1,13 @@
+name: "Velaris"
+description: "Velaris is a customer success platform in which AI agents maintain an up-to-date model of each account, watch for risk, deal with customers and handle administrative tasks so teams cover more accounts."
+source_url: "https://velaris.io/"
+featured: false
+category:
+  - "customer-support"
+  - "crm"
+  - "workflow-automation"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/velaris.io.ico"
+markdown: "## Overview\n\nVelaris is a customer success platform in which AI agents maintain an up-to-date model of each account, watch for risk, deal with customers and handle administrative tasks so teams cover more accounts.\n\n## Links\n\n- Website: <https://velaris.io/>\n\nListed under Customer Support, CRM, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

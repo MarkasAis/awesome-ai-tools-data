@@ -1,0 +1,17 @@
+name: "Vocode"
+description: "Vocode is an open-source library for building voice-based LLM applications, providing abstractions for telephony, STT, TTS, and conversation management. It supports Python and TypeScript and can be self-hosted. Licensed under MIT."
+source_url: "https://github.com/vocodedev"
+featured: false
+category:
+  - "voice-assistants"
+  - "customer-support"
+  - "speech-to-text"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://vocode.dev/>\r\n- Repository: <https://github.com/vocode/vocode>\r\n\r\nLicense: MIT.\n"
+updated_at: "2026-12-07 19:52"

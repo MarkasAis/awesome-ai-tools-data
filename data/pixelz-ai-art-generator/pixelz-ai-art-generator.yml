@@ -1,0 +1,12 @@
+name: "Pixelz AI Art Generator"
+description: "Pixelz AI Art Generator turns text into artwork using a choice of models: its own PXL·E, CLIP-guided diffusion and Stable Diffusion."
+source_url: "https://pixelz.ai/"
+featured: false
+category:
+  - "art-generators"
+  - "text-to-image"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/pixelz.ai.ico"
+markdown: "## Overview\n\nPixelz AI Art Generator turns text into artwork using a choice of models: its own PXL·E, CLIP-guided diffusion and Stable Diffusion.\n\n## Links\n\n- Website: <https://pixelz.ai/>\n\nListed under AI Art Generators, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "CYBERA Compliance API"
+description: "A crypto compliance suite for AI agents with VASP address identification (20,468 addresses, 29 chains), risk scoring (0-100 with signal detection), and sanctions/mixer screening (single + batch). Three endpoints at $0.01 USDC per call on Base. Open source at GitHub."
+source_url: "https://compliance-api-ruddy.vercel.app/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/compliance-api-ruddy.vercel.app.ico"
+markdown: "## Overview\r\n\r\nCYBERA Compliance API is a crypto compliance suite for AI agents offering VASP address identification, risk scoring, and sanctions/mixer screening.\r\n\r\n## Pricing\r\n\r\n- $0.01 USDC per call on Base\r\n\r\n## Features\r\n\r\n- VASP address identification (20,468 addresses, 29 chains)\r\n- Risk scoring (0-100 with signal detection)\r\n- Sanctions/mixer screening (single + batch)\r\n- Three endpoints\r\n\r\n## Integrations\r\n\r\n- USDC on Base for micropayments\r\n- x402 payment enforcement\r\n\r\n## License\r\n\r\nOpen source. Repository available on GitHub.\r\n\r\n## Repository\r\n\r\nhttps://github.com/tedddb-ai/compliance-api\n"
+updated_at: "2026-12-07 19:52"

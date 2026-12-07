@@ -1,0 +1,11 @@
+name: "Alivemoment"
+description: "Upload a favorite photo and get an animated clip in about two minutes, a simple web tool aimed at everyday people who want to bring memories to life."
+source_url: "https://alivemoment.com/"
+featured: false
+category:
+  - "image-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/alivemoment.com.ico"
+markdown: "## Overview\n\nUpload a favorite photo and get an animated clip in about two minutes, a simple web tool aimed at everyday people who want to bring memories to life.\n\n## Links\n\n- Website: <https://alivemoment.com/>\n\nListed under Image to Video.\n"
+updated_at: "2026-12-07 19:52"

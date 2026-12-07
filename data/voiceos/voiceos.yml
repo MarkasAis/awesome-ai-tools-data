@@ -1,0 +1,14 @@
+name: "VoiceOS"
+description: "VoiceOS is a dictation and voice agent app for Mac and Windows that types punctuated speech into your apps, and it is free to use without a credit card."
+source_url: "https://voiceos.com/"
+featured: false
+category:
+  - "speech-to-text"
+  - "voice-assistants"
+tags:
+  - "desktop-app"
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/voiceos.com.ico"
+markdown: "## Overview\n\nVoiceOS is a dictation and voice agent app for Mac and Windows that types punctuated speech into your apps, and it is free to use without a credit card.\n\n## Links\n\n- Website: <https://voiceos.com/>\n\nListed under Speech to Text, Voice Assistants & Voice Agents.\n"
+updated_at: "2026-12-07 19:52"

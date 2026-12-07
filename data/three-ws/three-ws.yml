@@ -1,0 +1,14 @@
+name: "three.ws"
+description: "three.ws lets you create animated 3D avatars for AI agents out of a text description or a picture, with memory, a Solana wallet and a web component to embed them in any page."
+source_url: "https://github.com/nirholas/three.ws"
+featured: false
+category:
+  - "avatar-generators"
+  - "3d-generators"
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nthree.ws lets you create animated 3D avatars for AI agents out of a text description or a picture, with memory, a Solana wallet and a web component to embed them in any page.\n\n## Links\n\n- Repository: <https://github.com/nirholas/three.ws>\n\nLicense: Apache-2.0.\n\nListed under Avatars & Headshots, 3D Model Generators, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

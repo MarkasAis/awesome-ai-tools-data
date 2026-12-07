@@ -1,0 +1,14 @@
+name: "Nous Research"
+description: "Nous Research is an AI lab working on open training and research, and the maker of Hermes Agent, an open source agent harness. Its stated aim is open access to intelligence."
+source_url: "https://nousresearch.com/"
+featured: false
+category:
+  - "open-source-models"
+  - "research-tools"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/nousresearch.com.ico"
+markdown: "## Overview\n\nNous Research is an AI lab working on open training and research, and the maker of Hermes Agent, an open source agent harness. Its stated aim is open access to intelligence.\n\n## Links\n\n- Website: <https://nousresearch.com/>\n\nListed under Open-Source Models, Research Tools, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Gyroscope"
+description: "Gyroscope is a health app that logs food, sleep and workouts, computes a Health Score and gives AI coaching based on your own numbers."
+source_url: "https://gyrosco.pe/"
+featured: false
+category:
+  - "health-medicine"
+  - "sports-fitness"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/gyrosco.pe.ico"
+markdown: "## Overview\n\nGyroscope is a health app that logs food, sleep and workouts, computes a Health Score and gives AI coaching based on your own numbers.\n\n## Links\n\n- Website: <https://gyrosco.pe/>\n\nListed under Health & Medicine, Sports & Fitness.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "30characters"
+description: "30characters is software for managing Google Ads accounts: it builds campaigns, writes ad copy, finds negative keywords and tracks budget pacing."
+source_url: "https://30chars.com/"
+featured: false
+category:
+  - "advertising"
+  - "copywriting"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/30chars.com.ico"
+markdown: "## Overview\n\n30characters is software for managing Google Ads accounts: it builds campaigns, writes ad copy, finds negative keywords and tracks budget pacing.\n\n## Links\n\n- Website: <https://30chars.com/>\n\nListed under Advertising, Copywriting.\n"
+updated_at: "2026-12-07 19:52"

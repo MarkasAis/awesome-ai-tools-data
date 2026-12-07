@@ -1,0 +1,12 @@
+name: "Bluerails"
+description: "Bluerails makes hotel properties findable, bookable and payable by AI shopping agents directly, without OTA commissions, and offers a free site scan."
+source_url: "https://bluerails.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "ecommerce"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/bluerails.com.ico"
+markdown: "## Overview\n\nBluerails makes hotel properties findable, bookable and payable by AI shopping agents directly, without OTA commissions, and offers a free site scan.\n\n## Links\n\n- Website: <https://bluerails.com/>\n\nListed under Agent Infrastructure, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

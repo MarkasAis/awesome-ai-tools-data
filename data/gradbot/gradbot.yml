@@ -1,0 +1,13 @@
+name: "Gradbot"
+description: "Gradbot helps you build voice-agent prototypes in Rust or Python, covering speech recognition, LLM calls, speech synthesis, turn-taking and interruptions."
+source_url: "https://github.com/gradium-ai/gradbot"
+featured: false
+category:
+  - "voice-assistants"
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGradbot helps you build voice-agent prototypes in Rust or Python, covering speech recognition, LLM calls, speech synthesis, turn-taking and interruptions.\n\n## Links\n\n- Repository: <https://github.com/gradium-ai/gradbot>\n\nLicense: Apache-2.0.\n\nListed under Voice Assistants & Voice Agents, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

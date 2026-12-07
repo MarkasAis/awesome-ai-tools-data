@@ -1,0 +1,16 @@
+name: "Zero"
+description: "Zero is a Claude Code plugin and CLI through which your AI can reach thousands of online tools, APIs and services and pay for each use from a prompt, with no API keys to set up."
+source_url: "https://zero.xyz/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+tags:
+  - "cli"
+  - "plugin"
+  - "api"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/zero.xyz.ico"
+markdown: "## Overview\n\nZero is a Claude Code plugin and CLI through which your AI can reach thousands of online tools, APIs and services and pay for each use from a prompt, with no API keys to set up.\n\n## Links\n\n- Website: <https://zero.xyz/>\n\nListed under Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

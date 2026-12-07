@@ -1,0 +1,13 @@
+name: "ByteRover"
+description: "ByteRover lets agents look documents up and return the exact passage and page, instead of memorizing them, with no retrieval pipeline for you to maintain."
+source_url: "https://www.byterover.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "agent-infrastructure"
+  - "developer-tools"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/byterover.ai.ico"
+markdown: "## Overview\n\nByteRover lets agents look documents up and return the exact passage and page, instead of memorizing them, with no retrieval pipeline for you to maintain.\n\n## Links\n\n- Website: <https://www.byterover.ai/>\n\nListed under Knowledge Bases, Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

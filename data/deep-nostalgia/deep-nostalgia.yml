@@ -1,0 +1,12 @@
+name: "Deep Nostalgia"
+description: "A MyHeritage tool that animates old photos with AI, so historical family portraits seem to move."
+source_url: "https://www.myheritage.com/deep-nostalgia"
+featured: false
+category:
+  - "image-to-video"
+  - "photo-restoration"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/myheritage.com.ico"
+markdown: "## Overview\n\nA MyHeritage tool that animates old photos with AI, so historical family portraits seem to move.\n\n## Links\n\n- Website: <https://www.myheritage.com/deep-nostalgia>\n\nListed under Image to Video, Photo Restoration.\n"
+updated_at: "2026-12-07 19:52"

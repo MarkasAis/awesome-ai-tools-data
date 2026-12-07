@@ -1,0 +1,12 @@
+name: "QuizWhiz"
+description: "QuizWhiz turns pasted text or PDF files into quizzes and study notes in moments, for students revising and for teachers writing questions."
+source_url: "https://quizwhiz.ai/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/quizwhiz.ai.ico"
+markdown: "## Overview\n\nQuizWhiz turns pasted text or PDF files into quizzes and study notes in moments, for students revising and for teachers writing questions.\n\n## Links\n\n- Website: <https://quizwhiz.ai/>\n\nListed under Quizzes & Flashcards, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

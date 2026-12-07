@@ -1,0 +1,14 @@
+name: "AI Manus"
+description: "A self-hostable general-purpose agent that runs terminal, browser, file and search tools inside sandboxed Docker environments, with MCP support."
+source_url: "https://github.com/Simpleyyt/ai-manus"
+featured: false
+category:
+  - "autonomous-agents"
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA self-hostable general-purpose agent that runs terminal, browser, file and search tools inside sandboxed Docker environments, with MCP support.\n\n## Links\n\n- Repository: <https://github.com/Simpleyyt/ai-manus>\n\nLicense: MIT.\n\nListed under Autonomous Agents, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

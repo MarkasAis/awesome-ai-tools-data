@@ -1,0 +1,12 @@
+name: "ColorPenguin"
+description: "ColorPenguin creates personalized printable coloring pages, adjusted to the child's age group and the level of detail wanted."
+source_url: "https://colorpenguin.com/"
+featured: false
+category:
+  - "image-generators"
+  - "illustration"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/colorpenguin.com.ico"
+markdown: "## Overview\n\nColorPenguin creates personalized printable coloring pages, adjusted to the child's age group and the level of detail wanted.\n\n## Links\n\n- Website: <https://colorpenguin.com/>\n\nListed under AI Image Generators, Illustration Generators.\n"
+updated_at: "2026-12-07 19:52"

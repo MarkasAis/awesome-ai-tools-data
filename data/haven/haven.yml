@@ -1,0 +1,12 @@
+name: "Haven"
+description: "Haven handles startup and small business finance in one place: bookkeeping, tax, research credits, invoicing, paying bills and live reports, with CPAs involved."
+source_url: "https://usehaven.com/"
+featured: false
+category:
+  - "accounting"
+  - "tax"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/usehaven.com.ico"
+markdown: "## Overview\n\nHaven handles startup and small business finance in one place: bookkeeping, tax, research credits, invoicing, paying bills and live reports, with CPAs involved.\n\n## Links\n\n- Website: <https://usehaven.com/>\n\nListed under Accounting & Bookkeeping, Tax.\n"
+updated_at: "2026-12-07 19:52"

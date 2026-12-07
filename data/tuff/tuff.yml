@@ -1,0 +1,13 @@
+name: "Tuff"
+description: "Tuff is a Rust command-line tool that manages coding-agent skills, tools, hooks, workflows and MCP servers from one manifest, tracking provenance and catching config drift."
+source_url: "https://tuffcli.dev/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/tuffcli.dev.ico"
+markdown: "## Overview\n\nTuff is a Rust command-line tool that manages coding-agent skills, tools, hooks, workflows and MCP servers from one manifest, tracking provenance and catching config drift.\n\n## Links\n\n- Website: <https://tuffcli.dev/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

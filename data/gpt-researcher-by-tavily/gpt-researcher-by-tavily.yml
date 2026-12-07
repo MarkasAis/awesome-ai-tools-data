@@ -1,0 +1,13 @@
+name: "GPT Researcher by Tavily"
+description: "GPT Researcher is an autonomous agent that researches a topic online with any LLM provider and writes a detailed report."
+source_url: "https://github.com/assafelovic/gpt-researcher"
+featured: false
+category:
+  - "research-tools"
+  - "report-writing"
+tags:
+  - "open-source"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGPT Researcher is an autonomous agent that researches a topic online with any LLM provider and writes a detailed report.\n\n## Links\n\n- Repository: <https://github.com/assafelovic/gpt-researcher>\n\nLicense: Apache-2.0.\n\nListed under Research Tools, Report Writing.\n"
+updated_at: "2026-12-07 19:52"

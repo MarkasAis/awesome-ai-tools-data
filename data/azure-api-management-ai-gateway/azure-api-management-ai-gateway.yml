@@ -1,0 +1,13 @@
+name: "Azure API Management AI Gateway"
+description: "Azure API Management policies for LLM APIs, MCP servers, and A2A agent APIs, including token rate limits, semantic caching, load balancing, and circuit breakers. Proprietary commercial product offered by Microsoft Azure."
+source_url: "https://learn.microsoft.com/en-us/azure/api-management/genai-gateway-capabilities"
+featured: false
+category:
+  - "llm-gateways"
+  - "open-source-models"
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/learn.microsoft.com.ico"
+markdown: "## Overview\r\n\r\nAzure API Management AI Gateway provides Azure API Management policies for LLM APIs, MCP servers, and A2A agent APIs. It includes token rate limits, semantic caching, load balancing, and circuit breakers.\r\n\r\n## Features\r\n\r\n- Policies for LLM APIs, MCP servers, and A2A agent APIs\r\n- Token rate limits\r\n- Semantic caching\r\n- Load balancing\r\n- Circuit breakers\r\n\r\n## Pricing Model\r\n\r\nCommercial/Azure pricing.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://learn.microsoft.com/en-us/azure/api-management/genai-gateway-capabilities#traffic-mediation-and-control\n"
+updated_at: "2026-12-07 19:52"

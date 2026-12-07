@@ -1,0 +1,15 @@
+name: "Airweave"
+description: "Airweave is open-source software linking AI agents to company apps and databases, so an agent can look up the information it needs when it answers."
+source_url: "https://airweave.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "knowledge-management"
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/airweave.ai.ico"
+markdown: "## Overview\n\nAirweave is open-source software linking AI agents to company apps and databases, so an agent can look up the information it needs when it answers.\n\n## Links\n\n- Website: <https://airweave.ai/>\n\nListed under Agent Infrastructure, Knowledge Bases, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Summify"
+description: "Summify gathers your trusted videos, podcasts, PDFs, articles and voice memos into a knowledge pod that you can query in the app or connect to Claude, ChatGPT and other assistants."
+source_url: "https://summify.io/"
+featured: false
+category:
+  - "knowledge-management"
+  - "summarizers"
+  - "transcription"
+tags:
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/summify.io.ico"
+markdown: "## Overview\n\nSummify gathers your trusted videos, podcasts, PDFs, articles and voice memos into a knowledge pod that you can query in the app or connect to Claude, ChatGPT and other assistants.\n\n## Links\n\n- Website: <https://summify.io/>\n\nListed under Knowledge Bases, Summarizers, Transcription.\n"
+updated_at: "2026-12-07 19:52"

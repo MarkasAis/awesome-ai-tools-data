@@ -1,0 +1,16 @@
+name: "OpenWhispr"
+description: "OpenWhispr is a free open-source dictation app for macOS, Windows and Linux that converts speech into text and meeting notes, running on on-device or hosted models."
+source_url: "https://openwhispr.com/"
+featured: false
+category:
+  - "speech-to-text"
+  - "transcription"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "local"
+  - "privacy-focused"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/openwhispr.com.ico"
+markdown: "## Overview\n\nOpenWhispr is a free open-source dictation app for macOS, Windows and Linux that converts speech into text and meeting notes, running on on-device or hosted models.\n\n## Links\n\n- Website: <https://openwhispr.com/>\n\nListed under Speech to Text, Transcription.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Memo AI"
+description: "Memo AI is a study workspace: upload PDFs, videos, websites or text, ask grounded questions about them, and create flashcards, notes, practice tests and walkthroughs."
+source_url: "https://memo.cards/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+  - "pdf-tools"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/memo.cards.ico"
+markdown: "## Overview\n\nMemo AI is a study workspace: upload PDFs, videos, websites or text, ask grounded questions about them, and create flashcards, notes, practice tests and walkthroughs.\n\n## Links\n\n- Website: <https://memo.cards/>\n\nListed under Quizzes & Flashcards, Learning Assistants, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

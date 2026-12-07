@@ -1,0 +1,15 @@
+name: "Browy"
+description: "Browy is an open source Chrome agent that operates real tabs from a chat side panel, with a DevTools terminal for advanced users, using the AI plan you already subscribe to."
+source_url: "https://github.com/BrowyHQ/browy"
+featured: false
+category:
+  - "browser-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "browser-extension"
+  - "cli"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nBrowy is an open source Chrome agent that operates real tabs from a chat side panel, with a DevTools terminal for advanced users, using the AI plan you already subscribe to.\n\n## Links\n\n- Repository: <https://github.com/BrowyHQ/browy>\n\nLicense: Apache-2.0.\n\nListed under Browser Assistants & Extensions, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

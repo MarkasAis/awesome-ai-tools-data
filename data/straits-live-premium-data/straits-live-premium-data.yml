@@ -1,0 +1,12 @@
+name: "Straits.live Premium Data"
+description: "Real-time Strait of Hormuz crisis data for AI agents: full vessel"
+source_url: "https://straits.live/api"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/straits.live.ico"
+markdown: "## Overview\r\n\r\nStraits.live Premium Data provides real-time Strait of Hormuz crisis data for AI agents, including vessel manifests, sanctions cross-references, transit history, and situation snapshots.\r\n\r\n## Features\r\n\r\n- Full vessel manifest with OFAC sanctions cross-reference\r\n- Full-resolution transit and index history\r\n- One-call situation snapshot\r\n- Complete daily brief\r\n- OpenAPI contract\r\n- Paid MCP tools\r\n\r\n## Pricing\r\n\r\n$0.01–$0.02 per call in USDC on Base.\n"
+updated_at: "2026-12-07 19:52"

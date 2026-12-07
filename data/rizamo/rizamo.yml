@@ -1,0 +1,13 @@
+name: "Rizamo"
+description: "Social media publishing API: schedule and publish to Instagram,"
+source_url: "https://rizamo.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/rizamo.com.ico"
+markdown: "## Overview\r\n\r\nRizamo is a social media publishing API.\r\n\r\n## Features\r\n\r\n- Schedule and publish to Instagram, Facebook, TikTok, Threads, YouTube\r\n- REST, webhooks, or MCP server for AI agents\r\n- Comment inbox and analytics\r\n- Free forever: 2 connected accounts, unlimited posts\r\n- Every feature included\r\n- No credit card\r\n\r\n## Pricing\r\n\r\nFree forever for 2 connected accounts, unlimited posts, every feature included, no credit card.\n"
+updated_at: "2026-12-07 19:52"

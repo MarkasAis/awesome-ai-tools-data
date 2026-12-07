@@ -1,0 +1,13 @@
+name: "Rare Candy"
+description: "Rare Candy is an app for tracking, scanning and organizing Pokémon and other trading card collections, with a free card scanner."
+source_url: "https://rarecandy.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "ecommerce"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/rarecandy.com.ico"
+markdown: "## Overview\n\nRare Candy is an app for tracking, scanning and organizing Pokémon and other trading card collections, with a free card scanner.\n\n## Links\n\n- Website: <https://rarecandy.com/>\n\nListed under Image Recognition & Vision, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

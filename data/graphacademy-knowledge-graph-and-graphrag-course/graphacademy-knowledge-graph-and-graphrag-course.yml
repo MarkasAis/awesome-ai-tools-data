@@ -1,0 +1,11 @@
+name: "GraphAcademy Knowledge Graph and GraphRAG Course"
+description: "Free online courses from Neo4j GraphAcademy teaching how to build RAG systems on knowledge graphs. Covers fundamentals of combining graph databases with vector search for more accurate and explainable AI applications."
+source_url: "https://graphacademy.neo4j.com/knowledge-graph-rag"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/graphacademy.neo4j.com.ico"
+markdown: "## Overview\r\n\r\nGraphAcademy offers free online courses on Knowledge Graph and GraphRAG, teaching developers how to build RAG systems that leverage the power of graph databases for more accurate and explainable retrieval.\r\n\r\n## Course Topics\r\n\r\n- **Knowledge Graph Fundamentals**: Understanding graph data models and relationships\r\n- **GraphRAG Architecture**: Combining graph traversal with vector search\r\n- **Neo4j Integration**: Using Neo4j for knowledge graph storage\r\n- **Vector Search**: Implementing semantic search with embeddings\r\n- **Hybrid Retrieval**: Combining graph queries with vector similarity\r\n- **Query Generation**: Text-to-Cypher for natural language queries\r\n- **Production Deployment**: Best practices for enterprise GraphRAG systems\r\n\r\n## Learning Path\r\n\r\n1. Introduction to Knowledge Graphs\r\n2. Building Knowledge Graphs from Text\r\n3. Vector Search Fundamentals\r\n4. Integrating Vector Search with Graph Queries\r\n5. Advanced GraphRAG Patterns\r\n6. Evaluation and Optimization\r\n7. Production Deployment\r\n\r\n## Key Takeaways\r\n\r\n- How to model domain knowledge as a graph\r\n- Combining structured (graph) and unstructured (vector) data\r\n- Multi-hop reasoning through graph traversals\r\n- Explainable AI through graph relationships\r\n- Enterprise-grade GraphRAG implementation\r\n\r\n## Target Audience\r\n\r\n- AI/ML engineers building RAG applications\r\n- Data engineers working with knowledge graphs\r\n- Developers interested in advanced retrieval techniques\r\n- Enterprise architects designing AI systems\r\n\r\n## Hands-On Practice\r\n\r\nCourses include practical exercises with Neo4j sandbox environments, allowing students to build real GraphRAG applications.\r\n\r\n## Pricing\r\n\r\nFree online courses from Neo4j.\n"
+updated_at: "2026-12-07 19:52"

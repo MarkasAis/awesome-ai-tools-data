@@ -1,0 +1,11 @@
+name: "AutoGen"
+description: "AutoGen is a multi-agent conversation framework from Microsoft Research for building collaborative AI agent systems. It uses an event-driven architecture and was released in September 2023."
+source_url: "https://microsoft.github.io/autogen"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/microsoft.github.io.ico"
+markdown: "## Overview\r\n\r\nAutoGen is a multi-agent conversation framework developed by Microsoft Research, released in September 2023. With over 54,600 GitHub stars, it has one of the largest GitHub followings among agent frameworks. The framework uses an event-driven architecture for complex interactions between AI agents.\r\n\r\n## Key Features\r\n\r\n- Multi-agent conversation framework with event-driven architecture\r\n- Scalable workflows for complex collaborative tasks\r\n- Extensive documentation with tutorials and migration guides\r\n- Outperforms single-agent solutions on GAIA benchmarks\r\n\r\n## Notable Usage\r\n\r\n- Novo Nordisk implemented AutoGen for data science workflows\r\n- Popular in data science and education sectors\r\n\r\n## Current Status\r\n\r\nIn October 2025, Microsoft merged AutoGen with Semantic Kernel into the unified Microsoft Agent Framework, with general availability targeted for end of Q1 2026. AutoGen is now in maintenance mode, receiving only bug fixes and security patches, though existing projects continue to work.\r\n\r\n## Best For\r\n\r\nComplex multi-agent systems and data science workflows requiring collaborative agent interactions.\n"
+updated_at: "2026-12-07 19:52"

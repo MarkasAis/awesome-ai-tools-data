@@ -1,0 +1,12 @@
+name: "Manara Tech"
+description: "Manara is a training partner helping governments and tech companies in the Middle East and North Africa put AI to work through upskilling, courses and certifications."
+source_url: "https://manara.tech/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/manara.tech.ico"
+markdown: "## Overview\n\nManara is a training partner helping governments and tech companies in the Middle East and North Africa put AI to work through upskilling, courses and certifications.\n\n## Links\n\n- Website: <https://manara.tech/>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Breeze Assistant"
+description: "Breeze Assistant is HubSpot's AI assistant for marketing, sales and service teams that works inside HubSpot to answer questions and create content."
+source_url: "https://www.hubspot.com/products/artificial-intelligence/breeze-ai-assistant"
+featured: false
+category:
+  - "marketing-content"
+  - "crm"
+  - "personal-assistants"
+tags:
+  - "free-plan"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/hubspot.com.ico"
+markdown: "## Overview\n\nBreeze Assistant is HubSpot's AI assistant for marketing, sales and service teams that works inside HubSpot to answer questions and create content.\n\n## Links\n\n- Website: <https://www.hubspot.com/products/artificial-intelligence/breeze-ai-assistant>\n\nListed under Marketing Content & Plans, CRM, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Pollinations"
+description: "Pollinations offers free APIs without sign-up or keys for generating text, images and audio, aimed at developers who build AI apps."
+source_url: "https://pollinations.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "text-to-speech"
+  - "model-apis-hosting"
+tags:
+  - "api"
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/pollinations.ai.ico"
+markdown: "## Overview\n\nPollinations offers free APIs without sign-up or keys for generating text, images and audio, aimed at developers who build AI apps.\n\n## Links\n\n- Website: <https://pollinations.ai/>\n\nListed under AI Image Generators, Text to Speech, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

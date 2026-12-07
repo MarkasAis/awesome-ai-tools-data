@@ -1,0 +1,11 @@
+name: "Revenue Dojo Verifier"
+description: "Agent payment receipt and mandate verification API with a 22-check"
+source_url: "https://x402.167-172-95-184.nip.io/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/x402.167-172-95-184.nip.io.ico"
+markdown: "## Overview\r\n\r\nRevenue Dojo Verifier provides agent payment receipt and mandate verification with a 22-check fail-closed matrix.\r\n\r\n## Features\r\n\r\n- Settlement predicate (payer≠payee sybil defense)\r\n- Binding resource (receipt bound to specific endpoint)\r\n- Delivery truth (request/response hash binding)\r\n- Identity anchor (payer wallet signature matching)\r\n- Replay protection\r\n- 10 paid routes on Base mainnet via CDP facilitator\r\n\r\n## Paid Routes\r\n\r\n- /receipt/verify ($0.05)\r\n- /mandate/verify ($0.25)\r\n- /audit/x402 ($1.00)\r\n- /mcp/call ($0.05)\r\n- Plus price/portfolio/opportunities/briefing/research feeds\r\n\r\n## Integrations\r\n\r\n- OpenAPI 3.0.3 spec: https://x402.167-172-95-184.nip.io/openapi.json\r\n- llms.txt: https://x402.167-172-95-184.nip.io/llms.txt\r\n- Discovery: https://x402.167-172-95-184.nip.io/.well-known/x402\r\n- Offers: https://x402.167-172-95-184.nip.io/offers\r\n\r\n## Pricing\r\n\r\nPay-per-call via x402 on Base mainnet. Routes range from $0.05 to $1.00.\n"
+updated_at: "2026-12-07 19:52"

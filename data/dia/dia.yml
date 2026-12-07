@@ -1,0 +1,12 @@
+name: "Dia"
+description: "Dia is a browser with AI built in that answers without being asked, creates polished outputs ready to share and keeps you focused through the work day."
+source_url: "https://diabrowser.com/"
+featured: false
+category:
+  - "browser-assistants"
+  - "productivity-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/diabrowser.com.ico"
+markdown: "## Overview\n\nDia is a browser with AI built in that answers without being asked, creates polished outputs ready to share and keeps you focused through the work day.\n\n## Links\n\n- Website: <https://diabrowser.com/>\n\nListed under Browser Assistants & Extensions, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

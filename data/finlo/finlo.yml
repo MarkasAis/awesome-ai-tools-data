@@ -1,0 +1,11 @@
+name: "Finlo"
+description: "Finlo offers investment portfolios put together by experts, with monthly updates and the option to build your own mix of stocks."
+source_url: "https://finlo.io/"
+featured: false
+category:
+  - "investing-trading"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/finlo.io.ico"
+markdown: "## Overview\n\nFinlo offers investment portfolios put together by experts, with monthly updates and the option to build your own mix of stocks.\n\n## Links\n\n- Website: <https://finlo.io/>\n\nListed under Investing & Trading.\n"
+updated_at: "2026-12-07 19:52"

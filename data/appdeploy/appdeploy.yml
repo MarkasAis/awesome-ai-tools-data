@@ -1,0 +1,13 @@
+name: "AppDeploy"
+description: "AppDeploy publishes apps that you ask ChatGPT, Claude or another MCP client to write, running the frontend and the backend and handing back a working URL."
+source_url: "https://appdeploy.ai/"
+featured: false
+category:
+  - "devops-cloud"
+  - "app-builders"
+tags:
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/appdeploy.ai.ico"
+markdown: "## Overview\n\nAppDeploy publishes apps that you ask ChatGPT, Claude or another MCP client to write, running the frontend and the backend and handing back a working URL.\n\n## Links\n\n- Website: <https://appdeploy.ai/>\n\nListed under DevOps & Cloud, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Dataimporter.io"
+description: "Tool for connecting, cleaning, and importing data into Salesforce. Free Plan includes up to 20,000 records per month."
+source_url: "https://dataimporter.io/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/dataimporter.io.ico"
+markdown: "## Overview\r\n\r\nDataimporter.io is a tool for connecting, cleaning, and importing data into Salesforce.\r\n\r\n## Features\r\n\r\n- Connect, clean, and import data into Salesforce\r\n- Free plan: up to 20,000 records per month\r\n\r\n## Pricing\r\n\r\nFree Plan includes up to 20,000 records per month.\n"
+updated_at: "2026-12-07 19:52"

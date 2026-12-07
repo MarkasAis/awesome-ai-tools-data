@@ -1,0 +1,12 @@
+name: "Fanfiction.net"
+description: "Fanfiction.net is a fan fiction website hosting a wide variety of categories and community interaction, described as the most popular fan fiction site according to Wikipedia. It is free to use."
+source_url: "https://www.fanfiction.net/"
+featured: false
+category:
+  - "writing-assistants"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/fanfiction.net.ico"
+markdown: "## Overview\r\n\r\nFanfiction.net is a community platform for reading and writing fan fiction across a wide range of categories.\r\n\r\n## Key Features\r\n\r\n- Wide audience reach\r\n- Variety of content categories\r\n- Community interaction\r\n- Free to use\r\n\r\n## Pricing\r\n\r\nFree.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Neural4D"
+description: "Neural4D produces ready-to-use 3D assets from words or pictures within seconds, for design, gaming, XR and 3D printing."
+source_url: "https://neural4d.com/"
+featured: false
+category:
+  - "3d-generators"
+  - "games-game-dev"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/neural4d.com.ico"
+markdown: "## Overview\n\nNeural4D produces ready-to-use 3D assets from words or pictures within seconds, for design, gaming, XR and 3D printing.\n\n## Links\n\n- Website: <https://neural4d.com/>\n\nListed under 3D Model Generators, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Pyor"
+description: "Pyor is a GitHub pull request review surface that orders the changes by importance and gives AI hints on demand through your own key or coding agent. It costs nothing for your own repositories."
+source_url: "https://pyor.review/"
+featured: false
+category:
+  - "code-review"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/pyor.review.ico"
+markdown: "## Overview\n\nPyor is a GitHub pull request review surface that orders the changes by importance and gives AI hints on demand through your own key or coding agent. It costs nothing for your own repositories.\n\n## Links\n\n- Website: <https://pyor.review/>\n\nListed under Code Review.\n"
+updated_at: "2026-12-07 19:52"

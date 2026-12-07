@@ -1,0 +1,12 @@
+name: "Uno"
+description: "Uno is a small, quick coding agent in Rust for the terminal; it checks with you before touching files, sandboxes shell commands, can undo each file change and records spending against an optional cap."
+source_url: "https://unocode.motiontic.com/"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/unocode.motiontic.com.ico"
+markdown: "## Overview\n\nUno is a small, quick coding agent in Rust for the terminal; it checks with you before touching files, sandboxes shell commands, can undo each file change and records spending against an optional cap.\n\n## Links\n\n- Website: <https://unocode.motiontic.com/>\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

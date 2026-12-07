@@ -1,0 +1,16 @@
+name: "Wavefunction"
+description: "Wavefunction is a minimalist, open-source agent for writing code on macOS and Linux that stays chatty while several jobs run in the background, with any model you like, local ones included."
+source_url: "https://www.wavefunction.si/"
+featured: false
+category:
+  - "code-assistants"
+  - "local-ai"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "local"
+  - "privacy-focused"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/wavefunction.si.ico"
+markdown: "## Overview\n\nWavefunction is a minimalist, open-source agent for writing code on macOS and Linux that stays chatty while several jobs run in the background, with any model you like, local ones included.\n\n## Links\n\n- Website: <https://www.wavefunction.si/>\n\nListed under Code Assistants, Local AI.\n"
+updated_at: "2026-12-07 19:52"

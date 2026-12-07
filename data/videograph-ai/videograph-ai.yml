@@ -1,0 +1,13 @@
+name: "Videograph.ai"
+description: "Videograph offers video APIs for streaming plus AI tools for scene detection, emotion and action recognition, smart tagging and highlights, aimed at OTT platforms."
+source_url: "https://videograph.ai/"
+featured: false
+category:
+  - "video-editors"
+  - "image-recognition"
+tags:
+  - "api"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/videograph.ai.ico"
+markdown: "## Overview\n\nVideograph offers video APIs for streaming plus AI tools for scene detection, emotion and action recognition, smart tagging and highlights, aimed at OTT platforms.\n\n## Links\n\n- Website: <https://videograph.ai/>\n\nListed under AI Video Editors, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

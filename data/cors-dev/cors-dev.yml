@@ -1,0 +1,13 @@
+name: "cors.dev"
+description: "CORS proxy for calling third-party APIs from frontend code: prefix"
+source_url: "https://cors.dev/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/cors.dev.ico"
+markdown: "## Overview\r\n\r\ncors.dev is a CORS proxy for calling third-party APIs from frontend code.\r\n\r\n## Features\r\n\r\n- CORS proxy for frontend API calls\r\n- Prefix any HTTPS URL with https://proxy.cors.dev/\r\n- Free without signup or API key\r\n- GET and HEAD requests\r\n- 600 requests per minute per IP\r\n- Responses up to 1 MiB\r\n- No monthly quota\r\n\r\n## Pricing\r\n\r\nFree without signup or API key.\n"
+updated_at: "2026-12-07 19:52"

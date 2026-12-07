@@ -1,0 +1,13 @@
+name: "Wonda VR"
+description: "SkillHey lists hand-picked agent skills written as SKILL.md files, aimed at Cursor, Codex and Claude Code users, with category browsing and a nine-language interface."
+source_url: "https://www.wonda.pro/"
+featured: false
+category:
+  - "learning-assistants"
+  - "courses-tutorials"
+tags:
+  - "no-code"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/wonda.pro.ico"
+markdown: "## Overview\n\nSkillHey lists hand-picked agent skills written as SKILL.md files, aimed at Cursor, Codex and Claude Code users, with category browsing and a nine-language interface.\n\n## Links\n\n- Website: <https://www.wonda.pro/>\n\nListed under Learning Assistants, Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

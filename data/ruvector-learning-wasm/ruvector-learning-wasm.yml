@@ -1,0 +1,12 @@
+name: "ruvector-learning-wasm"
+description: "WASM library for MicroLoRA adaptation with sub-100µs latency, enabling fast fine-tuning for vector embeddings and AI models in browser environments."
+source_url: "https://crates.io/crates/ruvector-learning-wasm"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nMicroLoRA for sub-microsecond fine-tuning.\r\n\r\n## Features\r\n\r\n- MicroLoRA adaptation (<100µs latency)\r\n- Per-operator learning for vectors\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

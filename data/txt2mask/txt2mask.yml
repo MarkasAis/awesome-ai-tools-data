@@ -1,0 +1,13 @@
+name: "txt2mask"
+description: "txt2mask makes Stable Diffusion inpainting masks from a written description: you name what to change and it selects that area for you."
+source_url: "https://github.com/ThereforeGames/txt2mask"
+featured: false
+category:
+  - "photo-editors"
+  - "image-to-image"
+tags:
+  - "open-source"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ntxt2mask makes Stable Diffusion inpainting masks from a written description: you name what to change and it selects that area for you.\n\n## Links\n\n- Repository: <https://github.com/ThereforeGames/txt2mask>\n\nListed under AI Photo Editors, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "MaxVideoAI"
+description: "A pay-as-you-go hub for AI video generation where you compare several engines, get prompt help from an assistant and see the cost before you generate."
+source_url: "https://maxvideoai.com/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+tags:
+  - "api"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/maxvideoai.com.ico"
+markdown: "## Overview\n\nA pay-as-you-go hub for AI video generation where you compare several engines, get prompt help from an assistant and see the cost before you generate.\n\n## Links\n\n- Website: <https://maxvideoai.com/>\n\nListed under AI Video Generators, Text to Video.\n"
+updated_at: "2026-12-07 19:52"

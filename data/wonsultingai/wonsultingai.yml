@@ -1,0 +1,13 @@
+name: "WonsultingAI"
+description: "WonsultingAI is a career platform that supports job seekers with resume building, job search, interview prep and networking."
+source_url: "https://wonsulting.ai/"
+featured: false
+category:
+  - "resumes-cover-letters"
+  - "job-search"
+  - "interview-prep"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/wonsulting.ai.ico"
+markdown: "## Overview\n\nWonsultingAI is a career platform that supports job seekers with resume building, job search, interview prep and networking.\n\n## Links\n\n- Website: <https://wonsulting.ai/>\n\nListed under Resumes & Cover Letters, Job Search, Interview Prep.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Typeahead"
+description: "Typeahead is a Mac app that suggests the next words as you type in nearly any text field, and it runs on the device so your writing stays off remote servers."
+source_url: "https://typeahead.ai/"
+featured: false
+category:
+  - "writing-assistants"
+  - "email-assistants"
+tags:
+  - "desktop-app"
+  - "local"
+  - "privacy-focused"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/typeahead.ai.ico"
+markdown: "## Overview\n\nTypeahead is a Mac app that suggests the next words as you type in nearly any text field, and it runs on the device so your writing stays off remote servers.\n\n## Links\n\n- Website: <https://typeahead.ai/>\n\nListed under Writing Assistants, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

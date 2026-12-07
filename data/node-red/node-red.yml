@@ -1,0 +1,13 @@
+name: "Node-RED"
+description: "Flow-based programming tool for connecting devices, APIs, and"
+source_url: "https://github.com/node-red/node-red"
+featured: false
+category:
+  - "workflow-automation"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nNode-RED is a flow-based programming tool for connecting devices, APIs, and online services.\r\n\r\n## Features\r\n\r\n- Flow-based programming\r\n- Device connectivity\r\n- API integration\r\n- Online service connections\r\n- Visual flow editor\r\n\r\n## Deployment\r\n\r\n- Self-hosted\r\n\r\n## License\r\n\r\nApache-2.0\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Chorus"
+description: "Chorus is a Mac app that lets you chat with several top models, including Claude, Gemini and DeepSeek, side by side in one window."
+source_url: "https://chorus.sh/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "llms"
+tags:
+  - "desktop-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/chorus.sh.ico"
+markdown: "## Overview\n\nChorus is a Mac app that lets you chat with several top models, including Claude, Gemini and DeepSeek, side by side in one window.\n\n## Links\n\n- Website: <https://chorus.sh/>\n\nListed under AI Chatbots, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

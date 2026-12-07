@@ -1,0 +1,13 @@
+name: "Chat2CSV"
+description: "Chat2CSV lets you upload a CSV file and ask for charts in plain language, with an emphasis on keeping your data private."
+source_url: "https://chat2csv.com/"
+featured: false
+category:
+  - "charts-infographics"
+  - "data-analysis"
+tags:
+  - "privacy-focused"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/chat2csv.com.ico"
+markdown: "## Overview\n\nChat2CSV lets you upload a CSV file and ask for charts in plain language, with an emphasis on keeping your data private.\n\n## Links\n\n- Website: <https://chat2csv.com/>\n\nListed under Charts & Infographics, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Riverside"
+description: "AI-powered podcasting platform for recording, transcribing, and publishing audio and video content. Supports remote guest recording with separate tracks, VideoDub for audio replacement with lip-sync adjustment, and auto-publishing to Spotify and Apple Music via RSS."
+source_url: "https://riverside.com/"
+featured: false
+category:
+  - "screen-recording"
+  - "podcast-tools"
+  - "transcription"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/riverside.com.ico"
+markdown: "## Overview\r\n\r\nRiverside is an AI-powered podcasting platform that handles the full workflow from recording to publishing. It supports in-person and remote guest recording with separate editable tracks, transcription-based editing, and auto-publishing to major podcast platforms.\r\n\r\n## Features\r\n\r\n- Record audio and video with separate tracks for remote guests\r\n- Edit video by editing the transcribed script\r\n- VideoDub: replace misspoken audio and adjust lip movements to match\r\n- Studio-quality audio enhancement\r\n- Auto-generate B-roll, show descriptions, chapters, and takeaways\r\n- Auto-publish to Spotify and Apple Music via RSS feed\r\n- Dedicated show page for hosting episodes\r\n- Multi-track recording\r\n\r\n## Pricing\r\n\r\n- Free plan: 2 hours of multi-track recording\r\n- Pro: $24/month (billed annually) for 15 hours of recordings and studio-quality video & sound\n"
+updated_at: "2026-12-07 19:52"

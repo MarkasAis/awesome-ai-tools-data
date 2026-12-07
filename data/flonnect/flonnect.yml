@@ -1,0 +1,16 @@
+name: "Flonnect"
+description: "Flonnect is a single workspace for showing your work: screen and camera capture, click-based how-to guides, product demos, bug reports, meeting recordings and AI-made videos."
+source_url: "https://flonnect.com/"
+featured: false
+category:
+  - "screen-recording"
+  - "recorders-note-takers"
+  - "meeting-assistants"
+tags:
+  - "free-plan"
+  - "browser-extension"
+  - "desktop-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/flonnect.com.ico"
+markdown: "## Overview\n\nFlonnect is a single workspace for showing your work: screen and camera capture, click-based how-to guides, product demos, bug reports, meeting recordings and AI-made videos.\n\n## Links\n\n- Website: <https://flonnect.com/>\n\nListed under Screen & Video Recording, Recorders & Note Takers, Meeting Assistants.\n"
+updated_at: "2026-12-07 19:52"

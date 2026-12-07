@@ -1,0 +1,12 @@
+name: "Apptronik Apollo"
+description: "Apollo 2, built by Apptronik, is a humanoid robot made of modular parts. It can walk or roll, has dexterous hands, and uses AI for real-world operations."
+source_url: "https://apptronik.com/apollo/apollo-2"
+featured: false
+category:
+  - "ai-devices-robots"
+tags:
+  - "enterprise"
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/apptronik.com.ico"
+markdown: "## Overview\n\nApollo 2, built by Apptronik, is a humanoid robot made of modular parts. It can walk or roll, has dexterous hands, and uses AI for real-world operations.\n\n## Links\n\n- Website: <https://apptronik.com/apollo/apollo-2>\n\nListed under AI Devices & Robots.\n"
+updated_at: "2026-12-07 19:52"

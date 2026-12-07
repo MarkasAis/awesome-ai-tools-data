@@ -1,0 +1,12 @@
+name: "DataLine"
+description: "DataLine lets you ask questions about your data in a chat and get tables and charts back, combining AI analysis with visualization."
+source_url: "https://dataline.app/"
+featured: false
+category:
+  - "data-analysis"
+  - "sql-database"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/dataline.app.ico"
+markdown: "## Overview\n\nDataLine lets you ask questions about your data in a chat and get tables and charts back, combining AI analysis with visualization.\n\n## Links\n\n- Website: <https://dataline.app/>\n\nListed under Data Analysis & BI, SQL & Database Assistants.\n"
+updated_at: "2026-12-07 19:52"

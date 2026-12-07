@@ -1,0 +1,12 @@
+name: "SDV"
+description: "A Python library for synthetic data generation, providing tools for creating synthetic datasets that match the statistical properties of real data."
+source_url: "https://github.com/sdv-dev/SDV"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nSDV is a Python library for synthetic data generation.\r\n\r\n## Features\r\n\r\n- Synthetic data generation\r\n- Statistical property matching\r\n- Synthetic dataset creation\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

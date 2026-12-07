@@ -1,0 +1,16 @@
+name: "WPS Office"
+description: "With WPS Office, people get a free suite for documents, spreadsheets, presentations and PDFs, plus built-in AI help for writing and editing on Windows, Mac and mobile."
+source_url: "https://wps.com/"
+featured: false
+category:
+  - "document-assistants"
+  - "presentations"
+  - "spreadsheets"
+tags:
+  - "free-plan"
+  - "desktop-app"
+  - "mobile-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/wps.com.ico"
+markdown: "## Overview\n\nWith WPS Office, people get a free suite for documents, spreadsheets, presentations and PDFs, plus built-in AI help for writing and editing on Windows, Mac and mobile.\n\n## Links\n\n- Website: <https://wps.com/>\n\nListed under Document Assistants, Presentation Makers, Spreadsheets.\n"
+updated_at: "2026-12-07 19:52"

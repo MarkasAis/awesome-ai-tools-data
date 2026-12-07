@@ -1,0 +1,13 @@
+name: "Diib"
+description: "Diib offers a free scan of a website for SEO and AI search visibility, returning results in about 60 seconds."
+source_url: "https://diib.com/"
+featured: false
+category:
+  - "seo-tools"
+  - "ai-search-visibility"
+tags:
+  - "free-plan"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/diib.com.ico"
+markdown: "## Overview\n\nDiib offers a free scan of a website for SEO and AI search visibility, returning results in about 60 seconds.\n\n## Links\n\n- Website: <https://diib.com/>\n\nListed under SEO, AI Search Visibility (GEO).\n"
+updated_at: "2026-12-07 19:52"

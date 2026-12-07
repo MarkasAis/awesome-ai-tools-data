@@ -1,0 +1,14 @@
+name: "AI Agents"
+description: "AI Agents is a no-code workspace where teams build, deploy and run agents that handle busywork such as research, workflows and reports."
+source_url: "https://aiagent.app/"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/aiagent.app.ico"
+markdown: "## Overview\n\nAI Agents is a no-code workspace where teams build, deploy and run agents that handle busywork such as research, workflows and reports.\n\n## Links\n\n- Website: <https://aiagent.app/>\n\nListed under Agent Builders & Frameworks, Workflow Automation, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Modelia"
+description: "Modelia converts flat-lay clothing photos into realistic pictures of the garment worn by a generated model, so fashion brands can skip studio shoots. It also makes video and offers a free trial."
+source_url: "https://modelia.ai/"
+featured: false
+category:
+  - "fashion-try-on"
+  - "ecommerce"
+  - "image-generators"
+tags:
+  - "free-trial"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/modelia.ai.ico"
+markdown: "## Overview\n\nModelia converts flat-lay clothing photos into realistic pictures of the garment worn by a generated model, so fashion brands can skip studio shoots. It also makes video and offers a free trial.\n\n## Links\n\n- Website: <https://modelia.ai/>\n\nListed under Fashion & Virtual Try-On, E-commerce, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Breyta"
+description: "Breyta lets you build workflows together with your coding agents."
+source_url: "https://breyta.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "agent-infrastructure"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/breyta.ai.ico"
+markdown: "## Overview\n\nBreyta lets you build workflows together with your coding agents.\n\n## Links\n\n- Website: <https://breyta.ai/>\n\nListed under Workflow Automation, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

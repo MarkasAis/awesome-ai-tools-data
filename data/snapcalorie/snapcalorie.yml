@@ -1,0 +1,14 @@
+name: "SnapCalorie"
+description: "SnapCalorie estimates calories and nutrition from a photo of your meal or a voice note, and includes free meal planning tools."
+source_url: "https://snapcalorie.com/"
+featured: false
+category:
+  - "health-medicine"
+  - "image-recognition"
+  - "sports-fitness"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/snapcalorie.com.ico"
+markdown: "## Overview\n\nSnapCalorie estimates calories and nutrition from a photo of your meal or a voice note, and includes free meal planning tools.\n\n## Links\n\n- Website: <https://snapcalorie.com/>\n\nListed under Health & Medicine, Image Recognition & Vision, Sports & Fitness.\n"
+updated_at: "2026-12-07 19:52"

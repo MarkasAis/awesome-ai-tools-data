@@ -1,0 +1,14 @@
+name: "MindsHub"
+description: "MindsHub, by MindsDB, routes you to many top models through a single API or hands tasks to its agents, with team collaboration and spending controls."
+source_url: "https://mindshub.ai/"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "agent-builders"
+  - "llm-gateways"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/mindshub.ai.ico"
+markdown: "## Overview\n\nMindsHub, by MindsDB, routes you to many top models through a single API or hands tasks to its agents, with team collaboration and spending controls.\n\n## Links\n\n- Website: <https://mindshub.ai/>\n\nListed under Model APIs & Hosting, Agent Builders & Frameworks, LLM Gateways & Routers.\n"
+updated_at: "2026-12-07 19:52"

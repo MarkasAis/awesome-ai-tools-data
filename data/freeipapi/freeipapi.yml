@@ -1,0 +1,13 @@
+name: "FreeIPAPI"
+description: "Free, Fast and Reliable IP Geolocation API for commercial and non-commercial users available in JSON."
+source_url: "https://freeipapi.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/freeipapi.com.ico"
+markdown: "## Overview\r\n\r\nFreeIPAPI is a free, fast, and reliable IP geolocation API.\r\n\r\n## Features\r\n\r\n- IP geolocation API\r\n- Commercial and non-commercial use\r\n- JSON response\r\n\r\n## Pricing\r\n\r\nFree.\n"
+updated_at: "2026-12-07 19:52"

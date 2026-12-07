@@ -1,0 +1,13 @@
+name: "Dubly.AI"
+description: "Dubly.AI translates videos into other languages with voice cloning and lip sync, so dubbed content looks and sounds natural."
+source_url: "https://dubly.ai/"
+featured: false
+category:
+  - "video-translation-dubbing"
+  - "lip-sync"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/dubly.ai.ico"
+markdown: "## Overview\n\nDubly.AI translates videos into other languages with voice cloning and lip sync, so dubbed content looks and sounds natural.\n\n## Links\n\n- Website: <https://dubly.ai/>\n\nListed under Video Translation & Dubbing, Lip Sync.\n"
+updated_at: "2026-12-07 19:52"

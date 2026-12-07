@@ -1,0 +1,13 @@
+name: "Katalist AI"
+description: "Katalist lets brands remake a trending video with their own product, either by swapping it in themselves or by handing the job to a Katalist editor."
+source_url: "https://katalist.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "ugc-ad-videos"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/katalist.ai.ico"
+markdown: "## Overview\n\nKatalist lets brands remake a trending video with their own product, either by swapping it in themselves or by handing the job to a Katalist editor.\n\n## Links\n\n- Website: <https://katalist.ai/>\n\nListed under AI Video Generators, UGC & Ad Videos.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "DiagramGPT"
+description: "DiagramGPT from Eraser turns a text description or a piece of code into a finished diagram within seconds, useful for engineers documenting systems."
+source_url: "https://www.eraser.io/diagramgpt"
+featured: false
+category:
+  - "diagrams-flowcharts"
+  - "api-docs"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/eraser.io.ico"
+markdown: "## Overview\n\nDiagramGPT from Eraser turns a text description or a piece of code into a finished diagram within seconds, useful for engineers documenting systems.\n\n## Links\n\n- Website: <https://www.eraser.io/diagramgpt>\n\nListed under Diagrams & Flowcharts, API Design & Documentation.\n"
+updated_at: "2026-12-07 19:52"

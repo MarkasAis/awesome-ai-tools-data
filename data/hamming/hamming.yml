@@ -1,0 +1,14 @@
+name: "Hamming"
+description: "Hamming is a platform for testing, monitoring, and improving voice AI agents through automated simulation, analytics, and regression testing. It targets developers and QA teams building voice applications. Offers a free tier and paid plans."
+source_url: "https://hamming.ai/"
+featured: false
+category:
+  - "testing-qa"
+  - "voice-assistants"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/hamming.ai.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://hamming.ai/>\n"
+updated_at: "2026-12-07 19:52"

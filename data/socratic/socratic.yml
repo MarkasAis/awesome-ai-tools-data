@@ -1,0 +1,14 @@
+name: "Socratic"
+description: "Socratic is now part of Google Lens, which searches what your camera sees and gives students step-by-step explanations for homework questions."
+source_url: "https://search.google/ways-to-search/lens"
+featured: false
+category:
+  - "homework-help"
+  - "learning-assistants"
+  - "image-recognition"
+tags:
+  - "mobile-app"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/search.google.ico"
+markdown: "## Overview\n\nSocratic is now part of Google Lens, which searches what your camera sees and gives students step-by-step explanations for homework questions.\n\n## Links\n\n- Website: <https://search.google/ways-to-search/lens>\n\nListed under Homework Help, Learning Assistants, Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "cv.cm"
+description: "cv.cm turns one picture into a short 3D camera-move video, estimating depth in your browser and exporting an MP4. It is free, needs no sign-up, adds no watermark and never uploads the image."
+source_url: "https://cv.cm/en/v"
+featured: false
+category:
+  - "image-to-video"
+  - "local-ai"
+tags:
+  - "free-plan"
+  - "local"
+  - "privacy-focused"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/cv.cm.ico"
+markdown: "## Overview\n\ncv.cm turns one picture into a short 3D camera-move video, estimating depth in your browser and exporting an MP4. It is free, needs no sign-up, adds no watermark and never uploads the image.\n\n## Links\n\n- Website: <https://cv.cm/en/v>\n\nListed under Image to Video, Local AI.\n"
+updated_at: "2026-12-07 19:52"

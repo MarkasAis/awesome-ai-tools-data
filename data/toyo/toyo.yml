@@ -1,0 +1,14 @@
+name: "Toyo"
+description: "Toyo is an executive assistant reachable by text or voice call, linked to your mail, schedule and business apps for inbox triage, meeting booking and recurring follow-ups. It also builds agents and apps for companies."
+source_url: "https://toyo.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "productivity-tools"
+  - "email-assistants"
+tags:
+  - "enterprise"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/toyo.ai.ico"
+markdown: "## Overview\n\nToyo is an executive assistant reachable by text or voice call, linked to your mail, schedule and business apps for inbox triage, meeting booking and recurring follow-ups. It also builds agents and apps for companies.\n\n## Links\n\n- Website: <https://toyo.ai/>\n\nListed under Personal Assistants, Productivity Tools, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

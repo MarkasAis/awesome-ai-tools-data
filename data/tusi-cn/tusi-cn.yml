@@ -1,0 +1,14 @@
+name: "吐司"
+description: "吐司 is a community for sharing AI image models, where you can generate pictures online for free using Stable Diffusion models, LoRA and ComfyUI workflows."
+source_url: "https://tusi.cn/"
+featured: false
+category:
+  - "text-to-image"
+  - "image-generators"
+  - "art-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/tusi.cn.ico"
+markdown: "## Overview\n\n吐司 is a community for sharing AI image models, where you can generate pictures online for free using Stable Diffusion models, LoRA and ComfyUI workflows.\n\n## Links\n\n- Website: <https://tusi.cn/>\n\nListed under Text to Image, AI Image Generators, AI Art Generators.\n"
+updated_at: "2026-12-07 19:52"

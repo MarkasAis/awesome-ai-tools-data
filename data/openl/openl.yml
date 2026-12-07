@@ -1,0 +1,13 @@
+name: "OpenL"
+description: "OpenL is an AI translation service covering more than 100 languages and several file and content formats."
+source_url: "https://openl.io/"
+featured: false
+category:
+  - "translation"
+  - "image-translators"
+tags:
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/openl.io.ico"
+markdown: "## Overview\n\nOpenL is an AI translation service covering more than 100 languages and several file and content formats.\n\n## Links\n\n- Website: <https://openl.io/>\n\nListed under Translation, Image Translators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,16 @@
+name: "AI Usage Menu"
+description: "AI Usage Menu is a free open-source Mac app that puts limit meters for Antigravity, Codex and Claude Code in the menu bar and Dock, showing session usage and reset times from local logs without sign-in."
+source_url: "https://aiusagemenu.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "productivity-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/aiusagemenu.com.ico"
+markdown: "## Overview\n\nAI Usage Menu is a free open-source Mac app that puts limit meters for Antigravity, Codex and Claude Code in the menu bar and Dock, showing session usage and reset times from local logs without sign-in.\n\n## Links\n\n- Website: <https://aiusagemenu.com/>\n\nListed under Developer Tools, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

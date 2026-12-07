@@ -1,0 +1,15 @@
+name: "Decisions"
+description: "Decisions is a no-code platform for enterprises to automate business processes, orchestrate work across systems and keep governance over the AI agents involved."
+source_url: "https://decisions.com/"
+featured: false
+category:
+  - "workflow-automation"
+  - "no-code-low-code"
+  - "ai-governance"
+tags:
+  - "no-code"
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/decisions.com.ico"
+markdown: "## Overview\n\nDecisions is a no-code platform for enterprises to automate business processes, orchestrate work across systems and keep governance over the AI agents involved.\n\n## Links\n\n- Website: <https://decisions.com/>\n\nListed under Workflow Automation, No-Code & Low-Code, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "Claude Pet"
+description: "Claude Pet is a companion on your desktop for Claude Code that shows animated emotions in reaction to hook events, keeps a graph memory for each project locally and keeps an eye on GitHub repository activity."
+source_url: "https://github.com/nikhilagrima/claude-pet"
+featured: false
+category:
+  - "fun-tools"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "local"
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nClaude Pet is a companion on your desktop for Claude Code that shows animated emotions in reaction to hook events, keeps a graph memory for each project locally and keeps an eye on GitHub repository activity.\n\n## Links\n\n- Repository: <https://github.com/nikhilagrima/claude-pet>\n\nLicense: MIT.\n\nListed under Fun Tools, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

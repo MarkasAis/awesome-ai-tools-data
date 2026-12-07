@@ -1,0 +1,14 @@
+name: "Isgen"
+description: "Isgen is a free detector that checks whether text came from ChatGPT, Claude, Gemini or other models, and also supports plagiarism checks."
+source_url: "https://isgen.ai/"
+featured: false
+category:
+  - "ai-detectors"
+  - "plagiarism-checkers"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/isgen.ai.ico"
+markdown: "## Overview\n\nIsgen is a free detector that checks whether text came from ChatGPT, Claude, Gemini or other models, and also supports plagiarism checks.\n\n## Links\n\n- Website: <https://isgen.ai/>\n\nListed under AI Content Detectors, Plagiarism Checkers.\n"
+updated_at: "2026-12-07 19:52"

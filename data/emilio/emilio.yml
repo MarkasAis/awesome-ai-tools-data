@@ -1,0 +1,11 @@
+name: "Emilio"
+description: "Emilio is an AI email assistant for Gmail that sorts and summarizes your messages, drafts replies and helps you reach inbox zero."
+source_url: "https://getemil.io/"
+featured: false
+category:
+  - "email-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/getemil.io.ico"
+markdown: "## Overview\n\nEmilio is an AI email assistant for Gmail that sorts and summarizes your messages, drafts replies and helps you reach inbox zero.\n\n## Links\n\n- Website: <https://getemil.io/>\n\nListed under Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

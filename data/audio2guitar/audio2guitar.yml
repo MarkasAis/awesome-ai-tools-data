@@ -1,0 +1,13 @@
+name: "Audio2Guitar"
+description: "Audio2Guitar listens to a track where the guitar can be heard and writes out tabs, chords and lyrics you can edit. It takes MP3 and M4A uploads."
+source_url: "https://audio2guitar.com/"
+featured: false
+category:
+  - "audio-editing"
+  - "music-generators"
+tags:
+  - "free-trial"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/audio2guitar.com.ico"
+markdown: "## Overview\n\nAudio2Guitar listens to a track where the guitar can be heard and writes out tabs, chords and lyrics you can edit. It takes MP3 and M4A uploads.\n\n## Links\n\n- Website: <https://audio2guitar.com/>\n\nListed under Audio Editing & Enhancement, Music Generators.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Limy"
+description: "Limy is a marketing stack and attribution layer for AI discovery. It captures which AI agents visit a site and what they extract, and ties those visits to downstream conversions, with visibility and referral tracking."
+source_url: "https://limy.ai/"
+featured: false
+category:
+  - "ai-search-visibility"
+tags:
+  - "enterprise"
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/limy.ai.ico"
+markdown: "## Overview\r\n\r\nLimy operates at a fundamentally different layer from most GEO tools. It is a marketing stack for the agentic web and the attribution layer for generative discovery.\r\n\r\n## Key Features\r\n\r\n- Infrastructure-level tracking capturing real AI agent behavior on your site\r\n- Shows which agents visit, what content they extract, and which prompts trigger that activity\r\n- Cross-LLM visibility tracking across ChatGPT, Gemini, Perplexity, and AI Overviews\r\n- AI referral traffic analytics\r\n- Citation gap detection\r\n- Recommendations engine that identifies and executes high-impact optimizations\r\n- Prompt-to-conversion marketing attribution connecting AI recommendations to revenue\r\n- Full funnel attribution from AI recommendation to downstream conversions\r\n\r\n## Best For\r\n\r\nTeams that need to turn AI search into a measurable revenue channel, not just track visibility. Enterprise and growth teams.\r\n\r\n## Pricing Model\r\n\r\nPaid / Enterprise. Contact for pricing.\r\n\r\n## Deployment\r\n\r\nCloud\r\n\r\n## Integrations\r\n\r\nNot specified in source content.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "littlebrain"
+description: "littlebrain is a small free Mac menu bar app that watches your running Codex sessions and shows which chats have unread replies, so you do not have to keep checking each one."
+source_url: "https://smol-ninja.github.io/little-brain"
+featured: false
+category:
+  - "developer-tools"
+  - "productivity-tools"
+tags:
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/smol-ninja.github.io.ico"
+markdown: "## Overview\n\nlittlebrain is a small free Mac menu bar app that watches your running Codex sessions and shows which chats have unread replies, so you do not have to keep checking each one.\n\n## Links\n\n- Website: <https://smol-ninja.github.io/little-brain>\n\nListed under Developer Tools, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

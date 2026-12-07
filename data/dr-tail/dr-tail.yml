@@ -1,0 +1,13 @@
+name: "Dr.Tail"
+description: "Dr.Tail is a veterinary care app that studies a pet's health history, daily check-ins and your answers to build care plans that evolve with the animal."
+source_url: "https://drtail.us/"
+featured: false
+category:
+  - "pets"
+  - "health-medicine"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/drtail.us.ico"
+markdown: "## Overview\n\nDr.Tail is a veterinary care app that studies a pet's health history, daily check-ins and your answers to build care plans that evolve with the animal.\n\n## Links\n\n- Website: <https://drtail.us/>\n\nListed under Pets, Health & Medicine.\n"
+updated_at: "2026-12-07 19:52"

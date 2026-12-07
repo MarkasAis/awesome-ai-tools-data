@@ -1,0 +1,13 @@
+name: "Holistic AI"
+description: "Holistic AI offers an AI risk management platform focused on bias, fairness, and regulatory compliance. It supports enterprises in assessing and mitigating AI system risks. Pricing is paid enterprise software."
+source_url: "https://www.holisticai.com/"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "enterprise"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/holisticai.com.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://www.holisticai.com/>\n"
+updated_at: "2026-12-07 19:52"

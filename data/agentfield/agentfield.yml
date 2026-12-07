@@ -1,0 +1,13 @@
+name: "AgentField"
+description: "AgentField is a control plane for treating AI agents like microservices you can call, with routing, async execution, memory and observability."
+source_url: "https://github.com/Agent-Field/agentfield"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAgentField is a control plane for treating AI agents like microservices you can call, with routing, async execution, memory and observability.\n\n## Links\n\n- Repository: <https://github.com/Agent-Field/agentfield>\n\nLicense: Apache-2.0.\n\nListed under Agent Infrastructure, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

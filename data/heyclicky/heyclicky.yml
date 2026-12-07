@@ -1,0 +1,15 @@
+name: "HeyClicky"
+description: "heyclicky is a buddy for Mac or Windows: speak a request, and it looks at your screen, shows you how an app works and launches agents on your behalf. Free to try."
+source_url: "https://heyclicky.com/"
+featured: false
+category:
+  - "personal-assistants"
+  - "voice-assistants"
+  - "productivity-tools"
+tags:
+  - "desktop-app"
+  - "free-trial"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/heyclicky.com.ico"
+markdown: "## Overview\n\nheyclicky is a buddy for Mac or Windows: speak a request, and it looks at your screen, shows you how an app works and launches agents on your behalf. Free to try.\n\n## Links\n\n- Website: <https://heyclicky.com/>\n\nListed under Personal Assistants, Voice Assistants & Voice Agents, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

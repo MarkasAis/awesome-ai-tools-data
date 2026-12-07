@@ -1,0 +1,13 @@
+name: "MiniMax Design"
+description: "MiniMax Design is an agent-driven studio for commercial content, using multimodal models to produce images, video and other marketing material."
+source_url: "https://design.minimax.cn/"
+featured: false
+category:
+  - "video-generators"
+  - "image-generators"
+  - "marketing-content"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/design.minimax.cn.ico"
+markdown: "## Overview\n\nMiniMax Design is an agent-driven studio for commercial content, using multimodal models to produce images, video and other marketing material.\n\n## Links\n\n- Website: <https://design.minimax.cn/>\n\nListed under AI Video Generators, AI Image Generators, Marketing Content & Plans.\n"
+updated_at: "2026-12-07 19:52"

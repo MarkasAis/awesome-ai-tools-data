@@ -1,0 +1,13 @@
+name: "aiWriter.ai"
+description: "aiWriter.ai writes original stories from any idea across over 20 genres, with no cost, no registration and no content filters."
+source_url: "https://aiwriter.ai/"
+featured: false
+category:
+  - "creative-writing"
+  - "content-generators"
+tags:
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/aiwriter.ai.ico"
+markdown: "## Overview\n\naiWriter.ai writes original stories from any idea across over 20 genres, with no cost, no registration and no content filters.\n\n## Links\n\n- Website: <https://aiwriter.ai/>\n\nListed under Story & Book Writing, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

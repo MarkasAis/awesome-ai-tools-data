@@ -1,0 +1,13 @@
+name: "Brainboard"
+description: "Brainboard lets teams design, generate and manage cloud infrastructure visually, automating workflows and disaster recovery across regions."
+source_url: "https://brainboard.co/"
+featured: false
+category:
+  - "devops-cloud"
+  - "no-code-low-code"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/brainboard.co.ico"
+markdown: "## Overview\n\nBrainboard lets teams design, generate and manage cloud infrastructure visually, automating workflows and disaster recovery across regions.\n\n## Links\n\n- Website: <https://brainboard.co/>\n\nListed under DevOps & Cloud, No-Code & Low-Code, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

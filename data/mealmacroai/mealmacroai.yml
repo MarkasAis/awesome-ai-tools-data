@@ -1,0 +1,13 @@
+name: "MealMacroAI"
+description: "MealMacroAI is a reverse macro calculator that turns a nutrition target into raw and cooked food weights, and it adds a calisthenics strength score and a 12-week bodyweight program."
+source_url: "https://www.mealmacroai.com/"
+featured: false
+category:
+  - "cooking-recipes"
+  - "sports-fitness"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/mealmacroai.com.ico"
+markdown: "## Overview\n\nMealMacroAI is a reverse macro calculator that turns a nutrition target into raw and cooked food weights, and it adds a calisthenics strength score and a 12-week bodyweight program.\n\n## Links\n\n- Website: <https://www.mealmacroai.com/>\n\nListed under Cooking & Recipes, Sports & Fitness.\n"
+updated_at: "2026-12-07 19:52"

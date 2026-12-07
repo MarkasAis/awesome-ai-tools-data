@@ -1,0 +1,11 @@
+name: "Boundary Guard"
+description: "Pre-action checkpoint API for agents. Returns allow, retry, or block plus a deterministic receipt before downstream writes, sends, or other actions. Live docs and x402 inventory are published on the public host."
+source_url: "https://boundary-guard.vercel.app/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/boundary-guard.vercel.app.ico"
+markdown: "## Overview\r\n\r\nBoundary Guard is a pre-action checkpoint API for agents that returns allow, retry, or block with a deterministic receipt before downstream actions.\r\n\r\n## Features\r\n\r\n- Returns allow, retry, or block plus deterministic receipt\r\n- Pre-action checkpoint before downstream writes, sends, or other actions\r\n- Live docs and x402 inventory published on public host\r\n\r\n## Pricing\r\n\r\nNot explicitly stated.\r\n\r\n## Deployment\r\n\r\nWeb application at boundary-guard.vercel.app\r\n\r\n## Repository\r\n\r\nhttps://github.com/LarryLemonBot/boundary-guard\n"
+updated_at: "2026-12-07 19:52"

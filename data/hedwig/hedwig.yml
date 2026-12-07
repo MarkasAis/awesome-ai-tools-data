@@ -1,0 +1,14 @@
+name: "Hedwig"
+description: "Hedwig is a Mac and Windows desktop AI that does chores across websites and arranges mail, events and tasks in a workspace where an agent can act."
+source_url: "https://hedwig-ai.com/"
+featured: false
+category:
+  - "personal-assistants"
+  - "email-assistants"
+  - "calendar-scheduling"
+tags:
+  - "desktop-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/hedwig-ai.com.ico"
+markdown: "## Overview\n\nHedwig is a Mac and Windows desktop AI that does chores across websites and arranges mail, events and tasks in a workspace where an agent can act.\n\n## Links\n\n- Website: <https://hedwig-ai.com/>\n\nListed under Personal Assistants, Email Assistants, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

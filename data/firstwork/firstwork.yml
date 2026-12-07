@@ -1,0 +1,13 @@
+name: "Firstwork"
+description: "Firstwork deploys AI agents inside a frontline employer's existing systems to automate hiring, training and other workforce operations."
+source_url: "https://firstwork.com/"
+featured: false
+category:
+  - "recruiting-hr"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/firstwork.com.ico"
+markdown: "## Overview\n\nFirstwork deploys AI agents inside a frontline employer's existing systems to automate hiring, training and other workforce operations.\n\n## Links\n\n- Website: <https://firstwork.com/>\n\nListed under Recruiting & HR, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

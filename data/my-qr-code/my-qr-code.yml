@@ -1,0 +1,12 @@
+name: "My QR Code"
+description: "My QR Code creates QR codes for links, vCards and files, with custom colors and logos, plus AI-generated art QR codes."
+source_url: "https://myqrcode.com/"
+featured: false
+category:
+  - "graphic-design"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/myqrcode.com.ico"
+markdown: "## Overview\n\nMy QR Code creates QR codes for links, vCards and files, with custom colors and logos, plus AI-generated art QR codes.\n\n## Links\n\n- Website: <https://myqrcode.com/>\n\nListed under Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

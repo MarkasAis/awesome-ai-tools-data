@@ -1,0 +1,14 @@
+name: "Castmagic"
+description: "AI-powered content repurposing platform that transcribes audio and video then auto-generates blogs, social posts, newsletters, and worksheets. Includes team collaboration, content pipeline with due dates, and Zapier integration for automated workflows."
+source_url: "https://castmagic.io/"
+featured: false
+category:
+  - "transcription"
+  - "podcast-tools"
+  - "content-generators"
+tags:
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/castmagic.io.ico"
+markdown: "## Overview\r\n\r\nCastmagic is a transcription and content repurposing platform that turns audio and video recordings into multiple content outputs including blogs, social media posts, newsletters, and worksheets. It functions as an AI-powered content operating system with team collaboration features.\r\n\r\n## Features\r\n\r\n- Auto-generates content outputs (blogs, social posts, newsletters, worksheets) for every upload\r\n- Custom prompts for tailored content generation\r\n- Content pipeline with teammate assignment and due dates\r\n- Team collaboration features\r\n- Speaker detection and accurate transcription\r\n- Zapier integration for automated workflows\r\n- Spaces and templates for organizing content by use case\r\n\r\n## Pricing\r\n\r\n- 7-day trial for $1\r\n- Hobby: $21/month (billed annually) for 5 hours of transcription per month and 5 users\n"
+updated_at: "2026-12-07 19:52"

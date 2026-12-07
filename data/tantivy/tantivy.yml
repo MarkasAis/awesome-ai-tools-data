@@ -1,0 +1,12 @@
+name: "Tantivy"
+description: "Tantivy is a full-text search engine library inspired by Apache Lucene, offering fast and scalable similarity search capabilities. While primarily focused on text, it supports efficient vector-based similarity searches, making it useful for vector search tasks."
+source_url: "https://github.com/quickwit-oss/tantivy"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Tantivy\r\n\r\n**Tantivy** is a full-text search engine library inspired by Apache Lucene and written in Rust. It is designed for building fast and scalable search solutions, and can be used as a foundation for creating custom search engines.\r\n\r\n[GitHub Repository](https://github.com/quickwit-oss/tantivy)\r\n\r\n## Features\r\n- Full-text search engine library\r\n- Written in Rust\r\n- Inspired by Apache Lucene's design\r\n- Provides fast and scalable similarity search capabilities\r\n- Supports efficient vector-based similarity searches (vector search)\r\n- Can be used to build custom search engines (not an out-of-the-box search server)\r\n- Supports Linux, macOS, and Windows\r\n- Stable Rust support\r\n- Includes a tokenizer API for custom tokenization\r\n- Actively developed and maintained\r\n\r\n## Non-Features\r\n- Distributed search is not included (for distributed search, see Quickwit)\r\n\r\n## Category\r\n- SDKs & Libraries\r\n\r\n## Tags\r\n- open-source\r\n- full-text-search\r\n- vector-search\r\n- scalable\r\n\r\n## Pricing\r\n- Tantivy is open-source software (no pricing; freely available under an open-source license).\n"
+updated_at: "2026-12-07 19:52"

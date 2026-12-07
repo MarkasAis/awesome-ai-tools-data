@@ -1,0 +1,17 @@
+name: "Dyad"
+description: "Dyad is a free, open-source desktop app for building full-stack AI apps locally with any model while you keep ownership of the code."
+source_url: "https://dyad.sh/"
+featured: false
+category:
+  - "app-builders"
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "local"
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/dyad.sh.ico"
+markdown: "## Overview\n\nDyad is a free, open-source desktop app for building full-stack AI apps locally with any model while you keep ownership of the code.\n\n## Links\n\n- Website: <https://dyad.sh/>\n\nListed under AI App Builders, Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

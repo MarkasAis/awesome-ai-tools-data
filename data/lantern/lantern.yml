@@ -1,0 +1,11 @@
+name: "Lantern"
+description: "Lantern is a multimodal vector database for text, image and video vectors, with multi-modal indexing, fusion techniques, GPU acceleration and disk persistence. Suited to cross-media search and recommendations."
+source_url: "https://lantern.dev/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/lantern.dev.ico"
+markdown: "# Lantern\r\n\r\nLantern is a PostgreSQL extension for multimodal vector search supporting text, image, and video vectors.\r\n\r\n## Multimodal Vector Support\r\n\r\nHandles embeddings from models like CLIP for text-to-image/video similarity, enabling cross-modal queries.\r\n\r\n## Key Features\r\n\r\n- Multi-modal indexing with tiered HNSW\r\n- Fusion search: hybrid vector + BM25 text\r\n- GPU/SIMD acceleration for sub-ms latency\r\n- Disk persistence for billion-scale datasets\r\n- Serverless indexing offload\r\n- SQL-based embedding/LLM integration\r\n\r\n## Use Cases\r\n\r\n- Computer vision + text search (e.g., 'red car in city')\r\n- Multimedia recommendations\r\n- Real-time AI apps with persistent data\r\n\r\n## Comparisons\r\n\r\n**Vs text-only pgvector**: Extends pgvector-like functionality with native multimodal indexing, fusion, and GPU/disk optimizations for diverse media beyond text embeddings.\r\n\r\n## Pricing\r\n\r\n- Free tier: $0/month (multi-tenant)\r\n- Self-hosted open-source\r\n- Managed service available.\n"
+updated_at: "2026-12-07 19:52"

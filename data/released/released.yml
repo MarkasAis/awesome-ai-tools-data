@@ -1,0 +1,13 @@
+name: "Released"
+description: "Released makes add-ons for Jira. BetterBoard helps teams plan work flexibly, while Released Hub handles release notes, roadmaps and feedback from customers."
+source_url: "https://released.so/"
+featured: false
+category:
+  - "project-management"
+  - "team-collaboration"
+tags:
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/released.so.ico"
+markdown: "## Overview\n\nReleased makes add-ons for Jira. BetterBoard helps teams plan work flexibly, while Released Hub handles release notes, roadmaps and feedback from customers.\n\n## Links\n\n- Website: <https://released.so/>\n\nListed under Project Management, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

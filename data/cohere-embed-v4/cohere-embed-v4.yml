@@ -1,0 +1,11 @@
+name: "Cohere Embed v4"
+description: "Multilingual, multimodal enterprise embedding model supporting over 100 programming languages and primary business languages with advanced quantization for cost optimization."
+source_url: "https://cohere.com/embeddings"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cohere.com.ico"
+markdown: "## Overview\r\n\r\nCohere embed-v4.0 is a multilingual, multimodal embedding model designed for enterprises to incorporate advanced search and retrieval applications, converting text and images into semantic search vectors.\r\n\r\n## Features\r\n\r\n- Supports over 100 programming languages\r\n- Primary business language support: Arabic, Japanese, Korean, French, and more\r\n- Multimodal capabilities with Base64 image input\r\n- Byte and binary quantization support\r\n- Matryoshka Representation Learning (MRL) for flexible dimensions\r\n- Significant storage cost savings\r\n\r\n## Technical Specifications\r\n\r\n- Text and image input support\r\n- Advanced quantization techniques\r\n- Flexible embedding dimensions\r\n- Enterprise-grade security and compliance\r\n\r\n## Use Cases\r\n\r\n- Multilingual semantic search\r\n- Code search across programming languages\r\n- Multimodal document retrieval\r\n- Enterprise knowledge bases\r\n- Cross-language information retrieval\r\n\r\n## Pricing\r\n\r\nEnterprise pricing with volume discounts available\n"
+updated_at: "2026-12-07 19:52"

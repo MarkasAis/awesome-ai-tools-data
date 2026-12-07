@@ -1,0 +1,12 @@
+name: "Diffblue Cover"
+description: "Diffblue Cover is an AI-powered unit test generation tool for Java applications. It autonomously writes and maintains JUnit tests to help development teams improve code coverage."
+source_url: "https://diffblue.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/diffblue.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://diffblue.com/>\n"
+updated_at: "2026-12-07 19:52"

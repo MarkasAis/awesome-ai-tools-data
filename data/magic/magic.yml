@@ -1,0 +1,13 @@
+name: "Magic"
+description: "Embedded wallet infrastructure allowing developers to create non-custodial wallets via email or social login. Suitable for agent wallet provisioning."
+source_url: "https://magic.link/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/magic.link.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://magic.link/>\n"
+updated_at: "2026-12-07 19:52"

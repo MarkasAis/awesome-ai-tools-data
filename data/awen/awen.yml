@@ -1,0 +1,13 @@
+name: "Awen"
+description: "Awen helps creatives and teams build narratives, images and videos by talking through ideas, without needing AI skills."
+source_url: "https://awen.ai/"
+featured: false
+category:
+  - "design-assistants"
+  - "image-generators"
+  - "video-generators"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/awen.ai.ico"
+markdown: "## Overview\n\nAwen helps creatives and teams build narratives, images and videos by talking through ideas, without needing AI skills.\n\n## Links\n\n- Website: <https://awen.ai/>\n\nListed under Design Assistants, AI Image Generators, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

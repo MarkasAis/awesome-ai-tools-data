@@ -1,0 +1,12 @@
+name: "Navier AI"
+description: "Navier AI brings CAD, simulation and coding together for hardware engineers, with an engineering agent that plans the work, runs solvers and writes up reports."
+source_url: "https://navier.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "developer-tools"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/navier.ai.ico"
+markdown: "## Overview\n\nNavier AI brings CAD, simulation and coding together for hardware engineers, with an engineering agent that plans the work, runs solvers and writes up reports.\n\n## Links\n\n- Website: <https://navier.ai/>\n\nListed under Research Tools, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

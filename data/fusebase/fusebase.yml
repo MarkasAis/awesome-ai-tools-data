@@ -1,0 +1,12 @@
+name: "FuseBase"
+description: "FuseBase is a client portal and collaboration platform with AI at its core, serving agencies, consultants and teams that deal with clients."
+source_url: "https://thefusebase.com/"
+featured: false
+category:
+  - "team-collaboration"
+  - "knowledge-management"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/thefusebase.com.ico"
+markdown: "## Overview\n\nFuseBase is a client portal and collaboration platform with AI at its core, serving agencies, consultants and teams that deal with clients.\n\n## Links\n\n- Website: <https://thefusebase.com/>\n\nListed under Team Collaboration, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

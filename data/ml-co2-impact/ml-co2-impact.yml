@@ -1,0 +1,11 @@
+name: "ML CO2 IMPACT"
+description: "A web platform for measuring the carbon impact of machine learning models, providing tools for tracking and reducing ML carbon emissions."
+source_url: "https://mlco2.github.io/impact"
+featured: false
+category:
+  - "ai-governance"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/mlco2.github.io.ico"
+markdown: "## Overview\r\n\r\nML CO2 IMPACT is a web platform for measuring the carbon impact of machine learning models.\r\n\r\n## Features\r\n\r\n- Carbon impact measurement\r\n- ML carbon tracking\r\n- Emission reduction tools\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

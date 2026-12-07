@@ -1,0 +1,12 @@
+name: "Transcripción Plus"
+description: "Transcripción+ converts audio and video to text in Spanish, offering automated transcripts and review by professional human transcribers."
+source_url: "https://transcripcionplus.com/"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/transcripcionplus.com.ico"
+markdown: "## Overview\n\nTranscripción+ converts audio and video to text in Spanish, offering automated transcripts and review by professional human transcribers.\n\n## Links\n\n- Website: <https://transcripcionplus.com/>\n\nListed under Transcription, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

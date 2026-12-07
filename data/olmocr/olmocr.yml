@@ -1,0 +1,13 @@
+name: "olmOCR"
+description: "olmOCR is a toolkit from Allen AI that converts PDFs into clean linear text, for building LLM training datasets."
+source_url: "https://github.com/allenai/olmocr"
+featured: false
+category:
+  - "document-extraction"
+  - "ocr"
+tags:
+  - "open-source"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nolmOCR is a toolkit from Allen AI that converts PDFs into clean linear text, for building LLM training datasets.\n\n## Links\n\n- Repository: <https://github.com/allenai/olmocr>\n\nLicense: Apache-2.0.\n\nListed under Document Extraction, OCR.\n"
+updated_at: "2026-12-07 19:52"

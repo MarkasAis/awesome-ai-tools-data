@@ -1,0 +1,13 @@
+name: "Turnkey"
+description: "Turnkey is infrastructure for protecting crypto wallets, secrets and AI agents, with programmable rules that authorize sensitive operations onchain or in trusted execution environments."
+source_url: "https://turnkey.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/turnkey.com.ico"
+markdown: "## Overview\n\nTurnkey is infrastructure for protecting crypto wallets, secrets and AI agents, with programmable rules that authorize sensitive operations onchain or in trusted execution environments.\n\n## Links\n\n- Website: <https://turnkey.com/>\n\nListed under Developer Tools, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

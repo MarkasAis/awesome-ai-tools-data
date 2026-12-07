@@ -1,0 +1,15 @@
+name: "inplan"
+description: "inplan is a Markdown editor for people and coding agents planning together on specs and design docs; the agent writes the plan and asks open questions inline. It ships as a CLI and a desktop editor."
+source_url: "https://github.com/melly-lgtm/inplan"
+featured: false
+category:
+  - "developer-tools"
+  - "document-assistants"
+tags:
+  - "open-source"
+  - "cli"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ninplan is a Markdown editor for people and coding agents planning together on specs and design docs; the agent writes the plan and asks open questions inline. It ships as a CLI and a desktop editor.\n\n## Links\n\n- Repository: <https://github.com/melly-lgtm/inplan>\n\nLicense: AGPL-3.0.\n\nListed under Developer Tools, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

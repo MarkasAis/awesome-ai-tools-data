@@ -1,0 +1,12 @@
+name: "TokenCounter"
+description: "A browser-based calculator that counts tokens in a text for several popular language models and estimates what running it would cost."
+source_url: "https://pricepertoken.com/token-counter"
+featured: false
+category:
+  - "prompt-tools"
+  - "developer-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/pricepertoken.com.ico"
+markdown: "## Overview\n\nA browser-based calculator that counts tokens in a text for several popular language models and estimates what running it would cost.\n\n## Links\n\n- Website: <https://pricepertoken.com/token-counter>\n\nListed under Prompt Tools, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

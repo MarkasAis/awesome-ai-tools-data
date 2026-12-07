@@ -1,0 +1,13 @@
+name: "ResearchPal"
+description: "ResearchPal is a research workspace for finding academic papers, drafting literature reviews backed by citations, analyzing PDFs and managing references."
+source_url: "https://researchpal.co/"
+featured: false
+category:
+  - "research-tools"
+  - "academic-writing"
+  - "pdf-tools"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/researchpal.co.ico"
+markdown: "## Overview\n\nResearchPal is a research workspace for finding academic papers, drafting literature reviews backed by citations, analyzing PDFs and managing references.\n\n## Links\n\n- Website: <https://researchpal.co/>\n\nListed under Research Tools, Essay & Academic Writing, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

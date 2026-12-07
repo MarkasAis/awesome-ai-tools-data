@@ -1,0 +1,13 @@
+name: "unitQ"
+description: "unitQ shows companies where customers are running into problems, estimates what those problems cost and checks whether support agents and AI bots resolve them correctly."
+source_url: "https://unitq.com/"
+featured: false
+category:
+  - "marketing-analytics"
+  - "customer-support"
+  - "review-management"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/unitq.com.ico"
+markdown: "## Overview\n\nunitQ shows companies where customers are running into problems, estimates what those problems cost and checks whether support agents and AI bots resolve them correctly.\n\n## Links\n\n- Website: <https://unitq.com/>\n\nListed under Marketing Analytics, Customer Support, Review Management.\n"
+updated_at: "2026-12-07 19:52"

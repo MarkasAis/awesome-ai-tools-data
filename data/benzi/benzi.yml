@@ -1,0 +1,12 @@
+name: "Benzi"
+description: "Benzi compiles a codebase into a searchable map of call graphs, data and control flow and the class tree, which an AI model then relies on to read, explain, edit and check the code."
+source_url: "https://github.com/oooscoos/Benzi"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nBenzi compiles a codebase into a searchable map of call graphs, data and control flow and the class tree, which an AI model then relies on to read, explain, edit and check the code.\n\n## Links\n\n- Repository: <https://github.com/oooscoos/Benzi>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

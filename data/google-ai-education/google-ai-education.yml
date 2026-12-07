@@ -1,0 +1,12 @@
+name: "Google AI Education"
+description: "Google's learning hub for building AI skills, with training material and guidance on using AI tools, aimed at students, teachers and anyone getting started with AI."
+source_url: "https://ai.google/education"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/ai.google.ico"
+markdown: "## Overview\n\nGoogle's learning hub for building AI skills, with training material and guidance on using AI tools, aimed at students, teachers and anyone getting started with AI.\n\n## Links\n\n- Website: <https://ai.google/education>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

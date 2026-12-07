@@ -1,0 +1,13 @@
+name: "Informatica"
+description: "Informatica, part of Salesforce, is an enterprise cloud data management platform that prepares AI-ready data, with data integration and AI-powered transformations through CLAIRE."
+source_url: "https://www.informatica.com/"
+featured: false
+category:
+  - "ml-platforms"
+  - "data-analysis"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/informatica.com.ico"
+markdown: "## Overview\n\nInformatica, part of Salesforce, is an enterprise cloud data management platform that prepares AI-ready data, with data integration and AI-powered transformations through CLAIRE.\n\n## Links\n\n- Website: <https://www.informatica.com/>\n\nListed under ML Platforms & Training, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

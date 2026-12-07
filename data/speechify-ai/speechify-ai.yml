@@ -1,0 +1,14 @@
+name: "Speechify.ai"
+description: "A developer API for expressive speech synthesis using the Simba models, with low-latency streaming, voice cloning from no training data and emotion control. A free tier lets you begin."
+source_url: "https://speechify.ai/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-cloning"
+tags:
+  - "api"
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/speechify.ai.ico"
+markdown: "## Overview\n\nA developer API for expressive speech synthesis using the Simba models, with low-latency streaming, voice cloning from no training data and emotion control. A free tier lets you begin.\n\n## Links\n\n- Website: <https://speechify.ai/>\n\nListed under Text to Speech, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

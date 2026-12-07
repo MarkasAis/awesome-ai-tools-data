@@ -1,0 +1,15 @@
+name: "Tokenhush"
+description: "Tokenhush is a local gateway on your machine that swaps secrets and personal data in requests that AI coding tools send for reversible placeholders before the model provider sees them, then restores them in replies."
+source_url: "https://github.com/fregie/tokenhush"
+featured: false
+category:
+  - "ai-security"
+  - "llm-gateways"
+tags:
+  - "open-source"
+  - "local"
+  - "privacy-focused"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTokenhush is a local gateway on your machine that swaps secrets and personal data in requests that AI coding tools send for reversible placeholders before the model provider sees them, then restores them in replies.\n\n## Links\n\n- Repository: <https://github.com/fregie/tokenhush>\n\nLicense: Apache-2.0.\n\nListed under AI Security, LLM Gateways & Routers.\n"
+updated_at: "2026-12-07 19:52"

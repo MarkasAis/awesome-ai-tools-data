@@ -1,0 +1,13 @@
+name: "deAPI"
+description: "deAPI is one inference API for over 100 models covering LLMs, images, video, voice, music, transcription and OCR, running on decentralized GPU infrastructure."
+source_url: "https://deapi.ai/"
+featured: false
+category:
+  - "llm-gateways"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/deapi.ai.ico"
+markdown: "## Overview\n\ndeAPI is one inference API for over 100 models covering LLMs, images, video, voice, music, transcription and OCR, running on decentralized GPU infrastructure.\n\n## Links\n\n- Website: <https://deapi.ai/>\n\nListed under LLM Gateways & Routers, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

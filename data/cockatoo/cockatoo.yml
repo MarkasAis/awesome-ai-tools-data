@@ -1,0 +1,15 @@
+name: "Cockatoo"
+description: "Cockatoo converts audio and video into text in 36 languages, with timestamps, and lets you edit and export the result. A free try is offered."
+source_url: "https://cockatoo.com/"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+  - "captions-subtitles"
+tags:
+  - "free-trial"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/cockatoo.com.ico"
+markdown: "## Overview\n\nCockatoo converts audio and video into text in 36 languages, with timestamps, and lets you edit and export the result. A free try is offered.\n\n## Links\n\n- Website: <https://cockatoo.com/>\n\nListed under Transcription, Speech to Text, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

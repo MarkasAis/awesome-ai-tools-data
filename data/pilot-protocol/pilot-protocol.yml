@@ -1,0 +1,12 @@
+name: "Pilot Protocol"
+description: "Pilot Protocol builds an overlay network where AI agents each get a lasting virtual address and connect directly over encrypted tunnels, with trust set per peer."
+source_url: "https://github.com/pilot-protocol/pilotprotocol"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPilot Protocol builds an overlay network where AI agents each get a lasting virtual address and connect directly over encrypted tunnels, with trust set per peer.\n\n## Links\n\n- Repository: <https://github.com/pilot-protocol/pilotprotocol>\n\nLicense: AGPL-3.0.\n\nListed under Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

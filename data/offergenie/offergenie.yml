@@ -1,0 +1,12 @@
+name: "OfferGenie"
+description: "OfferGenie is an interview copilot that feeds you AI-generated answers live while you interview, compatible with Zoom, Teams and Meet."
+source_url: "https://offergenie.ai/"
+featured: false
+category:
+  - "interview-prep"
+  - "job-search"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/offergenie.ai.ico"
+markdown: "## Overview\n\nOfferGenie is an interview copilot that feeds you AI-generated answers live while you interview, compatible with Zoom, Teams and Meet.\n\n## Links\n\n- Website: <https://offergenie.ai/>\n\nListed under Interview Prep, Job Search.\n"
+updated_at: "2026-12-07 19:52"

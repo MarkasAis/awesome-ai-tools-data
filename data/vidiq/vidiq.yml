@@ -1,0 +1,13 @@
+name: "vidIQ"
+description: "vidIQ is a toolkit for YouTube creators that uses AI for keyword research, search optimization of videos, thumbnails and everyday ideas. A free tier is available."
+source_url: "https://vidiq.com/"
+featured: false
+category:
+  - "youtube-tools"
+  - "seo-tools"
+tags:
+  - "free-plan"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/vidiq.com.ico"
+markdown: "## Overview\n\nvidIQ is a toolkit for YouTube creators that uses AI for keyword research, search optimization of videos, thumbnails and everyday ideas. A free tier is available.\n\n## Links\n\n- Website: <https://vidiq.com/>\n\nListed under YouTube Tools, SEO.\n"
+updated_at: "2026-12-07 19:52"

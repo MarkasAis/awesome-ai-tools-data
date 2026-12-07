@@ -1,0 +1,13 @@
+name: "HuggingFace Text Embedding Server"
+description: "A server that provides text embeddings, serving as a backend for embedding functions used with vector databases."
+source_url: "https://github.com/huggingface/text-embeddings-inference"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "api"
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "### HuggingFace Text Embedding Server\r\nA blazing fast inference solution for text embeddings models.\r\n\r\n#### Features\r\nInformation about specific features is not available in the provided content.\r\n\r\n#### Pricing\r\nPricing information is not available in the provided content.\n"
+updated_at: "2026-12-07 19:52"

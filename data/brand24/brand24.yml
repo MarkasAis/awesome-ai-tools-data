@@ -1,0 +1,14 @@
+name: "Brand24"
+description: "Social media and web brand monitoring platform that tracks brand mentions across online channels. Can be used for monitoring brand presence in AI-related conversations and general web monitoring."
+source_url: "https://brand24.com/"
+featured: false
+category:
+  - "marketing-analytics"
+  - "social-media"
+  - "ai-search-visibility"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/brand24.com.ico"
+markdown: "## Overview\r\n\r\nBrand24 is a social media and web brand monitoring platform that tracks brand mentions across online channels, supporting AI visibility monitoring use cases.\r\n\r\n## Features\r\n\r\n- Social media brand monitoring\r\n- Web brand monitoring\r\n- Brand mention tracking across online channels\r\n- AI visibility monitoring support\r\n\r\n## Pricing\r\n\r\nPaid platform; specific pricing not disclosed on the listing page.\n"
+updated_at: "2026-12-07 19:52"

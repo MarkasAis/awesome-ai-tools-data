@@ -1,0 +1,13 @@
+name: "Token Counter"
+description: "Token Counter is a Chrome extension that reports the share of your Claude allowance used per session and per week, Claude Code included, with reset times, in the toolbar and above the claude.ai chat box."
+source_url: "https://chromewebstore.google.com/detail/okmkcicheedpnmmfmhngagbofgjiodhj"
+featured: false
+category:
+  - "browser-assistants"
+  - "llmops-observability"
+tags:
+  - "browser-extension"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/chromewebstore.google.com.ico"
+markdown: "## Overview\n\nToken Counter is a Chrome extension that reports the share of your Claude allowance used per session and per week, Claude Code included, with reset times, in the toolbar and above the claude.ai chat box.\n\n## Links\n\n- Website: <https://chromewebstore.google.com/detail/okmkcicheedpnmmfmhngagbofgjiodhj>\n\nListed under Browser Assistants & Extensions, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

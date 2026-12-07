@@ -1,0 +1,15 @@
+name: "Vectal"
+description: "Vectal is a task manager that AI agents can operate themselves, with tasks, projects, notes and habits exposed through a REST interface, command line and agent skill."
+source_url: "https://vectal.ai/"
+featured: false
+category:
+  - "project-management"
+  - "productivity-tools"
+tags:
+  - "api"
+  - "cli"
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/vectal.ai.ico"
+markdown: "## Overview\n\nVectal is a task manager that AI agents can operate themselves, with tasks, projects, notes and habits exposed through a REST interface, command line and agent skill.\n\n## Links\n\n- Website: <https://vectal.ai/>\n\nListed under Project Management, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

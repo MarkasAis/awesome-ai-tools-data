@@ -1,0 +1,14 @@
+name: "ForteAI"
+description: "Forte AI places AI teammates inside audio and music software such as Pro Tools, Logic Pro and Ableton Live, where they perform production tasks and every step is verified."
+source_url: "https://forte-ai.com/"
+featured: false
+category:
+  - "audio-editing"
+  - "music-generators"
+  - "agent-builders"
+tags:
+  - "plugin"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/forte-ai.com.ico"
+markdown: "## Overview\n\nForte AI places AI teammates inside audio and music software such as Pro Tools, Logic Pro and Ableton Live, where they perform production tasks and every step is verified.\n\n## Links\n\n- Website: <https://forte-ai.com/>\n\nListed under Audio Editing & Enhancement, Music Generators, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

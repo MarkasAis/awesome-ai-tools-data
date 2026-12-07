@@ -1,0 +1,12 @@
+name: "WorkbookPDF"
+description: "WorkbookPDF builds personalized language-learning workbooks around your interests using AI, delivered as printable documents."
+source_url: "https://workbookpdf.com/"
+featured: false
+category:
+  - "language-learning"
+  - "learning-assistants"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/workbookpdf.com.ico"
+markdown: "## Overview\n\nWorkbookPDF builds personalized language-learning workbooks around your interests using AI, delivered as printable documents.\n\n## Links\n\n- Website: <https://workbookpdf.com/>\n\nListed under Language Learning, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

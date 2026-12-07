@@ -1,0 +1,12 @@
+name: "Today AI"
+description: "Today AI is a personal assistant that keeps track of your context, anticipates what you need and completes tasks across your apps and devices."
+source_url: "https://today.ai/"
+featured: false
+category:
+  - "personal-assistants"
+  - "productivity-tools"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/today.ai.ico"
+markdown: "## Overview\n\nToday AI is a personal assistant that keeps track of your context, anticipates what you need and completes tasks across your apps and devices.\n\n## Links\n\n- Website: <https://today.ai/>\n\nListed under Personal Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

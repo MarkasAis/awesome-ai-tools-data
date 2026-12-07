@@ -1,0 +1,13 @@
+name: "MagicSchool AI"
+description: "MagicSchool is an AI platform made for school districts, supporting teachers and students with safer, personalized learning tools."
+source_url: "https://magicschool.ai/"
+featured: false
+category:
+  - "learning-assistants"
+  - "courses-tutorials"
+tags:
+  - "enterprise"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/magicschool.ai.ico"
+markdown: "## Overview\n\nMagicSchool is an AI platform made for school districts, supporting teachers and students with safer, personalized learning tools.\n\n## Links\n\n- Website: <https://magicschool.ai/>\n\nListed under Learning Assistants, Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

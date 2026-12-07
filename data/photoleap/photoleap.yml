@@ -1,0 +1,14 @@
+name: "Photoleap"
+description: "Photoleap is a photo editing app for iPhone that changes backgrounds, removes objects and applies filters, with a seven-day free trial."
+source_url: "https://photoleapapp.com/"
+featured: false
+category:
+  - "photo-editors"
+  - "background-removers"
+tags:
+  - "mobile-app"
+  - "free-trial"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/photoleapapp.com.ico"
+markdown: "## Overview\n\nPhotoleap is a photo editing app for iPhone that changes backgrounds, removes objects and applies filters, with a seven-day free trial.\n\n## Links\n\n- Website: <https://photoleapapp.com/>\n\nListed under AI Photo Editors, Background Removers.\n"
+updated_at: "2026-12-07 19:52"

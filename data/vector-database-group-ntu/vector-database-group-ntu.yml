@@ -1,0 +1,11 @@
+name: "Vector Database Group @ NTU"
+description: "A research group focused on advancing the theory and practice of vector databases, providing resources, publications, and tools related to vector database technology."
+source_url: "https://vectordb-ntu.github.io/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/vectordb-ntu.github.io.ico"
+markdown: "# Vector Database Group @ NTU\r\n\r\nA research group at Nanyang Technological University focused on advancing the theory and practice of vector databases.\r\n\r\n## Features\r\n- Specializes in high-dimensional vector data management\r\n- Researches the applications of vector databases in large models, including retrieval-augmented generative AI\r\n- Investigates the transformation of unstructured data (images, videos, texts, speeches) into vectors using deep learning\r\n- Develops techniques for nearest neighbor (NN) search in high-dimensional vector spaces\r\n- Focuses on approximate nearest neighbor (ANN) search methods\r\n- Provides resources, publications, and tools related to vector database technology\r\n- Examines applications in information retrieval, recommendation systems, and retrieval-based large language models\r\n\r\n## Category\r\nResearch Papers & Surveys\r\n\r\n## Tags\r\nresearch, vector-databases, resources, ai\r\n\r\n## Website\r\n[https://vectordb-ntu.github.io/](https://vectordb-ntu.github.io/)\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Superdesign"
+description: "Superdesign is an open source design agent living in your IDE, which drafts interface mockups, wireframes and components from natural-language prompts."
+source_url: "https://superdesign.dev/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "design-assistants"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/superdesign.dev.ico"
+markdown: "## Overview\n\nSuperdesign is an open source design agent living in your IDE, which drafts interface mockups, wireframes and components from natural-language prompts.\n\n## Links\n\n- Website: <https://superdesign.dev/>\n\nListed under UI & UX Design, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

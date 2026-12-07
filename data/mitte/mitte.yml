@@ -1,0 +1,14 @@
+name: "Mitte"
+description: "Mitte is a creative suite for producing images, video and audio from current models like Seedance, GPT Image and Nano Banana, with a free way to try it."
+source_url: "https://mitte.ai/"
+featured: false
+category:
+  - "image-generators"
+  - "video-generators"
+  - "photo-editors"
+tags:
+  - "free-trial"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/mitte.ai.ico"
+markdown: "## Overview\n\nMitte is a creative suite for producing images, video and audio from current models like Seedance, GPT Image and Nano Banana, with a free way to try it.\n\n## Links\n\n- Website: <https://mitte.ai/>\n\nListed under AI Image Generators, AI Video Generators, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

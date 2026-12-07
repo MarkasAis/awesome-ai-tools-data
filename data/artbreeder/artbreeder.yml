@@ -1,0 +1,13 @@
+name: "Artbreeder"
+description: "Artbreeder is a collaborative creative tool where users make and remix images with AI, blending existing pictures into new ones."
+source_url: "https://artbreeder.com/"
+featured: false
+category:
+  - "art-generators"
+  - "image-to-image"
+  - "characters-companions"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/artbreeder.com.ico"
+markdown: "## Overview\n\nArtbreeder is a collaborative creative tool where users make and remix images with AI, blending existing pictures into new ones.\n\n## Links\n\n- Website: <https://artbreeder.com/>\n\nListed under AI Art Generators, Image to Image, Characters & Companions.\n"
+updated_at: "2026-12-07 19:52"

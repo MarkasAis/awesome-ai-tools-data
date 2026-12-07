@@ -1,0 +1,14 @@
+name: "Whisper by Remskill"
+description: "This local-first dictation app for Windows and macOS turns speech into commit messages, docs, AI prompts and code comments in any editor, and also works offline with local Whisper or Parakeet models."
+source_url: "https://whisper.remskill.com/"
+featured: false
+category:
+  - "speech-to-text"
+  - "developer-tools"
+tags:
+  - "desktop-app"
+  - "local"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/whisper.remskill.com.ico"
+markdown: "## Overview\n\nThis local-first dictation app for Windows and macOS turns speech into commit messages, docs, AI prompts and code comments in any editor, and also works offline with local Whisper or Parakeet models.\n\n## Links\n\n- Website: <https://whisper.remskill.com/>\n\nListed under Speech to Text, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

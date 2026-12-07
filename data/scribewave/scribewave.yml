@@ -1,0 +1,16 @@
+name: "Scribewave"
+description: "Scribewave turns audio and video into transcripts, subtitles and translations in 99 languages, with a private, free account to start."
+source_url: "https://scribewave.com/"
+featured: false
+category:
+  - "transcription"
+  - "captions-subtitles"
+  - "speech-to-text"
+tags:
+  - "free-plan"
+  - "multilingual"
+  - "privacy-focused"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/scribewave.com.ico"
+markdown: "## Overview\n\nScribewave turns audio and video into transcripts, subtitles and translations in 99 languages, with a private, free account to start.\n\n## Links\n\n- Website: <https://scribewave.com/>\n\nListed under Transcription, Captions & Subtitles, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

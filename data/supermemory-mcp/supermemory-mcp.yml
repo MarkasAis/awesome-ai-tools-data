@@ -1,0 +1,13 @@
+name: "Supermemory MCP"
+description: "Supermemory MCP is a personal memory service that stores information and makes it searchable across your devices and connected AI apps."
+source_url: "https://mcp.supermemory.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "agent-infrastructure"
+  - "personal-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/mcp.supermemory.ai.ico"
+markdown: "## Overview\n\nSupermemory MCP is a personal memory service that stores information and makes it searchable across your devices and connected AI apps.\n\n## Links\n\n- Website: <https://mcp.supermemory.ai/>\n\nListed under Knowledge Bases, Agent Infrastructure, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

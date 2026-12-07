@@ -1,0 +1,14 @@
+name: "AGENTS.md Generator"
+description: "AGENTS.md Generator is a browser tool that builds an AGENTS.md tailored to your project's stack, along with Claude, Cursor, Copilot and Kiro instruction files, with no data leaving the page."
+source_url: "https://agentkitco.com/tools/agents-md-generator"
+featured: false
+category:
+  - "developer-tools"
+  - "prompt-tools"
+tags:
+  - "free-plan"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/agentkitco.com.ico"
+markdown: "## Overview\n\nAGENTS.md Generator is a browser tool that builds an AGENTS.md tailored to your project's stack, along with Claude, Cursor, Copilot and Kiro instruction files, with no data leaving the page.\n\n## Links\n\n- Website: <https://agentkitco.com/tools/agents-md-generator>\n\nListed under Developer Tools, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

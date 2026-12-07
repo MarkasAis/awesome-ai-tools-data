@@ -1,0 +1,12 @@
+name: "TensorDock"
+description: "GPU marketplace providing on-demand cloud instances from a network of data centers. Targets users needing flexible, hourly GPU compute for AI workloads. Pricing is paid."
+source_url: "https://tensordock.com/"
+featured: false
+category:
+  - "gpu-cloud"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/tensordock.com.ico"
+markdown: "## Pricing\r\n\r\nPaid.\r\n\r\n## Links\r\n\r\n- Website: <https://tensordock.com/>\n"
+updated_at: "2026-12-07 19:52"

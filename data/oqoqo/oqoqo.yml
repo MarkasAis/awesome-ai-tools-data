@@ -1,0 +1,12 @@
+name: "Oqoqo"
+description: "Oqoqo is an evaluation platform that a coding agent can drive, giving a framework plus managed infrastructure for creating evals and custom benchmarks on real tasks."
+source_url: "https://oqoqo.ai/"
+featured: false
+category:
+  - "llmops-observability"
+  - "testing-qa"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/oqoqo.ai.ico"
+markdown: "## Overview\n\nOqoqo is an evaluation platform that a coding agent can drive, giving a framework plus managed infrastructure for creating evals and custom benchmarks on real tasks.\n\n## Links\n\n- Website: <https://oqoqo.ai/>\n\nListed under LLM Ops & Evaluation, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

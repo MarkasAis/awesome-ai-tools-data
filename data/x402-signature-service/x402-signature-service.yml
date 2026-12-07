@@ -1,0 +1,11 @@
+name: "x402-signature-service"
+description: "E-signatures for AI agents: send one PDF to one email recipient"
+source_url: "https://signx402.com/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/signx402.com.ico"
+markdown: "## Overview\r\n\r\nx402-signature-service provides e-signatures for AI agents.\r\n\r\n## Features\r\n\r\n- Send one PDF to one email recipient for simple electronic signature (powered by Documenso)\r\n- Track completion with a one-time bearer token\r\n- Download the signed PDF\r\n- Closes the human-sign-off gap for contract/NDA workflows\r\n- SSRF-guarded document fetching\r\n- Tokens stored as hashes\r\n\r\n## Pricing\r\n\r\n- $0.50 USDC per request on Base (x402 exact scheme, v1-compatible 402 body)\r\n- No API keys, no signup\r\n\r\n## Deployment\r\n\r\nCloud API\n"
+updated_at: "2026-12-07 19:52"

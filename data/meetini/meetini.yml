@@ -1,0 +1,14 @@
+name: "Meetini"
+description: "Meetini is a Mac app where you rehearse interviews aloud with an AI interviewer and get feedback, and also keeps meeting notes using local live transcription, with cloud AI suggesting answers."
+source_url: "https://meetini.net/"
+featured: false
+category:
+  - "interview-prep"
+  - "meeting-assistants"
+tags:
+  - "desktop-app"
+  - "local"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/meetini.net.ico"
+markdown: "## Overview\n\nMeetini is a Mac app where you rehearse interviews aloud with an AI interviewer and get feedback, and also keeps meeting notes using local live transcription, with cloud AI suggesting answers.\n\n## Links\n\n- Website: <https://meetini.net/>\n\nListed under Interview Prep, Meeting Assistants.\n"
+updated_at: "2026-12-07 19:52"

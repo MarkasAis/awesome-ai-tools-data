@@ -1,0 +1,12 @@
+name: "ruvector-server"
+description: "HTTP/gRPC server for RuVector vector database, exposing REST API for vector operations."
+source_url: "https://crates.io/crates/ruvector-server"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nServer exposing RuVector via HTTP and gRPC.\r\n\r\n## Features\r\n\r\n- REST API for search/insert\r\n- gRPC support\r\n\r\n## Usage\r\n\r\n```bash\r\ncargo install ruvector-server\r\nruvector-server --port 8080 --data ./vectors\r\n\r\n# REST API\r\ncurl -X POST http://localhost:8080/search -d '{\"vector\": [0.1, 0.2], \"limit\": 10}'\r\n```\r\n\r\n## Pricing\r\n\r\nOpen-source, free.\n"
+updated_at: "2026-12-07 19:52"

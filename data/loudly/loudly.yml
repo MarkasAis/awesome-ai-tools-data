@@ -1,0 +1,11 @@
+name: "Loudly"
+description: "Loudly generates songs with sung or instrumental parts, then lets you remix them, master them and release them, and includes a royalty-free sound library."
+source_url: "https://loudly.com/"
+featured: false
+category:
+  - "music-generators"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/loudly.com.ico"
+markdown: "## Overview\n\nLoudly generates songs with sung or instrumental parts, then lets you remix them, master them and release them, and includes a royalty-free sound library.\n\n## Links\n\n- Website: <https://loudly.com/>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-07 19:52"

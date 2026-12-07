@@ -1,0 +1,13 @@
+name: "LensAI"
+description: "LensAI analyzes images and video to find products and objects, then places contextual ads directly on them, which publishers use to earn from web traffic."
+source_url: "https://lens-ai.com/"
+featured: false
+category:
+  - "advertising"
+  - "image-recognition"
+  - "ecommerce"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/lens-ai.com.ico"
+markdown: "## Overview\n\nLensAI analyzes images and video to find products and objects, then places contextual ads directly on them, which publishers use to earn from web traffic.\n\n## Links\n\n- Website: <https://lens-ai.com/>\n\nListed under Advertising, Image Recognition & Vision, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

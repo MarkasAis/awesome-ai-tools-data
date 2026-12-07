@@ -1,0 +1,12 @@
+name: "MLflow"
+description: "An open-source platform for the complete machine learning lifecycle, including LLM observability, model serving, and gateway-style API management for AI models. Supports tracking, deployment, and model registry."
+source_url: "https://mlflow.org/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/mlflow.org.ico"
+markdown: "## Overview\r\n\r\nMLflow is an open-source platform for the complete machine learning lifecycle, including LLM observability, model serving, and gateway-style API management for AI models. It provides tracking, deployment, and model registry capabilities.\r\n\r\n## Features\r\n\r\n- Experiment tracking and logging\r\n- Model serving and deployment\r\n- Model registry and versioning\r\n- LLM observability and tracing\r\n- OpenAI-compatible serving API\r\n- Multi-framework support\r\n\r\n## Pricing\r\n\r\nFree and open-source under the Apache 2.0 license. Self-hosted; MLflow managed (Databricks) available as paid service.\r\n\r\n## Deployment\r\n\r\nSelf-hosted\n"
+updated_at: "2026-12-07 19:52"

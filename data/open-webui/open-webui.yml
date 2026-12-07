@@ -1,0 +1,12 @@
+name: "Open WebUI"
+description: "Extensible AI workspace for local and cloud models with knowledge,"
+source_url: "https://github.com/open-webui/open-webui"
+featured: false
+category:
+  - "agent-builders"
+tags:
+  - "self-hosted"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nOpen WebUI is an extensible AI workspace for local and cloud models with knowledge, tools, and offline operation capabilities.\r\n\r\n## Features\r\n\r\n- Local and cloud model support\r\n- Knowledge management\r\n- Tool integration\r\n- Offline operation\r\n- Extensible workspace\r\n\r\n## Deployment\r\n\r\n- Self-hosted\r\n- Vendor-hosted available\r\n\r\n## License\r\n\r\nOpen WebUI License (source-available)\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Dreamwork"
+description: "Dreamwork finds live roles matching your resume, writes a custom application for each, and sends it when you press Apply or automatically in Autopilot."
+source_url: "https://dreamworkhq.com/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/dreamworkhq.com.ico"
+markdown: "## Overview\n\nDreamwork finds live roles matching your resume, writes a custom application for each, and sends it when you press Apply or automatically in Autopilot.\n\n## Links\n\n- Website: <https://dreamworkhq.com/>\n\nListed under Job Search, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

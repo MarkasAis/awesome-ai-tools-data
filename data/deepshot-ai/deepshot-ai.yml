@@ -1,0 +1,12 @@
+name: "Deepshot AI"
+description: "Deepshot AI is a lip-sync platform used to translate, reshoot and rework video content so the speakers' mouths match new audio."
+source_url: "https://deepshot.ai/"
+featured: false
+category:
+  - "lip-sync"
+  - "video-translation-dubbing"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/deepshot.ai.ico"
+markdown: "## Overview\n\nDeepshot AI is a lip-sync platform used to translate, reshoot and rework video content so the speakers' mouths match new audio.\n\n## Links\n\n- Website: <https://deepshot.ai/>\n\nListed under Lip Sync, Video Translation & Dubbing.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Gepetto"
+description: "Gepetto creates virtual home staging and interior design concepts from a single photo in seconds, for real estate professionals."
+source_url: "https://gepettoapp.com/"
+featured: false
+category:
+  - "interior-architecture"
+  - "real-estate"
+  - "photo-editors"
+tags:
+  - "multilingual"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/gepettoapp.com.ico"
+markdown: "## Overview\n\nGepetto creates virtual home staging and interior design concepts from a single photo in seconds, for real estate professionals.\n\n## Links\n\n- Website: <https://gepettoapp.com/>\n\nListed under Interior & Architecture, Real Estate, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Gensim"
+description: "Gensim is a Python library for topic modeling and vector space modeling, providing tools to generate high-dimensional vector embeddings from text data. These embeddings can be stored and efficiently searched in vector databases, making Gensim directly relevant to vector search use cases."
+source_url: "https://radimrehurek.com/gensim"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/radimrehurek.com.ico"
+markdown: "# Gensim\r\n\r\n[Gensim](https://radimrehurek.com/gensim/) is an open-source Python library for topic modeling and vector space modeling, widely used for generating high-dimensional vector embeddings from text data. These embeddings can be used for efficient vector search and semantic analysis.\r\n\r\n## Features\r\n- **Large-scale semantic NLP model training:** Efficiently trains models for semantic analysis and topic modeling.\r\n- **Text representation as semantic vectors:** Converts text into high-dimensional vector embeddings suitable for vector search and similarity tasks.\r\n- **Semantic similarity search:** Finds semantically related documents based on vector representations.\r\n- **Fast and optimized:** Core algorithms use highly optimized and parallelized C routines for speed.\r\n- **Data streaming:** Capable of processing arbitrarily large corpora with data-streamed algorithms (no requirement for data to fit in RAM).\r\n- **Cross-platform:** Runs on Linux, Windows, Mac OS X, and other platforms supporting Python and NumPy.\r\n- **Pretrained models:** Access to ready-to-use pretrained models for specific domains (e.g., legal, health) via the Gensim-data project.\r\n- **Open-source:** Source code available under the GNU LGPL license and maintained by the open source community.\r\n- **Easy installation:** Available via pip and conda.\r\n- **Continuous integration:** Automatically tested across multiple platforms and environments.\r\n\r\n## Category\r\n- SDKs & Libraries\r\n\r\n## Tags\r\n- python\r\n- vector-embeddings\r\n- open-source\r\n- topic-modeling\r\n\r\n## Pricing\r\nGensim is free and open-source software, released under the GNU LGPL license. No pricing plans are required for usage.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "Vector Database Fundamentals (Coursera)"
+description: "IBM's comprehensive specialization providing job-ready vector database skills in one month, covering foundational knowledge for LLM-powered AI similarity searches, available for free enrollment."
+source_url: "https://www.coursera.org/specializations/vector-database-fundamentals"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/coursera.org.ico"
+markdown: "## Overview\r\n\r\nIBM's Vector Database Fundamentals specialization on Coursera offers job-ready skills obtainable in just 1 month, providing foundational knowledge required by large language models to deliver AI-powered similarity searches.\r\n\r\n## Course Content\r\n\r\n- Vector database concepts and architecture\r\n- Embeddings and vector representations\r\n- Similarity search fundamentals\r\n- Integration with large language models\r\n- Practical implementation skills\r\n- Production deployment considerations\r\n\r\n## Learning Outcomes\r\n\r\n- Understand vector database architecture\r\n- Implement vector embeddings\r\n- Build AI-powered similarity searches\r\n- Work with LLM applications\r\n- Deploy production-ready solutions\r\n\r\n## Format\r\n\r\n- Self-paced online learning\r\n- Hands-on exercises\r\n- Real-world projects\r\n- Industry-recognized certification from IBM\r\n- Completable in approximately 1 month\r\n\r\n## Target Audience\r\n\r\n- Developers working with AI/ML\r\n- Data engineers\r\n- Software architects\r\n- AI application builders\r\n- Anyone interested in vector databases\r\n\r\n## Benefits\r\n\r\n- Free enrollment available\r\n- IBM certification upon completion\r\n- Job-ready skills\r\n- Practical, hands-on approach\r\n- Self-paced learning\r\n\r\n## Pricing\r\n\r\nFree to enroll, optional paid certificate available\n"
+updated_at: "2026-12-07 19:52"

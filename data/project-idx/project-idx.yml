@@ -1,0 +1,12 @@
+name: "Project IDX"
+description: "Project IDX is a browser-based workspace for building full-stack apps, with Gemini help and app previews running on cloud emulators."
+source_url: "https://idx.dev/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/idx.dev.ico"
+markdown: "## Overview\n\nProject IDX is a browser-based workspace for building full-stack apps, with Gemini help and app previews running on cloud emulators.\n\n## Links\n\n- Website: <https://idx.dev/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

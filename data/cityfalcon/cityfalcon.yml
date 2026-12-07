@@ -1,0 +1,12 @@
+name: "CityFALCON"
+description: "CityFALCON uses AI to deliver news and intelligence on stocks, companies, sectors and over 300,000 topics for finance and business due diligence."
+source_url: "https://cityfalcon.ai/"
+featured: false
+category:
+  - "investing-trading"
+  - "research-tools"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/cityfalcon.ai.ico"
+markdown: "## Overview\n\nCityFALCON uses AI to deliver news and intelligence on stocks, companies, sectors and over 300,000 topics for finance and business due diligence.\n\n## Links\n\n- Website: <https://cityfalcon.ai/>\n\nListed under Investing & Trading, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

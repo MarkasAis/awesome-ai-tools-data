@@ -1,0 +1,16 @@
+name: "WA MCP"
+description: "WA MCP is a local, self-hosted MCP server that lets Claude, Cursor and other agents search and read your WhatsApp chats and voice notes, with sending off by default."
+source_url: "https://github.com/tsahospital-beep/wa-mcp"
+featured: false
+category:
+  - "personal-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "local"
+  - "privacy-focused"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nWA MCP is a local, self-hosted MCP server that lets Claude, Cursor and other agents search and read your WhatsApp chats and voice notes, with sending off by default.\n\n## Links\n\n- Repository: <https://github.com/tsahospital-beep/wa-mcp>\n\nLicense: MIT.\n\nListed under Personal Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

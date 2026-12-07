@@ -1,0 +1,13 @@
+name: "StoryboardHero"
+description: "Agencies, filmmakers and creators generate scripts and storyboards with AI images, export to PDF, PowerPoint or MP4, and share them with clients and teammates."
+source_url: "https://storyboardhero.ai/"
+featured: false
+category:
+  - "script-writing"
+  - "text-to-image"
+  - "video-generators"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/storyboardhero.ai.ico"
+markdown: "## Overview\n\nAgencies, filmmakers and creators generate scripts and storyboards with AI images, export to PDF, PowerPoint or MP4, and share them with clients and teammates.\n\n## Links\n\n- Website: <https://storyboardhero.ai/>\n\nListed under Script Writing, Text to Image, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

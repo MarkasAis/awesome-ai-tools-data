@@ -1,0 +1,14 @@
+name: "Browserless"
+description: "Browserless hosts browsers in the cloud for AI agents that need stability, reachable through MCP, Puppeteer or Playwright, and includes stealth mode and saved login profiles."
+source_url: "https://browserless.io/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "web-scraping"
+  - "testing-qa"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/browserless.io.ico"
+markdown: "## Overview\n\nBrowserless hosts browsers in the cloud for AI agents that need stability, reachable through MCP, Puppeteer or Playwright, and includes stealth mode and saved login profiles.\n\n## Links\n\n- Website: <https://browserless.io/>\n\nListed under Agent Infrastructure, Web Scraping & Data Extraction, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

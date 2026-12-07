@@ -1,0 +1,15 @@
+name: "Alchemist Coder"
+description: "Alchemist Coder is a free open source desktop program for Codex and Claude Code, letting you watch each agent and subagent as it works, build an agent organization of your own and automate routines."
+source_url: "https://github.com/Alekla0126/alchemist-coder"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAlchemist Coder is a free open source desktop program for Codex and Claude Code, letting you watch each agent and subagent as it works, build an agent organization of your own and automate routines.\n\n## Links\n\n- Repository: <https://github.com/Alekla0126/alchemist-coder>\n\nLicense: AGPL-3.0.\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

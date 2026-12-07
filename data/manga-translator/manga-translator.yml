@@ -1,0 +1,15 @@
+name: "Manga Translator"
+description: "Manga Translator is a Chrome and Edge extension that translates manga, manhwa, webtoons, scans and screenshots into 100+ languages as you read online."
+source_url: "https://mangatranslator.cc/"
+featured: false
+category:
+  - "image-translators"
+  - "translation"
+  - "ocr"
+tags:
+  - "browser-extension"
+  - "multilingual"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/mangatranslator.cc.ico"
+markdown: "## Overview\n\nManga Translator is a Chrome and Edge extension that translates manga, manhwa, webtoons, scans and screenshots into 100+ languages as you read online.\n\n## Links\n\n- Website: <https://mangatranslator.cc/>\n\nListed under Image Translators, Translation, OCR.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "eli5"
+description: "eli5 is a Python library for inspecting and debugging machine learning classifiers, and for showing why they made a given prediction."
+source_url: "https://github.com/TeamHG-Memex/eli5"
+featured: false
+category:
+  - "ai-governance"
+  - "ml-platforms"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\neli5 is a Python library for inspecting and debugging machine learning classifiers, and for showing why they made a given prediction.\n\n## Links\n\n- Repository: <https://github.com/TeamHG-Memex/eli5>\n\nLicense: MIT.\n\nListed under AI Governance & Safety, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

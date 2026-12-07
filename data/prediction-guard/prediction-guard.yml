@@ -1,0 +1,15 @@
+name: "Prediction Guard"
+description: "Prediction Guard is a self-hosted control plane that enforces runtime controls and governance on every AI agent action, inside your own boundary."
+source_url: "https://www.predictionguard.com/"
+featured: false
+category:
+  - "ai-governance"
+  - "ai-security"
+tags:
+  - "self-hosted"
+  - "enterprise"
+  - "privacy-focused"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/predictionguard.com.ico"
+markdown: "## Overview\n\nPrediction Guard is a self-hosted control plane that enforces runtime controls and governance on every AI agent action, inside your own boundary.\n\n## Links\n\n- Website: <https://www.predictionguard.com/>\n\nListed under AI Governance & Safety, AI Security.\n"
+updated_at: "2026-12-07 19:52"

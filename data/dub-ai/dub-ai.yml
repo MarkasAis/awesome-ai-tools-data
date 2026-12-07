@@ -1,0 +1,13 @@
+name: "Dub AI"
+description: "Dub AI translates videos and dubs them into over 40 languages, keeps each speaker's own voice, and lets you export audio files, transcripts and subtitles."
+source_url: "https://trydub.com/"
+featured: false
+category:
+  - "video-translation-dubbing"
+  - "voice-cloning"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/trydub.com.ico"
+markdown: "## Overview\n\nDub AI translates videos and dubs them into over 40 languages, keeps each speaker's own voice, and lets you export audio files, transcripts and subtitles.\n\n## Links\n\n- Website: <https://trydub.com/>\n\nListed under Video Translation & Dubbing, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

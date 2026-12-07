@@ -1,0 +1,15 @@
+name: "Amazon Nova Reel"
+description: "Amazon Nova Reel generates video on AWS for enterprise customers, with intellectual property indemnification as part of the offering."
+source_url: "https://aws.amazon.com/ai/generative-ai"
+featured: false
+category:
+  - "text-to-video"
+  - "video-generators"
+  - "model-apis-hosting"
+tags:
+  - "enterprise"
+  - "api"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Overview\n\nAmazon Nova Reel generates video on AWS for enterprise customers, with intellectual property indemnification as part of the offering.\n\n## Links\n\n- Website: <https://aws.amazon.com/ai/generative-ai>\n\nListed under Text to Video, AI Video Generators, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

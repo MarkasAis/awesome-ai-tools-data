@@ -1,0 +1,13 @@
+name: "Humanize AI"
+description: "Humanize AI is a free online tool that rewrites machine-generated text so it sounds more like a person wrote it, with no word cap advertised."
+source_url: "https://humanizeai.io/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "rewriting-paraphrasing"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/humanizeai.io.ico"
+markdown: "## Overview\n\nHumanize AI is a free online tool that rewrites machine-generated text so it sounds more like a person wrote it, with no word cap advertised.\n\n## Links\n\n- Website: <https://humanizeai.io/>\n\nListed under AI Humanizers, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

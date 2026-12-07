@@ -1,0 +1,13 @@
+name: "Segment"
+description: "Twilio Segment is a customer data platform that gathers, unifies and enriches customer data coming from any app or device."
+source_url: "https://www.twilio.com/en-us/segment"
+featured: false
+category:
+  - "data-analysis"
+  - "marketing-analytics"
+tags:
+  - "api"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/twilio.com.ico"
+markdown: "## Overview\n\nTwilio Segment is a customer data platform that gathers, unifies and enriches customer data coming from any app or device.\n\n## Links\n\n- Website: <https://www.twilio.com/en-us/segment>\n\nListed under Data Analysis & BI, Marketing Analytics.\n"
+updated_at: "2026-12-07 19:52"

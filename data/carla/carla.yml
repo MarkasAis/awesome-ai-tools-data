@@ -1,0 +1,12 @@
+name: "CARLA"
+description: "Autonomous driving simulation platform, providing an open-source simulator for autonomous driving research and testing."
+source_url: "https://carla.org/"
+featured: false
+category:
+  - "llmops-observability"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/carla.org.ico"
+markdown: "## Overview\r\n\r\nCARLA is an open-source autonomous driving simulation platform for autonomous driving research and testing.\r\n\r\n## Features\r\n\r\n- Autonomous driving simulation\r\n- Open-source simulator\r\n- Autonomous vehicle testing\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

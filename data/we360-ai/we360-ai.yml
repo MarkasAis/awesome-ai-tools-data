@@ -1,0 +1,12 @@
+name: "We360.ai"
+description: "We360.ai analyzes how a workforce spends time, tracking productivity and labor cost and offering basic project management in one product."
+source_url: "https://we360.ai/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "team-collaboration"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/we360.ai.ico"
+markdown: "## Overview\n\nWe360.ai analyzes how a workforce spends time, tracking productivity and labor cost and offering basic project management in one product.\n\n## Links\n\n- Website: <https://we360.ai/>\n\nListed under Monitoring & Logs, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

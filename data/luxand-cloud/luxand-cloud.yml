@@ -1,0 +1,13 @@
+name: "Luxand.cloud"
+description: "A cloud API from Luxand for adding facial recognition to web and mobile apps: it finds, compares and identifies faces and can estimate age and gender from a photo."
+source_url: "https://luxand.cloud/"
+featured: false
+category:
+  - "image-recognition"
+tags:
+  - "api"
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/luxand.cloud.ico"
+markdown: "## Overview\n\nA cloud API from Luxand for adding facial recognition to web and mobile apps: it finds, compares and identifies faces and can estimate age and gender from a photo.\n\n## Links\n\n- Website: <https://luxand.cloud/>\n\nListed under Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

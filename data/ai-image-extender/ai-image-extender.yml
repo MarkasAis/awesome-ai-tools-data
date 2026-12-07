@@ -1,0 +1,12 @@
+name: "AI Image Extender"
+description: "Extends a picture beyond its original edges, filling in new content that matches the look of the image, for social posts and other creative uses."
+source_url: "https://aiimageextender.com/"
+featured: false
+category:
+  - "photo-editors"
+  - "image-enhancers"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/aiimageextender.com.ico"
+markdown: "## Overview\n\nExtends a picture beyond its original edges, filling in new content that matches the look of the image, for social posts and other creative uses.\n\n## Links\n\n- Website: <https://aiimageextender.com/>\n\nListed under AI Photo Editors, Image Upscalers & Enhancers.\n"
+updated_at: "2026-12-07 19:52"

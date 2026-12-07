@@ -1,0 +1,13 @@
+name: "VetRec"
+description: "VetRec is a scribe for veterinary practices that writes SOAP notes, patient records and other clinical paperwork automatically, with a 14-day free trial."
+source_url: "https://vetrec.io/"
+featured: false
+category:
+  - "recorders-note-takers"
+  - "health-medicine"
+tags:
+  - "free-trial"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/vetrec.io.ico"
+markdown: "## Overview\n\nVetRec is a scribe for veterinary practices that writes SOAP notes, patient records and other clinical paperwork automatically, with a 14-day free trial.\n\n## Links\n\n- Website: <https://vetrec.io/>\n\nListed under Recorders & Note Takers, Health & Medicine.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Humalike"
+description: "Humalike supplies behavioral components that make AI agents act more like people, added to your own agents through one API."
+source_url: "https://humalike.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "characters-companions"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/humalike.ai.ico"
+markdown: "## Overview\n\nHumalike supplies behavioral components that make AI agents act more like people, added to your own agents through one API.\n\n## Links\n\n- Website: <https://humalike.ai/>\n\nListed under Agent Infrastructure, Characters & Companions.\n"
+updated_at: "2026-12-07 19:52"

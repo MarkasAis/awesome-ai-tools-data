@@ -1,0 +1,13 @@
+name: "Humata AI"
+description: "Humata lets you drop in your documents and get a searchable knowledge base, where an AI agent gives instant analysis, insight and answers."
+source_url: "https://humata.ai/"
+featured: false
+category:
+  - "pdf-tools"
+  - "document-assistants"
+  - "knowledge-management"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/humata.ai.ico"
+markdown: "## Overview\n\nHumata lets you drop in your documents and get a searchable knowledge base, where an AI agent gives instant analysis, insight and answers.\n\n## Links\n\n- Website: <https://humata.ai/>\n\nListed under PDF Tools, Document Assistants, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

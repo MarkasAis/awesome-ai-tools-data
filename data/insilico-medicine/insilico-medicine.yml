@@ -1,0 +1,12 @@
+name: "Insilico Medicine"
+description: "Insilico Medicine builds an AI platform with automation for discovering drugs, with a focus on cancer and diseases linked to aging."
+source_url: "https://insilico.com/"
+featured: false
+category:
+  - "health-medicine"
+  - "research-tools"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/insilico.com.ico"
+markdown: "## Overview\n\nInsilico Medicine builds an AI platform with automation for discovering drugs, with a focus on cancer and diseases linked to aging.\n\n## Links\n\n- Website: <https://insilico.com/>\n\nListed under Health & Medicine, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

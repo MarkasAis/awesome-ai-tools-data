@@ -1,0 +1,12 @@
+name: "Clera"
+description: "Clera is a talent agent that introduces job seekers to hiring managers at startups and can send applications on their behalf, at no cost to candidates."
+source_url: "https://getclera.com/"
+featured: false
+category:
+  - "job-search"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/getclera.com.ico"
+markdown: "## Overview\n\nClera is a talent agent that introduces job seekers to hiring managers at startups and can send applications on their behalf, at no cost to candidates.\n\n## Links\n\n- Website: <https://getclera.com/>\n\nListed under Job Search.\n"
+updated_at: "2026-12-07 19:52"

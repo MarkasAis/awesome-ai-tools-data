@@ -1,0 +1,13 @@
+name: "Algor Education"
+description: "Algor Education applies AI to written, visual and spoken material to produce mind-map style diagrams, study cards and tests tailored to each learner."
+source_url: "https://algoreducation.com/"
+featured: false
+category:
+  - "learning-assistants"
+  - "mind-maps"
+  - "quizzes-flashcards"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/algoreducation.com.ico"
+markdown: "## Overview\n\nAlgor Education applies AI to written, visual and spoken material to produce mind-map style diagrams, study cards and tests tailored to each learner.\n\n## Links\n\n- Website: <https://algoreducation.com/>\n\nListed under Learning Assistants, Mind Maps, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

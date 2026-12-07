@@ -1,0 +1,12 @@
+name: "Mindgard"
+description: "Mindgard is an AI security service that attacks models, agents and applications the way an adversary would, to discover and evaluate their weak points."
+source_url: "https://mindgard.ai/"
+featured: false
+category:
+  - "ai-security"
+  - "testing-qa"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/mindgard.ai.ico"
+markdown: "## Overview\n\nMindgard is an AI security service that attacks models, agents and applications the way an adversary would, to discover and evaluate their weak points.\n\n## Links\n\n- Website: <https://mindgard.ai/>\n\nListed under AI Security, Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

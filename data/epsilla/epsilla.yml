@@ -1,0 +1,14 @@
+name: "Epsilla"
+description: "Epsilla provides agents as a service for enterprises, letting teams build, deploy and manage vertical AI agents on their own data without writing code."
+source_url: "https://epsilla.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "no-code-low-code"
+tags:
+  - "enterprise"
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/epsilla.com.ico"
+markdown: "## Overview\n\nEpsilla provides agents as a service for enterprises, letting teams build, deploy and manage vertical AI agents on their own data without writing code.\n\n## Links\n\n- Website: <https://epsilla.com/>\n\nListed under Agent Builders & Frameworks, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

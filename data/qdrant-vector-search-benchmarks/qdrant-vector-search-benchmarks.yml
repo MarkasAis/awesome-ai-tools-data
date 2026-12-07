@@ -1,0 +1,12 @@
+name: "Qdrant Vector Search Benchmarks"
+description: "Qdrant Vector Search Benchmarks are open-source comparisons of vector search engines such as Qdrant, Elasticsearch, Milvus, Redis and Weaviate, measuring requests per second, latency, precision and indexing time."
+source_url: "https://qdrant.tech/benchmarks"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/qdrant.tech.ico"
+markdown: "## Overview\r\n\r\nBenchmarks compare relative performance rather than absolute numbers, run on identical affordable Azure machines (8 vCPU, 32GB RAM server), Dockerized with 25GB memory limit. Inspired by ann-benchmarks, tests multiple datasets with varying dimensions and distance metrics.\r\n\r\n## Tested Scenarios\r\n\r\n- **Upload & Search (Single Node)**: Indexing time, RPS, latency, p95 latency at different precision thresholds.\r\n- **Filtered Search**: RPS and accuracy with payload filters (keywords, geo-spatial), highlighting issues like post/pre-filtering and HNSW disconnection.\r\n\r\n## Datasets\r\n\r\n| Dataset | # Vectors | Dimensions | Distance |\r\n|---------|-----------|------------|----------|\r\n| dbpedia-openai-1M-angular | 1M | 1536 | cosine |\r\n| deep-image-96-angular | 10M | 96 | cosine |\r\n| gist-960-euclidean | 1M | 960 | euclidean |\r\n| glove-100-angular | 1.2M | 100 | cosine |\r\n\r\n## Key Findings (Jan/June 2024)\r\n\r\n- Qdrant: Highest RPS, lowest latencies across scenarios; 4x RPS gains on some datasets.\r\n- Elasticsearch: Improved speed but 10x slower indexing for 96-dim 10M+ vectors.\r\n- Milvus: Fastest indexing, good precision, but lags in high-dim RPS/latency.\r\n- Redis: Good RPS/low precision, latency scales poorly with threads.\r\n- Weaviate: Least improvement.\r\n\r\n## Filtered Search Insights\r\n\r\nQdrant avoids speed/accuracy pitfalls via advanced query planning. Others show downturns or collapses.\r\n\r\n## Reproduction\r\n\r\nFully open-sourced; see GitHub repository for setup.\n"
+updated_at: "2026-12-07 19:52"

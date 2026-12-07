@@ -1,0 +1,12 @@
+name: "DALL·E 2"
+description: "DALL·E 2 was OpenAI's image system from 2022 that produces lifelike pictures and artwork from descriptions written in everyday language."
+source_url: "https://openai.com/dall-e-2"
+featured: false
+category:
+  - "text-to-image"
+  - "image-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/openai.com.ico"
+markdown: "## Overview\n\nDALL·E 2 was OpenAI's image system from 2022 that produces lifelike pictures and artwork from descriptions written in everyday language.\n\n## Links\n\n- Website: <https://openai.com/dall-e-2>\n\nListed under Text to Image, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

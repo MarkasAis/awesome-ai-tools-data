@@ -1,0 +1,13 @@
+name: "Privy"
+description: "Embedded wallet and authentication platform for web3 applications. Enables agent wallets with email login and embedded key management."
+source_url: "https://privy.io/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/privy.io.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://privy.io/>\n"
+updated_at: "2026-12-07 19:52"

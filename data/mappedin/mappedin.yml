@@ -1,0 +1,13 @@
+name: "Mappedin"
+description: "Indoor mapping software for large venues, tying building systems and sensors to one live map used for navigation, signs, daily operations and security."
+source_url: "https://mappedin.com/"
+featured: false
+category:
+  - "3d-generators"
+  - "developer-tools"
+tags:
+  - "enterprise"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/mappedin.com.ico"
+markdown: "## Overview\n\nIndoor mapping software for large venues, tying building systems and sensors to one live map used for navigation, signs, daily operations and security.\n\n## Links\n\n- Website: <https://mappedin.com/>\n\nListed under 3D Model Generators, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

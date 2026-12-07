@@ -1,0 +1,15 @@
+name: "Lufe AI"
+description: "A browser extension for AI translation that shows bilingual web pages, translates selected words, images and PDFs, and is free to use."
+source_url: "https://lufe.ai/"
+featured: false
+category:
+  - "translation"
+  - "image-translators"
+  - "browser-assistants"
+tags:
+  - "browser-extension"
+  - "free-plan"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/lufe.ai.ico"
+markdown: "## Overview\n\nA browser extension for AI translation that shows bilingual web pages, translates selected words, images and PDFs, and is free to use.\n\n## Links\n\n- Website: <https://lufe.ai/>\n\nListed under Translation, Image Translators, Browser Assistants & Extensions.\n"
+updated_at: "2026-12-07 19:52"

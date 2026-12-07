@@ -1,0 +1,13 @@
+name: "iWeaver AI"
+description: "AI agents built on your own saved knowledge, handling capture, summarization and reuse of content and automating routine workflows."
+source_url: "https://iweaver.ai/"
+featured: false
+category:
+  - "knowledge-management"
+  - "summarizers"
+  - "workflow-automation"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/iweaver.ai.ico"
+markdown: "## Overview\n\nAI agents built on your own saved knowledge, handling capture, summarization and reuse of content and automating routine workflows.\n\n## Links\n\n- Website: <https://iweaver.ai/>\n\nListed under Knowledge Bases, Summarizers, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

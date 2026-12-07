@@ -1,0 +1,12 @@
+name: "SimilarTube"
+description: "SimilarTube finds YouTube channels similar to one you give it, compares channel stats and surfaces public business emails to use for influencer outreach."
+source_url: "https://similartube.co/"
+featured: false
+category:
+  - "youtube-tools"
+  - "lead-generation"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/similartube.co.ico"
+markdown: "## Overview\n\nSimilarTube finds YouTube channels similar to one you give it, compares channel stats and surfaces public business emails to use for influencer outreach.\n\n## Links\n\n- Website: <https://similartube.co/>\n\nListed under YouTube Tools, Lead Generation.\n"
+updated_at: "2026-12-07 19:52"

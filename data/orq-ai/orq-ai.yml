@@ -1,0 +1,15 @@
+name: "Orq.ai"
+description: "Orq.ai is a European-built hub for running AI in large companies. Its gateway governs each model and MCP call, and a software factory helps teams clear their backlog."
+source_url: "https://orq.ai/"
+featured: false
+category:
+  - "llm-gateways"
+  - "ai-governance"
+  - "llmops-observability"
+tags:
+  - "enterprise"
+  - "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/orq.ai.ico"
+markdown: "## Overview\n\nOrq.ai is a European-built hub for running AI in large companies. Its gateway governs each model and MCP call, and a software factory helps teams clear their backlog.\n\n## Links\n\n- Website: <https://orq.ai/>\n\nListed under LLM Gateways & Routers, AI Governance & Safety, LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

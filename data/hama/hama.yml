@@ -1,0 +1,12 @@
+name: "Hama"
+description: "Hama is an AI image eraser: brush over unwanted people, objects or text in a photo and it removes them within seconds, free of charge."
+source_url: "https://hama.app/"
+featured: false
+category:
+  - "photo-editors"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/hama.app.ico"
+markdown: "## Overview\n\nHama is an AI image eraser: brush over unwanted people, objects or text in a photo and it removes them within seconds, free of charge.\n\n## Links\n\n- Website: <https://hama.app/>\n\nListed under AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "NeverApply"
+description: "NeverApply is an AI agent for job hunting that finds matching roles, tailors your resume and submits applications you have approved, with an MCP server and a pipeline view of your progress."
+source_url: "https://neverapply.co/"
+featured: false
+category:
+  - "job-search"
+  - "autonomous-agents"
+tags:
+  - "api"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/neverapply.co.ico"
+markdown: "## Overview\n\nNeverApply is an AI agent for job hunting that finds matching roles, tailors your resume and submits applications you have approved, with an MCP server and a pipeline view of your progress.\n\n## Links\n\n- Website: <https://neverapply.co/>\n\nListed under Job Search, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

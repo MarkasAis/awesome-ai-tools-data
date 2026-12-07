@@ -1,0 +1,13 @@
+name: "Kalakar"
+description: "Kalakar automatically captions video in Hindi, Urdu, Bengali and further regional tongues, made by South Asian creators and needing no editing skills."
+source_url: "https://kalakar.io/"
+featured: false
+category:
+  - "captions-subtitles"
+  - "video-translation-dubbing"
+tags:
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/kalakar.io.ico"
+markdown: "## Overview\n\nKalakar automatically captions video in Hindi, Urdu, Bengali and further regional tongues, made by South Asian creators and needing no editing skills.\n\n## Links\n\n- Website: <https://kalakar.io/>\n\nListed under Captions & Subtitles, Video Translation & Dubbing.\n"
+updated_at: "2026-12-07 19:52"

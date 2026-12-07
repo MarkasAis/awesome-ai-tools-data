@@ -1,0 +1,13 @@
+name: "WEVO"
+description: "WEVO gives product and marketing teams quick customer insight through AI simulations, which they then confirm by testing with real users."
+source_url: "https://wevo.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "marketing-analytics"
+  - "ui-ux-design"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/wevo.ai.ico"
+markdown: "## Overview\n\nWEVO gives product and marketing teams quick customer insight through AI simulations, which they then confirm by testing with real users.\n\n## Links\n\n- Website: <https://wevo.ai/>\n\nListed under Research Tools, Marketing Analytics, UI & UX Design.\n"
+updated_at: "2026-12-07 19:52"

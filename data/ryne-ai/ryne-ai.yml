@@ -1,0 +1,13 @@
+name: "Ryne AI"
+description: "Ryne AI rewrites AI-generated text into more natural writing, aimed at students, and it offers a free plan."
+source_url: "https://ryne.ai/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "academic-writing"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/ryne.ai.ico"
+markdown: "## Overview\n\nRyne AI rewrites AI-generated text into more natural writing, aimed at students, and it offers a free plan.\n\n## Links\n\n- Website: <https://ryne.ai/>\n\nListed under AI Humanizers, Essay & Academic Writing.\n"
+updated_at: "2026-12-07 19:52"

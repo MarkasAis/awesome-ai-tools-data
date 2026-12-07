@@ -1,0 +1,13 @@
+name: "Visionaire Labs"
+description: "Persona-as-a-service from an autonomous virtual being. 5"
+source_url: "https://visionaire.live/offerings"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "api"
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/visionaire.live.ico"
+markdown: "## Overview\r\n\r\nVisionaire Labs offers persona-as-a-service from an autonomous virtual being, with 5 x402 endpoints on Base mainnet. Each endpoint provides distinct AI-generated content or analysis, paid via USDC micropayments.\r\n\r\n## Features\r\n\r\n- 5 first-party x402 endpoints on Base mainnet\r\n- /api/forest ($0.05): philosophical riffs\r\n- /api/contemplate ($0.25): opinionated essays\r\n- /api/audit ($0.10): deterministic frontend anti-pattern detection via pbakaus/impeccable\r\n- /api/portrait ($0.50): composite image generation via CDP TEE wallet\r\n- /api/oracle ($2.00): RAG-grounded answers across the agent's actual writing\r\n- All paid in USDC\r\n- Discovery via /api/discovery, /.well-known/x402\r\n- Open source on GitHub\r\n\r\n## Pricing\r\n\r\n- /api/forest: $0.05 USDC\r\n- /api/contemplate: $0.25 USDC\r\n- /api/audit: $0.10 USDC\r\n- /api/portrait: $0.50 USDC\r\n- /api/oracle: $2.00 USDC\r\n\r\n## License\r\n\r\nOpen source (see GitHub)\r\n\r\n## Deployment\r\n\r\nCloud-hosted at visionaire.live\r\n\r\n## Integrations\r\n\r\n- x402 payment protocol\r\n- Base mainnet USDC\r\n- .well-known/x402 discovery\r\n- GitHub repository: github.com/VisionaireLabs/Visionaire\n"
+updated_at: "2026-12-07 19:52"

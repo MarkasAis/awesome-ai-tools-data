@@ -1,0 +1,13 @@
+name: "扣子空间 (Coze Space)"
+description: "ByteDance's Coze is an agent-based office assistant handling writing, slides, spreadsheets, design, podcasts and images, with humans and agents working together."
+source_url: "https://space.coze.cn/"
+featured: false
+category:
+  - "autonomous-agents"
+  - "productivity-tools"
+  - "workflow-automation"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/space.coze.cn.ico"
+markdown: "## Overview\n\nByteDance's Coze is an agent-based office assistant handling writing, slides, spreadsheets, design, podcasts and images, with humans and agents working together.\n\n## Links\n\n- Website: <https://space.coze.cn/>\n\nListed under Autonomous Agents, Productivity Tools, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

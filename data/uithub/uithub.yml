@@ -1,0 +1,12 @@
+name: "uithub"
+description: "uithub swaps one letter in a GitHub address to give you a repository's contents as text you can paste into an LLM as context for coding questions."
+source_url: "https://uithub.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/uithub.com.ico"
+markdown: "## Overview\n\nuithub swaps one letter in a GitHub address to give you a repository's contents as text you can paste into an LLM as context for coding questions.\n\n## Links\n\n- Website: <https://uithub.com/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

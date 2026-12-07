@@ -1,0 +1,14 @@
+name: "MemFree"
+description: "MemFree searches the web along with your bookmarks, notes and documents and answers questions from all of them, using a mix of search methods; it is MIT-licensed, can generate pages and deploys in one click."
+source_url: "https://github.com/memfreeme/memfree"
+featured: false
+category:
+  - "ai-search-engines"
+  - "knowledge-management"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMemFree searches the web along with your bookmarks, notes and documents and answers questions from all of them, using a mix of search methods; it is MIT-licensed, can generate pages and deploys in one click.\n\n## Links\n\n- Repository: <https://github.com/memfreeme/memfree>\n\nLicense: MIT.\n\nListed under AI Search Engines, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "ECC"
+description: "ECC tunes the harness around AI coding agents, supplying skills, learned instincts, memory and security checks plus a research-first workflow, for Cursor, Opencode, Codex, Claude Code and similar tools."
+source_url: "https://github.com/affaan-m/ECC"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nECC tunes the harness around AI coding agents, supplying skills, learned instincts, memory and security checks plus a research-first workflow, for Cursor, Opencode, Codex, Claude Code and similar tools.\n\n## Links\n\n- Repository: <https://github.com/affaan-m/ECC>\n\nLicense: MIT.\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

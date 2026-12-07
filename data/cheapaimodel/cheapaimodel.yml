@@ -1,0 +1,11 @@
+name: "cheapaimodel"
+description: "Hosted OpenAI-compatible API with one key for every model in its catalog, billed per token from a prepaid US-dollar balance, with per-key expiry dates, spending budgets, model allowlists, and IP allowlists. Proprietary commercial product."
+source_url: "https://cheapaimodel.ai/docs"
+featured: false
+category:
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cheapaimodel.ai.ico"
+markdown: "## Overview\r\n\r\ncheapaimodel is a hosted OpenAI-compatible API with one key for every model in its catalog. It is billed per token from a prepaid US-dollar balance, with per-key expiry dates, spending budgets, model allowlists, and IP allowlists.\r\n\r\n## Features\r\n\r\n- OpenAI-compatible API\r\n- One key for every model in catalog\r\n- Billed per token from prepaid US-dollar balance\r\n- Per-key expiry dates\r\n- Spending budgets\r\n- Model allowlists\r\n- IP allowlists\r\n\r\n## Pricing Model\r\n\r\nPer-token billing from prepaid US-dollar balance.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://cheapaimodel.ai/docs\n"
+updated_at: "2026-12-07 19:52"

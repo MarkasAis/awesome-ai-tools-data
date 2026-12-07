@@ -1,0 +1,13 @@
+name: "Kite"
+description: "A design canvas that you and your AI agents share, where agents such as Claude or Cursor draw editable layers through a hosted MCP server."
+source_url: "https://kite.new/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "design-assistants"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/kite.new.ico"
+markdown: "## Overview\n\nA design canvas that you and your AI agents share, where agents such as Claude or Cursor draw editable layers through a hosted MCP server.\n\n## Links\n\n- Website: <https://kite.new/>\n\nListed under UI & UX Design, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

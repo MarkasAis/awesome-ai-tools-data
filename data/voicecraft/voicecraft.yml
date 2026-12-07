@@ -1,0 +1,13 @@
+name: "VoiceCraft"
+description: "VoiceCraft is a token-infilling neural codec model for zero-shot speech editing and TTS synthesis. It enables precise in-audio speech editing and zero-shot voice cloning, implemented in Python/PyTorch."
+source_url: "https://github.com/jasonppy/VoiceCraft"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nVoiceCraft is a state-of-the-art token-infilling neural codec model capable of both zero-shot voice cloning and precise in-audio speech editing.\r\n\r\n## License\r\n\r\nOpen source\r\n\r\n## Deployment\r\n\r\nSelf-hosted, local\r\n\r\n## Repository\r\n\r\nhttps://github.com/jasonppy/VoiceCraft\n"
+updated_at: "2026-12-07 19:52"

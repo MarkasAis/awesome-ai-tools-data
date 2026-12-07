@@ -1,0 +1,14 @@
+name: "Handy"
+description: "Handy turns your voice into text in any text field, working offline across Windows, macOS and Linux, as an open-source dictation app."
+source_url: "https://handy.computer/"
+featured: false
+category:
+  - "speech-to-text"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "local"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/handy.computer.ico"
+markdown: "## Overview\n\nHandy turns your voice into text in any text field, working offline across Windows, macOS and Linux, as an open-source dictation app.\n\n## Links\n\n- Website: <https://handy.computer/>\n\nListed under Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

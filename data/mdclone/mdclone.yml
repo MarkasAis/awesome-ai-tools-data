@@ -1,0 +1,13 @@
+name: "MDClone"
+description: "MDClone is a healthcare data platform that gives people across a health system the data they need, in a format they can use and with privacy controls."
+source_url: "https://www.mdclone.com/"
+featured: false
+category:
+  - "health-medicine"
+  - "data-analysis"
+tags:
+  - "enterprise"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/mdclone.com.ico"
+markdown: "## Overview\n\nMDClone is a healthcare data platform that gives people across a health system the data they need, in a format they can use and with privacy controls.\n\n## Links\n\n- Website: <https://www.mdclone.com/>\n\nListed under Health & Medicine, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

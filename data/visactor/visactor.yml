@@ -1,0 +1,12 @@
+name: "VisActor"
+description: "VisActor is a data visualization toolkit that grew out of ByteDance projects, with rendering and charting modules aimed at narrative and intelligent visualization."
+source_url: "https://visactor.io/"
+featured: false
+category:
+  - "charts-infographics"
+  - "data-analysis"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/visactor.io.ico"
+markdown: "## Overview\n\nVisActor is a data visualization toolkit that grew out of ByteDance projects, with rendering and charting modules aimed at narrative and intelligent visualization.\n\n## Links\n\n- Website: <https://visactor.io/>\n\nListed under Charts & Infographics, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

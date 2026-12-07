@@ -1,0 +1,13 @@
+name: "ReadMe"
+description: "Documentation platform that helps companies build AI-ready developer hubs and llms.txt files. Supports technical GEO by structuring content for LLM ingestion. Freemium with paid plans."
+source_url: "https://readme.com/"
+featured: false
+category:
+  - "ai-search-visibility"
+tags:
+  - "free-plan"
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/readme.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://readme.com/>\n"
+updated_at: "2026-12-07 19:52"

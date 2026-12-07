@@ -1,0 +1,14 @@
+name: "Fathom"
+description: "Fathom is a free AI meeting notetaker that records, transcribes, and summarizes Zoom, Google Meet, and Teams calls. It is aimed at individuals and teams wanting searchable call highlights without manual note-taking. A paid team edition adds advanced controls."
+source_url: "https://www.fathom.ai/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "recorders-note-takers"
+  - "transcription"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/fathom.ai.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://fathom.video/>\n"
+updated_at: "2026-12-07 19:52"

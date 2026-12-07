@@ -1,0 +1,13 @@
+name: "MegaParse"
+description: "MegaParse is a file parser for PDF, Word and PowerPoint documents that outputs text in a layout suited to ingestion by language models."
+source_url: "https://github.com/The-Vibe-Company/megaparse"
+featured: false
+category:
+  - "document-extraction"
+  - "pdf-tools"
+tags:
+  - "open-source"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMegaParse is a file parser for PDF, Word and PowerPoint documents that outputs text in a layout suited to ingestion by language models.\n\n## Links\n\n- Repository: <https://github.com/The-Vibe-Company/megaparse>\n\nLicense: Apache-2.0.\n\nListed under Document Extraction, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Tadata"
+description: "Tadata is an AI teammate that lives in Slack and takes over account research, meeting prep, CRM updates and other repetitive go-to-market chores."
+source_url: "https://tadata.com/"
+featured: false
+category:
+  - "sales-assistants"
+  - "crm"
+  - "meeting-assistants"
+tags:
+  - "plugin"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/tadata.com.ico"
+markdown: "## Overview\n\nTadata is an AI teammate that lives in Slack and takes over account research, meeting prep, CRM updates and other repetitive go-to-market chores.\n\n## Links\n\n- Website: <https://tadata.com/>\n\nListed under Sales Assistants, CRM, Meeting Assistants.\n"
+updated_at: "2026-12-07 19:52"

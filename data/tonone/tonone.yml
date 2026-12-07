@@ -1,0 +1,14 @@
+name: "tonone"
+description: "tonone is a Claude Code plugin packing 140 specialist agents across engineering, design, security, legal and operations, plus a lead agent that decides scope and delegates the work."
+source_url: "https://github.com/tonone-ai/tonone"
+featured: false
+category:
+  - "code-assistants"
+  - "agent-builders"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ntonone is a Claude Code plugin packing 140 specialist agents across engineering, design, security, legal and operations, plus a lead agent that decides scope and delegates the work.\n\n## Links\n\n- Repository: <https://github.com/tonone-ai/tonone>\n\nLicense: MIT.\n\nListed under Code Assistants, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

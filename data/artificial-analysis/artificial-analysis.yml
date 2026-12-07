@@ -1,0 +1,12 @@
+name: "Artificial Analysis"
+description: "Independent AI model benchmarking site that publishes text-to-speech leaderboards comparing latency, cost, and quality across commercial providers. Free to access."
+source_url: "https://artificialanalysis.ai/"
+featured: false
+category:
+  - "text-to-speech"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/artificialanalysis.ai.ico"
+markdown: "## Pricing\r\n\r\nFree.\r\n\r\n## Links\r\n\r\n- Website: <https://artificialanalysis.ai/>\n"
+updated_at: "2026-12-07 19:52"

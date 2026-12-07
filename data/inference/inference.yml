@@ -1,0 +1,13 @@
+name: "Inference"
+description: "Inference is a platform offering OpenAI-compatible serverless inference APIs for open-source LLMs, plus batch processing for large async workloads and document extraction for RAG applications."
+source_url: "https://inference.net/"
+featured: false
+category:
+  - "llms"
+  - "developer-tools"
+  - "devops-cloud"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/inference.net.ico"
+markdown: "## Overview\r\n\r\nInference delivers OpenAI-compatible serverless inference APIs for top open-source LLM models, offering developers the highest performance at the lowest cost in the market.\r\n\r\n## Features\r\n\r\n- **OpenAI-Compatible APIs**: Drop-in replacement for OpenAI APIs, supporting top open-source LLM models\r\n- **Serverless Inference**: No infrastructure management required; pay for what you use\r\n- **Batch Processing**: Specialized batch processing for large-scale async AI workloads\r\n- **Document Extraction**: Built-in document extraction capabilities designed explicitly for RAG applications\r\n- **Cost-Efficient**: State-of-the-art language models that balance cost-efficiency with high performance\r\n- **Free Tier**: Start building with $10 in free API credits\r\n\r\n## Pricing\r\n\r\nPay-as-you-go with serverless pricing model. New users receive $10 in free API credits to get started.\n"
+updated_at: "2026-12-07 19:52"

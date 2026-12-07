@@ -1,0 +1,13 @@
+name: "LLMrefs"
+description: "LLMrefs is an AI search visibility tracker. It generates prompts for imported keywords, runs them across answer engines and reports brand rankings, share of voice and citation counts, with CSV and API export."
+source_url: "https://llmrefs.com/"
+featured: false
+category:
+  - "ai-search-visibility"
+  - "seo-tools"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/llmrefs.com.ico"
+markdown: "## Overview\r\n\r\nLLMrefs is an AI search visibility tracker for keyword-level monitoring. You import the keywords you want to own, and the platform automatically generates fan-out prompts based on real AI conversations, then runs those across major answer engines.\r\n\r\n## Key Features\r\n\r\n- Keyword-level AI visibility tracking\r\n- Automatically generates fan-out prompts based on real AI conversations\r\n- Runs prompts across major answer engines\r\n- Calculates brand rankings, share of voice, average position, and citation counts per keyword\r\n- Inspect source URLs cited in responses\r\n- Filter performance by engine or country\r\n- Export data in CSV or via API\r\n- Weekly-renewed reporting\r\n- Monthly prompt volume estimates\r\n- Geo-targeting across 50+ countries and 20+ languages\r\n- Unlimited projects\r\n- Agency-oriented workspace features\r\n\r\n## Limitations\r\n\r\n- Visibility and citation analytics platform, not an attribution product\r\n- Does not connect visibility to on-site conversion or revenue outcomes\r\n\r\n## Best For\r\n\r\nTeams that want keyword-based AI visibility tracking with citation and competitor data across multiple answer engines.\r\n\r\n## Pricing Model\r\n\r\nPaid.\r\n\r\n## Deployment\r\n\r\nCloud\r\n\r\n## Integrations\r\n\r\nAPI available for data export.\n"
+updated_at: "2026-12-07 19:52"

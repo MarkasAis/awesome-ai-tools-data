@@ -1,0 +1,12 @@
+name: "Trickle"
+description: "Trickle is an agent-driven canvas for vibe coding that ships apps and websites, with image and video generation, built-in models and a database included."
+source_url: "https://trickle.so/"
+featured: false
+category:
+  - "app-builders"
+  - "website-builders"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/trickle.so.ico"
+markdown: "## Overview\n\nTrickle is an agent-driven canvas for vibe coding that ships apps and websites, with image and video generation, built-in models and a database included.\n\n## Links\n\n- Website: <https://trickle.so/>\n\nListed under AI App Builders, AI Website Builders.\n"
+updated_at: "2026-12-07 19:52"

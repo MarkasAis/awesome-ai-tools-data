@@ -1,0 +1,12 @@
+name: "Qase"
+description: "Qase is a test management platform that shows CI outcomes, automated checks and manual test runs together, and helps convert manual cases into automated scripts."
+source_url: "https://qase.io/"
+featured: false
+category:
+  - "testing-qa"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/qase.io.ico"
+markdown: "## Overview\n\nQase is a test management platform that shows CI outcomes, automated checks and manual test runs together, and helps convert manual cases into automated scripts.\n\n## Links\n\n- Website: <https://qase.io/>\n\nListed under Testing & QA, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

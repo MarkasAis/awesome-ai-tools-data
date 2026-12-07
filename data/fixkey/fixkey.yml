@@ -1,0 +1,15 @@
+name: "Fixkey"
+description: "Fixkey is a Mac-native writing helper that learns your style, converts speech to text, refines drafts and translates in every application."
+source_url: "https://fixkey.ai/"
+featured: false
+category:
+  - "writing-assistants"
+  - "speech-to-text"
+  - "translation"
+tags:
+  - "desktop-app"
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/fixkey.ai.ico"
+markdown: "## Overview\n\nFixkey is a Mac-native writing helper that learns your style, converts speech to text, refines drafts and translates in every application.\n\n## Links\n\n- Website: <https://fixkey.ai/>\n\nListed under Writing Assistants, Speech to Text, Translation.\n"
+updated_at: "2026-12-07 19:52"

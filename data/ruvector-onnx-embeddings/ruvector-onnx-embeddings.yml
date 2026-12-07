@@ -1,0 +1,12 @@
+name: "ruvector-onnx-embeddings"
+description: "ruvector-onnx-embeddings generates embeddings in pure Rust with ONNX Runtime, no Python needed. It supports pretrained models like all-MiniLM-L6-v2, BGE, E5 and GTE, with GPU acceleration, for use with RuVector indices."
+source_url: "https://crates.io/crates/ruvector-onnx-embeddings"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nNative embedding generation using ONNX Runtime in pure Rust. Supports multiple pretrained models and hardware acceleration.\r\n\r\n## Features\r\n\r\n- Pretrained models: all-MiniLM-L6-v2 (384 dim), BgeSmallEnV15 (384 dim), AllMpnetBaseV2 (768 dim)\r\n- Pooling strategies\r\n- GPU support: CUDA, TensorRT, CoreML, WebGPU\r\n- Semantic similarity computation\r\n- RuVector index integration for RAG\r\n\r\n## Usage\r\n\r\n```rust\r\nuse ruvector_onnx_embeddings::{Embedder, PretrainedModel};\r\n\r\n#[tokio::main]\r\nasync fn main() -> anyhow::Result<()> {\r\n    let mut embedder = Embedder::default_model().await?;\r\n    let embedding = embedder.embed_one(\"Hello, world!\")?; \r\n    let sim = embedder.similarity(\r\n        \"I love programming in Rust\",\r\n        \"Rust is my favorite language\"\r\n    )?;\r\n    println!(\"Similarity: {:.4}\", sim);\r\n    Ok(()) \r\n}\r\n```\r\n\r\n## Pricing\r\n\r\nOpen-source, free.\n"
+updated_at: "2026-12-07 19:52"

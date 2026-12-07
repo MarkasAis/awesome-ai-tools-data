@@ -1,0 +1,14 @@
+name: "FaceMagic"
+description: "FaceMagic is an app for swapping faces across videos, pictures and GIFs, built on deepfake techniques."
+source_url: "https://www.facemagic.ai/"
+featured: false
+category:
+  - "video-editors"
+  - "fun-tools"
+  - "photo-editors"
+tags:
+  - "mobile-app"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/facemagic.ai.ico"
+markdown: "## Overview\n\nFaceMagic is an app for swapping faces across videos, pictures and GIFs, built on deepfake techniques.\n\n## Links\n\n- Website: <https://www.facemagic.ai/>\n\nListed under AI Video Editors, Fun Tools, AI Photo Editors.\n"
+updated_at: "2026-12-07 19:52"

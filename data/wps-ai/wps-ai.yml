@@ -1,0 +1,13 @@
+name: "WPS AI"
+description: "WPS AI is the language-model assistant inside Kingsoft's WPS Office, drafting documents, reading long files, building slides, analyzing tables, rewriting and translating."
+source_url: "https://ai.wps.cn/"
+featured: false
+category:
+  - "document-assistants"
+  - "presentations"
+  - "spreadsheets"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/ai.wps.cn.ico"
+markdown: "## Overview\n\nWPS AI is the language-model assistant inside Kingsoft's WPS Office, drafting documents, reading long files, building slides, analyzing tables, rewriting and translating.\n\n## Links\n\n- Website: <https://ai.wps.cn/>\n\nListed under Document Assistants, Presentation Makers, Spreadsheets.\n"
+updated_at: "2026-12-07 19:52"

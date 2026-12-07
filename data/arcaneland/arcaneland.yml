@@ -1,0 +1,12 @@
+name: "ArcaneLand"
+description: "ArcaneLand is a text adventure where AI acts as dungeon master, with a full interface for items, quests and XP and support for playing with others."
+source_url: "https://arcane.land/"
+featured: false
+category:
+  - "games-game-dev"
+  - "characters-companions"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/arcane.land.ico"
+markdown: "## Overview\n\nArcaneLand is a text adventure where AI acts as dungeon master, with a full interface for items, quests and XP and support for playing with others.\n\n## Links\n\n- Website: <https://arcane.land/>\n\nListed under Games & Game Development, Characters & Companions.\n"
+updated_at: "2026-12-07 19:52"

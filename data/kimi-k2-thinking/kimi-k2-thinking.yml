@@ -1,0 +1,11 @@
+name: "Kimi K2 Thinking"
+description: "Trillion-parameter Mixture-of-Experts model from Moonshot AI designed specifically for deep reasoning and tool use, with ~1T total parameters activating only 32B per token across 384 experts, supporting 256K native context (extensible to 1M) and natively trained in INT4 precision."
+source_url: "https://github.com/MoonshotAI/Kimi-K2"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nKimi K2 Thinking is a trillion-parameter Mixture-of-Experts model designed specifically for deep reasoning and tool use. The model is fully agentic and always thinks first, every output includes internal reasoning content by default.\r\n\r\n## Architecture\r\n\r\n- **Type**: Large-scale MoE\r\n- **Total Parameters**: ~1T\r\n- **Active Parameters**: ~32B per token\r\n- **Experts**: 384\r\n- **Context Length**: 256K native, up to ~1M with Yarn scaling\r\n- **Training**: INT4 precision (natively), delivering up to 2x faster inference\r\n\r\n## Thinking Mode\r\n\r\nKimi K2-Thinking only supports thinking mode, where the system prompt automatically inserts a <think> tag. Every output includes internal reasoning content by default.\r\n\r\n## Benchmarks\r\n\r\n| Benchmark | Score |\r\n|-----------|------|\r\n| Humanity's Last Exam | 44.9% |\r\n| BrowseComp | 60.2% |\r\n| Seal-0 (real-world information collection) | 56.3% |\r\n| SWE-Multilingual | 61.1% |\r\n| SWE-bench Verified | 71.3% |\r\n| LiveCodeBench V6 | 83.1% |\r\n\r\nOutperforms GPT-5 and Claude Sonnet 4.5 across reasoning, agentic, and coding evaluations.\r\n\r\n## Strengths\r\n\r\n- Excellent long-horizon reasoning\r\n- Very large context window (256K native, 1M with Yarn)\r\n- Strong tool-use and planning capability\r\n- Efficient inference relative to total size (INT4 precision)\r\n\r\n## Weaknesses\r\n\r\n- Truly enormous scale (~1T) means daunting training/inference overhead\r\n- Still early release, so real-world adoption and tooling is nascent\r\n\r\n## Primary Use Cases\r\n\r\n- Deep reasoning and complex problem-solving\r\n- Planning and strategic analysis\r\n- Long-context agents\r\n- Tool-interactive workflows\r\n\r\n## Licensing\r\n\r\nOpen-weight with commercial use permitted.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "GitLaw"
+description: "GitLaw is an AI agent for contracts that drafts, reviews, redlines and signs agreements in one place. Practicing lawyers helped shape it, and starting is free."
+source_url: "https://git.law/"
+featured: false
+category:
+  - "legal"
+  - "document-assistants"
+tags:
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/git.law.ico"
+markdown: "## Overview\n\nGitLaw is an AI agent for contracts that drafts, reviews, redlines and signs agreements in one place. Practicing lawyers helped shape it, and starting is free.\n\n## Links\n\n- Website: <https://git.law/>\n\nListed under Legal & Contracts, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

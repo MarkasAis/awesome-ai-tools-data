@@ -1,0 +1,14 @@
+name: "Swit"
+description: "Swit is a workspace for companies that combines team chat, task tracking and an AI assistant, so conversations and work items live in one place."
+source_url: "https://swit.io/"
+featured: false
+category:
+  - "team-collaboration"
+  - "project-management"
+  - "productivity-tools"
+tags:
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/swit.io.ico"
+markdown: "## Overview\n\nSwit is a workspace for companies that combines team chat, task tracking and an AI assistant, so conversations and work items live in one place.\n\n## Links\n\n- Website: <https://swit.io/>\n\nListed under Team Collaboration, Project Management, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

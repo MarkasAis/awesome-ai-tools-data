@@ -1,0 +1,14 @@
+name: "ShareID"
+description: "ShareID is a digital identity platform for eIDAS 2 compliance, combining ID document checks, passive and active liveness detection and privacy-respecting strong authentication."
+source_url: "https://shareid.ai/"
+featured: false
+category:
+  - "ai-security"
+  - "ocr"
+tags:
+  - "enterprise"
+  - "privacy-focused"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/shareid.ai.ico"
+markdown: "## Overview\n\nShareID is a digital identity platform for eIDAS 2 compliance, combining ID document checks, passive and active liveness detection and privacy-respecting strong authentication.\n\n## Links\n\n- Website: <https://shareid.ai/>\n\nListed under AI Security, OCR.\n"
+updated_at: "2026-12-07 19:52"

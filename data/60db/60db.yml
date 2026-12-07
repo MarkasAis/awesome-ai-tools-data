@@ -1,0 +1,14 @@
+name: "60db"
+description: "60db is a voice platform offering text to speech, speech recognition, voice cloning and voice agents, with 500+ voices and dozens of supported languages."
+source_url: "https://60db.ai/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-cloning"
+  - "speech-to-text"
+tags:
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/60db.ai.ico"
+markdown: "## Overview\n\n60db is a voice platform offering text to speech, speech recognition, voice cloning and voice agents, with 500+ voices and dozens of supported languages.\n\n## Links\n\n- Website: <https://60db.ai/>\n\nListed under Text to Speech, Voice Cloning, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "Prime Radiant"
+description: "Coherence Gate engine using sheaf Laplacian for mathematical consistency checks in AI responses. Implements compute ladder routing (Reflex to Human), LLM hallucination blocking, GPU/SIMD acceleration, and cryptographic audit trails."
+source_url: "https://crates.io/crates/prime-radiant"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nProves AI coherence mathematically.\r\n\r\n## Features\r\n\r\n- Sheaf Laplacian: E(S) = Σ wₑ · ‖ρᵤ(xᵤ) - ρᵥ(xᵥ)‖²\r\n- Compute Ladder: <1ms Reflex to async Human\r\n- GPU/SIMD: wgpu + AVX-512\r\n- Governance: Blake3 witnesses\r\n\r\n## Installation\r\n\r\n```sh\r\ncargo add prime-radiant --features gpu,simd\r\n```\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

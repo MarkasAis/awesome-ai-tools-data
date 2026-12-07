@@ -1,0 +1,12 @@
+name: "Ipsotek VISuite AI"
+description: "Ipsotek VISuite AI analyzes camera video in real time to detect events and support after-the-fact investigations for security and operations teams in many sectors."
+source_url: "https://ipsotek.com/"
+featured: false
+category:
+  - "image-recognition"
+tags:
+  - "enterprise"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/ipsotek.com.ico"
+markdown: "## Overview\n\nIpsotek VISuite AI analyzes camera video in real time to detect events and support after-the-fact investigations for security and operations teams in many sectors.\n\n## Links\n\n- Website: <https://ipsotek.com/>\n\nListed under Image Recognition & Vision.\n"
+updated_at: "2026-12-07 19:52"

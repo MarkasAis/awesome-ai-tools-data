@@ -1,0 +1,15 @@
+name: "Konch.ai"
+description: "Konch.ai transcribes recordings and videos into timestamped text across 55-plus languages, translates the result, exports subtitle files and complies with GDPR."
+source_url: "https://konch.ai/"
+featured: false
+category:
+  - "transcription"
+  - "speech-to-text"
+  - "captions-subtitles"
+tags:
+  - "multilingual"
+  - "free-trial"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/konch.ai.ico"
+markdown: "## Overview\n\nKonch.ai transcribes recordings and videos into timestamped text across 55-plus languages, translates the result, exports subtitle files and complies with GDPR.\n\n## Links\n\n- Website: <https://konch.ai/>\n\nListed under Transcription, Speech to Text, Captions & Subtitles.\n"
+updated_at: "2026-12-07 19:52"

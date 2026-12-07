@@ -1,0 +1,13 @@
+name: "Oasis AI Minecraft"
+description: "A browser game where an AI generates a Minecraft-style open world as you play, in real time, free to play online."
+source_url: "https://oasisaiminecraft.com/"
+featured: false
+category:
+  - "games-game-dev"
+  - "fun-tools"
+tags:
+  - "free-plan"
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/oasisaiminecraft.com.ico"
+markdown: "## Overview\n\nA browser game where an AI generates a Minecraft-style open world as you play, in real time, free to play online.\n\n## Links\n\n- Website: <https://oasisaiminecraft.com/>\n\nListed under Games & Game Development, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "mxbai-embed-large"
+description: "State-of-the-art large embedding model from Mixedbread AI, ranked first among similar-sized models, supporting Matryoshka Representation Learning and binary quantization with 700M+ training pairs."
+source_url: "https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nmxbai-embed-large is a state-of-the-art large embedding model from mixedbread.ai. It's part of the crispy sentence embedding family from Mixedbread.\r\n\r\n## Performance\r\n\r\nThe model:\r\n- Ranked first among embedding models of similar size\r\n- Outperforms the new OpenAI embedding model, text-embedding-3-large\r\n- Matches the performance of 20x larger models like echo-mistral-7b\r\n- As of March 2024, archives SOTA performance for Bert-large sized models on the MTEB\r\n- Trained with no overlap of the MTEB data, indicating good generalization across domains, tasks and text length\r\n\r\n## Training\r\n\r\nThe model was trained with:\r\n- Over 700 million pairs using contrastive training\r\n- Tuned on over 30 million high quality triplets using the AnglE loss\r\n\r\n## Key Features\r\n\r\n### Matryoshka Representation Learning\r\n\r\nThe model supports Matryoshka Representation Learning, allowing vector truncation to smaller dimensions without retraining.\r\n\r\n### Binary Quantization\r\n\r\nSupports binary quantization for reduced storage and faster similarity search.\r\n\r\n### Task-Specific Prompting\r\n\r\nFor retrieval tasks, you need to provide the prompt \"Represent this sentence for searching relevant passages:\" for query.\r\n\r\n## Technical Specifications\r\n\r\n- Suggested maximum sequence length: 512 tokens\r\n- Supports tasks: retrieval, classification, clustering, reranking, and summarization\r\n\r\n## Availability\r\n\r\n- Hugging Face\r\n- Ollama\r\n- Docker Hub\r\n- Multiple integration platforms\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

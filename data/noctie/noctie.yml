@@ -1,0 +1,12 @@
+name: "Noctie"
+description: "A chess opponent that plays like a person at your own strength, letting you rehearse chosen openings and receive tips and puzzles built from your games."
+source_url: "https://noctie.ai/"
+featured: false
+category:
+  - "games-game-dev"
+  - "coaching"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/noctie.ai.ico"
+markdown: "## Overview\n\nA chess opponent that plays like a person at your own strength, letting you rehearse chosen openings and receive tips and puzzles built from your games.\n\n## Links\n\n- Website: <https://noctie.ai/>\n\nListed under Games & Game Development, Coaching.\n"
+updated_at: "2026-12-07 19:52"

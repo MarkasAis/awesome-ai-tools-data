@@ -1,0 +1,12 @@
+name: "Mixedbread AI"
+description: "AI startup providing state-of-the-art embedding and reranking models through accessible APIs, offering both open-source and proprietary models optimized for various use cases."
+source_url: "https://www.mixedbread.com/"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/mixedbread.com.ico"
+markdown: "## Overview\r\n\r\nMixedbread AI is an AI startup that provides open-source as well as in-house embedding and reranking models, allowing developers to choose from various foundation models best suited for their use cases.\r\n\r\n## Products\r\n\r\n### Embeddings API\r\n- Access to state-of-the-art models for vector generation\r\n- Multiple foundation model options\r\n- Optimized for different domains and languages\r\n- High-performance inference\r\n\r\n### Reranking Models\r\n- Advanced reranking capabilities\r\n- Improved search accuracy\r\n- Integration with embedding pipelines\r\n- Production-ready performance\r\n\r\n## Model Selection\r\n\r\n- Open-source models available\r\n- Proprietary in-house models\r\n- Domain-specific optimizations\r\n- Flexible model selection for use case fit\r\n\r\n## Integrations\r\n\r\n- AI SDK community provider\r\n- LangChain support\r\n- LlamaIndex compatibility\r\n- Haystack integration\r\n- Standard API interfaces\r\n\r\n## Use Cases\r\n\r\n- Semantic search applications\r\n- RAG pipeline optimization\r\n- Document retrieval systems\r\n- Multi-language applications\r\n- Production AI systems\r\n\r\n## Technical Features\r\n\r\n- REST API access\r\n- Multiple language support\r\n- Scalable infrastructure\r\n- Low-latency inference\r\n- Flexible deployment options\r\n\r\n## Pricing\r\n\r\nAPI-based pricing model, check mixedbread.com for current rates\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Voice Cursor"
+description: "Voice Cursor is a dictation app that turns speech into polished text in more than 20 apps, such as Slack, Gmail and Notion, removing filler words and fixing grammar."
+source_url: "https://voicecursor.ai/"
+featured: false
+category:
+  - "speech-to-text"
+  - "writing-assistants"
+tags:
+  - "desktop-app"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/voicecursor.ai.ico"
+markdown: "## Overview\n\nVoice Cursor is a dictation app that turns speech into polished text in more than 20 apps, such as Slack, Gmail and Notion, removing filler words and fixing grammar.\n\n## Links\n\n- Website: <https://voicecursor.ai/>\n\nListed under Speech to Text, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

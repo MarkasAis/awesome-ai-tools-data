@@ -1,0 +1,14 @@
+name: "squirrelscan"
+description: "squirrelscan is a command-line website audit for coding agents like Claude Code and Cursor. It checks SEO, performance, security and accessibility and hands the agent source-mapped fixes."
+source_url: "https://squirrelscan.com/"
+featured: false
+category:
+  - "testing-qa"
+  - "seo-tools"
+tags:
+  - "cli"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/squirrelscan.com.ico"
+markdown: "## Overview\n\nsquirrelscan is a command-line website audit for coding agents like Claude Code and Cursor. It checks SEO, performance, security and accessibility and hands the agent source-mapped fixes.\n\n## Links\n\n- Website: <https://squirrelscan.com/>\n\nListed under Testing & QA, SEO.\n"
+updated_at: "2026-12-07 19:52"

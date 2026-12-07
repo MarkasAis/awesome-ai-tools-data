@@ -1,0 +1,13 @@
+name: "Moonsift"
+description: "Moonsift is a shared wishlist where shoppers collect items from every online shop in one place, then sort, curate and pass them along to others."
+source_url: "https://moonsift.com/"
+featured: false
+category:
+  - "ecommerce"
+  - "gift-ideas"
+tags:
+  - "free-plan"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/moonsift.com.ico"
+markdown: "## Overview\n\nMoonsift is a shared wishlist where shoppers collect items from every online shop in one place, then sort, curate and pass them along to others.\n\n## Links\n\n- Website: <https://moonsift.com/>\n\nListed under E-commerce, Gift Ideas.\n"
+updated_at: "2026-12-07 19:52"

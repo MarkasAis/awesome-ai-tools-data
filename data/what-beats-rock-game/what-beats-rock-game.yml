@@ -1,0 +1,12 @@
+name: "What Beats Rock Game"
+description: "A browser game based on rock paper scissors where the round never ends, because you keep naming something that beats the last answer."
+source_url: "https://whatbeatsrock.com/"
+featured: false
+category:
+  - "fun-tools"
+  - "games-game-dev"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/whatbeatsrock.com.ico"
+markdown: "## Overview\n\nA browser game based on rock paper scissors where the round never ends, because you keep naming something that beats the last answer.\n\n## Links\n\n- Website: <https://whatbeatsrock.com/>\n\nListed under Fun Tools, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

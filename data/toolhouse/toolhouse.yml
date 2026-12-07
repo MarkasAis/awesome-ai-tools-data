@@ -1,0 +1,13 @@
+name: "Toolhouse"
+description: "Toolhouse is a cloud service where developers create, run and manage AI agents and workflows, so repetitive jobs are handled by AI workers."
+source_url: "https://toolhouse.ai/"
+featured: false
+category:
+  - "agent-builders"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/toolhouse.ai.ico"
+markdown: "## Overview\n\nToolhouse is a cloud service where developers create, run and manage AI agents and workflows, so repetitive jobs are handled by AI workers.\n\n## Links\n\n- Website: <https://toolhouse.ai/>\n\nListed under Agent Builders & Frameworks, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

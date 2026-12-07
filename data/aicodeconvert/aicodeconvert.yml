@@ -1,0 +1,13 @@
+name: "AICodeConvert"
+description: "Translates code from one programming language to another, such as Python, JavaScript, Java or C++, and also generates, optimizes and debugs code."
+source_url: "https://aicodeconvert.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/aicodeconvert.com.ico"
+markdown: "## Overview\n\nTranslates code from one programming language to another, such as Python, JavaScript, Java or C++, and also generates, optimizes and debugs code.\n\n## Links\n\n- Website: <https://aicodeconvert.com/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

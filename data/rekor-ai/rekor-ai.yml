@@ -1,0 +1,12 @@
+name: "Rekor.ai"
+description: "Rekor gathers and organizes mobility data from cameras and sensors to produce AI-based insight about roads and traffic for agencies and operators."
+source_url: "https://rekor.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "data-analysis"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/rekor.ai.ico"
+markdown: "## Overview\n\nRekor gathers and organizes mobility data from cameras and sensors to produce AI-based insight about roads and traffic for agencies and operators.\n\n## Links\n\n- Website: <https://rekor.ai/>\n\nListed under Image Recognition & Vision, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

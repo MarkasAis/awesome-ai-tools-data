@@ -1,0 +1,12 @@
+name: "Backdrop"
+description: "Backdrop is a platform where teams set up AI coworkers for their workflows and connect them to tools and context, so the agents can handle research, drafting and follow-ups."
+source_url: "https://backdropagent.com/"
+featured: false
+category:
+  - "agent-builders"
+  - "team-collaboration"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/backdropagent.com.ico"
+markdown: "## Overview\n\nBackdrop is a platform where teams set up AI coworkers for their workflows and connect them to tools and context, so the agents can handle research, drafting and follow-ups.\n\n## Links\n\n- Website: <https://backdropagent.com/>\n\nListed under Agent Builders & Frameworks, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

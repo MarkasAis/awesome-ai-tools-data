@@ -1,0 +1,12 @@
+name: "MMAudio"
+description: "MMAudio generates sound that fits a video, adding synchronized audio to silent clips based on what happens on screen."
+source_url: "https://mmaudio.net/"
+featured: false
+category:
+  - "audio-editing"
+  - "video-editors"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/mmaudio.net.ico"
+markdown: "## Overview\n\nMMAudio generates sound that fits a video, adding synchronized audio to silent clips based on what happens on screen.\n\n## Links\n\n- Website: <https://mmaudio.net/>\n\nListed under Audio Editing & Enhancement, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

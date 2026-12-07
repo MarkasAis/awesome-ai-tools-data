@@ -1,0 +1,17 @@
+name: "LiteLLM"
+description: "LiteLLM is an open-source Python library and proxy server that standardizes calls to 100+ LLMs through a single OpenAI-compatible API. It supports load balancing, fallbacks, caching, and cost tracking for teams building multi-model applications."
+source_url: "https://www.litellm.ai/"
+featured: false
+category:
+  - "llms"
+  - "developer-tools"
+  - "llm-gateways"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/litellm.ai.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://www.litellm.ai/>\r\n- Repository: <https://github.com/BerriAI/litellm>\r\n\r\nLicense: MIT.\n"
+updated_at: "2026-12-07 19:52"

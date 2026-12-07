@@ -1,0 +1,14 @@
+name: "Bluedot"
+description: "Bluedot takes notes for meetings held online or face to face, with transcripts and summaries, and syncs them to a CRM or Notion without a bot."
+source_url: "https://bluedothq.com/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "recorders-note-takers"
+  - "transcription"
+tags:
+  - "privacy-focused"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/bluedothq.com.ico"
+markdown: "## Overview\n\nBluedot takes notes for meetings held online or face to face, with transcripts and summaries, and syncs them to a CRM or Notion without a bot.\n\n## Links\n\n- Website: <https://bluedothq.com/>\n\nListed under Meeting Assistants, Recorders & Note Takers, Transcription.\n"
+updated_at: "2026-12-07 19:52"

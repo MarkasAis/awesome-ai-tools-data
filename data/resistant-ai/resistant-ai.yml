@@ -1,0 +1,13 @@
+name: "Resistant AI"
+description: "Resistant AI inspects documents from any country for forgery, catching fake, altered or AI-made files so fraud never reaches the workflows of banks and other financial firms."
+source_url: "https://resistant.ai/"
+featured: false
+category:
+  - "ai-detectors"
+  - "document-assistants"
+tags:
+  - "enterprise"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/resistant.ai.ico"
+markdown: "## Overview\n\nResistant AI inspects documents from any country for forgery, catching fake, altered or AI-made files so fraud never reaches the workflows of banks and other financial firms.\n\n## Links\n\n- Website: <https://resistant.ai/>\n\nListed under AI Content Detectors, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

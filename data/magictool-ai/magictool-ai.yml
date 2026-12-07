@@ -1,0 +1,14 @@
+name: "Magictool AI"
+description: "Magictool AI is a Chrome extension with over 20 productivity helpers, such as ChatGPT chat, writing aid, summaries, pulling out data and generating images."
+source_url: "https://magictool.ai/"
+featured: false
+category:
+  - "productivity-tools"
+  - "browser-assistants"
+  - "summarizers"
+tags:
+  - "browser-extension"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/magictool.ai.ico"
+markdown: "## Overview\n\nMagictool AI is a Chrome extension with over 20 productivity helpers, such as ChatGPT chat, writing aid, summaries, pulling out data and generating images.\n\n## Links\n\n- Website: <https://magictool.ai/>\n\nListed under Productivity Tools, Browser Assistants & Extensions, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

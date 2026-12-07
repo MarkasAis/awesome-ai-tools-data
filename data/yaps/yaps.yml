@@ -1,0 +1,16 @@
+name: "Yaps"
+description: "Yaps is one private app for dictation, transcription, note taking, listening to documents, translation and media utilities, with most processing happening locally on the device."
+source_url: "https://yaps.ai/"
+featured: false
+category:
+  - "speech-to-text"
+  - "recorders-note-takers"
+  - "note-taking"
+tags:
+  - "local"
+  - "privacy-focused"
+  - "desktop-app"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/yaps.ai.ico"
+markdown: "## Overview\n\nYaps is one private app for dictation, transcription, note taking, listening to documents, translation and media utilities, with most processing happening locally on the device.\n\n## Links\n\n- Website: <https://yaps.ai/>\n\nListed under Speech to Text, Recorders & Note Takers, Notes.\n"
+updated_at: "2026-12-07 19:52"

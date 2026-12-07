@@ -1,0 +1,13 @@
+name: "CryAnalyzer"
+description: "CryAnalyzer is an app that listens to a baby's crying and analyzes the sound to suggest what the child needs."
+source_url: "https://cry-analyzer.com/"
+featured: false
+category:
+  - "health-medicine"
+  - "mental-health"
+tags:
+  - "mobile-app"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/cry-analyzer.com.ico"
+markdown: "## Overview\n\nCryAnalyzer is an app that listens to a baby's crying and analyzes the sound to suggest what the child needs.\n\n## Links\n\n- Website: <https://cry-analyzer.com/>\n\nListed under Health & Medicine, Mental Health & Wellbeing.\n"
+updated_at: "2026-12-07 19:52"

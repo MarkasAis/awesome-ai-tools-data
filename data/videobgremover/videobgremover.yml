@@ -1,0 +1,12 @@
+name: "VideoBGRemover"
+description: "VideoBGRemover removes or replaces video backgrounds online without a green screen, handling people and animation, and exports MP4, WebM or ProRes. Billing is per minute."
+source_url: "https://videobgremover.com/"
+featured: false
+category:
+  - "background-removers"
+  - "video-editors"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/videobgremover.com.ico"
+markdown: "## Overview\n\nVideoBGRemover removes or replaces video backgrounds online without a green screen, handling people and animation, and exports MP4, WebM or ProRes. Billing is per minute.\n\n## Links\n\n- Website: <https://videobgremover.com/>\n\nListed under Background Removers, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

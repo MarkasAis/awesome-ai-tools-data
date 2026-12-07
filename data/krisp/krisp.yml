@@ -1,0 +1,14 @@
+name: "Krisp"
+description: "Krisp provides AI-powered noise cancellation and real-time transcription for online meetings. It is used by remote workers and call centers to improve audio quality and generate call notes. Freemium with paid plans for unlimited transcription."
+source_url: "https://krisp.ai/"
+featured: false
+category:
+  - "audio-editing"
+  - "meeting-assistants"
+  - "recorders-note-takers"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/krisp.ai.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://krisp.ai/>\n"
+updated_at: "2026-12-07 19:52"

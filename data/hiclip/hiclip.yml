@@ -1,0 +1,12 @@
+name: "HiClip"
+description: "HiClip cuts long videos into short clips for social platforms, spotting highlights from context and publishing in one click."
+source_url: "https://app.hiclip.ai/"
+featured: false
+category:
+  - "short-clips"
+  - "video-editors"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/app.hiclip.ai.ico"
+markdown: "## Overview\n\nHiClip cuts long videos into short clips for social platforms, spotting highlights from context and publishing in one click.\n\n## Links\n\n- Website: <https://app.hiclip.ai/>\n\nListed under Short Clips & Repurposing, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

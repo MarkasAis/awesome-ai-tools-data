@@ -1,0 +1,14 @@
+name: "agentmash"
+description: "agentmash is a desktop app for groups that use coding agents such as Claude Code, Codex and Cursor under their own logins, warning each agent which files a colleague's agent is editing."
+source_url: "https://agentmash.dev/"
+featured: false
+category:
+  - "developer-tools"
+  - "team-collaboration"
+  - "code-assistants"
+tags:
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/agentmash.dev.ico"
+markdown: "## Overview\n\nagentmash is a desktop app for groups that use coding agents such as Claude Code, Codex and Cursor under their own logins, warning each agent which files a colleague's agent is editing.\n\n## Links\n\n- Website: <https://agentmash.dev/>\n\nListed under Developer Tools, Team Collaboration, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

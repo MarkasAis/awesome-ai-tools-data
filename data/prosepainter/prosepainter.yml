@@ -1,0 +1,12 @@
+name: "ProsePainter"
+description: "ProsePainter is an interactive tool for painting with words, adding guided text-to-image generation to a digital painting canvas."
+source_url: "https://www.prosepainter.com/"
+featured: false
+category:
+  - "art-generators"
+  - "text-to-image"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/prosepainter.com.ico"
+markdown: "## Overview\n\nProsePainter is an interactive tool for painting with words, adding guided text-to-image generation to a digital painting canvas.\n\n## Links\n\n- Website: <https://www.prosepainter.com/>\n\nListed under AI Art Generators, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "NoPlagio"
+description: "NoPlagio checks Italian theses and documents for plagiarism and AI-written text online, returning detailed reports with sources and a free plagiarism score."
+source_url: "https://noplagio.it/"
+featured: false
+category:
+  - "plagiarism-checkers"
+  - "ai-detectors"
+  - "essay-checkers"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/noplagio.it.ico"
+markdown: "## Overview\n\nNoPlagio checks Italian theses and documents for plagiarism and AI-written text online, returning detailed reports with sources and a free plagiarism score.\n\n## Links\n\n- Website: <https://noplagio.it/>\n\nListed under Plagiarism Checkers, AI Content Detectors, Essay Graders & Feedback.\n"
+updated_at: "2026-12-07 19:52"

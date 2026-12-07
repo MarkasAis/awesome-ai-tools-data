@@ -1,0 +1,14 @@
+name: "GitButler"
+description: "A Git command-line tool and desktop client for people and AI coding agents, with parallel and stacked branches, absorb, endless undo and pull requests that stack."
+source_url: "https://gitbutler.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "cli"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/gitbutler.com.ico"
+markdown: "## Overview\n\nA Git command-line tool and desktop client for people and AI coding agents, with parallel and stacked branches, absorb, endless undo and pull requests that stack.\n\n## Links\n\n- Website: <https://gitbutler.com/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

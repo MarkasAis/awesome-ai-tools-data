@@ -1,0 +1,12 @@
+name: "Unla"
+description: "Lightweight gateway that turns existing MCP servers and HTTP APIs into MCP endpoints through configuration, without code changes. Open source under MIT, implemented in Go."
+source_url: "https://github.com/AmoyLab/Unla"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nUnla is a lightweight gateway that turns existing MCP servers and HTTP APIs into MCP endpoints through configuration, without code changes.\r\n\r\n## Features\r\n\r\n- Turns existing MCP servers and HTTP APIs into MCP endpoints\r\n- Configuration-only, no code changes\r\n- Lightweight gateway\r\n\r\n## License\r\n\r\nMIT\r\n\r\n## Implementation Language\r\n\r\nGo\r\n\r\n## Repository\r\n\r\nhttps://github.com/AmoyLab/Unla\n"
+updated_at: "2026-12-07 19:52"

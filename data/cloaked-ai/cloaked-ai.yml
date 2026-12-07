@@ -1,0 +1,11 @@
+name: "Cloaked AI"
+description: "Cloaked AI provides application-layer encryption for vector embeddings with searchable encryption, letting queries run on encrypted data. It supports RBAC integration and GDPR compliance for multi-tenant AI applications."
+source_url: "https://ironcorelabs.com/docs/cloaked-ai"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ironcorelabs.com.ico"
+markdown: "## Overview\r\n\r\nCloaked AI is a security solution from IronCore Labs that enables application-layer encryption for vector embeddings, allowing secure storage and querying of AI data in vector databases like Pinecone, Qdrant, and Weaviate.\r\n\r\n## Security Threats Addressed\r\n\r\nAI applications rely on vector embeddings to power search and recommendations, but these data-rich vectors introduce new security and privacy risks:\r\n- Data reconstruction attacks from embeddings\r\n- Unauthorized access to vectorized data\r\n- Manipulation of AI applications\r\n- Insertion of bias and inappropriate content\r\n\r\n## Encryption Solutions\r\n\r\n### Application-Layer Encryption (ALE)\r\n\r\nThe best way to secure embeddings is using application-layer encryption (ALE), which means you encrypt the data before sending it to a vector database or to an index file using something like FAISS.\r\n\r\n### Searchable/Queryable Encryption\r\n\r\nSearchable encryption (SE), also called queryable encryption, allows users to search encrypted data without decrypting it. This capability is especially useful when:\r\n- Data privacy is a concern\r\n- Using cloud storage\r\n- Operating in shared environments\r\n\r\n### Property-Preserving Encryption\r\n\r\nProperty-preserving vector encryption lets developers query a vector database if and only if they have the right key. Without the key, they can't meaningfully query it.\r\n\r\n## Integration\r\n\r\nWorks with popular vector databases:\r\n- Pinecone\r\n- Qdrant\r\n- Weaviate\r\n- FAISS\r\n\r\n## Best Practices\r\n\r\n- Encrypt data both in transit and at rest\r\n- Implement strict access control measures\r\n- Monitor who can view, modify, or manage the database\r\n- Use TLS encryption for data in transit\r\n\r\n## Pricing\r\n\r\nEnterprise pricing through IronCore Labs.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "IP Adapter Face ID"
+description: "Model that generates images in many styles from a text prompt while keeping a person's face consistent and realistic, based on face embeddings."
+source_url: "https://ipadapterfaceid.com/"
+featured: false
+category:
+  - "avatar-generators"
+  - "text-to-image"
+  - "image-generators"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/ipadapterfaceid.com.ico"
+markdown: "## Overview\n\nModel that generates images in many styles from a text prompt while keeping a person's face consistent and realistic, based on face embeddings.\n\n## Links\n\n- Website: <https://ipadapterfaceid.com/>\n\nListed under Avatars & Headshots, Text to Image, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

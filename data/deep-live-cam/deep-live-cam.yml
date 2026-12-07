@@ -1,0 +1,13 @@
+name: "Deep-Live-Cam"
+description: "Deep-Live-Cam performs real-time face swaps on a live camera feed or on a video, requiring only one source image to make deepfake clips."
+source_url: "https://github.com/hacksider/Deep-Live-Cam"
+featured: false
+category:
+  - "video-to-video"
+  - "fun-tools"
+tags:
+  - "open-source"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDeep-Live-Cam performs real-time face swaps on a live camera feed or on a video, requiring only one source image to make deepfake clips.\n\n## Links\n\n- Repository: <https://github.com/hacksider/Deep-Live-Cam>\n\nLicense: AGPL-3.0.\n\nListed under Video to Video, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

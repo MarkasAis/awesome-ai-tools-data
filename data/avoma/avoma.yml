@@ -1,0 +1,15 @@
+name: "Avoma"
+description: "Avoma is an AI meeting assistant for sales and customer-facing teams, offering transcription, summarization, and conversation intelligence. It integrates with CRM and dialer systems to support deal coaching and pipeline review. Pricing is freemium with paid tiers."
+source_url: "https://avoma.com/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "recorders-note-takers"
+  - "sales-assistants"
+tags:
+  - "free-plan"
+  - "enterprise"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/avoma.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://avoma.com/>\n"
+updated_at: "2026-12-07 19:52"

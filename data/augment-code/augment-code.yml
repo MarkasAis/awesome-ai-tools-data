@@ -1,0 +1,13 @@
+name: "Augment Code"
+description: "AI-powered code search and coding assistant tool that uses fine-tuned specialized embedding models for code semantics rather than relying on simple string matching (Grep). Provides context for coding assistants through semantically similar code snippets beyond exact string matching."
+source_url: "https://www.augmentcode.com/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+  - "vector-databases"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/augmentcode.com.ico"
+markdown: "# Augment Code\r\n\r\nAI-powered code search and coding assistant tool that uses fine-tuned specialized embedding models for code semantics rather than relying on simple string matching (Grep). Provides context for coding assistants through semantically similar code snippets beyond exact string matching.\r\n\r\n[https://www.augmentcode.com/](https://www.augmentcode.com/)\n"
+updated_at: "2026-12-07 19:52"

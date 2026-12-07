@@ -1,0 +1,13 @@
+name: "ClearBook"
+description: "ClearBook is an AI bookkeeping assistant for US small businesses that handles invoicing, books and tax prep around the clock without manual data entry."
+source_url: "https://clearbook.ai/"
+featured: false
+category:
+  - "accounting"
+  - "tax"
+tags:
+  - "free-trial"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/clearbook.ai.ico"
+markdown: "## Overview\n\nClearBook is an AI bookkeeping assistant for US small businesses that handles invoicing, books and tax prep around the clock without manual data entry.\n\n## Links\n\n- Website: <https://clearbook.ai/>\n\nListed under Accounting & Bookkeeping, Tax.\n"
+updated_at: "2026-12-07 19:52"

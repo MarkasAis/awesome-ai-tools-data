@@ -1,0 +1,11 @@
+name: "Ghost Font"
+description: "A font-based tool for protecting text from AI extraction, part of the Mixfont experiments."
+source_url: "https://www.mixfont.com/ghost-font"
+featured: false
+category:
+  - "ai-security"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/mixfont.com.ico"
+markdown: "## Overview\r\n\r\nGhost Font is a font-based tool for protecting text from AI extraction.\r\n\r\n## Features\r\n\r\n- Font-based protection\r\n- Text extraction prevention\r\n- Mixfont experiment\r\n\r\n## Pricing\r\n\r\nPricing information not available.\n"
+updated_at: "2026-12-07 19:52"

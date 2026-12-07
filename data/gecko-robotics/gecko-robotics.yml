@@ -1,0 +1,13 @@
+name: "Gecko Robotics"
+description: "Gecko Robotics builds inspection robots and AI software that gather measurements on industrial assets, helping operators decide how to keep critical infrastructure running."
+source_url: "https://geckorobotics.com/"
+featured: false
+category:
+  - "ai-devices-robots"
+  - "data-analysis"
+tags:
+  - "enterprise"
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/geckorobotics.com.ico"
+markdown: "## Overview\n\nGecko Robotics builds inspection robots and AI software that gather measurements on industrial assets, helping operators decide how to keep critical infrastructure running.\n\n## Links\n\n- Website: <https://geckorobotics.com/>\n\nListed under AI Devices & Robots, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

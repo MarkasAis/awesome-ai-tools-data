@@ -1,0 +1,13 @@
+name: "AccioJob"
+description: "AccioJob is an Indian ed-tech company teaching full stack development, data science and analytics, with projects, AI-driven assessments, hiring drives and placement help."
+source_url: "https://acciojob.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "recruiting-hr"
+  - "interview-prep"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/acciojob.com.ico"
+markdown: "## Overview\n\nAccioJob is an Indian ed-tech company teaching full stack development, data science and analytics, with projects, AI-driven assessments, hiring drives and placement help.\n\n## Links\n\n- Website: <https://acciojob.com/>\n\nListed under Courses & Tutorials, Recruiting & HR, Interview Prep.\n"
+updated_at: "2026-12-07 19:52"

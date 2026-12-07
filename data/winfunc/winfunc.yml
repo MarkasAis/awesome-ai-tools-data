@@ -1,0 +1,13 @@
+name: "winfunc"
+description: "winfunc uses autonomous agents to audit a codebase, prove which flaws can be exploited and deliver fixes as pull requests. It holds SOC 2 Type II."
+source_url: "https://winfunc.com/"
+featured: false
+category:
+  - "ai-security"
+  - "code-review"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/winfunc.com.ico"
+markdown: "## Overview\n\nwinfunc uses autonomous agents to audit a codebase, prove which flaws can be exploited and deliver fixes as pull requests. It holds SOC 2 Type II.\n\n## Links\n\n- Website: <https://winfunc.com/>\n\nListed under AI Security, Code Review.\n"
+updated_at: "2026-12-07 19:52"

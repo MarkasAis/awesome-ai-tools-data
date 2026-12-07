@@ -1,0 +1,12 @@
+name: "Editage"
+description: "Editage is a Chinese-language service for researchers that polishes English academic papers with subject experts, native editors and AI so they meet journal standards."
+source_url: "https://editage.cn/"
+featured: false
+category:
+  - "academic-writing"
+  - "grammar-checkers"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/editage.cn.ico"
+markdown: "## Overview\n\nEditage is a Chinese-language service for researchers that polishes English academic papers with subject experts, native editors and AI so they meet journal standards.\n\n## Links\n\n- Website: <https://editage.cn/>\n\nListed under Essay & Academic Writing, Grammar & Spelling Checkers.\n"
+updated_at: "2026-12-07 19:52"

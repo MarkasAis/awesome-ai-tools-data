@@ -1,0 +1,13 @@
+name: "Hyperbrowser"
+description: "Hyperbrowser offers hosted Chrome sessions, microVM environments and web-data interfaces so AI agents can use the internet, with session recording, captcha solving and proxies, and hooks for Playwright and Puppeteer."
+source_url: "https://hyperbrowser.ai/"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "web-scraping"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/hyperbrowser.ai.ico"
+markdown: "## Overview\n\nHyperbrowser offers hosted Chrome sessions, microVM environments and web-data interfaces so AI agents can use the internet, with session recording, captcha solving and proxies, and hooks for Playwright and Puppeteer.\n\n## Links\n\n- Website: <https://hyperbrowser.ai/>\n\nListed under Agent Infrastructure, Web Scraping & Data Extraction.\n"
+updated_at: "2026-12-07 19:52"

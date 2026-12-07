@@ -1,0 +1,11 @@
+name: "LoveGenius"
+description: "LoveGenius writes dating profiles and personalized opening messages for apps like Tinder and Bumble, aiming for lines that match your voice and the other person's profile."
+source_url: "https://lovegenius.io/"
+featured: false
+category:
+  - "dating"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/lovegenius.io.ico"
+markdown: "## Overview\n\nLoveGenius writes dating profiles and personalized opening messages for apps like Tinder and Bumble, aiming for lines that match your voice and the other person's profile.\n\n## Links\n\n- Website: <https://lovegenius.io/>\n\nListed under Dating.\n"
+updated_at: "2026-12-07 19:52"

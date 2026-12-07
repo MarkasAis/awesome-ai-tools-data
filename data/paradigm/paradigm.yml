@@ -1,0 +1,12 @@
+name: "Paradigm"
+description: "Paradigm is an AI school of one: ask anything and the professor Clover designs a course for you, adjusts it as you progress and keeps track of what you have studied."
+source_url: "https://paradigm.study/"
+featured: false
+category:
+  - "learning-assistants"
+  - "courses-tutorials"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/paradigm.study.ico"
+markdown: "## Overview\n\nParadigm is an AI school of one: ask anything and the professor Clover designs a course for you, adjusts it as you progress and keeps track of what you have studied.\n\n## Links\n\n- Website: <https://paradigm.study/>\n\nListed under Learning Assistants, Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

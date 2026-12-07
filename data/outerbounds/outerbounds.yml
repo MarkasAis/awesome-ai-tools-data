@@ -1,0 +1,14 @@
+name: "Outerbounds"
+description: "Outerbounds lets data science and ML teams build with the open-source Metaflow framework and run those projects on managed, scalable infrastructure."
+source_url: "https://outerbounds.com/"
+featured: false
+category:
+  - "ml-platforms"
+  - "devops-cloud"
+tags:
+  - "open-source"
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/outerbounds.com.ico"
+markdown: "## Overview\n\nOuterbounds lets data science and ML teams build with the open-source Metaflow framework and run those projects on managed, scalable infrastructure.\n\n## Links\n\n- Website: <https://outerbounds.com/>\n\nListed under ML Platforms & Training, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

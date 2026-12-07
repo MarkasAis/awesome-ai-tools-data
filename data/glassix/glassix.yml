@@ -1,0 +1,13 @@
+name: "Glassix"
+description: "Glassix is a contact center platform where AI agents answer customer inquiries from start to finish across messaging and other support channels."
+source_url: "https://glassix.com/"
+featured: false
+category:
+  - "customer-support"
+  - "ai-chatbots"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/glassix.com.ico"
+markdown: "## Overview\n\nGlassix is a contact center platform where AI agents answer customer inquiries from start to finish across messaging and other support channels.\n\n## Links\n\n- Website: <https://glassix.com/>\n\nListed under Customer Support, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

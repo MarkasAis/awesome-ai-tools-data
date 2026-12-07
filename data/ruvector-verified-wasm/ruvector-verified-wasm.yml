@@ -1,0 +1,12 @@
+name: "ruvector-verified-wasm"
+description: "WASM bindings for ruvector-verified, enabling browser/edge formal verification of vector operations."
+source_url: "https://crates.io/crates/ruvector-verified-wasm"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nWASM for formal vector verification.\r\n\r\n## Features\r\n\r\n- Browser/edge proofs\r\n- Type-safe pipelines\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

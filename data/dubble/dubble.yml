@@ -1,0 +1,13 @@
+name: "Dubble"
+description: "Dubble watches how a person works and writes step-by-step guides with screenshots from those actions, with videos on the Pro plan, so documentation happens automatically."
+source_url: "https://dubble.so/"
+featured: false
+category:
+  - "document-assistants"
+  - "courses-tutorials"
+tags:
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/dubble.so.ico"
+markdown: "## Overview\n\nDubble watches how a person works and writes step-by-step guides with screenshots from those actions, with videos on the Pro plan, so documentation happens automatically.\n\n## Links\n\n- Website: <https://dubble.so/>\n\nListed under Document Assistants, Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

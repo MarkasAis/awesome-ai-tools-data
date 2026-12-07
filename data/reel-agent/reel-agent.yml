@@ -1,0 +1,14 @@
+name: "Reel Agent"
+description: "Reel Agent is a self-hosted Telegram bot: send it a social video and it describes the content, then can plan and build a related project on your Windows machine, with command approvals on your phone."
+source_url: "https://github.com/HNF-FRN/Reel-watcher-telegram-Agent"
+featured: false
+category:
+  - "social-media"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nReel Agent is a self-hosted Telegram bot: send it a social video and it describes the content, then can plan and build a related project on your Windows machine, with command approvals on your phone.\n\n## Links\n\n- Repository: <https://github.com/HNF-FRN/Reel-watcher-telegram-Agent>\n\nLicense: MIT.\n\nListed under Social Media Management, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Microsoft Power Apps"
+description: "Microsoft Power Apps is a low-code enterprise platform with AI-assisted app creation, used to make custom business apps that simplify how an organization works."
+source_url: "https://powerapps.microsoft.com/"
+featured: false
+category:
+  - "app-builders"
+  - "no-code-low-code"
+tags:
+  - "enterprise"
+  - "no-code"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/powerapps.microsoft.com.ico"
+markdown: "## Overview\n\nMicrosoft Power Apps is a low-code enterprise platform with AI-assisted app creation, used to make custom business apps that simplify how an organization works.\n\n## Links\n\n- Website: <https://powerapps.microsoft.com/>\n\nListed under AI App Builders, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

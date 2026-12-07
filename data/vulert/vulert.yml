@@ -1,0 +1,12 @@
+name: "Vulert"
+description: "Vulert checks your open-source dependencies for known vulnerabilities from a manifest or SBOM file you submit, then alerts you whenever additional ones are published, with no installation or access to your source code."
+source_url: "https://vulert.com/"
+featured: false
+category:
+  - "ai-security"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/vulert.com.ico"
+markdown: "## Overview\n\nVulert checks your open-source dependencies for known vulnerabilities from a manifest or SBOM file you submit, then alerts you whenever additional ones are published, with no installation or access to your source code.\n\n## Links\n\n- Website: <https://vulert.com/>\n\nListed under AI Security, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

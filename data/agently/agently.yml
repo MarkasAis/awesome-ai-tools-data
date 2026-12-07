@@ -1,0 +1,14 @@
+name: "Agently"
+description: "Agently gives a team a set of AI agents that know the company and handle routine work, sending only the decisions to a person. It runs on a Mac and is free."
+source_url: "https://agently.dev/"
+featured: false
+category:
+  - "agent-builders"
+  - "productivity-tools"
+tags:
+  - "desktop-app"
+  - "free-plan"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/agently.dev.ico"
+markdown: "## Overview\n\nAgently gives a team a set of AI agents that know the company and handle routine work, sending only the decisions to a person. It runs on a Mac and is free.\n\n## Links\n\n- Website: <https://agently.dev/>\n\nListed under Agent Builders & Frameworks, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

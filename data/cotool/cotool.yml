@@ -1,0 +1,13 @@
+name: "Cotool"
+description: "Cotool is an agent-first security operations platform that keeps and queries logs, runs detections written in Python and investigates each alert through agents you supervise."
+source_url: "https://cotool.ai/"
+featured: false
+category:
+  - "ai-security"
+  - "monitoring-logs"
+  - "agent-builders"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/cotool.ai.ico"
+markdown: "## Overview\n\nCotool is an agent-first security operations platform that keeps and queries logs, runs detections written in Python and investigates each alert through agents you supervise.\n\n## Links\n\n- Website: <https://cotool.ai/>\n\nListed under AI Security, Monitoring & Logs, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

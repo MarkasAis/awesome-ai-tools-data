@@ -1,0 +1,15 @@
+name: "Wingbits AI"
+description: "Wingbits AI answers questions about any flight using live ADS-B data from thousands of ground stations across over 120 countries. No coding is needed and there is a free try."
+source_url: "https://wingbits.ai/"
+featured: false
+category:
+  - "ai-search-engines"
+  - "research-tools"
+  - "monitoring-logs"
+tags:
+  - "no-code"
+  - "free-trial"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/wingbits.ai.ico"
+markdown: "## Overview\n\nWingbits AI answers questions about any flight using live ADS-B data from thousands of ground stations across over 120 countries. No coding is needed and there is a free try.\n\n## Links\n\n- Website: <https://wingbits.ai/>\n\nListed under AI Search Engines, Research Tools, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

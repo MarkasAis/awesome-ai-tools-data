@@ -1,0 +1,11 @@
+name: "Resumemind"
+description: "Resumemind helps software developers build resumes by filling in forms or writing JSON, then exporting to PDF, DOCX or a live portfolio, with an analyzer that reviews the layout."
+source_url: "https://resumemind.com/"
+featured: false
+category:
+  - "resumes-cover-letters"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/resumemind.com.ico"
+markdown: "## Overview\n\nResumemind helps software developers build resumes by filling in forms or writing JSON, then exporting to PDF, DOCX or a live portfolio, with an analyzer that reviews the layout.\n\n## Links\n\n- Website: <https://resumemind.com/>\n\nListed under Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

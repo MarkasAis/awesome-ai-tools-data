@@ -1,0 +1,13 @@
+name: "Dolphin"
+description: "Dolphin is a research model from ByteDance that parses document page images into structured content, using a prompting method built around layout anchors."
+source_url: "https://github.com/bytedance/Dolphin"
+featured: false
+category:
+  - "document-extraction"
+  - "ocr"
+tags:
+  - "open-source"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDolphin is a research model from ByteDance that parses document page images into structured content, using a prompting method built around layout anchors.\n\n## Links\n\n- Repository: <https://github.com/bytedance/Dolphin>\n\nListed under Document Extraction, OCR.\n"
+updated_at: "2026-12-07 19:52"

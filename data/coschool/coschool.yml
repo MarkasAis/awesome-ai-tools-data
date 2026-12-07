@@ -1,0 +1,12 @@
+name: "CoSchool"
+description: "CoSchool is a school learning platform that personalizes student learning and brings teachers, parents and school leaders together in one loop."
+source_url: "https://coschool.ai/"
+featured: false
+category:
+  - "learning-assistants"
+  - "courses-tutorials"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/coschool.ai.ico"
+markdown: "## Overview\n\nCoSchool is a school learning platform that personalizes student learning and brings teachers, parents and school leaders together in one loop.\n\n## Links\n\n- Website: <https://coschool.ai/>\n\nListed under Learning Assistants, Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

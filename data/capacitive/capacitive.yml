@@ -1,0 +1,14 @@
+name: "Capacitive"
+description: "Capacitive gives enterprises a secure route for AI code generation to reach context and data, through unified knowledge gateways."
+source_url: "https://capacitive.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "knowledge-management"
+  - "developer-tools"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/capacitive.ai.ico"
+markdown: "## Overview\n\nCapacitive gives enterprises a secure route for AI code generation to reach context and data, through unified knowledge gateways.\n\n## Links\n\n- Website: <https://capacitive.ai/>\n\nListed under Code Assistants, Knowledge Bases, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Components AI"
+description: "Components AI is an open-source tool for parametric and generative design, used to build responsive interface and graphic components without writing code."
+source_url: "https://components.ai/"
+featured: false
+category:
+  - "ui-ux-design"
+  - "design-assistants"
+tags:
+  - "open-source"
+  - "no-code"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/components.ai.ico"
+markdown: "## Overview\n\nComponents AI is an open-source tool for parametric and generative design, used to build responsive interface and graphic components without writing code.\n\n## Links\n\n- Website: <https://components.ai/>\n\nListed under UI & UX Design, Design Assistants.\n"
+updated_at: "2026-12-07 19:52"

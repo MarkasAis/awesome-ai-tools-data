@@ -1,0 +1,15 @@
+name: "Superagent"
+description: "A free macOS app that gives coding agents like Claude Code and Codex their own live browser and an iOS Simulator, runs chats in parallel, and has an iPhone companion. No API key."
+source_url: "https://github.com/pungme/superagent-desktop"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "mobile-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA free macOS app that gives coding agents like Claude Code and Codex their own live browser and an iOS Simulator, runs chats in parallel, and has an iPhone companion. No API key.\n\n## Links\n\n- Repository: <https://github.com/pungme/superagent-desktop>\n\nLicense: MIT.\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

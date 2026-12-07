@@ -1,0 +1,12 @@
+name: "cookAIfood"
+description: "cookAIfood invents recipes from a dish name, the ingredients in your kitchen or a picture, adding photos, instructions, nutrition facts and a suggested drink."
+source_url: "https://cookaifood.com/"
+featured: false
+category:
+  - "cooking-recipes"
+tags:
+  - "free-plan"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/cookaifood.com.ico"
+markdown: "## Overview\n\ncookAIfood invents recipes from a dish name, the ingredients in your kitchen or a picture, adding photos, instructions, nutrition facts and a suggested drink.\n\n## Links\n\n- Website: <https://cookaifood.com/>\n\nListed under Cooking & Recipes.\n"
+updated_at: "2026-12-07 19:52"

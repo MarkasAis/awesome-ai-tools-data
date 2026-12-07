@@ -1,0 +1,13 @@
+name: "CraftMyPDF"
+description: "Auto-Generate PDF documents from reusable templates with a drop-and-drop editor and a simple API. The free plan comes with 100 PDFs/month and three templates."
+source_url: "https://craftmypdf.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/craftmypdf.com.ico"
+markdown: "## Overview\r\n\r\nCraftMyPDF auto-generates PDF documents from reusable templates.\r\n\r\n## Features\r\n\r\n- Auto-generate PDF documents\r\n- Reusable templates\r\n- Drop-and-drop editor\r\n- Simple API\r\n- Free plan: 100 PDFs/month and three templates\r\n\r\n## Pricing\r\n\r\nFree plan comes with 100 PDFs/month and three templates.\n"
+updated_at: "2026-12-07 19:52"

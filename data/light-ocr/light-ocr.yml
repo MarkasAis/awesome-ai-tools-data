@@ -1,0 +1,15 @@
+name: "light-ocr"
+description: "light-ocr is a fast offline OCR library for Node.js and C++ that finds text in images and returns confidence scores and coordinates, using PP-OCRv6 with hardware acceleration."
+source_url: "https://github.com/arcships/light-ocr"
+featured: false
+category:
+  - "ocr"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "local"
+  - "cli"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nlight-ocr is a fast offline OCR library for Node.js and C++ that finds text in images and returns confidence scores and coordinates, using PP-OCRv6 with hardware acceleration.\n\n## Links\n\n- Repository: <https://github.com/arcships/light-ocr>\n\nLicense: Apache-2.0.\n\nListed under OCR, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

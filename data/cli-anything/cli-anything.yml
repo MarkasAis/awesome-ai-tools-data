@@ -1,0 +1,14 @@
+name: "CLI-Anything"
+description: "CLI-Anything aims to make any software usable by AI agents by generating command-line interfaces for it, with a hub for sharing them."
+source_url: "https://github.com/HKUDS/CLI-Anything"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "cli"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCLI-Anything aims to make any software usable by AI agents by generating command-line interfaces for it, with a hub for sharing them.\n\n## Links\n\n- Repository: <https://github.com/HKUDS/CLI-Anything>\n\nLicense: Apache-2.0.\n\nListed under Agent Infrastructure, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

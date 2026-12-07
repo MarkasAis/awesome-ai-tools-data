@@ -1,0 +1,13 @@
+name: "NVIDIA AI"
+description: "NVIDIA's enterprise AI offering, which combines accelerated infrastructure, business software and AI models, with GPU-based tools for deep learning."
+source_url: "https://www.nvidia.com/en-us/deep-learning-ai"
+featured: false
+category:
+  - "ml-platforms"
+  - "model-apis-hosting"
+tags:
+  - "enterprise"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/nvidia.com.ico"
+markdown: "## Overview\n\nNVIDIA's enterprise AI offering, which combines accelerated infrastructure, business software and AI models, with GPU-based tools for deep learning.\n\n## Links\n\n- Website: <https://www.nvidia.com/en-us/deep-learning-ai>\n\nListed under ML Platforms & Training, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

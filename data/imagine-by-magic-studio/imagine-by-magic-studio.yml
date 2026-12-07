@@ -1,0 +1,13 @@
+name: "Imagine by Magic Studio"
+description: "Free image generator from Magic Studio: type what you imagine, choose one of 19 styles ranging from photo to anime and one of five sizes, then save the picture in a click."
+source_url: "https://magicstudio.com/imagine"
+featured: false
+category:
+  - "text-to-image"
+  - "image-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/magicstudio.com.ico"
+markdown: "## Overview\n\nFree image generator from Magic Studio: type what you imagine, choose one of 19 styles ranging from photo to anime and one of five sizes, then save the picture in a click.\n\n## Links\n\n- Website: <https://magicstudio.com/imagine>\n\nListed under Text to Image, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

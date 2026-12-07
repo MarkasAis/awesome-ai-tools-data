@@ -1,0 +1,15 @@
+name: "Pipecat"
+description: "Pipecat is an open-source Python framework for building voice and multimodal conversational agents with a pipeline architecture. It integrates with various STT, LLM, and TTS providers and supports local and cloud deployment. Licensed under MIT."
+source_url: "https://pipecat.ai/"
+featured: false
+category:
+  - "voice-assistants"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/pipecat.ai.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://pipecat.ai/>\r\n- Repository: <https://github.com/pipecat-ai/pipecat>\r\n\r\nLicense: MIT.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "Linnk AI"
+description: "Linnk AI translates Word, PDF and PowerPoint documents into 154 languages while keeping the layout, and can also summarize or convert them."
+source_url: "https://linnk.ai/"
+featured: false
+category:
+  - "translation"
+  - "pdf-tools"
+  - "summarizers"
+tags:
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/linnk.ai.ico"
+markdown: "## Overview\n\nLinnk AI translates Word, PDF and PowerPoint documents into 154 languages while keeping the layout, and can also summarize or convert them.\n\n## Links\n\n- Website: <https://linnk.ai/>\n\nListed under Translation, PDF Tools, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

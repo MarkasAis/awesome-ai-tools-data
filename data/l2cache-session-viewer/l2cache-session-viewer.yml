@@ -1,0 +1,15 @@
+name: "L2Cache Session Viewer"
+description: "A browser-based reader for session logs from Claude Code, Codex, Copilot CLI and Grok. It searches prompts and tool calls and runs offline, uploading nothing."
+source_url: "https://l2cache.app/en/tools/claude-session-viewer"
+featured: false
+category:
+  - "developer-tools"
+  - "productivity-tools"
+tags:
+  - "local"
+  - "free-plan"
+  - "privacy-focused"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/l2cache.app.ico"
+markdown: "## Overview\n\nA browser-based reader for session logs from Claude Code, Codex, Copilot CLI and Grok. It searches prompts and tool calls and runs offline, uploading nothing.\n\n## Links\n\n- Website: <https://l2cache.app/en/tools/claude-session-viewer>\n\nListed under Developer Tools, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

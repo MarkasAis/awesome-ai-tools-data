@@ -1,0 +1,14 @@
+name: "XXAI"
+description: "XXAI is a desktop app that brings writing, art and video tools together under one roof, so people avoid hopping between separate AI services."
+source_url: "https://hixx.ai/"
+featured: false
+category:
+  - "writing-assistants"
+  - "content-generators"
+  - "image-generators"
+tags:
+  - "desktop-app"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/hixx.ai.ico"
+markdown: "## Overview\n\nXXAI is a desktop app that brings writing, art and video tools together under one roof, so people avoid hopping between separate AI services.\n\n## Links\n\n- Website: <https://hixx.ai/>\n\nListed under Writing Assistants, Content Generators, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

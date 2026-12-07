@@ -1,0 +1,12 @@
+name: "monday.com"
+description: "A work management platform where AI agents handle tasks beside team members, covering planning, workflows and day-to-day operations in one workspace."
+source_url: "https://monday.com/"
+featured: false
+category:
+  - "project-management"
+  - "workflow-automation"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/monday.com.ico"
+markdown: "## Overview\n\nA work management platform where AI agents handle tasks beside team members, covering planning, workflows and day-to-day operations in one workspace.\n\n## Links\n\n- Website: <https://monday.com/>\n\nListed under Project Management, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Knowtex"
+description: "Knowtex uses voice technology to automate clinical workflows, capturing doctor and patient conversations to cut the time clinicians spend on documentation."
+source_url: "https://knowtex.ai/"
+featured: false
+category:
+  - "health-medicine"
+  - "transcription"
+  - "speech-to-text"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/knowtex.ai.ico"
+markdown: "## Overview\n\nKnowtex uses voice technology to automate clinical workflows, capturing doctor and patient conversations to cut the time clinicians spend on documentation.\n\n## Links\n\n- Website: <https://knowtex.ai/>\n\nListed under Health & Medicine, Transcription, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "PixToArt"
+description: "PixToArt is a free creation site for AI art, anime and video, using templates and many styles, including Studio Ghibli-like looks made from photos or text."
+source_url: "https://ghiblio.art/"
+featured: false
+category:
+  - "art-generators"
+  - "anime-comics"
+  - "image-to-image"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/ghiblio.art.ico"
+markdown: "## Overview\n\nPixToArt is a free creation site for AI art, anime and video, using templates and many styles, including Studio Ghibli-like looks made from photos or text.\n\n## Links\n\n- Website: <https://ghiblio.art/>\n\nListed under AI Art Generators, Anime & Comics, Image to Image.\n"
+updated_at: "2026-12-07 19:52"

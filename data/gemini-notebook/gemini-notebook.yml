@@ -1,0 +1,13 @@
+name: "Gemini Notebook"
+description: "Google's assistant for research and notes, previously NotebookLM, which analyzes the documents you upload and answers using those sources."
+source_url: "https://notebook.google/"
+featured: false
+category:
+  - "research-tools"
+  - "knowledge-management"
+  - "summarizers"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/notebook.google.ico"
+markdown: "## Overview\n\nGoogle's assistant for research and notes, previously NotebookLM, which analyzes the documents you upload and answers using those sources.\n\n## Links\n\n- Website: <https://notebook.google/>\n\nListed under Research Tools, Knowledge Bases, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

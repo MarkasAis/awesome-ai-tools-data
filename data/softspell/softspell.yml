@@ -1,0 +1,14 @@
+name: "SoftSpell"
+description: "SoftSpell, formerly Codespell, helps enterprises modernize legacy software with AI for requirements analysis, coding help, automated testing and delivery automation."
+source_url: "https://www.softspell.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "testing-qa"
+  - "devops-cloud"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/softspell.ai.ico"
+markdown: "## Overview\n\nSoftSpell, formerly Codespell, helps enterprises modernize legacy software with AI for requirements analysis, coding help, automated testing and delivery automation.\n\n## Links\n\n- Website: <https://www.softspell.ai/>\n\nListed under Code Assistants, Testing & QA, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

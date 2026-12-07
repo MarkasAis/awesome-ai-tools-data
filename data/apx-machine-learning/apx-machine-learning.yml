@@ -1,0 +1,13 @@
+name: "ApX Machine Learning"
+description: "Calculators that estimate GPU memory, token throughput and response latency across more than 500 open-weight models, together with machine learning courses."
+source_url: "https://apxml.com/"
+featured: false
+category:
+  - "learning-assistants"
+  - "courses-tutorials"
+  - "open-source-models"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/apxml.com.ico"
+markdown: "## Overview\n\nCalculators that estimate GPU memory, token throughput and response latency across more than 500 open-weight models, together with machine learning courses.\n\n## Links\n\n- Website: <https://apxml.com/>\n\nListed under Learning Assistants, Courses & Tutorials, Open-Source Models.\n"
+updated_at: "2026-12-07 19:52"

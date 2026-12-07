@@ -1,0 +1,13 @@
+name: "Crate"
+description: "Crate is an open-source distributed SQL database with native vector data types and similarity search. It scales horizontally, is PostgreSQL compatible and Apache 2.0 licensed, for RAG and real-time analytics."
+source_url: "https://cratedb.com/"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cratedb.com.ico"
+markdown: "## Overview\r\n\r\nCrate is a distributed SQL database for real-time analytics with vector support.\r\n\r\n## Features\r\n\r\n- Horizontal scaling\r\n- PostgreSQL wire compatibility\r\n- Vector data types and search\r\n- Lucene indexing\r\n- Standard SQL queries\r\n\r\n## Pricing\r\n\r\nFree open-source (Apache 2.0).\n"
+updated_at: "2026-12-07 19:52"

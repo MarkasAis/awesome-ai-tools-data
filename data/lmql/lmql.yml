@@ -1,0 +1,11 @@
+name: "LMQL"
+description: "LMQL is a language for programming how you interact with LLMs; queries blend prompt text with constraints on the model's output."
+source_url: "https://lmql.ai/"
+featured: false
+category:
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/lmql.ai.ico"
+markdown: "## Overview\n\nLMQL is a language for programming how you interact with LLMs; queries blend prompt text with constraints on the model's output.\n\n## Links\n\n- Website: <https://lmql.ai/>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

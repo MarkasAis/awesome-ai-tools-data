@@ -1,0 +1,14 @@
+name: "Boomerang"
+description: "Boomerang extends Gmail and Google Workspace with scheduling of meetings and emails, reminders, and an AI assistant for drafting."
+source_url: "https://www.boomeranggmail.com/"
+featured: false
+category:
+  - "email-assistants"
+  - "calendar-scheduling"
+tags:
+  - "browser-extension"
+  - "plugin"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/boomeranggmail.com.ico"
+markdown: "## Overview\n\nBoomerang extends Gmail and Google Workspace with scheduling of meetings and emails, reminders, and an AI assistant for drafting.\n\n## Links\n\n- Website: <https://www.boomeranggmail.com/>\n\nListed under Email Assistants, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

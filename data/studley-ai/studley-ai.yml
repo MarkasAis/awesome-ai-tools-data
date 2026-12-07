@@ -1,0 +1,13 @@
+name: "Studley AI"
+description: "Studley AI helps students prepare for exams by converting their own material, such as lecture slides, notes and videos, into flashcards, quizzes, podcasts and other study sets."
+source_url: "https://studley.ai/"
+featured: false
+category:
+  - "quizzes-flashcards"
+  - "learning-assistants"
+  - "homework-help"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/studley.ai.ico"
+markdown: "## Overview\n\nStudley AI helps students prepare for exams by converting their own material, such as lecture slides, notes and videos, into flashcards, quizzes, podcasts and other study sets.\n\n## Links\n\n- Website: <https://studley.ai/>\n\nListed under Quizzes & Flashcards, Learning Assistants, Homework Help.\n"
+updated_at: "2026-12-07 19:52"

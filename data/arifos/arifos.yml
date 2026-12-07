@@ -1,0 +1,13 @@
+name: "arifOS"
+description: "AGPL-3.0 governance kernel for MCP agents that evaluates proposed actions against policy floors F1-F13, answers one of seven wire verdicts (SEAL, HOLD, SABAR, PARTIAL, PROVISIONAL, HOLD_888, VOID), and keeps a hash-chained decision ledger. pip install arifos."
+source_url: "https://github.com/ariffazil/arifOS"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\narifOS is an AGPL-3.0 governance kernel for MCP agents.\r\n\r\n## Features\r\n\r\n- Evaluates proposed actions against policy floors F1-F13\r\n- Seven wire verdicts: SEAL, HOLD, SABAR, PARTIAL, PROVISIONAL, HOLD_888, VOID\r\n- Hash-chained decision ledger\r\n- pip install arifos\r\n\r\n## Deployment\r\n\r\nSelf-hosted\r\n\r\n## License\r\n\r\nAGPL-3.0\n"
+updated_at: "2026-12-07 19:52"

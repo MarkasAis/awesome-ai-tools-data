@@ -1,0 +1,14 @@
+name: "Moveo.AI"
+description: "Moveo.AI builds AI agents with memory for customer service, collections and payments, so each conversation improves later decisions in customer-to-cash work."
+source_url: "https://moveo.ai/"
+featured: false
+category:
+  - "customer-support"
+  - "agent-builders"
+  - "sales-assistants"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/moveo.ai.ico"
+markdown: "## Overview\n\nMoveo.AI builds AI agents with memory for customer service, collections and payments, so each conversation improves later decisions in customer-to-cash work.\n\n## Links\n\n- Website: <https://moveo.ai/>\n\nListed under Customer Support, Agent Builders & Frameworks, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

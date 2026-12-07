@@ -1,0 +1,14 @@
+name: "Instancy"
+description: "Instancy is a learning platform that brings together course delivery, learner experience and content authoring, adding AI agents and automation for healthcare and corporate trainers."
+source_url: "https://instancy.com/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+  - "workflow-automation"
+tags:
+  - "enterprise"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/instancy.com.ico"
+markdown: "## Overview\n\nInstancy is a learning platform that brings together course delivery, learner experience and content authoring, adding AI agents and automation for healthcare and corporate trainers.\n\n## Links\n\n- Website: <https://instancy.com/>\n\nListed under Courses & Tutorials, Learning Assistants, Workflow Automation.\n"
+updated_at: "2026-12-07 19:52"

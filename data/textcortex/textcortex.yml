@@ -1,0 +1,13 @@
+name: "TextCortex"
+description: "TextCortex offers a scalable text generation API built on NLP, so developers can add content creation to their own products."
+source_url: "https://textcortex.com/"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "writing-assistants"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/textcortex.com.ico"
+markdown: "## Overview\n\nTextCortex offers a scalable text generation API built on NLP, so developers can add content creation to their own products.\n\n## Links\n\n- Website: <https://textcortex.com/>\n\nListed under Model APIs & Hosting, Writing Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Readable"
+description: "Translates English PDF documents into Japanese quickly while keeping the original page layout intact."
+source_url: "https://readable.jp/"
+featured: false
+category:
+  - "translation"
+  - "pdf-tools"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/readable.jp.ico"
+markdown: "## Overview\n\nTranslates English PDF documents into Japanese quickly while keeping the original page layout intact.\n\n## Links\n\n- Website: <https://readable.jp/>\n\nListed under Translation, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

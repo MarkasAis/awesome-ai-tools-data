@@ -1,0 +1,12 @@
+name: "Regex.ai"
+description: "Regex.ai writes and explains regular expressions with AI, detecting patterns in sample text so you can pull out data without hand-crafting the pattern."
+source_url: "https://regex.ai/"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/regex.ai.ico"
+markdown: "## Overview\n\nRegex.ai writes and explains regular expressions with AI, detecting patterns in sample text so you can pull out data without hand-crafting the pattern.\n\n## Links\n\n- Website: <https://regex.ai/>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

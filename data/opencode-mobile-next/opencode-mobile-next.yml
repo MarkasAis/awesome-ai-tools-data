@@ -1,0 +1,13 @@
+name: "OpenCode Mobile Next"
+description: "This independent Android app lets you run coding agents like Claude Code and OpenCode directly on a phone, or remotely follow and guide the ones running on your computer, including tool approvals and diffs."
+source_url: "https://github.com/Eslamasabry/opencode-mobile-next"
+featured: false
+category:
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "mobile-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThis independent Android app lets you run coding agents like Claude Code and OpenCode directly on a phone, or remotely follow and guide the ones running on your computer, including tool approvals and diffs.\n\n## Links\n\n- Repository: <https://github.com/Eslamasabry/opencode-mobile-next>\n\nLicense: MIT.\n\nListed under Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

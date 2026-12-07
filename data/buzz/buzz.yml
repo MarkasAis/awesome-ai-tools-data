@@ -1,0 +1,14 @@
+name: "Buzz"
+description: "Buzz is an AI sales development rep that finds B2B buyers showing purchase intent and runs personalized outbound messaging across several channels."
+source_url: "https://buzz.ai/"
+featured: false
+category:
+  - "sales-assistants"
+  - "lead-generation"
+  - "email-assistants"
+tags:
+  - "free-plan"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/buzz.ai.ico"
+markdown: "## Overview\n\nBuzz is an AI sales development rep that finds B2B buyers showing purchase intent and runs personalized outbound messaging across several channels.\n\n## Links\n\n- Website: <https://buzz.ai/>\n\nListed under Sales Assistants, Lead Generation, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

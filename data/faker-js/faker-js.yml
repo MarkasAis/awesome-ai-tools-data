@@ -1,0 +1,12 @@
+name: "Faker.js"
+description: "Standard fake data library, often paired with AI for context-aware data."
+source_url: "https://github.com/faker-js/faker"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Faker.js\r\n\r\n## Overview\r\n\r\nFaker.js is a standard fake data library, often paired with AI for context-aware data.\r\n\r\n## Features\r\n\r\n- Fake data generation\r\n- JavaScript library\r\n- Open source\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"

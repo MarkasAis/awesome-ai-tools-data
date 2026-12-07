@@ -1,0 +1,13 @@
+name: "Drift"
+description: "Drift is a conversational marketing and sales platform with AI chatbots that qualify leads and support website visitors, integrating with CRM and marketing tools."
+source_url: "https://www.drift.com/"
+featured: false
+category:
+  - "chatbot-builders"
+tags:
+  - "free-plan"
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/drift.com.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://www.drift.com/>\n"
+updated_at: "2026-12-07 19:52"

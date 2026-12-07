@@ -1,0 +1,12 @@
+name: "MOSS (Fudan University)"
+description: "MOSS is an open-source conversational language model from Fudan University's NLP lab, announced in April 2023 as China's first with plugin support. It is Apache-2.0 licensed and has a public API."
+source_url: "https://github.com/OpenMOSS/MOSS"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nMOSS is an open-source conversational language model developed by Fudan University's Natural Language Processing Lab. Announced in April 2023, it was described as the first open-source conversational language model in China with plugin enhancements.\r\n\r\n## Architecture\r\n\r\n- **Type**: Transformer-based conversational language model\r\n- **License**: Apache-2.0\r\n- **Training Data**: Primarily Chinese and English text corpora\r\n\r\n## Capabilities\r\n\r\n- Bilingual Chinese-English conversation\r\n- Plugin-enhanced functionality (tool use, external data access)\r\n- Public API access for developers and researchers\r\n- Open model weights and training code\r\n\r\n## Significance\r\n\r\n- First open-source conversational LLM in China with plugin support\r\n- Helped catalyze academic and community interest in Chinese open-source language models\r\n- Released under a permissive Apache-2.0 license enabling commercial and research use\r\n\r\n## Deployment\r\n\r\n- Public API available for testing and integration\r\n- Model code shared openly on GitHub\r\n- Weights available on Hugging Face\r\n\r\n## Context\r\n\r\nMOSS represents an important milestone in the Chinese open-source AI field, emerging from academic research at one of China's premier universities. Its release preceded the wave of Chinese tech giants open-sourcing their LLMs.\n"
+updated_at: "2026-12-07 19:52"

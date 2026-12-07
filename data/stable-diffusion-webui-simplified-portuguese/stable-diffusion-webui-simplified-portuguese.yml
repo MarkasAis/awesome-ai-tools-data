@@ -1,0 +1,13 @@
+name: "Stable Diffusion WebUI Simplified (Portuguese)"
+description: "A Portuguese-language Colab notebook that lets you run the Stable Diffusion web UI for free in Google Colab."
+source_url: "https://colab.research.google.com/github/filipecalegario/awesome-generative-deep-art/blob/main/StableDiffusion_WebUI_Simplified.ipynb"
+featured: false
+category:
+  - "text-to-image"
+  - "image-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/colab.research.google.com.ico"
+markdown: "## Overview\n\nA Portuguese-language Colab notebook that lets you run the Stable Diffusion web UI for free in Google Colab.\n\n## Links\n\n- Website: <https://colab.research.google.com/github/filipecalegario/awesome-generative-deep-art/blob/main/StableDiffusion_WebUI_Simplified.ipynb>\n\nListed under Text to Image, AI Image Generators.\n"
+updated_at: "2026-12-07 19:52"

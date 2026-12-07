@@ -1,0 +1,12 @@
+name: "TypeChat"
+description: "TypeChat is a Microsoft library for creating natural-language interfaces from types, applying schema engineering instead of conventional function calling."
+source_url: "https://github.com/microsoft/TypeChat"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTypeChat is a Microsoft library for creating natural-language interfaces from types, applying schema engineering instead of conventional function calling.\n\n## Links\n\n- Repository: <https://github.com/microsoft/TypeChat>\n\nLicense: MIT.\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

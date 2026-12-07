@@ -1,0 +1,13 @@
+name: "Move AI"
+description: "Move AI captures motion from ordinary video without markers and produces 3D animation data, cutting production time and cost for animators and games."
+source_url: "https://move.ai/"
+featured: false
+category:
+  - "animation"
+  - "3d-generators"
+  - "games-game-dev"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/move.ai.ico"
+markdown: "## Overview\n\nMove AI captures motion from ordinary video without markers and produces 3D animation data, cutting production time and cost for animators and games.\n\n## Links\n\n- Website: <https://move.ai/>\n\nListed under Animation & Cartoons, 3D Model Generators, Games & Game Development.\n"
+updated_at: "2026-12-07 19:52"

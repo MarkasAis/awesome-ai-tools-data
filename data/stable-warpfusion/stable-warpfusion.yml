@@ -1,0 +1,12 @@
+name: "Stable WarpFusion"
+description: "Stable WarpFusion restyles video by using Stable Diffusion to condition each frame, and the creator releases it to Patreon supporters."
+source_url: "https://www.patreon.com/sxela"
+featured: false
+category:
+  - "video-to-video"
+  - "animation"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/patreon.com.ico"
+markdown: "## Overview\n\nStable WarpFusion restyles video by using Stable Diffusion to condition each frame, and the creator releases it to Patreon supporters.\n\n## Links\n\n- Website: <https://www.patreon.com/sxela>\n\nListed under Video to Video, Animation & Cartoons.\n"
+updated_at: "2026-12-07 19:52"

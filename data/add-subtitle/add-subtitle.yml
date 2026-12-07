@@ -1,0 +1,14 @@
+name: "Add Subtitle"
+description: "Translate videos, dub voices and add subtitles in the browser, in over 100 languages. A free trial is available."
+source_url: "https://addsubtitle.ai/"
+featured: false
+category:
+  - "captions-subtitles"
+  - "video-translation-dubbing"
+tags:
+  - "multilingual"
+  - "free-trial"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/addsubtitle.ai.ico"
+markdown: "## Overview\n\nTranslate videos, dub voices and add subtitles in the browser, in over 100 languages. A free trial is available.\n\n## Links\n\n- Website: <https://addsubtitle.ai/>\n\nListed under Captions & Subtitles, Video Translation & Dubbing.\n"
+updated_at: "2026-12-07 19:52"

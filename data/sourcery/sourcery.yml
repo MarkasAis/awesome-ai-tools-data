@@ -1,0 +1,13 @@
+name: "Sourcery"
+description: "Sourcery reviews code with AI across more than 30 programming languages, aiming to catch issues in pull requests and in the output of coding agents. A free trial is available."
+source_url: "https://sourcery.ai/"
+featured: false
+category:
+  - "code-review"
+tags:
+  - "free-trial"
+  - "multilingual"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/sourcery.ai.ico"
+markdown: "## Overview\n\nSourcery reviews code with AI across more than 30 programming languages, aiming to catch issues in pull requests and in the output of coding agents. A free trial is available.\n\n## Links\n\n- Website: <https://sourcery.ai/>\n\nListed under Code Review.\n"
+updated_at: "2026-12-07 19:52"

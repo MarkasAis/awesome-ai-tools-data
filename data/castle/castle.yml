@@ -1,0 +1,13 @@
+name: "Castle"
+description: "Castle supplies SDKs and APIs that watch user behavior, block bots and stop account abuse and fraud inside web and mobile apps."
+source_url: "https://castle.io/"
+featured: false
+category:
+  - "ai-security"
+  - "monitoring-logs"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/castle.io.ico"
+markdown: "## Overview\n\nCastle supplies SDKs and APIs that watch user behavior, block bots and stop account abuse and fraud inside web and mobile apps.\n\n## Links\n\n- Website: <https://castle.io/>\n\nListed under AI Security, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

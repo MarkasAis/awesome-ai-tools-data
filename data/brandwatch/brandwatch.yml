@@ -1,0 +1,12 @@
+name: "Brandwatch"
+description: "Consumer intelligence platform for social listening and brand monitoring at scale. Provides enterprise-grade analytics for tracking brand presence across digital channels including AI-relevant conversations."
+source_url: "https://brandwatch.com/"
+featured: false
+category:
+  - "ai-search-visibility"
+tags:
+  - "enterprise"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/brandwatch.com.ico"
+markdown: "## Overview\r\n\r\nBrandwatch is a consumer intelligence platform offering social listening and brand monitoring capabilities at enterprise scale.\r\n\r\n## Features\r\n\r\n- Consumer intelligence and social listening\r\n- Enterprise-scale brand monitoring\r\n- Brand presence tracking across digital channels\r\n- AI-relevant conversation monitoring\r\n\r\n## Pricing\r\n\r\nPaid enterprise platform; specific pricing not disclosed on the listing page.\n"
+updated_at: "2026-12-07 19:52"

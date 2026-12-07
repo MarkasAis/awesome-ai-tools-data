@@ -1,0 +1,13 @@
+name: "dtreeviz"
+description: "A Python library that draws decision trees and helps interpret the models built from them."
+source_url: "https://github.com/parrt/dtreeviz"
+featured: false
+category:
+  - "ai-governance"
+  - "ml-platforms"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA Python library that draws decision trees and helps interpret the models built from them.\n\n## Links\n\n- Repository: <https://github.com/parrt/dtreeviz>\n\nLicense: MIT.\n\nListed under AI Governance & Safety, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

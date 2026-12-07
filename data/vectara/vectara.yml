@@ -1,0 +1,11 @@
+name: "Vectara"
+description: "Managed vector database platform for semantic search and retrieval augmented generation (RAG) in AI applications."
+source_url: "https://vectara.com/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/vectara.com.ico"
+markdown: "## Overview\r\n\r\nTurnpike platform for LLM-powered search and RAG with built-in vector indexing.\r\n\r\n## Features\r\n\r\n- Automatic data ingestion and indexing\r\n- Grounded generation to reduce hallucinations\r\n- Enterprise-grade security\r\n\r\n## Pricing\r\n\r\nUsage-based pricing.\n"
+updated_at: "2026-12-07 19:52"

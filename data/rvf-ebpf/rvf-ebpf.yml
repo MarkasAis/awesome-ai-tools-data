@@ -1,0 +1,11 @@
+name: "rvf-ebpf"
+description: "eBPF-based kernel-level networking filters (XDP, TC) with encryption enforcement and access controls for secure vector data flows. Enables enterprise data privacy in RuVector deployments with compliance monitoring. More efficient than open-source eBPF tools with vector-optimized filtering."
+source_url: "https://crates.io/crates/rvf-ebpf"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/crates.io.ico"
+markdown: "## Overview\r\n\r\nImplements eBPF programs for efficient packet processing in RVF environments.\r\n\r\n## Features\r\n\r\n- XDP/TC/socket eBPF programs\r\n- Optimized for vector data\r\n- Integration with RVF kernel\r\n\r\n## Pricing\r\n\r\nOpen source under MIT license.\n"
+updated_at: "2026-12-07 19:52"

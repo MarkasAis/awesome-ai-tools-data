@@ -1,0 +1,13 @@
+name: "Payload CMS"
+description: "Payload is a TypeScript and React framework for developers who build apps, with a headless content management system at its core."
+source_url: "https://payloadcms.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "app-builders"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/payloadcms.com.ico"
+markdown: "## Overview\n\nPayload is a TypeScript and React framework for developers who build apps, with a headless content management system at its core.\n\n## Links\n\n- Website: <https://payloadcms.com/>\n\nListed under Developer Tools, AI App Builders.\n"
+updated_at: "2026-12-07 19:52"

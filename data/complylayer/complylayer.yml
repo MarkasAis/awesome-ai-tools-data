@@ -1,0 +1,13 @@
+name: "ComplyLayer"
+description: "ComplyLayer is an AI inventory, risk classification, role-scoped documents and Article 4 acknowledgement records platform for EU AI Act compliance management."
+source_url: "https://complylayer.com/"
+featured: false
+category:
+  - "ai-governance"
+tags:
+  - "enterprise"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/complylayer.com.ico"
+markdown: "## Overview\r\n\r\nComplyLayer is a compliance platform providing AI inventory management, risk classification, role-scoped documents, and Article 4 acknowledgement records for EU AI Act compliance.\r\n\r\n## Features\r\n\r\n- AI inventory management\r\n- Risk classification\r\n- Role-scoped documents\r\n- Article 4 acknowledgement records\r\n- Compliance management\r\n\r\n## Pricing\r\n\r\nPricing information is not publicly disclosed; contact ComplyLayer for details.\n"
+updated_at: "2026-12-07 19:52"

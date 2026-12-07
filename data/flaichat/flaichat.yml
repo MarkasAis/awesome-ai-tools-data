@@ -1,0 +1,13 @@
+name: "FlaiChat"
+description: "FlaiChat is a messaging app for families and groups who speak different languages, with instant automatic translation and voice translation that keeps your own voice."
+source_url: "https://flai.chat/"
+featured: false
+category:
+  - "translation"
+  - "voice-translation"
+tags:
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/flai.chat.ico"
+markdown: "## Overview\n\nFlaiChat is a messaging app for families and groups who speak different languages, with instant automatic translation and voice translation that keeps your own voice.\n\n## Links\n\n- Website: <https://flai.chat/>\n\nListed under Translation, Voice Translation.\n"
+updated_at: "2026-12-07 19:52"

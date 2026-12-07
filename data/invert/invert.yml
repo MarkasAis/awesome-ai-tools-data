@@ -1,0 +1,13 @@
+name: "Invert"
+description: "Invert is a data platform for bioprocess teams in biopharma, synthetic biology and contract manufacturing, cleaning and structuring data for analysis and prediction."
+source_url: "https://invertbio.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "ml-platforms"
+tags:
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/invertbio.com.ico"
+markdown: "## Overview\n\nInvert is a data platform for bioprocess teams in biopharma, synthetic biology and contract manufacturing, cleaning and structuring data for analysis and prediction.\n\n## Links\n\n- Website: <https://invertbio.com/>\n\nListed under Data Analysis & BI, ML Platforms & Training.\n"
+updated_at: "2026-12-07 19:52"

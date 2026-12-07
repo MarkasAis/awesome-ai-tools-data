@@ -1,0 +1,14 @@
+name: "Salt Security"
+description: "Salt Security covers the whole life of agentic AI, from discovering APIs and MCP servers to managing security posture and blocking threats."
+source_url: "https://salt.security/"
+featured: false
+category:
+  - "ai-security"
+  - "monitoring-logs"
+tags:
+  - "api"
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/salt.security.ico"
+markdown: "## Overview\n\nSalt Security covers the whole life of agentic AI, from discovering APIs and MCP servers to managing security posture and blocking threats.\n\n## Links\n\n- Website: <https://salt.security/>\n\nListed under AI Security, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

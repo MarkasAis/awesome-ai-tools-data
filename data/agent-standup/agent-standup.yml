@@ -1,0 +1,17 @@
+name: "Agent Standup"
+description: "Agent Standup turns Mistral Vibe, Codex and Claude Code sessions into an animated team call that shows which agent is busy, stuck or waiting on you, with a VS Code extension, CLI and Mac app."
+source_url: "https://agent-standup.com/"
+featured: false
+category:
+  - "developer-tools"
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "plugin"
+  - "cli"
+  - "desktop-app"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/agent-standup.com.ico"
+markdown: "## Overview\n\nAgent Standup turns Mistral Vibe, Codex and Claude Code sessions into an animated team call that shows which agent is busy, stuck or waiting on you, with a VS Code extension, CLI and Mac app.\n\n## Links\n\n- Website: <https://agent-standup.com/>\n\nListed under Developer Tools, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

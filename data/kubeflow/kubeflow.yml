@@ -1,0 +1,14 @@
+name: "Kubeflow"
+description: "Kubeflow is an open-source toolkit that makes deploying machine learning workflows on Kubernetes simple and automated, with pipelines and model serving."
+source_url: "https://www.kubeflow.org/"
+featured: false
+category:
+  - "ml-platforms"
+  - "devops-cloud"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/kubeflow.org.ico"
+markdown: "## Overview\n\nKubeflow is an open-source toolkit that makes deploying machine learning workflows on Kubernetes simple and automated, with pipelines and model serving.\n\n## Links\n\n- Website: <https://www.kubeflow.org/>\n\nListed under ML Platforms & Training, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "ToonCrafter"
+description: "ToonCrafter animates cartoon scenes by generating the in-between motion for still images, using an image-to-video diffusion approach."
+source_url: "https://toon-crafter.com/"
+featured: false
+category:
+  - "animation"
+  - "image-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/toon-crafter.com.ico"
+markdown: "## Overview\n\nToonCrafter animates cartoon scenes by generating the in-between motion for still images, using an image-to-video diffusion approach.\n\n## Links\n\n- Website: <https://toon-crafter.com/>\n\nListed under Animation & Cartoons, Image to Video.\n"
+updated_at: "2026-12-07 19:52"

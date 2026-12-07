@@ -1,0 +1,14 @@
+name: "DeepEval"
+description: "DeepEval is an open-source evaluation framework for LLM applications. It provides unit-testing style metrics for RAG, agents, and generative models, integrating with pytest."
+source_url: "https://deepeval.com/"
+featured: false
+category:
+  - "llmops-observability"
+  - "vector-databases"
+tags:
+  - "open-source"
+  - "self-hosted"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/deepeval.com.ico"
+markdown: "## Pricing\r\n\r\nOpen Source.\r\n\r\n## Links\r\n\r\n- Website: <https://deepeval.com/>\r\n- Repository: <https://github.com/confident-ai/deepeval>\r\n\r\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "HugeGraph"
+description: "HugeGraph is a graph-enhanced vector database for hybrid graph and vector search in knowledge graph RAG. It supports graph queries with HNSW and DiskANN vector indexes for multi-hop retrieval."
+source_url: "https://hugegraph.apache.org/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/hugegraph.apache.org.ico"
+markdown: "## Overview\r\n\r\nDistributed graph with vectors.\r\n\r\n## Use Cases\r\n- Knowledge graphs\r\n- KG-RAG\r\n\r\n## Comparisons\r\nVs pure vector: Native graph modeling.\r\n\r\n## Pricing\r\nApache 2.0 free.\n"
+updated_at: "2026-12-07 19:52"

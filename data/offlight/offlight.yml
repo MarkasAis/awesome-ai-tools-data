@@ -1,0 +1,13 @@
+name: "OFFLIGHT"
+description: "OFFLIGHT collects to-dos from Slack, Gmail and Notion, schedules your day the way a chief of staff would, and does the work while you steer."
+source_url: "https://offlight.work/"
+featured: false
+category:
+  - "productivity-tools"
+  - "calendar-scheduling"
+  - "personal-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/offlight.work.ico"
+markdown: "## Overview\n\nOFFLIGHT collects to-dos from Slack, Gmail and Notion, schedules your day the way a chief of staff would, and does the work while you steer.\n\n## Links\n\n- Website: <https://offlight.work/>\n\nListed under Productivity Tools, Calendar & Scheduling, Personal Assistants.\n"
+updated_at: "2026-12-07 19:52"

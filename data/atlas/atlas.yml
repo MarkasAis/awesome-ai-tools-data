@@ -1,0 +1,13 @@
+name: "Atlas"
+description: "Atlas is a research workspace where you ask questions through mind maps, organize findings, review wider literature, and trace every answer back to its sources."
+source_url: "https://atlasworkspace.ai/"
+featured: false
+category:
+  - "research-tools"
+  - "mind-maps"
+  - "knowledge-management"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/atlasworkspace.ai.ico"
+markdown: "## Overview\n\nAtlas is a research workspace where you ask questions through mind maps, organize findings, review wider literature, and trace every answer back to its sources.\n\n## Links\n\n- Website: <https://atlasworkspace.ai/>\n\nListed under Research Tools, Mind Maps, Knowledge Bases.\n"
+updated_at: "2026-12-07 19:52"

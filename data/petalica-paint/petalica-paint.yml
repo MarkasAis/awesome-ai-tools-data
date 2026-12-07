@@ -1,0 +1,12 @@
+name: "Petalica Paint"
+description: "An AI painting tool, earlier known as PaintsChainer, that colors drawings in a range of styles."
+source_url: "https://petalica.com/"
+featured: false
+category:
+  - "art-generators"
+  - "illustration"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/petalica.com.ico"
+markdown: "## Overview\n\nAn AI painting tool, earlier known as PaintsChainer, that colors drawings in a range of styles.\n\n## Links\n\n- Website: <https://petalica.com/>\n\nListed under AI Art Generators, Illustration Generators.\n"
+updated_at: "2026-12-07 19:52"

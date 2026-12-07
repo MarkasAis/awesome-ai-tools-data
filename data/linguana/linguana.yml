@@ -1,0 +1,14 @@
+name: "Linguana"
+description: "Linguana translates a website into more than 100 languages with AI and tunes it for multilingual SEO, without code or technical skills."
+source_url: "https://linguana.io/"
+featured: false
+category:
+  - "translation"
+  - "seo-tools"
+tags:
+  - "no-code"
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/linguana.io.ico"
+markdown: "## Overview\n\nLinguana translates a website into more than 100 languages with AI and tunes it for multilingual SEO, without code or technical skills.\n\n## Links\n\n- Website: <https://linguana.io/>\n\nListed under Translation, SEO.\n"
+updated_at: "2026-12-07 19:52"

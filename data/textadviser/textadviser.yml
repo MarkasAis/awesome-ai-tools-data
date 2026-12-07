@@ -1,0 +1,13 @@
+name: "TextAdviser"
+description: "TextAdviser is an AI writing helper that fixes grammar, checks for copied text, paraphrases and summarizes, and includes a chat for polishing content."
+source_url: "https://textadviser.com/"
+featured: false
+category:
+  - "grammar-checkers"
+  - "plagiarism-checkers"
+  - "rewriting-paraphrasing"
+tags: []
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/textadviser.com.ico"
+markdown: "## Overview\n\nTextAdviser is an AI writing helper that fixes grammar, checks for copied text, paraphrases and summarizes, and includes a chat for polishing content.\n\n## Links\n\n- Website: <https://textadviser.com/>\n\nListed under Grammar & Spelling Checkers, Plagiarism Checkers, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Coursebox"
+description: "Coursebox builds a full online course, including quizzes, videos and role-play scenarios, from a prompt or your own files, and includes an LMS. Starting costs nothing."
+source_url: "https://coursebox.ai/"
+featured: false
+category:
+  - "courses-tutorials"
+  - "quizzes-flashcards"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/coursebox.ai.ico"
+markdown: "## Overview\n\nCoursebox builds a full online course, including quizzes, videos and role-play scenarios, from a prompt or your own files, and includes an LMS. Starting costs nothing.\n\n## Links\n\n- Website: <https://coursebox.ai/>\n\nListed under Courses & Tutorials, Quizzes & Flashcards.\n"
+updated_at: "2026-12-07 19:52"

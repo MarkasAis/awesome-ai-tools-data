@@ -1,0 +1,13 @@
+name: "Norton Neo"
+description: "A browser from Norton that stops threats, adverts and trackers, with a VPN built in and a privacy-minded AI helper."
+source_url: "https://neobrowser.ai/"
+featured: false
+category:
+  - "browser-assistants"
+  - "ai-search-engines"
+tags:
+  - "privacy-focused"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/neobrowser.ai.ico"
+markdown: "## Overview\n\nA browser from Norton that stops threats, adverts and trackers, with a VPN built in and a privacy-minded AI helper.\n\n## Links\n\n- Website: <https://neobrowser.ai/>\n\nListed under Browser Assistants & Extensions, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

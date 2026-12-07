@@ -1,0 +1,13 @@
+name: "iNRI"
+description: "A financial app for Indians overseas that handles investments, taxes, money transfers home and paperwork, with expert advice and AI tools for staying compliant."
+source_url: "https://goinri.com/"
+featured: false
+category:
+  - "investing-trading"
+  - "tax"
+tags:
+  - "mobile-app"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/goinri.com.ico"
+markdown: "## Overview\n\nA financial app for Indians overseas that handles investments, taxes, money transfers home and paperwork, with expert advice and AI tools for staying compliant.\n\n## Links\n\n- Website: <https://goinri.com/>\n\nListed under Investing & Trading, Tax.\n"
+updated_at: "2026-12-07 19:52"

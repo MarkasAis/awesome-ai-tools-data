@@ -1,0 +1,13 @@
+name: "Talent Job Seeker"
+description: "This platform offers AI-guided microlearning with personal coaches, short lessons and spaced repetition for people upskilling or changing careers, alongside a skills-based remote job board."
+source_url: "https://talentjobseeker.com/"
+featured: false
+category:
+  - "job-search"
+  - "coaching"
+  - "courses-tutorials"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/talentjobseeker.com.ico"
+markdown: "## Overview\n\nThis platform offers AI-guided microlearning with personal coaches, short lessons and spaced repetition for people upskilling or changing careers, alongside a skills-based remote job board.\n\n## Links\n\n- Website: <https://talentjobseeker.com/>\n\nListed under Job Search, Coaching, Courses & Tutorials.\n"
+updated_at: "2026-12-07 19:52"

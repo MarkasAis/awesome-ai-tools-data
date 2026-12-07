@@ -1,0 +1,13 @@
+name: "Den"
+description: "Den is a shared place for Claude and ChatGPT users, combining chats, documents and AI agents in one workspace."
+source_url: "https://den.talk/"
+featured: false
+category:
+  - "team-collaboration"
+  - "agent-builders"
+  - "ai-chatbots"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/den.talk.ico"
+markdown: "## Overview\n\nDen is a shared place for Claude and ChatGPT users, combining chats, documents and AI agents in one workspace.\n\n## Links\n\n- Website: <https://den.talk/>\n\nListed under Team Collaboration, Agent Builders & Frameworks, AI Chatbots.\n"
+updated_at: "2026-12-07 19:52"

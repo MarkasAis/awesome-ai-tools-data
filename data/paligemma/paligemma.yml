@@ -1,0 +1,12 @@
+name: "PaliGemma"
+description: "Google's open vision-language model combining SigLIP (image encoder) and Gemma-2B (text decoder). Excels at image captioning, visual QA, text understanding in images, object detection, and segmentation."
+source_url: "https://gemma.ai/models/paligemma"
+featured: false
+category:
+  - "open-source-models"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/gemma.ai.ico"
+markdown: "## Overview\r\n\r\nPaliGemma is an open vision-language model from Google built on open components. It combines the SigLIP-So400m vision encoder with the Gemma-2B language model, creating a powerful tool for vision-language understanding.\r\n\r\n## Architecture\r\n\r\n- Image Encoder: SigLIP-So400m\r\n- Text Decoder: Gemma-2B\r\n- Design: Modular and open\r\n- License: Open weights\r\n\r\n## Core Capabilities\r\n\r\n- **Image Captioning**: Generate descriptions from images\r\n- **Visual Question Answering**: Answer questions about image content\r\n- **Text in Images**: Extract and understand text within images\r\n- **Object Detection**: Identify and locate objects\r\n- **Image Segmentation**: Precise pixel-level understanding\r\n\r\n## Fine-Tuning Performance\r\n\r\nDemonstrates class-leading fine-tune performance across diverse vision-language tasks, making it ideal for:\r\n- Custom domain adaptation\r\n- Specialized use cases\r\n- Research and experimentation\r\n\r\n## Advantages\r\n\r\n- Built from open components (reproducible)\r\n- Relatively small size (Gemma-2B based)\r\n- Strong performance across tasks\r\n- Easy to fine-tune\r\n- Transparent architecture\r\n\r\n## Use Cases\r\n\r\n- Document understanding\r\n- Medical image analysis\r\n- E-commerce product analysis\r\n- Accessibility applications\r\n- Educational technology\r\n- Autonomous systems\r\n\r\n## Deployment\r\n\r\n- Local inference support\r\n- Cloud deployment compatible\r\n- Edge device deployment possible\r\n- Fine-tuning on custom datasets\r\n\r\n## Community\r\n\r\nPart of Google's broader Gemma family, with extensive documentation and examples available.\n"
+updated_at: "2026-12-07 19:52"

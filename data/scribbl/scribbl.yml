@@ -1,0 +1,14 @@
+name: "Scribbl"
+description: "Scribbl takes meeting notes for Teams, Zoom and Google Meet without adding a bot to the call, and passes the notes to ChatGPT or Claude. It is free."
+source_url: "https://www.scribbl.co/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "recorders-note-takers"
+tags:
+  - "browser-extension"
+  - "free-plan"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/scribbl.co.ico"
+markdown: "## Overview\n\nScribbl takes meeting notes for Teams, Zoom and Google Meet without adding a bot to the call, and passes the notes to ChatGPT or Claude. It is free.\n\n## Links\n\n- Website: <https://www.scribbl.co/>\n\nListed under Meeting Assistants, Recorders & Note Takers.\n"
+updated_at: "2026-12-07 19:52"

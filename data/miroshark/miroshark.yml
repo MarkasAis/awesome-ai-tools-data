@@ -1,0 +1,13 @@
+name: "MiroShark"
+description: "Universal swarm-intelligence engine exposed as a paid API via x402. POST a scenario to the /x402/run surface where hundreds of grounded LLM personas simulate Twitter, Reddit, and prediction markets hour-by-hour, returning an analytical report. Settles in USDC on Base via x402. Open source on GitHub."
+source_url: "https://github.com/aeonfun/MiroShark"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "open-source"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\r\n\r\nMiroShark is a universal swarm-intelligence engine exposed as a paid API via x402.\r\n\r\n## Features\r\n\r\n- POST a scenario to the `/x402/run` surface\r\n- Hundreds of grounded LLM personas simulate Twitter, Reddit, and prediction markets hour-by-hour\r\n- Returns an analytical report\r\n- Settles in USDC on Base via x402\r\n\r\n## Pricing\r\n\r\nPaid via x402 USDC on Base.\r\n\r\n## Deployment\r\n\r\nCloud-hosted API.\r\n\r\n## Integrations\r\n\r\n- x402 payment protocol\r\n- Base network (USDC)\n"
+updated_at: "2026-12-07 19:52"

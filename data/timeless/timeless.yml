@@ -1,0 +1,13 @@
+name: "Timeless"
+description: "Timeless is a Windows meeting app that converts what your team discusses into action items and follow-through."
+source_url: "https://timeless.day/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "recorders-note-takers"
+tags:
+  - "desktop-app"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/timeless.day.ico"
+markdown: "## Overview\n\nTimeless is a Windows meeting app that converts what your team discusses into action items and follow-through.\n\n## Links\n\n- Website: <https://timeless.day/>\n\nListed under Meeting Assistants, Recorders & Note Takers.\n"
+updated_at: "2026-12-07 19:52"

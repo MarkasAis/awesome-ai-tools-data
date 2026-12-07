@@ -1,0 +1,14 @@
+name: "Netwrck"
+description: "Netwrck lets people chat with AI characters, roleplay, generate art, join chatrooms with AI or human friends, and use helper tools for planning and programming. It also has a character chat API."
+source_url: "https://netwrck.com/"
+featured: false
+category:
+  - "characters-companions"
+  - "art-generators"
+  - "fun-tools"
+tags:
+  - "api"
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/netwrck.com.ico"
+markdown: "## Overview\n\nNetwrck lets people chat with AI characters, roleplay, generate art, join chatrooms with AI or human friends, and use helper tools for planning and programming. It also has a character chat API.\n\n## Links\n\n- Website: <https://netwrck.com/>\n\nListed under Characters & Companions, AI Art Generators, Fun Tools.\n"
+updated_at: "2026-12-07 19:52"

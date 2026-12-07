@@ -1,0 +1,14 @@
+name: "Zebracat AI"
+description: "Zebracat makes social videos ready to post from a plain idea, handling the script, an AI voice, the visuals and scheduled publishing. It needs no editing skill and starts free."
+source_url: "https://zebracat.ai/"
+featured: false
+category:
+  - "text-to-video"
+  - "video-generators"
+  - "short-clips"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/zebracat.ai.ico"
+markdown: "## Overview\n\nZebracat makes social videos ready to post from a plain idea, handling the script, an AI voice, the visuals and scheduled publishing. It needs no editing skill and starts free.\n\n## Links\n\n- Website: <https://zebracat.ai/>\n\nListed under Text to Video, AI Video Generators, Short Clips & Repurposing.\n"
+updated_at: "2026-12-07 19:52"

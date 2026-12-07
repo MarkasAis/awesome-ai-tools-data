@@ -1,0 +1,12 @@
+name: "Apache MXNet"
+description: "Apache MXNet is a deep learning library for building and training neural networks, designed to be flexible and efficient."
+source_url: "https://mxnet.apache.org/"
+featured: false
+category:
+  - "ml-platforms"
+  - "developer-tools"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/mxnet.apache.org.ico"
+markdown: "## Overview\n\nApache MXNet is a deep learning library for building and training neural networks, designed to be flexible and efficient.\n\n## Links\n\n- Website: <https://mxnet.apache.org/>\n\nListed under ML Platforms & Training, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

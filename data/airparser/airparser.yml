@@ -1,0 +1,14 @@
+name: "Airparser"
+description: "Airparser automatically pulls structured fields from emails, PDFs and other files, offering webhooks, a REST API, GDPR compliance, 6,000+ integrations and no coding."
+source_url: "https://airparser.com/"
+featured: false
+category:
+  - "document-extraction"
+  - "ocr"
+tags:
+  - "api"
+  - "no-code"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/airparser.com.ico"
+markdown: "## Overview\n\nAirparser automatically pulls structured fields from emails, PDFs and other files, offering webhooks, a REST API, GDPR compliance, 6,000+ integrations and no coding.\n\n## Links\n\n- Website: <https://airparser.com/>\n\nListed under Document Extraction, OCR.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "Mirascope"
+description: "Lightweight Python toolkit for LLM application development that provides modular building blocks with a unified interface across providers, emphasizing Python-first design without unnecessary abstractions."
+source_url: "https://mirascope.com/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/mirascope.com.ico"
+markdown: "## Overview\r\n\r\nMirascope is described as the \"LLM Anti-Framework\" - a Python toolkit that allows you to use any frontier LLM with one unified interface. It follows a \"use-when-you-need\" design philosophy, offering modular building blocks you can drop into existing workflows without imposing heavy abstractions.\r\n\r\n## Philosophy\r\n\r\nThink of Mirascope as the \"React\" of LLM development, where provider native APIs are HTML/CSS, and agent frameworks are Angular. It provides building blocks for developing LLM-powered applications without unnecessary constraints.\r\n\r\n## Features\r\n\r\n- **Python-First Approach**: Developing with Mirascope feels like writing regular Python code with native functions and function chaining\r\n- **Unified Interface**: The @llm.call decorator specifies provider and model, allowing you to use LLMs as regular Python functions\r\n- **Response Validation**: Pydantic-based response_model enforces schemas and automatically converts, validates, and constrains model outputs\r\n- **Consistent Streaming**: Unified streaming interface across different LLM providers for real-time response processing\r\n- **Multi-Provider Support**: Works with OpenAI, Anthropic, Google, and other major LLM providers\r\n- **Type Safety**: Built-in type checking and IDE support\r\n\r\n## Installation\r\n\r\n```bash\r\npip install mirascope\r\n# or\r\nuv add mirascope\r\n```\r\n\r\n## Use Cases\r\n\r\n- Building LLM applications without framework lock-in\r\n- Creating agents with real-time feedback\r\n- Integrating multiple LLM providers in a single application\r\n- Developing structured output systems with validation\r\n- Building production-ready RAG pipelines\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

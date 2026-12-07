@@ -1,0 +1,15 @@
+name: "Quorus"
+description: "Quorus lets agents from OpenCode, Codex and Claude Code join shared rooms on your machine, answer when mentioned, use separate git worktrees and check each other's commits."
+source_url: "https://github.com/Quorus-dev/Quorus"
+featured: false
+category:
+  - "agent-infrastructure"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "cli"
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nQuorus lets agents from OpenCode, Codex and Claude Code join shared rooms on your machine, answer when mentioned, use separate git worktrees and check each other's commits.\n\n## Links\n\n- Repository: <https://github.com/Quorus-dev/Quorus>\n\nLicense: MIT.\n\nListed under Agent Infrastructure, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

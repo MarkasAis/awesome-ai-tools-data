@@ -1,0 +1,13 @@
+name: "Town"
+description: "Town is a personal assistant that quietly handles your inbox, schedules meetings and takes care of routine busywork in the background."
+source_url: "https://town.com/"
+featured: false
+category:
+  - "personal-assistants"
+  - "email-assistants"
+  - "calendar-scheduling"
+tags: []
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/town.com.ico"
+markdown: "## Overview\n\nTown is a personal assistant that quietly handles your inbox, schedules meetings and takes care of routine busywork in the background.\n\n## Links\n\n- Website: <https://town.com/>\n\nListed under Personal Assistants, Email Assistants, Calendar & Scheduling.\n"
+updated_at: "2026-12-07 19:52"

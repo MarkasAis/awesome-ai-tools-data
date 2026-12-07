@@ -1,0 +1,14 @@
+name: "Cargo"
+description: "Cargo is the place where go-to-market workflows written by your own coding agent in TypeScript get executed in production, with retry handling, throttling and a full run history."
+source_url: "https://www.getcargo.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "sales-assistants"
+  - "agent-infrastructure"
+tags:
+  - "api"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/getcargo.ai.ico"
+markdown: "## Overview\n\nCargo is the place where go-to-market workflows written by your own coding agent in TypeScript get executed in production, with retry handling, throttling and a full run history.\n\n## Links\n\n- Website: <https://www.getcargo.ai/>\n\nListed under Workflow Automation, Sales Assistants, Agent Infrastructure.\n"
+updated_at: "2026-12-07 19:52"

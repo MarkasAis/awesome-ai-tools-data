@@ -1,0 +1,12 @@
+name: "JSONFix"
+description: "JSONFix repairs broken JSON, such as missing quotes, trailing commas and unescaped characters, in one step. It is free and needs no signup."
+source_url: "https://jsonfix-lake.vercel.app/"
+featured: false
+category:
+  - "developer-tools"
+tags:
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/jsonfix-lake.vercel.app.ico"
+markdown: "## Overview\n\nJSONFix repairs broken JSON, such as missing quotes, trailing commas and unescaped characters, in one step. It is free and needs no signup.\n\n## Links\n\n- Website: <https://jsonfix-lake.vercel.app/>\n\nListed under Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

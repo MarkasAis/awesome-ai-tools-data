@@ -1,0 +1,14 @@
+name: "Unbabel"
+description: "Unbabel is a language operations platform for businesses, using machine translation checked by human reviewers so teams can talk with customers in any language."
+source_url: "https://unbabel.com/"
+featured: false
+category:
+  - "translation"
+  - "customer-support"
+tags:
+  - "enterprise"
+  - "multilingual"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/unbabel.com.ico"
+markdown: "## Overview\n\nUnbabel is a language operations platform for businesses, using machine translation checked by human reviewers so teams can talk with customers in any language.\n\n## Links\n\n- Website: <https://unbabel.com/>\n\nListed under Translation, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

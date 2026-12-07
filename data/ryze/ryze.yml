@@ -1,0 +1,17 @@
+name: "Ryze"
+description: "Free open-source SEO MCP server and GEO skills for Claude Code, offering keyword research, rank tracking, audits, backlinks, and AI visibility tracking using real GSC/GA4/ads data. Installed via `claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp`."
+source_url: "https://get-ryze.ai/"
+featured: false
+category:
+  - "advertising"
+  - "marketing-analytics"
+  - "ai-search-visibility"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "cli"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/get-ryze.ai.ico"
+markdown: "## Overview\r\n\r\nRyze is a free, open-source SEO MCP server and GEO skills package for Claude Code and AI agents. It connects to real Google Search Console, GA4, and ads data to provide keyword research, rank tracking, site audits, backlink analysis, and AI visibility tracking.\r\n\r\n## Features\r\n\r\n- SEO MCP server for Claude Code\r\n- Keyword research\r\n- Rank tracking\r\n- Site audits\r\n- Backlink analysis\r\n- AI visibility tracking on GSC/GA4/ads data\r\n- Installed via `claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp`\r\n\r\n## Pricing\r\n\r\nFree and open source. Repository: https://github.com/ (MCP connector at connector.get-ryze.ai).\r\n\r\n## Deployment\r\n\r\nCloud-hosted MCP server, self-hostable skills.\n"
+updated_at: "2026-12-07 19:52"

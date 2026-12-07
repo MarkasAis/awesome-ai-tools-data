@@ -1,0 +1,14 @@
+name: "Anomalo"
+description: "pitwall is a no-cost desktop terminal built for running coding agents, with an agent board showing who is waiting on you, live status, worktrees and phone approvals, under the MIT license."
+source_url: "https://anomalo.com/"
+featured: false
+category:
+  - "data-analysis"
+  - "monitoring-logs"
+tags:
+  - "no-code"
+  - "enterprise"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/anomalo.com.ico"
+markdown: "## Overview\n\npitwall is a no-cost desktop terminal built for running coding agents, with an agent board showing who is waiting on you, live status, worktrees and phone approvals, under the MIT license.\n\n## Links\n\n- Website: <https://anomalo.com/>\n\nListed under Data Analysis & BI, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "AI Perfect Assistant"
+description: "AI Perfect Assistant brings ChatGPT into OneNote, Outlook, PowerPoint, Excel and Word as add-ins for drafting, summarizing and building documents without leaving Office."
+source_url: "https://perfectassistant.ai/"
+featured: false
+category:
+  - "writing-assistants"
+  - "productivity-tools"
+  - "document-assistants"
+tags:
+  - "plugin"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/perfectassistant.ai.ico"
+markdown: "## Overview\n\nAI Perfect Assistant brings ChatGPT into OneNote, Outlook, PowerPoint, Excel and Word as add-ins for drafting, summarizing and building documents without leaving Office.\n\n## Links\n\n- Website: <https://perfectassistant.ai/>\n\nListed under Writing Assistants, Productivity Tools, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

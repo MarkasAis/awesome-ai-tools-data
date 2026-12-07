@@ -1,0 +1,13 @@
+name: "omp"
+description: "omp is a terminal coding agent from Stencil Labs with subagents, plan mode, LSP and debugger support, and persistent memory, running on a Rust engine."
+source_url: "https://omp.sh/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags:
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/omp.sh.ico"
+markdown: "## Overview\n\nomp is a terminal coding agent from Stencil Labs with subagents, plan mode, LSP and debugger support, and persistent memory, running on a Rust engine.\n\n## Links\n\n- Website: <https://omp.sh/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

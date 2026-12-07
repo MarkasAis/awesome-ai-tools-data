@@ -1,0 +1,12 @@
+name: "GPT Prompt Engineer"
+description: "GPT Prompt Engineer automates prompt writing: it generates candidate prompts, tests them and ranks the results to find the strongest one."
+source_url: "https://github.com/mshumer/gpt-prompt-engineer"
+featured: false
+category:
+  - "prompt-tools"
+tags:
+  - "open-source"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGPT Prompt Engineer automates prompt writing: it generates candidate prompts, tests them and ranks the results to find the strongest one.\n\n## Links\n\n- Repository: <https://github.com/mshumer/gpt-prompt-engineer>\n\nLicense: MIT.\n\nListed under Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

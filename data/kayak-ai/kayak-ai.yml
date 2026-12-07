@@ -1,0 +1,12 @@
+name: "KAYAK.ai"
+description: "KAYAK.ai is a chat-based travel planner for searching flights and hotels, following prices and building itineraries from fresh data supplied by 400-plus providers."
+source_url: "https://www.kayak.com/sitecaptcha.html?out=%2Fai%2F"
+featured: false
+category:
+  - "travel-planning"
+  - "ai-search-engines"
+tags: []
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/kayak.com.ico"
+markdown: "## Overview\n\nKAYAK.ai is a chat-based travel planner for searching flights and hotels, following prices and building itineraries from fresh data supplied by 400-plus providers.\n\n## Links\n\n- Website: <https://www.kayak.com/sitecaptcha.html?out=%2Fai%2F>\n\nListed under Travel Planning, AI Search Engines.\n"
+updated_at: "2026-12-07 19:52"

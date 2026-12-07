@@ -1,0 +1,12 @@
+name: "Cognii"
+description: "Cognii provides a virtual tutor for education and training that assesses and grades short essay answers using natural language understanding."
+source_url: "https://www.cognii.com/"
+featured: false
+category:
+  - "learning-assistants"
+  - "essay-checkers"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/cognii.com.ico"
+markdown: "## Overview\n\nCognii provides a virtual tutor for education and training that assesses and grades short essay answers using natural language understanding.\n\n## Links\n\n- Website: <https://www.cognii.com/>\n\nListed under Learning Assistants, Essay Graders & Feedback.\n"
+updated_at: "2026-12-07 19:52"

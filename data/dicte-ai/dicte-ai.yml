@@ -1,0 +1,16 @@
+name: "Dicte AI"
+description: "A mobile app that records meetings and voice notes, identifies speakers and produces minutes, SWOT analyses, mind maps and reports, with offline and multilingual support."
+source_url: "https://dicte.ai/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "transcription"
+tags:
+  - "mobile-app"
+  - "local"
+  - "multilingual"
+  - "privacy-focused"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/dicte.ai.ico"
+markdown: "## Overview\n\nA mobile app that records meetings and voice notes, identifies speakers and produces minutes, SWOT analyses, mind maps and reports, with offline and multilingual support.\n\n## Links\n\n- Website: <https://dicte.ai/>\n\nListed under Meeting Assistants, Transcription.\n"
+updated_at: "2026-12-07 19:52"

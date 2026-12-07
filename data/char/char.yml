@@ -1,0 +1,13 @@
+name: "Char"
+description: "Char is an AI notepad that gathers context from your meetings, chats, calendars, files and other tools in a single place, then helps you act on it."
+source_url: "https://char.com/"
+featured: false
+category:
+  - "recorders-note-takers"
+  - "meeting-assistants"
+  - "note-taking"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/char.com.ico"
+markdown: "## Overview\n\nChar is an AI notepad that gathers context from your meetings, chats, calendars, files and other tools in a single place, then helps you act on it.\n\n## Links\n\n- Website: <https://char.com/>\n\nListed under Recorders & Note Takers, Meeting Assistants, Notes.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "Gerri"
+description: "Gerri is an AI contract review agent that applies a company's own playbook rules to mark up agreements, with human oversight for exceptions."
+source_url: "https://getgerri.ai/"
+featured: false
+category:
+  - "legal"
+  - "document-assistants"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/getgerri.ai.ico"
+markdown: "## Overview\n\nGerri is an AI contract review agent that applies a company's own playbook rules to mark up agreements, with human oversight for exceptions.\n\n## Links\n\n- Website: <https://getgerri.ai/>\n\nListed under Legal & Contracts, Document Assistants.\n"
+updated_at: "2026-12-07 19:52"

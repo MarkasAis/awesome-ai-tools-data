@@ -1,0 +1,14 @@
+name: "WotNot"
+description: "Build AI agents without code that answer customers, qualify leads and speed up workflows across messaging channels."
+source_url: "https://wotnot.io/"
+featured: false
+category:
+  - "chatbot-builders"
+  - "customer-support"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/wotnot.io.ico"
+markdown: "## Overview\n\nBuild AI agents without code that answer customers, qualify leads and speed up workflows across messaging channels.\n\n## Links\n\n- Website: <https://wotnot.io/>\n\nListed under Chatbot Builders, Customer Support, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

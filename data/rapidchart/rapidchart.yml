@@ -1,0 +1,11 @@
+name: "RapidChart"
+description: "RapidChart draws UML diagrams, such as class and ER diagrams, from short written descriptions, so developers and analysts get technical diagrams without manual drawing."
+source_url: "https://rapidcharts.ai/"
+featured: false
+category:
+  - "diagrams-flowcharts"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/rapidcharts.ai.ico"
+markdown: "## Overview\n\nRapidChart draws UML diagrams, such as class and ER diagrams, from short written descriptions, so developers and analysts get technical diagrams without manual drawing.\n\n## Links\n\n- Website: <https://rapidcharts.ai/>\n\nListed under Diagrams & Flowcharts.\n"
+updated_at: "2026-12-07 19:52"

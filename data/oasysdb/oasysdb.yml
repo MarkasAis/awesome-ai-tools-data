@@ -1,0 +1,12 @@
+name: "OasysDB"
+description: "OasysDB is an open-source vector database focused on efficient similarity search and management of high-dimensional data."
+source_url: "https://github.com/edwinkys/oasysdb"
+featured: false
+category:
+  - "vector-databases"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# OasysDB\r\n\r\nOasysDB is an open-source, in-memory vector database focused on efficient similarity search and management of high-dimensional data. It is designed for use cases such as semantic caching and retrieval systems.\r\n\r\n- **Source:** [https://github.com/edwinkys/oasysdb](https://github.com/edwinkys/oasysdb)\r\n- **Category:** Open Source\r\n- **Tags:** open-source, vector-database, similarity-search, high-dimensional\r\n\r\n## Features\r\n- Open-source and available on GitHub\r\n- In-memory vector store for fast read and write operations\r\n- Efficient similarity search capabilities for high-dimensional data\r\n- Designed for semantic caching and retrieval use cases\r\n- Integrates with Redis for semantic caching\r\n- Built using Rust\r\n\r\n## Pricing\r\nOasysDB is open-source and free to use.\r\n\r\n## Notice\r\nAs of the latest update, OasysDB is not actively maintained. The repository is available for historical purposes and community use.\n"
+updated_at: "2026-12-07 19:52"

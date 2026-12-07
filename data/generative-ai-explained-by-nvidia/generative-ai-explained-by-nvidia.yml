@@ -1,0 +1,13 @@
+name: "Generative AI Explained by NVIDIA"
+description: "An NVIDIA course for non-programmers covering what generative AI is, where it is used, and the difficulties and openings it brings."
+source_url: "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-07+V1"
+featured: false
+category:
+  - "courses-tutorials"
+  - "learning-assistants"
+tags:
+  - "no-code"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/learn.nvidia.com.ico"
+markdown: "## Overview\n\nAn NVIDIA course for non-programmers covering what generative AI is, where it is used, and the difficulties and openings it brings.\n\n## Links\n\n- Website: <https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-07+V1>\n\nListed under Courses & Tutorials, Learning Assistants.\n"
+updated_at: "2026-12-07 19:52"

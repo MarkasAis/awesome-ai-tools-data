@@ -1,0 +1,13 @@
+name: "Lakera"
+description: "Lakera sells a security platform for generative AI applications, backed by a large AI red team, so companies can protect their models and agents from attacks."
+source_url: "https://lakera.ai/"
+featured: false
+category:
+  - "ai-security"
+  - "ai-governance"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/lakera.ai.ico"
+markdown: "## Overview\n\nLakera sells a security platform for generative AI applications, backed by a large AI red team, so companies can protect their models and agents from attacks.\n\n## Links\n\n- Website: <https://lakera.ai/>\n\nListed under AI Security, AI Governance & Safety.\n"
+updated_at: "2026-12-07 19:52"

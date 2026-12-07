@@ -1,0 +1,14 @@
+name: "ChainForge"
+description: "ChainForge is a visual programming environment for stress-testing prompts and comparing how different LLMs respond to them."
+source_url: "https://github.com/ianarawjo/ChainForge"
+featured: false
+category:
+  - "llmops-observability"
+  - "prompt-tools"
+tags:
+  - "open-source"
+  - "no-code"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nChainForge is a visual programming environment for stress-testing prompts and comparing how different LLMs respond to them.\n\n## Links\n\n- Repository: <https://github.com/ianarawjo/ChainForge>\n\nLicense: MIT.\n\nListed under LLM Ops & Evaluation, Prompt Tools.\n"
+updated_at: "2026-12-07 19:52"

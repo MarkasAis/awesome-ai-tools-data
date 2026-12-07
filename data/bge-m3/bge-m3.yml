@@ -1,0 +1,12 @@
+name: "BGE-M3"
+description: "A versatile text embedding model from the BAAI General Embedding series featuring multi-functionality, multi-linguality, and multi-granularity. It supports over 100 languages, handles inputs up to 8192 tokens, and simultaneously performs dense, multi-vector, and sparse retrieval."
+source_url: "https://huggingface.co/BAAI/bge-m3"
+featured: false
+category:
+  - "open-source-models"
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nBGE-M3 is a text embedding model from the BGE (BAAI General Embedding) family developed by the Beijing Academy of Artificial Intelligence (BAAI). It stands out for its multi-functionality, multi-linguality, and multi-granularity (M3) capabilities, making it one of the most versatile embedding models available.\r\n\r\n## Features\r\n\r\n- **Multi-functionality**: Simultaneously performs dense, multi-vector, and sparse retrieval in a single model\r\n- **Multi-linguality**: Supports more than 100 working languages, learning a common semantic space for both multilingual and crosslingual retrieval\r\n- **Multi-granularity**: Processes inputs ranging from short sentences to long documents of up to 8192 tokens\r\n- **Benchmark performance**: Performs well on benchmark datasets for multilingual retrieval tasks\r\n\r\n## Ecosystem\r\n\r\n- Part of the broader BGE family\r\n- English-only alternatives include bge-base-en-v1.5 and bge-en-icl\r\n\r\n## Usage Considerations\r\n\r\n- Real-world dataset effectiveness needs further testing beyond benchmarks\r\n- Processing very lengthy documents may pose computational resource and efficiency challenges\r\n- Performance may vary across different language families and linguistic features\r\n\r\n## Deployment\r\n\r\n- Available on Hugging Face\r\n- Can be deployed using BentoML for scalable inference\n"
+updated_at: "2026-12-07 19:52"

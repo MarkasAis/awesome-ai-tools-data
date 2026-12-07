@@ -1,0 +1,13 @@
+name: "StackOverflow AI"
+description: "Stack Overflow's AI Assist offers conversational search for programming questions, helping developers find and work through answers in a chat format."
+source_url: "https://stackoverflow.com/ai-assist"
+featured: false
+category:
+  - "developer-tools"
+  - "ai-search-engines"
+  - "code-assistants"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/stackoverflow.com.ico"
+markdown: "## Overview\n\nStack Overflow's AI Assist offers conversational search for programming questions, helping developers find and work through answers in a chat format.\n\n## Links\n\n- Website: <https://stackoverflow.com/ai-assist>\n\nListed under Developer Tools, AI Search Engines, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Accent Guesser"
+description: "Read a short passage aloud and this free tool guesses your English accent, gives a confidence score and lists sounds to practise."
+source_url: "https://accentguesser.ai/"
+featured: false
+category:
+  - "language-learning"
+  - "speech-to-text"
+tags:
+  - "free-plan"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/accentguesser.ai.ico"
+markdown: "## Overview\n\nRead a short passage aloud and this free tool guesses your English accent, gives a confidence score and lists sounds to practise.\n\n## Links\n\n- Website: <https://accentguesser.ai/>\n\nListed under Language Learning, Speech to Text.\n"
+updated_at: "2026-12-07 19:52"

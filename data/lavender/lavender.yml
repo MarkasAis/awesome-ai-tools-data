@@ -1,0 +1,15 @@
+name: "Lavender"
+description: "AI email coach that analyzes sales emails in real time and suggests improvements for reply rates. Integrates with inboxes and CRMs to help reps write better outreach. Freemium and paid plans."
+source_url: "https://www.lavender.ai/"
+featured: false
+category:
+  - "email-assistants"
+  - "sales-assistants"
+  - "coaching"
+tags:
+  - "free-plan"
+  - "api"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/lavender.ai.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://www.lavender.ai/>\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "viAct.ai"
+description: "viAct uses computer vision and AI agents to spot hazards and check safety compliance in real time at work sites."
+source_url: "https://viact.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "monitoring-logs"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/viact.ai.ico"
+markdown: "## Overview\n\nviAct uses computer vision and AI agents to spot hazards and check safety compliance in real time at work sites.\n\n## Links\n\n- Website: <https://viact.ai/>\n\nListed under Image Recognition & Vision, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

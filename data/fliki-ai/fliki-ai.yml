@@ -1,0 +1,15 @@
+name: "Fliki AI"
+description: "Fliki converts text, scripts and blog articles into videos narrated by over 2,000 AI voices across 80+ languages, needing no camera or editing skills, and has a free plan."
+source_url: "https://fliki.ai/"
+featured: false
+category:
+  - "text-to-video"
+  - "text-to-speech"
+  - "video-generators"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/fliki.ai.ico"
+markdown: "## Overview\n\nFliki converts text, scripts and blog articles into videos narrated by over 2,000 AI voices across 80+ languages, needing no camera or editing skills, and has a free plan.\n\n## Links\n\n- Website: <https://fliki.ai/>\n\nListed under Text to Video, Text to Speech, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

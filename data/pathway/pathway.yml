@@ -1,0 +1,11 @@
+name: "Pathway"
+description: "Python ETL framework for stream processing and real-time analytics with built-in vector search capabilities. Features real-time document synchronization, in-memory vector index, and adaptive RAG technology for always-current AI applications."
+source_url: "https://pathway.com/"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/pathway.com.ico"
+markdown: "## Overview\r\n\r\nPathway is a Python framework for building real-time AI applications with native vector search capabilities. Unlike traditional RAG systems that work with static data, Pathway provides streaming data processing with automatic index updates.\r\n\r\n## Features\r\n\r\n- **Real-Time Vector Index**: Built-in in-memory vector index, no separate database needed\r\n- **Streaming Data**: Automatic document sync from SharePoint, Google Drive, etc.\r\n- **Auto-Indexing**: Detects document changes and re-indexes within seconds\r\n- **Adaptive RAG**: Dynamically adjusts document quantity, reducing token costs by 4x\r\n- **Rust Engine**: Powered by scalable Rust engine based on Differential Dataflow\r\n- **Incremental Computation**: Efficient updates without full recomputation\r\n- **Python API**: Simple Python interface with multithreading and multiprocessing\r\n- **Distributed**: Supports distributed computations across multiple nodes\r\n\r\n## Use Cases\r\n\r\n- Real-time RAG applications\r\n- Live document search systems\r\n- Always-current AI assistants\r\n- Streaming analytics with vector search\r\n- Enterprise knowledge bases with frequent updates\r\n- Anomaly detection with embeddings\r\n\r\n## Performance\r\n\r\nHandles high-throughput streaming data with low-latency vector search. Incremental updates are significantly faster than rebuilding entire indexes.\r\n\r\n## Integration\r\n\r\nIntegrates with LangChain and other LLM frameworks. Supports various data sources including file systems, databases, and APIs.\r\n\r\n## Pricing\r\n\r\nOpen-source framework with commercial support and managed offerings available.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Atera"
+description: "Atera is IT management software for managed service providers and IT teams, bundling remote monitoring, helpdesk, ticketing, patching and autonomous agents in one per-technician plan."
+source_url: "https://atera.com/"
+featured: false
+category:
+  - "monitoring-logs"
+  - "customer-support"
+  - "devops-cloud"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/atera.com.ico"
+markdown: "## Overview\n\nAtera is IT management software for managed service providers and IT teams, bundling remote monitoring, helpdesk, ticketing, patching and autonomous agents in one per-technician plan.\n\n## Links\n\n- Website: <https://atera.com/>\n\nListed under Monitoring & Logs, Customer Support, DevOps & Cloud.\n"
+updated_at: "2026-12-07 19:52"

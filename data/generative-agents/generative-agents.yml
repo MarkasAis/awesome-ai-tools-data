@@ -1,0 +1,13 @@
+name: "Generative Agents"
+description: "Research code for simulated characters that behave like people in a small town, accompanying the Generative Agents paper on human behavior simulation."
+source_url: "https://github.com/joonspk-research/generative_agents"
+featured: false
+category:
+  - "autonomous-agents"
+  - "agent-builders"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nResearch code for simulated characters that behave like people in a small town, accompanying the Generative Agents paper on human behavior simulation.\n\n## Links\n\n- Repository: <https://github.com/joonspk-research/generative_agents>\n\nLicense: Apache-2.0.\n\nListed under Autonomous Agents, Agent Builders & Frameworks.\n"
+updated_at: "2026-12-07 19:52"

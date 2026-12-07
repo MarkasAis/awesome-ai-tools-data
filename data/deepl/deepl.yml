@@ -1,0 +1,14 @@
+name: "DeepL"
+description: "DeepL is an AI suite for translating speech, text and media, with an API for developers who want to build translation into their own products."
+source_url: "https://deepl.com/"
+featured: false
+category:
+  - "translation"
+  - "writing-assistants"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/deepl.com.ico"
+markdown: "## Overview\n\nDeepL is an AI suite for translating speech, text and media, with an API for developers who want to build translation into their own products.\n\n## Links\n\n- Website: <https://deepl.com/>\n\nListed under Translation, Writing Assistants, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

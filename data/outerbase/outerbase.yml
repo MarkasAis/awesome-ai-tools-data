@@ -1,0 +1,12 @@
+name: "Outerbase"
+description: "Outerbase is a collaborative database interface where you can query with plain language or SQL, edit data and build visualizations with AI help."
+source_url: "https://outerbase.com/"
+featured: false
+category:
+  - "sql-database"
+  - "data-analysis"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/outerbase.com.ico"
+markdown: "## Overview\n\nOuterbase is a collaborative database interface where you can query with plain language or SQL, edit data and build visualizations with AI help.\n\n## Links\n\n- Website: <https://outerbase.com/>\n\nListed under SQL & Database Assistants, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "AI Minecraft"
+description: "AI Minecraft builds Minecraft worlds on the fly with AI models, populated by smart NPCs and with automatic building help."
+source_url: "https://aiminecraft.ai/"
+featured: false
+category:
+  - "games-game-dev"
+  - "characters-companions"
+tags: []
+collection: "entertainment"
+icon_url: "https://icons.duckduckgo.com/ip3/aiminecraft.ai.ico"
+markdown: "## Overview\n\nAI Minecraft builds Minecraft worlds on the fly with AI models, populated by smart NPCs and with automatic building help.\n\n## Links\n\n- Website: <https://aiminecraft.ai/>\n\nListed under Games & Game Development, Characters & Companions.\n"
+updated_at: "2026-12-07 19:52"

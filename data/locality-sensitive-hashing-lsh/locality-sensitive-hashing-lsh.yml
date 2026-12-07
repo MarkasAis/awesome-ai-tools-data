@@ -1,0 +1,11 @@
+name: "Locality Sensitive Hashing (LSH)"
+description: "Algorithmic technique for approximate nearest neighbor search in high-dimensional spaces using hash functions to map similar items to the same buckets with high probability."
+source_url: "https://www.mit.edu/~andoni/LSH"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/mit.edu.ico"
+markdown: "## Overview\r\n\r\nLocality-Sensitive Hashing (LSH) is an algorithmic technique that hashes similar input items into the same \"buckets\" with high probability (the number of buckets being much smaller than the universe of possible input items).\r\n\r\n## How LSH Works\r\n\r\nLSH uses hash functions that map similar items to the same hash bucket with high probability, unlike traditional hash functions that try to avoid collisions. This property makes it particularly useful for approximate nearest neighbor search in high-dimensional spaces.\r\n\r\n## Implementation Libraries\r\n\r\n### Python Libraries\r\n\r\n1. **FALCONN** - Based on newer NIPS'15 paper ideas (2015-2016)\r\n2. **E2LSH** - Older version of LSH available as alpha-version\r\n3. **LSHash by Kay Zhu** - Fast hash calculation for large amounts of high dimensional data through numpy arrays\r\n4. **SparseLSH** - Emphasis on large, highly-dimensional datasets with sparse matrices\r\n5. **mattilyra/LSH** - Uses MurmurHash v3 library with Cython for performance\r\n\r\n### Java Library\r\n\r\n**java-LSH** - Implements LSH as described in Leskovec, Rajaraman & Ullman (2014), \"Mining of Massive Datasets\"\r\n\r\n### C++ Library\r\n\r\n**LSHKIT** - A C++ Locality Sensitive Hashing Library\r\n\r\n## Production Alternatives\r\n\r\nFor production use, libraries built for similarity search like FAISS or managed solutions like Pinecone are recommended instead of basic LSH implementations.\r\n\r\n## Use Cases\r\n\r\n- Approximate nearest neighbor search\r\n- Duplicate detection\r\n- Image similarity search\r\n- Document deduplication\r\n- Recommendation systems\r\n\r\n## Pricing\r\n\r\nVarious open-source implementations available.\n"
+updated_at: "2026-12-07 19:52"

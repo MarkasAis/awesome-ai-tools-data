@@ -1,0 +1,13 @@
+name: "WellSaid"
+description: "WellSaid is a voiceover service for teams that delivers professional audio recorded by licensed voice actors, made in Claude, other team tools or its own studio."
+source_url: "https://www.wellsaid.io/"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-cloning"
+tags:
+  - "enterprise"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/wellsaid.io.ico"
+markdown: "## Overview\n\nWellSaid is a voiceover service for teams that delivers professional audio recorded by licensed voice actors, made in Claude, other team tools or its own studio.\n\n## Links\n\n- Website: <https://www.wellsaid.io/>\n\nListed under Text to Speech, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

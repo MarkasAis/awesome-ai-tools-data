@@ -1,0 +1,14 @@
+name: "Abridge"
+description: "Abridge uses medical AI to summarize and structure what clinicians and patients say during visits, serving hospitals, insurers and life sciences companies."
+source_url: "https://www.abridge.com/"
+featured: false
+category:
+  - "health-medicine"
+  - "recorders-note-takers"
+  - "summarizers"
+tags:
+  - "enterprise"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/abridge.com.ico"
+markdown: "## Overview\n\nAbridge uses medical AI to summarize and structure what clinicians and patients say during visits, serving hospitals, insurers and life sciences companies.\n\n## Links\n\n- Website: <https://www.abridge.com/>\n\nListed under Health & Medicine, Recorders & Note Takers, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

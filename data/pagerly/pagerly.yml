@@ -1,0 +1,13 @@
+name: "Pagerly"
+description: "Pagerly manages on-call rotations and incident response inside Slack and Teams, with an AI co-pilot that gives on-call engineers relevant debugging context."
+source_url: "https://www.pagerly.io/"
+featured: false
+category:
+  - "devops-cloud"
+  - "monitoring-logs"
+tags:
+  - "plugin"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/pagerly.io.ico"
+markdown: "## Overview\n\nPagerly manages on-call rotations and incident response inside Slack and Teams, with an AI co-pilot that gives on-call engineers relevant debugging context.\n\n## Links\n\n- Website: <https://www.pagerly.io/>\n\nListed under DevOps & Cloud, Monitoring & Logs.\n"
+updated_at: "2026-12-07 19:52"

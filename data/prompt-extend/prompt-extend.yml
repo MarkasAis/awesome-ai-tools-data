@@ -1,0 +1,13 @@
+name: "Prompt Extend"
+description: "Prompt Extend enriches a short Stable Diffusion prompt by generating suitable style keywords, helping people who create AI images get richer results."
+source_url: "https://github.com/daspartho/prompt-extend"
+featured: false
+category:
+  - "prompt-tools"
+  - "text-to-image"
+tags:
+  - "open-source"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPrompt Extend enriches a short Stable Diffusion prompt by generating suitable style keywords, helping people who create AI images get richer results.\n\n## Links\n\n- Repository: <https://github.com/daspartho/prompt-extend>\n\nLicense: Apache-2.0.\n\nListed under Prompt Tools, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

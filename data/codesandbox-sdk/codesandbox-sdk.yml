@@ -1,0 +1,13 @@
+name: "CodeSandbox SDK"
+description: "Cloud development platform with an SDK for embedding browser-based sandboxes and dev environments into applications. Supports collaborative coding and instant environment provisioning."
+source_url: "https://codesandbox.io/"
+featured: false
+category:
+  - "agent-infrastructure"
+tags:
+  - "free-plan"
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/codesandbox.io.ico"
+markdown: "## Pricing\r\n\r\nFreemium.\r\n\r\n## Links\r\n\r\n- Website: <https://codesandbox.io/>\n"
+updated_at: "2026-12-07 19:52"

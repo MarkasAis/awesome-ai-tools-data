@@ -1,0 +1,14 @@
+name: "Bites"
+description: "Bites is an Arabic-language study partner that turns uploaded course files into interactive summaries in seconds and keeps all study material together."
+source_url: "https://studybites.ai/"
+featured: false
+category:
+  - "learning-assistants"
+  - "quizzes-flashcards"
+  - "summarizers"
+tags:
+  - "multilingual"
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/studybites.ai.ico"
+markdown: "## Overview\n\nBites is an Arabic-language study partner that turns uploaded course files into interactive summaries in seconds and keeps all study material together.\n\n## Links\n\n- Website: <https://studybites.ai/>\n\nListed under Learning Assistants, Quizzes & Flashcards, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

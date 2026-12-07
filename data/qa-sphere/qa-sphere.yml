@@ -1,0 +1,11 @@
+name: "QA Sphere"
+description: "QA Sphere is a test management platform where QA teams write, organize and track test cases and runs, with AI to speed up the work."
+source_url: "https://qasphere.com/"
+featured: false
+category:
+  - "testing-qa"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/qasphere.com.ico"
+markdown: "## Overview\n\nQA Sphere is a test management platform where QA teams write, organize and track test cases and runs, with AI to speed up the work.\n\n## Links\n\n- Website: <https://qasphere.com/>\n\nListed under Testing & QA.\n"
+updated_at: "2026-12-07 19:52"

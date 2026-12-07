@@ -1,0 +1,11 @@
+name: "ruvector-postgres"
+description: "PostgreSQL extension providing 230+ SQL functions as pgvector replacement, enabling vector search, graph queries, and AI features directly in relational databases."
+source_url: "https://hub.docker.com/r/ruvnet/ruvector-postgres"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/hub.docker.com.ico"
+markdown: "## Overview\r\n\r\nDrop-in upgrade for PostgreSQL with vector capabilities.\r\n\r\n## Installation\r\n\r\n```sh\r\ndocker pull ruvnet/ruvector-postgres\r\n```\r\n\r\n77+ SQL functions.\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

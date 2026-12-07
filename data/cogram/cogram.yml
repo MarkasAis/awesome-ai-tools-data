@@ -1,0 +1,12 @@
+name: "Cogram"
+description: "Runtime Cloud is a cloud platform for AI agent sandboxes built on Firecracker microVMs, plus CI/CD, functions, containers and notebooks, charging for the CPU time your code uses and not what it reserves."
+source_url: "https://www.cogram.com/"
+featured: false
+category:
+  - "meeting-assistants"
+  - "email-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/cogram.com.ico"
+markdown: "## Overview\n\nRuntime Cloud is a cloud platform for AI agent sandboxes built on Firecracker microVMs, plus CI/CD, functions, containers and notebooks, charging for the CPU time your code uses and not what it reserves.\n\n## Links\n\n- Website: <https://www.cogram.com/>\n\nListed under Meeting Assistants, Email Assistants.\n"
+updated_at: "2026-12-07 19:52"

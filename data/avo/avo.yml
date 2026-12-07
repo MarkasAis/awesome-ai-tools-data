@@ -1,0 +1,13 @@
+name: "Avo"
+description: "Avo is an alarm app that wakes you with messages read in distinctive AI voices, including celebrity and character styles, and ties in with your daily routine."
+source_url: "https://avoalarm.com/"
+featured: false
+category:
+  - "personal-assistants"
+  - "text-to-speech"
+tags:
+  - "mobile-app"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/avoalarm.com.ico"
+markdown: "## Overview\n\nAvo is an alarm app that wakes you with messages read in distinctive AI voices, including celebrity and character styles, and ties in with your daily routine.\n\n## Links\n\n- Website: <https://avoalarm.com/>\n\nListed under Personal Assistants, Text to Speech.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "Septor Labs"
+description: "Hosted gateway that serves OpenAI-style and Anthropic-style clients from one key, routes by priority, weight, least-connections, or latency, fails over before the first token, and adds semantic caching, per-key budgets, and prepaid credits. Proprietary commercial product."
+source_url: "https://septorlabs.com/docs/introduction"
+featured: false
+category:
+  - "llm-gateways"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/septorlabs.com.ico"
+markdown: "## Overview\r\n\r\nSeptor Labs is a hosted gateway that serves OpenAI-style and Anthropic-style clients from one key. It routes by priority, weight, least-connections, or latency, fails over before the first token, and adds semantic caching, per-key budgets, and prepaid credits.\r\n\r\n## Features\r\n\r\n- OpenAI-style and Anthropic-style clients\r\n- One key\r\n- Routing by priority, weight, least-connections, or latency\r\n- Failover before the first token\r\n- Semantic caching\r\n- Per-key budgets\r\n- Prepaid credits\r\n\r\n## Pricing Model\r\n\r\nPrepaid credits.\r\n\r\n## Licensing\r\n\r\nProprietary\r\n\r\n## Official Website\r\n\r\nhttps://septorlabs.com/docs/introduction\n"
+updated_at: "2026-12-07 19:52"

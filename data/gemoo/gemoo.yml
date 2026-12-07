@@ -1,0 +1,13 @@
+name: "Gemoo"
+description: "Gemoo is a visual communication tool for recording video and screen captures, annotating them and sharing the result with teammates or customers."
+source_url: "https://gemoo.com/"
+featured: false
+category:
+  - "screen-recording"
+  - "team-collaboration"
+  - "video-editors"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/gemoo.com.ico"
+markdown: "## Overview\n\nGemoo is a visual communication tool for recording video and screen captures, annotating them and sharing the result with teammates or customers.\n\n## Links\n\n- Website: <https://gemoo.com/>\n\nListed under Screen & Video Recording, Team Collaboration, AI Video Editors.\n"
+updated_at: "2026-12-07 19:52"

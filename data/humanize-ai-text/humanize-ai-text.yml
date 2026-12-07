@@ -1,0 +1,13 @@
+name: "Humanize AI Text"
+description: "A free converter that rewrites text from ChatGPT, Bard or Bing Chat into a more natural voice, with no cap on word count."
+source_url: "https://humanizeaitext.org/"
+featured: false
+category:
+  - "ai-humanizers"
+  - "rewriting-paraphrasing"
+tags:
+  - "free-plan"
+collection: "detection-checks"
+icon_url: "https://icons.duckduckgo.com/ip3/humanizeaitext.org.ico"
+markdown: "## Overview\n\nA free converter that rewrites text from ChatGPT, Bard or Bing Chat into a more natural voice, with no cap on word count.\n\n## Links\n\n- Website: <https://humanizeaitext.org/>\n\nListed under AI Humanizers, Rewriting & Paraphrasing.\n"
+updated_at: "2026-12-07 19:52"

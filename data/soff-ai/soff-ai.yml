@@ -1,0 +1,13 @@
+name: "Soff AI"
+description: "Soff automates data entry, supplier messages and procurement steps for manufacturers and distributors, helping them quote faster and close more deals."
+source_url: "https://soff.ai/"
+featured: false
+category:
+  - "workflow-automation"
+  - "document-extraction"
+  - "sales-assistants"
+tags: []
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/soff.ai.ico"
+markdown: "## Overview\n\nSoff automates data entry, supplier messages and procurement steps for manufacturers and distributors, helping them quote faster and close more deals.\n\n## Links\n\n- Website: <https://soff.ai/>\n\nListed under Workflow Automation, Document Extraction, Sales Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "ZOOOP"
+description: "ZOOOP animates one photo into a viral-style AI clip using templates refreshed weekly, and also offers major models for audio, lip-sync, pictures and video for finer control."
+source_url: "https://zooop.ai/"
+featured: false
+category:
+  - "image-to-video"
+  - "video-generators"
+  - "lip-sync"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/zooop.ai.ico"
+markdown: "## Overview\n\nZOOOP animates one photo into a viral-style AI clip using templates refreshed weekly, and also offers major models for audio, lip-sync, pictures and video for finer control.\n\n## Links\n\n- Website: <https://zooop.ai/>\n\nListed under Image to Video, AI Video Generators, Lip Sync.\n"
+updated_at: "2026-12-07 19:52"

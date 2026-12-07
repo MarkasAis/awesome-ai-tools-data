@@ -1,0 +1,13 @@
+name: "SkillOps.ai"
+description: "SkillOps gives managers one suite that maps employee skills against projects and available people, revealing gaps and capacity before work is assigned."
+source_url: "https://skillops.ai/"
+featured: false
+category:
+  - "project-management"
+  - "data-analysis"
+  - "recruiting-hr"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/skillops.ai.ico"
+markdown: "## Overview\n\nSkillOps gives managers one suite that maps employee skills against projects and available people, revealing gaps and capacity before work is assigned.\n\n## Links\n\n- Website: <https://skillops.ai/>\n\nListed under Project Management, Data Analysis & BI, Recruiting & HR.\n"
+updated_at: "2026-12-07 19:52"

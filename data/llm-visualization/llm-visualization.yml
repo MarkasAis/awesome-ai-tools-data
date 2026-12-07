@@ -1,0 +1,12 @@
+name: "LLM Visualization"
+description: "LLM Visualization is a 3D animated model of a language model with a guided walkthrough, built to help learners see how the pieces fit together."
+source_url: "https://bbycroft.net/llm"
+featured: false
+category:
+  - "learning-assistants"
+  - "llms"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/bbycroft.net.ico"
+markdown: "## Overview\n\nLLM Visualization is a 3D animated model of a language model with a guided walkthrough, built to help learners see how the pieces fit together.\n\n## Links\n\n- Website: <https://bbycroft.net/llm>\n\nListed under Learning Assistants, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Mubert Text-to-Music"
+description: "A simple notebook that shows how to generate music from text prompts through the Mubert API."
+source_url: "https://github.com/MubertAI/Mubert-Text-to-Music"
+featured: false
+category:
+  - "music-generators"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA simple notebook that shows how to generate music from text prompts through the Mubert API.\n\n## Links\n\n- Repository: <https://github.com/MubertAI/Mubert-Text-to-Music>\n\nListed under Music Generators, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

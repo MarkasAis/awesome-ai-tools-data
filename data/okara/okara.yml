@@ -1,0 +1,13 @@
+name: "Okara"
+description: "Okara is a private chat interface that gives access to several major language models in one place, aimed at people who want their conversations kept secure."
+source_url: "https://agentsea.com/"
+featured: false
+category:
+  - "ai-chatbots"
+  - "llms"
+tags:
+  - "privacy-focused"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/agentsea.com.ico"
+markdown: "## Overview\n\nOkara is a private chat interface that gives access to several major language models in one place, aimed at people who want their conversations kept secure.\n\n## Links\n\n- Website: <https://agentsea.com/>\n\nListed under AI Chatbots, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,15 @@
+name: "mu"
+description: "mu is an open source coding agent, as a CLI and desktop app, that lets a small fast model make routine yes-or-no decisions, such as what enters context or whether a command was requested."
+source_url: "https://github.com/qybaihe/mu"
+featured: false
+category:
+  - "code-assistants"
+  - "autonomous-agents"
+tags:
+  - "open-source"
+  - "cli"
+  - "desktop-app"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nmu is an open source coding agent, as a CLI and desktop app, that lets a small fast model make routine yes-or-no decisions, such as what enters context or whether a command was requested.\n\n## Links\n\n- Repository: <https://github.com/qybaihe/mu>\n\nLicense: MIT.\n\nListed under Code Assistants, Autonomous Agents.\n"
+updated_at: "2026-12-07 19:52"

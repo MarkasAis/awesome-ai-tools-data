@@ -1,0 +1,13 @@
+name: "Proxmint GeoIP"
+description: "Free IP → country/city/ASN JSON API, no key, CORS-open. MaxMind GeoLite2."
+source_url: "https://proxmint.com/"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "api"
+  - "free-plan"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/proxmint.com.ico"
+markdown: "## Overview\r\n\r\nProxmint GeoIP is a free IP to country/city/ASN JSON API.\r\n\r\n## Features\r\n\r\n- IP to country/city/ASN JSON API\r\n- No key required\r\n- CORS-open\r\n- Uses MaxMind GeoLite2\r\n\r\n## Pricing\r\n\r\nFree.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Comicory"
+description: "Comicory converts a story into comic strips, manga or comic books, keeping characters consistent between panels, and exports the result as PDF, PNG or ZIP. New users get some free credits."
+source_url: "https://www.comicory.com/"
+featured: false
+category:
+  - "anime-comics"
+  - "creative-writing"
+tags:
+  - "free-trial"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/comicory.com.ico"
+markdown: "## Overview\n\nComicory converts a story into comic strips, manga or comic books, keeping characters consistent between panels, and exports the result as PDF, PNG or ZIP. New users get some free credits.\n\n## Links\n\n- Website: <https://www.comicory.com/>\n\nListed under Anime & Comics, Story & Book Writing.\n"
+updated_at: "2026-12-07 19:52"

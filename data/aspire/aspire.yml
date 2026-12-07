@@ -1,0 +1,11 @@
+name: "Aspire"
+description: "Aspire is a finance suite for companies operating across borders: business accounts, cards, currency exchange and spend tracking, with AI taking over accounting chores."
+source_url: "https://aspireapp.com/"
+featured: false
+category:
+  - "accounting"
+tags: []
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/aspireapp.com.ico"
+markdown: "## Overview\n\nAspire is a finance suite for companies operating across borders: business accounts, cards, currency exchange and spend tracking, with AI taking over accounting chores.\n\n## Links\n\n- Website: <https://aspireapp.com/>\n\nListed under Accounting & Bookkeeping.\n"
+updated_at: "2026-12-07 19:52"

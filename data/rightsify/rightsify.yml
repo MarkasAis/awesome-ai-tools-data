@@ -1,0 +1,12 @@
+name: "Rightsify"
+description: "Rightsify provides licensed music data for training AI models, along with background music and in-store music services for businesses."
+source_url: "https://rightsify.com/"
+featured: false
+category:
+  - "music-generators"
+  - "model-apis-hosting"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/rightsify.com.ico"
+markdown: "## Overview\n\nRightsify provides licensed music data for training AI models, along with background music and in-store music services for businesses.\n\n## Links\n\n- Website: <https://rightsify.com/>\n\nListed under Music Generators, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

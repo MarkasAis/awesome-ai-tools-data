@@ -1,0 +1,14 @@
+name: "YouMind"
+description: "YouMind is an AI studio for learning and making things: study your sources with AI, then turn ideas into articles, slides, pictures, video and web pages."
+source_url: "https://youmind.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "research-tools"
+  - "content-generators"
+tags:
+  - "privacy-focused"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/youmind.com.ico"
+markdown: "## Overview\n\nYouMind is an AI studio for learning and making things: study your sources with AI, then turn ideas into articles, slides, pictures, video and web pages.\n\n## Links\n\n- Website: <https://youmind.com/>\n\nListed under Knowledge Bases, Research Tools, Content Generators.\n"
+updated_at: "2026-12-07 19:52"

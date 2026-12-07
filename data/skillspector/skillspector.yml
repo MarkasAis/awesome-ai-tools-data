@@ -1,0 +1,14 @@
+name: "SkillSpector"
+description: "SkillSpector scans agent skills ahead of installation, flagging vulnerabilities, malicious code, injected prompts, data leaks and supply-chain threats. It handles skills written for MCP, Codex and Claude Code."
+source_url: "https://github.com/NVIDIA/SkillSpector"
+featured: false
+category:
+  - "ai-security"
+  - "developer-tools"
+tags:
+  - "open-source"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSkillSpector scans agent skills ahead of installation, flagging vulnerabilities, malicious code, injected prompts, data leaks and supply-chain threats. It handles skills written for MCP, Codex and Claude Code.\n\n## Links\n\n- Repository: <https://github.com/NVIDIA/SkillSpector>\n\nLicense: Apache-2.0.\n\nListed under AI Security, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

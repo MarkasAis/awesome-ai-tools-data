@@ -1,0 +1,13 @@
+name: "InVideo"
+description: "InVideo is an online video creator and editor built around an AI agent that helps creators produce and edit videos, with templates available."
+source_url: "https://invideo.io/"
+featured: false
+category:
+  - "video-generators"
+  - "video-editors"
+  - "text-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/invideo.io.ico"
+markdown: "## Overview\n\nInVideo is an online video creator and editor built around an AI agent that helps creators produce and edit videos, with templates available.\n\n## Links\n\n- Website: <https://invideo.io/>\n\nListed under AI Video Generators, AI Video Editors, Text to Video.\n"
+updated_at: "2026-12-07 19:52"

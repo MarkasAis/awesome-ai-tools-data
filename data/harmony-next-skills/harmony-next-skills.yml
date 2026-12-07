@@ -1,0 +1,14 @@
+name: "harmony-next.skills"
+description: "An offline skill library that gives AI coding assistants HarmonyOS NEXT knowledge: API 12 to 26 references, ArkTS and ArkUI, DevEco Studio and emulator automation, debugging and publishing."
+source_url: "https://github.com/linhay/harmony-next.skills"
+featured: false
+category:
+  - "developer-tools"
+  - "code-assistants"
+tags:
+  - "open-source"
+  - "local"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAn offline skill library that gives AI coding assistants HarmonyOS NEXT knowledge: API 12 to 26 references, ArkTS and ArkUI, DevEco Studio and emulator automation, debugging and publishing.\n\n## Links\n\n- Repository: <https://github.com/linhay/harmony-next.skills>\n\nListed under Developer Tools, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

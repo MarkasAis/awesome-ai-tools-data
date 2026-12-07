@@ -1,0 +1,12 @@
+name: "Visage Technologies"
+description: "Visage Technologies builds software that tracks, analyzes and recognizes faces in real time on edge hardware, and consults on AI and ML for speed and compliance."
+source_url: "https://visagetechnologies.com/"
+featured: false
+category:
+  - "image-recognition"
+  - "developer-tools"
+tags: []
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/visagetechnologies.com.ico"
+markdown: "## Overview\n\nVisage Technologies builds software that tracks, analyzes and recognizes faces in real time on edge hardware, and consults on AI and ML for speed and compliance.\n\n## Links\n\n- Website: <https://visagetechnologies.com/>\n\nListed under Image Recognition & Vision, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

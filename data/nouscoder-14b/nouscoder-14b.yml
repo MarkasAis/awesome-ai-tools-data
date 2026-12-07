@@ -1,0 +1,11 @@
+name: "NousCoder-14B"
+description: "Nous Research's competitive programming model fine-tuned from Qwen3-14B via reinforcement learning, achieving 67.87% on LiveCodeBench v6. Trained in 4 days using 48 B200 GPUs with full open-source RL stack."
+source_url: "https://huggingface.co/NousResearch/NousCoder-14B"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nNousCoder-14B is a competitive programming model created by Nous Research through advanced reinforcement learning. Remarkably trained in just 4 days using 48 NVIDIA B200 GPUs, it demonstrates the power of verifiable reward signals.\r\n\r\n## Performance Metrics\r\n\r\n- LiveCodeBench v6 (08/01/2024 - 05/01/2025)\r\n- Pass@1 Accuracy: 67.87%\r\n- Improvement: +7.08% from baseline (60.79%)\r\n- Training: 24,000 verifiable coding problems\r\n\r\n## Open-Source Stack\r\n\r\nUniquely, Nous released not just the model weights but the complete stack:\r\n- Full reinforcement learning environment\r\n- Complete benchmark suite\r\n- Training harness built on Atropos framework\r\n- Fully reproducible setup\r\n\r\n## Training Approach: Verifiable Rewards\r\n\r\n- Model generates code solutions\r\n- Solutions executed against test cases\r\n- Binary reward signal: correct or incorrect\r\n- Each problem contains hundreds of test cases\r\n- Modal cloud platform for parallel verification\r\n- Constraints: 15 seconds and 4GB memory limits\r\n\r\n## Technical Details\r\n\r\n- Base Model: Qwen3-14B\r\n- Fine-tuning Method: Reinforcement Learning\r\n- Training Problems: 24,000 verified problems\r\n- Training Duration: 4 days\r\n- Hardware: 48 NVIDIA B200 GPUs\r\n\r\n## Use Cases\r\n\r\n- Competitive programming assistance\r\n- Algorithm development\r\n- Code verification\r\n- Programming education\r\n\r\n## Reproducibility\r\n\r\nFull training infrastructure and environment released, enabling researchers to reproduce and extend the work with sufficient compute.\n"
+updated_at: "2026-12-07 19:52"

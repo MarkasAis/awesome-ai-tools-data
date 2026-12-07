@@ -1,0 +1,12 @@
+name: "SongGenerator.io"
+description: "SongGenerator.io makes royalty-free songs from text, writes lyrics and removes vocals, for songwriters, creators and musicians."
+source_url: "https://songgenerator.io/"
+featured: false
+category:
+  - "music-generators"
+  - "poetry-lyrics"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/songgenerator.io.ico"
+markdown: "## Overview\n\nSongGenerator.io makes royalty-free songs from text, writes lyrics and removes vocals, for songwriters, creators and musicians.\n\n## Links\n\n- Website: <https://songgenerator.io/>\n\nListed under Music Generators, Poetry & Lyrics.\n"
+updated_at: "2026-12-07 19:52"

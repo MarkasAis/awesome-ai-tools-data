@@ -1,0 +1,12 @@
+name: "AI Colors"
+description: "Type a prompt and get a matching color palette, with live editing and previews, a free tool hosted by BairesDev."
+source_url: "https://www.bairesdev.com/tools/ai-colors"
+featured: false
+category:
+  - "design-assistants"
+  - "graphic-design"
+tags: []
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/bairesdev.com.ico"
+markdown: "## Overview\n\nType a prompt and get a matching color palette, with live editing and previews, a free tool hosted by BairesDev.\n\n## Links\n\n- Website: <https://www.bairesdev.com/tools/ai-colors>\n\nListed under Design Assistants, Graphic Design.\n"
+updated_at: "2026-12-07 19:52"

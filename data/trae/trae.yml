@@ -1,0 +1,12 @@
+name: "Trae"
+description: "Trae is an AI-assisted IDE from ByteDance that works alongside developers to speed up coding."
+source_url: "https://trae.ai/"
+featured: false
+category:
+  - "code-assistants"
+  - "developer-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/trae.ai.ico"
+markdown: "## Overview\n\nTrae is an AI-assisted IDE from ByteDance that works alongside developers to speed up coding.\n\n## Links\n\n- Website: <https://trae.ai/>\n\nListed under Code Assistants, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "YouTube Transcript"
+description: "A free tool that extracts the transcript of a YouTube video, offers downloads in several formats and adds an AI summary, handy for captions, search ranking and content reuse."
+source_url: "https://youtube-transcript.io/"
+featured: false
+category:
+  - "transcription"
+  - "summarizers"
+tags:
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/youtube-transcript.io.ico"
+markdown: "## Overview\n\nA free tool that extracts the transcript of a YouTube video, offers downloads in several formats and adds an AI summary, handy for captions, search ranking and content reuse.\n\n## Links\n\n- Website: <https://youtube-transcript.io/>\n\nListed under Transcription, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

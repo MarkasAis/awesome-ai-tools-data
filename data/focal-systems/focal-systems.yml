@@ -1,0 +1,13 @@
+name: "Focal Systems"
+description: "Focal Systems places AI cameras on store shelves to scan every product each hour, giving grocers live visibility to reduce empty shelves, waste and labor."
+source_url: "https://focal.systems/"
+featured: false
+category:
+  - "image-recognition"
+  - "data-analysis"
+tags:
+  - "enterprise"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/focal.systems.ico"
+markdown: "## Overview\n\nFocal Systems places AI cameras on store shelves to scan every product each hour, giving grocers live visibility to reduce empty shelves, waste and labor.\n\n## Links\n\n- Website: <https://focal.systems/>\n\nListed under Image Recognition & Vision, Data Analysis & BI.\n"
+updated_at: "2026-12-07 19:52"

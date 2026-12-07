@@ -1,0 +1,13 @@
+name: "RevisionDojo"
+description: "RevisionDojo is exam prep for IB students, offering real practice questions, top-scoring notes, AI grading and a tutor called Jojo for personal feedback."
+source_url: "https://revisiondojo.com/"
+featured: false
+category:
+  - "learning-assistants"
+  - "quizzes-flashcards"
+  - "essay-checkers"
+tags: []
+collection: "education-research"
+icon_url: "https://icons.duckduckgo.com/ip3/revisiondojo.com.ico"
+markdown: "## Overview\n\nRevisionDojo is exam prep for IB students, offering real practice questions, top-scoring notes, AI grading and a tutor called Jojo for personal feedback.\n\n## Links\n\n- Website: <https://revisiondojo.com/>\n\nListed under Learning Assistants, Quizzes & Flashcards, Essay Graders & Feedback.\n"
+updated_at: "2026-12-07 19:52"

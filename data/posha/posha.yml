@@ -1,0 +1,12 @@
+name: "Posha"
+description: "Posha is a countertop kitchen robot that cooks dishes for a household on command, acting as a private chef at home."
+source_url: "https://posha.com/"
+featured: false
+category:
+  - "ai-devices-robots"
+  - "cooking-recipes"
+tags: []
+collection: "devices-robotics"
+icon_url: "https://icons.duckduckgo.com/ip3/posha.com.ico"
+markdown: "## Overview\n\nPosha is a countertop kitchen robot that cooks dishes for a household on command, acting as a private chef at home.\n\n## Links\n\n- Website: <https://posha.com/>\n\nListed under AI Devices & Robots, Cooking & Recipes.\n"
+updated_at: "2026-12-07 19:52"

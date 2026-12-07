@@ -1,0 +1,13 @@
+name: "llmrun"
+description: "llmrun is a hardware checker that tells you whether your machine can run a language model on its own, reporting GPU fit, VRAM needs, quantization choices and likely speed."
+source_url: "https://llmrun.dev/"
+featured: false
+category:
+  - "local-ai"
+  - "llms"
+tags:
+  - "local"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/llmrun.dev.ico"
+markdown: "## Overview\n\nllmrun is a hardware checker that tells you whether your machine can run a language model on its own, reporting GPU fit, VRAM needs, quantization choices and likely speed.\n\n## Links\n\n- Website: <https://llmrun.dev/>\n\nListed under Local AI, Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

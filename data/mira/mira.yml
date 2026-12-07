@@ -1,0 +1,14 @@
+name: "Mira"
+description: "Mira, formerly Mirasim, is a self-hosted shared space where you and teammates run agents side by side while project files stay on your own machine, steering Claude Code or Codex together."
+source_url: "https://mira.pro/"
+featured: false
+category:
+  - "team-collaboration"
+  - "agent-builders"
+  - "developer-tools"
+tags:
+  - "self-hosted"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/mira.pro.ico"
+markdown: "## Overview\n\nMira, formerly Mirasim, is a self-hosted shared space where you and teammates run agents side by side while project files stay on your own machine, steering Claude Code or Codex together.\n\n## Links\n\n- Website: <https://mira.pro/>\n\nListed under Team Collaboration, Agent Builders & Frameworks, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,12 @@
+name: "aaf-gate"
+description: "aaf-gate sits in front of an agent runtime and checks each tool call against rules and call limits, with a kill switch and a tamper-evident audit trail."
+source_url: "https://github.com/buberlo/aaf-gate"
+featured: false
+category:
+  - "ai-security"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\naaf-gate sits in front of an agent runtime and checks each tool call against rules and call limits, with a kill switch and a tamper-evident audit trail.\n\n## Links\n\n- Repository: <https://github.com/buberlo/aaf-gate>\n\nLicense: Apache-2.0.\n\nListed under AI Security.\n"
+updated_at: "2026-12-07 19:52"

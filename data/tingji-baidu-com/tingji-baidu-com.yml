@@ -1,0 +1,13 @@
+name: "简单听记"
+description: "Baidu's service for turning audio and video into text with high accuracy and live translation. Its large model then writes meeting minutes and summaries automatically."
+source_url: "https://tingji.baidu.com/"
+featured: false
+category:
+  - "transcription"
+  - "meeting-assistants"
+  - "summarizers"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/tingji.baidu.com.ico"
+markdown: "## Overview\n\nBaidu's service for turning audio and video into text with high accuracy and live translation. Its large model then writes meeting minutes and summaries automatically.\n\n## Links\n\n- Website: <https://tingji.baidu.com/>\n\nListed under Transcription, Meeting Assistants, Summarizers.\n"
+updated_at: "2026-12-07 19:52"

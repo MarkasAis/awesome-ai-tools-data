@@ -1,0 +1,11 @@
+name: "aivs.tv"
+description: "aivs.tv compares AI coding models and harnesses with side-by-side outputs gathered from X for identical prompts, along with the cost and time reported for each."
+source_url: "https://aivs.tv/best-ai-for-coding"
+featured: false
+category:
+  - "llms"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/aivs.tv.ico"
+markdown: "## Overview\n\naivs.tv compares AI coding models and harnesses with side-by-side outputs gathered from X for identical prompts, along with the cost and time reported for each.\n\n## Links\n\n- Website: <https://aivs.tv/best-ai-for-coding>\n\nListed under Large Language Models.\n"
+updated_at: "2026-12-07 19:52"

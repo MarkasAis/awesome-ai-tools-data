@@ -1,0 +1,12 @@
+name: "StoryCanvas"
+description: "StoryCanvas is a shared visual canvas where people build and share stories together."
+source_url: "https://storycanvas.app/"
+featured: false
+category:
+  - "mind-maps"
+  - "team-collaboration"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/storycanvas.app.ico"
+markdown: "## Overview\n\nStoryCanvas is a shared visual canvas where people build and share stories together.\n\n## Links\n\n- Website: <https://storycanvas.app/>\n\nListed under Mind Maps, Team Collaboration.\n"
+updated_at: "2026-12-07 19:52"

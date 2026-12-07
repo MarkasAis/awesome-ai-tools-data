@@ -1,0 +1,14 @@
+name: "Ludwig"
+description: "Ludwig is open source. From one declarative YAML file you can train, fine-tune and ship deep learning models that work on tables, text, images and audio."
+source_url: "https://ludwig.ai/"
+featured: false
+category:
+  - "ml-platforms"
+  - "no-code-low-code"
+  - "developer-tools"
+tags:
+  - "open-source"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/ludwig.ai.ico"
+markdown: "## Overview\n\nLudwig is open source. From one declarative YAML file you can train, fine-tune and ship deep learning models that work on tables, text, images and audio.\n\n## Links\n\n- Website: <https://ludwig.ai/>\n\nListed under ML Platforms & Training, No-Code & Low-Code, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

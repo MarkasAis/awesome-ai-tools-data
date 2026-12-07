@@ -1,0 +1,13 @@
+name: "Raven"
+description: "Raven is an open source host agent that breaks a complicated task into a graph and runs its own coding agent next to CLI agents like Claude Code, Codex and OpenCode."
+source_url: "https://github.com/EverMind-AI/Raven"
+featured: false
+category:
+  - "autonomous-agents"
+  - "code-assistants"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nRaven is an open source host agent that breaks a complicated task into a graph and runs its own coding agent next to CLI agents like Claude Code, Codex and OpenCode.\n\n## Links\n\n- Repository: <https://github.com/EverMind-AI/Raven>\n\nLicense: Apache-2.0.\n\nListed under Autonomous Agents, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Genei"
+description: "Genei is a research tool that summarizes articles, analyzes papers and pulls out key information from PDFs and web pages."
+source_url: "https://genei.io/"
+featured: false
+category:
+  - "summarizers"
+  - "research-tools"
+  - "pdf-tools"
+tags: []
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/genei.io.ico"
+markdown: "## Overview\n\nGenei is a research tool that summarizes articles, analyzes papers and pulls out key information from PDFs and web pages.\n\n## Links\n\n- Website: <https://genei.io/>\n\nListed under Summarizers, Research Tools, PDF Tools.\n"
+updated_at: "2026-12-07 19:52"

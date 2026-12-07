@@ -1,0 +1,13 @@
+name: "Voyage AI"
+description: "Voyage AI offers API access to embedding and reranking models that improve semantic search and retrieval over unstructured data."
+source_url: "https://www.voyageai.com/"
+featured: false
+category:
+  - "vector-databases"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/voyageai.com.ico"
+markdown: "## Overview\n\nVoyage AI offers API access to embedding and reranking models that improve semantic search and retrieval over unstructured data.\n\n## Links\n\n- Website: <https://www.voyageai.com/>\n\nListed under Vector Databases & Search, Model APIs & Hosting.\n"
+updated_at: "2026-12-07 19:52"

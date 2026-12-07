@@ -1,0 +1,13 @@
+name: "HackerOne Code"
+description: "HackerOne Code, formerly PullRequest, reviews code for security with AI-assisted analysis and expert human reviewers, built into a team's development workflow."
+source_url: "https://pullrequest.com/"
+featured: false
+category:
+  - "code-review"
+  - "ai-security"
+tags:
+  - "enterprise"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/pullrequest.com.ico"
+markdown: "## Overview\n\nHackerOne Code, formerly PullRequest, reviews code for security with AI-assisted analysis and expert human reviewers, built into a team's development workflow.\n\n## Links\n\n- Website: <https://pullrequest.com/>\n\nListed under Code Review, AI Security.\n"
+updated_at: "2026-12-07 19:52"

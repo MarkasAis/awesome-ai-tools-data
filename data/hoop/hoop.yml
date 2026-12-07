@@ -1,0 +1,12 @@
+name: "Hoop"
+description: "Hoop watches email, Slack and meetings for promises you make, attaches the surrounding context to each task and keeps you on track to deliver."
+source_url: "https://hoop.app/"
+featured: false
+category:
+  - "productivity-tools"
+  - "meeting-assistants"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/hoop.app.ico"
+markdown: "## Overview\n\nHoop watches email, Slack and meetings for promises you make, attaches the surrounding context to each task and keeps you on track to deliver.\n\n## Links\n\n- Website: <https://hoop.app/>\n\nListed under Productivity Tools, Meeting Assistants.\n"
+updated_at: "2026-12-07 19:52"

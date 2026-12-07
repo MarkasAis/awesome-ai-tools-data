@@ -1,0 +1,11 @@
+name: "ANN Library"
+description: "A C++ library for approximate nearest neighbor searching in arbitrarily high dimensions, developed by David Mount and Sunil Arya at the University of Maryland. Provides data structures and algorithms for both exact and approximate nearest neighbor searching."
+source_url: "https://www.cs.umd.edu/~mount/ANN"
+featured: false
+category:
+  - "vector-databases"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/cs.umd.edu.ico"
+markdown: "## Overview\r\n\r\nANN (Approximate Nearest Neighbors) is a library written in C++, which supports data structures and algorithms for both exact and approximate nearest neighbor searching in arbitrarily high dimensions.\r\n\r\n## Features\r\n\r\n- Supports both exact and approximate nearest neighbor searching\r\n- Optimized for arbitrarily high dimensions\r\n- Provides kd-tree and bd-tree data structures\r\n- Priority search for approximate searching\r\n- Fixed-radius and k-nearest neighbor queries\r\n- Written in C++ for high performance\r\n- Portable across multiple platforms\r\n\r\n## Applications\r\n\r\nUsed in machine learning tasks including image recognition, natural language processing, and recommendation systems.\r\n\r\n## Pricing\r\n\r\nFree and open-source.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "AI Renamer"
+description: "AI Renamer looks inside images, PDFs and other documents and gives each file a clear, searchable name. The desktop app covers Mac, Windows and Linux and can use cloud or on-device AI."
+source_url: "https://airenamer.app/"
+featured: false
+category:
+  - "document-assistants"
+  - "productivity-tools"
+tags:
+  - "desktop-app"
+  - "local"
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/airenamer.app.ico"
+markdown: "## Overview\n\nAI Renamer looks inside images, PDFs and other documents and gives each file a clear, searchable name. The desktop app covers Mac, Windows and Linux and can use cloud or on-device AI.\n\n## Links\n\n- Website: <https://airenamer.app/>\n\nListed under Document Assistants, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

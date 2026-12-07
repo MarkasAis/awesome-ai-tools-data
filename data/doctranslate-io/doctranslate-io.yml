@@ -1,0 +1,14 @@
+name: "DocTranslate.io"
+description: "DocTranslate.io translates documents while keeping their layout, and also builds slide decks, turns meetings into notes and pulls data from files into forms. Office teams are the target."
+source_url: "https://doctranslate.io/"
+featured: false
+category:
+  - "translation"
+  - "document-assistants"
+  - "ocr"
+tags:
+  - "free-trial"
+collection: "writing-text"
+icon_url: "https://icons.duckduckgo.com/ip3/doctranslate.io.ico"
+markdown: "## Overview\n\nDocTranslate.io translates documents while keeping their layout, and also builds slide decks, turns meetings into notes and pulls data from files into forms. Office teams are the target.\n\n## Links\n\n- Website: <https://doctranslate.io/>\n\nListed under Translation, Document Assistants, OCR.\n"
+updated_at: "2026-12-07 19:52"

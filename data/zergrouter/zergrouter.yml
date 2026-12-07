@@ -1,0 +1,13 @@
+name: "ZergRouter"
+description: "ZergRouter lets developers keep their coding tools while choosing models, such as running DeepSeek inside Codex through one endpoint, with daily budgets per API key and quota views for Codex accounts."
+source_url: "https://zergrouter.com/"
+featured: false
+category:
+  - "llm-gateways"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/zergrouter.com.ico"
+markdown: "## Overview\n\nZergRouter lets developers keep their coding tools while choosing models, such as running DeepSeek inside Codex through one endpoint, with daily budgets per API key and quota views for Codex accounts.\n\n## Links\n\n- Website: <https://zergrouter.com/>\n\nListed under LLM Gateways & Routers, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,13 @@
+name: "Bunkhouse"
+description: "Bunkhouse runs AI employees for small businesses that work from shared inboxes, with task views for reviewing what they did."
+source_url: "https://github.com/braedonsaunders/bunkhouse"
+featured: false
+category:
+  - "autonomous-agents"
+  - "productivity-tools"
+tags:
+  - "open-source"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nBunkhouse runs AI employees for small businesses that work from shared inboxes, with task views for reviewing what they did.\n\n## Links\n\n- Repository: <https://github.com/braedonsaunders/bunkhouse>\n\nLicense: AGPL-3.0.\n\nListed under Autonomous Agents, Productivity Tools.\n"
+updated_at: "2026-12-07 19:52"

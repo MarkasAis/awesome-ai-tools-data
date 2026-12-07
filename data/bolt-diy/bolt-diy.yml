@@ -1,0 +1,13 @@
+name: "Bolt.diy"
+description: "Bolt.diy is a community fork of Bolt.new, open source, where you write a prompt, then run, edit and ship full-stack web apps in the browser with whichever local or cloud LLM you prefer."
+source_url: "https://github.com/stackblitz-labs/bolt.diy"
+featured: false
+category:
+  - "app-builders"
+  - "code-assistants"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nBolt.diy is a community fork of Bolt.new, open source, where you write a prompt, then run, edit and ship full-stack web apps in the browser with whichever local or cloud LLM you prefer.\n\n## Links\n\n- Repository: <https://github.com/stackblitz-labs/bolt.diy>\n\nLicense: MIT.\n\nListed under AI App Builders, Code Assistants.\n"
+updated_at: "2026-12-07 19:52"

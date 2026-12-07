@@ -1,0 +1,13 @@
+name: "Simplify Copilot"
+description: "Simplify helps job seekers find fitting roles, tailor resumes and connect with people at companies they target, with autofill for applications or an autopilot that applies to jobs you select."
+source_url: "https://simplify.jobs/"
+featured: false
+category:
+  - "job-search"
+  - "resumes-cover-letters"
+tags:
+  - "browser-extension"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/simplify.jobs.ico"
+markdown: "## Overview\n\nSimplify helps job seekers find fitting roles, tailor resumes and connect with people at companies they target, with autofill for applications or an autopilot that applies to jobs you select.\n\n## Links\n\n- Website: <https://simplify.jobs/>\n\nListed under Job Search, Resumes & Cover Letters.\n"
+updated_at: "2026-12-07 19:52"

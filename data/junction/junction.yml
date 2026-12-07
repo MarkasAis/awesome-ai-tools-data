@@ -1,0 +1,13 @@
+name: "Junction"
+description: "Junction, formerly Vital, offers one API for nationwide lab testing and data from over 300 health wearables, so care providers can scale personalized care."
+source_url: "https://www.junction.com/"
+featured: false
+category:
+  - "health-medicine"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/junction.com.ico"
+markdown: "## Overview\n\nJunction, formerly Vital, offers one API for nationwide lab testing and data from over 300 health wearables, so care providers can scale personalized care.\n\n## Links\n\n- Website: <https://www.junction.com/>\n\nListed under Health & Medicine, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

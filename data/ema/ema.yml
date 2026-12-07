@@ -1,0 +1,14 @@
+name: "Ema"
+description: "Ema offers a universal AI employee, an agent platform that carries out complex multi-step work across different business roles and industries for enterprises."
+source_url: "https://ema.co/"
+featured: false
+category:
+  - "agent-builders"
+  - "workflow-automation"
+  - "customer-support"
+tags:
+  - "enterprise"
+collection: "agents-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/ema.co.ico"
+markdown: "## Overview\n\nEma offers a universal AI employee, an agent platform that carries out complex multi-step work across different business roles and industries for enterprises.\n\n## Links\n\n- Website: <https://ema.co/>\n\nListed under Agent Builders & Frameworks, Workflow Automation, Customer Support.\n"
+updated_at: "2026-12-07 19:52"

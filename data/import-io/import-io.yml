@@ -1,0 +1,13 @@
+name: "Import.io"
+description: "Import.io converts websites into structured data through scraping, managed data services and pricing intelligence, with MCP tools for feeding AI agents."
+source_url: "https://import.io/"
+featured: false
+category:
+  - "web-scraping"
+  - "ecommerce"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/import.io.ico"
+markdown: "## Overview\n\nImport.io converts websites into structured data through scraping, managed data services and pricing intelligence, with MCP tools for feeding AI agents.\n\n## Links\n\n- Website: <https://import.io/>\n\nListed under Web Scraping & Data Extraction, E-commerce.\n"
+updated_at: "2026-12-07 19:52"

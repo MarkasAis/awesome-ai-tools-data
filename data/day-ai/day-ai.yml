@@ -1,0 +1,13 @@
+name: "Day.ai"
+description: "Day.ai is a CRM that records customer conversations from meetings, email and Slack on its own, and builds a context graph that agents can use."
+source_url: "https://day.ai/"
+featured: false
+category:
+  - "crm"
+  - "sales-assistants"
+  - "meeting-assistants"
+tags: []
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/day.ai.ico"
+markdown: "## Overview\n\nDay.ai is a CRM that records customer conversations from meetings, email and Slack on its own, and builds a context graph that agents can use.\n\n## Links\n\n- Website: <https://day.ai/>\n\nListed under CRM, Sales Assistants, Meeting Assistants.\n"
+updated_at: "2026-12-07 19:52"

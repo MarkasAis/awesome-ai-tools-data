@@ -1,0 +1,14 @@
+name: "Mirage"
+description: "Mirage creates AI-native software for editing video, building motion graphics and working with sound: use Captions, guide an agent via Tesseract, or code against its APIs."
+source_url: "https://mirage.app/"
+featured: false
+category:
+  - "video-editors"
+  - "ugc-ad-videos"
+  - "video-generators"
+tags:
+  - "api"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/mirage.app.ico"
+markdown: "## Overview\n\nMirage creates AI-native software for editing video, building motion graphics and working with sound: use Captions, guide an agent via Tesseract, or code against its APIs.\n\n## Links\n\n- Website: <https://mirage.app/>\n\nListed under AI Video Editors, UGC & Ad Videos, AI Video Generators.\n"
+updated_at: "2026-12-07 19:52"

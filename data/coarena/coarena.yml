@@ -1,0 +1,12 @@
+name: "Coarena"
+description: "Coarena is a public arena for ranking computer-use AI agents, where people run real tasks head to head and vote blind, with results weighing success, pace, error recovery and expense."
+source_url: "https://coarena.ai/"
+featured: false
+category:
+  - "testing-qa"
+  - "research-tools"
+tags: []
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/coarena.ai.ico"
+markdown: "## Overview\n\nCoarena is a public arena for ranking computer-use AI agents, where people run real tasks head to head and vote blind, with results weighing success, pace, error recovery and expense.\n\n## Links\n\n- Website: <https://coarena.ai/>\n\nListed under Testing & QA, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

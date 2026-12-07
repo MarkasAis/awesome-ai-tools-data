@@ -1,0 +1,15 @@
+name: "Lazybird"
+description: "Lazybird creates realistic AI voiceovers for video, podcasts, audiobooks, courses and demos. Bring a script, pick a voice and download the audio. Free to start."
+source_url: "https://lazybird.app/"
+featured: false
+category:
+  - "text-to-speech"
+  - "podcast-tools"
+  - "voice-cloning"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/lazybird.app.ico"
+markdown: "## Overview\n\nLazybird creates realistic AI voiceovers for video, podcasts, audiobooks, courses and demos. Bring a script, pick a voice and download the audio. Free to start.\n\n## Links\n\n- Website: <https://lazybird.app/>\n\nListed under Text to Speech, Podcast Tools, Voice Cloning.\n"
+updated_at: "2026-12-07 19:52"

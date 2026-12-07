@@ -1,0 +1,11 @@
+name: "RewardBench Leaderboard"
+description: "This Hugging Face Space from Ai2 hosts the RewardBench model scores. You can filter them, pick model types to display, and search for specific models with a regex."
+source_url: "https://huggingface.co/spaces/allenai/reward-bench"
+featured: false
+category:
+  - "llmops-observability"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nThis Hugging Face Space from Ai2 hosts the RewardBench model scores. You can filter them, pick model types to display, and search for specific models with a regex.\n\n## Links\n\n- Website: <https://huggingface.co/spaces/allenai/reward-bench>\n\nListed under LLM Ops & Evaluation.\n"
+updated_at: "2026-12-07 19:52"

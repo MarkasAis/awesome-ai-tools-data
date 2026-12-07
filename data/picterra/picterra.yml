@@ -1,0 +1,13 @@
+name: "Picterra"
+description: "Picterra applies geospatial AI to give plot-level data on crop yield risk, EUDR compliance and supply chain security."
+source_url: "https://picterra.ai/"
+featured: false
+category:
+  - "image-recognition"
+  - "no-code-low-code"
+tags:
+  - "no-code"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/picterra.ai.ico"
+markdown: "## Overview\n\nPicterra applies geospatial AI to give plot-level data on crop yield risk, EUDR compliance and supply chain security.\n\n## Links\n\n- Website: <https://picterra.ai/>\n\nListed under Image Recognition & Vision, No-Code & Low-Code.\n"
+updated_at: "2026-12-07 19:52"

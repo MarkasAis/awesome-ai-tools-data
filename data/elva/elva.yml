@@ -1,0 +1,13 @@
+name: "Elva"
+description: "Elva reads your code repositories to discover every API, rates them, sets access rules per audience, and publishes them for developers and AI agents as hosted MCP servers, documentation and SDKs."
+source_url: "https://getelva.ai/"
+featured: false
+category:
+  - "api-docs"
+  - "developer-tools"
+tags:
+  - "api"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/getelva.ai.ico"
+markdown: "## Overview\n\nElva reads your code repositories to discover every API, rates them, sets access rules per audience, and publishes them for developers and AI agents as hosted MCP servers, documentation and SDKs.\n\n## Links\n\n- Website: <https://getelva.ai/>\n\nListed under API Design & Documentation, Developer Tools.\n"
+updated_at: "2026-12-07 19:52"

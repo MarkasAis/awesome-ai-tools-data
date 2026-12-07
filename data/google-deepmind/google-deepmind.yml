@@ -1,0 +1,12 @@
+name: "Google DeepMind"
+description: "Google DeepMind is an AI research lab behind frontier models and advances in deep learning, including work on games, science and general-purpose intelligence."
+source_url: "https://deepmind.google/"
+featured: false
+category:
+  - "llms"
+  - "research-tools"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/deepmind.google.ico"
+markdown: "## Overview\n\nGoogle DeepMind is an AI research lab behind frontier models and advances in deep learning, including work on games, science and general-purpose intelligence.\n\n## Links\n\n- Website: <https://deepmind.google/>\n\nListed under Large Language Models, Research Tools.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,14 @@
+name: "KeywordInsights"
+description: "AI-powered platform for keyword clustering and SERP analysis to support SEO content strategy."
+source_url: "https://keywordinsights.ai/"
+featured: false
+category:
+  - "seo-tools"
+  - "seo-writing"
+  - "ai-search-visibility"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://icons.duckduckgo.com/ip3/keywordinsights.ai.ico"
+markdown: "## Overview\r\n\r\nKeywordInsights is an AI-driven platform that provides keyword clustering and SERP analysis capabilities for SEO professionals and content marketers.\r\n\r\n## Features\r\n\r\n- AI-powered keyword clustering\r\n- SERP analysis\r\n- Content strategy support\r\n- Search intent classification\r\n\r\n## Pricing\r\n\r\nPaid subscription. Visit the official website for pricing details.\n"
+updated_at: "2026-12-07 19:52"

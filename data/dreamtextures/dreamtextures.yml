@@ -1,0 +1,14 @@
+name: "DreamTextures"
+description: "DreamTextures puts Stable Diffusion inside Blender so artists can create different kinds of textures from a short text prompt."
+source_url: "https://github.com/carson-katri/dream-textures"
+featured: false
+category:
+  - "3d-generators"
+  - "text-to-image"
+tags:
+  - "open-source"
+  - "plugin"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDreamTextures puts Stable Diffusion inside Blender so artists can create different kinds of textures from a short text prompt.\n\n## Links\n\n- Repository: <https://github.com/carson-katri/dream-textures>\n\nLicense: GPL-3.0.\n\nListed under 3D Model Generators, Text to Image.\n"
+updated_at: "2026-12-07 19:52"

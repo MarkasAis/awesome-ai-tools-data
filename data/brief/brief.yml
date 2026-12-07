@@ -1,0 +1,12 @@
+name: "Brief"
+description: "Brief records product decisions and gives engineers and coding agents the shared context behind them, acting as a product strategy agent for the whole team."
+source_url: "https://usebrief.com/"
+featured: false
+category:
+  - "knowledge-management"
+  - "project-management"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/usebrief.com.ico"
+markdown: "## Overview\n\nBrief records product decisions and gives engineers and coding agents the shared context behind them, acting as a product strategy agent for the whole team.\n\n## Links\n\n- Website: <https://usebrief.com/>\n\nListed under Knowledge Bases, Project Management.\n"
+updated_at: "2026-12-07 19:52"

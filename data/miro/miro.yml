@@ -1,0 +1,13 @@
+name: "Miro"
+description: "Miro is a visual workspace on an endless canvas where teams brainstorm, map ideas, plan and move from concept to launch, with AI assistance built in."
+source_url: "https://miro.com/"
+featured: false
+category:
+  - "team-collaboration"
+  - "diagrams-flowcharts"
+  - "mind-maps"
+tags: []
+collection: "productivity-work"
+icon_url: "https://icons.duckduckgo.com/ip3/miro.com.ico"
+markdown: "## Overview\n\nMiro is a visual workspace on an endless canvas where teams brainstorm, map ideas, plan and move from concept to launch, with AI assistance built in.\n\n## Links\n\n- Website: <https://miro.com/>\n\nListed under Team Collaboration, Diagrams & Flowcharts, Mind Maps.\n"
+updated_at: "2026-12-07 19:52"

@@ -1,0 +1,11 @@
+name: "DeepHermes-3 24B"
+description: "Nous Research's 24B variant based on Mistral, combining toggle-on reasoning with a balanced parameter count. Ideal for mid-range inference with hybrid reasoning capabilities."
+source_url: "https://huggingface.co/NousResearch/DeepHermes-3-Mistral-24B-Preview"
+featured: false
+category:
+  - "open-source-models"
+tags: []
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\r\n\r\nDeepHermes-3 24B is Nous Research's Mistral-based variant of their toggle-on reasoning model. At 24 billion parameters, it provides a sweet spot between capability and efficiency.\r\n\r\n## Model Specifications\r\n\r\n- **Parameters**: 24 billion\r\n- **Base**: Mistral 24B\r\n- **Architecture**: Enhanced with reasoning tuning\r\n- **Status**: Preview release\r\n\r\n## Toggle-On Reasoning\r\n\r\n- System prompt-based mode switching\r\n- Extended thinking for complex tasks\r\n- Fast response mode for simple queries\r\n- Flexible reasoning depth\r\n\r\n## Performance Profile\r\n\r\n- Strong general capabilities\r\n- Effective reasoning when enabled\r\n- Good instruction following\r\n- Balanced performance/speed\r\n\r\n## Deployment Characteristics\r\n\r\n- Single high-end GPU compatible\r\n- Cloud and on-premises deployment\r\n- Good inference speed\r\n- Reasonable memory usage\r\n- Production-ready\r\n\r\n## Use Cases\r\n\r\n- Production inference\r\n- Research applications\r\n- Complex reasoning tasks\r\n- General-purpose chat\r\n- Code generation\r\n- Analysis and writing\r\n\r\n## Advantage Over Llama Base\r\n\r\nMistral base provides:\r\n- Efficient architecture\r\n- Better inference speed\r\n- Proven performance\r\n- Community support\r\n\r\n## Licensing\r\n\r\nMistral-based, no commercial restrictions on organizational size.\r\n\r\n## Inference Options\r\n\r\n- vLLM\r\n- SGLang\r\n- Other compatible engines\r\n- API deployment\r\n- Self-hosted\r\n\r\n## Community\r\n\r\nPart of DeepHermes-3 family with complementary sizes and architectures.\n"
+updated_at: "2026-12-07 19:52"

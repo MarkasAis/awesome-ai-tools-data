@@ -1,0 +1,12 @@
+name: "stealthy-auto-browse"
+description: "Stealth browser automation for AI agents: Camoufox (Firefox) in"
+source_url: "https://github.com/psyb0t/docker-stealthy-auto-browse"
+featured: false
+category:
+  - "testing-qa"
+tags:
+  - "open-source"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# stealthy-auto-browse\r\n\r\n## Overview\r\n\r\nstealthy-auto-browse is stealth browser automation for AI agents: Camoufox (Firefox) in Docker with no CDP exposure and real OS-level input, driven over an HTTP API and MCP; passes Cloudflare, CreepJS and other bot detectors.\r\n\r\n## Features\r\n\r\n- Stealth browser automation\r\n- Camoufox (Firefox) in Docker\r\n- No CDP exposure\r\n- Real OS-level input\r\n- HTTP API and MCP driven\r\n- Bot detector bypass (Cloudflare, CreepJS)\r\n- Open source\r\n\r\n## Pricing\r\n\r\nFree and open source.\n"
+updated_at: "2026-12-07 19:52"
