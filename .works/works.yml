@@ -25,8 +25,7 @@ settings:
   homepage:
     hero_enabled: true
     hero_badge_text: "AI Tools Directory"
-    hero_title: "Find the Right"
-    hero_title_gradient: "AI Tool"
+    hero_title: "Find the Right AI Tool"
     hero_description: "11,143 AI tools in 170 categories, from chatbots, writing and image generators to coding assistants, agents, AI for work and the models and infrastructure behind them."
     search_enabled: true
     default_view: grid
