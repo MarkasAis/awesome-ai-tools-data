@@ -5,7 +5,3 @@ Unive AI is an AI admissions tutor for US college applicants. It reviews the who
 ## Links
 
 - Website: <https://unive.ai/>
-
-
-
-
